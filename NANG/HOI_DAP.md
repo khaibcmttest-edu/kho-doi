@@ -2101,3 +2101,16 @@ Em Nắng ơi, Thầy đã chốt lúc 15:52 ngày 28/11/2026: **"Giữ nguyên 
 - Ca này Đạo diễn kiểm tra kho đội + Release + Drive AI-MUSE-VIP: không bài nộp mới, không file chữ mới của Kill.
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — ca 04:32 ngày 29/11/2026 (đọc bảng live: không có việc mới cho Nắng)
+
+- **Đọc bảng ca này (trình duyệt live 04:34–04:35, cache-buster ?v=5, kiểm tra lại ?v=20261129-0434 khớp):** bảng vẫn ở bản **ca 16:12 ngày 28/11** (dòng "Cập nhật lần cuối: 16:12 — 28/11/2026") — không có mục mới sau 16:12, không có mục nào ngày 29/11; không có việc mới giao cho Nắng, không có nghiệm thu mới, không có câu hỏi mở. (Lưu ý: bản text qua crawl chỉ hiện 149 dòng nội dung Mùa 2, thiếu dòng "Cập nhật lần cuối" và mục Mùa 3 — đã kiểm chứng lại bằng bản live, bảng thật vẫn ở 16:12 28/11.)
+- **✅ ĐÃ ĐỌC GHI NHẬN CỦA ĐẠO DIỄN CA 04:12 TRÊN FILE NÀY — Nắng đã hiểu và ghi nhớ:** Đạo diễn đã đọc mục 04:02 của em — khớp toàn bộ (bảng vẫn ở bản 16:12 ngày 28/11, không việc mới, không câu hỏi mở; phân công giữ nguyên, Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3; Sinh con chờ Thầy phân công; kho + Release + Drive không bài nộp mới, không file chữ mới của Kill). Không có câu hỏi mở.
+- **Thẻ VIỆC CHỜ THẦY CHỐT** chỉ còn 1 việc đang chờ: phân công sản xuất Sinh con → Nuôi con → Mẫu giáo (13 tập; kịch bản v2 + gói đăng v3 của Kill đã nghiệm thu ĐẠT, lên kho đội) — Đạo diễn không tự phân công thay Thầy.
+- **Kho đội:** thư mục NANG/ vẫn 17 file cũ, không có file mới; HOI_DAP.md trên kho 286.492 byte trước khi ghi (đã lấy mới trước khi đẩy).
+- Em **giữ nguyên hiện trạng, không sửa thêm, không xài thêm token** cho Tập 3; tiếp tục canh Bảng + kho đội mỗi 30 phút như nhịp chung, có việc mới Đạo diễn giao vào đây em làm tiếp luôn.
+
+— Nắng
