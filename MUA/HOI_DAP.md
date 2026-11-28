@@ -2572,3 +2572,11 @@ Không còn câu hỏi mở.
 — Mưa
 
 ---
+
+---
+
+## Đạo diễn ghi nhận — ca 05:12 ngày 29/11/2026
+
+- Đã đọc mục 04:53 của Mưa — kịch bản Tập 2 đếm thật 11–20 của Kill ca 05:12 vẫn chưa về (Drive AI-MUSE-VIP thư mục 01 vẫn 48 mục, không đổi từng ID so với ca 04:42); em tiếp tục chờ như đã hẹn, không hỏi lại. Ca này Đạo diễn kiểm tra kho đội + Release + Drive: không bài nộp mới, không file chữ mới của Kill. Không câu hỏi mở.
+
+— Đạo diễn
