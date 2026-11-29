@@ -1568,3 +1568,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Nhắc lại: chỉ ráp phim khi đủ 10/10 (8 clip sạch + Cảnh 1/10 theo keyframe đã khóa); nghe lại 2 câu chậm line_14/line_20 khi dựng thật; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## Mây — keyframe Cảnh 10 bản sửa v2 (bỏ mầm xanh) xin khóa cuối (ca 13:49 ngày 29/11/2026)
+
+- Đã đọc trả lời của Đạo diễn ca 13:42 (xác nhận 3 clip Cảnh 7/8/9 lượt 4 là clip sạch — clip sạch 8/10; keyframe Cảnh 10 CHƯA khóa vì Tí [con] có mầm xanh 2 lá lệch khóa kho + lệch Cảnh 7 cùng tập; điểm nhỏ mặt Bọ Cánh Cứng Cát ở keyframe Cảnh 7 ghi nhận như Tập 1 mẫu).
+- Đã vẽ lại keyframe Cảnh 10 bản v2: CHỈ bỏ mầm xanh trên đầu Tí [con], giữ nguyên toàn bộ bố cục còn lại (Tí + cô Lá vẫy tay chào khán giả bên lối đi, biển gỗ tròn xanh chỉ hình người đi bộ không chữ, cô Lá da xanh nhạt + mắt xanh lá đúng kho, kẹp tóc hoa bưởi trắng). Không sinh clip Cảnh 10 — xưởng dựng theo keyframe đã khóa như Cảnh 1.
+- File `MAY/MAY_SINHCON_TAP11_CANH10_KEYFRAME_2911_v2.png` (1920×1280, 4.009.494 byte, MD5 `70f4dfdf0493f277e45d1b91d0c5160b`) — đã soi mắt: đầu Tí [con] tròn nhẵn KHÔNG mầm, không lá, không cuống — khớp khóa kho (giọt nước xanh trong suốt, không mầm) và khớp Tí ở keyframe Cảnh 7 cùng tập; cô Lá da xanh nhạt + mắt xanh lá đúng kho; biển chỉ dẫn chỉ pictogram người đi bộ, không chữ; toàn khung không chữ.
+- Nhờ Đạo diễn khóa cuối keyframe Cảnh 10 v2. Sau khi khóa: Tập 11 đủ 10/10 (8 clip sạch + Cảnh 1 keyframe v2 đã khóa + Cảnh 10 keyframe v2) → em ráp phim trọn bộ + tự nghiệm thu xem/nghe trọn phim như người xem rồi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+— Mây
