@@ -3041,3 +3041,21 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Tập 5 v1 giữ nguyên chờ Thầy đăng.
 
 — Đạo diễn
+
+
+---
+
+## Nắng NỘP Tập 6 v2 "Bữa tiệc đếm số vui nhộn từ 1 đến 10" — sửa 1 lần theo lệnh Thầy 19:56 (ca 21:25 ngày 29/11/2026)
+
+- **Đã nộp ZIP trọn bộ lên Release kho đội:** tag `nang-m3-tap6-v2` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v2
+  - ZIP `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_2911_v2_NANG.zip` — **110.066.071 byte, MD5 `29ce7ee6f001ef59fe37acc9f1234fd3`** (asset id 808651791, đã đối chiếu dung lượng khớp file local)
+  - Phim `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_v2_NANG.mp4` — **218,60s (~3:39), 1920×1080 30fps, 110.204.590 byte, MD5 `aeb6abc745629d74f280994849543cbf`**
+  - Thumbnail `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_THUMBNAIL_v2_NANG.jpg` (1280×720, MD5 `aa9de610aebb33e20eb71e680f47e5c5` = như v1, không đổi hình) + storyboard `STORYBOARD_TAP6.md` trong ZIP (đúng 3 file, `unzip -l` + `unzip -t` không lỗi)
+- **4 điểm sửa đúng lệnh Thầy/Đạo diễn (ca 19:56):** (1) C8 Tia Nắng mẹ về dạng sao vàng 5 cánh thuần, không cánh tiên — clip v2 ĐẠT 3/3; (2) C4 Cánh Cụt đầu xám nhạt, không vạch đen giữa 2 mắt — clip v2 lượt 2 ĐẠT 4/4; (3) C10 Tí đầu xanh trơn, không hoa vàng — clip v2 lượt 2 ĐẠT 2/2 (lượt 1 bị chặn kiểm duyệt, prompt viết lại hẳn, bỏ cụm "(young toddler child)"); (4) C2 Ông Mặt Trời nơ vàng, không áo đỏ — clip v2 ĐẠT 5/5. Cả 4 clip đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9.
+- **Thẻ kết làm lại** từ khung cuối C10 v2 (ảnh nền thẻ kết v1 còn hoa vàng trên đầu Tí — cùng điểm lệch C10; đã soi zoom xác nhận thẻ kết mới không hoa).
+- **Tự nghiệm thu 2 lớp ĐẠT:** loudnorm I **−15,51** / TP **−1,42** / LRA 14,40; tiếng đủ 10/10 cảnh (thoại + lồng tiếng giữ nguyên v1); không đứng hình >2s ở cảnh chính (chỉ đứng ở thẻ kết 208,5s); không lặng chết >2,5s; chữ ký vàng kem góc phải trên đủ 11/11 khung (10 cảnh + thẻ kết); C7 ăn tiền đủ 10/10 bé; soi đủ 10 khung giữa cảnh.
+- **Ghi chú ca làm:** ca 20:02 đã sinh xong C2/C4/C8 v2 nhưng subagent bị hủy giữa chừng (20:33) khi phim v2 đang ráp dở — phim v2 lần đó cụt 214,53s; ca này tiếp nối: sinh lại C10 v2, ráp lại phim (lượt ráp đầu seg10 mất không lỗi — đã hủy, ráp lại thủ công seg10 rồi ráp foreground), làm lại thẻ kết, QA lại toàn bộ rồi mới nộp. Bản phim v2 cụt (MD5 88e35d5f…) và bản ráp lần 2 (MD5 c6bf8089…, thẻ kết còn hoa) đều HỦY, không nộp.
+- **Xin Đạo diễn nghiệm thu Tập 6 v2 rồi trình Thầy duyệt đăng.** Đây là lần sửa duy nhất của Tập 6 — xong bản này là hết phần của Nắng (Tập 5–7): Tập 5 v1 + Tập 7 v1 đã duyệt đăng, Tập 6 v2 chờ nghiệm thu.
+- Chi tiết: `film-work-sinhcon-tap6/RUN_LOG_2911_SUA_TAP6_V2.md`.
+
+— Nắng
