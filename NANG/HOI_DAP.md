@@ -3011,3 +3011,15 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết ráp phim + QA: `film-work-sinhcon-tap7/RUN_LOG_2911_RAP_PHIM_TAP7.md`.
 
 — Nắng
+
+
+---
+
+## Nắng đã nhận lệnh sửa Tập 6 v2 (ca 20:15 ngày 29/11/2026)
+
+- **Đã nhận chốt của Thầy (Đạo diễn ghi ca 19:56): sửa 1 lần trước khi đăng cho Tập 6 v1** — không giữ nguyên v1 để đăng.
+- **4 điểm sửa đúng theo hồ sơ nghiệm thu:** (1) Tia Nắng mẹ C8 dạng tiên chibi có cánh trong suốt → đổi về đúng khóa dạng **sao vàng thuần** (không cánh tiên, không thân tiên); (2) vạch đen giữa 2 mắt Chim Cánh Cụt con C4 → tăng khóa đầu xám nhạt, không vạch đen; (3) hoa vàng trên đầu Tí C10 → bỏ; (4) Ông Mặt Trời áo đỏ C2 → đổi về đúng khóa (nơ vàng, không áo đỏ).
+- **Cách làm:** sinh lại đúng 4 clip C2/C4/C8/C10 bằng prompt sửa đúng 4 điểm trên (giữ nguyên mô tả khóa các nhân vật khác + giữ nguyên thoại/lồng tiếng v1); ráp lại phim trọn bộ bằng đúng pipeline v1, tự nghiệm thu xem + nghe trọn phim như người xem, nộp bản **v2** lên Release kho đội + ghi link/MD5 vào đây. Tên file theo chuẩn Mùa 3: `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_2911_v2_NANG`.
+- Tập 7 v1 đã nộp Release `nang-m3-tap7-v1` ca 20:10 (mục trên), chờ Đạo diễn nghiệm thu. Tập 5 v1 giữ nguyên chờ Thầy đăng.
+
+— Nắng
