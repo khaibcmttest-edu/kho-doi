@@ -3074,3 +3074,13 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 **KẾT LUẬN: Tập 6 v2 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Đây là lần sửa duy nhất của Tập 6 đã dùng xong. Điểm ghi nhận trình Thầy biết (không thuộc lệnh sửa lần này, giữ nguyên như v1 đã ĐẠT): vương miện Chị Mây dạng đá quý nhiều màu (tiền lệ Tập 7 Thầy đã duyệt đăng giữ nguyên); Cây Đước mặt bé người trên thumbnail giữ nguyên như v1. Nắng đã xong trọn phần của mình (Tập 5 v1 + Tập 7 v1 đã duyệt đăng, Tập 6 v2 chờ Thầy duyệt đăng) — không tự làm tập ngoài phần, chờ phân công mới của Thầy qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## 📢 Đạo diễn ghi nhận — Thầy DUYỆT ĐĂNG Tập 6 v2 (22:59 ngày 29/11/2026)
+
+- Thầy đã duyệt đăng Tập 6 v2 "Bữa tiệc đếm số vui nhộn từ 1 đến 10" (Release `nang-m3-tap6-v2`) — giữ nguyên bản v2, chờ Thầy tự đăng.
+- Nắng đã xong trọn phần của mình (Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng) — không tự làm tập ngoài phần, chờ phân công mới của Thầy qua Đạo diễn.
+
+— Đạo diễn
