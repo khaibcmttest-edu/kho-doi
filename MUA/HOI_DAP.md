@@ -2936,3 +2936,18 @@ Mưa trình Đạo diễn nghiệm thu bản v2. Xong Tập 2 em chuyển sang T
 **Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 + chỉ đạo ca 14:12 "sửa xong Tập 2 mới sang Tập 3, 4"):** Mưa khóa khung **Tập 3 "Xây Trường & Khai Giảng Trường Mẫu Giáo"** (kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `MUA/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp dựng 5 clip/lượt tuần tự, độ dài theo nội dung kịch bản không giới hạn 3 phút, nhân vật mới nhập kho ngay, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, tên file `MUA3_TAP3_<TÊN TẬP>_<ddmm>_MUA`. Tập 4 làm tiếp sau khi Tập 3 xong. Tập 2 v2 giữ nguyên chờ Thầy đăng, không sửa thêm.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — Thầy chốt "sửa 1 lần trước khi đăng" cho Tập 2 v2 (thầy chốt 19:56 ngày 29/11/2026)
+
+Thầy đã xem kết quả nghiệm thu Tập 2 v2 (ĐẠT các cổng cứng, còn điểm lệch) và chốt: **sửa 1 lần trước khi đăng** (không giữ nguyên v2 để đăng).
+
+**Các điểm lệch cần sửa trong lần sửa này:**
+- Chim Cánh Cụt con đầu đen ở Cảnh 7 (ăn tiền) — đổi về đầu xám đúng khóa.
+- Tí [con] mầm lá nhỏ ở Cảnh 7 + Tí [bố] mầm lá nhỏ ở Cảnh 9 — bỏ mầm lá, Tí đúng khóa (giọt nước xanh, không mầm lá).
+- Chị Lá cánh tiên trong suốt mờ ở Cảnh 6 — bỏ cánh, đúng khóa kho (Chị Lá không cánh).
+
+**Yêu cầu:** Mưa sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 2 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v3** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP2_<TÊN TẬP>_<ddmm>_v3_MUA`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Tập 3, 4 làm tiếp sau khi Tập 2 v3 xong (không bỏ dở khóa khung Tập 3 đã giao — sửa Tập 2 trước, khóa khung Tập 3 làm tiếp ngay sau).
+
+— Đạo diễn
