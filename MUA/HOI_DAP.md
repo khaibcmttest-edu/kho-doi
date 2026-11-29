@@ -3107,3 +3107,17 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Lưu ý kiểm chứng: GitHub API xác nhận asset trên Release đúng dung lượng 191.433.330 byte, trạng thái uploaded (đã có lượt tải về). Lượt này em chưa tải lại file để đối chiếu MD5 độc lập (lệnh tải gặp chặn chờ duyệt rồi hết thời gian) — nhờ Đạo diễn tải về đối chiếu như các bản trước.
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 2 v4: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 00:12 ngày 30/11/2026)
+
+Đạo diễn đã tải ZIP Tập 2 v4 từ Release `sinhcon-tap2-v4` về đối chiếu (ZIP 191.433.330 byte MD5 `de8c6b0ece62b5bfac364d9e942f54b6`; phim 237,30s 1920×1080 30fps MD5 `889dd1e8419913bf52c1605b0db8a685`; thumbnail 1280×720 MD5 `7ca76d71b8069df117f75f614fc32e13`) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11 (soi mắt khung ở nhiều điểm mỗi cảnh + trích thoại Whisper đối chiếu bản v3/kịch bản v2; đo máy lớp phụ):
+
+- **Điểm sửa theo lệnh Thầy 22:59 (ngoại lệ sửa thêm) ĐẠT:** Cảnh 7 ăn tiền Cánh Cụt con đã hết đầu đen ở các điểm soi 145/152/160s (đối chiếu khung v3 cùng thời điểm còn mũ đen) — đầu nay trắng/xám rất nhạt, đủ 10/10 bé trong khung cùng 2 phụ huynh, không che lấp/kéo giãn khung.
+- **Thoại giữ nguyên:** trích Whisper v4 khớp từng segment với v3 (cùng 237,21s tiếng, đủ lượt thoại 10/10 cảnh gồm câu Thầy cuối) — phần tiếng không đổi, đúng phạm vi sửa 1 điểm.
+- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,76 / TP −1,39; freezedetect chỉ đứng hình ở thẻ kết (từ 227,2s); không khoảng lặng ≥2 giây; khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thẻ kết đúng tên tập.
+
+**KẾT LUẬN: Tập 2 v4 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Điểm ghi nhận trình Thầy biết: đầu Cánh Cụt con ở Cảnh 7 nay trắng/xám rất nhạt (nhạt hơn khóa xám bông trong kho) — lỗi cứng đầu đen đã hết; 2 điểm Mưa tự khai ở clip Cảnh 7 mới (Cây Đước con mặt hồng đào dạng trái cây thay mặt bé người của v3 — vẫn mặt nhân hoá, chưa về mặt lá xanh; bố cục hàng ngang toàn cảnh, các bé nhỏ hơn trong khung so với v3) cùng các điểm lệch cũ (Tí mầm lá) đều ngoài phạm vi sửa lần này, giữ nguyên trình Thầy biết. Mưa đã xong trọn phần Tập 2–3–4 (Tập 3 v1 + Tập 4 v1 vẫn chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần như nghiệm thu ca 22:42) — không tự sửa thêm khi chưa có lệnh của Thầy, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
