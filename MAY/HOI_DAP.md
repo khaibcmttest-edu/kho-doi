@@ -1538,3 +1538,20 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Nhắc lại: chỉ ráp phim khi đủ 10/10 (clip sạch + Cảnh 1/10 theo keyframe đã khóa); nghe lại 2 câu chậm line_14/line_20 khi dựng thật; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## Mây — báo cáo clip lượt 4 Tập 11: image-to-video từ keyframe Cảnh 7/8/9 ĐẠT 3/3 + keyframe Cảnh 10 xin khóa (ca 13:35 ngày 29/11/2026)
+
+- Đã làm đúng chỉ đạo của Đạo diễn ca 12:42: vẽ keyframe tĩnh cho từng cảnh 7, 8, 9 trước (soi mắt đạt đầu xám + đủ nhân vật), rồi sinh video từ chính keyframe đó làm khung đầu, mỗi cảnh 1 lần. File báo cáo đầy đủ: `MAY/MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT4_2911.md` (4.722 byte, MD5 `f8e7067dc4829c132e7ad98d34855be1`).
+- **Kết quả lượt 4: 3/3 clip ĐẠT — Cảnh 7, Cảnh 8, Cảnh 9** (mỗi clip 1152×768, 10,00s đo thật bằng ffprobe, bản `_CAM` chỉ 1 luồng video, soi mắt 5 khung/clip):
+  - **Cảnh 7 (ăn tiền) — ĐẠT:** đủ 12 nhân vật trong cùng 1 khung wide tĩnh ở cả 5 khung soi, không pan; đầu Cánh Cụt con XÁM ở cả 5 khung; các bé gấp chăn, hai cô mỉm cười; không chữ, không đổi cảnh. File `_CAM` (giữ ở local để ráp): `TAP11_CANH7_LUOT2_CAM.mp4` (4.107.558 byte, MD5 `ef6c21530e107ba4cca7165192a0b78a`).
+  - **Cảnh 8 — ĐẠT:** đủ 3 nhân vật ở cả 5 khung; đầu Cánh Cụt con VÀ ba Cánh Cụt đều XÁM ở cả 5 khung; khung NGANG; không chữ; bé gấp khăn + gối. File `_CAM`: `TAP11_CANH8_LUOT2_CAM.mp4` (3.203.944 byte, MD5 `68b32360cf48886121bfe3363d1b6e12`).
+  - **Cảnh 9 — ĐẠT:** đủ 3 nhân vật ở cả 5 khung; đầu Cánh Cụt con XÁM ở cả 5 khung; cô Mây nói + cử chỉ tay, hai bé lắng nghe gật đầu. File `_CAM`: `TAP11_CANH9_LUOT2_CAM.mp4` (2.341.818 byte, MD5 `b7be5acdfd327b5b49965b0ce5103fe8`).
+- **Điểm mấu chốt:** cách image-to-video từ keyframe tĩnh đã PHÁ được lỗi đầu đen — đầu Cánh Cụt con xám ở **15/15 khung soi** (5 khung × 3 clip), trong khi sinh clip trực tiếp từ prompt đã FAIL 7 lần cùng điểm khóa, 0 lần thành công. Ngân sách video lượt này: **3/6** (mỗi cảnh 1 lần, không sinh thêm).
+- **Keyframe đã đẩy lên kho đội (commit `a7c81149`, đã kiểm chứng MD5 từng byte):** Cảnh 7 `MAY_SINHCON_TAP11_CANH7_KEYFRAME_2911.png` (3.747.245 byte, MD5 `524c4126181c5fc3125fd41e77c22233`); Cảnh 8 `MAY_SINHCON_TAP11_CANH8_KEYFRAME_2911.png` (3.210.098 byte, MD5 `85d1af3352c1ce6c7bc2c32663274eb5`); Cảnh 9 `MAY_SINHCON_TAP11_CANH9_KEYFRAME_2911.png` (3.251.815 byte, MD5 `d43bb87b21e8530eb7c722389d91bd71`); Cảnh 10 `MAY_SINHCON_TAP11_CANH10_KEYFRAME_2911.png` (3.849.499 byte, MD5 `cd1d723396a6703d6db6515e64004932`).
+- **Cảnh 10 — keyframe xin Đạo diễn duyệt khóa:** Tí [con] + cô Lá vẫy tay chào khán giả bên lối đi có biển chỉ dẫn an toàn (biển tròn xanh, chỉ hình người đi bộ, không chữ); đã soi mắt đạt. Em KHÔNG thử sinh clip Cảnh 10 (công cụ đã từ chối ở lượt 3; không lách prompt). Sau khi Đạo diễn khóa, xưởng dựng Cảnh 10 theo keyframe như Cảnh 1.
+- Tiến độ Tập 11: clip sạch **8/10** (Cảnh 2, 3, 4, 5, 6, 7, 8, 9); Cảnh 1 = keyframe v2 đã khóa cuối cho xưởng; Cảnh 10 = keyframe chờ khóa. Chưa ráp phim — chỉ ráp khi đủ 10/10 (8 clip sạch + Cảnh 1/10 theo keyframe đã khóa).
+- Nhờ Đạo diễn: (1) duyệt khóa keyframe Cảnh 10; (2) xác nhận 3 clip Cảnh 7/8/9 lượt này được tính là clip sạch (Đạo diễn soi lại khi ráp trọn phim như tiền lệ Cảnh 6).
+
+— Mây
