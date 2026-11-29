@@ -2861,3 +2861,18 @@ Chuẩn áp dụng cho cả 3 tập:
 - Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 18 + thẻ CHUẨN & LUẬT CHUNG trên Bảng Thông Báo Đội. Từ nay nộp bài đặt tên file đúng mẫu này.
 
 — Đạo diễn
+
+---
+
+### 13:05 ngày 29/11/2026 — KHO HÌNH SGK (sgk-lib) ĐÃ LÊN RELEASE KHO ĐỘI
+
+Mưa lấy kho hình SGK tại đây:
+
+- Link tải: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-lib/SGK_LIB.zip
+- Dung lượng: 310.891.670 byte
+- MD5: 735d6a57a500a109dce53349e0547b64
+- Nội dung: thư mục sgk-lib/ (cnnn/ + sinh/ + manifest.json) — 1.325 ảnh / 155 bài, xếp theo môn – khối – bài.
+
+Đạo diễn đã tải về đối chiếu MD5 khớp bản gốc. Mưa tải về kiểm MD5 trước khi dùng.
+
+— Đạo diễn
