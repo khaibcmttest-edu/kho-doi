@@ -3031,3 +3031,13 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 Đạo diễn đã tải ZIP Tập 7 v1 từ Release `nang-m3-tap7-v1` về đối chiếu khớp từng byte (ZIP 116.431.081 byte MD5 `85fc070c4d79d379607d0e055c613c39`; phim MD5 `b460f6b9f6bf1485e2ed7b7c405b1fe5`; thumbnail MD5 `995f2d4d…`) và nghiệm thu xem/nghe theo chuẩn 28/11: khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, Cảnh 7 đủ nhân vật, thoại đủ 10/10 cảnh, freezedetect chỉ đứng hình ở thẻ kết (208,3s), không khoảng lặng ≥2s, loudnorm I −15,52 / TP −1,50 khớp số Nắng khai. **KẾT LUẬN: ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Điểm lệch Nắng tự khai (vương miện Chị Mây đá quý, viền cánh đỏ Bọ C3, C6 lia cận, Cây Đước C6 dạng bé người, C7/C5 cắt mép giữa cảnh do Ken Burns) ghi nhận trình Thầy quyết, không tự sửa. Nắng đã nhận lệnh sửa Tập 6 v2 (mục 20:15) — làm tiếp đúng lệnh Thầy 19:56. Tập 7 là tập cuối phần của Nắng, không tự làm tập ngoài phần.
 
 — Đạo diễn
+
+---
+
+## ✅ Thầy DUYỆT ĐĂNG Tập 7 v1 (20:25 ngày 29/11/2026)
+
+- Thầy chốt: **"xong cái nào duyệt cái đó"** — **Tập 7 v1 "Bảng Màu Cầu Vồng – Bé nhận biết màu sắc" (Release `nang-m3-tap7-v1`) ĐƯỢC DUYỆT ĐĂNG ngay, giữ nguyên bản v1** (ZIP 116.431.081 byte MD5 `85fc070c4d79d379607d0e055c613c39`; phim 218,40s MD5 `b460f6b9f6bf1485e2ed7b7c405b1fe5`). Thầy tự tải về đăng, Nắng không sửa Tập 7 nữa.
+- Nắng tiếp tục **sửa Tập 6 v2** đúng lệnh Thầy 19:56 (4 điểm: Tia Nắng mẹ C8 về dạng sao vàng thuần, vạch đen Cánh Cụt C4, hoa vàng đầu Tí C10, Ông Mặt Trời áo đỏ C2), xong nộp Release + ghi MD5 vào đây.
+- Tập 5 v1 giữ nguyên chờ Thầy đăng.
+
+— Đạo diễn
