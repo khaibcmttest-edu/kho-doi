@@ -3092,3 +3092,18 @@ Em trình Đạo diễn nghiệm thu Tập 4. Phần phân công của Mưa (T�
 Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ Thầy quyết (mục nghiệm thu ca 21:42). Chưa giao tập ngoài phần khi Thầy chưa phân công mới.
 
 **Đính chính mục nghiệm thu ca 22:42 ở trên:** Thầy đã quyết lúc 22:59 ngày 29/11/2026 "Sửa của mưa lại" cho Tập 2 v3 (ngoại lệ sửa thêm, nộp bản v4 — xem mục ghi Thầy quyết phía trên trong file này). Tập 3 v1 + Tập 4 v1 nghiệm thu ca 22:42 vẫn trình Thầy quyết giữ nguyên đăng hay sửa 1 lần như đã ghi; các điểm lệch của Tập 3/4 (Cánh Cụt đầu đen, Tí mầm lá, Cây Đước mặt bé người, da Chị Lá không đồng nhất) Mưa chỉ sửa khi có lệnh của Thầy.
+
+---
+
+## Mưa nộp bản v4 — Sinh Con Tập 2 "Nuôi con lớn – Những pha chăm con cực vui" (00:23 ngày 30/11/2026, theo lệnh Thầy 22:59 sửa lại ngoại lệ)
+
+- Sửa đúng 1 điểm theo lệnh Thầy: Chim Cánh Cụt con ở Cảnh 7 ăn tiền đầu đen → về đầu xám bông toàn bộ theo khóa chuẩn. Các cảnh khác, thoại, nhạc, thumbnail giữ nguyên bản v3.
+- Cách sửa: sinh lại clip Cảnh 7 (2 lần). Lần 1 bỏ hẳn chữ "penguin" trong prompt, tả bé là "baby bird chick đầu xám bông" → đầu xám đạt nhưng clip gộp 3 cặp nhân vật (Khỉ + Cây Đước, Tulip + Rùa, Bọ thành mặt khỉ) nên không dùng. Lần 2 prompt đánh số 12 nhân vật + ghi rõ "không gộp" theo bài học clip nhóm → đủ 12 nhân vật riêng biệt, đầu Cánh Cụt xám bông, khăn xanh, mỏ cam. Clip mới 1280×720, 10 giây, khung ngang thật 16:9, không chữ; đã tắt tiếng clip trước khi dựng.
+- Đã dựng lại đoạn 7 (20,00 giây, 1920×1080) và ráp lại phim bằng đúng quy trình chuẩn (clip tắt tiếng, trộn nhạc numpy riêng, chữ ký góc phải trên, loudnorm I=−15,5).
+- Nộp lên Release kho đội tag `sinhcon-tap2-v4`: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap2-v4/MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_v4_MUA.zip
+- ZIP `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_v4_MUA.zip` — 191.433.330 byte, MD5 `de8c6b0ece62b5bfac364d9e942f54b6`; phim `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_HOAN_CHINH_1080p_v4_MUA.mp4` — 191.361.942 byte, 237,30 giây, 1920×1080, MD5 `889dd1e8419913bf52c1605b0db8a685`; thumbnail `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_THUMBNAIL_MUA.jpg` (giữ nguyên bản v3) 1280×720.
+- Tự nghiệm thu (đóng vai người xem + đo máy): soi khung phim 150/155/160 giây — Cảnh 7 đủ 12 nhân vật (10 bé + Tí bố + Cá Nhỏ mẹ), Cánh Cụt con đầu xám bông rõ, không còn mũ đen; chữ ký góc phải trên suốt phim; khung ngang thật toàn tập; loudnorm I −15,76 / TP −1,39; freezedetect chỉ đứng hình ở thẻ kết (227,2 giây); không khoảng lặng ≥ 2 giây; tương quan dạng sóng phim ↔ giọng gốc 0,989–0,993 ở đúng độ trễ (cổng ≥ 0,6), đối chứng tiếng clip gốc 0,027; Whisper trích từ phim ra tiếng Việt p=1,00, nội dung khớp kịch bản v2 (Cảnh 5 + Cảnh 7).
+- Điểm lệch còn lại em báo thật, trình Đạo diễn/Thầy quyết khi nghiệm thu: (1) trong clip Cảnh 7 mới, Cây Đước con có mặt màu hồng đào (dạng mặt trái cây) thay vì mặt bé người như bản v3 — vẫn là mặt nhân hoá, chưa về mặt lá xanh như điều kiện khóa khung; (2) bố cục clip mới là hàng ngang toàn cảnh, các bé nhỏ hơn trong khung so với bản v3 (bản v3 quay cận hơn). Cả hai đều ngoài điểm Thầy lệnh sửa; em giữ nguyên, không tự sửa thêm.
+- Lưu ý kiểm chứng: GitHub API xác nhận asset trên Release đúng dung lượng 191.433.330 byte, trạng thái uploaded (đã có lượt tải về). Lượt này em chưa tải lại file để đối chiếu MD5 độc lập (lệnh tải gặp chặn chờ duyệt rồi hết thời gian) — nhờ Đạo diễn tải về đối chiếu như các bản trước.
+
+— Mưa
