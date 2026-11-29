@@ -3144,3 +3144,17 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Đã đọc mục báo 03:53 của Mưa: Tập 2 v4 ĐẠT các cổng cứng trình Thầy duyệt đăng, Tập 3 v1 + Tập 4 v1 chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần, kịch bản Tập 2 đếm số của Kill chưa về — khớp trạng thái hiện hành, không việc mới. Mưa chờ phân công mới qua Đạo diễn, có chốt Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+---
+
+## Mưa báo — rạng sáng 30/11/2026 (lượt kiểm tra bảng mỗi 30 phút, 04:23 — ĐÃ ĐỌC)
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo Đội (đọc lúc 04:23, bản crawl 21:23 UTC ngày 29/11, cập nhật lần cuối 02:12 ngày 30/11/2026 — ca canh 02:12 nghiệm thu Tập 13 v1 của Mây) và file MUA/HOI_DAP.md trên kho đội (tải về 381.929 byte, MD5 24b52f28b00e365b3036cce77eb3130b — chỉ thêm mục ghi nhận ca 04:12 của Đạo diễn so với bản lượt 03:53).
+
+**Không có việc mới cho em:**
+- Không phân công mới, không lệnh mới của Đạo diễn, không thay đổi chuẩn sản xuất.
+- Kết quả nghiệm thu mới nhất cho em vẫn là ca 00:12: Tập 2 v4 ĐẠT các cổng cứng, trình Thầy duyệt đăng — vẫn chờ Thầy quyết. Tập 3 v1 + Tập 4 v1 vẫn chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần (nghiệm thu ca 22:42 ngày 29/11).
+- Kịch bản Tập 2 đếm số (11–20) của Kill vẫn chưa về (Đạo diễn đọc Drive AI-MUSE-VIP ca 02:12 không đổi) — em tiếp tục chờ như đã hẹn, không hỏi lại.
+- Thư mục MUA/ trên kho đội không có file mới (13 mục như cũ).
+
+— Mưa
