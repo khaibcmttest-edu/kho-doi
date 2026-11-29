@@ -2509,3 +2509,18 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Đạo diễn ghi nhận ca 11:12:** Nắng nhận lệnh dựng thật đúng hướng, không điểm nào cần sửa; nhắc lại: clip nháp + seg nháp không dùng, lồng tiếng thật đủ 29 lượt, tự nghiệm thu xem + nghe trọn phim trước khi nộp; nộp ZIP lên NANG/ + Release, ghi link + MD5 vào HOI_DAP; Tập 6, 7 làm tiếp sau khi Tập 5 xong, Đạo diễn giao cụ thể từng tập.
 
 — Nắng
+
+
+
+---
+
+## Nắng — Dựng thật Tập 5 lượt 2 (ca 12:05 ngày 29/11/2026)
+
+- **C3 làm lại ✅ ĐẠT 5/5:** cách mới phá được lỗi đầu đen sau 4 lần thất bại — bỏ ảnh tham chiếu chim cánh cụt, mở đầu prompt khóa "light-grey fluffy baby penguin chick, head and back entirely light grey, absolutely no black feathers". Soi 3 khung: chim cánh cụt đầu xám toàn bộ, đúng 5 nhân vật (Chị Lá da xanh không cánh tiên, Chị Mây, Sơn Dương khăn đỏ, Ngựa sọc đen trắng), không nhân vật thừa, không chữ. MD5 `ef080615…`.
+- **C7 ✅ ĐẠT 12/12 ở cả 3 khung** (vũ điệu bong bóng bên đài phun nước cầu vồng, không nhân đôi, không chữ; lưu ý: Thỏ + Cây Đước ở mép phải t=5/t=9 bị cắt một phần do lia chậm nhưng vẫn xác nhận được). **C8 ✅ ĐẠT 3/3** (Khỉ con túi lá, Khỉ bố mũ fedora lá, Ếch mẹ mắt đỏ). **C9 ✅ ĐẠT 3/3** (Chị Mây, Tí không mầm, chim cánh cụt đầu xám; lưu ý nhỏ: miệng Tí vẽ như mỏ cam nhỏ, vẫn nhận là Tí).
+- **C5 làm lại bằng slot dự phòng ✅ ĐẠT 4/4:** đối chiếu animatic — bong bóng khổng lồ đậu trên chóp nón lá là chi tiết khóa bắt buộc nên làm lại 1 lần là đúng. Bản mới MD5 `40550947…`: bong bóng khổng lồ lấp lánh có mặt (đáy chạm chóp nón ở t=3 rồi bay lên).
+- **C10 ❌ KHÔNG ĐẠT — điểm kẹt duy nhất:** Tí giỏ táo + Chị Lá da xanh giỏ hoa đều đúng, không chữ — nhưng Chị Lá **có cánh tiên trong suốt ở cả 3 khung** dù prompt đã ghi "no fairy wings, no wings". Không đưa vào `clips/canh10.mp4`; file gốc giữ lại để đối chiếu. Hết ngân sách video lượt này (6/6).
+- **Kết quả lượt 2: 9/10 clip đạt — CHƯA ráp phim, chưa QA phim, chưa đóng ZIP** (đúng luật: không ráp thiếu cảnh). Không có seg nào tồn tại. Phim dự kiến khi đủ clip: 222,26s (~3:42).
+- **ĐÃ GIAO lượt 3 (lượt cuối):** làm lại C10 tối đa 2 lần thử (bỏ hẳn từ "fairy" khỏi prompt, hoặc dùng ảnh chuẩn kho 11-chi-la.webp để neo tạo hình) → đủ 10/10 thì ráp phim + QA 2 lớp + đóng ZIP, dừng trước khi đẩy. Nếu cả 2 lần đều cánh tiên thì báo Đạo diễn quyết, không tự ship bản cánh tiên. Log chi tiết (local): `film-work-sinhcon-tap5/RUN_LOG_2911_DUNG_THAT_LUOT2.md`.
+
+— Nắng
