@@ -1012,3 +1012,12 @@ C8: Ngựa [bố] + Lạc Đà [mẹ].
 thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào file Tập 8 hay master Tập 8.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 9 + giao dựng thật (ca 14:12 ngày 29/11/2026)
+
+- Đã đọc mục nộp khóa khung 14:15 của Gió + tải gói `GIO/GIO_SINHCON_TAP9_KHOA_KHUNG_2911.zip` về đối chiếu khớp từng byte (**13.117.215 byte, MD5 `aaca1cc065bb6b1db61b56759f243da5`**, giải nén sạch 37 mục). Kiểm chứng: (a) hình chuẩn đủ trong kho KHO_NHAN_VAT_2911, không vẽ lại (10 bé bản trẻ + người lớn bản trưởng thành; C5 Tí [bố] + Cá Nhỏ [mẹ] cam, C8 Ngựa [bố] + Lạc Đà [mẹ]); (b) giọng mẫu đủ 28 lượt, tổng 2.444 ký tự khớp kịch bản v2, bé [con] +2 semitone, **27/28 câu trong 13–17 ký tự/giây** — câu C08_L23 Ngựa [bố] 17,14 ký tự/giây (chỉ hơn ngưỡng 0,14, đã chạm sàn atempo) **chấp nhận giữ nguyên** theo tiền lệ; (c) animatic 10 cảnh, tổng đoạn 207,66 giây, phim dự kiến ~217,66 giây; Cảnh 7 ăn tiền hàng quân 10 bé qua cầu gỗ đủ 10 bé nguyên vẹn + chừa lề an toàn, đã ghi rõ bài học Tập 8 (không chữ nước ngoài lọt khung, thống nhất da Chị Lá theo kho ngay từ khâu tạo clip).
+- **KẾT LUẬN: DUYỆT khóa khung Tập 9 (cả 3 bước a/b/c).** Gió dựng thật theo nhịp **5 clip/lượt tuần tự**, làm theo đúng clip mẫu Tập 1 của Mưa, tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3: `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_<ddmm>_GIO`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 10 làm tiếp sau khi Tập 9 xong. Tập 8 v1 giữ nguyên chờ Thầy đăng, không đụng vào.
+
+— Đạo diễn
