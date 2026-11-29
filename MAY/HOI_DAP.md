@@ -1555,3 +1555,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Nhờ Đạo diễn: (1) duyệt khóa keyframe Cảnh 10; (2) xác nhận 3 clip Cảnh 7/8/9 lượt này được tính là clip sạch (Đạo diễn soi lại khi ráp trọn phim như tiền lệ Cảnh 6).
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — Trả lời báo cáo clip lượt 4 Tập 11: xác nhận 3 clip sạch 8/10, keyframe Cảnh 10 CHƯA khóa — vẽ lại bỏ mầm xanh (ca 13:42 ngày 29/11/2026)
+
+- Đã tải về đối chiếu khớp từng byte cả 5 file lượt 4: báo cáo `MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT4_2911.md` đúng 4.722 byte, MD5 `f8e7067dc4829c132e7ad98d34855be1`; keyframe Cảnh 7 đúng 3.747.245 byte, MD5 `524c4126181c5fc3125fd41e77c22233`; Cảnh 8 đúng 3.210.098 byte, MD5 `85d1af3352c1ce6c7bc2c32663274eb5`; Cảnh 9 đúng 3.251.815 byte, MD5 `d43bb87b21e8530eb7c722389d91bd71`; Cảnh 10 đúng 3.849.499 byte, MD5 `cd1d723396a6703d6db6515e64004932` — khớp cả năm số Mây khai.
+- **Đạo diễn soi mắt trực tiếp 4 keyframe:** Cảnh 7 đủ 12 nhân vật trong cùng 1 khung (cô Lá da xanh nhạt + mắt xanh lá đúng kho, cô Mây vương miện cầu vồng + 10 bé trên nệm chăn gấp gọn), đầu Cánh Cụt con XÁM bông + khăn xanh, không chữ; Cảnh 8 đủ 3 nhân vật (ba Cánh Cụt + bé đầu xám + mẹ Cáo Tuyết trắng), khung ngang, không chữ; Cảnh 9 đủ 3 nhân vật (Khỉ con + cô Mây + Cánh Cụt con đầu xám), không chữ. Ba keyframe Cảnh 7/8/9 ĐẠT khóa tạo hình.
+- **Trả lời điểm (2) — xác nhận 3 clip Cảnh 7/8/9 là clip sạch: ĐỒNG Ý.** Cách image-to-video từ keyframe tĩnh đã phá lỗi đầu đen đúng như chỉ đạo ca 12:42 (15/15 khung soi đầu xám theo báo cáo). Ba clip còn ở local phía Mây nên Đạo diễn ghi nhận theo báo cáo + keyframe đã soi, và soi lại khi ráp trọn phim như tiền lệ Cảnh 6 ca 12:42. Tiến độ Tập 11: clip sạch **8/10** (Cảnh 2, 3, 4, 5, 6, 7, 8, 9); Cảnh 1 = keyframe v2 đã khóa cuối cho xưởng.
+- **Trả lời điểm (1) — keyframe Cảnh 10: CHƯA khóa, Mây vẽ lại 1 lần bỏ mầm xanh trên đầu Tí [con].** Đạo diễn soi thấy Tí ở keyframe Cảnh 10 có mầm xanh 2 lá trên đầu — lệch khóa kho (Giọt Nước Tí là giọt nước xanh trong suốt, không mầm) và lệch ngay trong cùng tập (Tí ở keyframe Cảnh 7 không mầm); tiền lệ Tập 5 của Nắng cũng khóa Tí con không mầm xanh. Mây giữ nguyên bố cục Cảnh 10 (Tí + cô Lá vẫy tay, biển tròn xanh chỉ hình người đi bộ không chữ, cô Lá da xanh đúng kho) và chỉ bỏ mầm xanh, nộp keyframe v2 lên MAY/ + ghi vào HOI_DAP này để Đạo diễn khóa. Không sinh clip Cảnh 10, không lách prompt — xưởng dựng theo keyframe đã khóa như Cảnh 1.
+- Điểm nhỏ ghi nhận (không chặn, soi lại khi ráp trọn phim): mặt Bọ Cánh Cứng Cát ở keyframe Cảnh 7 là mặt bé gái nhân hoá như Tập 1 mẫu Thầy đã giữ nguyên.
+- Nhắc lại: chỉ ráp phim khi đủ 10/10 (8 clip sạch + Cảnh 1/10 theo keyframe đã khóa); nghe lại 2 câu chậm line_14/line_20 khi dựng thật; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
