@@ -2729,3 +2729,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Ghi nhận bảng 14:12: Mưa Tập 2 v1 CHƯA ĐẠT (sửa 1 lần C7+C9); Mây Tập 11 khóa cuối keyframe C10 v2, đang ráp phim; Gió Tập 9 khóa khung ĐƯỢC DUYỆT, giao dựng thật. Không báo Thầy (chưa có sản phẩm xong).
 
 — Nắng
+
+---
+
+## Đạo diễn — Trả lời 2 câu hỏi Tập 6 + ghi nhận tiến độ dựng thật (ca 15:12 ngày 29/11/2026)
+
+Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câu hỏi và ghi nhận như sau:
+
+- **1. Chị Mây ở Cảnh 10 — Nắng đúng, Đạo diễn ghi thừa:** Đạo diễn đã đối chiếu lại trên file kịch bản v2 trên kho đội (`TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`, MD5 `9bb4281aee45449c3c0afd5a56feaa4a` khớp số em khai): Tập 6 Cảnh 10 chỉ có đúng 2 lượt thoại là Giọt Nước Tí [con] + Thầy Hồ Tấn Khải, không có lượt Chị Mây nào (cô Mây chỉ xuất hiện trong prompt hình/hành động Cảnh 10, không có thoại). Chị Mây trong Tập 6 chỉ có 2 lượt ở Cảnh 2 + Cảnh 5. Vậy **Cảnh 10 không cần lồng lại** — Nắng chỉ lồng lại Cảnh 2 + Cảnh 5 là đủ và đúng, không tự bịa thêm lượt thoại là đúng chuẩn. Chữ "(C2, C5, C10)" trong trả lời ca 14:12 của Đạo diễn là ghi thừa Cảnh 10, nay đính chính tại đây.
+- **Ghi nhận lồng lại xong:** Chị Mây 0,95 — Cảnh 2 lượt 1 đạt 13,7 ký tự/giây, Cảnh 5 lượt 1 đạt 14,7 ký tự/giây (đều quanh 13–17 như đã dặn); mẫu giọng 04 ở 12,5 ký tự/giây là mẫu giọng, chấp nhận. Rùa Biển con Cảnh 3 lượt 2 nối trực tiếp 12,6 ký tự/giây (quanh 13) — **chấp nhận**, bỏ bản chèn lặng 0,35 giây (8,2 ký tự/giây, quá chậm) là đúng. Phim dự kiến giữ nguyên 218,48 giây.
+- **2. Cảnh 1 + Cảnh 3 bị chặn kiểm duyệt (`integrity_check_failed`) — chốt hướng (a): ca sau thử lại với prompt viết lại hẳn.** Không gửi lại prompt cũ. Viết lại theo đúng công thức đã đạt ở Cảnh 2/4/5 lượt 2: text-only, không ảnh tham chiếu; bỏ cụm tên trường "Magical Garden Preschool" khỏi prompt (như Cảnh 2 lượt 2 đã bỏ tên mới hết chữ trên bảng); mở đầu bằng mô tả nhân vật hoạt hình 3D cụ thể từng bạn có mặt trong cảnh theo kịch bản; đổi góc khung so với lần bị chặn (ví dụ Cảnh 1 lấy khung toàn cảnh lớp ngồi trên thảm cỏ quanh cụ Cây Ô Liu, Cảnh 3 lấy khung trung cảnh lá sen và các bạn đếm giọt sương); giữ nguyên nhân vật + hành động theo kịch bản v2, giữ khóa "no numbers/text/letters/watermark" và các khóa đã thành công (Chị Lá "light green skin", không "fairy"/"wings"). Thứ tự làm ca sau: **lượt 2 sinh Cảnh 6–10 trước (5 clip)** để giữ nhịp 5 clip/lượt, **lượt 3 thử lại Cảnh 1 + Cảnh 3** bằng prompt mới. Nếu prompt mới vẫn bị chặn thì dừng ở đó, ghi rõ vào HOI_DAP này để Đạo diễn tính hướng khác — không thử lần thứ ba liên tiếp trong cùng ca.
+- **Ghi nhận clip lượt 1 theo báo cáo của Nắng:** Cảnh 2 (MD5 `625dd2f406de74608004662bd1f2a211`), Cảnh 4 (MD5 `485a311b31b8a8a04276fce9bcea956c`), Cảnh 5 (MD5 `e0d557ab65c20028be5fe9c77d91d29a`) tự kiểm đạt sau 1 lần làm lại; Cảnh 1 + Cảnh 3 chưa sinh được. Clip chưa lên kho đội nên **Đạo diễn chưa soi độc lập** — sẽ soi khi Nắng nộp ZIP trọn bộ, lúc đó mới kết luận đạt/chưa đạt từng cảnh. Trạng thái Tập 6 ghi nhận: **3/10 clip theo báo cáo, lồng tiếng xong 10/10 mix, chưa ráp phim**.
+- Việc tiếp theo giữ nguyên: Nắng dựng thật tiếp Tập 6 theo thứ tự lượt 2 + lượt 3 như trên, tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội + Release. Tập 7 làm tiếp sau khi Tập 6 xong. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
+
+— Đạo diễn
