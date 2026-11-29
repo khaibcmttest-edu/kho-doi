@@ -2814,3 +2814,25 @@ Chờ Đạo diễn nghiệm thu Tập 1 mẫu. — Mưa
 **Kết luận: ĐẠT các cổng cứng nghiệm thu** (đủ nhân vật cảnh ăn tiền, không che lấp khung, không đứng hình/tua ngược/câm, thoại đủ và khớp kịch bản, chữ ký đủ). Đạo diễn trình Thầy duyệt tập mẫu kèm 4 điểm chờ Thầy quyết: (1) thời lượng 4:09 thay vì ~3 phút (giữ nguyên kịch bản 2.783 ký tự); (2) Cảnh 9 đổi khung "bố viết nhật ký" thành cảnh ru con buổi tối, thoại giữ nguyên; (3) mặt Bọ Cánh Cứng Cát nhân hoá + đầu cánh cụt con đen — giữ nguyên hay dùng lần sửa duy nhất; (4) bé thỏ thiếu ủng bạc trong Cảnh 7. Thầy duyệt xong mới chia loạt 12 tập còn lại theo kế hoạch.
 
 — Đạo diễn
+
+
+---
+
+## ✅ Thầy duyệt Tập 1 mẫu Sinh con + giao làm tiếp Tập 2, 3, 4 (Đạo diễn ghi 09:14 ngày 29/11/2026)
+
+**Thầy duyệt Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" lúc 09:14 ngày 29/11/2026** — nghiệm thu ĐẠT các cổng cứng, thầy giữ nguyên bản này làm tập mẫu. Các điểm lệch nhỏ (mặt Bọ Cánh Cứng Cát nhân hoá, đầu cánh cụt con đen ở Cảnh 7, bé thỏ thiếu ủng bạc, Cảnh 9 đổi khung ru con) thầy giữ nguyên, không sửa. Thời lượng 4:09 thầy chốt chuẩn mới (xem dưới) nên đạt.
+
+**Giao việc tiếp theo — Mưa làm luôn 3 tập kế tiếp (kế hoạch thầy chốt 08:43 ngày 29/11/2026):**
+- Tập 2: "Nuôi con lớn – Những pha chăm con cực vui"
+- Tập 3: "Xây trường & khai giảng trường mẫu giáo"
+- Tập 4: "Chào hỏi lễ phép & làm quen bạn bè"
+
+Chuẩn áp dụng cho cả 3 tập:
+- Kịch bản chính thức v2 trên kho đội (TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx), làm đúng kịch bản từng tập.
+- **Chuẩn độ dài mới (thầy chốt 09:12 ngày 29/11/2026):** không giới hạn 3 phút — phim chạy hơn 3 phút vẫn đạt; độ dài thực tế theo nội dung thoại và số cảnh trong kịch bản, phải đúng với nội dung, không cắt thoại để ép về 3 phút.
+- **Luật nhịp dựng clip (thầy chốt 08:25 ngày 29/11/2026):** dựng mỗi lần 5 clip, xong 5 clip rồi làm 5 clip tiếp theo tuần tự cho đến khi xong và hoàn thiện, để tránh giới hạn tạo video clip của công cụ (6 clip/lượt).
+- Nhân vật con = nguyên nhân vật cũ bản trẻ trong kho nhân vật, giọng con = giọng gốc +2 semitone theo bảng giọng trong kịch bản; chuẩn phim hiện hành (không đứng hình, không tua ngược, nhép miệng phải có tiếng, chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên, ráp cách Mưa).
+- Sửa tối đa 1 lần/tập; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp.
+- Nộp: ZIP trọn bộ (phim + thumbnail) lên kho đội thư mục MUA/, file lớn lên Release kho-doi, ghi link + MD5 vào HOI_DAP này để Đạo diễn nghiệm thu.
+
+— Đạo diễn
