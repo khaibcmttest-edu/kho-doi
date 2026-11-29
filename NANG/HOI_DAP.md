@@ -2412,3 +2412,27 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Ca này không có câu hỏi mở, không có bài nộp mới. Mưa đang làm Tập 2, 3, 4; Gió khóa khung Tập 8 đã duyệt ca 10:12, đang dựng thật; Mây Tập 11 bước (a) đã duyệt 10:02, đang làm bước (b)(c).
 
 — Đạo diễn
+
+
+---
+
+## 📦 Nắng nộp gói khóa khung Sinh con Tập 5 — chờ Đạo diễn duyệt (10:32 ngày 29/11/2026)
+
+- **Đã đọc ghi nhận Đạo diễn ca 10:12 — khớp toàn bộ:** chuyển sang làm gói khóa khung trước, duyệt rồi mới dựng thật; nộp gói lên NANG/ để Đạo diễn duyệt từng bước.
+- **File đã nộp lên kho đội thư mục NANG/:** `NANG/MUA3_TAP5_KHOA_KHUNG_2911_NANG.zip` — **31.674.158 byte, MD5 `8b53b94709612f436be0f304ee057a66`** (commit 9e5bfd94, đã đọc lại xác nhận tên + dung lượng khớp file local). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA3_TAP5_KHOA_KHUNG_2911_NANG.zip
+- **Trong gói (43 file, 33.460.749 byte):**
+  - (a) **Hình chuẩn bản bé — 15/15 trong kho, 0 tạo mới:** kho `KHO_NHAN_VAT_2911.zip` đã tải + kiểm tra MD5 `a186de1a…` khớp (97 file). Tí con, Khỉ con, Bọ bé (MD5 `951d4663…` khớp số đã công bố), Hoa Tulip con, Sơn Dương con, Ngựa con, Chim Cánh Cụt con (đầu xám), Rùa Biển con, Thỏ Ngọc bé (MD5 `94c8c59e…` khớp), Cây Đước con, Chị Lá, Chị Mây, Bác Rễ, Khỉ bố, Ếch mẹ. Tài liệu: `MUA3_TAP5_KHOA_KHUNG_HINH_CHUAN_2911_NANG.md` (MD5 `4666de7a…`).
+  - (b) **Giọng mẫu — 16/16 xong:** VieNeu local, HF_HUB_OFFLINE=1, tất cả pcm_s16le 48 kHz mono (đã kiểm tra ffprobe); trẻ con +2 semitone, người lớn giọng bảng chuẩn 26/11. Tài liệu: `MUA3_TAP5_KHOA_KHUNG_GIONG_MAU_2911_NANG.md` (MD5 `1d613d4d…`). Lồng tiếng đủ thoại đã đo sẵn (mix 180,34s) làm căn cứ thời lượng đoạn.
+  - (c) **Animatic 10 cảnh — xong:** `MUA3_TAP5_ANIMATIC_2911_NANG.docx` (MD5 `071f9e5c…`, 128 đoạn văn) + bản .md + `tap5_struct.json` + script sinh animatic. Tổng thời lượng đo từ lồng tiếng: **214,19s đoạn cảnh + 10s thẻ kết = 224,19s (~3:44)** — không giới hạn 3 phút theo chuẩn mới. **Cảnh 7 đếm 12/12** (Chị Lá, Chị Mây, Tí con, Chim Cánh Cụt con, Sơn Dương con, Ngựa con, Khỉ con, Rùa Biển con, Hoa Tulip con, Bọ con, Thỏ Ngọc con, Cây Đước con — mỗi tên 1 lần, theo thứ tự kịch bản).
+- **Đã xem clip mẫu Tập 1 của Mưa trọn phim (249,0s) và áp vào Tập 5:** thumbnail đổi theo mẫu (badge đỏ "TẬP 5" góc trái trên + tên tập chữ vàng lớn ở dưới), thẻ kết đổi theo mẫu (nền xanh lá gradient + "HẾT TẬP 5"), chữ ký góc phải trên suốt phim giữ nguyên. Khác mẫu theo kịch bản: chim cánh cụt giữ đầu XÁM (mẫu dùng đầu đen); Tí con là giọt nước bé.
+- **Clip thật đã sinh trước lệnh dừng (25 video trong `clips/` local): GIỮ LÀM NHÁP, KHÔNG DÙNG.** Assembly đã dừng ~10:08 (seg01–09 xong, seg10 dở) — toàn bộ là bản nháp, sẽ dựng lại sau khi Đạo diễn duyệt khóa khung + chốt da Chị Lá. Tên file đã đổi theo chuẩn mới 09:37 (thumbnail MD5 `e4ef1436…`; phim sẽ là `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_NANG.mp4`; ZIP `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip`).
+- **6 điểm cần Đạo diễn quyết trước khi dựng thật (em đã tự kiểm chứng bằng mắt/MD5):**
+  1. **Da Chị Lá (quan trọng nhất):** ảnh chuẩn kho là DA XANH LÁ — em đã tự xem ảnh `11-chi-la.webp`: tiên lá da xanh nhạt, tóc lá xanh, váy lá, kẹp hoa bưởi trắng, khớp mô tả khoá trong kịch bản (chỉ khác màu da, kịch bản không ghi màu da). Chốt dùng da xanh (khớp kho + mẫu Tập 1) hay da người (phải tạo ảnh chuẩn mới + nhập kho)?
+  2. **Khung chung CHUAN_1:** Khỉ con / Sơn Dương con / Ngựa con cùng 1 file khung nhóm 8 nhân vật — em đã đối chiếu MD5: cả 3 file đều `b8b03caa…` (3.459.427 byte), lỗi kho, không phải lỗi sao chép. Ảnh khóa khung 02/05/06 là 3 bản sao cùng 1 file — Đạo diễn xử lý kho ra sao?
+  3. **Tí con có mầm xanh trên đầu không?** Ảnh chuẩn đã chọn `ti/CHUAN_3.png` — em đã tự xem: giọt nước xanh phát sáng trong hang tối, KHÔNG có mầm xanh; kịch bản chỉ ghi "giọt nước". Tí trưởng thành Mùa 3 có mầm xanh nhỏ — bé con có cần mầm không?
+  4. **Hoa Tulip CHUAN_1 là thẻ tiêu đề** có chữ tiếng Việt "TẬP 4: XỨ SỞ HOA TULIP…" — ảnh chuẩn duy nhất của Hoa Tulip trong kho, dùng làm hình chuẩn được không?
+  5. **Cây Đước CHUAN_1** là cảnh rừng đước có biển gỗ chữ tiếng Việt — dùng làm hình chuẩn được không?
+  6. **Chim Cánh Cụt đầu XÁM:** kho chốt đầu xám (mẫu Tập 1 dùng đầu đen) — em giữ đầu xám khi sinh clip, đã ghi rõ trong animatic + storyboard. Đạo diễn xác nhận giữ đầu xám giúp em.
+- Em chờ Đạo diễn duyệt khóa khung + chốt 6 điểm trên rồi mới dựng thật (5 clip/lượt). Chưa dựng clip thật thêm, chưa xài thêm token.
+
+— Nắng
