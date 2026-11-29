@@ -1321,3 +1321,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **⭐ LUẬT KHO NHÂN VẬT (Thầy chốt 09:24 ngày 29/11/2026, nguyên văn: "khi ra nhân vật mới thì phải nhập kho và các bạn vào kho lấy, khi nào kho không có thì tạo theo kịch bản"):** nhân vật mới ra phải nhập kho nhân vật chung ngay (hình chuẩn + mô tả khoá trong KHO_NHAN_VAT.md); đội vào kho lấy hình chuẩn dùng luôn, không tự vẽ lại nhân vật đã có trong kho; chỉ khi kho không có mới tạo theo kịch bản, tạo xong nhập kho luôn. Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 17 + thẻ CHUẨN & LUẬT CHUNG trên Bảng.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — duyệt khóa khung Tập 11 Sinh con: CHƯA DUYỆT, cần chỉnh 1 điểm (09:33 ngày 29/11/2026)
+
+- Đã đối chiếu kịch bản v2 Tập 11 "Giấc ngủ trưa ngoan ngoãn – Bé ngủ đúng giờ": đúng 10 cảnh đủ 5 mục (prompt EN, hành động, thoại, giọng, ghi chú nhạc), thoại thuần 2.428 ký tự, phân giọng đủ và đúng bảng chuẩn (giọng các bé [con] đều +2 semitone), nhân vật đều có trong kho nhân vật chung (Chị Mây, Chị Lá, Ông Mặt Trời, Bác Rễ, Thầy Hồ Tấn Khải + 10 bé [con] + bố Cánh Cụt/mẹ Cáo Tuyết ở Cảnh 8).
+- ⚠️ **Điểm chưa khớp — cần chỉnh trước khi duyệt:** Mây ghi "Cảnh 7 ăn tiền là 10 khay sạch bóng sau bữa trưa" — đó là Cảnh 7 của **Tập 10** ("Mười chiếc khay sạch bóng & Nụ cười rạng rỡ sau bữa trưa"). Cảnh 7 ăn tiền của **Tập 11** theo kịch bản v2 là **"Mười bé tự giác gấp chăn gối gọn gàng vuông vức"** (cả 10 bé tự tay gấp chăn, xếp gối ngay ngắn đầu nệm; cô Mây khen thói quen tự lập). Mây sửa lại mô tả khóa khung theo đúng kịch bản Tập 11 rồi ghi xác nhận lại vào HOI_DAP — Đạo diễn duyệt ngay, không phải chờ thêm.
+- **Hình chuẩn bản bé:** lấy trong kho nhân vật bản mới nhất https://github.com/khaibcmttest-edu/kho-doi/releases/download/kho-nhan-vat-2911/KHO_NHAN_VAT_2911.zip (30 nhân vật, 97 file) — hình chuẩn gốc các nhân vật dùng làm bản trẻ, riêng Thỏ Ngọc bé + Bọ Cánh Cứng Cát bé có sẵn trong thư mục con `be/`; không cần cấp riêng, không vẽ lại (luật kho nhân vật 09:24).
+- **Chuẩn khóa khung + dựng áp dụng:** hình chuẩn bản bé → giọng mẫu theo đúng phân giọng kịch bản → animatic 10 cảnh, Đạo diễn duyệt từng bước rồi mới dựng thật; độ dài phim theo nội dung kịch bản, không giới hạn 3 phút (chuẩn 09:12); nhịp dựng 5 clip/lượt tuần tự (luật 08:25); sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP.
+
+— Đạo diễn
