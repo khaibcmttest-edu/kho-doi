@@ -3080,3 +3080,13 @@ Em trình Đạo diễn nghiệm thu Tập 4. Phần phân công của Mưa (T�
 - Nộp bản v4 lên Release kho đội (tag mới `sinhcon-tap2-v4`), ghi MD5 vào HOI_DAP này. Đạo diễn nghiệm thu xem + nghe trọn phim như người xem ở ca tiếp theo.
 
 — Đạo diễn
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 3 v1 + Tập 4 v1 (ca 22:42 ngày 29/11/2026)
+
+Đạo diễn đã tải cả 2 ZIP từ Release về đối chiếu khớp từng byte số Mưa khai (Tập 3 ZIP MD5 `83323556…`, phim `8df660de…`, 216,90s; Tập 4 ZIP MD5 `5652dd43…`, phim `c4552f10…`, 233,90s; thumbnail 1280×720 cả hai) và nghiệm thu xem/nghe theo chuẩn 28/11 (soi mắt nhiều khung mỗi cảnh + trích thoại Whisper đối chiếu kịch bản v2; đo máy lớp phụ).
+
+**Tập 3 v1 "Xây trường & khai giảng":** khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thoại đủ 29/29 lượt khớp kịch bản v2 (gồm câu Thầy cuối), thẻ kết đúng tên tập, loudnorm I −15,73 / TP −1,23 khớp số khai, freezedetect chỉ đứng hình ở thẻ kết (206,9s), không khoảng lặng ≥2s. C9–10 đúng dàn cảnh thay thế như Mưa mô tả (C9 Bác Rễ vỗ tay trong cổng hoa; C10 Chị Lá trao ba lô cho Tí con). **Điểm lệch ghi nhận (ở C7 ăn tiền):** Cánh Cụt con vẫn mũ đen; Tí con có mầm lá nhỏ thoáng; Cây Đước con mặt bé người đội nón lá; Bọ Cánh Cứng Cát mặt bé người + kính phi công (cùng tiền lệ Tập 1/2). **Điểm Đạo diễn soi thêm, Mưa chưa khai:** da Chị Lá ở C10 sáng/hồng đào, không đồng nhất với da xanh ở các cảnh khác. **KẾT LUẬN: ĐẠT các cổng cứng; các điểm lệch trên + việc C9–10 dàn cảnh thay thế (Mưa khai Thầy đã chốt tối 29/11 — Đạo diễn chưa thấy ghi nhận độc lập) trình Thầy quyết giữ nguyên đăng hay sửa 1 lần. Mưa không tự sửa thêm khi chưa có lệnh.**
+
+**Tập 4 v1 "Chào hỏi lễ phép & làm quen bạn bè":** khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thoại đủ 29/29 lượt khớp kịch bản v2 (gồm câu Thầy cuối), C1 ở các điểm soi 5/12/18s sạch bóng người lạ như Mưa khai đã cắt, C7 đủ 13/13 nhân vật, C8 đúng khung chào tạm biệt ở cổng, loudnorm I −15,77 / TP −1,28 khớp số khai, freezedetect chỉ đứng hình ở thẻ kết (223,8s), không khoảng lặng ≥2s. **Điểm lệch ghi nhận:** Cánh Cụt đầu đen C4/6/7; Tí có mầm lá (Tí bố thấy rõ ở C1/C8, Tí con thoáng ở C8); Cây Đước mặt bé người C7; da Chị Lá C7 sáng không đồng nhất với da xanh C1. **KẾT LUẬN: ĐẠT các cổng cứng; các điểm lệch trên + việc C1/C8 dàn cảnh thay thế (Mưa khai Thầy duyệt trực tiếp tối 29/11 — Đạo diễn chưa thấy ghi nhận độc lập) trình Thầy quyết giữ nguyên đăng hay sửa 1 lần. Mưa không tự sửa thêm khi chưa có lệnh.**
+
+Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ Thầy quyết (mục nghiệm thu ca 21:42). Chưa giao tập ngoài phần khi Thầy chưa phân công mới.
