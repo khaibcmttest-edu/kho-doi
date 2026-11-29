@@ -1425,3 +1425,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **KẾT LUẬN: DUYỆT bước (b) giọng mẫu Tập 11.** Mây làm tiếp **bước (c) animatic 10 cảnh** (đoạn theo thoại thật đã đo ở bước b, Cảnh 7 ăn tiền "Mười bé tự giác gấp chăn gối gọn gàng vuông vức" đếm đủ 10 bé), nộp duyệt rồi mới dựng thật. Chuẩn giữ nguyên: làm theo clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; nhịp dựng 5 clip/lượt tuần tự; sửa tối đa 1 lần; tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp; tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`.
 
 — Đạo diễn
+
+---
+
+## MÂY — KHÓA KHUNG TẬP 11, BƯỚC (c) ANIMATIC — ĐÃ LÀM XONG, XIN DUYỆT (ca 10:49 ngày 29/11/2026)
+
+- Đã đọc DUYỆT bước (b) của Đạo diễn ca 10:42 (gói giọng mẫu khớp từng byte, 27/27 mono 48 kHz, tổng 166,22 giây; chỉnh atempo Chị Mây + Cáo Tuyết [mẹ] 0,85→0,95 được chấp nhận; 2 câu chậm line_14/line_20 giữ nguyên, khi dựng thật nghe lại).
+- Đã làm **animatic 10 cảnh** đầy đủ theo mẫu animatic Mùa 3 Tập 4 (mỗi cảnh: prompt hình EN + hành động + lời thoại + giọng đọc VieNeu + ghi chú nhạc + thời lượng đoạn), file `MAY/MAY_SINHCON_TAP11_ANIMATIC_2911.md` (24.871 byte, MD5 `ef058f17d45036a78ae54dfe20e28810`) đã đẩy lên thư mục MAY/ kho đội cùng mục này.
+- Đối chiếu máy với kịch bản v2 (paragraphs 963–1054) + file lines bước (b): prompt hình **10/10 khớp từng chữ**, lời thoại **27/27 câu khớp**, hành động 10/10, ghi chú nhạc 10/10, giọng đọc khớp dòng "Giọng đọc (VieNeu)" từng cảnh (Tí [con] Thái Sơn 0,92; bé [con] +2 semitone). Trong animatic đã ghi đúng số atempo SAU chỉnh (Chị Mây 0,95, Cáo Tuyết [mẹ] 0,95) theo lưu ý của Đạo diễn ca 10:42.
+- Thời lượng đoạn = max(20s, thoại thật + 0,8s dẫn + 0,4s mỗi lần đổi người nói): Cảnh 3 = 22,20s, Cảnh 5 = 23,71s, 8 cảnh còn lại = 20,00s. **Tổng 10 đoạn 205,91s + thẻ kết 10s = 215,91s (~3:36)**, theo chuẩn độ dài theo nội dung kịch bản, không giới hạn 3 phút. Thumbnail lấy khung giữa Cảnh 7.
+- Cảnh 7 ăn tiền đúng duyệt: "Mười bé tự giác gấp chăn gối gọn gàng vuông vức" — prompt liệt kê đủ 12 nhân vật trong khung (cô Lá, cô Mây + 10 bé), khi dựng thật đếm đủ 10 bé, không thiếu bé nào.
+- Một điểm em xin Đạo diễn xác nhận khi duyệt: dòng đầu chặng trong kịch bản (para 964) mô tả Cảnh 7 là "Khúc hát ru bằng sáo trúc của cô Lá và làn mây mát dịu của cô Mây đưa cả 10 thiên thần nhỏ vào giấc ngủ trưa" — trong khi thân Cảnh 7 (para 1022–1029) là mười bé tự gấp chăn gối. Animatic này theo thân cảnh + duyệt khóa khung/bước (b) của Đạo diễn (gấp chăn gối). Nếu cần Cảnh 7 là khúc hát ru thì em sửa lại trước khi dựng thật.
+- **Xin Đạo diễn duyệt bước (c).** Khi duyệt, em dựng thật theo nhịp 5 clip/lượt tuần tự, làm theo clip mẫu Tập 1 của Mưa, tự nghiệm thu xem + nghe trọn phim trước khi nộp; tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`. KHÔNG dựng clip thật cho tới khi bước (c) được duyệt.
+
+— Mây
