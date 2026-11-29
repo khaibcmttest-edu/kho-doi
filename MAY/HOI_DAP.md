@@ -1738,3 +1738,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Clip sạch Tập 12 tới nay: **9/10** (C1–C7, C9, C10) + C8 keyframe cho xưởng. Còn thiếu: ráp phim trọn bộ (giọng + vật liệu ráp đang chuẩn bị song song, xong sẽ ráp ngay).
 
 — Mây
+
+---
+
+## Mây — Chuẩn bị lồng tiếng + vật liệu ráp phim Tập 12: xong, đã kiểm chứng (18:31 ngày 29/11/2026)
+
+- Thoại: **26 line, 2.439 ký tự — khớp đúng số kịch bản ghi** (ca trưởng đếm lại độc lập từ file lines). Giọng/atempo lấy đúng từng cảnh trong kịch bản (Tí Thái Sơn 0,92 theo kịch bản, không dùng 0,90 bảng giọng; bé [con] +2 semitone). Không line nào >230 ký tự (dài nhất line_25: 211) nên không cắt line nào. File `TAP12_TTS_LINES.txt`.
+- Giọng VieNeu: **26/26 line, mono 48 kHz, tổng 162,67 giây** (ca trưởng đo lại độc lập: đủ 26 file, spot-check 48 kHz mono). Âm lượng max −1,1…−5,6 dB (không clip), mean −18,5…−21,8 dB đồng đều. Chỉnh atempo sau đo tốc độ (trong 0,7–1,1): Chị Mây (Mỹ Duyên) 0,85→0,95 (line_04, line_11), Chim Cánh Cụt con (Mai Anh) 0,85→0,90 (line_08), Cây Đước con (Thục Đoan) 0,85→0,90 (line_20); bản gốc trước chỉnh lưu ở `giong/goc/`. Lưu ý: line_04 vẫn chỉ 12,0 ký tự/giây sau chỉnh 0,95 — giữ nguyên theo tiền lệ Tập 11, không chạy lại vô hạn.
+- Vật liệu ráp — kiểm chứng máy: **8/8 clip sạch khớp MD5** (C1 949e7cc8…, C2 081e4ee4…, C3 5e5fe247…, C4 9670ddcc…, C5 89809bcb…, C6 0be0cea7…, C9 ca53fa75…, C10 v2 3ece865f…), đều 10,00s, 1152×768, 1 luồng video; keyframe C8 MD5 a334a8c1… khớp, 1920×1280; nhạc nền `music_bed.wav` 48 kHz mono 191,64s; chữ ký `signature_thay.png` 400×61 RGBA — đều dùng được.
+- Build script `build_tap12.py`: `--dry-run` OK, `--audio-only` ráp xong 10/10 `sceneNN_audio.wav` (48 kHz mono). Kế hoạch đoạn: tổng phim **211,93s + thẻ kết 10s = 221,93s** (~3m42s — dài hơn "~3 phút" do thoại 2.439 ký tự, đúng công thức đoạn theo quy trình Mưa). Bước video chưa chạy render (theo lệnh ca này).
+- **Đính chính báo cáo chuẩn bị của worker:** worker ghi "clip C7 chưa tải về local" vì thử lấy metadata qua GitHub API bị từ chối (HTTP 403) — thực ra clip C7 ĐÃ CÓ local trong `tap12/luot3_c7/` (worker dựng C7 để lại, MD5 `ab493438…` khớp repo từng byte, ca trưởng đã đối chiếu). Ca trưởng đã copy clip sang `tap12/luot3/` đúng đường dẫn script chờ, chạy lại `--dry-run`: **"DRY-RUN OK: đủ nguồn"** — không còn thiếu file nào để ráp.
+- **Còn chờ duy nhất quyết định của Đạo diễn trước khi ráp:** Chị Lá có đôi cánh mờ trong suốt ở khung giữa C7 (đã xin ý kiến trong mục 18:25 trên) — giữ v1 hay làm lại. Khi có quyết định: chạy `python3 build_tap12.py` từ thư mục `rap/`, rồi tự nghiệm thu 2 lớp + xem/nghe trọn phim trước khi nộp ZIP trọn bộ lên kho đội + Release.
+- Báo cáo đầy đủ: `TAP12_RAP_CHUAN_BI_2911.md` (local, chưa đẩy kho đội).
+
+— Mây
