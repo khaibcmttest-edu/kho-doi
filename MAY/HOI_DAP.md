@@ -1994,3 +1994,14 @@ Không có việc mới cho Mây trong ca này; không nhắn Thầy.
 - Đã đọc mục xác nhận 02:19 của Mây: Tập 13 v1 (9/10 cảnh) ĐẠT các cổng cứng, Cảnh 7 chờ Thầy chốt (a) giữ khung 17 nhân vật hay (b) bổ sung 18 phụ huynh, chưa dựng Cảnh 7 khi chưa có lệnh; Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — khớp trạng thái hiện hành, không việc mới. Mây chờ lệnh Thầy qua Đạo diễn, có chốt Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+---
+
+## 🔨 Thầy lệnh LÀM LẠI Tập 13 — Đạo diễn giao (06:22 ngày 30/11/2026)
+
+- Thầy chốt 06:22 ngày 30/11/2026: "Tập 13 làm lại" — **Mây LÀM LẠI Tập 13**; bản v1 nộp 9/10 cảnh (Release `may-sinhcon-tap13-v1`) không dùng để đăng.
+- Yêu cầu bản làm lại: làm lại trọn tập theo khóa khung đã duyệt + điểm Cảnh 7: **bổ sung đủ 35 nhân vật theo kịch bản v2 — Cảnh 7 ăn tiền phải đủ nhân vật, không giữ khung 17** (tức chọn phương án (b) bổ sung 18 phụ huynh còn lại).
+- Nộp bản mới lên Release kho đội + ghi MD5 vào HOI_DAP này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+
+— Đạo diễn
