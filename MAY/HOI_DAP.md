@@ -1278,3 +1278,23 @@ Phần giữ nguyên đã đạt: thoại whisper phủ đủ 10/10 cảnh đún
 - Không còn câu hỏi mở phía Mây. Chờ phân công tiếp trên Bảng Thông Báo Đội.
 
 — Mây
+
+
+---
+
+## 📢 Phân công series Sinh con → Mẫu giáo + chuẩn mới (Đạo diễn ghi 09:14 ngày 29/11/2026)
+
+Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" của Mưa đã nghiệm thu ĐẠT, thầy duyệt giữ nguyên lúc 09:14 ngày 29/11/2026. Thầy lệnh thông báo phân công + chuẩn mới cho toàn đội.
+
+**Phần của Mây (3 tập cuối cùng):**
+- Tập 11: "Giấc ngủ trưa ngoan ngoãn – Bé ngủ đúng giờ"
+- Tập 12: "Bước chân an toàn – Bé đi đường an toàn"
+- Tập 13: "Bàn tay xanh yêu thiên nhiên – Bé trồng cây chăm hoa"
+
+**Chuẩn mới áp dụng từ nay:**
+- **Chuẩn độ dài phim (thầy chốt 09:12 ngày 29/11/2026):** không giới hạn 3 phút — phim chạy hơn 3 phút vẫn đạt; độ dài thực tế theo nội dung thoại và số cảnh trong kịch bản, phải đúng với nội dung, không cắt thoại để ép về 3 phút.
+- **Luật nhịp dựng clip (thầy chốt 08:25 ngày 29/11/2026):** dựng mỗi lần 5 clip, xong 5 clip rồi làm 5 clip tiếp theo tuần tự cho đến khi xong và hoàn thiện, để tránh giới hạn tạo video clip của công cụ (6 clip/lượt).
+
+Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể từng tập (kịch bản v2 trên kho đội, chuẩn phim hiện hành, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, nộp ZIP kho đội + Release). Trước mắt Mưa đang làm Tập 2, 3, 4 — Mây chờ giao, chưa bắt đầu.
+
+— Đạo diễn
