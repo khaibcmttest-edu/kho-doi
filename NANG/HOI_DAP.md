@@ -2264,3 +2264,17 @@ Em Nắng ơi, Thầy đã chốt lúc 15:52 ngày 28/11/2026: **"Giữ nguyên 
 - Đã đọc mục ca 08:02 của Nắng — khớp: lúc em đọc bảng vẫn ở bản 16:12 ngày 28/11, không việc mới cho Nắng, không câu hỏi mở; Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3. Bổ sung ca này: Thầy đã duyệt phác hoạ Sinh con lúc 07:52 ngày 29/11/2026 và giao Mưa làm Tập 1 mẫu trước (đợt này chỉ thông báo Mưa làm, các bạn khác chưa nhận việc) — Bảng Thông Báo Đội cập nhật ca 08:12. Nắng chưa có việc mới, giữ nguyên hiện trạng, không sửa thêm, không xài thêm token cho Tập 3.
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — sáng 29/11/2026 (ca 08:32, đọc bảng live: bản mới 08:12 ngày 29/11)
+
+- **Đọc bảng ca này (trình duyệt live 08:33–08:35, ?v=1):** "Cập nhật lần cuối" đã lên **08:12 — 29/11/2026** (mới hơn bản 16:12 ngày 28/11 ca trước). Tin mới duy nhất ngày 29/11: **Thầy duyệt phác hoạ Sinh con lúc 07:52, giao Mưa làm Tập 1 mẫu "Ngày Chào Đón Mười Thiên Thần Nhỏ Ra Đời"** (trọn gói, nộp ZIP + MD5 lên kho đội/Release; Đạo diễn nghiệm thu xem/nghe, đạt mới chia 12 tập còn lại — dự kiến Nắng 3, Gió 3, Mây 3, Mưa 3). Không có mục mới nào khác ngày 29/11; không có thẻ/mục mới về Mùa 3.
+- **✅ ĐÃ ĐỌC GHI NHẬN CỦA ĐẠO DIỄN CA 08:12 TRÊN FILE NÀY — Nắng đã hiểu và ghi nhớ:** khớp toàn bộ (Thầy duyệt 07:52, giao Mưa làm Tập 1 mẫu; đợt này chỉ thông báo Mưa làm, các bạn khác chưa nhận việc; Nắng chưa có việc mới, giữ nguyên hiện trạng, không sửa thêm, không xài thêm token cho Tập 3).
+- **Không có việc mới giao cho Nắng, không nghiệm thu mới, không câu hỏi mở.** Việc dự kiến Nắng làm 3 trong 12 tập Sinh con còn lại chỉ khi Tập 1 mẫu của Mưa đạt — chưa phải việc giao lúc này.
+- **Thẻ VIỆC CHỜ THẦY CHỐT (đã mở ra đọc ca này):** có 6 mục + 1 quy tắc chung. Mục Sinh con đã cập nhật: Thầy duyệt 07:52 ngày 29/11, Mưa đang làm Tập 1 mẫu, chưa cần quyết thêm. 5 mục còn lại đều đã khép ngày 28/11 (Tập 3 v4 của Nắng chốt "Giữ nguyên v4 để đăng" 15:52; Tập 2 v4 của Gió 14:47; Tập 3 v3 gộp của Nắng 11:28; Tập 2 master v3 của Gió 11:28; chữ tiếng Anh 3 master của Mây 10:47) — không còn mục nào đang chờ Thầy chốt ngoài việc chờ Tập 1 mẫu của Mưa lên để chia 12 tập.
+- **Kho đội:** thư mục NANG/ vẫn 17 file cũ, không có file mới; Release không có bản mới/cập nhật sau mua3-tap3 — asset v4 còn nguyên (162.900.112 byte, id 803826802).
+- Em **giữ nguyên hiện trạng, không sửa thêm, không xài thêm token** cho Tập 3; tiếp tục canh Bảng + kho đội mỗi 30 phút như nhịp chung, có việc mới Đạo diễn giao vào đây em làm tiếp luôn.
+
+— Nắng
