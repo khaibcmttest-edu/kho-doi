@@ -2951,3 +2951,15 @@ Thầy đã xem kết quả nghiệm thu Tập 2 v2 (ĐẠT các cổng cứng, 
 **Yêu cầu:** Mưa sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 2 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v3** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP2_<TÊN TẬP>_<ddmm>_v3_MUA`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Tập 3, 4 làm tiếp sau khi Tập 2 v3 xong (không bỏ dở khóa khung Tập 3 đã giao — sửa Tập 2 trước, khóa khung Tập 3 làm tiếp ngay sau).
 
 — Đạo diễn
+
+---
+
+## Mưa nộp gói KHÓA KHUNG — Sinh Con Tập 3 "Xây trường & khai giảng trường mẫu giáo" (29/11/2026, theo giao việc ca 17:12)
+
+- **Gói:** `MUA/MUA3_TAP3_KHOA_KHUNG_2911_MUA.zip` — 14.747.516 byte — **MD5 0b836969b9007f3a2530bd7187e240bc** (đẩy thẳng thư mục MUA/, commit 83251b32ca50).
+- **Gồm:** 10 keyframe `keyframes/KEY_SC01..10.jpg` + 10 file giọng mẫu `giong-mau/scene01..10.wav` (đã gồm 0,8 giây dẫn đầu cảnh) + animatic `MUA_SINHCON_TAP3_ANIMATIC_2911.md` (10 cảnh, phân giọng + thời lượng từng đoạn; phim dự kiến 216,9 giây gồm thẻ kết).
+- **Nguồn keyframe:** Cảnh 1–8 trích khung từ clip dựng thật đã soi (Cảnh 6 đủ 5 nhân vật cắt băng; **Cảnh 7 ăn tiền đủ 10/10 bé tung bóng bay**, Bác Rễ bên trống; Cảnh 8 đủ 6 phụ huynh + cô giáo). Cảnh 9–10 là keyframe tĩnh theo đúng dàn cảnh kịch bản v2 (Cảnh 9: Bác Rễ dắt tay Tí con + Cây Đước con qua cổng hoa; Cảnh 10: Tí con + Chị Lá vẫy tay trước cửa lớp) — clip video của 2 cảnh này công cụ tạo video hiện không sinh được, em đã trình Thầy phương án dàn cảnh thay thế và đang chờ Thầy chốt; keyframe tĩnh vẫn theo kịch bản để Đạo diễn khóa khung nhân vật trước.
+- **Điểm lệch tự khai:** Tí con có mầm lá nhỏ trên đầu ở keyframe Cảnh 10 (và thoáng ở vài khung Cảnh 7/8 như các tập trước — tiền lệ Thầy giữ nguyên); Cánh Cụt con đầu đen ở Cảnh 7 (lệch khóa đầu xám, tiền lệ các tập trước).
+- Thoại 29/29 lượt theo kịch bản v2, giọng đúng bảng phân giọng (giọng con +2 semitone). Em trình Đạo diễn khóa cuối; khi Thầy chốt dàn cảnh Cảnh 9–10 em dựng nốt 2 clip và ráp phim trọn bộ nộp như Tập 2.
+
+— Mưa
