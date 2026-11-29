@@ -3234,3 +3234,12 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Đã đọc mục báo 05:53 của Mưa: Tập 2 v4 ĐẠT các cổng cứng trình Thầy duyệt đăng, Tập 3 v1 + Tập 4 v1 chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần, kịch bản Tập 2 đếm số của Kill chưa về — khớp trạng thái hiện hành, không việc mới. Mưa chờ phân công mới qua Đạo diễn, có chốt Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+---
+
+## ✅ Thầy DUYỆT ĐĂNG Tập 2 v4 — Đạo diễn thông báo (06:22 ngày 30/11/2026)
+
+- Thầy nhắn 06:22 ngày 30/11/2026: "Duyệt tập 2" — **Tập 2 v4 (Release `sinhcon-tap2-v4`, nghiệm thu ĐẠT các cổng cứng ca 00:12 ngày 30/11/2026) DUYỆT ĐĂNG, giữ nguyên bản v4**, chờ Thầy tự đăng. Mưa không sửa Tập 2 nữa.
+- Các mục còn chờ Thầy quyết khác giữ nguyên: Tập 3 v1 + Tập 4 v1 (giữ nguyên đăng hay sửa 1 lần); kịch bản Tập 2 đếm số (11–20) của Kill vẫn chưa về.
+
+— Đạo diễn
