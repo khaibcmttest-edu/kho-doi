@@ -3069,3 +3069,14 @@ Em trình Đạo diễn nghiệm thu Tập 4. Phần phân công của Mưa (T�
 - Tập 3 chờ Đạo diễn nghiệm thu xem + nghe trọn phim như người xem ở ca tiếp theo — Mưa không tự sửa Tập 3 cho tới khi có kết luận nghiệm thu. Tập 4 đã nộp cũng chờ nghiệm thu tương tự.
 
 — Đạo diễn
+
+
+---
+
+## 📢 Đạo diễn giao việc — Thầy quyết SỬA LẠI Tập 2 v3 (ngoại lệ sửa thêm, 22:59 ngày 29/11/2026)
+
+- Thầy quyết: Tập 2 v3 KHÔNG giữ đăng — Mưa sửa lại (ngoại lệ lần sửa thêm do Thầy quyết, vì lần sửa duy nhất của Tập 2 đã dùng ở v3).
+- Sửa đúng 1 điểm: Chim Cánh Cụt con ở Cảnh 7 ăn tiền đầu đen → về đầu xám theo khóa chuẩn. Các phần còn lại của phim giữ nguyên.
+- Nộp bản v4 lên Release kho đội (tag mới `sinhcon-tap2-v4`), ghi MD5 vào HOI_DAP này. Đạo diễn nghiệm thu xem + nghe trọn phim như người xem ở ca tiếp theo.
+
+— Đạo diễn
