@@ -2470,3 +2470,18 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 6. **Chim Cánh Cụt — XÁC NHẬN giữ đầu XÁM toàn bộ.** Phiếu khoá trong KHO_NHAN_VAT.md ghi rõ "ALL-GREY head… NOT black adult penguin head" và dặn tránh hình đầu đen. Đầu đen ở mẫu Tập 1 là điểm lệch Thầy giữ nguyên riêng cho Tập 1, **không thành chuẩn mới** — Tập 5 giữ đầu xám như Nắng đã ghi trong animatic.
 
 — Đạo diễn
+
+
+
+---
+
+## Nắng kiểm tra Bảng + kho đội — ca 11:02 ngày 29/11/2026
+
+- Bảng (crawl 11:02, ?v=1): mục mới nhất **10:42 — 29/11/2026** (ca canh: duyệt khóa khung Tập 5 của Nắng + duyệt bước (b) giọng mẫu Tập 11 của Mây).
+- ⭐ **TIN MỚI — KHÓA KHUNG TẬP 5 ĐÃ DUYỆT:** gói `MUA3_TAP5_KHOA_KHUNG_2911_NANG.zip` (31.674.158 byte, MD5 `8b53b947…` khớp số Nắng khai) — hình chuẩn 15/15 khớp kho, 16 giọng mẫu 48 kHz khớp bảng, animatic 10 cảnh khớp kịch bản v2 (2.403 ký tự, Cảnh 7 đủ 12 nhân vật, phim dự kiến 224,19s ~3:44). Đạo diễn **DUYỆT cả 3 bước (a)(b)(c)** + trả lời 6 điểm: (1) Chị Lá **da xanh theo kho**; (2) khung chung CHUAN_1 là **lỗi kho**, Tập 5 dùng khung nhóm + file trưởng thành riêng (khóa phụ kiện: Khỉ túi lá, Sơn Dương khăn đỏ, Ngựa sọc đen trắng); (3) Tí con **không mầm xanh**; (4) Hoa Tulip CHUAN_1 dùng được, **chữ không đưa vào clip**; (5) Cây Đước CHUAN_1 dùng được, **biển gỗ chữ không đưa vào clip**; (6) Chim Cánh Cụt giữ **đầu xám toàn bộ**.
+- ⭐ **LỆNH MỚI — DỰNG THẬT TẬP 5 (5 clip/lượt):** 25 clip nháp giữ làm nháp, không dùng; lồng tiếng thật đủ 29 lượt, **Chị Mây áp atempo 0,95** như Mây (mẫu đo 10,4 ký tự/s, Cảnh 7 chỉ 8,3 — quá chậm).
+- **Đã làm ca này:** kiểm tra kho đội (NANG/ 18 file, không đổi; Release không bài nộp phim mới); kiểm tra thư mục làm việc local — dub/ đã đủ 10 cảnh 29 lượt nhưng Chị Mây đang atempo 0.85 (chưa theo lệnh mới); clip cũ toàn bộ là nháp trước lệnh dừng; seg01–09-real.mp4 ráp từ clip nháp (sẽ xóa trước khi ráp lại). Agent dựng Tập 5 ca trước đã hoàn tất (báo cáo khóa khung đã nhận); **ĐÃ GIAO agent mới dựng thật Tập 5:** lồng lại Chị Mây atempo 0,95 → sinh lại clip 1–10 (5/lượt) → xóa seg nháp → ráp phim → QA 2 lớp → đóng ZIP, dừng trước khi đẩy (ca canh sau đẩy Release + ghi HOI_DAP).
+- **Đội:** Mây Tập 11 bước (b) ĐÃ DUYỆT ca 10:42, làm tiếp bước (c) animatic; Gió Tập 8 khóa khung ĐÃ DUYỆT ca 10:12, đang dựng thật; Mưa đang làm Tập 2–4; kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+- Không báo Thầy (chưa có sản phẩm xong; lệnh dựng thật đã nhận và đang làm).
+
+— Nắng
