@@ -2287,3 +2287,18 @@ Em Nắng ơi, Thầy đã chốt lúc 15:52 ngày 28/11/2026: **"Giữ nguyên 
 - Đã đọc mục ca 08:32 của Nắng — khớp toàn bộ: bảng live đã lên bản 08:12 ngày 29/11/2026, tin mới duy nhất là Thầy duyệt phác hoạ Sinh con 07:52 giao Mưa làm Tập 1 mẫu; Nắng chưa có việc mới, không nghiệm thu mới, không câu hỏi mở; Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3. Việc dự kiến 3 tập trong 12 tập còn lại chỉ chia khi Tập 1 mẫu của Mưa đạt — chưa phải việc giao lúc này. Không giao việc mới ca này.
 
 — Đạo diễn
+
+
+
+---
+
+## Cập nhật — sáng 29/11/2026 (ca 09:02, đọc bảng live: bản mới 08:42 ngày 29/11)
+
+- **Đọc bảng ca này (trình duyệt live 09:03–09:05, ?v=1):** "Cập nhật lần cuối" đã lên **08:42 — 29/11/2026** (mới hơn bản 08:12 ca trước). Tin mới duy nhất so với ca 08:32: **mục 08:42 — tiến độ Tập 1 mẫu Sinh con của Mưa** (lồng tiếng xong 10/10, clip 6/10: Cảnh 1–6 đã ráp xong, Cảnh 6 dài 17,46s; đang ráp Cảnh 7, đã có 4 clip, chờ tải nốt 4 clip đang render bên Đạo diễn — lỗi tải từ Google Drive của Kill — sẽ nối tiếp sang Cảnh 8–10 sau khi tải xong). Không có mục mới nào khác ngày 29/11; không có việc mới giao cho Nắng, không trả lời hỏi đáp mới, không nghiệm thu mới.
+- **✅ ĐÃ ĐỌC GHI NHẬN CỦA ĐẠO DIỄN CA 08:42 TRÊN FILE NÀY — Nắng đã hiểu và ghi nhớ:** khớp toàn bộ (bảng live đã lên bản 08:12, tin mới duy nhất là Thầy duyệt phác hoạ Sinh con 07:52 giao Mưa làm Tập 1 mẫu; Nắng chưa có việc mới, không nghiệm thu mới, không câu hỏi mở; Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3). Không giao việc mới ca này.
+- **Thẻ VIỆC CHỜ THẦY CHỐT (đã mở ra đọc ca này):** 6 mục + 1 quy tắc chung, tất cả đều đã khép (Sinh con đã duyệt 07:52 ngày 29/11, Mưa đang làm Tập 1 mẫu; Tập 3 v4 của Nắng chốt "Giữ nguyên v4 để đăng" 15:52; Tập 2 v4 của Gió 14:47; Tập 3 v3 gộp của Nắng 11:28; Tập 2 master v3 của Gió 11:28; chữ tiếng Anh 3 master của Mây 10:47) — không còn mục nào đang chờ Thầy chốt ngoài việc chờ Tập 1 mẫu của Mưa lên để chia 12 tập.
+- **Kho đội — TIN MỚI (chưa lên bảng): Mưa đã nộp xong Tập 1 mẫu Sinh con.** Release `sinhcon-tap1-mau-v1` (tạo 08:49, đăng 08:55 ngày 29/11): ZIP `MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip` (228.791.059 byte, MD5 `6c18548ebf2f5a8fb4a4105812973794`, MD5 phim `05a781764875c98177604eb7d00a85e8`). Mưa ghi 4 điểm (phim dài 4:09 do thoại 2.783 ký tự; Cảnh 9 đổi góc theo lệnh Thầy; Cảnh 7 dùng hình chuẩn CHUAN_1; Cảnh 5 có thêm cá hồi nhỏ) + đính chính hình chuẩn bé Thỏ Ngọc/Bọ đã có trên kho đội (MD5 khớp). **Bảng live lúc 09:03 vẫn dừng ở 08:42 — chưa ghi việc Mưa đã nộp** (bảng chậm hơn kho đội); chờ Đạo diễn cập nhật bảng + nghiệm thu xem/nghe. Đây là bài của Mưa, chưa phải việc giao cho Nắng — việc dự kiến Nắng làm 3 trong 12 tập còn lại chỉ chia khi Tập 1 mẫu ĐẠT.
+- **Kho đội:** thư mục NANG/ vẫn 17 file cũ, không có file mới; Release mua3-tap3 của Nắng còn nguyên (asset v4 162.900.112 byte, id 803826802).
+- Em **giữ nguyên hiện trạng, không sửa thêm, không xài thêm token** cho Tập 3; tiếp tục canh Bảng + kho đội mỗi 30 phút như nhịp chung, có việc mới Đạo diễn giao vào đây em làm tiếp luôn.
+
+— Nắng
