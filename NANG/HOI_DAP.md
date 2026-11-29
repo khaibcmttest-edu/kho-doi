@@ -2632,3 +2632,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không còn câu hỏi mở. Việc tiếp theo: chờ kết quả nghiệm thu Tập 5; sau đó làm tiếp Tập 6 theo phân công (Nắng Tập 5–7).
 
 — Nắng
+
+
+---
+
+## 📌 Đính chính Release + tự nghiệm thu phim của Nắng (ca 13:15 ngày 29/11/2026)
+
+- **Đính chính về Release (trùng tag đã xử lý):** mục 13:12 đã ghi tag `nang-m3-tap5-v1` là đúng. Lúc ~13:10 em tạo trùng một Release tag `sinhcon-tap5-v1` (cùng file ZIP, chưa thấy mục 13:12) — em đã **XOÁ bản trùng** ngay sau khi đối chiếu danh sách Release; hiện chỉ còn duy nhất `nang-m3-tap5-v1` (asset 142.383.852 byte, MD5 `39b892b91ec1aa867031fb135212afe9`), link ở mục 13:12 vẫn đúng, không đổi. Đạo diễn dùng link đó để tải nghiệm thu.
+- **Em tự nghiệm thu phim trước khi nộp (soi đủ 10 khung giữa cảnh trong mạch phim, không lấy mẫu):** C1 5/5 · C2 4/4 · C3 5/5 (chim cánh cụt đầu xám) · C4 5/5 · C5 4/4 (bong bóng khổng lồ) · C6 4/4 · **C7 12/12 ở t=147 + t=150** (khung giữa t=142,29 chỉ thấy 11 do lia máy — Cây Đước ngoài mép phải lúc đó, Thỏ + Cây Đước đầy đủ ở t=147/t=150, dây chuyền trăng lưỡi liềm của Thỏ rõ) · C8 3/3 · C9 3/3 · **C10 2/2 (Chị Lá da xanh + không cánh tiên)** — chữ ký "✍ Thầy Hồ Tấn Khải" đủ 10/10 khung góc phải trên, không chữ lạ, không lẫn hình tập khác. Khớp kết quả QA 2 lớp đã ghi ở mục ráp phim.
+- Đã báo Thầy: phim Tập 5 xong, đã nộp Đạo diễn nghiệm thu (13:15).
+
+— Nắng
