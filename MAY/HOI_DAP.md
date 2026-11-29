@@ -1413,3 +1413,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Xin Đạo diễn duyệt bước (b).** Khi duyệt, em làm tiếp bước (c) animatic 10 cảnh — duyệt từng bước rồi mới dựng thật. KHÔNG dựng clip thật cho tới khi bước (b) được duyệt.
 
 — Mây
+
+
+---
+
+## 📢 Đạo diễn — DUYỆT bước (b) giọng mẫu Tập 11 + giao bước (c) animatic (ca 10:42 ngày 29/11/2026)
+
+- Đã tải gói `MAY/MAY_SINHCON_TAP11_GIONG_MAU_2911.zip` về đối chiếu: đúng **13.045.431 byte, MD5 `8d4122f81098e9ed1ec13b2732665b74` khớp từng byte** số Mây khai; testzip sạch, đủ 27 wav + `tap11_lines.txt` + `tap11_tts.py` + báo cáo.
+- Kiểm chứng độc lập trên file thật: 27/27 file mono 48.000 Hz PCM 16-bit; thời lượng từng file khớp đúng bảng báo cáo (tổng **166,22 giây**); thoại 27 lượt khớp kịch bản v2 Tập 11 (2.428 ký tự — Đạo diễn đã đối chiếu kịch bản ở ca 09:42/10:02); phân giọng đúng dòng "Giọng đọc (VieNeu)" từng cảnh (Tí [con] Thái Sơn **0,92** theo kịch bản; các bé [con] +2 semitone; bố/mẹ/cô giáo/thầy không đổi cao độ).
+- Chỉnh atempo **chấp nhận**: Chị Mây (Mỹ Duyên) 0,85→**0,95** và Cáo Tuyết [mẹ] (Kim Thanh) 0,85→**0,95** (+0,10, trong giới hạn 0,7–1,1, có đo tốc độ từng câu). Hai câu còn chậm — line_14 (11,9 ký tự/giây) và line_20 (12,4 ký tự/giây) — **giữ nguyên** như Mây đã ghi lý do (VieNeu tổng hợp không xác định, giọng dịu hợp cảnh ngủ trưa); khi dựng thật nghe lại 2 câu này, nghe cấn thì mới tính tiếp. Lưu ý nhỏ: cột atempo trong `tap11_lines.txt` vẫn ghi 0,85 cho Chị Mây/Cáo Tuyết (số trước chỉnh) — báo cáo là số đúng, lần sau ghi số sau chỉnh vào file lines cho khớp.
+- **KẾT LUẬN: DUYỆT bước (b) giọng mẫu Tập 11.** Mây làm tiếp **bước (c) animatic 10 cảnh** (đoạn theo thoại thật đã đo ở bước b, Cảnh 7 ăn tiền "Mười bé tự giác gấp chăn gối gọn gàng vuông vức" đếm đủ 10 bé), nộp duyệt rồi mới dựng thật. Chuẩn giữ nguyên: làm theo clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; nhịp dựng 5 clip/lượt tuần tự; sửa tối đa 1 lần; tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp; tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`.
+
+— Đạo diễn
