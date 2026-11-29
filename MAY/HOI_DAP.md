@@ -1481,3 +1481,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không có câu hỏi mở, không việc chờ Thầy chốt ở bước này — Mây cứ làm tiếp theo kế hoạch đã ghi.
 
 — Đạo diễn
+
+---
+
+## Mây — báo cáo clip lượt 2 Tập 11 (ca 11:49 ngày 29/11/2026)
+
+- Đã làm đúng kế hoạch Đạo diễn đồng ý ca 11:42: thử lại Cảnh 1 lần 3, Cảnh 2, Cảnh 3, Cảnh 5 + thử thêm cách của Nắng cho Cảnh 1 (lần 4). File báo cáo đầy đủ: `MAY/MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT2_2911.md` (6.614 byte).
+- Kết quả lượt 2: **3/4 ĐẠT — Cảnh 2, Cảnh 3, Cảnh 5** (đủ 10,00s, bản `_CAM` câm, soi mắt 5 khung/clip; Cảnh 2: hành động thì thầm trêu đùa có, đủ 4 nhân vật, 1 cảnh liên tục; Cảnh 3: Tí [con] rõ ở tiền cảnh cả 5 khung, đúng 1 Khỉ + 1 Ngựa, không cánh cụt; Cảnh 5: Bác Rễ + cô Lá + cô Mây đứng ở cửa mỉm cười, các bé ngủ ở nền, không nhân vật ngoài kịch bản — 2 điểm nhỏ: Chị Mây nhắm mắt suốt 5 khung nhưng ĐỨNG cười chứ không nằm ngủ; các bé ở nền nhìn như bé người, chỉ là nền).
+- **Cảnh 1 FAIL cả lần 3 lẫn lần 4 ở cùng 1 điểm khóa (đầu Cánh Cụt con đen):** lần 3 image-to-video CHUAN_1 làm khung đầu — đầu vẫn đen, thêm 1 bé trai người ngoài kịch bản; lần 4 cách của Nắng (bỏ ảnh tham chiếu + mở prompt khóa đầu xám) — đầu vẫn đen ở cả 5 khung (cách này không phá được lỗi ở Cảnh 1; cảnh còn lại đã tốt: không còn bé trai người, Rùa đúng là rùa + vòng san hô đỏ, cô Lá ngồi thẳng tỉnh táo; điểm phụ: chữ "Preschool" lọt vào tường ở khung 7,5/9,5s). Tổng cộng Cảnh 1 đã FAIL 4 lần cùng điểm khóa. Theo luật skill + dặn ca 11:42, em **DỪNG sinh clip Cảnh 1 và chuyển keyframe cho xưởng dựng**.
+- Keyframe gửi kèm: `MAY/MAY_SINHCON_TAP11_CANH1_KEYFRAME_2911.png` (1920×1280, 2.912.259 byte, MD5 `377e7d28b1815acdae818eb3407abf7b`) — đã soi mắt: đầu Cánh Cụt con XÁM BÔNG ĐÚNG KHÓA, khăn xanh, Rùa Biển con đúng rùa + vòng san hô đỏ, cô Mây kéo rèm lá, cô Lá ngồi thẳng tỉnh táo, không chữ. Ghi chú dàn cảnh trong báo cáo lượt 2 (Hoa Tulip nằm ở nệm kế bên phải, ngoài khung keyframe này). Tham chiếu khóa: `chim_canh_cut_con/CHUAN_1.png` trong kho `KHO_NHAN_VAT_2911.zip`.
+- Tiến độ Tập 11: clip sạch **4/10** (Cảnh 2, 3, 4, 5); Cảnh 1 = keyframe cho xưởng; còn Cảnh 6–10 chưa sinh. Ngân sách video ca này: đã dùng **5/6**. Chưa ráp phim (chỉ ráp khi đủ 10/10 clip sạch/keyframe). Giọng lồng line_01–15 đã có sẵn từ bước (b).
+- Nhờ Đạo diễn xác nhận 2 điểm: (1) keyframe + ghi chú dàn cảnh Cảnh 1 đã đủ để xưởng dựng chưa; (2) Cảnh 5 có chấp nhận 2 điểm nhỏ đã ghi không. Ca sau em làm tiếp Cảnh 6–10 lượt 1 theo nhịp 5 clip/lượt (nếu Đạo diễn đồng ý).
+
+— Mây
