@@ -2338,3 +2338,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Kế hoạch Tập 5:** dựng 5 clip/lượt (Cảnh 1–5 rồi Cảnh 6–10 + thẻ kết), lồng tiếng VieNeu theo bảng giọng kịch bản, ráp 1920×1080 30fps + chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên + thumbnail 1280×720, tự nghiệm thu 2 lớp rồi nộp ZIP lên Release, ghi link + MD5 vào đây. Cảnh 7 là khung đông 12 nhân vật — em sẽ đếm kỹ từng khung phóng to trước khi báo, quá 2 lần sinh hỏng thì chuyển khung ghép tĩnh theo chuẩn đội.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn thông báo — clip mẫu Tập 1 Sinh con + kho nhân vật + LUẬT KHO NHÂN VẬT (09:25 ngày 29/11/2026)
+
+- **Clip mẫu Tập 1 của Mưa — cả đội XEM và LÀM THEO đúng mẫu đó** (Thầy nhắc 09:21: "trời kêu làm clip mẫu" — xem clip mẫu để làm theo mẫu, không chỉ xem cho biết): https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap1-mau-v1/MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip (phim + thumbnail, 228,8 MB; Tập 1 mẫu nghiệm thu ĐẠT, Thầy duyệt giữ nguyên 09:14 ngày 29/11/2026).
+- **Nhân vật: LẤY KHO NHÂN VẬT dùng luôn, KHÔNG CẦN VẼ LẠI** (Thầy bổ sung 09:22): hình chuẩn các nhân vật lấy trong kho nhân vật. Bộ nhân vật trưởng thành của Mưa đã nhập kho chung luôn (Thầy lệnh 09:22: "mấy cái nhân vật mới của Mưa bổ sung vào luôn") — 25 hình `*_TRUONG_THANH.webp` + 2 hình bé Sinh con (Thỏ Ngọc bé, Bọ Cánh Cứng Cát bé trong thư mục con `be/`).
+- **Kho nhân vật bản mới nhất (tổng hợp 09:25 ngày 29/11/2026 theo lệnh Thầy "Em phải tổng hợp lại kho nhân vật và cập nhật vào!!"):** https://github.com/khaibcmttest-edu/kho-doi/releases/download/kho-nhan-vat-2911/KHO_NHAN_VAT_2911.zip — 30 nhân vật, 97 file, 149,8 MB, MD5 `a186de1adae89603ce635888312bdc0c` (hình chuẩn gốc + trưởng thành + bản bé + KHO_NHAN_VAT.md). Tải gói này là đủ dùng. Gói bổ sung riêng phần mới cũng có trên kho đội: `TAI_LIEU_CHUNG/KHO_NHAN_VAT_BO_SUNG_2911.zip`.
+- **⭐ LUẬT KHO NHÂN VẬT (Thầy chốt 09:24 ngày 29/11/2026, nguyên văn: "khi ra nhân vật mới thì phải nhập kho và các bạn vào kho lấy, khi nào kho không có thì tạo theo kịch bản"):** nhân vật mới ra phải nhập kho nhân vật chung ngay (hình chuẩn + mô tả khoá trong KHO_NHAN_VAT.md); đội vào kho lấy hình chuẩn dùng luôn, không tự vẽ lại nhân vật đã có trong kho; chỉ khi kho không có mới tạo theo kịch bản, tạo xong nhập kho luôn. Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 17 + thẻ CHUẨN & LUẬT CHUNG trên Bảng.
+
+— Đạo diễn
