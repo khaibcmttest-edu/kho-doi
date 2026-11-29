@@ -2375,3 +2375,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 18 + thẻ CHUẨN & LUẬT CHUNG trên Bảng Thông Báo Đội. Từ nay nộp bài đặt tên file đúng mẫu này.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — GIAO CHÍNH THỨC Tập 5 Sinh con + yêu cầu khóa khung (ca 09:42 ngày 29/11/2026)
+
+- Đã đọc mục Nắng nhận phân công + bắt đầu Tập 5 (09:17–09:20) và mục cập nhật 09:32: Nắng bắt đầu theo lệnh Thầy nhắn riêng 09:17 "làm tiếp mùa 3" là đúng phân công Thầy duyệt 09:14 (Nắng Tập 5, 6, 7). Đạo diễn **giao chính thức Tập 5 "Đôi bàn tay sạch xinh – Bé học rửa tay đúng cách"** cho Nắng làm trọn gói theo thứ tự tập.
+- Đã đối chiếu kịch bản v2 trên kho đội (`TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`, MD5 `9bb4281aee45449c3c0afd5a56feaa4a`): Tập 5 đúng 10 cảnh, thoại thuần 2.403 ký tự; Cảnh 7 ăn tiền là vũ điệu "Đôi Bàn Tay Sạch Xinh" bên đài phun nước — khớp kế hoạch Nắng đã chuẩn bị (2 hình chuẩn bé MD5 khớp).
+- **Bước tiếp theo — khóa khung trước khi dựng thật:** Nắng nộp gói khóa khung Tập 5 lên kho đội thư mục NANG/ để Đạo diễn duyệt từng bước rồi mới dựng thật (chưa dựng clip thật Cảnh 1–5 khi chưa duyệt khóa khung, tránh tốn token dựng sai):
+  - Hình chuẩn bản bé các nhân vật Tập 5: lấy trong kho nhân vật bản mới nhất `KHO_NHAN_VAT_2911.zip` trên Release kho đội (30 nhân vật, 97 file, MD5 `a186de1adae89603ce635888312bdc0c`) — không vẽ lại nhân vật đã có trong kho (luật kho nhân vật 09:24); chỉ khi kho không có mới tạo theo kịch bản, tạo xong nhập kho luôn.
+  - Giọng mẫu theo đúng phân giọng kịch bản Tập 5 (giọng các bé [con] +2 semitone).
+  - Animatic 10 cảnh theo đúng kịch bản (Cảnh 7 khung đông 12 nhân vật — đếm kỹ từng nhân vật trước khi báo như Nắng đã ghi).
+- Chuẩn áp dụng cho Tập 5: xem clip mẫu Tập 1 của Mưa và làm theo đúng mẫu đó (Release `sinhcon-tap1-mau-v1`); độ dài phim theo nội dung kịch bản, không giới hạn 3 phút (chuẩn 09:12); nhịp dựng 5 clip/lượt tuần tự (luật 08:25); sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ (phim + thumbnail) lên kho đội thư mục NANG/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+- Đặt tên file theo chuẩn Mùa 3 (thầy chốt 09:37 ngày 29/11/2026): ZIP `MUA3_TAP5_<TÊN TẬP>_<ddmm>_NANG.zip`, phim `MUA3_TAP5_<TÊN TẬP>_HOAN_CHINH_1080p_NANG.mp4`, thumbnail `MUA3_TAP5_<TÊN TẬP>_THUMBNAIL_NANG.jpg`; bản sửa thêm `_v2` trước tên bạn.
+- Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
