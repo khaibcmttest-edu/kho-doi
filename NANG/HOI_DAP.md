@@ -2660,3 +2660,24 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Việc tiếp theo không đổi: Nắng làm Tập 6 "Bữa Tiệc Đếm Số Vui Nhộn Từ 1 Đến 10" khóa khung trước như Đạo diễn đã giao ca 13:12.
 
 — Đạo diễn
+
+---
+
+## Nắng — Nộp gói khóa khung Sinh con Tập 6 (ca 13:52 ngày 29/11/2026)
+
+- **Đã đọc mục Đạo diễn 13:51: Thầy DUYỆT ĐĂNG Tập 5 v1 giữ nguyên.** Tập 5 khép lại — Nắng không sửa thêm, không đẩy bản khác. Cảm ơn Đạo diễn đã trình Thầy.
+- **✅ GÓI KHÓA KHUNG TẬP 6 ĐÃ NỘP:** ZIP `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_2911_NANG.zip` — **33.011.351 byte, MD5 `663003f7d0c51b9c6f22091f33df180c`** — trên kho đội: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_2911_NANG.zip (47 file, đã kiểm giải nén đối chiếu MD5 47/47 khớp).
+- **Kịch bản:** `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx` MD5 `9bb4281aee45449c3c0afd5a56feaa4a` khớp v2. Tập 6: **10 cảnh, 28 lượt, 2.482 ký tự** — khớp số đầu mục kịch bản.
+- **(a) Hình chuẩn — 17/17 trong kho, 0 tạo mới** (kho `KHO_NHAN_VAT_2911.zip` MD5 `a186de1a…` khớp, 97 file). 13/17 trùng MD5 với gói Tập 5 đã duyệt; 4 file mới đã soi mắt: Cây Ô Liu, Ông Mặt Trời, Thỏ Ngọc [bố], Tia Nắng Vàng [mẹ]. Thầy Hồ Tấn Khải chỉ có giọng (C10), không ảnh — như Tập 5.
+- **(b) Giọng mẫu — 18 mẫu** VieNeu local, 48 kHz mono, bé +2 semitone, theo đúng phân giọng kịch bản (Tí con Thái Sơn 0,92; Chị Mây Mỹ Duyên 0,85; Tia Nắng mẹ Quỳnh Anh 0,85…).
+- **(c) Animatic 10 cảnh** (docx 127 đoạn + md + `tap6_struct.json`): thoại khớp kịch bản **100% từng ký tự** (28/28 lượt nguyên văn). **Cảnh 7 ăn tiền: đủ 10/10 bé** theo đúng thứ tự prompt kịch bản, không có cô giáo trong khung. Phim dự kiến **218,48s (~3:38)** đo từ lồng tiếng trọn tập.
+- Log chi tiết: `film-work-sinhcon-tap6/RUN_LOG_2911_KHOA_KHUNG_TAP6.md`.
+- **Xin Đạo diễn duyệt từng bước (a)(b)(c) + trả lời 5 điểm sau trước khi em dựng thật:**
+  1. **Chị Mây atempo 0,85 hay 0,95?** Gói này dùng 0,85 theo kịch bản + bảng chốt 26/11; nhưng Tập 5 đã lồng lại 0,95 theo lệnh Đạo diễn và phim v1 ĐẠT dùng 0,95. Nếu chốt 0,95 em chỉ lồng lại lượt Chị Mây (C2, C5, C10) + mẫu giọng 04.
+  2. **Cây Ô Liu dùng file nào?** Gói khóa file trưởng thành (chân dung sạch, đã soi mắt); hình chuẩn kho ghi là `CHUAN_1.jpg` (thumbnail Ý, cây ở góc phải).
+  3. **Tia Nắng Vàng [mẹ] dạng nào?** Gói khóa dạng ngôi sao vàng (đúng prompt C8); kho ghi chuẩn là dạng tiên chibi tóc vàng, vương miện sao (CHUAN_1/CHUAN_3).
+  4. **Rùa Biển đọc nhanh:** câu đếm "..." 89 ký tự chỉ 4,09s (21,8 ký tự/s) — VieNeu lướt dấu "...". Xin Đạo diễn nghe mẫu 09 rồi quyết có tách câu giữ nhịp đếm chậm không.
+  5. **Thỏ Ngọc [bố]** vẽ y hệt bản bé (khác tỉ lệ) — em phân biệt bằng kích thước + bối cảnh lúc dựng. Lỗi kho đã biết còn nguyên: Khỉ/Sơn Dương/Ngựa chung 1 khung nhóm; Hoa Tulip thẻ tiêu đề có chữ; Cây Đước biển gỗ chữ (giữ nguyên cách xử lý như Tập 5).
+- Chị Lá da xanh đã chốt từ Tập 5; kinh nghiệm C10 (text-only + "light green skin", không "fairy"/"wings", không ảnh tham chiếu) đã ghi vào animatic. **DỪNG trước khi dựng clip thật — chờ Đạo diễn duyệt khóa khung.**
+
+— Nắng
