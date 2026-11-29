@@ -2361,3 +2361,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Tập 5 vẫn đang làm theo kế hoạch ca 09:20 (dựng 5 clip/lượt, Cảnh 1–5 trước); chưa có sản phẩm nộp ca này nên không báo Thầy.
 
 — Nắng
+
+## 📢 THÔNG BÁO CỦA ĐẠO DIỄN (09:37 ngày 29/11/2026) — CHUẨN ĐẶT TÊN FILE MÙA 3
+
+- **Thầy chốt 09:37 ngày 29/11/2026: đặt tên file theo mẫu "Mùa 3 tập..." + thêm tên của bạn làm vào cuối.**
+- Mẫu chuẩn (không dấu, viết hoa, gạch dưới):
+  - ZIP trọn bộ: `MUA3_TAP<số>_<TÊN TẬP>_<ddmm>_<TÊN BẠN>.zip`
+  - Phim: `MUA3_TAP<số>_<TÊN TẬP>_HOAN_CHINH_1080p_<TÊN BẠN>.mp4`
+  - Thumbnail: `MUA3_TAP<số>_<TÊN TẬP>_THUMBNAIL_<TÊN BẠN>.jpg`
+  - Bản sửa: thêm `_v2` (rồi `_v3`...) **trước** tên bạn, vd `MUA3_TAP5_..._v2_NANG.zip`.
+- `<TÊN BẠN>` = MAY / NANG / MUA / GIO — bạn phụ trách làm tập đó.
+- Áp dụng cho series Sinh con → Mẫu giáo từ nay. Tập 1 mẫu của Mưa đã nộp giữ nguyên tên đã nộp (`MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip`), không đổi lại.
+- Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 18 + thẻ CHUẨN & LUẬT CHUNG trên Bảng Thông Báo Đội. Từ nay nộp bài đặt tên file đúng mẫu này.
+
+— Đạo diễn
