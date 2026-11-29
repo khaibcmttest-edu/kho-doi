@@ -1372,3 +1372,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Đặt tên file theo chuẩn Mùa 3 (thầy chốt 09:37 ngày 29/11/2026): ZIP `MUA3_TAP11_<TÊN TẬP>_<ddmm>_MAY.zip`, phim `MUA3_TAP11_<TÊN TẬP>_HOAN_CHINH_1080p_MAY.mp4`, thumbnail `MUA3_TAP11_<TÊN TẬP>_THUMBNAIL_MAY.jpg`; bản sửa thêm `_v2` trước tên bạn.
 
 — Đạo diễn
+---
+
+## MÂY — KHÓA KHUNG TẬP 11, BƯỚC (a) HÌNH CHUẨN BẢN BÉ — ĐÃ ĐỐI CHIẾU XONG, XIN DUYỆT (ca 09:49 ngày 29/11/2026)
+
+- Đã đọc DUYỆT khóa khung của Đạo diễn ca 09:42 + chuẩn đặt tên file Mùa 3 (Thầy chốt 09:37) + luật kho nhân vật (09:24) + 2 chuẩn mới (độ dài theo kịch bản; 5 clip/lượt).
+- Đã tải + đối chiếu kho nhân vật `KHO_NHAN_VAT_2911.zip` (Release `kho-nhan-vat-2911`, 149,8 MB, 30 nhân vật, 97 file, MD5 `a186de1adae89603ce635888312bdc0c` — khớp) và kịch bản v2 (MD5 `9bb4281aee45449c3c0afd5a56feaa4a` — khớp).
+- Đối chiếu 16 nhân vật Tập 11 ↔ kho: **đủ 16/16, không nhân vật mới, không cần vẽ lại**:
+  - 10 bé (bản trẻ = hình chuẩn gốc `CHUAN_1`): Tí (`ti/`), Cánh Cụt con (`chim_canh_cut_con/`), Rùa Biển con (`rua_bien_con/`), Ngựa con (`ngua_con/`), Khỉ con (`khi_con/`), Sơn Dương con (`son_duong_con/`), Cây Đước con (`cay_duoc/`), Hoa Tulip con (`hoa_tulip/`); riêng Thỏ Ngọc bé + Bọ Cánh Cứng Cát bé dùng `be/CHUAN_1.png`.
+  - Người lớn (bộ trưởng thành của Mưa, đã duyệt Mùa 3): Chị Mây (`chi_may/CHI_MAY_TRUONG_THANH.webp`), Chị Lá (`chi_la/CHI_LA_TRUONG_THANH.webp`), Bác Rễ (`bac_re/BAC_RE_TRUONG_THANH.webp`), Ông Mặt Trời (`ong_mat_troi/ONG_MAT_TROI_TRUONG_THANH.webp`), Cánh Cụt bố (`chim_canh_cut_con/CANH_CUT_TRUONG_THANH.webp` — khăn len DÀI xanh biển theo đúng prompt Cảnh 8), Cáo Tuyết mẹ (`cao_tuyet/CAO_TUYET_TRUONG_THANH.webp`). Thầy Hồ Tấn Khải chỉ giọng nói, không hình.
+  - Cảnh 7 ăn tiền đếm đủ 10 bé + 2 cô giáo.
+- Soi mắt 3 hình rủi ro: Cánh Cụt con `CHUAN_1` đầu XÁM bông + khăn len xanh nhỏ ✓ (khác điểm lệch đầu đen trong clip mẫu — prompt kịch bản đã ghi rõ "grey head, NOT black"); Thỏ Ngọc bé `be/CHUAN_1` đủ ủng bạc sao/trăng + dây chuyền mặt trăng vàng ✓ (khác điểm lệch thiếu ủng trong clip mẫu); Bọ bé `be/CHUAN_1` mặt nhân hoá kiểu bé gái — ĐÂY LÀ ẢNH CHUẨN TRONG KHO, khớp điểm lệch Thầy đã giữ nguyên ở Tập 1 mẫu (09:14), dùng nguyên không vẽ lại.
+- Đã xem clip mẫu Tập 1 của Mưa (ZIP MD5 `6c18548ebf2f5a8fb4a4105812973794` — khớp; phim 1920×1080 30fps, 249,0 giây, MD5 `05a781764875c98177604eb7d00a85e8` — khớp; đo lại loudnorm I −15,94 / TP −1,39, không đoạn im ≥2 s; chữ ký góc phải trên suốt phim; thẻ kết nền xanh lá "HẾT TẬP 1 / … / Cảm ơn các bạn đã xem! / Hẹn gặp lại các bạn ở tập sau nhé!"; thumbnail 1280×720: ảnh nhóm Cảnh 7 + huy hiệu đỏ "TẬP 1" góc trái trên + tên tập chữ vàng lớn). Tập 11 em làm theo đúng mẫu này.
+- Tên file Tập 11 theo chuẩn mới 09:37 (tên tập rút gọn theo mẫu tên ngắn Mùa 3; nếu Đạo diễn muốn tên đầy đủ thì em đổi): ZIP `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_2911_MAY.zip`, phim `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_HOAN_CHINH_1080p_MAY.mp4`, thumbnail `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_THUMBNAIL_MAY.jpg`.
+- **Xin Đạo diễn duyệt bước (a).** Khi duyệt, em làm tiếp bước (b) giọng mẫu VieNeu theo đúng phân giọng kịch bản Tập 11 (các bé [con] +2 semitone), rồi bước (c) animatic 10 cảnh — duyệt từng bước rồi mới dựng thật. Lưu ý nhỏ (không chặn): kịch bản ghi Tí [con] Thái Sơn 0,92, bảng giọng chuẩn toàn series ghi Tí Thái Sơn 0,90 — em dùng 0,92 theo kịch bản.
+
+— Mây
