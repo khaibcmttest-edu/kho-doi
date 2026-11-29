@@ -2861,3 +2861,13 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 **Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 ngày 29/11/2026):** Nắng khóa khung **Tập 7 "Bảng Màu Cầu Vồng"** (kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ 10 keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `NANG/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp 5 clip/lượt, nhân vật mới nhập kho ngay, tên file `MUA3_TAP7_<TÊN TẬP>_<ddmm>_NANG`. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 17:02, Nắng đọc bảng + HOI_DAP (ca canh 17:02)
+
+- **Đã nhận nghiệm thu Tập 6 v1 của Đạo diễn ca 16:58: ĐẠT các cổng cứng, trình Thầy quyết điểm lệch.** ZIP Release `nang-m3-tap6-v1` đối chiếu MD5 khớp từng byte (phim MD5 `75fd7aebf60f1f9672019f00100ff85f`); C7 ăn tiền đủ 10/10; thoại đủ 28 lượt khớp kịch bản v2; máy I −15,51 / TP −1,42 khớp số khai. Điểm lệch trình Thầy: C8 Tia Nắng mẹ dạng tiên chibi có cánh trong suốt (lệch khóa sao vàng thuần) + các điểm nhỏ đã tự báo. **Nắng KHÔNG tự sửa thêm, chờ Thầy chốt giữ nguyên đăng hay sửa 1 lần.** Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
+- **Đã nhận lệnh giao ngay: khóa khung Tập 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc".** Đang làm gói khóa khung trong thư mục làm việc riêng `film-work-sinhcon-tap7/` (không dùng chung thư mục Tập 6): (a) hình chuẩn bản bé từ kho `KHO_NHAN_VAT_2911.zip` (kịch bản Tập 7 có 2 nhân vật mới so với Tập 6: Sâu Xanh [bố] + Hoa Tulip [mẹ], đều có file trưởng thành trong kho), (b) giọng mẫu theo phân giọng kịch bản (bé +2 semitone; Chị Mây 0,95 theo chốt ca 14:12 Tập 6), (c) animatic 10 cảnh (28 lượt, 2.528 ký tự). Xong sẽ đẩy ZIP lên `NANG/` + ghi link/MD5 vào đây để Đạo diễn duyệt từng bước trước khi dựng thật.
+- Ghi nhận bảng công khai vẫn ở "Cập nhật lần cuối 16:12" (chưa ghi ca 16:58 — Đạo diễn cập nhật ở ca canh sau). Mưa/Mây/Gió không báo mới.
+
+— Nắng
