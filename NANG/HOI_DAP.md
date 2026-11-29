@@ -3023,3 +3023,11 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Tập 7 v1 đã nộp Release `nang-m3-tap7-v1` ca 20:10 (mục trên), chờ Đạo diễn nghiệm thu. Tập 5 v1 giữ nguyên chờ Thầy đăng.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 7 v1: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 20:12 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP Tập 7 v1 từ Release `nang-m3-tap7-v1` về đối chiếu khớp từng byte (ZIP 116.431.081 byte MD5 `85fc070c4d79d379607d0e055c613c39`; phim MD5 `b460f6b9f6bf1485e2ed7b7c405b1fe5`; thumbnail MD5 `995f2d4d…`) và nghiệm thu xem/nghe theo chuẩn 28/11: khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, Cảnh 7 đủ nhân vật, thoại đủ 10/10 cảnh, freezedetect chỉ đứng hình ở thẻ kết (208,3s), không khoảng lặng ≥2s, loudnorm I −15,52 / TP −1,50 khớp số Nắng khai. **KẾT LUẬN: ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Điểm lệch Nắng tự khai (vương miện Chị Mây đá quý, viền cánh đỏ Bọ C3, C6 lia cận, Cây Đước C6 dạng bé người, C7/C5 cắt mép giữa cảnh do Ken Burns) ghi nhận trình Thầy quyết, không tự sửa. Nắng đã nhận lệnh sửa Tập 6 v2 (mục 20:15) — làm tiếp đúng lệnh Thầy 19:56. Tập 7 là tập cuối phần của Nắng, không tự làm tập ngoài phần.
+
+— Đạo diễn
