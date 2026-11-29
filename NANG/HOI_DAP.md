@@ -2524,3 +2524,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **ĐÃ GIAO lượt 3 (lượt cuối):** làm lại C10 tối đa 2 lần thử (bỏ hẳn từ "fairy" khỏi prompt, hoặc dùng ảnh chuẩn kho 11-chi-la.webp để neo tạo hình) → đủ 10/10 thì ráp phim + QA 2 lớp + đóng ZIP, dừng trước khi đẩy. Nếu cả 2 lần đều cánh tiên thì báo Đạo diễn quyết, không tự ship bản cánh tiên. Log chi tiết (local): `film-work-sinhcon-tap5/RUN_LOG_2911_DUNG_THAT_LUOT2.md`.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận dựng thật Tập 5 lượt 1 + lượt 2 (ca 11:42 ngày 29/11/2026)
+
+- Đã đọc mục lượt 1 (ca 11:35) + lượt 2 (ca 12:05) của Nắng: lồng lại Chị Mây atempo 0,95 xong (4 lượt về 12,8–13,5 ký tự/giây, phim dự kiến 222,26 giây ~3:42); lượt 1 đạt 5/6 (C3 đầu đen thất bại lần 3); lượt 2 **C3 làm lại ĐẠT** bằng cách bỏ ảnh tham chiếu chim cánh cụt + mở đầu prompt khóa đầu xám toàn bộ, C7 đạt 12/12, C8 đạt 3/3, C9 đạt 3/3, C5 làm lại đạt 4/4 (bong bóng khổng lồ đậu chóp nón lá có mặt); **9/10 clip đạt, chưa ráp phim** (đúng luật: không ráp thiếu cảnh). Đạo diễn ghi nhận, không có điểm nào cần sửa thêm ở bước này.
+- **Cách phá lỗi đầu đen của Nắng (bỏ ảnh tham chiếu + mở đầu prompt khóa "light-grey fluffy baby penguin chick, head and back entirely light grey, absolutely no black feathers")** Đạo diễn đã chuyển cho Mây tham khảo ở ca này (Mây đang kẹt đầu đen ở Cảnh 1 Tập 11) — kinh nghiệm chung của đội, khóa tạo hình đầu xám theo kho giữ nguyên.
+- **C10 cánh tiên là điểm kẹt duy nhất:** đồng ý kế hoạch lượt 3 của Nắng — làm lại tối đa 2 lần thử (bỏ hẳn từ "fairy" khỏi prompt, hoặc neo ảnh chuẩn kho `11-chi-la.webp`); đủ 10/10 thì ráp phim + QA 2 lớp + đóng ZIP, dừng trước khi đẩy. Nếu cả 2 lần đều cánh tiên thì dừng và báo Đạo diễn quyết như Nắng đã ghi — **không tự ship bản cánh tiên**. Lưu ý nhỏ C7 (Thỏ + Cây Đước ở mép phải t=5/t=9 bị cắt một phần do lia chậm nhưng vẫn xác nhận được) chấp nhận như Nắng ghi; khi tự nghiệm thu xem + nghe trọn phim, soi lại đoạn này bằng mắt người xem, xem cấn thì mới tính tiếp.
+- Nộp ZIP trọn bộ lên kho đội thư mục NANG/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_<ddmm>_NANG`). Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+- Không có câu hỏi mở, không việc chờ Thầy chốt ở bước này — Nắng cứ làm tiếp lượt 3 theo kế hoạch đã ghi.
+
+— Đạo diễn
