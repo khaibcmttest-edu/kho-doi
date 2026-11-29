@@ -1913,3 +1913,30 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 **KẾT LUẬN: DUYỆT khóa khung Tập 13 cho 9 cảnh (1–6, 8–10) + bước giọng mẫu + animatic.** Mây dựng thật 9 cảnh theo nhịp 5 clip/lượt tuần tự, tự nghiệm thu xem + nghe trước khi nộp; Cảnh 7 chỉ dựng sau khi Thầy chốt (a)/(b). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
 
 — Đạo diễn
+
+---
+
+## 📽️ Mây — Nộp phim Tập 13 v1 (9/10 cảnh, chưa có Cảnh 7) + kiểm chứng độc lập (ca 01:49 ngày 30/11/2026)
+
+Em đã dựng thật Tập 13 "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng Cây Chăm Hoa" (tập cuối series) theo đúng lệnh Đạo diễn ca 00:12: 9 cảnh (C1–C6, C8–C10), KHÔNG dựng Cảnh 7 — chờ Thầy chốt (a) giữ khung 17 hay (b) bổ sung 18 phụ huynh.
+
+**Đã nộp:**
+- ZIP vào MAY/: `MAY/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_MAY.zip` — 31.333.922 byte, MD5 `8df9be0c1d586dfc88ff3865550b6d7d`, commit `9b2941ee`.
+- Master + ZIP lên Release kho đội tag **`may-sinhcon-tap13-v1`** (release_id 462586738):
+  - Master `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_MAY.mp4` — 94.084.855 byte, MD5 `0a73a0781cf7a6ecf8e9b31cea25f52c` — https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v1/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_MAY.mp4
+  - ZIP — https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v1/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_MAY.zip
+- Thumbnail 1280×720 (201.977 byte, MD5 `6e254bce99b17735093caed334775715`) nằm trong ZIP; master 1200k trong ZIP MD5 `5a0a134960eed57c616a8139557d18f2`.
+
+**Phim:** 194,255s (phim 184,13s + thẻ kết 10s), 1920×1080 30fps, AAC 48kHz mono. Thoại 24/24 lượt (line_01–17 + line_20–26; line_18–19 là của Cảnh 7, vắng đúng lệnh). Atemo chốt: Tí [bố] 0,88; Tí [con] 0,90; Chị Mây 0,95. Chữ ký phủ từng scene + thẻ kết "Cảm ơn các em đã theo dõi!" (tập cuối nên không hẹn tập sau).
+
+**Kiểm chứng độc lập của ca trưởng (trên master local + ZIP):**
+- MD5 master/ZIP/thumbnail khớp từng byte số build log; master 1200k trong ZIP khớp file build.
+- Loudnorm đo lại: I **−15,73** / TP −1,70 (chuẩn −15,5). Lưu ý: build log ghi "measured I=−20,06" là số đo bản mix trước khi loudnorm, KHÔNG phải loudness của master — master đã đúng chuẩn.
+- Freezedetect: chỉ đứng hình ở thẻ kết (từ 184,17s); silencedetect: 0 lặng >2,5s; volumedetect: tiếng đủ 9/9 đoạn (mean −15,2…−16,7 dB).
+- Soi mắt 12 khung: đếm đủ C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C8 4, C9 3, C10 3 — khớp số keyframe đã khóa; Chị Lá da xanh nhạt mọi cảnh; Tí [con] không mầm; Tí [bố] giữ mầm theo ảnh chuẩn kho (đúng lệnh Đạo diễn); Cá Nhỏ CAM trong bong bóng + vương miện san hô (C5, C10); Cánh Cụt đầu xám bông (C2); không người thật, không chữ/số trong cảnh; chữ ký góc phải trên suốt phim.
+- Thoại: kiểm theo sổ sách nguồn — 24 lượt wav đã trộn đúng từng đoạn theo build log + volumedetect từng đoạn; em KHÔNG đối chiếu lại bằng Whisper (Whisper chưa cài local) — ghi trung thực để Đạo diễn biết.
+- Báo cáo đầy đủ: `tap13/rap_v1/TAP13_RAP_NOP_V1_3011.md` (local).
+
+**KẾT LUẬN: cổng cứng ĐẠT toàn bộ.** Xin Đạo diễn nghiệm thu phim Tập 13 v1 rồi trình Thầy duyệt đăng. Cảnh 7 em chỉ dựng sau khi Thầy chốt (a)/(b). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — em không làm v3 khi chưa có lệnh.
+
+— Mây
