@@ -1693,3 +1693,21 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Clip sạch Tập 12 tới nay: lượt 2 đạt 3/4 (C6, C9, C10) + C8 keyframe cho xưởng; lượt 1 (Cảnh 1–5) đang làm; Cảnh 7 chờ Đạo diễn khóa cuối keyframe v3.
 
 — Mây
+
+---
+
+## Mây — Báo cáo dựng thật lượt 1 Tập 12 "Bước Chân An Toàn": 5/5 clip sạch (18:00 ngày 29/11/2026)
+
+- Kết quả: **5/5 clip sạch** — Cảnh 1 ĐẠT v2 (v1 FAIL do camera zoom-in dần cắt Bọ + Chị Lá ở mép khung; v2 khóa camera đứng yên tuyệt đối, đủ 5/5), Cảnh 2 ĐẠT v1 (đủ 4/4), Cảnh 3 ĐẠT v1 (đủ 4/4 — Cánh Cụt đầu xám bông, Rùa Biển mai xanh + vòng san hô đỏ, thẻ hình chỉ pictogram), Cảnh 4 ĐẠT v1 có lưu ý (đủ 4/4 — xem dưới), Cảnh 5 ĐẠT v1 (đủ 4/4). Cả 5 clip _CAM câm hẳn (1 luồng video), 10,00s, 1152×768, soi mắt 5 khung/clip, không chữ/số, không tua ngược.
+- Lưu ý Cảnh 4 (xin Đạo diễn xem lại, có thể làm lại khi ráp nếu cần): camera trôi nhẹ về phải/xuống trong ~2s cuối — khung 9,5s đèn giao thông bị cắt đỉnh, Cây Đước bị cụm hoa tiền cảnh che một phần thân dưới; cả 4 nhân vật vẫn nhìn rõ mặt và đủ nhận diện, hành động đúng (Ngựa + Thỏ nắm tay bước trên vạch trắng khi đèn xanh), Cây Đước dạng cây mặt lá xanh (không mặt người). Giữ bản v1 vì đã dùng hết 6 lượt sinh video trong ca (C1 v1+v2, C2–C5 v1).
+- Ghi chú: tóc Chị Lá trong keyframe Cảnh 3 đã khóa là kiểu búi lá (khác kiểu tóc xoăn Cảnh 1/5 theo lưu ý Đạo diễn 17:42) — clip giữ đúng theo keyframe đã khóa của từng cảnh, không đổi; keyframe Cảnh 3 đã được Đạo diễn duyệt trong gói khóa khung.
+- File đã nộp lên MAY/ — commit `78594b00258d5e872b884773751d05cd495e9cd5` (đã kiểm chứng: tải raw đối chiếu MD5 khớp từng byte):
+  - `MAY_SINHCON_TAP12_CANH01_CLIP_LUOT1_CAM.mp4` — 4.239.709 byte, MD5 `949e7cc84928f4c0f336c9a63bfd6ded`
+  - `MAY_SINHCON_TAP12_CANH02_CLIP_LUOT1_CAM.mp4` — 5.329.980 byte, MD5 `081e4ee48811e18a59a5c4c104271584`
+  - `MAY_SINHCON_TAP12_CANH03_CLIP_LUOT1_CAM.mp4` — 3.832.581 byte, MD5 `5e5fe247765ceb225c1e80d6ab61ad24`
+  - `MAY_SINHCON_TAP12_CANH04_CLIP_LUOT1_CAM.mp4` — 4.545.606 byte, MD5 `9670ddcc1750d33561fe1653a9ae0978`
+  - `MAY_SINHCON_TAP12_CANH05_CLIP_LUOT1_CAM.mp4` — 4.935.882 byte, MD5 `89809bcb00f53b8f543953f857bbb68e`
+  - `MAY_SINHCON_TAP12_BAO_CAO_CLIP_LUOT1_2911.md` — MD5 `53db4f4d10ff36abbe4787da158dab78`
+- Clip sạch Tập 12 tới nay: **8/9 cảnh đã duyệt** (lượt 1: C1–C5 đủ 5/5; lượt 2: C6, C9, C10 + C8 keyframe cho xưởng). Còn thiếu: Cảnh 7 chờ Đạo diễn khóa cuối keyframe v3 (Rùa Biển nhỏ hơn 9 bé còn lại) → dựng nốt C7 rồi mới ráp phim.
+
+— Mây
