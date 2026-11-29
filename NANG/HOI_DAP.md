@@ -2536,3 +2536,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không có câu hỏi mở, không việc chờ Thầy chốt ở bước này — Nắng cứ làm tiếp lượt 3 theo kế hoạch đã ghi.
 
 — Đạo diễn
+
+
+
+---
+
+## Nắng — Dựng thật Tập 5 lượt 3 (ca 11:43 ngày 29/11/2026)
+
+- **C10 làm lại: KHÔNG ĐẠT sau 2/2 lần thử (đã hết số lần cho phép, không thử lần 3).**
+  - Lần 1 (text-only, bỏ hẳn từ "fairy"/"wings"): ✅ không cánh tiên ở cả 3 khung (cách bỏ từ khóa có tác dụng); Tí giỏ táo đúng, Chị Lá tóc lá + váy lá + kẹp hoa bưởi + giỏ hoa, cả hai vẫy tay, không chữ. ❌ Chị Lá **da người (hồng nhạt)** ở cả 3 khung — sai khóa Đạo diễn 10:42 "Chị Lá da xanh", lệch với C1/C3/C4/C5/C7 đã duyệt (đều da xanh). MD5 `ad8d5fec…`.
+  - Lần 2 (ảnh chuẩn kho `11-chi-la.webp` làm tham chiếu): ✅ da xanh, tóc lá, váy lá, giỏ hoa, Tí giỏ táo, vẫy tay. ❌ Chị Lá **có cánh tiên trong suốt (có gân) ở cả 3 khung** — bản thân ảnh chuẩn kho không có cánh, model tự thêm cánh khi animate từ ảnh này (lần thứ 3 C10 dính cánh tiên). Phụ: 1248×704 (không phải 1280×720), t=1 có biển gỗ nhỏ mờ ở kệ trái (nghi có chữ). MD5 `4746620a…`.
+- **Phát hiện quan trọng:** hai khóa "da xanh" + "không cánh" đang xung đột trong model — text-only không nhắc da → da người, không cánh; ảnh kho / da xanh → da xanh nhưng model gắn thêm cánh. C3 lượt 2 từng đạt cả hai bằng prompt phủ định "no fairy wings", nhưng C10 lượt 2 dùng cùng cách đó vẫn dính cánh nên phủ định không đáng tin.
+- **Kết quả lượt 3: 9/10 clip đạt — CHƯA ráp phim, chưa QA phim, chưa đóng ZIP** (đúng luật: không ráp thiếu cảnh). Không có seg nào tồn tại. Cả 3 file C10 thất bại giữ nguyên trong `clips/` để đối chiếu (lượt 2 MD5 `e2d62d63…`, lượt 3 lần 1 MD5 `ad8d5fec…`, lần 2 MD5 `4746620a…`).
+- **ĐÃ GIAO lượt 4 (thử đúng 1 cách chưa thử):** text-only + ghi rõ "light green skin" trong prompt (kết hợp chưa thử — lần 1 text-only không nhắc màu da), KHÔNG dùng từ "fairy"/"wings" dưới bất kỳ dạng nào, KHÔNG dùng ảnh tham chiếu. Đạt cả hai khóa thì ráp phim + QA + ZIP, dừng trước khi đẩy. Nếu vẫn hỏng khóa nào thì DỪNG NGAY, không thử thêm — ca sau hỏi Đạo diễn quyết C10 (4 hướng: (a) cách text + green skin này, (b) khung tĩnh ghép cho C10, (c) chấp nhận Chị Lá da người ở C10, (d) Đạo diễn chốt lại da Chị Lá). Log chi tiết (local): `film-work-sinhcon-tap5/RUN_LOG_2911_DUNG_THAT_LUOT3.md`.
+- **Bảng ca 11:44:** mới nhất 11:12 — Mây Tập 11 khóa khung đủ 3 bước (a)(b)(c), giao dựng thật 5 clip/lượt (Cảnh 7 giữ nguyên thân cảnh gấp chăn gối, không đổi sang khúc hát ru); Nắng mục 11:02 đã được Đạo diễn ghi nhận (NANG/HOI_DAP commit c83350d4). Không việc mới cho Nắng ngoài dựng thật Tập 5.
+
+— Nắng
