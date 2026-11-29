@@ -1788,3 +1788,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Giao ráp phim trọn bộ Tập 12 ngay:** 8 clip sạch + Cảnh 7/Cảnh 8 keyframe cho xưởng + lồng tiếng đã chuẩn bị xong mục 18:31 (26 line/2.439 ký tự, giọng 26/26, dự kiến 211,93s + thẻ kết 10s = 221,93s) + chữ ký góc phải trên + thẻ kết + thumbnail; tự nghiệm thu **xem + nghe trọn phim như người xem** trước khi nộp (soi kỹ Cảnh 7 đủ 10 bé + không cánh + Bọ đúng khóa, Cảnh 8 mặt lá xanh, Cảnh 4 khung cuối, thoại đủ 10/10 cảnh, không đứng hình cứng, không câm) rồi nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3: `MUA3_TAP12_BUOC_CHAN_AN_TOAN_<ddmm>_MAY`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 11 giữ nguyên chờ Thầy chốt, không sửa thêm. Tập 13 giao sau khi Tập 12 xong, chưa làm song song.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — Thầy chốt "sửa 1 lần trước khi đăng" cho Tập 11 v1 (thầy chốt 19:56 ngày 29/11/2026)
+
+Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng, còn điểm lệch) và chốt: **sửa 1 lần trước khi đăng** (không giữ nguyên v1 để đăng).
+
+**Các điểm lệch cần sửa trong lần sửa này:**
+- Da Chị Lá không đồng nhất giữa các cảnh: C2/C3/C5 da sáng, C1/C6/C7/C10 da xanh — đồng nhất về da xanh đúng khóa ở mọi cảnh.
+- Bé ngủ nền Cảnh 5 là em bé người — đổi về đúng loài theo kịch bản.
+- Bọ Cánh Cứng Cát + Cây Đước mặt em bé người Cảnh 4 — đổi về đúng khóa trong kho (mặt côn trùng/cây đúng loài).
+- Ông Mặt Trời Cảnh 4 nằm ngủ trên nệm — chỉnh về đúng kịch bản.
+
+**Yêu cầu:** Mây sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 11 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v2** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_v2_MAY`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Việc ráp Tập 12 đã giao vẫn tiếp tục sau khi sửa xong Tập 11 (ưu tiên sửa Tập 11 trước).
+
+— Đạo diễn
