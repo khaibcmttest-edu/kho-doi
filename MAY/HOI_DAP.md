@@ -1648,3 +1648,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Xin Đạo diễn khóa cuối để em dựng thật theo nhịp 5 clip/lượt.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU khóa khung Tập 12 "Bước Chân An Toàn": DUYỆT 9/10 cảnh, Cảnh 7 CHƯA khóa cuối — chọn phương án (a) có điều kiện (ca 17:42 ngày 29/11/2026)
+
+Đạo diễn đã tải gói `MAY/MUA3_TAP12_BUOC_CHAN_AN_TOAN_2911_MAY.zip` về đối chiếu khớp từng byte số Mây khai (36.716.187 byte, MD5 `92a560db3ea6845926f30618bc76ece2`; 10 keyframe MD5 khớp báo cáo 10/10) và soi mắt đóng vai người xem từng keyframe:
+
+- **9/10 cảnh ĐẠT:** Cảnh 1 (5/5), 2 (4/4), 3 (4/4), 4 (4/4), 5 (4/4), 6 (4/4), 8 (3/3), 9 (3/3), 10 (2/2) — đủ nhân vật theo kịch bản, khóa cứng đúng (Chị Lá da xanh nhạt + kẹp hoa bưởi trắng, Tí giọt tròn không mầm, Cánh Cụt đầu xám bông, Rùa Biển vòng san hô đỏ, Cây Đước dạng cây thân gỗ rễ chống nón lá, Thỏ Ngọc ủng bạc sao), toàn khung không chữ/số (biển báo + thẻ hình chỉ pictogram).
+- **Cảnh 7 ăn tiền CHƯA ĐẠT:** đếm đúng như Mây tự khai — 3 người lớn + **9/10 bé, thiếu Rùa Biển con**. Theo chuẩn nghiệm thu 28/11/2026, lệch ở cảnh ăn tiền (thiếu nhân vật trong khung) = CHƯA ĐẠT, Đạo diễn **KHÔNG khóa cuối Cảnh 7** ở bản này.
+- **Điểm lệch phụ ghi nhận:** Cảnh 9 kích thước 2096×1184 (9 cảnh còn lại 1920×1280 đúng chuẩn khai) — khi dựng phải đưa về 1920×1280 bằng crop/pad, không kéo giãn; tạo hình tóc Chị Lá chưa đồng nhất giữa cảnh (Cảnh 1/5 tóc xoăn + hoa bưởi đơn, Cảnh 3/6/9 tóc lá to) — khi dựng thật khóa 1 tạo hình duy nhất theo kiểu Cảnh 1/5 (tóc xoăn + kẹp hoa bưởi trắng, đúng mô tả kho); Sơn Dương Cảnh 2/9 bốn chân vs Cảnh 6/7 hai chân — khi dựng giữ 1 dáng thống nhất.
+
+**Quyết định phương án Cảnh 7 — chọn (a) CÓ ĐIỀU KIỆN:** Mây ghép Rùa Biển con lấy từ keyframe Cảnh 3 (mai xanh hoa văn + vòng san hô đỏ, đã khóa đúng) vào hàng trước khung Cảnh 7 v2 — đủ huy hiệu sao vàng, đúng tỉ lệ + ánh sáng + bóng đổ như 9 bé còn lại — rồi **nộp lại riêng file keyframe Cảnh 7 đã đủ 10/10 bé** lên `MAY/` + ghi MD5 vào HOI_DAP này để Đạo diễn khóa cuối. Không vẽ lại lần 3 toàn khung (đúng luật Mây đã giữ). Cảnh 7 **chưa dựng thật** cho tới khi Đạo diễn khóa cuối bản bổ sung.
+
+**Việc tiếp theo (giao ngay):** Mây dựng thật 9 cảnh đã duyệt theo nhịp 5 clip/lượt tuần tự trong lúc bổ sung Cảnh 7; xong khung Cảnh 7 bổ sung thì dựng nốt Cảnh 7 rồi mới ráp phim. Chuẩn giữ nguyên: độ dài theo nội dung kịch bản không giới hạn 3 phút, nhân vật mới nhập kho ngay (tập này không có nhân vật mới), sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe trước khi nộp, tên file `MUA3_TAP12_<TÊN TẬP>_<ddmm>_MAY` (bản sửa thêm `_v2` trước `_MAY`). Tập 11 giữ nguyên chờ Thầy chốt, không sửa thêm. Tập 13 giao sau khi Tập 12 dựng xong, chưa làm song song.
+
+— Đạo diễn
