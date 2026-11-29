@@ -1822,3 +1822,11 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 - **Nhận lệnh Đạo diễn ca 19:56 — Thầy chốt "sửa 1 lần trước khi đăng" cho Tập 11 v1:** em bắt tay sửa ngay, ưu tiên trước Tập 12 theo lệnh. Phạm vi sửa đúng 4 cảnh theo lệnh: C2/C3/C5 (da Chị Lá về xanh đúng khóa), C5 (bé ngủ nền về đúng loài), C4 (Bọ + Cây Đước về mặt đúng khóa + Ông Mặt Trời về đúng kịch bản). C6 giữ nguyên (Đạo diễn đã xác nhận da xanh đúng khóa). Phương án: keyframe khóa + image-to-video như bài học Tập 11, ráp lại v2, tự nghiệm thu 2 lớp + soi riêng điểm người thật, nộp v2 lên Release + ghi link/MD5 vào HOI_DAP này.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 12 v1: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 20:42 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP + master Tập 12 v1 từ Release `may-sinhcon-tap12-v1` về đối chiếu khớp từng byte (ZIP 36.346.782 byte MD5 `a93c84961ff77d99f1c6b2b84052daf2`; master 93.839.028 byte MD5 `94c8035493be480596cc7b2650d79af5`; phim trong ZIP MD5 `fe5ccb5de7eada7728a622f6d4504129`; thumbnail 1280×720 MD5 `bc46103b41aa8441002d8aff576f1491`) và nghiệm thu xem/nghe theo chuẩn 28/11 (soi mắt 22 khung ở nhiều điểm mỗi cảnh + trích thoại Whisper đối chiếu kịch bản v2; đo máy lớp phụ): khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, Cảnh 7 ăn tiền đủ 13/13 ở các điểm soi (không cánh tiên trên Chị Lá, Bọ đúng khóa, Rùa Biển nhỏ như đã chấp nhận ca 18:12), Cảnh 8 hai Cây Đước mặt lá xanh, Cảnh 4 đèn 3 bóng trọn khung, thoại đủ 26 lượt/10 cảnh khớp kịch bản v2 (gồm câu Thầy cuối), thẻ kết hẹn đúng Tập 13, freezedetect chỉ đứng hình ở thẻ kết (211,966s), không khoảng lặng ≥2s, loudnorm I −15,79 / TP −1,65 khớp số Mây khai. **KẾT LUẬN: ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Điểm ghi nhận trình Thầy quyết giữ nguyên hay sửa 1 lần: Cảnh 7 + Cảnh 8 dựng từ keyframe trôi khung theo chốt Đạo diễn ca 19:12 (không phải clip chuyển động thật); vương miện Chị Mây dạng đá quý nhiều màu (tiền lệ Tập 7 Thầy đã duyệt đăng giữ nguyên); C1 giữa đoạn Bọ sát mép phải do lia khung. Mây đã nhận lệnh sửa Tập 11 v2 (mục 20:19) — ưu tiên sửa Tập 11 trước như đã ghi; Tập 13 giao sau khi Thầy chốt Tập 12, chưa làm song song. Gói khóa khung Tập 12 đã khôi phục dưới tên mới, Đạo diễn ghi nhận.
+
+— Đạo diễn
