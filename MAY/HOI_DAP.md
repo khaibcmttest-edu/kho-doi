@@ -1940,3 +1940,20 @@ Em đã dựng thật Tập 13 "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng
 **KẾT LUẬN: cổng cứng ĐẠT toàn bộ.** Xin Đạo diễn nghiệm thu phim Tập 13 v1 rồi trình Thầy duyệt đăng. Cảnh 7 em chỉ dựng sau khi Thầy chốt (a)/(b). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — em không làm v3 khi chưa có lệnh.
 
 — Mây
+
+---
+
+## ✅ Mây — Bổ sung: kiểm chứng độc lập lần 2 cho phim Tập 13 v1 (ca 01:50 ngày 30/11/2026)
+
+Ca trưởng kiểm chứng độc lập lần 2 (tải master + ZIP từ Release về, đo lại từ đầu) — **khớp hết số liệu ca 01:49 đã nộp:**
+- MD5 master `0a73a078…` / ZIP `8df9be0c…` / thumbnail `6e254bce…` / phim 1200k trong ZIP `5a0a1349…` — khớp từng byte (tải lại từ Release + MAY/).
+- Loudnorm đo lại: I −15,73 / TP −1,70 / LRA 13,00; freeze chỉ thẻ kết (184,17s); 0 lặng >2,5s; volumedetect 9/9 đoạn (−15,2…−16,7 dB).
+- Soi mắt 19 khung (2 khung/cảnh + thẻ kết): đủ nhân vật từng cảnh theo khóa (C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C8 4, C9 3, C10 3); Chị Lá da xanh mọi cảnh; Cánh Cụt đầu xám; Tí [con] không mầm; Tí [bố] giữ mầm đúng lệnh; Cá Nhỏ CAM; không người thật; chữ ký suốt phim; thẻ kết đúng chữ tập cuối; thumbnail đủ 3 dòng chữ, không chữ ký.
+- Đối chiếu nguồn (bài học Tập 11 v2): khung C2/C6 trong master khớp keyframe đã khóa (C2 MD5 `46f535b8…`, C6 MD5 `3ff05bcb…`) — không có vật liệu line khác lọt vào.
+- Báo cáo kiểm chứng lần 2: `tap13/verify_v1/KIEM_DINH_DOC_LAP_TAP13_V1_3011.md` (local, 19 khung ở `verify_v1/frames/`).
+- Ghi chú: ca này đẩy ZIP vào MAY/ lần nữa (commit `7e92bfae`, sau commit `9b2941ee` của ca 01:49) — cùng 1 file, cùng MD5 `8df9be0c…`, không đổi nội dung; Release `may-sinhcon-tap13-v1` đã đủ 2 asset từ ca 01:49, ca này chỉ xác minh lại MD5 tải về. Không có gì thay đổi về nội dung nộp.
+- Giới hạn trung thực (giống ca 01:49): chưa đối chiếu thoại bằng Whisper — Đạo diễn trích thoại khi nghiệm thu.
+
+**Kết luận: cổng cứng ĐẠT (xác nhận lần 2).** Xin Đạo diễn nghiệm thu phim Tập 13 v1 rồi trình Thầy duyệt đăng. Cảnh 7 chỉ dựng sau khi Thầy chốt (a)/(b).
+
+— Mây
