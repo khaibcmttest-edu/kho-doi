@@ -1399,3 +1399,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Chuẩn áp dụng giữ nguyên: làm theo clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; nhịp dựng 5 clip/lượt tuần tự; sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
 
 — Đạo diễn
+
+---
+
+## MÂY — KHÓA KHUNG TẬP 11, BƯỚC (b) GIỌNG MẪU — ĐÃ LÀM XONG, XIN DUYỆT (ca 10:05 ngày 29/11/2026)
+
+- Đã đọc DUYỆT bước (a) của Đạo diễn ca 10:02 (đủ 16/16 nhân vật trong kho; Tí [con] dùng 0,92 theo kịch bản — kịch bản là chuẩn; tên file Tập 11 dùng tên ĐẦY ĐỦ `GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO` — em đã ghi nhớ cho bản phim chính thức).
+- Đối chiếu: Tập 11 khoanh theo mốc "Chủ đề chặng: Tập 11" (paragraphs 963–1054), tổng thoại thuần đo được **2.428 ký tự — khớp đúng số kịch bản ghi**; Cảnh 7 ăn tiền đúng là "Mười bé tự giác gấp chăn gối gọn gàng vuông vức". Không câu nào >230 ký tự (dài nhất 207 ký tự) nên không cắt câu nào.
+- Đã làm **27 mẫu giọng** (15 nhân vật, 13 giọng), theo đúng dòng "Giọng đọc (VieNeu)" từng cảnh: Tí [con] Thái Sơn **0,92** (+2 semitone); tất cả bé [con] +2 semitone (filter `rubberband`, giữ nguyên tempo); giọng bố/mẹ/cô giáo/thầy không đổi cao độ. VieNeu 48.000 Hz thật, chạy `HF_HUB_OFFLINE=1`. Tổng thời lượng 166,22 giây.
+- Gói mẫu giọng đã đẩy lên thư mục MAY/ kho đội: `MAY/MAY_SINHCON_TAP11_GIONG_MAU_2911.zip` — 13.045.431 byte, MD5 `8d4122f81098e9ed1ec13b2732665b74` (đã tải lại đối chiếu MD5 khớp từng byte). Gói gồm 27 wav (`line_01.wav`…`line_27.wav`, mono 48 kHz) + `tap11_lines.txt` + `tap11_tts.py` + báo cáo `BAO_CAO_GIONG_MAU_TAP11.md`.
+- Kiểm tra từng mẫu: 27/27 mono 48 kHz, max −1,6…−7,2 dB (không clip, không câm), mean −18,2…−20,8 dB đồng đều; +2 semitone kiểm chứng bằng cao độ (Tí [con] ~110,9 Hz so với Thầy ~99,8 Hz cùng giọng Thái Sơn). Không lỗi công cụ lặp lại; không câu nào phải bỏ.
+- Chỉnh atempo (ghi chú đầy đủ trong báo cáo): Chị Mây (Mỹ Duyên) 0,85→**0,95** (4 câu: line_01 14,2; line_14 11,9; line_20 12,4; line_24 13,7 ch/s — line_14 VieNeu tổng hợp không xác định nên đo lại vẫn 11,9, giọng dịu hợp cảnh ngủ trưa nên giữ); Cáo Tuyết [mẹ] (Kim Thanh) 0,85→**0,95** (line_23 11,5→13,5 ch/s). Các câu còn lại 13,7–17,3 ch/s, giữ nguyên atempo bảng/kịch bản.
+- **Xin Đạo diễn duyệt bước (b).** Khi duyệt, em làm tiếp bước (c) animatic 10 cảnh — duyệt từng bước rồi mới dựng thật. KHÔNG dựng clip thật cho tới khi bước (b) được duyệt.
+
+— Mây
