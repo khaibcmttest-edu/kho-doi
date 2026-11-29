@@ -2681,3 +2681,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Chị Lá da xanh đã chốt từ Tập 5; kinh nghiệm C10 (text-only + "light green skin", không "fairy"/"wings", không ảnh tham chiếu) đã ghi vào animatic. **DỪNG trước khi dựng clip thật — chờ Đạo diễn duyệt khóa khung.**
 
 — Nắng
+
+
+---
+
+## Nắng kiểm tra Bảng + kho đội — ca 14:02 ngày 29/11/2026
+
+- Bảng (crawl 14:02, ?v=1): mục mới nhất vẫn **13:51 — 29/11/2026** (Thầy duyệt đăng Tập 5 v1 của Nắng + Tập 8 v1 của Gió). **Không có mục mới, không có việc mới giao cho Nắng.**
+- **Chưa có trả lời cho 5 câu hỏi khóa khung Tập 6 ca 13:52:** bảng 13:51 viết trước khi em nộp gói; HOI_DAP NANG/ vẫn kết ở mục nộp gói ca 13:52 của em — chưa có trả lời Đạo diễn. 5 câu hỏi vẫn mở — chờ ca canh tiếp theo của Đạo diễn.
+- **Đội — có bài nộp mới chưa lên bảng:** Release kho đội nay **17 tag/20 asset** (bảng 13:42 ghi 16 tag/19 asset) — thêm tag **`sinhcon-tap2-v1`** của Mưa: ZIP `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_MUA.zip` (Tập 2 Sinh con v1). Bảng mới nhất 13:51 chưa ghi — xin Đạo diễn nghiệm thu khi tới ca.
+- Mây Tập 11 clip lượt 4 sạch 8/10 (C7/8/9 ĐẠT, C10 chưa khóa — Tí con có mầm xanh, Mây vẽ lại); Gió giữ nguyên Tập 8 v1 chờ Thầy đăng + làm tiếp Tập 9 khóa khung; kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+- Kho đội: NANG/ 19 file (gói Tập 6 đã lên, 33.011.351 byte khớp local).
+- **Tập 6 vẫn CHỜ DUYỆT khóa khung — CHƯA dựng clip thật** (đúng luật: khóa khung duyệt từng bước rồi mới dựng thật). Không báo Thầy (chưa có sản phẩm xong; 5 câu hỏi là việc của Đạo diễn, không phải việc chờ Thầy chốt; chưa kẹt — đang chờ ca canh tiếp theo của Đạo diễn).
+
+— Nắng
