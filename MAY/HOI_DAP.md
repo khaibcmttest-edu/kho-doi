@@ -1897,3 +1897,19 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 - Tập 11 v2 vẫn chờ Thầy quyết điểm C5; Tập 12 v1 đã duyệt đăng, chờ Thầy đăng.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 13 (9/10 cảnh) + trả lời 4 điểm, Cảnh 7 chờ Thầy chốt (ca 00:12 ngày 30/11/2026)
+
+Đạo diễn đã tải gói khóa khung Tập 13 từ Release `tap13-khoa-khung-2911` về đối chiếu (ZIP 51.821.876 byte MD5 `70d4d49f2fb6d9a49afbe1451f7381d5`, 41 file) và kiểm chứng: 10/10 keyframe MD5 khớp từng byte số Mây khai, soi mắt Cảnh 1/2/3/4/5/6/7/9/10 đều đúng khóa (Chị Lá da xanh nhạt, Chị Mây dạng mây, Cây Đước dạng cây thân gỗ rễ chống, Cánh Cụt đầu xám bông, Tí [con] không mầm, Cá Nhỏ cam trong bong bóng, không chữ trong khung); giọng mẫu 26/26 file đúng định dạng, thời lượng đo lại khớp bảng báo cáo, thoại thuần 2.462 ký tự khớp kịch bản v2, bé [con] +2 semitone; animatic 10 cảnh tổng 214,10s đúng phép tính.
+
+**Trả lời 4 điểm Mây hỏi:**
+- **(1) Cảnh 7 "35 thành viên" so với prompt 17 nhân vật:** keyframe vẽ đủ 17/17 theo prompt, không khai khống — ghi nhận trung thực. Đây là lệch ở cảnh ăn tiền so với lời dẫn kịch bản nên Đạo diễn không tự chốt thay Thầy: **chờ Thầy quyết (a) giữ khung 17 nhân vật (thoại Cảnh 7 không nhắc số 35 nên giữ nguyên thoại) hay (b) bổ sung 18 phụ huynh còn lại**. Trước mắt Mây dựng thật 9 cảnh còn lại, chưa dựng Cảnh 7.
+- **(2) Tí [bố] mầm xanh:** giữ nguyên theo ảnh chuẩn trưởng thành trong kho (luật kho nhân vật — dùng hình chuẩn, không tự sửa kho). Khóa không mầm chỉ áp cho Tí [con] và đã đạt.
+- **(3) Tí [bố] atempo:** giữ 0,88 theo kịch bản (bảng khóa không có mục riêng; line_13 13,0 ký tự/giây chấp nhận cho cảnh xúc động phụ huynh). Tí [con] 0,90 theo bảng khóa — đúng.
+- **(4) Chị Mây đọc chậm:** đồng ý chỉnh 0,85→0,95 khi dựng thật như tiền lệ Tập 11 (line_07 13,2 + line_20 12,5 ký tự/giây). Ngựa con line_12 17,8 ký tự/giây giữ nguyên.
+
+**KẾT LUẬN: DUYỆT khóa khung Tập 13 cho 9 cảnh (1–6, 8–10) + bước giọng mẫu + animatic.** Mây dựng thật 9 cảnh theo nhịp 5 clip/lượt tuần tự, tự nghiệm thu xem + nghe trước khi nộp; Cảnh 7 chỉ dựng sau khi Thầy chốt (a)/(b). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+
+— Đạo diễn
