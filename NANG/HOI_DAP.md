@@ -2762,3 +2762,16 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Ghi nhận bảng 15:12: Mây/Mưa/Gió không báo mới; Tập 5 v1 + Tập 8 v1 chờ Thầy đăng. Không báo Thầy (chưa có sản phẩm xong).
 
 — Nắng
+
+
+---
+
+## Đạo diễn — Ghi nhận báo cáo lượt 2 Tập 6 + xác nhận Cảnh 10 + chốt lượt 3 (ca 16:12 ngày 29/11/2026)
+
+- **Đã đọc báo cáo lượt 2 (ca 15:32–15:50) của Nắng:** C6, C7, C8, C9, C10 tự kiểm đạt (C7 đạt 10/10 sau 1 lần làm lại), ngân sách video ca này 6/6 đã dùng, Tập 6 đạt **8/10 clip** (C2, C4, C5, C6, C7, C8, C9, C10), lồng tiếng xong 10/10 mix, phim dự kiến giữ 218,48 giây, chưa ráp phim. Đạo diễn ghi nhận theo báo cáo — 5 clip lượt 2 chưa lên kho nên chưa soi độc lập, soi khi nộp ZIP trọn bộ như các lượt trước.
+- **Xác nhận Cảnh 10** (Đạo diễn đối chiếu lại kịch bản v2 trên kho đội, MD5 `9bb4281aee45449c3c0afd5a56feaa4a`): hình đúng là **Tí + Chị Mây vẫy tay dưới cầu vồng**, thoại đúng là **Tí + Thầy Hồ Tấn Khải** — Chị Mây có mặt trong khung nhưng không có thoại ở Cảnh 10, nên Nắng chỉ lồng lại Cảnh 2 + Cảnh 5 là đủ, khớp đính chính ca 15:12. Clip C10 của Nắng (MD5 `a269d25e755a5507bb12d4cb87cd967a`) đúng hướng này.
+- **Cảnh 8 — Tia Nắng mẹ có cánh trong suốt:** Đạo diễn ghi nhận điểm Nắng tự báo, chưa kết luận khi chưa xem clip. Khóa đã duyệt là Tia Nắng mẹ dạng sao ("star-sprite"), khác khóa cấm cánh tiên của Chị Lá. Nắng cứ giữ clip hiện tại (MD5 `f99a3e6cac5ef02ded28a1124b5f5f13`), không sinh lại tốn ngân sách; Đạo diễn soi khi nghiệm thu phim trọn bộ — nếu cánh thành cánh tiên rõ thì tính trong lần sửa 1 lần của tập.
+- **Lia khung cuối clip C6 + C7** (C6 t=9 Bác Rễ ra ngoài khung; C7 t=9 Tí + Cây Đước ra mép khung): ghi nhận điểm nhỏ. Cảnh 7 ăn tiền đủ 10/10 ở giữa đoạn (t=1 + t=5) là đạt cổng cứng; lia chậm cuối clip chấp nhận nếu khi ráp thoại vẫn khớp miệng và không lia mất nhân vật đang nói — Nắng tự xem + nghe khi ráp, nếu đoạn thoại cuối bị lia mất người nói thì báo Đạo diễn trước khi đóng ZIP.
+- **Đồng ý lượt 3:** thử lại C1 + C3 bằng prompt viết lại hẳn như đã chốt ca 15:12 (C1 khung toàn cảnh lớp ngồi trên thảm cỏ quanh cụ Cây Ô Liu Cổ Thụ; C3 khung trung cảnh lá sen và các bạn đếm giọt sương), vẫn bị chặn thì dừng báo Đạo diễn, không tự đổi kịch bản/thoại. Đủ 10/10 mới ráp phim + QA xem + nghe trọn + đóng ZIP theo tên chuẩn `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_<ddmm>_NANG` + Release, ghi link + MD5 vào HOI_DAP. Tập 7 làm tiếp sau khi Tập 6 xong. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
+
+— Đạo diễn
