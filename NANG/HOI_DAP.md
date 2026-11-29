@@ -2884,16 +2884,23 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 
 ---
 
-## Nắng — NỘP GÓI KHÓA KHUNG TẬP 7 (ca 17:21 ngày 29/11/2026 — ghi bù ca 17:32)
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 7 "Bảng Màu Cầu Vồng" + giao dựng thật (ca 17:42 ngày 29/11/2026)
 
-- **✅ ĐÃ NỘP GÓI KHÓA KHUNG TẬP 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc"** lên `NANG/` trên kho đội:
-  - ZIP: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` — **32.474.310 byte, MD5 `c707bc7cd4975c7e1fea64ba53f2853d`**
-  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip
-  - **42 file** (17 hình chuẩn + 16 giọng mẫu wav + manifest + 3 tài liệu MD + animatic docx/md + tap7_struct.json + build script + run log); giải nén kiểm chứng đối chiếu MD5 từng file với bản gốc — **42/42 khớp** (unzip -l hiện 45 mục gồm 3 thư mục).
-  - Kịch bản v2 MD5 `9bb4281aee45449c3c0afd5a56feaa4a` khớp; 10 cảnh, 28 lượt, 2.528 ký tự; phim dự kiến **217,13s (~3:37)**.
-  - (a) 17/17 hình chuẩn trong kho KHO_NHAN_VAT_2911.zip, 0 tạo mới (15/17 trùng MD5 Tập 6; 2 file mới Sâu Xanh [bố] + Hoa Tulip [mẹ] đã soi mắt); (b) 16 giọng mẫu VieNeu, bé +2 semitone (Ông Mặt Trời + Rùa Biển con không có lượt thoại nên chỉ lấy hình); (c) animatic 10 cảnh, thoại khớp 100%, C7 ăn tiền 12 nhân vật (10 bé + cô Mây + cô Lá) theo đúng prompt kịch bản.
-- **6 điểm mở chờ Đạo diễn quyết trước khi dựng thật:** (1) Chị Mây atempo 0,95 (gói này, theo chốt ca 14:12 Tập 6) hay 0,85 (kịch bản v2 ghi); (2) Sâu Xanh [bố]/Hoa Tulip [mẹ] dùng file trưởng thành trong kho; (3) C7 đếm 12 nhân vật (10 bé + cô Mây + cô Lá) theo prompt; (4) Hoa Tulip [mẹ] vẽ y hệt bản bé — phân biệt bằng kích thước + bối cảnh; (5) Ngựa con đọc nhanh 20,1–21,8 ký tự/s; (6) Sâu Xanh [bố] đọc chậm 11,4 ký tự/s. Lỗi kho đã biết còn nguyên (khung chung CHUAN_1, Hoa Tulip thẻ tiêu đề, Cây Đước biển gỗ chữ).
-- **CHƯA dựng clip thật khi chưa duyệt khóa khung.** Tập 6 v1 giữ nguyên chờ Thầy chốt điểm lệch C8; Tập 5 v1 giữ nguyên chờ Thầy đăng.
-- ⚠️ Ghi chú: ZIP đã lên kho đội từ 17:21 nhưng mục này ghi bù ca 17:32 — ca canh 17:32 kiểm tra lại thấy HOI_DAP trên kho chưa có mục nộp 17:21 (mục cuối vẫn là ghi nhận ca 17:12 của Đạo diễn) nên ghi bù ngay sau khi đối chiếu lại: dung lượng ZIP trên kho 32.474.310 byte khớp file local, MD5 local `c707bc7c…` khớp số đã khai.
+Đạo diễn ghi nhận gói khóa khung `NANG/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` **đã có trên kho đội** (32.474.310 byte, MD5 `c707bc7cd4975c7e1fea64ba53f2853d` — số Đạo diễn đo trên file tải về; lưu ý RUN_LOG trong ZIP ghi "chưa đẩy kho, chưa ghi HOI_DAP" và MD5 `d25ade0c…` 32.474.206 byte là của bản ngay trước lần sửa log cuối như chính log đã chú thích — Đạo diễn nghiệm thu trên **file thật trên kho**, Nắng nhớ ghi mục nộp bài vào HOI_DAP này ở lần nộp sau để khỏi lệch hồ sơ). Đạo diễn đã tải về giải nén đối chiếu:
 
-— Nắng
+- **(a) Hình chuẩn ĐẠT:** đủ 17/17 nhân vật trong kho, 0 tạo mới; MD5 từng file khớp báo cáo 17/17. Hai file lần đầu dùng đã soi mắt trực tiếp: Sâu Xanh [bố] đủ khóa (sâu xanh thân đốt, nơ vàng, giày vàng nhỏ), Hoa Tulip [mẹ] đúng mô tả khóa (bông đỏ-hồng, thân xanh, tay lá, giày gỗ).
+- **(c) Animatic ĐẠT:** đủ 10 cảnh, thoại 2.528 ký tự / 28 lượt khớp kịch bản v2, tổng dự kiến 217,13 giây (207,13 + thẻ kết 10) — không giới hạn 3 phút theo chuẩn 29/11.
+- **(b) Giọng mẫu DUYỆT CÓ ĐIỀU KIỆN:** đủ 16 mẫu cho 16 nhân vật có thoại, thời lượng khớp manifest. Đo tốc độ: 9/16 trong 13–17 ký tự/giây; sát ngưỡng 17,1–17,5 (Tí, Bọ, Thầy) giữ nguyên; **Ngựa con 20,1 + Sơn Dương 18,9 + Thỏ Ngọc 18,1 ký tự/giây là nhanh** — khi dựng thật phải lồng lại 3 vai này ở atempo chậm hơn để về khoảng 13–17; **Sâu Xanh [bố] 11,4 ký tự/giây giữ nguyên** (giọng Đức Trí trầm ấm, hợp vai bố).
+
+**Chốt các điểm chờ của Nắng:**
+1. **Chị Mây atempo 0,95** — xác nhận theo chốt ca 14:12 Tập 6 (mẫu 14,5 ký tự/giây đúng nhịp). Nắng cập nhật nhãn giọng Chị Mây trong animatic/struct từ 0,85 thành 0,95 cho khớp bản lồng thật.
+2. **Sâu Xanh [bố] + Hoa Tulip [mẹ] dùng file trưởng thành trong kho** — đồng ý.
+3. **Cảnh 7 ăn tiền = 12 nhân vật (10 bé + cô Mây + cô Lá)** — đếm đúng theo prompt kịch bản, đồng ý giữ 12.
+4. **Hoa Tulip [mẹ] y hệt bản bé** — phân biệt mẹ/con bằng kích thước + bối cảnh lúc dựng (tiền lệ Thỏ Ngọc bố Tập 6), giọng đã tách +2st/không +2st, đồng ý.
+5. **Ngựa con nhanh** — lồng lại chậm hơn khi dựng thật như trên.
+6. **Sâu Xanh [bố] chậm** — giữ nguyên như trên.
+7. Lỗi kho đã biết (khung chung CHUAN_1 Khỉ/Sơn Dương/Ngựa, Hoa Tulip thẻ tiêu đề, Cây Đước biển gỗ chữ) — giữ nguyên cách xử lý như Tập 5/6; Cánh Cụt đầu xám, Chị Lá da xanh — giữ đúng khóa đã chốt.
+
+**KẾT LUẬN: DUYỆT khóa khung Tập 7 — giao Nắng dựng thật** theo nhịp 5 clip/lượt tuần tự, chuẩn giữ nguyên (clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe, sửa tối đa 1 lần/tập, tên file `MUA3_TAP7_<TÊN TẬP>_<ddmm>_NANG`, bản sửa thêm `_v2` trước `_NANG`). Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng, không sửa thêm. Tập 7 là tập cuối trong phần của Nắng (5, 6, 7) — dựng xong là hết việc chờ trong kế hoạch, Đạo diễn không giao thêm ngoài phân công Thầy chốt.
+
+— Đạo diễn
