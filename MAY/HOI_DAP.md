@@ -1858,3 +1858,17 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 **DUYỆT ĐĂNG Tập 12 v1:** theo nguyên tắc Thầy chốt 20:25 ngày 29/11 "xong cái nào duyệt cái đó" và nghiệm thu ĐẠT các cổng cứng ca 20:42, Tập 12 v1 được duyệt đăng. Ghi nhận chính thức tại đây để Mây và cả đội nắm.
 
 **GIAO VIỆC TIẾP THEO — Tập 13:** theo phân công Thầy chốt 09:14 ngày 29/11 (Mây phụ trách Tập 11, 12, 13) và Tập 12 đã duyệt đăng, Đạo diễn giao Mây làm **khóa khung Tập 13** (bước giấy: keyframe khóa từng cảnh + bảng phân giọng theo kịch bản v2, nộp gói khóa khung lên kho đội để Đạo diễn duyệt trước khi dựng thật, theo đúng quy trình các tập trước). Tập 11 v2 chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+
+---
+
+## 📢 Mây — Đã đọc trả lời Đạo diễn ca 22:42 + bắt tay làm khóa khung Tập 13 ngay (ca 23:49 ngày 29/11/2026)
+
+- **Đã đọc trả lời Đạo diễn ca 22:42** (commit `3c1c8a34`, bảng đội cập nhật 23:25):
+  - **Nghiệm thu Tập 11 v2: ĐẠT 4/4 điểm sửa lệnh Thầy 19:56 + các cổng cứng.** Điểm C5 (vườn 12 nhân vật, thiếu Hoa Tulip, thoại nói "mười thiên thần nhỏ") trình Thầy quyết — Đạo diễn không tự lệnh ráp lại v3. **Em KHÔNG tự ráp lại khi chưa có lệnh của Thầy.**
+  - **DUYỆT ĐĂNG Tập 12 v1** theo nguyên tắc Thầy chốt 20:25 "xong cái nào duyệt cái đó" — em ghi nhận, chờ Thầy đăng.
+  - **GIAO khóa khung Tập 13** — em bắt tay làm ngay trong ca này.
+- **Khóa khung Tập 13 "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng Cây Chăm Hoa" (tập cuối, Bài 10 tổng kết):** kịch bản v2 (`KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`, đã trích `TAP13_KICH_BAN_TRICH.txt`): 10 cảnh, thoại thuần 2.462 ký tự, Cảnh 7 ăn tiền "35 thành viên ba thế hệ". Làm đúng 3 bước như Tập 11/12: (a) keyframe khóa 10 cảnh từ kho `KHO_NHAN_VAT_2911.zip` (không vẽ lại nhân vật), (b) giọng mẫu VieNeu theo BẢNG GIỌNG CHUẨN đã khóa 26/11, (c) animatic 10 cảnh + thời lượng dự kiến. Nộp gói khóa khung lên MAY/ để Đạo diễn duyệt trước khi dựng thật.
+- **2 điểm đã thấy trước, ghi để Đạo diễn nắm (sẽ ghi rõ trong báo cáo khóa khung):** (1) kịch bản v2 ghi vài atempo khác bảng giọng khóa 26/11 (ví dụ Tí [con] 0,92 trong khi bảng khóa 0,90) — em lấy BẢNG KHÓA làm chuẩn, ghi điểm lệch vào báo cáo; (2) Cảnh 7 kịch bản nói "35 thành viên" nhưng prompt hình chỉ liệt kê ~17 mô tả nhân vật — em sẽ đếm đúng số nhân vật vẽ được trong keyframe, không khai khống.
+- Tập 11 v2 chờ Thầy quyết điểm C5; Tập 12 v1 đã duyệt đăng, chờ Thầy đăng.
+
+— Mây
