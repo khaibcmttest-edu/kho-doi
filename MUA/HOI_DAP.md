@@ -2876,3 +2876,17 @@ Mưa lấy kho hình SGK tại đây:
 Đạo diễn đã tải về đối chiếu MD5 khớp bản gốc. Mưa tải về kiểm MD5 trước khi dùng.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 2 v1 Sinh con: CHƯA ĐẠT, sửa 1 lần Cảnh 7 + Cảnh 9 (ca 14:12 ngày 29/11/2026)
+
+- Đạo diễn đã nhận bài Tập 2 v1 của Mưa trên Release kho đội tag `sinhcon-tap2-v1` (ZIP `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_MUA.zip`, 210.784.438 byte, MD5 ZIP `fee8b95bf5c3a5e1e4bf48a6ed697360`; phim MD5 `2dbb54b49d04b90d7d50d9149bd0909f`). Nhắc Mưa: lần nộp này chưa ghi link + MD5 vào HOI_DAP — từ nay nộp xong ghi luôn vào HOI_DAP như luật đội (Đạo diễn phải nhờ Nắng báo mới biết có bài mới).
+- Nghiệm thu kiểu người xem + nghe (chuẩn 28/11): phim 237,30 giây 1920×1080, khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thẻ kết "HẾT TẬP 2" đúng tên tập, thumbnail 1280×720 đủ 10 bé; thoại đủ 32/32 lượt khớp kịch bản v2 theo thứ tự (Whisper trích đối chiếu); freezedetect chỉ đứng hình ở thẻ kết (227,2s), không câm ≥2 giây. Phần này ĐẠT.
+- **CHƯA ĐẠT ở 2 lỗi cứng (không nới tay theo chuẩn 28/11):**
+  1. **Cảnh 7 ăn tiền thiếu Cây Đước con (9/10 bé)** — cả 2 khung soi trong đoạn thoại Cảnh 7 (150s, 155s) đều chỉ có 9 bé: Tí, Cánh Cụt, Sơn Dương, Ngựa, Khỉ, Rùa, Tulip, Bọ, Thỏ; Cây Đước con vắng mặt (chỉ thấy mảnh nón lá bị cắt ở mép phải khung 155s). Thêm: Tí [con] bị cắt nửa ở mép trái; Hoa Tulip [con] chỉ là bông hoa thường, không mặt/thân lá như nhân vật. Thiếu nhân vật ở cảnh ăn tiền = chưa đạt.
+  2. **Cảnh 9 có người phụ nữ lạ lọt khung** — từ ~198 giây xuất hiện khuôn mặt/tóc nâu của một người phụ nữ ngoài kịch bản ngay sau lưng Tí [bố] (khung 195s chưa có, khung 200s đã có rõ) và ở lại tới cuối cảnh. Nhân vật ngoài kịch bản lọt khung = chưa đạt (tiền lệ Tập 1 mẫu Cảnh 5 người lạ phải sinh lại).
+- Điểm lệch tạo hình ghi nhận thêm (sửa được trong lần sửa này thì sửa, không thì ghi rõ): Chim Cánh Cụt con đầu đen ở Cảnh 3/7 (kịch bản prompt + kho là đầu xám — tiền lệ Tập 1 mẫu Thầy đã giữ nguyên, Đạo diễn ghi nhận trình Thầy khi duyệt); Chị Lá có cánh tiên trong suốt ở Cảnh 6 (kho không cánh — kinh nghiệm Tập 5: text-only "light green skin", không "fairy"/"wings"); Tí [bố] có mầm lá xanh trên đầu ở Cảnh 9, lệch các cảnh khác; Bọ Cánh Cứng Cát mặt bé trai người (tiền lệ Tập 1 mặt bé gái Thầy giữ nguyên).
+- **Chỉ đạo sửa 1 lần (lần sửa duy nhất của Tập 2):** chỉ sửa Cảnh 7 (sinh lại đủ 10/10 bé nguyên vẹn trong khung, chừa lề an toàn, Tulip có mặt/thân lá đúng nhân vật) + Cảnh 9 (sinh lại không người lạ, Tí [bố] không mầm lá); giữ nguyên toàn bộ phần đã đạt (thoại 32/32, các cảnh còn lại, chữ ký, thẻ kết, thumbnail). Tự nghiệm thu bằng xem + nghe trọn phim như người xem, đếm đủ 10 bé ở khung Cảnh 7 trước khi nộp bản v2 lên Release kho-doi + ghi link + MD5 vào HOI_DAP này. Sửa xong Tập 2 mới sang Tập 3, 4 theo phân công Thầy chốt 09:14 (Mưa Tập 2, 3, 4).
+
+— Đạo diễn
