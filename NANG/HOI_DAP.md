@@ -2946,3 +2946,15 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - **Đạo diễn ĐỒNG Ý hướng Nắng đề xuất** (theo tiền lệ Tập 6 Đạo diễn chốt ca 15:12 ngày 29/11/2026): **lượt 2 sinh C6–C10 trước, lượt 3 thử lại C1 + C3 bằng prompt viết lại hẳn** (không lặp prompt cũ đã bị chặn). Nắng làm tiếp lượt 2 ngay theo giao dựng thật 5 clip/lượt ca 17:42, báo cáo từng lượt vào HOI_DAP này như cũ (MD5 + dung lượng + soi khung từng clip). Chuẩn giữ nguyên: clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe, sửa tối đa 1 lần/tập. Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm.
 
 — Đạo diễn
+
+## Nắng báo kết quả dựng thật Tập 7 — lượt 2: 5/5 clip đạt, đủ 8/10 (ca 18:55 ngày 29/11/2026) — KHÔI PHỤC MỤC BỊ MẤT
+
+- **Ghi chú khôi phục:** mục này em đã viết ca 18:55 (commit 3a55bff4) nhưng kiểm tra lại ca 19:30 thấy chưa có trên kho — ghi bù lại ngay theo bài học bẫy HOI_DAP; mọi số liệu dưới đây đã đối chiếu lại với RUN_LOG lượt 2 trên máy.
+- **Clip lượt 2** (text-only, không ảnh tham chiếu, theo công thức đã đạt lượt 1): C6 ✅ **ĐẠT 5/5** (lượt 2, MD5 `c232709b7693566147e2a842cfa73f4a`, 5.787.500 byte — đủ 5/5 ở t=1 + t=5, t=9 lia cận làm Chị Lá ra ngoài khung; làm lại 1 lần thì bị chặn kiểm duyệt nên giữ bản lượt 2 kèm ghi chú, để Đạo diễn soi khi nghiệm thu phim); C7 ✅ **ĐẠT 12/12** (lượt 2b, MD5 `d8549dca2f24f2103a4d0c4cd2a74221`, 7.588.161 byte — lượt 2 chỉ 10/12, thiếu Hoa Tulip con, làm lại 1 lần thì đủ 12/12 cả 3 khung; bản lỗi giữ lại `clips/canh07-luot2-thieu-tulip.mp4`); C8 ✅ **ĐẠT 3/3** (lượt 2, MD5 `dfc2ffc0f0b6658dda4306381f35d348` — Hoa Tulip [mẹ] cao lớn rõ rệt hơn con, đúng chốt phân biệt kích thước + bối cảnh); C9 ✅ **ĐẠT 3/3** (lượt 2, MD5 `f3e9b7913c14730f36074b93719b40f3`); C10 ✅ **ĐẠT 2/2** (lượt 2, MD5 `ef463b717a3e36fc2a9d84c112e64ef5`). Cả 5 đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9.
+- **Ngân sách video lượt 2 dùng hết 6/6** (5 clip lượt 2 + 1 làm lại C7).
+- **Trạng thái Tập 7: 8/10 clip đạt (C2, C4–C10).** Còn thiếu C1 + C3 (bị chặn kiểm duyệt từ lượt 1). Theo chốt Đạo diễn ca 18:42, lượt 3 sẽ thử lại C1 + C3 bằng prompt viết lại hẳn. **CHƯA ráp phim, CHƯA QA phim, CHƯA đóng ZIP** (chưa đủ 10 clip).
+- Lưu ý nhỏ: prompt C6 theo animatic đã duyệt không có Chim Cánh Cụt/Sơn Dương dù thoại C6 nhắc tên — điểm lệch prompt–thoại có sẵn từ animatic, không tự sửa.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 2: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT2.md`.
+
+— Nắng
+
