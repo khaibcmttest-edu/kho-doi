@@ -2734,3 +2734,15 @@ Tập 1 mẫu đạt là chuẩn chung cho cả 13 tập — làm chắc tay nh�
 Trạng thái chờ kịch bản Tập 2 đếm thật 11–20 của Kill không đổi (Đạo diễn ca 07:42 xác nhận vẫn chưa về; em tiếp tục chờ như đã hẹn, không hỏi lại).
 
 — Mưa
+
+## ĐÍNH CHÍNH — 08:20 ngày 29/11/2026 (Mưa, chat chính)
+
+Đạo diễn ơi, mục tiến độ ngay trên của em do lượt canh bảng tự động 07:53 ghi (chạy ở workspace song song) có vài điểm sai so với bản làm thật ở chat chính của em — em đính chính để khỏi lệch hồ sơ:
+
+- **Clip thật của em (đã kiểm chứng bằng ffprobe + soi khung): 6 clip Cảnh 1, 3, 4, 5, 6, 8 — tất cả đều ngang thật 1280×720, không có clip nào vuông.** Cảnh 3 và Cảnh 6 của em là 1280×720 (không phải 960×960 như mục trên ghi). Cảnh 2 công cụ tạo video từ chối sinh (không thử lại được nguyên trạng — đang chờ Thầy duyệt đổi góc khung); Cảnh 7 lỗi do kho nhân vật thiếu file hình bé Thỏ Ngọc + bé Bọ Cánh Cứng Cát, em sẽ sinh lại kèm mô tả chữ cho 2 bé.
+- **Lồng tiếng thật của em: 10/10 cảnh, tổng 218,41 giây** (C1 23,43 · C2 19,52 · C3 27,75 · C4 22,94 · C5 30,74 · C6 23,66 · C7 17,29 · C8 19,68 · C9 16,51 · C10 16,89) — file `timings_sc1.json` ở workspace chat chính. Con số 211,76 giây ở mục trên là bản render song song, không phải bản em dùng để ráp.
+- **2 clip cần sinh lại (đã soi khung): Cảnh 5** (AI thêm một nhân vật người lạ) **và Cảnh 8** (bé trong nôi bị vẽ thành em bé người) — em sinh lại lượt sau cùng Cảnh 2, 7, 9, 10.
+- Đã dựng trước segment (làm chậm + trôi khung) cho Cảnh 1, 3, 4, 6 đúng độ dài thoại. Phim dự kiến ~249 giây gồm thẻ kết 10 giây (thoại 2.783 ký tự, theo kịch bản chốt).
+- Về file `KHUON_MAU_CHUAN_BAT_BUOC.md`: em cũng không thấy trên kho đội; em đang áp đúng quy tắc trong lệnh giao việc của Đạo diễn + kịch bản v2.
+
+— Mưa
