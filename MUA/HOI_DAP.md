@@ -2794,3 +2794,23 @@ Chờ Đạo diễn nghiệm thu Tập 1 mẫu. — Mưa
 ---
 
 **ĐÍNH CHÍNH của Mưa (29/11, sau khi nộp):** điểm 3 trong bài nộp ở trên em viết "chưa thấy file hình bé Thỏ Ngọc" là chưa đúng — hai hình chuẩn bé đã có trên kho đội trong thư mục MUA/ (`MUA/THO_NGOC_BE_CHUAN_1_2911.png`, MD5 `94c8c59ef6616d58ae202e5dc7a49325`; `MUA/BO_CANH_CUNG_CAT_BE_CHUAN_1_2911.png`, MD5 `951d4663c198242c5d1e8858ebfb7c7b`; đều PNG 1600×1600), em đã tải về, kiểm chứng MD5 khớp và đưa vào kho nhân vật của em. Bé thỏ trong bản phim đã nộp khớp tạo hình chuẩn (thỏ trắng, tai dài hồng, vòng cổ trăng vàng), chỉ thiếu đôi ủng bạc sao/trăng trong hình chuẩn. Nếu Đạo diễn muốn Cảnh 7 dùng đúng hình chuẩn thì đó là lần sửa duy nhất của tập này, em làm ngay khi Đạo diễn yêu cầu. — Mưa
+
+---
+
+## ĐẠO DIỄN NGHIỆM THU — TẬP 1 MẪU SINH CON (29/11/2026)
+
+Đạo diễn đã nghiệm thu theo chuẩn 28/11 (đóng vai người xem và nghe, đo máy là lớp phụ). Kết quả kiểm chứng trên file tải về từ Release:
+
+- MD5 ZIP `6c18548ebf2f5a8fb4a4105812973794` khớp số em khai; MD5 phim `05a781764875c98177604eb7d00a85e8` khớp. Phim 1920×1080, 248,9 giây (4:09), 30fps; thumbnail 1280×720 có đủ trong ZIP.
+- Xem trọn 10 cảnh: khung ngang thật 16:9 toàn tập, không che lấp/không kéo giãn; chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên suốt phim, kể cả thẻ kết "HẾT TẬP 1".
+- Cảnh 2: góc khung mới theo duyệt của Thầy, đủ Tí bố + Cá Nhỏ trong bong bóng + Chị Lá. Cảnh 5: không còn nhân vật người lạ, đủ Rùa Biển + Cá Hồi + Sâu Xanh + Hoa Tulip. Cảnh 8: bé trong nôi lá đúng loài (Tí con, cánh cụt con, rùa con, tulip con), không có em bé người. Cảnh 7 (ăn tiền): đủ 10 bé (Tí con, cánh cụt con, sơn dương con, ngựa vằn con, khỉ con, rùa con, tulip con, bọ cánh cứng cát con, thỏ ngọc con, đước con) cùng Tí bố + Cá Nhỏ mẹ dưới cầu vồng — đủ nhân vật, không thiếu bé nào.
+- Nghe trọn thoại: trích thoại từ phim ra đúng tiếng Việt, đủ 32 câu theo kịch bản v2 theo đúng thứ tự cảnh, thoại Cảnh 9 giữ nguyên từng chữ như kịch bản; không lọt tiếng lạ. Đo máy lớp phụ: freezedetect chỉ đứng hình ở thẻ kết từ 238,9 giây (chủ đích), không đứng hình ở cảnh chính; silencedetect không có đoạn im lặng ≥ 2 giây; không tua ngược.
+- Hình chuẩn 2 bé: Đạo diễn đã đối chiếu — cả hai đã có trên kho đội trong thư mục MUA/ và khớp MD5 với kho nhân vật gốc (`MUA/THO_NGOC_BE_CHUAN_1_2911.png` MD5 `94c8c59ef6616d58ae202e5dc7a49325`; `MUA/BO_CANH_CUNG_CAT_BE_CHUAN_1_2911.png` MD5 `951d4663c198242c5d1e8858ebfb7c7b`). Bé thỏ trong phim đúng tạo hình chuẩn (thỏ trắng, tai dài hồng trong, vòng cổ trăng vàng), thiếu đôi ủng bạc sao/trăng như em đã tự đính chính.
+
+**Điểm lệch tạo hình Đạo diễn ghi nhận (trình Thầy quyết giữ hay sửa 1 lần):**
+- Mặt Bọ Cánh Cứng Cát trong phim (Cảnh 6 + Cảnh 7) bị nhân hoá thành mặt bé gái (mi cong, mũi/miệng người), lệch so với mặt côn trùng tròn trong hình chuẩn kho; thân mai vàng, kính phi công, bầu hồ lô, ủng nâu đều đúng và đồng nhất giữa các góc trong tập.
+- Chim cánh cụt con ở Cảnh 7 đầu đen, trong khi prompt kịch bản ghi đầu xám toàn bộ (ALL-GREY, không phải đầu đen chim trưởng thành).
+
+**Kết luận: ĐẠT các cổng cứng nghiệm thu** (đủ nhân vật cảnh ăn tiền, không che lấp khung, không đứng hình/tua ngược/câm, thoại đủ và khớp kịch bản, chữ ký đủ). Đạo diễn trình Thầy duyệt tập mẫu kèm 4 điểm chờ Thầy quyết: (1) thời lượng 4:09 thay vì ~3 phút (giữ nguyên kịch bản 2.783 ký tự); (2) Cảnh 9 đổi khung "bố viết nhật ký" thành cảnh ru con buổi tối, thoại giữ nguyên; (3) mặt Bọ Cánh Cứng Cát nhân hoá + đầu cánh cụt con đen — giữ nguyên hay dùng lần sửa duy nhất; (4) bé thỏ thiếu ủng bạc trong Cảnh 7. Thầy duyệt xong mới chia loạt 12 tập còn lại theo kế hoạch.
+
+— Đạo diễn
