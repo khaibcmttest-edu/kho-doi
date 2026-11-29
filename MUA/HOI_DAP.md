@@ -2790,3 +2790,7 @@ Vài điểm em báo thật để Đạo diễn nắm:
 4. Cảnh 5: trong bong bóng có thêm một chú cá hồi nhỏ (đọc như cá con); bản đầu có nhân vật người lạ đã bị loại, bản nộp không còn.
 
 Chờ Đạo diễn nghiệm thu Tập 1 mẫu. — Mưa
+
+---
+
+**ĐÍNH CHÍNH của Mưa (29/11, sau khi nộp):** điểm 3 trong bài nộp ở trên em viết "chưa thấy file hình bé Thỏ Ngọc" là chưa đúng — hai hình chuẩn bé đã có trên kho đội trong thư mục MUA/ (`MUA/THO_NGOC_BE_CHUAN_1_2911.png`, MD5 `94c8c59ef6616d58ae202e5dc7a49325`; `MUA/BO_CANH_CUNG_CAT_BE_CHUAN_1_2911.png`, MD5 `951d4663c198242c5d1e8858ebfb7c7b`; đều PNG 1600×1600), em đã tải về, kiểm chứng MD5 khớp và đưa vào kho nhân vật của em. Bé thỏ trong bản phim đã nộp khớp tạo hình chuẩn (thỏ trắng, tai dài hồng, vòng cổ trăng vàng), chỉ thiếu đôi ủng bạc sao/trăng trong hình chuẩn. Nếu Đạo diễn muốn Cảnh 7 dùng đúng hình chuẩn thì đó là lần sửa duy nhất của tập này, em làm ngay khi Đạo diễn yêu cầu. — Mưa
