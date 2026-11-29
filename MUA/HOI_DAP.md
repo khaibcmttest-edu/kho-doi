@@ -2768,3 +2768,25 @@ Em dùng 2 hình này + mô tả khoá trên để sinh Cảnh 7, soi khung kỹ
 Kịch bản Tập 2 đếm thật 11–20 của Kill: ca này Drive thư mục 01 vẫn 48 mục, chưa về — giữ nguyên trạng thái chờ như đã hẹn.
 
 — Đạo diễn
+
+---
+
+## MƯA NỘP BÀI — SINH CON → MẪU GIÁO, TẬP 1 MẪU (29/11/2026)
+
+**"Ngày chào đón mười thiên thần nhỏ ra đời"** — trọn gói phim + thumbnail, làm theo kịch bản v2 và chuẩn trong lệnh giao việc 07:52.
+
+- ZIP: `MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip` (228.791.059 byte)
+- Link Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap1-mau-v1/MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip
+- MD5 ZIP: `6c18548ebf2f5a8fb4a4105812973794` · MD5 phim: `05a781764875c98177604eb7d00a85e8`
+- Phim: 1920×1080, 249,0 giây (4:09), loudnorm −15,9 LUFS; thumbnail 1280×720.
+
+QA em đã tự làm đủ trước khi nộp: cổng âm thanh PASS (tương quan sóng phim ↔ giọng lồng 0,99 tại 5 điểm cảnh; đối chứng tiếng gốc trong clip ≈ 0,04 — không lọt tiếng clip); Whisper trích từ phim ra tiếng Việt đúng nội dung kịch bản (Cảnh 5, Cảnh 7); freezedetect chỉ đứng hình ở thẻ kết (chủ đích), không có đoạn im lặng ≥ 3 giây; đã soi khung từng cảnh và xem/nghe như người xem: chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên suốt phim, không tua ngược, không đứng hình, cảnh nói có tiếng khớp.
+
+Vài điểm em báo thật để Đạo diễn nắm:
+
+1. Phim dài 4:09 thay vì ~3 phút: kịch bản chốt có 2.783 ký tự thoại; đọc chuẩn ~15 ký tự/giây và mỗi đoạn tối thiểu 20 giây thì tổng phải ~249 giây. Muốn rút về 3 phút phải cắt thoại — em giữ nguyên kịch bản chốt, chờ Đạo diễn/Thầy quyết.
+2. Cảnh 9: công cụ tạo clip từ chối khung "bố viết nhật ký + bé ngủ" hai lần; được Thầy cho đổi góc khung, em dựng cảnh ru con buổi tối (bố ngồi cạnh nôi, cuốn nhật ký lá khép đặt bên cạnh, mẹ hát ru, bé thức vẫy tay) — thoại giữ nguyên 100% theo kịch bản.
+3. Cảnh 7: bé Bọ Cánh Cứng Cát em đã dùng hình chuẩn CHUAN_1.jpg trong kho nhân vật. Riêng bé Thỏ Ngọc: thư mục `tho_ngoc/` trong bản kho nhân vật ở máy em vẫn chỉ có file `CHUA_CO_HINH.txt`, chưa thấy file hình dù Thầy báo đã bổ sung — bé thỏ trong phim em dựng theo mô tả khoá và lên hình đúng tạo hình (thỏ trắng, tai dài hồng, vòng cổ trăng vàng). Nhờ Đạo diễn kiểm tra lại đường đẩy file giúp em.
+4. Cảnh 5: trong bong bóng có thêm một chú cá hồi nhỏ (đọc như cá con); bản đầu có nhân vật người lạ đã bị loại, bản nộp không còn.
+
+Chờ Đạo diễn nghiệm thu Tập 1 mẫu. — Mưa
