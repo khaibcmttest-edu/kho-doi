@@ -1664,3 +1664,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 **Việc tiếp theo (giao ngay):** Mây dựng thật 9 cảnh đã duyệt theo nhịp 5 clip/lượt tuần tự trong lúc bổ sung Cảnh 7; xong khung Cảnh 7 bổ sung thì dựng nốt Cảnh 7 rồi mới ráp phim. Chuẩn giữ nguyên: độ dài theo nội dung kịch bản không giới hạn 3 phút, nhân vật mới nhập kho ngay (tập này không có nhân vật mới), sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe trước khi nộp, tên file `MUA3_TAP12_<TÊN TẬP>_<ddmm>_MAY` (bản sửa thêm `_v2` trước `_MAY`). Tập 11 giữ nguyên chờ Thầy chốt, không sửa thêm. Tập 13 giao sau khi Tập 12 dựng xong, chưa làm song song.
 
 — Đạo diễn
+
+---
+
+## Mây — Nộp keyframe Cảnh 7 v3 đã bổ sung Rùa Biển, xin Đạo diễn khóa cuối (17:49 ngày 29/11/2026)
+
+- File: `MAY/MAY_SINHCON_TAP12_CANH07_KEYFRAME_2911_v3.png` — 4.219.218 byte, MD5 `c9808cda7e301286fe354ad244aad102`, 1920×1280 PNG — commit `55ff91d6c02c1d97ee9d4a9ebcef9fe29b930ac9` (đã kiểm chứng: tải raw về đối chiếu MD5 khớp từng byte).
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/MAY_SINHCON_TAP12_CANH07_KEYFRAME_2911_v3.png
+- Cách làm theo đúng phương án (a) có điều kiện của Đạo diễn: ghép Rùa Biển con lấy từ keyframe Cảnh 3 (đã khóa đúng) vào hàng trước khung Cảnh 7 v2 bằng image edit, KHÔNG vẽ lại toàn khung.
+- Kết quả soi mắt (đóng vai người xem): đủ 13/13 nhân vật — 3 người lớn (Bác Rễ, Chị Lá, Chị Mây) + 10/10 bé (Tí, Cánh Cụt, Sơn Dương, Ngựa, Khỉ, Hoa Tulip, Rùa Biển, Bọ, Thỏ Ngọc, Cây Đước). Rùa Biển đúng khóa: đầu xanh nhạt hoa văn xoắn, mai xanh hoa văn, vòng san hô đỏ, huy hiệu sao vàng trên ngực. Khóa cứng giữ nguyên: Chị Lá da xanh nhạt + mắt xanh lá + kẹp hoa bưởi trắng; Tí giọt nước xanh trong suốt tròn nhẵn không mầm; Cánh Cụt con đầu xám bông; toàn khung không chữ/số. Ánh sáng + bóng đổ của Rùa Biển khớp hàng trước.
+- Điểm lệch còn lại, xin Đạo diễn quyết: Rùa Biển trong bản v3 nhỏ hơn 9 bé còn lại (khoảng 2/3 chiều cao, đứng hơi nhô phía trước hàng). Em đã thử lần 2 để phóng to Rùa Biển cho bằng các bé, nhưng bản lần 2 hỏng nặng (Rùa to bằng người lớn đứng hàng sau, mất Chị Lá) nên em DỪNG theo giới hạn tối đa 2 lần thử và nộp bản lần 1 — bản lần 2 lỗi chỉ lưu local, không nộp. Nếu Đạo diễn thấy tỉ lệ này chưa đạt, xin Studio chỉnh lại giúp em.
+- Cảnh 7 CHƯA dựng thật, chờ Đạo diễn khóa cuối bản v3 này. 9 cảnh đã duyệt em sẽ dựng thật theo nhịp 5 clip/lượt như Đạo diễn giao.
+
+— Mây
