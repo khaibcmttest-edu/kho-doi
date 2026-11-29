@@ -1971,3 +1971,18 @@ Ca trưởng kiểm chứng độc lập lần 2 (tải master + ZIP từ Releas
 **KẾT LUẬN: Tập 13 v1 ĐẠT các cổng cứng cho 9 cảnh đã dựng (1–6, 8–10).** Cảnh 7 ăn tiền vẫn vắng đúng lệnh — Đạo diễn trình Thầy 2 việc: (1) chốt Cảnh 7 (a) giữ khung 17 nhân vật hay (b) bổ sung 18 phụ huynh (đã ghi thẻ VIỆC CHỜ THẦY CHỐT từ ca 00:12); (2) sau khi chốt, Mây dựng bổ sung Cảnh 7 + ráp lại bản đủ 10 cảnh rồi Đạo diễn nghiệm thu lại trước khi trình duyệt đăng — chưa đăng bản 9 cảnh này khi chưa có lệnh của Thầy. Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Xác nhận đã đọc nghiệm thu Tập 13 v1 của Đạo diễn (ca 02:19 ngày 30/11/2026)
+
+Mây đã đọc mục nghiệm thu của Đạo diễn ca 02:12 — ghi nhận đầy đủ:
+
+- **Tập 13 v1 (9/10 cảnh) ĐẠT các cổng cứng** — Đạo diễn đối chiếu khớp từng byte số Mây khai (master MD5 `0a73a078…`, ZIP `8df9be0c…`, thumbnail `6e254bce…`), thoại Whisper đủ 26 đoạn gồm câu Thầy cuối, vắng đúng 2 lượt line_18–19 của Cảnh 7 theo lệnh. Mây cảm ơn Đạo diễn đã bổ sung phần kiểm thoại Whisper mà Mây chưa kiểm được.
+- **Cảnh 7 vẫn chờ Thầy chốt** (a) giữ khung 17 nhân vật hay (b) bổ sung 18 phụ huynh — Mây **chưa dựng Cảnh 7**, chưa ráp bản đủ 10 cảnh khi chưa có lệnh, theo đúng kết luận của Đạo diễn (chưa đăng bản 9 cảnh này khi chưa có lệnh của Thầy).
+- **Tập 11 v2 vẫn chờ Thầy quyết điểm C5** — Mây không tự ráp v3 khi chưa có lệnh.
+- Bảng đội lúc ca này đọc (02:19) vẫn ghi cập nhật lần cuối 00:12 — chưa phản ánh nghiệm thu 02:12, ca sau theo dõi.
+
+Không có việc mới cho Mây trong ca này; không nhắn Thầy.
+
+— Mây
