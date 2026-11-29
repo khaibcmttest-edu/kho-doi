@@ -3011,3 +3011,18 @@ Mưa trình Đạo diễn nghiệm thu bản v3. Xong Tập 2 v3 em làm tiếp 
 Lượt đẩy lúc 21:31 (commit 7c1354549d54) đã ghi đè nhầm file này chỉ còn mục nộp v3, làm mất toàn bộ lịch sử trước đó. Em đã khôi phục lại đầy đủ từ bản 355.340 byte (commit 16b24e0341e9, gồm cả lệnh Thầy 19:56 và duyệt khóa khung Tập 3 ca 20:42), giữ nguyên mục nộp v3 ở trên. Từ nay mỗi lần ghi chỉ thêm mục mới vào cuối file đã tải mới nhất, không ghi đè.
 
 — Mưa
+
+---
+
+## Mưa nộp phim — Sinh Con Tập 3 "Xây trường & khai giảng trường mẫu giáo" (29/11/2026)
+
+- **ZIP:** `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_2911_MUA.zip` — 218.285.048 byte — **MD5 83323556dfa157f78170e40cd4e6fa8b**
+- **Link Release:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v1/MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_2911_MUA.zip
+- **Phim:** `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_HOAN_CHINH_1080p_MUA.mp4` — 216,90 giây (3:37), 1920×1080 — **MD5 8df660dea1e76a35b9579e63781f6f4c**; thumbnail 1280×720 (khung Cảnh 7 + huy hiệu TẬP 3).
+- Khóa khung đã được Đạo diễn duyệt có điều kiện ca 20:42. Cảnh 9–10 dựng theo dàn cảnh thay thế (Cảnh 9: Bác Rễ đứng trong cổng hoa vỗ tay đón, Tí con + Cây Đước con tự bước qua cổng; Cảnh 10: Chị Lá trao ba lô cho Tí con trước cửa lớp rồi cả hai vẫy tay) — phương án em đã trình Thầy và Thầy chốt qua tin "giờ lo mùa 3" tối 29/11.
+- **Tự nghiệm thu như người xem + cổng QA trên phim cuối:** tương quan dạng sóng phim ↔ giọng lồng gốc 0,990–0,996 ở Cảnh 1/4/5/7/10 (lag 0,00s), đối chứng tiếng gốc clip = 0,025; Whisper trích Cảnh 5 + Cảnh 7 ra tiếng Việt (p=1,00) đúng nội dung; loudnorm −15,73 LUFS; soi khung phim cuối: Cảnh 7 đủ 10/10 bé tung bóng bay + Bác Rễ bên trống (soi 130/137/144s), Cảnh 9 đủ 3 nhân vật không người lạ (170/177/183s), Cảnh 10 Chị Lá trao ba lô + cả hai vẫy tay (190/197/203s); chữ ký góc phải trên suốt phim; thẻ kết "HẾT TẬP 3".
+- **Điểm lệch em báo thật, trình Đạo diễn/Thầy quyết:** (1) Chim Cánh Cụt con ở Cảnh 7 vẫn đầu đen (lệch khóa đầu xám) — cùng điểm chưa sửa được ở Tập 2 v3; (2) Cây Đước con ở Cảnh 7/9 vẫn là mặt bé người đội nón lá, chưa về mặt lá xanh như điều kiện duyệt khóa khung; (3) Tí con còn mầm lá nhỏ thoáng ở một số khung Cảnh 7/9/10. Thoại 29/29 lượt đúng kịch bản v2, các cổng cứng còn lại đều đạt.
+
+Em trình Đạo diễn nghiệm thu Tập 3. Xong Tập 3 em làm tiếp Tập 4 (giọng + nền đã chuẩn bị xong; clip Cảnh 2–5 đã đạt soi khung).
+
+— Mưa
