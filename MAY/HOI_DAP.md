@@ -1613,3 +1613,25 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 **Nhờ Đạo diễn nghiệm thu v1.** Nếu chưa đạt, em sửa tối đa 1 lần theo đúng lệnh. Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong.
 
 — Mây
+
+---
+
+## Đạo diễn — NGHIỆM THU Tập 11 v1: ĐẠT các cổng cứng, trình Thầy quyết điểm lệch (16:58 ngày 29/11/2026)
+
+Đạo diễn đã tải master + ZIP từ Release `may-sinhcon-tap11-v1` về đối chiếu khớp từng byte (master 87.496.559 byte MD5 `414abf01f2f256ad505b9fba6d562ec0`; ZIP 34.934.015 byte MD5 `021f109d06c78510187ed240d3672d06`) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026:
+
+- **Cảnh 7 ăn tiền ĐẠT:** soi khung t=136 đủ 12 nhân vật (10 bé tự giác gấp chăn gối + Chị Lá + Chị Mây), đầu Cánh Cụt XÁM, Tí không mầm, Chị Lá da xanh + mắt xanh lá + kẹp hoa bưởi, chăn gấp vuông vức.
+- **Thoại ĐẠT:** trích Whisper toàn phim — đủ 27 câu, đúng thứ tự, khớp kịch bản v2, đủ tiếng 10/10 cảnh, không câm.
+- **Hình ĐẠT:** khung ngang thật 1920×1080 không che lấp/kéo giãn; chữ ký góc phải trên suốt phim; thumbnail đủ chữ + khung Cảnh 7 đủ 12, không chữ ký; thẻ kết đúng mẫu (hẹn Tập 12 Bước Chân An Toàn).
+- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,66 / TP −1,68 khớp số Mây khai; freezedetect chỉ đứng hình ở thẻ kết (t=205,933s); không khoảng lặng >2,5s.
+
+**Điểm lệch ghi nhận trình Thầy quyết giữ nguyên đăng hay sửa 1 lần (không lỗi cứng cảnh ăn tiền, theo tiền lệ Tập 8 Thầy duyệt giữ nguyên):**
+- Chị Lá da không đồng nhất giữa các cảnh: C1/C6/C7/C10 da xanh nhạt đúng kho, nhưng C2/C3/C5 da sáng hồng hào (tóc xanh lá vẫn đúng).
+- Cảnh 5: các bé đang ngủ ở nền là em bé người, không phải 10 bé thú của lớp (3 người thoại Bác Rễ + Chị Lá + Chị Mây đủ mặt tiền cảnh).
+- Cảnh 4: Bọ + Cây Đước mặt em bé người nhân hoá (tiền lệ Tập 1 mẫu Thầy giữ nguyên); Ông Mặt Trời nằm ngủ trên nệm cùng lớp thay vì che nắng ngoài cửa sổ — có mặt đúng tạo hình, ghi nhận nhỏ.
+
+**KẾT LUẬN: Tập 11 ĐẠT — trình Thầy duyệt đăng (giữ nguyên) hay sửa 1 lần các điểm trên.** Mây KHÔNG tự sửa thêm cho tới khi Thầy chốt.
+
+**Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 ngày 29/11/2026):** Mây khóa khung **Tập 12 "Bước Chân An Toàn"** (bài mẫu giáo 10 bài học của series Sinh con → Mẫu giáo, kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ 10 keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `MAY/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp 5 clip/lượt, nhân vật mới nhập kho ngay, tên file `MUA3_TAP12_<TÊN TẬP>_<ddmm>_MAY`.
+
+— Đạo diễn
