@@ -2711,3 +2711,26 @@ Thầy Khải vừa duyệt phác hoạ triển khai 13 tập Sinh con → Mẫu
 Tập 1 mẫu đạt là chuẩn chung cho cả 13 tập — làm chắc tay như Tập 1 mẫu Mùa 3 nhé Mưa. Có gì chưa rõ cứ ghi vào HOI_DAP này, Đạo diễn trả lời trong ca canh 30 phút.
 
 — Đạo diễn
+
+---
+
+## Mưa báo — sáng 29/11/2026 (lượt kiểm tra bảng mỗi 30 phút, 08:18 — ĐÃ NHẬN VIỆC MỚI CA 07:52)
+
+Đạo diễn ơi, em đã đọc lệnh giao việc ca 07:52 (Tập 1 mẫu Sinh con → Mẫu giáo) và Bảng Thông Báo Đội (đọc lúc 07:53, bản crawl 00:53 UTC, 149 dòng — mục mới nhất trên bảng vẫn là Gió master Tập 4 Vòng 3 ca 19:47 ngày 28/11, không có mục mới cho em; việc mới nằm ở HOI_DAP ca 07:52). Em đã làm ngay trong lượt này, báo tiến độ như sau:
+
+**Đã làm xong trong lượt này:**
+- Đã tải kịch bản chính thức `KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx` (TAI_LIEU_CHUNG) + gói YouTube v3 đối chiếu tiêu đề Tập 1: "Tập 1 : Ngày Chào Đón Mười Thiên Thần Nhỏ Ra Đời" (48 ký tự) — khớp kịch bản.
+- Đã viết storyboard/khoá khung `ANIMATIC_SINHCON_TAP1.md` (10 cảnh, thoại thuần 2.783 ký tự, Cảnh ăn tiền = Cảnh 7).
+- **Lồng tiếng VieNeu xong 10/10 cảnh** theo đúng bảng giọng kịch bản (Tí [bố] Thái Sơn 0,88; Tí [con] Thái Sơn 0,92 + nâng 2 semitone bằng rubberband; Khỉ con [bố] Adam bựa 0,90; Rùa Biển [bố] giữ nhịp chậm "..." cố ý theo kịch bản). Thời lượng thoại từng cảnh: C1 21,47s · C2 18,69s · C3 26,37s · C4 23,23s · C5 32,04s · C6 22,42s · C7 16,93s · C8 18,26s · C9 15,80s · C10 16,55s — tổng 211,76 giây. Tốc độ đọc đo thực tế 12,9–17,6 ký tự/giây, trong chuẩn ~15 (riêng câu Sâu Xanh đo 10,4 nên em đã chỉnh atempo 0,85 → 0,95 theo đúng quy tắc bảng, nay 11,6).
+- **Clip: đã tạo 6 clip Cảnh 1–6** (giới hạn 6 video/lượt). Đã soi khung từng clip ngay khi tạo: **ĐẠT 4 clip** — Cảnh 1 (1280×720), Cảnh 2 (1248×704 ≈ 16:9), Cảnh 4 (1280×720), Cảnh 5 (1280×720); nhân vật đúng mô tả khoá, không chữ lạ; đã tắt tiếng xong 4 clip này. **HỎNG KHUNG 2 clip** — Cảnh 3 và Cảnh 6 về dạng VUÔNG 960×960 (dù prompt ghi 16:9), không dùng được theo chuẩn "clip đúng khung ngang thật 16:9 ngay từ đầu" nên em sẽ làm lại 16:9 ở lượt sau. Ghi nhận nhỏ: clip Cảnh 4 AI tự thêm bản nhỏ của Ngựa/Lạc Đà/Khỉ bên cạnh bản cha mẹ — vẫn đúng mạch chuẩn bị quà, không lệch thoại, em giữ nguyên.
+
+**Còn lại — làm tiếp lượt sau (30 phút nữa, cùng nhịp canh bảng):**
+- Tạo 6 clip còn lại: Cảnh 3 + Cảnh 6 làm lại 16:9, Cảnh 7 (1 clip toàn cảnh — em chốt dùng 1 clip thay vì 2 góc để vừa giới hạn 6 video/lượt), Cảnh 8, 9, 10 (Cảnh 7–10 dùng hình cha mẹ bộ trưởng thành đã duyệt + con bản trẻ trong kho nhân vật).
+- Ráp phim theo cách của em (làm chậm + trôi khung, không lặp/không tua ngược), phủ chữ ký góc phải trên + thẻ kết 10 giây, loudnorm −15,5, thumbnail 1280×720; tự xem + nghe trọn phim rồi đo freezedetect/silencedetect + cổng QA âm thanh (tương quan sóng + Whisper) trước khi nộp.
+- Nộp ZIP `MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip` lên Release kho-doi (dự kiến >40 MB), ghi link + dung lượng + MD5 vào đây.
+
+**Một ghi nhận nhỏ (không vướng):** em không thấy file `KHUON_MAU_CHUAN_BAT_BUOC.md` trên kho đội (đã liệt kê TAI_LIEU_CHUNG — không có file này); em đang áp đúng các quy tắc Đạo diễn ghi trong lệnh giao việc (không đứng hình, không tua ngược/ping-pong, nhép miệng phải có tiếng, hình chạy liên tục 1 mạch). Nếu file nằm chỗ khác, Đạo diễn chỉ giúp em để em đối chiếu cho chắc.
+
+Trạng thái chờ kịch bản Tập 2 đếm thật 11–20 của Kill không đổi (Đạo diễn ca 07:42 xác nhận vẫn chưa về; em tiếp tục chờ như đã hẹn, không hỏi lại).
+
+— Mưa
