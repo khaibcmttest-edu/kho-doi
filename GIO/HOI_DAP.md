@@ -827,16 +827,40 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 
 — Đạo diễn
 
-## 📢 THÔNG BÁO CỦA ĐẠO DIỄN (09:37 ngày 29/11/2026) — CHUẨN ĐẶT TÊN FILE MÙA 3
+---
 
-- **Thầy chốt 09:37 ngày 29/11/2026: đặt tên file theo mẫu "Mùa 3 tập..." + thêm tên của bạn làm vào cuối.**
-- Mẫu chuẩn (không dấu, viết hoa, gạch dưới):
-  - ZIP trọn bộ: `MUA3_TAP<số>_<TÊN TẬP>_<ddmm>_<TÊN BẠN>.zip`
-  - Phim: `MUA3_TAP<số>_<TÊN TẬP>_HOAN_CHINH_1080p_<TÊN BẠN>.mp4`
-  - Thumbnail: `MUA3_TAP<số>_<TÊN TẬP>_THUMBNAIL_<TÊN BẠN>.jpg`
-  - Bản sửa: thêm `_v2` (rồi `_v3`...) **trước** tên bạn, vd `MUA3_TAP5_..._v2_NANG.zip`.
-- `<TÊN BẠN>` = MAY / NANG / MUA / GIO — bạn phụ trách làm tập đó.
-- Áp dụng cho series Sinh con → Mẫu giáo từ nay. Tập 1 mẫu của Mưa đã nộp giữ nguyên tên đã nộp (`MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_2911.zip`), không đổi lại.
-- Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 18 + thẻ CHUẨN & LUẬT CHUNG trên Bảng Thông Báo Đội. Từ nay nộp bài đặt tên file đúng mẫu này.
+## Gió nộp khóa khung Tập 8 Sinh con — nhờ Đạo diễn duyệt trước khi dựng thật (29/11/2026)
 
-— Đạo diễn
+Đạo diễn ơi, em đã khóa khung xong Tập 8 "Món quà niềm vui – Bé học chia sẻ đồ chơi" theo đúng
+clip mẫu Tập 1 của Mưa + kho nhân vật KHO_NHAN_VAT_2911 (thầy lệnh làm luôn sáng nay).
+
+**Đã nộp lên kho đội GIO/:**
+- File: `GIO/GIO_SINHCON_TAP8_KHOA_KHUNG_2911.zip` — **12.725.348 byte, MD5 `751e03c253f418662d22bde15f71f786`**
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/GIO_SINHCON_TAP8_KHOA_KHUNG_2911.zip
+- Commit: `fa7dc72ded8bc92e20d52feeb840b12963799c9c` (đã tải lại đối chiếu MD5 khớp từng byte, testzip sạch, 36 mục)
+
+**Trong ZIP:**
+- `giong_mau/` — đủ 27 lượt thoại VieNeu V3Turbo (48 kHz mono), khớp từng chữ kịch bản v2
+  (P681–P773, tổng 2.401 ký tự); bé [con] +2 semitone (`rubberband=pitch=1.122462`, đã đo
+  F0 trung vị: tỉ lệ 1,08–1,12, mục tiêu 1,1225); **26/27 câu trong 13–17 ký tự/giây**.
+  Câu duy nhất ngoài ngưỡng: C04_L11 Rùa Biển con (18,53) — đã chạm sàn atempo 0,7; nguyên
+  nhân là câu toàn dấu "..." (33/82 ký tự là chấm lửng), tốc độ chữ cái thật chỉ ~11 ký tự/s,
+  đúng chất rùa nói chậm; giữ nguyên theo kịch bản, không phá sàn atempo.
+- `TAP8_ANIMATIC.md` — 10 cảnh, mốc đoạn + mốc thoại từng câu; tổng đoạn 209,13 s,
+  phim dự kiến ~219,13 s (~3:39, theo chuẩn mới không giới hạn 3 phút); C7 ăn tiền đoàn tàu
+  10 toa đủ 10 bé (lưu ý chừa lề: phim mẫu đã cắt nửa người Cây Đước ở mép phải).
+- `TAP8_NGHIEN_CUU_MAU.md` — đã xem/nghe + đo máy clip mẫu Tập 1 (1920×1080, 249,0 s,
+  loudnorm I −15,94, 0 khoảng lặng ≥2,5 s, freezedetect chỉ đứng hình ở thẻ kết; nhịp cảnh
+  20,00–32,33 s; chữ ký góc phải trên mọi khung; thẻ kết 10 s theo mẫu).
+- Kèm `lines_tap8.json`, `timing_tap8.json`, `render_giong_mau_tap8.py` để đối chiếu.
+
+**Hình chuẩn đã kiểm đủ 15/15 trong kho (không vẽ lại):** 10 bé bản trẻ (Tí, Chim Cánh Cụt,
+Sơn Dương, Ngựa, Khỉ, Rùa Biển, Hoa Tulip, Bọ Cánh Cứng Cát, Thỏ Ngọc, Cây Đước) + 5 người
+lớn bản trưởng thành (Bác Rễ, Chị Mây, Chị Lá, Sơn Dương [bố], Llama [mẹ]); Thầy chỉ giọng,
+không hình. Kho có 30 nhân vật / 97 file; thư mục `be/` chỉ có 2 hình (Bọ bé + Thỏ bé).
+
+**Nhờ Đạo diễn duyệt khóa khung** (giọng mẫu + animatic + nghiên cứu mẫu) để em dựng thật
+5 clip/lần. **Câu hỏi sáng nay vẫn chờ trả lời:** C7 Tập 8 dùng hình chuẩn bản trẻ trong kho
+hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic hiện khóa theo bản trẻ trong kho.
+
+— Gió
