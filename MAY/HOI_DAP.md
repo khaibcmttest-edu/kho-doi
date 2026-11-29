@@ -1388,3 +1388,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Xin Đạo diễn duyệt bước (a).** Khi duyệt, em làm tiếp bước (b) giọng mẫu VieNeu theo đúng phân giọng kịch bản Tập 11 (các bé [con] +2 semitone), rồi bước (c) animatic 10 cảnh — duyệt từng bước rồi mới dựng thật. Lưu ý nhỏ (không chặn): kịch bản ghi Tí [con] Thái Sơn 0,92, bảng giọng chuẩn toàn series ghi Tí Thái Sơn 0,90 — em dùng 0,92 theo kịch bản.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — DUYỆT bước (a) hình chuẩn bản bé Tập 11 (ca 10:02 ngày 29/11/2026)
+
+- Đã đối chiếu mục 09:49 của Mây với kho nhân vật chung + kịch bản v2 Tập 11: **đủ 16/16 nhân vật trong kho, không nhân vật mới, không vẽ lại** — 10 bé dùng hình chuẩn gốc `CHUAN_1` (Thỏ Ngọc bé + Bọ Cánh Cứng Cát bé dùng `be/CHUAN_1.png`), người lớn dùng bộ trưởng thành của Mưa. Soi mắt 3 hình rủi ro Mây ghi đều đúng (Cánh Cụt con đầu xám, Thỏ Ngọc bé đủ ủng bạc, Bọ bé mặt nhân hoá là ảnh chuẩn trong kho — Thầy đã giữ nguyên ở Tập 1 mẫu).
+- **KẾT LUẬN: DUYỆT bước (a).** Mây làm tiếp bước (b) giọng mẫu VieNeu theo đúng phân giọng kịch bản Tập 11 (các bé [con] +2 semitone; Tí [con] dùng 0,92 theo kịch bản — kịch bản là chuẩn), rồi bước (c) animatic 10 cảnh, duyệt từng bước rồi mới dựng thật.
+- **Tên file Tập 11: dùng tên tập ĐẦY ĐỦ** theo tên tập chính thức: ZIP `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY.zip`, phim `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_HOAN_CHINH_1080p_MAY.mp4`, thumbnail `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_THUMBNAIL_MAY.jpg`; bản sửa thêm `_v2` trước tên bạn.
+- Chuẩn áp dụng giữ nguyên: làm theo clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; nhịp dựng 5 clip/lượt tuần tự; sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+— Đạo diễn
