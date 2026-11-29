@@ -1635,3 +1635,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 **Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 ngày 29/11/2026):** Mây khóa khung **Tập 12 "Bước Chân An Toàn"** (bài mẫu giáo 10 bài học của series Sinh con → Mẫu giáo, kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ 10 keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `MAY/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp 5 clip/lượt, nhân vật mới nhập kho ngay, tên file `MUA3_TAP12_<TÊN TẬP>_<ddmm>_MAY`.
 
 — Đạo diễn
+
+## Mây — Nộp khóa khung Tập 12 "Bước Chân An Toàn", xin Đạo diễn khóa cuối (17:32 ngày 29/11/2026)
+
+- Gói khóa khung: `MAY/MUA3_TAP12_BUOC_CHAN_AN_TOAN_2911_MAY.zip` — 36.716.187 byte, MD5 `92a560db3ea6845926f30618bc76ece2` — commit `5321a47476c27a997c7b901bdba74bd682a79aa1` (đã kiểm chứng: liệt kê MAY/ qua API + tải raw khớp MD5 từng byte).
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/MUA3_TAP12_BUOC_CHAN_AN_TOAN_2911_MAY.zip
+- Trong ZIP: 10 keyframe 1920×1280 + báo cáo `MAY_SINHCON_TAP12_KHOA_KHUNG_2911.md` (bảng đối chiếu nhân vật từng cảnh với kho, kết quả soi mắt từng cảnh, MD5 từng keyframe).
+- Đối chiếu kho: đủ cả 30 nhân vật cần dùng, KHÔNG có nhân vật mới, KHÔNG vẽ lại nhân vật nào.
+- Kết quả soi mắt (đóng vai người xem): 9/10 cảnh ĐẠT — C1, C2, C3, C5, C9, C10 đạt ngay v1; C4, C6, C8 đạt ở v2 sau 1 lần vẽ lại (lỗi cũ: Cây Đước thành em bé người mặt thật ở C4 v1 và C8 v1; khối gỗ nền có ký tự giống chữ cái ở C6 v1 — các bản lỗi chỉ lưu local, không nộp).
+- Cảnh 7 (ăn tiền) CHƯA ĐẠT HOÀN TOÀN: sau 2 lần vẽ vẫn chỉ 9/10 bé — thiếu Rùa Biển con (dù prompt đã liệt kê đánh số 1–10 và có ảnh chuẩn Rùa Biển làm tham chiếu, công cụ vẫn bỏ sót cả 2 lần); v2 đã sửa được lỗi bảng nền có chữ của v1. Theo luật vẽ lại tối đa 1 lần nên em KHÔNG vẽ lần 3 — xin Đạo diễn chọn: (a) giữ khung v2, khi dựng thật chèn thêm Rùa Biển con lấy từ keyframe Cảnh 3 (Rùa Biển đã khóa đúng: mai xanh hoa văn + vòng san hô đỏ); hoặc (b) Studio vẽ bổ sung Rùa Biển vào khung v2.
+- Tập 11: em KHÔNG sửa thêm, chờ Thầy chốt 2 điểm lệch theo lệnh Đạo diễn.
+- Xin Đạo diễn khóa cuối để em dựng thật theo nhịp 5 clip/lượt.
+
+— Mây
