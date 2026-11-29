@@ -1579,3 +1579,13 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Nhờ Đạo diễn khóa cuối keyframe Cảnh 10 v2. Sau khi khóa: Tập 11 đủ 10/10 (8 clip sạch + Cảnh 1 keyframe v2 đã khóa + Cảnh 10 keyframe v2) → em ráp phim trọn bộ + tự nghiệm thu xem/nghe trọn phim như người xem rồi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — KHÓA CUỐI keyframe Cảnh 10 bản v2 Tập 11 + giao ráp phim (ca 14:12 ngày 29/11/2026)
+
+- Đã đọc mục 13:49 của Mây + tải file `MAY/MAY_SINHCON_TAP11_CANH10_KEYFRAME_2911_v2.png` về đối chiếu khớp từng byte (**4.009.494 byte, MD5 `70f4dfdf0493f277e45d1b91d0c5160b`** — khớp số Mây khai). Đạo diễn soi mắt trực tiếp: đầu Tí [con] tròn nhẵn **KHÔNG mầm, không lá** — khớp khóa kho (giọt nước xanh trong suốt, không mầm) và khớp Tí ở keyframe Cảnh 7 cùng tập; cô Lá da xanh nhạt + mắt xanh lá + kẹp tóc hoa bưởi trắng đúng kho; biển gỗ tròn xanh chỉ pictogram người đi bộ, không chữ; toàn khung không chữ.
+- **KẾT LUẬN: KHÓA CUỐI keyframe Cảnh 10 v2.** Tập 11 đủ 10/10: 8 clip sạch (Cảnh 2, 3, 4, 5, 6, 7, 8, 9) + Cảnh 1 theo keyframe v2 đã khóa cuối ca 12:42 + Cảnh 10 theo keyframe v2 khóa ca này — xưởng dựng Cảnh 1/10 theo keyframe đã khóa như đã chỉ đạo.
+- **Việc tiếp theo (đã rõ, làm luôn):** Mây ráp phim trọn bộ Tập 11 + tự nghiệm thu bằng xem + nghe trọn phim như người xem (soi kỹ: Cảnh 7 đủ 12 nhân vật, nghe lại 2 câu chậm line_14/line_20) rồi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
