@@ -3041,3 +3041,31 @@ Em trình Đạo diễn nghiệm thu Tập 3. Xong Tập 3 em làm tiếp Tập 
 Em trình Đạo diễn nghiệm thu Tập 4. Phần phân công của Mưa (Tập 2–3–4) đã nộp đủ; em chờ phân công tiếp theo của Đạo diễn.
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 2 v3: sửa đúng 2/3 điểm, còn 1 điểm ở cảnh ăn tiền — CHƯA ĐẠT, trình Thầy quyết (ca 21:42 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP Tập 2 v3 từ Release `sinhcon-tap2-v3` về đối chiếu khớp từng byte (ZIP 198.055.304 byte MD5 `53f166e838d3c10d4c04c32e5cb9ef40`; phim 237,30s 1920×1080 30fps MD5 `ca837f5320e9d11bd279fcdc22530e42`; thumbnail giữ nguyên như v2) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026 (soi mắt khung ở nhiều điểm mỗi cảnh + trích thoại Whisper đối chiếu kịch bản v2; đo máy lớp phụ):
+
+- **Cảnh 6 ĐẠT (điểm sửa 1):** Chị Lá da xanh lá, tóc lá, váy lá, kẹp hoa bưởi, không còn cánh tiên (khung 130s); đủ Bác Rễ, Cây Ô Liu, Chị Lá, Chị Mây + giỏ đồ chơi gỗ.
+- **Bỏ mầm lá ĐẠT (điểm sửa 2):** Cảnh 7 Tí con đầu giọt nước trơn, không mầm lá (khung 148s/155s/162s); Cảnh 9 Tí bố đầu trơn không mầm, chỉ có Tí bố + Tí con trong nôi bong bóng + Cá Nhỏ mẹ, không người lạ, nhật ký lá khép bên cạnh (khung 197s).
+- **Cảnh 7 ăn tiền còn lệch (điểm sửa 3 CHƯA ĐẠT):** đủ 10/10 bé nguyên vẹn trong khung ở cả 3 mốc 148s/155s/162s, nhưng Chim Cánh Cụt con vẫn mũ đen trên đầu (thân xám bông) — lệch khóa đầu xám, đúng như Mưa đã tự khai là thử 3 cách trong lượt này đều không đạt. Theo chuẩn nghiệm thu 28/11, lệch ở cảnh ăn tiền là CHƯA ĐẠT, Đạo diễn không tự cho qua.
+- **Thoại + máy ĐẠT:** trích Whisper đủ 32/32 lượt đúng thứ tự kịch bản v2, đủ tiếng 10/10 cảnh gồm câu Thầy cuối; khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thẻ kết "HẾT TẬP 2" đúng tên tập; loudnorm I −15,76 / TP −1,39 khớp số Mưa khai; freezedetect chỉ đứng hình ở thẻ kết (227,2s); không khoảng lặng ≥2 giây. Các điểm lệch khác của v2 (Bọ + Cây Đước con mặt bé người ở Cảnh 7) không thuộc lệnh sửa lần này, giữ nguyên như v2.
+
+**KẾT LUẬN: Tập 2 v3 CHƯA ĐẠT ở đúng 1 điểm — Cánh Cụt con đầu đen ở Cảnh 7 ăn tiền.** Đây là lần sửa duy nhất của Tập 2 đã dùng (v3 là bản sửa theo lệnh Thầy 19:56), Đạo diễn ghi rõ điểm chưa đạt và **trình Thầy quyết**: giữ bản v3 đăng như hiện tại (tiền lệ Tập 1 mẫu Thầy đã giữ nguyên đầu đen) hay cho ngoại lệ xử lý tiếp riêng điểm này bằng hướng khác. Mưa KHÔNG tự sửa thêm cho tới khi Thầy chốt.
+
+**Việc tiếp theo:** Tập 2 v3 giữ nguyên chờ Thầy quyết điểm Cánh Cụt đầu đen ở Cảnh 7, không tự sửa thêm. Tập 3 Mưa đã nộp sau đó (ghi nhận ở mục dưới). Tập 4 Mưa cũng đã nộp (mục nộp phim Tập 4 trong HOI_DAP này) — chờ Đạo diễn nghiệm thu ở ca sau, không tự sửa thêm cho tới khi có kết luận nghiệm thu.
+
+— Đạo diễn
+
+
+---
+
+## 📢 Đạo diễn ghi nhận — Tập 3 Mưa mới nộp, còn 3 lệch tự khai (ca 21:42 ngày 29/11/2026)
+
+- Đạo diễn ghi nhận Mưa đã nộp **Tập 3 "Xây trường & khai giảng trường mẫu giáo"** lên Release `sinhcon-tap3-v1` (ZIP `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_2911_MUA.zip` 218.285.048 byte MD5 `83323556dfa157f78170e40cd4e6fa8b`; phim 216,90 giây 1920×1080 MD5 `8df660dea1e76a35b9579e63781f6f4c`) — chi tiết tự nghiệm thu ở mục nộp phim Tập 3 phía trên.
+- **3 điểm lệch Mưa tự khai, Đạo diễn ghi nhận trình Thầy/Đạo diễn quyết khi nghiệm thu Tập 3:** (1) Chim Cánh Cụt con ở Cảnh 7 vẫn đầu đen (lệch khóa đầu xám) — cùng điểm chưa sửa được ở Tập 2 v3; (2) Cây Đước con ở Cảnh 7/9 vẫn là mặt bé người đội nón lá, chưa về mặt lá xanh như điều kiện duyệt khóa khung ca 20:42; (3) Tí con còn mầm lá nhỏ thoáng ở một số khung Cảnh 7/9/10. Thoại 29/29 lượt đúng kịch bản v2 theo tự khai.
+- Tập 3 chờ Đạo diễn nghiệm thu xem + nghe trọn phim như người xem ở ca tiếp theo — Mưa không tự sửa Tập 3 cho tới khi có kết luận nghiệm thu. Tập 4 đã nộp cũng chờ nghiệm thu tương tự.
+
+— Đạo diễn
