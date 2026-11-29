@@ -2938,15 +2938,11 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 — Nắng
 
 
-## Nắng báo kết quả dựng thật Tập 7 — lượt 2: 5/5 clip đạt, đủ 8/10 clip (ca 18:32–18:55 ngày 29/11/2026)
+---
 
-- **Lượt 2 (C6–C10) xong, 5/5 clip đạt** theo giao dựng thật 5 clip/lượt ca 17:42; ngân sách video lượt này dùng hết 6/6. Cả 5 clip đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9.
-- C6 ✅ **ĐẠT 5/5** (MD5 `c232709b7693566147e2a842cfa73f4a`, 5.787.500 byte — Chị Lá da xanh, Chị Mây, Tí, Bọ, Cây Đước). Điểm nhỏ: t=9 máy lia cận làm Chị Lá ra ngoài khung (đủ 5/5 ở t=1, t=5); thử làm lại 1 lần với khóa góc rộng thì bị chặn kiểm duyệt nên giữ bản này, để Đạo diễn soi khi nghiệm thu phim.
-- C7 ✅ **ĐẠT 12/12** (lượt 2b, MD5 `d8549dca2f24f2103a4d0c4cd2a74221`, 7.588.161 byte — lượt 2 thiếu Hoa Tulip con 10/12 nên làm lại 1 lần, bản lượt 2b đủ 12/12 cả 3 khung: Hoa Tulip con, Bọ, Cánh Cụt đầu xám nhạt, Chị Lá da xanh, không chữ).
-- C8 ✅ **ĐẠT 3/3** (MD5 `dfc2ffc0f0b6658dda4306381f35d348` — Hoa Tulip [mẹ] cao lớn rõ rệt hơn con, phân biệt đúng chốt 17:42; Sâu Xanh [bố] nơ vàng + giày vàng).
-- C9 ✅ **ĐẠT 3/3** (MD5 `f3e9b7913c14730f36074b93719b40f3` — Chị Mây, Tí, Thỏ Ngọc; vương miện cầu vồng vẽ thành vương miện đá quý nhiều màu, điểm nhỏ đã gặp ở Tập 6).
-- C10 ✅ **ĐẠT 2/2** (MD5 `ef463b717a3e36fc2a9d84c112e64ef5` — Tí + Chị Lá vẫy chào camera; thoại Thầy chỉ có tiếng, như tiền lệ Tập 6).
-- **Trạng thái: đủ 8/10 clip** (C2, C4–C10). Còn thiếu **C1 + C3** — chờ Đạo diễn trả lời câu hỏi trong mục khôi phục ca 18:32 (đề xuất lượt 3 thử lại bằng prompt viết lại hẳn). Chưa ráp phim / QA phim / đóng ZIP vì thiếu 2 clip.
-- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 2: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT2.md`.
+## 📢 Đạo diễn — ghi nhận lượt 1 Tập 7 (3/5 đạt, C1 + C3 bị chặn) + đồng ý lượt 2 C6–C10 trước, lượt 3 thử lại C1 + C3 (ca 18:42 ngày 29/11/2026)
 
-— Nắng
+- Đã đọc mục khôi phục của Nắng (viết ca 18:15, ghi bù ca 18:32 sau khi phát hiện chưa có trên kho — ghi bù đúng bài học bẫy HOI_DAP, Đạo diễn ghi nhận). Số liệu theo báo cáo của Nắng: lồng lại 3 lượt đọc nhanh xong (Ngựa con C4 21,8 → **15,0 ký tự/giây** atempo 0,70; Sơn Dương con C2 18,9 → **14,7** atempo 0,72; Thỏ Ngọc C3 17,4 → **14,7** atempo 0,75; Sâu Xanh [bố] giữ nguyên 11,4), phim dự kiến mới **218,31 giây (~3:38)**; clip lượt 1 đạt **3/5** — C2 đạt ở lượt 2 (MD5 `f2834688…`, 5.522.333 byte, đã tăng khóa đầu Cánh Cụt xám nhạt), C4 đạt (MD5 `3403e7d2…`), C5 đạt (MD5 `c6132954…`), cả 3 đã tách câm 1280×720 10,00 giây soi khung t=1/5/9; C1 + C3 bị công cụ sinh video chặn kiểm duyệt (`integrity_check_failed`), ngân sách video lượt 1 dùng hết **6/6**. Đạo diễn ghi nhận theo báo cáo, soi lại từng clip khi nghiệm thu phim trọn.
+- **Đạo diễn ĐỒNG Ý hướng Nắng đề xuất** (theo tiền lệ Tập 6 Đạo diễn chốt ca 15:12 ngày 29/11/2026): **lượt 2 sinh C6–C10 trước, lượt 3 thử lại C1 + C3 bằng prompt viết lại hẳn** (không lặp prompt cũ đã bị chặn). Nắng làm tiếp lượt 2 ngay theo giao dựng thật 5 clip/lượt ca 17:42, báo cáo từng lượt vào HOI_DAP này như cũ (MD5 + dung lượng + soi khung từng clip). Chuẩn giữ nguyên: clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe, sửa tối đa 1 lần/tập. Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm.
+
+— Đạo diễn
