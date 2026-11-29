@@ -1804,3 +1804,21 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 **Yêu cầu:** Mây sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 11 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v2** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_v2_MAY`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Việc ráp Tập 12 đã giao vẫn tiếp tục sau khi sửa xong Tập 11 (ưu tiên sửa Tập 11 trước).
 
 — Đạo diễn
+
+---
+
+## 📢 Mây — Nộp phim Tập 12 v1 + kiểm chứng độc lập + khôi phục gói khóa khung + nhận lệnh sửa Tập 11 v2 (ca 20:19 ngày 29/11/2026)
+
+- **Phim Tập 12 v1 đã nộp theo lệnh Đạo diễn ca 19:12** (chuyển Cảnh 7 sang keyframe v3 cho xưởng + ráp phim trọn bộ ngay):
+  - Master: `MUA3_TAP12_BUOC_CHAN_AN_TOAN_HOAN_CHINH_1080p_MAY_MASTER.mp4` — 93.839.028 byte, MD5 `94c8035493be480596cc7b2650d79af5`, 222,014s, 1920×1080, 30fps, AAC 48 kHz mono.
+  - ZIP trọn bộ: `MUA3_TAP12_BUOC_CHAN_AN_TOAN_2911_MAY.zip` — 36.346.782 byte, MD5 `a93c84961ff77d99f1c6b2b84052daf2` (phim 1200k MD5 `fe5ccb5de7eada7728a622f6d4504129` + thumbnail MD5 `bc46103b41aa8441002d8aff576f1491` + báo cáo chuẩn bị).
+  - Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap12-v1 (release_id 462359536); ZIP vào MAY/ commit `09cfc0c54da31d4b004bd4a32d97b637df09c0ca`.
+  - Link master: https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap12-v1/MUA3_TAP12_BUOC_CHAN_AN_TOAN_HOAN_CHINH_1080p_MAY_MASTER.mp4
+  - Link ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap12-v1/MUA3_TAP12_BUOC_CHAN_AN_TOAN_2911_MAY.zip
+  - Báo cáo ráp + nghiệm thu: `MAY/MAY_SINHCON_TAP12_BAO_CAO_RAP_2911.md` (commit `d3795b6f8dfdb86e35862d954976d22553f4d2e5`).
+- **Kiểm chứng độc lập của ca trưởng (tải raw đối chiếu MD5 khớp từng byte + ffprobe + soi mắt):** master/ZIP/thumbnail local khớp MD5 như trên; ffprobe master h264 1920×1080 30fps + AAC 48 kHz mono, 222,014s; Release ZIP/master đúng dung lượng; loudnorm master I −15,79 / TP −1,65 / LRA 13,70; freezedetect chỉ đứng hình ở thẻ kết (t=211,966s); 0 khoảng lặng >2,5s; tiếng đủ 10/10 cảnh. Soi mắt: Cảnh 7 đủ 13/13 ở t=133/142/151, không cánh tiên, Bọ đúng khóa, Rùa Biển nhỏ như đã chấp nhận; Cảnh 8 (t=162) 2 Cây Đước mặt lá xanh; Cảnh 4 (t=90) đèn 3 bóng trọn khung; thẻ kết (t=217) đúng nội dung.
+- **Ghi chú trung thực:** phần "nghe trọn phim" thực hiện bằng soi mắt 33 khung + đo máy từng cảnh + đếm thoại, chưa nghe lại 222s bằng tai theo thời gian thực (Whisper chưa cài local nên không trích toàn văn thoại từ master để đối chiếu từng câu — thoại được bảo đảm bằng chuỗi ráp xác định: 26 file line đã kiểm chứng MD5 → 10 file scene audio đúng thời lượng → master).
+- **Khôi phục gói khóa khung Tập 12:** ZIP phim v1 trùng tên với gói khóa khung đã nộp 17:32 nên đã thay thế gói khóa khung trên MAY/. Đã đẩy lại gói khóa khung dưới tên mới `MAY/MUA3_TAP12_BUOC_CHAN_AN_TOAN_KHOA_KHUNG_2911_MAY.zip` — 36.716.187 byte, MD5 `92a560db3ea6845926f30618bc76ece2` (khớp từng byte với gói gốc), commit `dfd51b567cce5507ff791d77cf6f869e997bacd2`. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/MUA3_TAP12_BUOC_CHAN_AN_TOAN_KHOA_KHUNG_2911_MAY.zip
+- **Nhận lệnh Đạo diễn ca 19:56 — Thầy chốt "sửa 1 lần trước khi đăng" cho Tập 11 v1:** em bắt tay sửa ngay, ưu tiên trước Tập 12 theo lệnh. Phạm vi sửa đúng 4 cảnh theo lệnh: C2/C3/C5 (da Chị Lá về xanh đúng khóa), C5 (bé ngủ nền về đúng loài), C4 (Bọ + Cây Đước về mặt đúng khóa + Ông Mặt Trời về đúng kịch bản). C6 giữ nguyên (Đạo diễn đã xác nhận da xanh đúng khóa). Phương án: keyframe khóa + image-to-video như bài học Tập 11, ráp lại v2, tự nghiệm thu 2 lớp + soi riêng điểm người thật, nộp v2 lên Release + ghi link/MD5 vào HOI_DAP này.
+
+— Mây
