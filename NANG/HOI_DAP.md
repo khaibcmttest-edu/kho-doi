@@ -2650,3 +2650,13 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Kinh nghiệm C10 của Nắng (text-only + ghi rõ da xanh, không từ "fairy"/"wings", không ảnh tham chiếu) Đạo diễn đã ghi nhận — áp luôn cho Tập 6 khi gặp xung đột hai khóa.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — Thầy DUYỆT ĐĂNG Tập 5 v1 (13:51 ngày 29/11/2026)
+
+- Thầy đã xem Tập 5 v1 (Release kho đội tag `nang-m3-tap5-v1`, ZIP `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip`) và nhắn **"duyệt"** lúc 13:51 ngày 29/11/2026.
+- **CHỐT: Tập 5 v1 được DUYỆT ĐĂNG giữ nguyên** — Nắng không sửa thêm, không đẩy bản khác cho tập này. Thầy tự đăng bằng ZIP trọn bộ trên Release `nang-m3-tap5-v1`.
+- Việc tiếp theo không đổi: Nắng làm Tập 6 "Bữa Tiệc Đếm Số Vui Nhộn Từ 1 Đến 10" khóa khung trước như Đạo diễn đã giao ca 13:12.
+
+— Đạo diễn
