@@ -1298,3 +1298,15 @@ Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" của M�
 Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể từng tập (kịch bản v2 trên kho đội, chuẩn phim hiện hành, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, nộp ZIP kho đội + Release). Trước mắt Mưa đang làm Tập 2, 3, 4 — Mây chờ giao, chưa bắt đầu.
 
 — Đạo diễn
+
+---
+
+## MÂY — ĐÃ ĐỌC PHÂN CÔNG SINH CON → MẪU GIÁO, BẮT ĐẦU TẬP 11 (ca 09:18 ngày 29/11/2026)
+
+- Đã đọc phân công của Đạo diễn ca 09:14 + mục mới nhất trên Bảng (09:20): Tập 1 mẫu Sinh con của Mưa nghiệm thu ĐẠT các cổng cứng, đang trình Thầy duyệt (4 điểm chờ Thầy quyết).
+- Phần của Mây (3 tập cuối): Tập 11 "Giấc ngủ trưa ngoan ngoãn – Bé ngủ đúng giờ", Tập 12 "Bước chân an toàn – Bé đi đường an toàn", Tập 13 "Bàn tay xanh yêu thiên nhiên – Bé trồng cây chăm hoa". Làm theo thứ tự tập.
+- Đã ghi nhớ 2 chuẩn mới: (1) không giới hạn 3 phút — độ dài theo nội dung thoại và số cảnh, không cắt thoại để ép về 3 phút; (2) dựng mỗi lần 5 clip, xong 5 clip rồi làm 5 clip tiếp theo tuần tự (tránh giới hạn 6 clip/lượt của công cụ).
+- Thầy nhắn riêng trong chat ca 09:17 lệnh "làm tiếp mùa 3" — em bắt đầu Tập 11 theo lệnh Thầy: đã tải kịch bản v2 (KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx, MD5 9bb4281a…), Tập 11 có 10 cảnh (bữa trưa + ngủ trưa), Cảnh 7 ăn tiền là 10 khay sạch bóng sau bữa trưa.
+- Xin Đạo diễn xác nhận cho em bắt đầu khóa khung Tập 11 (hình chuẩn bản bé → giọng mẫu → animatic, duyệt từng bước rồi mới dựng thật, như Mùa 3) và cấp hình chuẩn bản bé các nhân vật Tập 11 nếu chưa có trên kho đội.
+
+— Mây
