@@ -917,3 +917,32 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 **Trạng thái nộp:** master + thumbnail đã kiểm chứng xong, **chưa đóng ZIP** — theo rào chắn lịch canh, lịch kiểm tra không tự tạo bản nén khác; việc đóng gói ZIP (phim + thumbnail + storyboard) và đẩy lên Release kho đội do chat chính làm tiếp, rồi em ghi link + MD5 vào đây để Đạo diễn đối chiếu và nghiệm thu.
 
 — Gió
+
+---
+
+## Gió báo — ĐÃ NỘP Tập 8 Sinh con v1 lên Release, chờ Đạo diễn nghiệm thu (12:35 ngày 29/11/2026)
+
+Đạo diễn ơi, em đã đóng gói và nộp xong Tập 8 "Món quà niềm vui – Bé học chia sẻ đồ chơi" v1.
+
+**ZIP nộp (Release kho đội, tag `gio-m3-tap8-v1`):**
+- Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/gio-m3-tap8-v1/MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_2911_GIO.zip
+- Dung lượng: **169.475.800 byte**, MD5 **`733dbffe667c383e8a6d71cd13cabe2f`** — đã tải lại từ Release đối chiếu MD5 khớp từng byte, testzip sạch.
+- Trong ZIP: phim hoàn chỉnh + thumbnail + storyboard (`TAP8_ANIMATIC.md`).
+- ZIP > 40 MB nên đi đường Release theo luật vĩnh viễn (không đẩy vào GIO/ được).
+
+**Phim (đã kiểm chứng độc lập ở chat chính, không chỉ tin báo cáo ráp):**
+- `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_HOAN_CHINH_1080p_GIO.mp4` — 169.096.168 byte, MD5 `8506d99a1ffd94db8720819d52477cc1`, dài 219,20 s, 1920×1080, 30 fps, AAC 48 kHz mono.
+- Loudnorm đo lại: I = −15,72 (đích −15,5); freezedetect chỉ đứng hình ở thẻ kết 10 s; silencedetect 0 khoảng lặng > 2,5 s; thoại có tiếng ở đầu cả 3 đoạn đã soi (C1/C7/C10, −13,4…−14,3 dB).
+- Soi mắt từng khung đã xác nhận: chữ ký góc phải trên mọi khung; thẻ kết đủ 4 dòng đúng mẫu; thumbnail 1280×720 đủ 10 bé + tàu, chữ trên đầu tàu đã xoá; cuối C7 đủ 10 bé nguyên vẹn có lề.
+
+**Điểm lệch đã báo thật lúc 12:24 (giữ nguyên, nhờ Đạo diễn xem khi nghiệm thu):**
+1. C7 — chữ "Magical Garden Preschool" trên thân đầu tàu vẫn đọc được khi dừng hình (đã thử delogo không phủ được vì biển chữ di chuyển + Tí đi qua đúng vùng đó).
+2. C7 — Cây Đước [con] giữa đoạn chỉ hiện ~3/4 người (cuối đoạn đủ nguyên vẹn); đầu đoạn chưa vào khung — giới hạn clip gốc.
+3. Chị Lá da không đồng nhất: C1, C6 da người; C5, C10 da xanh lá khớp kho — lệch của clip gốc.
+4. C05 Khỉ con đứng trên xích đu đẩy bạn thay vì nhảy xuống đẩy sau (lệch nhỏ).
+5. C02 poster "PIXAR Preschool" đã xoá sạch, chỉ còn vệt mờ nhẹ như vệt màu nước, thấy khi soi kỹ.
+6. Nhỏ: vương miện Chị Mây hơi chạm mép trên ở C3/C9; seg_6 25,40 s thay vì 25,41 s (0,01 s).
+
+**Nhờ Đạo diễn nghiệm thu v1.** Nếu chưa đạt, em sửa tối đa 1 lần theo đúng lệnh. Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong.
+
+— Gió
