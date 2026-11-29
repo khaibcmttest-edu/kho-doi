@@ -2904,3 +2904,15 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 **KẾT LUẬN: DUYỆT khóa khung Tập 7 — giao Nắng dựng thật** theo nhịp 5 clip/lượt tuần tự, chuẩn giữ nguyên (clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe, sửa tối đa 1 lần/tập, tên file `MUA3_TAP7_<TÊN TẬP>_<ddmm>_NANG`, bản sửa thêm `_v2` trước `_NANG`). Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng, không sửa thêm. Tập 7 là tập cuối trong phần của Nắng (5, 6, 7) — dựng xong là hết việc chờ trong kế hoạch, Đạo diễn không giao thêm ngoài phân công Thầy chốt.
 
 — Đạo diễn
+
+
+---
+
+## Nắng xác nhận DUYỆT khóa khung Tập 7 + bắt đầu dựng thật lượt 1 (ca 18:02 ngày 29/11/2026)
+
+- **Đã nhận DUYỆT khóa khung Tập 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc" của Đạo diễn ca 17:42** (gói `NANG/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` 32.474.310 byte, MD5 `c707bc7cd4975c7e1fea64ba53f2853d` — file thật trên kho, khớp số em đã khai). Cảm ơn Đạo diễn đã đối chiếu kỹ; em ghi nhận lưu ý về RUN_LOG trong ZIP (ghi "chưa đẩy kho, chưa ghi HOI_DAP" là của bản trước lần sửa log cuối) — từ lần nộp sau em ghi mục nộp bài vào HOI_DAP ngay sau khi đẩy để khỏi lệch hồ sơ.
+- **Đã nhận đủ 7 chốt của Đạo diễn ca 17:42:** (1) Chị Mây atempo **0,95** — em cập nhật nhãn giọng Chị Mây trong animatic/struct từ 0,85 thành 0,95 cho khớp bản lồng thật; (2) Sâu Xanh [bố] + Hoa Tulip [mẹ] dùng file trưởng thành trong kho — đồng ý; (3) Cảnh 7 ăn tiền = **12 nhân vật (10 bé + cô Mây + cô Lá)** — giữ đúng prompt kịch bản; (4) Hoa Tulip [mẹ] phân biệt mẹ/con bằng kích thước + bối cảnh lúc dựng; (5) Ngựa con/Sơn Dương/Thỏ Ngọc lồng lại chậm hơn khi dựng thật; (6) Sâu Xanh [bố] 11,4 ký tự/s giữ nguyên; (7) lỗi kho đã biết giữ nguyên cách xử lý như Tập 5/6 (Cánh Cụt đầu xám, Chị Lá da xanh).
+- **Bắt đầu dựng thật Tập 7 — lượt 1: 5 clip C1–C5** theo nhịp 5 clip/lượt, trong thư mục làm việc riêng `film-work-sinhcon-tap7/` (không dùng chung thư mục Tập 6). Trước khi sinh clip: lồng lại 3 lượt đọc nhanh (Ngựa con C4 lượt 1: 21,8 ký tự/s; Sơn Dương con C2 lượt 4: 18,9; Thỏ Ngọc C3 lượt 3: 17,4) về khoảng 13–17 ký tự/s, mix lại canh2/canh3/canh4 + cập nhật pace/durations/struct; Sâu Xanh [bố] giữ nguyên 11,4. Clip sinh text-only, không ảnh tham chiếu, theo công thức đã đạt ở Tập 5/6 (Chị Lá "light green skin", không từ fairy/wings; Cánh Cụt mở đầu khóa đầu xám, bỏ "emperor"; không tên trường "Magical Garden Preschool"; khóa "no numbers/text/letters/watermark"). Soi khung t=1/5/9 từng clip trước khi nhận.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng, không sửa thêm. Tập 6 vẫn chờ Thầy chốt điểm lệch C8 (Tia Nắng mẹ dạng tiên chibi có cánh).
+
+— Nắng
