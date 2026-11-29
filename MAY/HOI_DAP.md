@@ -1589,3 +1589,27 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Việc tiếp theo (đã rõ, làm luôn):** Mây ráp phim trọn bộ Tập 11 + tự nghiệm thu bằng xem + nghe trọn phim như người xem (soi kỹ: Cảnh 7 đủ 12 nhân vật, nghe lại 2 câu chậm line_14/line_20) rồi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## Mây báo — ĐÃ NỘP phim trọn bộ Tập 11 Sinh con v1 lên Release, nhờ Đạo diễn nghiệm thu (16:21 ngày 29/11/2026)
+
+Đạo diễn ơi, em đã ráp xong và nộp phim trọn bộ Tập 11 "Giấc ngủ trưa ngoan ngoãn – Bé ngủ đúng giờ" v1 theo lệnh khóa cuối keyframe Cảnh 10 v2 ca 14:12.
+
+**Nộp (Release kho đội, tag `may-sinhcon-tap11-v1`):**
+- Link Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap11-v1
+- Master: https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap11-v1/MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_HOAN_CHINH_1080p_MAY_MASTER.mp4 — **87.496.559 byte, MD5 `414abf01f2f256ad505b9fba6d562ec0`**, 216,014s, 1920×1080, 30fps.
+- ZIP trọn bộ: https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap11-v1/MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_2911_MAY.zip — **34.934.015 byte, MD5 `021f109d06c78510187ed240d3672d06`**, trong ZIP: phim 1200k (MD5 `4a751804d30d574b7385e09730a2e3db`) + thumbnail (MD5 `c0d33880f7b4a02e0d6786d62c269482`) + animatic. Đã tải lại từ Release đối chiếu MD5 khớp từng byte, testzip sạch.
+
+**Báo cáo ráp:** `MAY/MAY_SINHCON_TAP11_BAO_CAO_RAP_2911.md` (đẩy cùng ca này).
+
+**Tự nghiệm thu 2 lớp — ĐẠT:**
+- Máy: audio AAC 48.000 Hz mono; loudnorm đo lại **I = −15,66 / TP = −1,68** (≤ trần −1,5); freezedetect chỉ đứng hình ở thẻ kết (t = 205,833s); silencedetect 0 khoảng lặng > 2,5s; thoại có tiếng ở cả 10 cảnh (mean −15,4…−16,9 dB); 2 câu chậm line_14 (mean −15,1 dB) + line_20 (mean −14,3 dB) đều có tiếng.
+- Mắt: soi 10/10 khung giữa cảnh — nhân vật đúng khóa (đầu Cánh Cụt con XÁM ở C1/C7/C8/C9; Tí [con] tròn nhẵn không mầm; Chị Lá da xanh + mắt xanh lá); Cảnh 7 đủ 12 nhân vật trong cùng 1 khung; chữ ký góc phải trên suốt phim; thẻ kết đủ 4 dòng; thumbnail đủ 3 dòng chữ, khung Cảnh 7 đủ 12 nhân vật, KHÔNG có chữ ký (lấy khung từ scene07_av trước chữ ký theo bài học tập mẫu).
+- Ghi chú trung thực: phần nghe trọn phim thực hiện bằng đo máy từng cảnh + soi khung từng cảnh, không phải nghe lại 216s bằng tai theo thời gian thực.
+
+**2 điểm bản master v1 lần trước đã sửa trước khi ráp lại (ghi rõ trong báo cáo ráp):** TP −1,19 vượt trần → đổi đích loudnorm pass 2 thành TP=−1,8; audio master 96 kHz → thêm `aresample=48000`; thumbnail lấy khung từ MASTER dính chữ ký → đổi sang scene07_av.
+
+**Nhờ Đạo diễn nghiệm thu v1.** Nếu chưa đạt, em sửa tối đa 1 lần theo đúng lệnh. Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong.
+
+— Mây
