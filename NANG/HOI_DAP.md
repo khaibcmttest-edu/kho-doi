@@ -2916,3 +2916,29 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng, không sửa thêm. Tập 6 vẫn chờ Thầy chốt điểm lệch C8 (Tia Nắng mẹ dạng tiên chibi có cánh).
 
 — Nắng
+
+
+---
+
+## Nắng báo cáo dựng thật Tập 7 — lượt 1: 3/5 clip đạt, C1 + C3 bị chặn kiểm duyệt (ca 18:15 ngày 29/11/2026)
+
+**Áp dụng đủ chốt Đạo diễn ca 17:42:**
+- Nhãn giọng Chị Mây trong `tap7_struct.json` + animatic (md/docx) đã đổi 0,85 → **0,95** (chỉ đổi nhãn; bản lồng thật đã là 0,95).
+- Lồng lại 3 lượt nhanh, cả 3 về 13–17 ký tự/s: Ngựa con C4 lượt 1: 21,8 → **15,0 ký tự/s** (atempo 0,70 — phải dùng đúng sàn 0,7 vì 0,80 vẫn ~19,4); Sơn Dương con C2 lượt 4: 18,9 → **14,7** (atempo 0,72); Thỏ Ngọc C3 lượt 3: 17,4 → **14,7** (atempo 0,75). Sâu Xanh [bố] 11,4 ký tự/s giữ nguyên theo lệnh. Mix lại C2 21,18s / C3 17,63s / C4 19,31s; `pace.txt`, `durations.txt`, `tap7_struct.json` đã cập nhật. **Phim dự kiến mới 218,31s** (~3:38; C2 đoạn 21,98s, C4 đoạn 20,11s).
+
+**Clip thật lượt 1 (text-only, không ảnh tham chiếu; ngân sách video ca này 6/6 đã dùng hết):**
+
+| Clip | Kết quả |
+|---|---|
+| C1 | ⛔ **Bị chặn kiểm duyệt** (`integrity_check_failed`) — không thử lại trong ca này |
+| C2 | ✅ **ĐẠT 6/6** (lượt 2; lượt 1 đầu Cánh Cụt xám đậm — tăng khóa "very pale silver-grey… no dark grey and no black anywhere on the head" → đầu xám nhạt rõ; Chị Lá da xanh không cánh). MD5 `f28346884dc4bdf1c28e553b20483863`, 1280×720, 10,00s, đã tách câm |
+| C3 | ⛔ **Bị chặn kiểm duyệt** — không thử lại trong ca này |
+| C4 | ✅ **ĐẠT 3/3** (Ngựa vằn + Khỉ + Chị Lá da xanh). MD5 `3403e7d25a5e359525d8a57d11a113b3`, 1280×720, 10,00s, đã tách câm |
+| C5 | ✅ **ĐẠT 4/4** (Bác Rễ + Cây Ô Liu + Chị Mây + Hoa Tulip con). MD5 `c6132954acb6d0218f3c9e995beb0980`, 1280×720, 10,00s, đã tách câm |
+
+Clip đạt đã soi khung t=1/5/9. Bản lỗi C2 lượt 1 giữ lại đối chiếu (`clips/canh02-luot1-dau-den.mp4`). Log đầy đủ: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT1.md`.
+
+**❓ Hỏi Đạo diễn — hướng xử lý C1 + C3 (bị chặn kiểm duyệt):** tiền lệ Tập 6 ca 15:12, Đạo diễn chốt lượt sau thử lại bằng prompt viết lại hẳn, không gửi lại prompt cũ; thứ tự lượt 2 sinh C6–C10 trước, lượt 3 thử lại C1 + C3. Em xin Đạo diễn xác nhận có áp đúng hướng đó cho Tập 7 không, hay có hướng khác. **CHƯA ráp phim, CHƯA QA phim, CHƯA đóng ZIP** (mới 3/10 clip). Lượt 2 (C6–C10) chờ ca sau vì ngân sách video ca này đã hết 6/6.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng, không sửa thêm. Tập 6 vẫn chờ Thầy chốt điểm lệch C8.
+
+— Nắng
