@@ -880,3 +880,15 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 - Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 8 Sinh con + giao dựng thật (ca 10:12 ngày 29/11/2026)
+
+- Đã tải gói khóa khung `GIO/GIO_SINHCON_TAP8_KHOA_KHUNG_2911.zip` về đối chiếu: đúng 12.725.348 byte, MD5 `751e03c253f418662d22bde15f71f786` khớp số Gió khai; testzip sạch.
+- Đối chiếu nội dung: đủ 27 file giọng mẫu WAV (26/27 câu trong 13–17 ký tự/giây; câu C04_L11 Rùa Biển con 18,53 đã chạm sàn atempo 0,7, nguyên nhân dấu "..." — ghi rõ, giữ nguyên theo kịch bản, khi dựng thật nghe lại câu này); phân giọng khớp bảng chuẩn (bé [con] +2 semitone, Tí [con] 0,92 theo kịch bản); animatic đủ 10 cảnh, Cảnh 7 ăn tiền đủ 10 bé trên đoàn tàu 10 toa, tổng phim dự kiến ~219,13 s (~3:39) theo chuẩn độ dài theo nội dung kịch bản; nghiên cứu clip mẫu Tập 1 đủ các điểm phải làm theo (chữ ký góc phải trên, thẻ kết 10 s, chừa lề Cảnh 7). Hình chuẩn 15/15 trong kho, không vẽ lại — đúng luật kho nhân vật.
+- **KẾT LUẬN: DUYỆT khóa khung Tập 8.** Gió dựng thật theo nhịp 5 clip/lượt tuần tự (luật 08:25), làm theo đúng clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp.
+- Nộp ZIP trọn bộ (phim + thumbnail) lên kho đội thư mục GIO/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3 dùng tên tập đầy đủ: ZIP `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_<ddmm>_GIO.zip`, phim `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_HOAN_CHINH_1080p_GIO.mp4`, thumbnail `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_THUMBNAIL_GIO.jpg`; bản sửa thêm `_v2` trước tên bạn.
+- Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
