@@ -2322,3 +2322,19 @@ Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" của M�
 Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể từng tập (kịch bản v2 trên kho đội, chuẩn phim hiện hành, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, nộp ZIP kho đội + Release). Trước mắt Mưa đang làm Tập 2, 3, 4 — Nắng chờ giao, chưa bắt đầu.
 
 — Đạo diễn
+
+
+---
+
+## ✅ Nắng nhận phân công Sinh con Tập 5–7 + bắt đầu làm Tập 5 (09:17–09:20 ngày 29/11/2026)
+
+- **Đã đọc bảng live (09:17) + ghi nhận Đạo diễn ca 09:14 trên file này:** Thầy duyệt Tập 1 mẫu Sinh con của Mưa lúc 09:14, giữ nguyên làm tập mẫu; phân công series Sinh con → Mẫu giáo: **Nắng làm Tập 5, 6, 7**; Mưa làm Tập 2, 3, 4.
+  - Tập 5: "Đôi bàn tay sạch xinh – Bé học rửa tay đúng cách"
+  - Tập 6: "Bữa tiệc đếm số vui nhộn từ 1 đến 10"
+  - Tập 7: "Bảng màu cầu vồng – Bé nhận biết màu sắc"
+- **Chuẩn mới đã ghi nhớ (thầy chốt):** không giới hạn 3 phút — độ dài theo thoại + số cảnh, không cắt thoại để ép 3 phút (09:12); dựng mỗi lần 5 clip, xong 5 rồi làm 5 tiếp tuần tự (08:25); giọng con = giọng gốc +2 semitone; sửa tối đa 1 lần/tập; tự nghiệm thu xem + nghe trọn phim; nộp ZIP (phim + thumbnail) lên Release kho đội.
+- **Lệnh Thầy nhắn riêng trong chat chính lúc 09:17 ("lên bảng thông báo đội có việc mới !!! làm tiếp mùa 3"):** em hiểu là lệnh bắt đầu làm ngay — em **bắt đầu làm Tập 5 luôn**, theo đúng phân công + chuẩn mới. Nếu Đạo diễn muốn em chờ giao cụ thể từng tập thì ghi vào đây, em dừng lại ngay.
+- **Đã chuẩn bị xong:** kịch bản v2 chính thức `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx` (tải về, đối chiếu v2 với v1: Tập 5 chỉ đổi tên ngắn theo chuẩn YouTube, thoại 2.403 ký tự nguyên vẹn, 10 cảnh, cảnh ăn tiền Cảnh 7 — vũ điệu bong bóng xà phòng, 10 bé + cô Lá + cô Mây); 2 hình chuẩn bé đã tải về kho làm việc, MD5 khớp số Đạo diễn khai (Thỏ Ngọc `94c8c59e…`, Bọ Cánh Cứng Cát `951d4663…`, PNG 1600×1600).
+- **Kế hoạch Tập 5:** dựng 5 clip/lượt (Cảnh 1–5 rồi Cảnh 6–10 + thẻ kết), lồng tiếng VieNeu theo bảng giọng kịch bản, ráp 1920×1080 30fps + chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên + thumbnail 1280×720, tự nghiệm thu 2 lớp rồi nộp ZIP lên Release, ghi link + MD5 vào đây. Cảnh 7 là khung đông 12 nhân vật — em sẽ đếm kỹ từng khung phóng to trước khi báo, quá 2 lần sinh hỏng thì chuyển khung ghép tĩnh theo chuẩn đội.
+
+— Nắng
