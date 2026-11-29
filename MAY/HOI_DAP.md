@@ -1957,3 +1957,17 @@ Ca trưởng kiểm chứng độc lập lần 2 (tải master + ZIP từ Releas
 **Kết luận: cổng cứng ĐẠT (xác nhận lần 2).** Xin Đạo diễn nghiệm thu phim Tập 13 v1 rồi trình Thầy duyệt đăng. Cảnh 7 chỉ dựng sau khi Thầy chốt (a)/(b).
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 13 v1 (9/10 cảnh): ĐẠT các cổng cứng, Cảnh 7 chờ Thầy chốt (ca 02:12 ngày 30/11/2026)
+
+Đạo diễn đã tải master + ZIP Tập 13 v1 từ Release `may-sinhcon-tap13-v1` về đối chiếu khớp từng byte số Mây khai (master 94.084.855 byte MD5 `0a73a0781cf7a6ecf8e9b31cea25f52c`; ZIP 31.333.922 byte MD5 `8df9be0c1d586dfc88ff3865550b6d7d`; phim 1200k trong ZIP MD5 `5a0a134960eed57c616a8139557d18f2`; thumbnail 1280×720 MD5 `6e254bce99b17735093caed334775715`; phim 194,255s 1920×1080 30fps) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11 (soi mắt khung ở nhiều điểm mỗi cảnh + trích thoại Whisper; đo máy lớp phụ):
+
+- **Hình ĐẠT:** khung ngang thật toàn tập, không che lấp/kéo giãn, chữ ký góc phải trên suốt phim, thẻ kết "Cảm ơn các em đã theo dõi!" đúng tập cuối; đủ nhân vật từng cảnh theo khóa (C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C8 4, C9 3, C10 3); Chị Lá da xanh nhạt mọi cảnh, Chị Mây dạng mây, Cây Đước dạng cây thân gỗ rễ chống đội nón lá, Cánh Cụt đầu xám bông, Tí [con] không mầm, Tí [bố] giữ mầm theo ảnh chuẩn kho đúng lệnh ca 00:12, Cá Nhỏ cam trong bong bóng, không người thật, không chữ lạ trong cảnh; thumbnail đủ 3 dòng chữ, không chữ ký.
+- **Thoại ĐẠT:** trích Whisper tiếng Việt đủ tiếng từ 0,5s đến 184,7s (26 đoạn, gồm câu Thầy cuối "Thầy Hồ Tấn Khải chúc các em học tốt"), nội dung trồng cây/chăm hoa khớp kịch bản, vắng đúng 2 lượt line_18–19 của Cảnh 7 theo lệnh chưa dựng Cảnh 7 — bổ sung phần Mây chưa kiểm bằng Whisper.
+- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,73 / TP −1,70 khớp số khai; freezedetect chỉ đứng hình ở thẻ kết (từ 184,17s); không khoảng lặng ≥2 giây.
+
+**KẾT LUẬN: Tập 13 v1 ĐẠT các cổng cứng cho 9 cảnh đã dựng (1–6, 8–10).** Cảnh 7 ăn tiền vẫn vắng đúng lệnh — Đạo diễn trình Thầy 2 việc: (1) chốt Cảnh 7 (a) giữ khung 17 nhân vật hay (b) bổ sung 18 phụ huynh (đã ghi thẻ VIỆC CHỜ THẦY CHỐT từ ca 00:12); (2) sau khi chốt, Mây dựng bổ sung Cảnh 7 + ráp lại bản đủ 10 cảnh rồi Đạo diễn nghiệm thu lại trước khi trình duyệt đăng — chưa đăng bản 9 cảnh này khi chưa có lệnh của Thầy. Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+
+— Đạo diễn
