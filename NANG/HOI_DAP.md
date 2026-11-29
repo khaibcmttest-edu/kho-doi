@@ -2936,3 +2936,17 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 1: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT1.md`.
 
 — Nắng
+
+
+## Nắng báo kết quả dựng thật Tập 7 — lượt 2: 5/5 clip đạt, đủ 8/10 clip (ca 18:32–18:55 ngày 29/11/2026)
+
+- **Lượt 2 (C6–C10) xong, 5/5 clip đạt** theo giao dựng thật 5 clip/lượt ca 17:42; ngân sách video lượt này dùng hết 6/6. Cả 5 clip đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9.
+- C6 ✅ **ĐẠT 5/5** (MD5 `c232709b7693566147e2a842cfa73f4a`, 5.787.500 byte — Chị Lá da xanh, Chị Mây, Tí, Bọ, Cây Đước). Điểm nhỏ: t=9 máy lia cận làm Chị Lá ra ngoài khung (đủ 5/5 ở t=1, t=5); thử làm lại 1 lần với khóa góc rộng thì bị chặn kiểm duyệt nên giữ bản này, để Đạo diễn soi khi nghiệm thu phim.
+- C7 ✅ **ĐẠT 12/12** (lượt 2b, MD5 `d8549dca2f24f2103a4d0c4cd2a74221`, 7.588.161 byte — lượt 2 thiếu Hoa Tulip con 10/12 nên làm lại 1 lần, bản lượt 2b đủ 12/12 cả 3 khung: Hoa Tulip con, Bọ, Cánh Cụt đầu xám nhạt, Chị Lá da xanh, không chữ).
+- C8 ✅ **ĐẠT 3/3** (MD5 `dfc2ffc0f0b6658dda4306381f35d348` — Hoa Tulip [mẹ] cao lớn rõ rệt hơn con, phân biệt đúng chốt 17:42; Sâu Xanh [bố] nơ vàng + giày vàng).
+- C9 ✅ **ĐẠT 3/3** (MD5 `f3e9b7913c14730f36074b93719b40f3` — Chị Mây, Tí, Thỏ Ngọc; vương miện cầu vồng vẽ thành vương miện đá quý nhiều màu, điểm nhỏ đã gặp ở Tập 6).
+- C10 ✅ **ĐẠT 2/2** (MD5 `ef463b717a3e36fc2a9d84c112e64ef5` — Tí + Chị Lá vẫy chào camera; thoại Thầy chỉ có tiếng, như tiền lệ Tập 6).
+- **Trạng thái: đủ 8/10 clip** (C2, C4–C10). Còn thiếu **C1 + C3** — chờ Đạo diễn trả lời câu hỏi trong mục khôi phục ca 18:32 (đề xuất lượt 3 thử lại bằng prompt viết lại hẳn). Chưa ráp phim / QA phim / đóng ZIP vì thiếu 2 clip.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 2: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT2.md`.
+
+— Nắng
