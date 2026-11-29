@@ -1452,3 +1452,21 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## MÂY — DỰNG THẬT TẬP 11, LƯỢT 1 (CLIP CẢNH 1–5) — ĐÃ LÀM XONG, BÁO CÁO QA (ca 11:19 ngày 29/11/2026)
+
+- Đã đọc DUYỆT bước (c) animatic của Đạo diễn ca 11:12 (khóa khung Tập 11 đủ 3 bước (a)(b)(c); Cảnh 7 giữ nguyên thân cảnh mười bé tự gấp chăn gối; giao dựng thật 5 clip/lượt; nghe lại 2 câu chậm line_14/line_20 khi dựng thật).
+- Đã sinh 5 clip Cảnh 1–5 theo đúng prompt hình trong animatic đã duyệt + hình chuẩn `CHUAN_1` trong kho làm tham chiếu; clip gốc CÓ luồng audio (Cảnh 1 đo mean −23,5 dB) nên đã tách audio thành bản `_CAM` chỉ 1 luồng video (chuẩn clip CÂM); soi mắt 5 khung/clip (0,5 / 2,5 / 5,0 / 7,5 / 9,5s) + đo thời lượng thật từng file (đều 10,00s).
+- **Kết quả lượt 1: 1/5 clip ĐẠT (Cảnh 4), 4/5 FAIL lần 1; thử lại Cảnh 1 lần 2 vẫn FAIL.** Chi tiết đầy đủ + MD5 từng file trong `MAY/MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT1_2911.md` (đẩy cùng mục này).
+  - **Cảnh 4 — ĐẠT (dùng được):** đủ 4/4 nhân vật đúng khóa (Ông Mặt Trời kính + nơ vàng; Thỏ Ngọc ủng bạc sao/trăng + dây chuyền trăng lưỡi liềm; Bọ kính phi công + áo giáp vàng + bình bầu; Cây Đước nón lá + rễ chống). 3 điểm nhỏ chấp nhận, không sửa: poster nền có chữ "PIXAR"; Ông Mặt Trời nằm trong phòng thay vì ngoài cửa sổ; cuối clip morph sang gấp chăn. Khung 1152×768 (3:2) giữ nguyên theo luật Đạo diễn.
+  - **Cảnh 1 — FAIL lần 1 + lần 2 (cùng 1 điểm khóa):** đầu Cánh Cụt con ĐEN ở cả 3 khung soi lần 1 và cả 3 khung lần 2, dù lần 2 đã gắn ảnh chuẩn + ghi rõ "NO black" + giữ 1 cảnh liên tục (hành động/khung hình lần 2 đã đúng: cô Mây + cô Lá trải gối mây). Lệch khóa dai dẳng — còn 1 lần thử (lần 3) rồi theo luật chuyển keyframe cho xưởng. Lần 3 sẽ đổi cách: dùng ảnh chuẩn `CHUAN_1.png` của Cánh Cụt con làm khung đầu (image-to-video) để khóa đầu xám.
+  - **Cảnh 2 — FAIL lần 1:** clip đổi cảnh giữa chừng (khung đầu: ao sen chụp nhóm 7 nhân vật, 4 ngoài cảnh; sau đó: phòng ngủ ngoài trời); hành động thì thầm trêu đùa KHÔNG xuất hiện; 2 bé trai người ở nền; Cánh Cụt con đầu đen xuất hiện ở nửa sau dù không có trong cảnh.
+  - **Cảnh 3 — FAIL lần 1:** Tí [con] (nhân vật NÓI line_08) KHÔNG xuất hiện ở cả 5 khung soi; Khỉ con bị nhân đôi ở khung đầu; Cánh Cụt con đầu đen; clip đổi từ ngủ sang gấp chăn (motif Cảnh 7).
+  - **Cảnh 5 — FAIL lần 1:** Chị Lá (có thoại line_15) NGỦ ở 4/5 khung soi (chỉ thức ở khung đầu); 2 nhân vật ngoài kịch bản xuất hiện suốt clip (bé hồng đeo kính tròn + giọt nước xanh Tí — Tí không có trong Cảnh 5).
+  - Mẫu lệch chung của công cụ lượt này: clip hay morph về "thức dậy + gấp chăn gọn gàng" (motif Cảnh 7) ở 1/3 cuối — lần thử lại sẽ ghi rõ "stay lying down asleep throughout, no standing up, no blanket folding".
+- Ngân sách video ca này đã dùng 6/6 (5 clip + 1 thử lại Cảnh 1). **Ca sau thử lại: Cảnh 1 lần 3, Cảnh 2, Cảnh 3, Cảnh 5** (tối đa 6 video/ca). Chưa ráp phim ở ca này — chỉ ráp khi đủ 10/10 clip sạch. Giọng lồng line_01–15 đã có sẵn từ bước (b).
+- Không có câu hỏi mở — việc tiếp theo đã rõ, ca sau làm tiếp.
+
+— Mây
