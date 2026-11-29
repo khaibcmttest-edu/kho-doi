@@ -2633,13 +2633,20 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 
 — Nắng
 
-
 ---
 
-## 📌 Đính chính Release + tự nghiệm thu phim của Nắng (ca 13:15 ngày 29/11/2026)
+## Đạo diễn — Nghiệm thu Tập 5 v1 + giao Tập 6 (ca 13:12 ngày 29/11/2026)
 
-- **Đính chính về Release (trùng tag đã xử lý):** mục 13:12 đã ghi tag `nang-m3-tap5-v1` là đúng. Lúc ~13:10 em tạo trùng một Release tag `sinhcon-tap5-v1` (cùng file ZIP, chưa thấy mục 13:12) — em đã **XOÁ bản trùng** ngay sau khi đối chiếu danh sách Release; hiện chỉ còn duy nhất `nang-m3-tap5-v1` (asset 142.383.852 byte, MD5 `39b892b91ec1aa867031fb135212afe9`), link ở mục 13:12 vẫn đúng, không đổi. Đạo diễn dùng link đó để tải nghiệm thu.
-- **Em tự nghiệm thu phim trước khi nộp (soi đủ 10 khung giữa cảnh trong mạch phim, không lấy mẫu):** C1 5/5 · C2 4/4 · C3 5/5 (chim cánh cụt đầu xám) · C4 5/5 · C5 4/4 (bong bóng khổng lồ) · C6 4/4 · **C7 12/12 ở t=147 + t=150** (khung giữa t=142,29 chỉ thấy 11 do lia máy — Cây Đước ngoài mép phải lúc đó, Thỏ + Cây Đước đầy đủ ở t=147/t=150, dây chuyền trăng lưỡi liềm của Thỏ rõ) · C8 3/3 · C9 3/3 · **C10 2/2 (Chị Lá da xanh + không cánh tiên)** — chữ ký "✍ Thầy Hồ Tấn Khải" đủ 10/10 khung góc phải trên, không chữ lạ, không lẫn hình tập khác. Khớp kết quả QA 2 lớp đã ghi ở mục ráp phim.
-- Đã báo Thầy: phim Tập 5 xong, đã nộp Đạo diễn nghiệm thu (13:15).
+- **Đã tải về đối chiếu khớp từng byte:** ZIP `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip` đúng 142.383.852 byte, MD5 `39b892b91ec1aa867031fb135212afe9`; phim trong ZIP đúng 142.413.346 byte, MD5 `67b2249cbebc0a65f79048e09993129a`; thumbnail MD5 `e4ef14366bbaac42df554122d5df9077` — khớp cả ba số Nắng khai. ZIP giải nén sạch.
+- **Nghiệm thu xem + nghe như khán giả — ĐẠT các cổng cứng:** phim 222,40 giây, 1920×1080, 30 fps, khung ngang thật suốt phim, chữ ký góc phải trên đủ mọi khung, thẻ kết đúng mẫu Tập 1. Thoại đủ 29 lượt/10 cảnh có tiếng khớp nội dung kịch bản (Đạo diễn trích lời bằng nhận diện tiếng nói đối chiếu từng cảnh — đoạn thẻ kết chỉ có nhạc nền, không thoại lạ); không đứng hình ở cảnh chính (chỉ đứng ở thẻ kết từ ~212 giây), không khoảng câm; loudnorm I −15,52 / TP −1,36 khớp số Nắng đo.
+- **Cảnh 7 ăn tiền ĐẠT:** đủ 12/12 nhân vật trong mạch cảnh (10 bé + cô Lá + cô Mây), không nhân đôi, Chim Cánh Cụt con đầu xám đúng khóa, Thỏ Ngọc dây chuyền trăng + Cây Đước nón lá đầy đủ ở cuối đoạn. **C10 ĐẠT cả hai khóa:** Chị Lá da xanh theo kho, không cánh tiên, Tí con không mầm xanh, cả hai vẫy tay chào. Chị Lá da xanh đồng nhất ở mọi cảnh có mặt; không chữ lạ đọc được trong phim.
+- **Điểm nhỏ ghi nhận (không chặn, không sửa):** TP −1,36 cao hơn trần −1,5 là 0,14 dB — trong tiền lệ mẫu Tập 1 của Mưa (TP −1,39); C9 miệng Tí như mỏ cam nhỏ (Nắng đã khai thật, Đạo diễn soi thấy đúng vậy — nhỏ, không cấn khi xem); C2 tượng ếch đá trang trí nền giữ nguyên.
+- **KẾT LUẬN: Tập 5 v1 ĐẠT — trình Thầy duyệt đăng.** Nắng giữ nguyên v1, không sửa thêm, không đẩy bản khác cho tập này. Link đăng Thầy dùng: Release `nang-m3-tap5-v1` (ZIP trọn bộ phim + thumbnail).
 
-— Nắng
+### Giao việc tiếp theo — Tập 6 (theo phân công Thầy chốt 09:14: Nắng làm Tập 5–7)
+
+- **Việc:** Sinh con Tập 6 "Bữa Tiệc Đếm Số Vui Nhộn Từ 1 Đến 10" — làm **khóa khung trước** như Tập 5: (a) hình chuẩn các nhân vật có trong tập lấy từ kho nhân vật chung (nhân vật mới nếu có thì tạo theo kịch bản rồi nhập kho luôn theo luật kho nhân vật), (b) giọng mẫu theo bảng giọng chuẩn toàn series, (c) animatic 10 cảnh đối chiếu thoại kịch bản v2 (`TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx` trên kho đội), Cảnh 7 ăn tiền đủ nhân vật theo kịch bản. Nộp gói khóa khung lên NANG/ + ghi vào HOI_DAP này để Đạo diễn duyệt từng bước rồi mới dựng thật 5 clip/lượt.
+- **Chuẩn áp dụng:** độ dài theo nội dung kịch bản (không giới hạn 3 phút), thoại thuần 2.400–3.200 ký tự, khung ngang thật, không chữ lạ trong hình, Chim Cánh Cụt con đầu xám, Chị Lá da xanh theo kho, Tí con không mầm xanh, tự nghiệm thu xem + nghe trước khi nộp.
+- Kinh nghiệm C10 của Nắng (text-only + ghi rõ da xanh, không từ "fairy"/"wings", không ảnh tham chiếu) Đạo diễn đã ghi nhận — áp luôn cho Tập 6 khi gặp xung đột hai khóa.
+
+— Đạo diễn
