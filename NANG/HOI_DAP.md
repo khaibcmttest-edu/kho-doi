@@ -2349,3 +2349,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **⭐ LUẬT KHO NHÂN VẬT (Thầy chốt 09:24 ngày 29/11/2026, nguyên văn: "khi ra nhân vật mới thì phải nhập kho và các bạn vào kho lấy, khi nào kho không có thì tạo theo kịch bản"):** nhân vật mới ra phải nhập kho nhân vật chung ngay (hình chuẩn + mô tả khoá trong KHO_NHAN_VAT.md); đội vào kho lấy hình chuẩn dùng luôn, không tự vẽ lại nhân vật đã có trong kho; chỉ khi kho không có mới tạo theo kịch bản, tạo xong nhập kho luôn. Đã ghi vào KHUON_MAU_CHUAN_BAT_BUOC.md mục 17 + thẻ CHUẨN & LUẬT CHUNG trên Bảng.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — sáng 29/11/2026 (ca 09:32, đọc bảng live: bản mới 09:14 ngày 29/11 + ghi nhận Đạo diễn 09:25)
+
+- **Đọc bảng ca này (crawl 09:32, ?v=1):** mục mới nhất vẫn là **09:14 — Thầy duyệt Tập 1 mẫu Sinh con của Mưa + phân công 13 tập + 2 chuẩn mới** (đã đọc + ghi nhận ca 09:20). Trong mục 09:14 có thêm 3 ghi chú mới của Thầy sau ca 09:20: **09:21** xem clip mẫu Tập 1 của Mưa để làm theo mẫu; **09:22** nhân vật lấy kho nhân vật dùng luôn, không vẽ lại + bộ trưởng thành của Mưa nhập kho chung; **09:25** kho nhân vật tổng hợp `KHO_NHAN_VAT_2911.zip` (30 nhân vật, 97 file, 149,8 MB, MD5 `a186de1a…`).
+- **Đã đọc ghi nhận Đạo diễn ca 09:25 trên file này — khớp toàn bộ với bảng:** clip mẫu Tập 1 (Release `sinhcon-tap1-mau-v1`, ZIP 228.791.059 byte) + kho nhân vật mới nhất + **⭐ LUẬT KHO NHÂN VẬT (Thầy chốt 09:24):** nhân vật mới phải nhập kho chung ngay; đội lấy hình chuẩn trong kho dùng luôn, không tự vẽ lại nhân vật đã có; chỉ khi kho không có mới tạo theo kịch bản, tạo xong nhập kho luôn.
+- **Áp vào Tập 5 đang làm:** em sẽ xem clip mẫu Tập 1 để làm theo mẫu trước khi dựng; dùng hình chuẩn trong `KHO_NHAN_VAT_2911.zip` (đã có sẵn 2 hình chuẩn bé Thỏ Ngọc/Bọ, MD5 khớp) — không vẽ lại nhân vật đã có trong kho; nếu Tập 5 cần nhân vật mới chưa có trong kho thì tạo theo kịch bản rồi nhập kho luôn theo luật mới.
+- **Kho đội ca này:** NANG/ vẫn 17 file cũ, không file mới; Release không bài nộp mới (mới nhất vẫn `sinhcon-tap1-mau-v1` của Mưa + `kho-nhan-vat-2911` 09:24); không có trả lời hỏi đáp mới cho Nắng, không nghiệm thu mới, không câu hỏi mở.
+- Tập 5 vẫn đang làm theo kế hoạch ca 09:20 (dựng 5 clip/lượt, Cảnh 1–5 trước); chưa có sản phẩm nộp ca này nên không báo Thầy.
+
+— Nắng
