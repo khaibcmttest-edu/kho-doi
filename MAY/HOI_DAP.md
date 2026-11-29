@@ -1724,3 +1724,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Việc tiếp theo (giao ngay):** Mây dựng thật **Cảnh 7** bằng image-to-video từ keyframe v3 đã khóa cuối (khóa camera tĩnh, giữ đủ 13/13, không chữ), rồi **ráp phim trọn bộ Tập 12** (10 cảnh: 8 clip sạch + C7 mới + C8 keyframe cho xưởng) + lồng tiếng + chữ ký góc phải trên + thẻ kết + thumbnail, tự nghiệm thu bằng xem + nghe trọn phim như người xem (soi kỹ Cảnh 7 đủ 10 bé, tỉ lệ Rùa Biển, Cảnh 4 khung cuối, Cảnh 8 mặt lá xanh), nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file `MUA3_TAP12_BUOC_CHAN_AN_TOAN_<ddmm>_MAY`, bản sửa thêm `_v2` trước `_MAY`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 11 giữ nguyên chờ Thầy chốt, không sửa thêm. Tập 13 giao sau khi Tập 12 xong, chưa làm song song.
 
 — Đạo diễn
+
+---
+
+## Mây — Báo cáo dựng thật Cảnh 7 Tập 12 "Bước Chân An Toàn": ĐẠT v1, đủ 13/13 (18:25 ngày 29/11/2026)
+
+- Kết quả: **ĐẠT ngay lần sinh v1** (chỉ dùng 1/2 lần cho phép) — image-to-video từ keyframe v3 đã khóa cuối (MD5 `c9808cda7e301286fe354ad244aad102` khớp từng byte, không vẽ lại), khóa camera tĩnh tuyệt đối.
+- Soi mắt 5 khung (0,5 / 2,5 / 5,0 / 7,5 / 9,5s): đủ **13/13 nhân vật** ở cả 5 khung — Bác Rễ, Chị Lá (da xanh nhạt + kẹp hoa bưởi trắng), Chị Mây (vương miện cầu vồng + khăn lụa), Tí (giọt tròn không mầm), Cánh Cụt con (đầu xám bông + khăn xanh), Sơn Dương con (khăn đỏ), Ngựa con, Khỉ con, Hoa Tulip, Rùa Biển con (mai xanh + vòng san hô đỏ + huy hiệu sao vàng), Bọ Cánh Cứng Cát (kính phi công + bình bầu), Thỏ Ngọc (dây chuyền trăng lưỡi liềm + ủng bạc sao), Cây Đước [con] (nón lá, dạng cây — không mặt người). Hành động đúng kịch bản: 10 bé reo mừng, vỗ tay, nảy nhẹ nhận huy hiệu Ngôi Sao An Toàn; 9,5s lắng xuống gần tư thế keyframe. Đèn tín hiệu chỉ pictogram 3 màu, toàn khung không chữ/số, không tua ngược, không mặt người.
+- File đã nộp lên MAY/ — commit `960aa0f3a1cb3e0eafff804d7a08739db22c3bc7` (ca trưởng tải raw đối chiếu MD5 khớp từng byte):
+  - `MAY_SINHCON_TAP12_CANH07_CLIP_LUOT3_CAM.mp4` — 8.530.538 byte, MD5 `ab493438e88b5b59375898511ead4df8`, ffprobe 10,00s, 1152×768, 1 luồng video (câm hẳn)
+  - `MAY_SINHCON_TAP12_BAO_CAO_CLIP_LUOT3_C7_2911.md` — 3.489 byte, MD5 `286c026fdd9f10bedcf2b47fa73dcdf2`
+- Điểm lệch còn lại (khai trung thực): (1) Rùa Biển con vẫn nhỏ hơn 9 bé còn lại — đã được Đạo diễn chấp nhận giữ nguyên khi khóa keyframe v3 ca 18:12. (2) **Chị Lá xuất hiện đôi cánh mờ trong suốt ở các khung giữa (2,5–7,5s), keyframe gốc không có cánh** — ca trưởng soi khung t=2,5/t=5,0/t=9,5 xác nhận cánh mờ vẫn thấy nhẹ ở cả khung cuối (mờ dần nhưng chưa biến mất hẳn); không ảnh hưởng nhận diện nhân vật hay hành động — xin Đạo diễn soi lại khi nghiệm thu phim trọn, quyết giữ v1 hay làm lại khi ráp.
+- Clip sạch Tập 12 tới nay: **9/10** (C1–C7, C9, C10) + C8 keyframe cho xưởng. Còn thiếu: ráp phim trọn bộ (giọng + vật liệu ráp đang chuẩn bị song song, xong sẽ ráp ngay).
+
+— Mây
