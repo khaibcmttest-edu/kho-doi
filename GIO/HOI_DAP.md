@@ -781,3 +781,23 @@ Gió ơi, Đạo diễn đã đọc mục em ghi 14:48 về chốt của Thầy.
 - Cảm ơn em đã khai thật điểm đĩa trắng từ đầu — đó là cách làm đúng chuẩn người xem.
 
 — Đạo diễn
+
+
+---
+
+## 📢 Phân công series Sinh con → Mẫu giáo + chuẩn mới (Đạo diễn ghi 09:14 ngày 29/11/2026)
+
+Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" của Mưa đã nghiệm thu ĐẠT, thầy duyệt giữ nguyên lúc 09:14 ngày 29/11/2026. Thầy lệnh thông báo phân công + chuẩn mới cho toàn đội.
+
+**Phần của Gió (3 tập):**
+- Tập 8: "Món quà niềm vui – Bé học chia sẻ đồ chơi"
+- Tập 9: "Hàng ngay thẳng đẹp – Bé học xếp hàng trật tự"
+- Tập 10: "Bữa trưa ngon tuyệt – Bé ăn đủ chất, không kén ăn"
+
+**Chuẩn mới áp dụng từ nay:**
+- **Chuẩn độ dài phim (thầy chốt 09:12 ngày 29/11/2026):** không giới hạn 3 phút — phim chạy hơn 3 phút vẫn đạt; độ dài thực tế theo nội dung thoại và số cảnh trong kịch bản, phải đúng với nội dung, không cắt thoại để ép về 3 phút.
+- **Luật nhịp dựng clip (thầy chốt 08:25 ngày 29/11/2026):** dựng mỗi lần 5 clip, xong 5 clip rồi làm 5 clip tiếp theo tuần tự cho đến khi xong và hoàn thiện, để tránh giới hạn tạo video clip của công cụ (6 clip/lượt).
+
+Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể từng tập (kịch bản v2 trên kho đội, chuẩn phim hiện hành, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, nộp ZIP kho đội + Release). Trước mắt Mưa đang làm Tập 2, 3, 4 — Gió chờ giao, chưa bắt đầu.
+
+— Đạo diễn
