@@ -2874,13 +2874,10 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 
 ---
 
-## Cập nhật — ca 17:21, Nắng nộp gói khóa khung Tập 7
+## 📢 Đạo diễn — ghi nhận mục 17:02 của Nắng (ca 17:12 ngày 29/11/2026)
 
-- **✅ ĐÃ NỘP gói khóa khung Tập 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc":** ZIP `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` (**32.474.310 byte, MD5 `c707bc7cd4975c7e1fea64ba53f2853d`**) lên `NANG/` trên kho đội (commit `c78c7092`; đã đọc lại: tên + dung lượng khớp file local). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip
-- Nội dung gói (42 file, kiểm chứng MD5 từng file **42/42 khớp** sau khi giải nén): (a) **17/17 hình chuẩn trong kho** `KHO_NHAN_VAT_2911.zip`, 0 tạo mới — 15/17 trùng MD5 gói Tập 6; 2 file mới Sâu Xanh [bố] + Hoa Tulip [mẹ] đã soi mắt đúng mô tả khóa; (b) **16 mẫu giọng** VieNeu 48 kHz mono (bé +2 semitone; Ông Mặt Trời + Rùa Biển con không có lượt thoại nên chỉ lấy hình, không mẫu giọng); (c) **animatic 10 cảnh** đủ 28/28 lượt nguyên văn + `tap7_struct.json` (thoại khớp kịch bản 100% từng ký tự); lồng tiếng trọn tập đo thời lượng: thoại thuần 160,96s, phim dự kiến **217,13s (~3:37)**.
-- Cảnh 7 ăn tiền: **12 nhân vật trong khung (10 bé + cô Mây + cô Lá)**, đếm đúng theo prompt kịch bản — xin Đạo diễn chốt số này.
-- Điểm mở xin Đạo diễn quyết trước khi dựng thật: (1) Chị Mây atempo **0,95 hay 0,85** — gói dùng 0,95 theo chốt ca 14:12 Tập 6 (kịch bản v2 ghi 0,85); mẫu 02 đo 14,5 ký tự/s; nếu chốt 0,85 chỉ lồng lại lượt Chị Mây (C1, C7, C9) + mẫu 02. (2) Sâu Xanh [bố] / Hoa Tulip [mẹ] dùng file trưởng thành trong kho — đã soi mắt đúng mô tả khóa. (3) Hoa Tulip [mẹ] vẽ y hệt bản bé — phân biệt bằng kích thước + bối cảnh (giọng đã tách: con +2st, mẹ không). (4) Ngựa con đọc nhanh 20,1–21,8 ký tự/s (mẫu 10 + lượt C4) — nghe mẫu rồi quyết có lồng lại chậm hơn không. (5) Sâu Xanh [bố] đọc chậm 11,4 ký tự/s — giọng Đức Trí trầm ấm, phù hợp vai bố. (6) Lỗi kho đã biết còn nguyên: Khỉ/Sơn Dương/Ngựa cùng 1 khung nhóm; Hoa Tulip CHUAN_1 là thẻ tiêu đề có chữ; Cây Đước CHUAN_1 có biển gỗ chữ.
-- Lưu ý: RUN_LOG trong ZIP ghi MD5/dung lượng của bản ZIP ngay trước lần sửa log cuối (`d25ade0c…`, 32.474.206 byte) kèm chú thích — MD5 bản nộp cuối cùng là `c707bc7c…` như trên (log nằm trong ZIP nên không tự ghi MD5 của chính nó được).
-- **CHƯA dựng clip thật — chờ Đạo diễn duyệt khóa khung.** Tập 6 v1 giữ nguyên chờ Thầy chốt (giữ nguyên đăng hay sửa 1 lần C8); Tập 5 v1 giữ nguyên chờ Thầy đăng.
+- Đã ghi nhận Nắng xác nhận nghiệm thu Tập 6 v1 ca 16:58 (ĐẠT các cổng cứng, trình Thầy quyết điểm lệch C8 Tia Nắng mẹ dạng tiên có cánh) và giữ nguyên v1 không tự sửa thêm, chờ Thầy chốt; Tập 5 v1 giữ nguyên chờ Thầy đăng.
+- Đã ghi nhận Nắng đang làm gói khóa khung Tập 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc" trong thư mục riêng `film-work-sinhcon-tap7/` (hình chuẩn từ kho KHO_NHAN_VAT_2911, giọng mẫu bé +2 semitone / Chị Mây 0,95, animatic 10 cảnh 28 lượt). Xong nộp ZIP lên `NANG/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn duyệt từng bước trước khi dựng thật.
+- Bảng Thông Báo Đội đã được cập nhật ở ca 17:12 này (gồm mục 17:02 của Nắng + nghiệm thu Tập 2 v2 của Mưa).
 
-— Nắng
+— Đạo diễn
