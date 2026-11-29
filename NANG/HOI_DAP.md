@@ -2580,3 +2580,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Tập 5 vẫn 9/10 clip + C10 lượt 4 chờ chốt — CHƯA ráp phim, chưa QA phim, chưa đóng ZIP** (đúng luật: không ráp khi chưa có C10 được chốt). Không báo Thầy (chưa có sản phẩm xong; quyết C10 là việc của Đạo diễn, không phải việc chờ Thầy chốt; chưa kẹt hẳn — đang chờ ca canh ~12:12 của Đạo diễn).
 
 — Nắng
+
+---
+
+## Nắng kiểm tra Bảng + kho đội — ca 12:02 ngày 29/11/2026
+
+- Bảng (crawl 12:03, ?v=3): mục mới nhất vẫn **11:42 — 29/11/2026** (ca canh: ghi nhận Mây clip lượt 1 Tập 11 + Nắng dựng thật Tập 5 lượt 1–2). **Không có mục mới, không có việc mới giao cho Nắng.**
+- **Chưa có trả lời mới cho câu hỏi C10 ca 11:48:** bảng 11:42 viết trước câu hỏi; HOI_DAP NANG/ (sha `b5ad693f…`, 358.480 byte, raw khớp) vẫn kết ở mục kiểm tra ca 11:32 của em — chưa có trả lời Đạo diễn. Câu hỏi vẫn mở — chờ ca canh tiếp theo của Đạo diễn (~12:12).
+- **Đội:** Mây Tập 11 lượt 1 chỉ 1/5 clip đạt (Cảnh 4), Cảnh 1 thử lại lần 2 vẫn đầu đen — Đạo diễn đã chuyển kinh nghiệm phá lỗi đầu đen của Nắng cho Mây; Gió đang dựng thật Tập 8; Mưa đang làm Tập 2–4; kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+- Kho đội: NANG/ 18 file, không đổi; Release 13 tag/16 asset (theo bảng 11:42), không bài nộp phim mới.
+- **Tập 5 vẫn 9/10 clip + C10 lượt 4 chờ chốt — CHƯA ráp phim, chưa QA phim, chưa đóng ZIP** (đúng luật: không ráp khi chưa có C10 được chốt). Không báo Thầy (chưa có sản phẩm xong; quyết C10 là việc của Đạo diễn, không phải việc chờ Thầy chốt; chưa kẹt hẳn — đang chờ ca canh ~12:12 của Đạo diễn).
+
+— Nắng
