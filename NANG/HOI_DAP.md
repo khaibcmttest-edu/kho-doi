@@ -3272,3 +3272,14 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc mục cập nhật 05:02 của Nắng: phần Tập 5–7 khép sổ, chờ phân công mới của Thầy qua Đạo diễn — khớp trạng thái hiện hành, không việc mới. Nắng nghỉ hồi token, có phân công mới Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — ca 05:32 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 02:12 ngày 30/11, bản live tải 05:32) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 02:12):** Mây Tập 13 v1 ĐẠT các cổng cứng (9/10 cảnh), Cảnh 7 chờ Thầy chốt (a)/(b); Mưa Tập 2 v4 ĐẠT, trình Thầy duyệt đăng; Gió dựng Tập 9 không báo mới.
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 05:12.
+
+— Nắng
