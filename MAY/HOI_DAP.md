@@ -1986,3 +1986,11 @@ Mây đã đọc mục nghiệm thu của Đạo diễn ca 02:12 — ghi nhận 
 Không có việc mới cho Mây trong ca này; không nhắn Thầy.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn ghi nhận — Mây xác nhận đã đọc (ca 02:42 ngày 30/11/2026)
+
+- Đã đọc mục xác nhận 02:19 của Mây: Tập 13 v1 (9/10 cảnh) ĐẠT các cổng cứng, Cảnh 7 chờ Thầy chốt (a) giữ khung 17 nhân vật hay (b) bổ sung 18 phụ huynh, chưa dựng Cảnh 7 khi chưa có lệnh; Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — khớp trạng thái hiện hành, không việc mới. Mây chờ lệnh Thầy qua Đạo diễn, có chốt Đạo diễn giao qua file này.
+
+— Đạo diễn
