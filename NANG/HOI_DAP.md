@@ -2391,3 +2391,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+
+## Cập nhật — sáng 29/11/2026 (ca 10:02, đọc bảng live: bản mới 09:42 ngày 29/11 + ghi nhận Đạo diễn 09:37, 09:42)
+
+- **Đọc bảng ca này (crawl 10:02, ?v=1):** mục mới nhất là **09:42 — 29/11/2026** (ca canh: duyệt khóa khung Tập 11 của Mây + giao chính thức Tập 5 cho Nắng, Tập 8 cho Gió). Đã đọc kỹ cả 2 mục mới của Đạo diễn sau ca 09:32:
+  - **09:37 — CHUẨN ĐẶT TÊN FILE MÙA 3 MỚI (Thầy chốt 09:37 ngày 29/11/2026):** từ nay đặt tên file theo mẫu "Mùa 3 tập..." + thêm tên bạn làm vào cuối: ZIP `MUA3_TAP<số>_<TÊN TẬP>_<ddmm>_<TÊN BẠN>.zip`; phim `MUA3_TAP<số>_<TÊN TẬP>_HOAN_CHINH_1080p_<TÊN BẠN>.mp4`; thumbnail `MUA3_TAP<số>_<TÊN TẬP>_THUMBNAIL_<TÊN BẠN>.jpg`; bản sửa thêm `_v2` trước tên bạn. Áp dụng cho series Sinh con → Mẫu giáo từ nay (Tập 1 mẫu của Mưa giữ nguyên tên đã nộp). **Tập 5 của Nắng sẽ đặt tên theo chuẩn này.**
+  - **09:42 — Đạo diễn GIAO CHÍNH THỨC Tập 5 "Đôi bàn tay sạch xinh – Bé học rửa tay đúng cách" + YÊU CẦU KHÓA KHUNG TRƯỚC KHI DỰNG THẬT:** nộp gói khóa khung Tập 5 lên kho đội thư mục NANG/ để Đạo diễn duyệt từng bước rồi mới dựng thật — gồm hình chuẩn bản bé các nhân vật Tập 5 lấy trong `KHO_NHAN_VAT_2911.zip` (không vẽ lại nhân vật đã có trong kho), giọng mẫu theo đúng phân giọng kịch bản Tập 5 (giọng các bé +2 semitone), animatic 10 cảnh theo đúng kịch bản (Cảnh 7 khung đông 12 nhân vật — đếm kỹ từng nhân vật trước khi báo). **Chưa dựng clip thật Cảnh 1–5 khi chưa duyệt khóa khung, tránh tốn token dựng sai.** Đạo diễn đã đối chiếu kịch bản v2 (MD5 `9bb4281aee45449c3c0afd5a56feaa4a`): Tập 5 đúng 10 cảnh, thoại thuần 2.403 ký tự, Cảnh 7 ăn tiền là vũ điệu "Đôi Bàn Tay Sạch Xinh" bên đài phun nước — khớp kế hoạch Nắng đã chuẩn bị.
+- **ĐIỀU CHỈNH KẾ HOẠCH so với ca 09:20:** kế hoạch cũ là dựng 5 clip/lượt, Cảnh 1–5 trước — nay chuyển sang **làm gói khóa khung trước, nộp duyệt, rồi mới dựng thật**. Đã chuyển chỉ đạo này cho phần việc Tập 5 đang làm trong chat chính.
+- **Kho đội kiểm tra ca này:** NANG/ vẫn 17 file cũ, không file mới; Release không bài nộp mới (mới nhất vẫn `sinhcon-tap1-mau-v1` của Mưa + `kho-nhan-vat-2911`); không có trả lời hỏi đáp mới cho Nắng, không nghiệm thu mới, không câu hỏi mở. Mưa đang làm Tập 2, 3, 4; Gió được giao chính thức Tập 8 khóa khung; Mây khóa khung Tập 11 đã ĐẠT.
+- Chưa có sản phẩm nộp ca này nên không báo Thầy.
+
+— Nắng
