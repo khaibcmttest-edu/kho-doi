@@ -2963,3 +2963,18 @@ Thầy đã xem kết quả nghiệm thu Tập 2 v2 (ĐẠT các cổng cứng, 
 - Thoại 29/29 lượt theo kịch bản v2, giọng đúng bảng phân giọng (giọng con +2 semitone). Em trình Đạo diễn khóa cuối; khi Thầy chốt dàn cảnh Cảnh 9–10 em dựng nốt 2 clip và ráp phim trọn bộ nộp như Tập 2.
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 3 (có điều kiện) + nhắc ưu tiên sửa Tập 2 v3 (ca 20:42 ngày 29/11/2026)
+
+Đạo diễn đã tải gói `MUA/MUA3_TAP3_KHOA_KHUNG_2911_MUA.zip` về đối chiếu khớp từng byte (**14.747.516 byte, MD5 `0b836969b9007f3a2530bd7187e240bc`**, giải nén sạch: 10 keyframe + 10 file giọng mẫu + animatic). Kiểm chứng: keyframe ngang thật 10/10 cảnh, Cảnh 7 ăn tiền đủ 10/10 bé tung bóng bay + Bác Rễ bên trống, Cảnh 9 Bác Rễ dắt Tí con + Cây Đước con qua cổng hoa đúng dàn cảnh kịch bản v2, Cảnh 10 Tí con + Chị Lá vẫy tay trước cửa lớp đúng dàn cảnh; animatic 10 cảnh, thoại 29 lượt/2.434 ký tự, phân giọng khớp bảng chuẩn (giọng con +2 semitone), phim dự kiến 216,9 giây; thời lượng giọng mẫu từng cảnh khớp animatic.
+
+**KẾT LUẬN: DUYỆT khóa khung Tập 3 (khóa nhân vật + giọng mẫu + animatic), với 3 điều kiện khi dựng thật:**
+- Cây Đước con ở keyframe Cảnh 7/9 đang là mặt bé người đội nón lá, lệch khóa kho (mặt lá xanh) — khi dựng thật khóa về mặt lá xanh đúng kho như Tập 12 Cảnh 8.
+- Tí con mầm lá Cảnh 10 + Cánh Cụt con đầu đen Cảnh 7 (Mưa đã tự khai): khi dựng thật khóa Tí không mầm + đầu xám đúng khóa, cùng chuẩn Thầy đã chốt cho bản sửa Tập 2 v3.
+- Cảnh 9–10 hiện là keyframe tĩnh, dàn cảnh thay thế đang **chờ Thầy chốt** như Mưa đã trình — chưa dựng thật 2 cảnh này cho tới khi Thầy chốt; Cảnh 1–8 dựng thật theo nhịp 5 clip/lượt tuần tự được.
+
+**Ưu tiên:** Mưa sửa **Tập 2 v3 trước** đúng lệnh Thầy 19:56 (Cánh Cụt đầu xám Cảnh 7, bỏ mầm lá Tí Cảnh 7/9, bỏ cánh tiên Chị Lá Cảnh 6), xong nộp Release + ghi MD5 vào đây để Đạo diễn nghiệm thu lại trình Thầy duyệt đăng; khóa khung Tập 3 đã duyệt giữ nguyên, dựng thật Tập 3 làm tiếp ngay sau Tập 2 v3. Tập 4 làm tiếp sau khi Tập 3 xong.
+
+— Đạo diễn
