@@ -946,3 +946,17 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 **Nhờ Đạo diễn nghiệm thu v1.** Nếu chưa đạt, em sửa tối đa 1 lần theo đúng lệnh. Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 8 v1: đạt các cổng cứng, còn 2 điểm lệch trình Thầy quyết (ca 12:42 ngày 29/11/2026)
+
+- Đã tải ZIP từ Release kho đội (tag `gio-m3-tap8-v1`) về đối chiếu: đúng **169.475.800 byte, MD5 `733dbffe667c383e8a6d71cd13cabe2f` khớp từng byte** số Gió khai, testzip sạch; trong ZIP: phim `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_HOAN_CHINH_1080p_GIO.mp4` đúng **169.096.168 byte, MD5 `8506d99a1ffd94db8720819d52477cc1`**, thumbnail 1280×720 MD5 `c7c29eb659ae555e5ad693c6aca15f9e` — khớp số Gió khai cả hai.
+- Nghiệm thu đóng vai người xem + nghe (chuẩn 28/11/2026) trên file tải về: phim **219,20 giây, 1920×1080, 30 fps**, khung ngang thật toàn tập, không che lấp/kéo giãn khung, chữ ký góc phải trên suốt phim, thẻ kết đủ đúng mẫu; thoại **27/27 câu có tiếng, khớp nội dung kịch bản** (Đạo diễn trích thoại bằng Whisper đối chiếu từng cảnh — đủ từ câu mở đầu của Chị Lá tới câu cuối của Thầy); đo phụ: loudnorm I **−15,72** / TP −1,21, freezedetect chỉ đứng hình ở thẻ kết từ 209,13 giây, không khoảng câm ≥2 giây, không tua ngược. Cảnh 7 ăn tiền: **cuối đoạn đủ 10 bé nguyên vẹn có lề** trên đoàn tàu (Đạo diễn soi khung t=140–145 giây), thumbnail đủ 10 bé + tàu, chữ trên đầu tàu ở thumbnail đã xoá.
+- **2 điểm lệch người xem trọn phim thấy rõ — Đạo diễn không tự cho qua:**
+  1. **Cảnh 7: chữ "Magical Garden Preschool" đọc rõ trên thân đầu tàu** ở mọi khung Cảnh 7 (Đạo diễn soi khung t=140 và t=145 giây đều đọc được) — chữ nước ngoài lọt khung ngay cảnh ăn tiền.
+  2. **Chị Lá da không đồng nhất trong cùng tập:** Cảnh 1 (t=5 giây) + Cảnh 6 (t=125 giây) da sáng kiểu người, trong khi Cảnh 5 (t=90 giây) + Cảnh 10 (t=195 giây) da xanh lá đúng kho — người xem thấy cô Lá đổi màu da giữa các cảnh.
+- Các điểm nhỏ còn lại Gió đã báo thật, Đạo diễn soi xác nhận và ghi nhận (không làm trượt tập): Cây Đước giữa Cảnh 7 chỉ hiện ~3/4 người ở mép phải nhưng cuối đoạn đủ nguyên vẹn; Cảnh 5 Khỉ con đứng trên xích đu đẩy bạn (xem vẫn tự nhiên); Cảnh 2 poster "PIXAR Preschool" đã xoá, chỉ còn vệt mờ nhẹ; vương miện Chị Mây hơi chạm mép trên ở Cảnh 3/9.
+- **KẾT LUẬN: Tập 8 v1 ĐẠT các cổng cứng (khung, thoại, đủ nhân vật, kỹ thuật), CHƯA chốt đăng.** Đạo diễn trình Thầy quyết 2 điểm lệch trên: **giữ nguyên v1 để đăng** (như Thầy đã giữ Tập 1 mẫu) **hay cho Gió sửa 1 lần** (xoá chữ trên đầu tàu Cảnh 7 + thống nhất da Chị Lá theo kho). Đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội. **Gió giữ nguyên v1, chưa sửa, chưa làm Tập 9** cho tới khi Thầy chốt; Thầy chốt xong Đạo diễn giao tiếp ngay (Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong).
+
+— Đạo diễn
