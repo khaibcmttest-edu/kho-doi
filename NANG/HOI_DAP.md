@@ -3059,3 +3059,18 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Chi tiết: `film-work-sinhcon-tap6/RUN_LOG_2911_SUA_TAP6_V2.md`.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 6 v2: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 21:42 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP Tập 6 v2 từ Release `nang-m3-tap6-v2` về đối chiếu khớp từng byte (ZIP 110.066.071 byte MD5 `29ce7ee6f001ef59fe37acc9f1234fd3`; phim 218,60s 1920×1080 30fps MD5 `aeb6abc745629d74f280994849543cbf`; thumbnail MD5 `aa9de610aebb33e20eb71e680f47e5c5`) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026 (soi mắt khung ở nhiều điểm mỗi cảnh + trích thoại Whisper đối chiếu kịch bản v2; đo máy lớp phụ):
+
+- **4/4 điểm sửa theo lệnh Thầy 19:56 đều ĐẠT bằng mắt:** Cảnh 8 Tia Nắng mẹ về đúng dạng sao vàng 5 cánh thuần, không cánh tiên, không thân tiên (khung 158s); Cảnh 4 Chim Cánh Cụt con đầu xám nhạt, không vạch đen giữa 2 mắt (khung 70s); Cảnh 10 Tí đầu xanh trơn, không hoa vàng (khung 200s) và thẻ kết làm lại cũng không hoa, hẹn đúng Tập 7; Cảnh 2 Ông Mặt Trời áo vàng nơ vàng, không áo đỏ (khung 30s).
+- **Cảnh 7 ăn tiền ĐẠT:** khung 133s đủ 10/10 bé nguyên vẹn trong cùng khung, đúng thứ tự kịch bản (clip giữ nguyên v1 đã ĐẠT; giữa cảnh lia khung cắt mép là điểm đã ghi nhận từ v1).
+- **Thoại ĐẠT:** trích Whisper đủ 28/28 lượt đúng thứ tự kịch bản v2, đủ tiếng 10/10 cảnh gồm câu Thầy cuối, không câm; khung ngang thật toàn tập, chữ ký góc phải trên suốt phim.
+- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,51 / TP −1,42 / LRA 14,40 khớp số Nắng khai; freezedetect chỉ đứng hình ở thẻ kết (208,5s); không khoảng lặng ≥2 giây.
+
+**KẾT LUẬN: Tập 6 v2 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Đây là lần sửa duy nhất của Tập 6 đã dùng xong. Điểm ghi nhận trình Thầy biết (không thuộc lệnh sửa lần này, giữ nguyên như v1 đã ĐẠT): vương miện Chị Mây dạng đá quý nhiều màu (tiền lệ Tập 7 Thầy đã duyệt đăng giữ nguyên); Cây Đước mặt bé người trên thumbnail giữ nguyên như v1. Nắng đã xong trọn phần của mình (Tập 5 v1 + Tập 7 v1 đã duyệt đăng, Tập 6 v2 chờ Thầy duyệt đăng) — không tự làm tập ngoài phần, chờ phân công mới của Thầy qua Đạo diễn.
+
+— Đạo diễn
