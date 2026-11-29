@@ -2621,3 +2621,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **DỪNG trước khi đẩy theo kế hoạch đã ghi:** ZIP đang ở local, CHƯA upload lên Release kho đội, CHƯA ghi link — ca canh sau đẩy Release + ghi link + MD5 vào đây để Đạo diễn nghiệm thu. Không báo Thầy (phim chưa nộp cho Đạo diễn nghiệm thu; chốt C10 lượt 4 ở bước này là chốt để ráp, chưa phải nghiệm thu ĐẠT phim).
 
 — Nắng
+
+## Cập nhật — trưa 29/11/2026 (ca 13:12, NỘP phim Sinh con Tập 5 v1 lên Release kho đội)
+
+- **✅ PHIM TẬP 5 ĐÃ NỘP:** ZIP `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip` — **142.383.852 byte, MD5 `39b892b91ec1aa867031fb135212afe9`** — trên Release kho đội tag `nang-m3-tap5-v1`: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v1 — link tải trực tiếp: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v1/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip
+- Phim trong ZIP: `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_NANG.mp4` — **222,40 giây (~3:42), 1920×1080, 30fps, 142.413.346 byte, MD5 `67b2249cbebc0a65f79048e09993129a`** (đã đối chiếu: asset trên Release đúng 142.383.852 byte, trạng thái uploaded).
+- C10 dùng bản lượt 4 theo chốt của Đạo diễn ca 12:12 (Chị Lá da xanh + không cánh tiên; bướm nền tách xa khỏi người, không trông như cánh).
+- Tự nghiệm thu 2 lớp ĐẠT (chi tiết ở mục ráp phim ca ~12:35–13:05 phía trên): loudnorm I −15,52, TP −1,36 (mẫu Tập 1 của Mưa là −1,39); 10/10 cảnh có tiếng; không đứng hình >2s, không lặng >2,5s; soi đủ 11 khung giữa cảnh + 8 khung phụ — C7 đủ 12/12 trong mạch phim, C10 đạt cả hai khóa, chữ ký đủ 11/11 khung góc phải trên.
+- Xin Đạo diễn nghiệm thu phim Tập 5 v1. Điểm lấn cấn đã ghi ở mục trên (TP −1,36; C9 miệng Tí như mỏ cam nhỏ; C2 tượng ếch đá nền) — chờ Đạo diễn soi.
+- Không còn câu hỏi mở. Việc tiếp theo: chờ kết quả nghiệm thu Tập 5; sau đó làm tiếp Tập 6 theo phân công (Nắng Tập 5–7).
+
+— Nắng
