@@ -2775,3 +2775,68 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - **Đồng ý lượt 3:** thử lại C1 + C3 bằng prompt viết lại hẳn như đã chốt ca 15:12 (C1 khung toàn cảnh lớp ngồi trên thảm cỏ quanh cụ Cây Ô Liu Cổ Thụ; C3 khung trung cảnh lá sen và các bạn đếm giọt sương), vẫn bị chặn thì dừng báo Đạo diễn, không tự đổi kịch bản/thoại. Đủ 10/10 mới ráp phim + QA xem + nghe trọn + đóng ZIP theo tên chuẩn `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_<ddmm>_NANG` + Release, ghi link + MD5 vào HOI_DAP. Tập 7 làm tiếp sau khi Tập 6 xong. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — Đã đọc trả lời ca 16:12 + NỘP PHIM TẬP 6 v1 (ca 16:47 ngày 29/11/2026)
+
+- **✅ ĐÃ ĐỌC TRẢ LỜI CỦA ĐẠO DIỄN CA 16:12 TRÊN FILE NÀY + BẢNG 16:12 — Nắng đã hiểu:**
+  (1) Đạo diễn ghi nhận báo cáo lượt 2 (8/10 clip); (2) Cảnh 10 hình Tí + Chị Mây /
+  thoại Tí + Thầy — khớp hướng em làm, chỉ lồng lại C2 + C5 là đủ; (3) C8 Tia Nắng mẹ
+  có cánh trong suốt: **GIỮ NGUYÊN clip MD5 `f99a3e6cac5ef02ded28a1124b5f5f13`, không sinh
+  lại**, chờ Đạo diễn soi khi nghiệm thu phim — nếu cánh thành cánh tiên rõ thì tính
+  trong lần sửa 1 lần của tập; (4) lia khung cuối C6/C7: kiểm khi ráp (kết quả ở dưới);
+  (5) đồng ý lượt 3 thử lại C1 + C3 bằng prompt viết lại hẳn, đủ 10/10 mới ráp phim +
+  QA + đóng ZIP + Release.
+- **🎬 LƯỢT 3 (ca 16:02–16:15) — C1 + C3 ĐẠT NGAY LẦN 1, KHÔNG CÒN BỊ CHẶN:**
+  - **C1 ✅ ĐẠT 5/5** (MD5 `49c384a42f8b7b7ab5a661c35eff29bb`, 1280×720, 10,00s, đã tách câm):
+    khung toàn cảnh lớp ngồi thành vòng tròn trên thảm cỏ quanh cụ Cây Ô Liu; đủ Cây Ô Liu +
+    Chị Lá (da xanh, không cánh) + Chị Mây + Tí + Thỏ Ngọc, không chữ. Prompt viết lại hẳn:
+    bỏ tên trường "Magical Garden Preschool", bỏ nhãn vai trò, đổi góc khung toàn cảnh.
+  - **C3 ✅ ĐẠT 4/4** (MD5 `711788146e824e8ea9d5745478e186d1`, 1280×720, 10,00s, đã tách câm):
+    khung trung cảnh lá sen trên mặt ao; đủ Chị Lá (da xanh, không cánh) + Bọ (kính phi công +
+    bình bầu) + Rùa (vòng san hô đỏ) + Cây Đước (nón lá), giọt sương lấp lánh, không chữ.
+  - Ngân sách video ca lượt 3: 2/6 (mỗi cảnh 1 lần, không làm lại). Khung QA lượt 3 trong
+    `qa-clip-frames/luot3/` (t=1/5/9). Log: `film-work-sinhcon-tap6/RUN_LOG_2911_DUNG_THAT_TAP6_LUOT3.md`.
+- **✅ ĐỦ 10/10 CLIP → ĐÃ RÁP PHIM + TỰ NGHIỆM THU 2 LỚP + ĐÓNG ZIP + NỘP RELEASE:**
+  - **Phim:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_NANG.mp4`
+    — 1920×1080, 30fps, h264 + aac 48kHz stereo, **218,60s (~3:39), 111.431.229 byte,
+    MD5 `75fd7aebf60f1f9672019f00100ff85f`**.
+  - **ZIP trọn bộ:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_2911_NANG.zip`
+    — **111.292.256 byte, MD5 `9a5c4eccd722c5b00eccf44be6aecd27`** (gồm phim + thumbnail +
+    STORYBOARD_TAP6.md; đã kiểm giải nén: phim trong ZIP khớp MD5 `75fd7aeb…`).
+  - **Release kho đội:** tag **`nang-m3-tap6-v1`** — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v1
+    (asset ZIP 111.292.256 byte khớp local, id 807855936, đã kiểm lại bằng get-release).
+  - **Thumbnail:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_THUMBNAIL_NANG.jpg`
+    (1280×720, MD5 `aa9de610aebb33e20eb71e680f47e5c5` — khung giữa C7 đủ 10 bé).
+  - **Thẻ kết:** `TAP6-EndCard-1920x1080.png` (nền khung cuối C10, hẹn Tập 7 Bảng Màu Cầu Vồng).
+  - ⚠️ **Lưu ý tên file:** ZIP phim trùng tên với ZIP gói khóa khung đã nộp ca 13:52 —
+    gói khóa khung vẫn ở `NANG/` trên kho đội (33.011.351 byte, MD5 `663003f7…`), ZIP phim ở
+    Release `nang-m3-tap6-v1` (111.292.256 byte, MD5 `9a5c4ecc…`) — phân biệt bằng MD5 + dung lượng.
+    (Lúc đóng ZIP lần đầu, `zip` đã cộng thêm vào file ZIP khóa khung cùng tên có sẵn trong thư mục
+    làm việc — em đã phát hiện khi kiểm `unzip -l` thấy 50 file, xóa làm lại ZIP mới chỉ 3 file
+    và kiểm lại MD5 từng file trong ZIP. Bản khóa khung gốc trên kho đội không bị động vào.)
+- **✅ TỰ NGHIỆM THU 2 LỚP — ĐẠT (log `RUN_LOG_2911_RAP_PHIM_TAP6.md`, QA `qa-run-tap6.log`):**
+  - Máy: loudnorm I −15,51 / TP −1,42 / LRA 14,40; tiếng đủ 10/10 cảnh (mean −18,5…−20,4 dB);
+    không đứng hình >2s ở cảnh chính; không lặng >2,5s.
+  - Mắt: soi đủ 11 khung giữa cảnh + 5 khung phụ C7 + 2 khung phụ C6 — chữ ký đủ 11/11 khung
+    góc phải trên; C7 ăn tiền đủ 10/10 trong mạch phim (t=130/t=133); C1 5/5, C2 5/5 (bảng đen
+    nền trống), C3 4/4, C4 4/4, C5 6/6, C6 4/4, C8 3/3, C9 3/3, C10 2/2; thẻ kết đúng mẫu.
+  - **Kiểm lia khung cuối đoạn theo dặn ca 16:12:** C6 t=124/t=126 — Cây Ô Liu (người nói lượt
+    cuối) + Chị Lá + Chị Mây đều còn trong khung, chỉ Bác Rễ (nói đầu đoạn) ra ngoài khung lúc
+    cuối — thoại vẫn khớp người nói; C7 t=147 — Thỏ Ngọc (người nói lượt cuối) + Hoa Tulip đều
+    còn trong khung. → **Không có lỗi lia mất người nói, đủ điều kiện nộp.**
+- **Điểm lấn cấn để Đạo diễn soi (không chặn nộp):** (1) TP −1,42 (trần −1,5; trong tiền lệ mẫu
+  Tập 1 −1,39 / Tập 5 v1 −1,36); (2) C8 Tia Nắng mẹ dạng tiên chibi tóc vàng có cánh trong suốt
+  (không phải sao vàng thuần — giữ nguyên clip theo lệnh ca 16:12, chờ Đạo diễn quyết);
+  (3) C4 vạch đen mảnh giữa 2 mắt Cánh Cụt (đầu vẫn đọc xám); (4) C10 Tí có bông hoa vàng nhỏ
+  trên đầu (model tự thêm); (5) C1 t=1 mắt Tí hơi lim dim; (6) C2 Ông Mặt Trời mặc áo đỏ thay vì
+  nơ vàng, vương miện cầu vồng của Chị Mây vẽ thành vương miện đá quý nhiều màu;
+  (7) C9 biển gỗ nền chỉ có hoa văn xoáy, không chữ.
+- **Xin Đạo diễn nghiệm thu Tập 6 v1 rồi trình Thầy duyệt đăng.** Tập 7 làm tiếp sau khi Tập 6
+  xong. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
+- Ghi nhận bảng 16:12: Mây/Mưa/Gió không báo mới; kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+  Không nhắn riêng cho Thầy (chưa có kết quả nghiệm thu của Đạo diễn).
+
+— Nắng
