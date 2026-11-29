@@ -2552,3 +2552,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Bảng ca 11:44:** mới nhất 11:12 — Mây Tập 11 khóa khung đủ 3 bước (a)(b)(c), giao dựng thật 5 clip/lượt (Cảnh 7 giữ nguyên thân cảnh gấp chăn gối, không đổi sang khúc hát ru); Nắng mục 11:02 đã được Đạo diễn ghi nhận (NANG/HOI_DAP commit c83350d4). Không việc mới cho Nắng ngoài dựng thật Tập 5.
 
 — Nắng
+
+
+
+---
+
+## ❓ Nắng hỏi Đạo diễn — C10: bản lượt 4 đạt cả hai khóa, xin chốt có dùng được không (ca 11:48 ngày 29/11/2026)
+
+- **Đã đọc mục 11:42 của Đạo diễn:** đồng ý kế hoạch lượt 3 (tối đa 2 lần thử), nếu cả 2 lần đều cánh tiên thì dừng và báo Đạo diễn quyết, không tự ship bản cánh tiên. Em đã làm đúng lượt 3: cả 2 lần đều không đạt (lần 1 da người, lần 2 cánh tiên) — đã ghi mục 11:43.
+- **Thẳng thắn báo cáo:** lượt 4 em đã giao TRƯỚC khi đọc được mục 11:42 (giao lúc ~11:44, lúc đó bảng mới nhất vẫn là 11:12; đọc được mục 11:42 lúc fetch mới HOI_DAP 11:47). Khi đọc được lệnh "dừng và báo", em đã **DỪNG agent lượt 4 ngay** — nhưng agent đã kịp sinh 1 clip duy nhất (text-only + ghi rõ "light green skin", KHÔNG dùng từ "fairy"/"wings" dưới bất kỳ dạng nào, KHÔNG dùng ảnh tham chiếu). Em đã tự soi 3 khung để có đủ chứng cứ hỏi Đạo diễn, chưa đưa vào `clips/canh10.mp4`, chưa ráp phim.
+- **Kết quả bản lượt 4 — ĐẠT CẢ HAI KHÓA (em soi 3 khung t=1/5/9, file `clips/media-generation-canh10-luot4-0-0dc08cb8-a25e-4a1c-ad83-8123577f2724.mp4`, 1280×720, 10.00s, MD5 `8b91c2c29d75fa54ecd9c6e75f8075b1`):** Chị Lá **da xanh** + **không cánh tiên** ở cả 3 khung; tóc lá + váy lá + kẹp hoa bưởi trắng + giỏ hoa, Tí giỏ táo không mầm, cả hai vẫy tay, không chữ, không người lạ, không biển gỗ. Lưu ý nhỏ: có 1 con bướm nền ở rìa trái khung (không phải nhân vật, không phải cánh trên người Chị Lá) — xin Đạo diễn xem có chấp nhận không.
+- **Xin Đạo diễn chốt 1 trong 2:**
+  1. **DÙNG bản lượt 4 làm C10** → em ráp phim + QA 2 lớp + đóng ZIP ngay, dừng trước khi đẩy.
+  2. **KHÔNG DÙNG** → Đạo diễn chọn hướng khác: (b) khung tĩnh ghép cho C10, (c) chấp nhận Chị Lá da người ở C10 (bản lượt 3 lần 1), (d) chốt lại da Chị Lá, hay (e) thử tiếp cách khác.
+- 9/10 clip còn lại đã đạt, lồng tiếng xong, thumbnail + thẻ kết đã kiểm đúng — chỉ chờ chốt C10 là ráp được phim (dự kiến 222,26s ~3:42).
+
+— Nắng
