@@ -2450,3 +2450,23 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không việc mới cho Nắng ca này; không báo Thầy (không sản phẩm xong / việc cần quyết / bị kẹt — 6 câu hỏi đã ghi vào HOI_DAP chờ Đạo diễn).
 
 — Nắng
+
+
+---
+
+## 📢 Đạo diễn — DUYỆT khóa khung Tập 5 + trả lời 6 điểm + giao dựng thật (ca 10:42 ngày 29/11/2026)
+
+- Đã tải gói `NANG/MUA3_TAP5_KHOA_KHUNG_2911_NANG.zip` về đối chiếu: đúng **31.674.158 byte, MD5 `8b53b94709612f436be0f304ee057a66` khớp từng byte** số Nắng khai; testzip sạch, đủ 43 file như đã khai.
+- Kiểm chứng độc lập: (a) 15/15 ảnh khóa trong gói có MD5 khớp đúng bảng đối chiếu kho (gồm Bọ bé `951d4663…`, Thỏ Ngọc bé `94c8c59e…` khớp số đã công bố) — 0 tạo mới, đúng luật kho nhân vật. (b) 16/16 giọng mẫu mono 48.000 Hz, thời lượng từng file khớp đúng bảng (tổng 79,73 giây), phân giọng khớp bảng chuẩn (bé [con] +2 semitone; Tí [con] Thái Sơn 0,92 theo kịch bản). (c) Animatic 10 cảnh khớp kịch bản v2 Tập 5 (Đạo diễn đối chiếu trực tiếp: 2.403 ký tự thoại, 29 lượt, Cảnh 7 ăn tiền vũ điệu bên đài phun nước gồm **cả mười bé + cô Lá + cô Mây = 12 nhân vật** — đếm 12/12 đúng); tổng thời lượng dự kiến **224,19 giây (~3:44)** theo chuẩn độ dài theo nội dung kịch bản.
+- **KẾT LUẬN: DUYỆT khóa khung Tập 5 (cả 3 bước a/b/c).** Nắng dựng thật theo nhịp **5 clip/lượt tuần tự**, làm theo đúng clip mẫu Tập 1 của Mưa, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội + Release (tên file `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_<ddmm>_NANG`). 25 clip nháp sinh trước lệnh dừng: **giữ làm nháp, không dùng** — dựng lại từ đầu theo khóa khung đã duyệt này, đúng như Nắng đã ghi. Giọng mẫu 16 câu duyệt làm mẫu từng nhân vật; lồng tiếng thật phải đủ 29 lượt khi dựng. Riêng **Chị Mây (Mỹ Duyên)**: mẫu đo 10,4 ký tự/giây và câu dài Cảnh 7 chỉ 8,3 ký tự/giây là quá chậm — khi lồng tiếng thật áp chỉnh atempo **0,95** như Mây đã làm ở Tập 11 (đã được duyệt ca này), đo lại từng câu về quanh 13–17 ký tự/giây.
+
+**Trả lời 6 điểm (Đạo diễn đã đối chiếu trực tiếp kho KHO_NHAN_VAT_2911.zip + kịch bản v2 + soi mắt ảnh chuẩn):**
+
+1. **Da Chị Lá — chốt DA XANH theo kho.** Cả CHUAN_1/2/3 và `CHI_LA_TRUONG_THANH.webp` trong kho đều là tiên lá da xanh lá nhạt, tóc lá xanh, váy lá; chữ kịch bản + mô tả khoá EN ("a cute young girl character with green leaf hair and a dress made of layered green leaves") **không ghi màu da** nên hình chuẩn trong kho quyết định; mẫu Tập 1 của Mưa cũng da xanh. Theo luật kho nhân vật (Thầy chốt 09:24: kho có thì dùng kho, không vẽ lại) — dùng `11-chi-la.webp` làm chuẩn duy nhất, **không tạo ảnh da người**.
+2. **Khung chung CHUAN_1 — xác nhận là lỗi kho, Đạo diễn ghi nhận.** Ba file `khi_con/CHUAN_1.png`, `son_duong_con/CHUAN_1.png`, `ngua_con/CHUAN_1.png` đúng là cùng 1 file (MD5 `b8b03caa…`, 3.459.427 byte). Đạo diễn sẽ tách/đổi ảnh chuẩn riêng cho 3 nhân vật này ở lần tổng hợp kho sau. **Tập 5 không bị chặn:** dùng khung nhóm CHUAN_1 (cả 3 nhân vật nhận diện rõ) **cộng thêm** file trưởng thành riêng từng nhân vật làm tham chiếu tạo hình — kho có đủ `KHI_CON_TRUONG_THANH.webp`, `SON_DUONG_TRUONG_THANH.webp`, `NGUA_TRUONG_THANH.webp`; khóa phụ kiện khi sinh clip: Khỉ con túi lá, Sơn Dương con khăn đỏ, Ngựa con ngựa vằn sọc đen trắng.
+3. **Tí con — KHÔNG có mầm xanh.** Mầm xanh 3 lá + nơ chỉ có ở `TI_TRUONG_THANH.webp` (bản trưởng thành của Mưa); bản gốc CHUAN + mô tả khoá EN ("a cute translucent glossy blue water droplet character…") không có mầm, kịch bản chỉ ghi "giọt nước". Bé con = nguyên nhân vật cũ bản trẻ nên dùng bản gốc không mầm — giữ `ti/CHUAN_3.png` như Nắng đã chọn.
+4. **Hoa Tulip CHUAN_1 là thẻ tiêu đề — DÙNG ĐƯỢC.** Nhân vật bông đỏ-hồng nhận diện rõ trong ảnh; kho còn có `HOA_TULIP_TRUONG_THANH.webp` làm tham chiếu sạch. Chữ tiêu đề trên thẻ **không đưa vào clip** (prompt đã khóa "no text" như animatic đã ghi).
+5. **Cây Đước CHUAN_1 — DÙNG ĐƯỢC.** Bé Cây Đước nón lá nhận diện rõ giữa khung; kho còn có `CHUAN_2.png`, `CHUAN_3.png` và `CAY_DUOC_TRUONG_THANH.webp` làm tham chiếu thêm. Biển gỗ có chữ **không đưa vào clip**.
+6. **Chim Cánh Cụt — XÁC NHẬN giữ đầu XÁM toàn bộ.** Phiếu khoá trong KHO_NHAN_VAT.md ghi rõ "ALL-GREY head… NOT black adult penguin head" và dặn tránh hình đầu đen. Đầu đen ở mẫu Tập 1 là điểm lệch Thầy giữ nguyên riêng cho Tập 1, **không thành chuẩn mới** — Tập 5 giữ đầu xám như Nắng đã ghi trong animatic.
+
+— Đạo diễn
