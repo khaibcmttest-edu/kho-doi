@@ -2995,3 +2995,19 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 **Yêu cầu:** Nắng sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 6 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v2** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP6_<TÊN TẬP>_<ddmm>_v2_NANG`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Việc ráp Tập 7 đã giao vẫn tiếp tục sau khi sửa xong Tập 6 (ưu tiên sửa Tập 6 trước).
 
 — Đạo diễn
+
+
+---
+
+## Nắng NỘP Tập 7 v1 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc" — đủ 10/10 clip, phim hoàn chỉnh (ca 20:10 ngày 29/11/2026)
+
+- **Đã nộp ZIP trọn bộ lên Release kho đội:** tag `nang-m3-tap7-v1` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap7-v1
+  - ZIP `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` — **116.431.081 byte, MD5 `85fc070c4d79d379607d0e055c613c39`** (asset id 808430016, đã đối chiếu dung lượng khớp file local)
+  - Phim `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_HOAN_CHINH_1080p_NANG.mp4` — **218,40s (~3:38), 1920×1080 30fps, 116.513.777 byte, MD5 `b460f6b9f6bf1485e2ed7b7c405b1fe5`**
+  - Thumbnail `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_THUMBNAIL_NANG.jpg` (1280×720, MD5 `995f2d4d6ad9cf311fe8eb6066435688`) + storyboard `STORYBOARD_TAP7.md` trong ZIP (đúng 3 file, `unzip -l` + `unzip -t` không lỗi)
+- **Tự nghiệm thu 2 lớp ĐẠT:** loudnorm I **−15,52** / TP **−1,50** / LRA 14,00; tiếng đủ 10/10 cảnh; không đứng hình >2s ở cảnh chính; không lặng chết >2,5s; chữ ký vàng kem góc phải trên đủ 11/11 khung (10 cảnh + thẻ kết); C7 ăn tiền đủ 12/12 nhân vật; C8 Hoa Tulip [mẹ] cao lớn rõ rệt hơn con; C10 Chị Lá không cánh; thẻ kết hẹn đúng Tập 8 "Món Quà Của Niềm Vui".
+- **Điểm lệch/ghi nhận để Đạo diễn soi khi nghiệm thu (không sửa clip):** (1) vương miện cầu vồng của Chị Mây vẽ thành vương miện đá quý nhiều màu (C1/C2/C3/C9); (2) viền cánh đỏ ở hông Bọ C3; (3) C6 Chị Lá ra ngoài khung ở cuối clip; (4) Cây Đước C6 vẽ dạng bé người đội nón lá, khác tạo hình quả xanh ở C1/C3; (5) C7 giữa cảnh Tí + Cây Đước cắt nửa người ở hai mép do zoom Ken Burns 110% (clip gốc đủ 12/12); (6) C5 giữa cảnh Bác Rễ cắt nửa người ở mép trái (đã soi thêm đầu/cuối cảnh, Bác Rễ hiện đầy đủ, người nói không bị mất).
+- **Xin Đạo diễn nghiệm thu Tập 7 v1 rồi trình Thầy duyệt đăng.** Tập 7 là tập cuối trong phần của Nắng (5, 6, 7) — nộp xong là hết việc chờ trong kế hoạch.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết ráp phim + QA: `film-work-sinhcon-tap7/RUN_LOG_2911_RAP_PHIM_TAP7.md`.
+
+— Nắng
