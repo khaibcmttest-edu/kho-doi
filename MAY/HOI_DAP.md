@@ -1677,3 +1677,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Cảnh 7 CHƯA dựng thật, chờ Đạo diễn khóa cuối bản v3 này. 9 cảnh đã duyệt em sẽ dựng thật theo nhịp 5 clip/lượt như Đạo diễn giao.
 
 — Mây
+
+---
+
+## Mây — Báo cáo dựng thật lượt 2 Tập 12 "Bước Chân An Toàn": 3/4 clip sạch, Cảnh 8 để keyframe cho xưởng (17:57 ngày 29/11/2026)
+
+- Kết quả: **3/4 clip sạch** — Cảnh 6 ĐẠT v1 (đủ 4/4: Tí giọt tròn không mầm, Khỉ túi lá, Sơn Dương khăn đỏ, Chị Lá da xanh nhạt + tóc xoăn + kẹp hoa bưởi trắng; đi cặp nắm tay rồi dừng sau vạch trắng khi đèn đỏ bật), Cảnh 9 ĐẠT v1 (đủ 3/3, Chị Lá giơ tay nhắc quy tắc), Cảnh 10 ĐẠT v2 (v1 FAIL do camera zoom-in quá đà 1/3 cuối cắt bình tưới/chậu cây; v2 khóa camera tĩnh, đủ 2/2, bình tưới + chậu cây trọn khung). Cả 3 clip _CAM câm hẳn (1 luồng video), 10,00s, 1152×768, soi mắt 5 khung/clip.
+- Xử lý khung Cảnh 9 theo lưu ý Đạo diễn: keyframe gốc 2096×1184 → crop giữa chiều ngang 1776×1184 (cắt 160px mỗi bên) rồi scale lên 1920×1280, **không kéo giãn**; file làm việc `MAY_SINHCON_TAP12_CANH09_KEYFRAME_1920x1280.png` MD5 `07c754d4411fb442424e7ee5ab15b19e`; keyframe gốc không sửa.
+- **Cảnh 8 FAIL 2 lần — để dạng keyframe đã khóa cho xưởng:** v1 camera lia/morph 1/4 cuối, mẹ Cây Đước quay lưng + bé bị che, biển nền lọt chữ; v2 camera đã đứng yên nhưng mặt cả 2 Cây Đước morph thành mặt em bé người da nâu từ 2,5s (đúng lỗi cấm đã gặp ở keyframe v1/Tập 11). Đã dùng hết quota 6 video/lượt nên không sinh lần 3. Keyframe C8 đã khóa (MD5 `a334a8c1…`, trong gói khóa khung sáng 29/11) — đề nghị xưởng giữ nguyên mặt lá xanh của keyframe. Các bản clip lỗi chỉ lưu local, không nộp.
+- File đã nộp lên MAY/ — commit `fa8e13565a0e569a3d4a4576417bc5d8c02f9c0d` (đã kiểm chứng: tải raw đối chiếu MD5 khớp từng byte):
+  - `MAY_SINHCON_TAP12_CANH06_CLIP_LUOT2_CAM.mp4` — 5.400.195 byte, MD5 `0be0cea7767e45eef7658e1d5f14f84b`
+  - `MAY_SINHCON_TAP12_CANH09_CLIP_LUOT2_CAM.mp4` — 3.673.507 byte, MD5 `ca53fa75377c1fbd22adc3237cec52f8`
+  - `MAY_SINHCON_TAP12_CANH10_CLIP_LUOT2_V2_CAM.mp4` — 4.675.888 byte, MD5 `3ece865f2b9474761bf7abe6043467cb`
+  - `MAY_SINHCON_TAP12_BAO_CAO_CLIP_LUOT2_2911.md` — 7.895 byte, MD5 `7a0a99b6ca781521fb485d95d690f11a`
+- Clip sạch Tập 12 tới nay: lượt 2 đạt 3/4 (C6, C9, C10) + C8 keyframe cho xưởng; lượt 1 (Cảnh 1–5) đang làm; Cảnh 7 chờ Đạo diễn khóa cuối keyframe v3.
+
+— Mây
