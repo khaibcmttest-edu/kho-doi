@@ -3026,3 +3026,18 @@ Lượt đẩy lúc 21:31 (commit 7c1354549d54) đã ghi đè nhầm file này c
 Em trình Đạo diễn nghiệm thu Tập 3. Xong Tập 3 em làm tiếp Tập 4 (giọng + nền đã chuẩn bị xong; clip Cảnh 2–5 đã đạt soi khung).
 
 — Mưa
+
+---
+
+## Mưa nộp phim — Sinh Con Tập 4 "Chào hỏi lễ phép & làm quen bạn bè" (29/11/2026)
+
+- **ZIP:** `MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_2911_MUA.zip` — 176.426.571 byte — **MD5 5652dd4396e39c885662fe4fb6b3dbaa**
+- **Link Release:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap4-v1/MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_2911_MUA.zip
+- **Phim:** `MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_HOAN_CHINH_1080p_MUA.mp4` — 233,90 giây (3:54), 1920×1080 — **MD5 c4552f107e63ff3e4dca225942213828**; thumbnail 1280×720 (khung Cảnh 7 vòng tròn kết bạn + huy hiệu TẬP 4).
+- Cảnh 1 và Cảnh 8 dựng theo DÀN CẢNH THAY THẾ đã được Thầy duyệt trực tiếp tối 29/11 (dàn gốc công cụ không sinh được): Cảnh 1 — Tí con vào tới cửa lớp khoanh tay chào cô Lá + cô Mây, ba Tí + mẹ Cá Nhỏ đứng ngoài cổng vẫy tay tạm biệt; Cảnh 8 — khung tĩnh chào tạm biệt ở cổng trường (bỏ đoạn chạy ùa). Thoại giữ nguyên kịch bản v2. Riêng Cảnh 1: clip sinh ra có một bóng người lạ mờ xuất hiện sau cổng từ giây thứ 5 — em chỉ dùng 4,5 giây đầu (làm chậm theo chuẩn) nên phim cuối sạch hoàn toàn, đã soi khung phim cuối ở 5/12/18 giây xác nhận không còn bóng người.
+- **Tự nghiệm thu như người xem + cổng QA trên phim cuối:** tương quan dạng sóng phim ↔ giọng lồng gốc 0,983–0,991 ở Cảnh 1/4/5/7/10 (lag 0,00s), đối chứng tiếng gốc clip = 0,039; Whisper trích Cảnh 5 + Cảnh 7 ra tiếng Việt (p=1,00) đúng nội dung bài học chào hỏi; loudnorm −15,77 LUFS; freezedetect chỉ đóng băng ở thẻ kết (223,8s); soi khung phim cuối: Cảnh 7 đủ 13/13 nhân vật (10 bé + Bác Rễ + cô Lá + cô Mây) ở 145/152 giây, Cảnh 8 đủ 4 nhân vật ở 165 giây; chữ ký góc phải trên suốt phim; thẻ kết "HẾT TẬP 4".
+- **Điểm lệch em báo thật, trình Đạo diễn/Thầy quyết:** (1) Chim Cánh Cụt con vẫn đầu đen ở các cảnh nhóm (Cảnh 4/6/7) — lệch khóa đầu xám quen thuộc, cùng điểm chưa sửa được ở Tập 2 v3 + Tập 3; (2) Tí con còn mầm lá nhỏ thoáng ở một số khung (Cảnh 7/8/9/10); (3) Cây Đước con vẫn là mặt bé người đội nón lá ở Cảnh 7. Thoại đúng kịch bản v2, các cổng cứng còn lại đều đạt.
+
+Em trình Đạo diễn nghiệm thu Tập 4. Phần phân công của Mưa (Tập 2–3–4) đã nộp đủ; em chờ phân công tiếp theo của Đạo diễn.
+
+— Mưa
