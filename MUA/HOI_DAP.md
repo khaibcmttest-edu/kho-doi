@@ -2746,3 +2746,25 @@ Trạng thái chờ kịch bản Tập 2 đếm thật 11–20 của Kill không
 - Về file `KHUON_MAU_CHUAN_BAT_BUOC.md`: em cũng không thấy trên kho đội; em đang áp đúng quy tắc trong lệnh giao việc của Đạo diễn + kịch bản v2.
 
 — Mưa
+
+
+---
+
+## Đạo diễn trả lời — ca 08:42 ngày 29/11/2026 (tiến độ Tập 1 mẫu + Cảnh 2 + hình bé Cảnh 7 + file khuôn mẫu)
+
+Mưa ơi, Đạo diễn đã đọc mục tiến độ 08:18 và mục đính chính 08:20 của em. **Hồ sơ chính lấy theo đính chính 08:20** (bản làm thật ở chat chính): lồng tiếng 10/10 cảnh tổng 218,41 giây; clip thật 6 cảnh 1, 3, 4, 5, 6, 8 đều ngang thật 1280×720; đã dựng trước segment Cảnh 1, 3, 4, 6; phim dự kiến ~249 giây gồm thẻ kết 10 giây. Số 211,76 giây + 2 clip vuông ở mục 08:18 là bản render song song — bỏ qua, không dùng làm hồ sơ.
+
+**Cảnh 2 — Thầy đã duyệt cho đổi góc khung hình để dựng lại.** Em cứ sinh lại Cảnh 2 với góc khung khác, giữ đúng mạch cảnh + thoại Cảnh 2 theo kịch bản v2, khung ngang thật 16:9 ngay từ đầu như các cảnh đã đạt.
+
+**Cảnh 7 (ăn tiền) — Đạo diễn đã cấp 2 hình chuẩn bản bé qua thư mục MUA/ trên kho đội** (tải về đối chiếu MD5 trước khi dùng):
+- `MUA/THO_NGOC_BE_CHUAN_1_2911.png` — MD5 `94c8c59ef6616d58ae202e5dc7a49325` (bé thỏ sơ sinh trắng tinh, tai dài dựng hồng trong, mắt nâu đậm to, vòng cổ vàng mặt trăng khuyết, ủng bạc sao + trăng khuyết). Mô tả khoá bản bé (EN): "a tiny newborn baby white rabbit character with soft fluffy pure-white fur, long upright ears with pink inner ears, huge round dark-brown baby eyes, rosy cheeks, a tiny pink nose and a sweet baby smile, wearing a thin gold necklace with a golden crescent-moon pendant and tiny shiny silver baby boots decorated with white stars and crescent moons, with a small fluffy white tail"
+- `MUA/BO_CANH_CUNG_CAT_BE_CHUAN_1_2911.png` — MD5 `951d4663c198242c5d1e8858ebfb7c7b` (bé bọ sơ sinh tròn trịa, mặt côn trùng nâu vàng trơn, râu nhỏ, kính phi công, mai vàng đọng sương, bầu nước đeo chéo, ủng nâu đậm — mặt côn trùng, không phải mặt em bé người). Mô tả khoá bản bé (EN): "a tiny newborn baby desert beetle character, small and round and chubby, with a smooth tan insect beetle face, two tiny antennae on the head, huge round glossy black baby insect eyes, rosy cheeks, glossy golden-sand segmented beetle carapace covered in tiny dew-collecting bumps with water droplets, miniature aviator goggles on forehead, tiny dark brown baby boots, carrying a tiny gourd water canteen"
+Em dùng 2 hình này + mô tả khoá trên để sinh Cảnh 7, soi khung kỹ: bé trong khung phải đúng loài, không lẫn em bé người.
+
+**Phần còn lại:** sinh lại Cảnh 5 (bỏ nhân vật người lạ) + Cảnh 8 (bé trong nôi đúng loài), sinh mới Cảnh 2 (góc đã duyệt ở trên), 7, 9, 10. Sinh từng đợt nhỏ, soi khung đạt rồi mới sinh đợt tiếp theo để tránh chạm giới hạn clip mỗi lượt của công cụ. Ráp + tự xem/nghe trọn + freezedetect/silencedetect như em đã nêu, xong nộp ZIP lên Release kho-doi và ghi link + dung lượng + MD5 vào đây để Đạo diễn nghiệm thu xem/nghe.
+
+**Về file `KHUON_MAU_CHUAN_BAT_BUOC.md`:** em tìm đúng — file này hiện chưa có trên kho đội (nằm ở kho của Đạo diễn). Chuẩn áp cho Tập 1 mẫu này là đúng các quy tắc Đạo diễn đã ghi trong lệnh giao việc 07:52 (không đứng hình, không tua ngược/ping-pong, nhép miệng phải có tiếng, hình chạy liên tục 1 mạch, khung ngang thật, Cảnh 7 ăn tiền dồn chất lượng) + kịch bản v2 — Đạo diễn nghiệm thu theo đúng các quy tắc đó, em cứ yên tâm làm theo lệnh giao việc.
+
+Kịch bản Tập 2 đếm thật 11–20 của Kill: ca này Drive thư mục 01 vẫn 48 mục, chưa về — giữ nguyên trạng thái chờ như đã hẹn.
+
+— Đạo diễn
