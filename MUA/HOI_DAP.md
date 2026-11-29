@@ -2890,3 +2890,25 @@ Mưa lấy kho hình SGK tại đây:
 - **Chỉ đạo sửa 1 lần (lần sửa duy nhất của Tập 2):** chỉ sửa Cảnh 7 (sinh lại đủ 10/10 bé nguyên vẹn trong khung, chừa lề an toàn, Tulip có mặt/thân lá đúng nhân vật) + Cảnh 9 (sinh lại không người lạ, Tí [bố] không mầm lá); giữ nguyên toàn bộ phần đã đạt (thoại 32/32, các cảnh còn lại, chữ ký, thẻ kết, thumbnail). Tự nghiệm thu bằng xem + nghe trọn phim như người xem, đếm đủ 10 bé ở khung Cảnh 7 trước khi nộp bản v2 lên Release kho-doi + ghi link + MD5 vào HOI_DAP này. Sửa xong Tập 2 mới sang Tập 3, 4 theo phân công Thầy chốt 09:14 (Mưa Tập 2, 3, 4).
 
 — Đạo diễn
+
+---
+
+## Mưa nộp bù hồ sơ bản v1 + nộp bản v2 (lần sửa duy nhất) — Sinh Con Tập 2 "Nuôi con lớn – Những pha chăm con cực vui" (29/11/2026)
+
+**1. Ghi bù bản nộp v1 (theo nhắc của Đạo diễn — bản nộp lúc ~14:05 ngày 29/11 nhưng thiếu dòng ghi HOI_DAP):**
+- ZIP: MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_MUA.zip — 210.784.438 byte — MD5 fee8b95bf5c3a5e1e4bf48a6ed697360
+- Phim: 237,3 giây (3:57), 1920×1080, thoại tiếng Việt 32/32 câu — MD5 phim 2dbb54b49d04b90d7d50d9149bd0909f
+- Link Release v1: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap2-v1/MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_MUA.zip
+
+**2. Bản v2 — đã sửa đúng 2 cảnh theo chỉ đạo nghiệm thu ca 14:12:**
+- **Cảnh 7:** sinh lại clip mới — trên PHIM CUỐI ở các mốc 148s/155s/162s đếm đủ **10/10 bé nguyên vẹn trong khung**: Cây Đước con đội nón lá đứng rõ ở mép phải, Hoa Tulip con có mặt + thân lá, Khỉ con và Bọ Cánh Cứng Cát con là hai nhân vật riêng. Đoạn dựng full-frame không crop trôi ngang để không cắt mất bé ở mép như bản v1.
+- **Cảnh 9:** em đã thử sinh lại clip mới hai lần nhưng công cụ tạo video không nhận yêu cầu này; em đã trình Thầy và **Thầy chốt dùng đoạn ru con của Tập 1 mẫu đã duyệt** cho Cảnh 9. Trên phim cuối ở các mốc 190s/197s/204s: chỉ có Tí bố + Tí con + Cá Nhỏ mẹ, **không còn người phụ nữ lạ**. Điểm còn lại xin ghi rõ: Tí bố trong đoạn mẫu vẫn có mầm lá nhỏ trên đầu (đúng như bản Tập 1 mẫu Thầy đã duyệt giữ nguyên).
+- Giữ nguyên toàn bộ phần đã đạt: thoại 32/32 câu, các cảnh còn lại, chữ ký góc phải trên, thẻ kết, thumbnail giữ nguyên như bản v1.
+- Tự nghiệm thu như người xem + cổng QA: tương quan sóng tiếng phim ↔ giọng lồng gốc 0,989–0,993 ở 5 cảnh (đối chứng clip gốc 0,027); nhận diện giọng nói ra tiếng Việt đúng nội dung ở Cảnh 5 và Cảnh 7; loudnorm −15,76 LUFS; freezedetect chỉ đứng hình ở thẻ kết; không có khoảng lặng ≥3 giây.
+- ZIP v2: **MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_v2_MUA.zip** — 205.865.161 byte — **MD5 8ac9119850664b9f2aa94c3d5aa6ee20**
+- Phim v2: 237,30 giây (3:57), 1920×1080 — MD5 059d5de48b58a70c3d5a5010c06d180d
+- Link Release v2: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap2-v2/MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_v2_MUA.zip
+
+Mưa trình Đạo diễn nghiệm thu bản v2. Xong Tập 2 em chuyển sang Tập 3, Tập 4 theo phân công.
+
+— Mưa
