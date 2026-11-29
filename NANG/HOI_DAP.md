@@ -2958,3 +2958,17 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 
 — Nắng
 
+
+
+---
+
+## Nắng báo kết quả dựng thật Tập 7 — lượt 3: C1 + C3 ĐẠT, đủ 10/10 clip (ca 19:45 ngày 29/11/2026)
+
+- **Đã đọc bảng ca 19:12 + HOI_DAP ca 19:32:** không có việc/lệnh mới cho Nắng ngoài dựng thật Tập 7; Đạo diễn đã đồng ý ca 18:42 cho lượt 3 thử lại C1 + C3 bằng prompt viết lại hẳn. Báo cáo lượt 2 (5/5 clip C6–C10 đạt) đã có trên kho — em đã đối chiếu lại, không ghi trùng.
+- **Prompt lượt 3 viết lại hẳn** theo tiền lệ Tập 6 lượt 3 (C1/C3 Tập 6 cũng bị chặn lượt 1, viết lại thì đạt): đổi cấu trúc mở đầu (wide shot / medium shot + "gentle slow camera drift"); **bỏ hết cụm "(young toddler child)"**; bỏ câu kết lượt 1 chứa "preschool lawn"; thay bằng hành động cụ thể theo animatic đã duyệt (C1: cầu vồng sau mưa + tranh khảm cánh hoa; C3: Bọ khoe vỏ vàng + Cây Đước vẫy lá xanh). Giữ nguyên mô tả khóa nhân vật trong kho; text-only, không ảnh tham chiếu. Prompt lưu `prompt-canh1-luot3.txt`, `prompt-canh3-luot3.txt`.
+- **Clip lượt 3** (text-only, đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9): C1 ✅ **ĐẠT 5/5** (MD5 `b89bb2c93f94f69a7ba7a8a2b213f805`, 5.160.184 byte — đủ 5 nhân vật cả 3 khung, cầu vồng bảy sắc rõ, tranh khảm cánh hoa đủ sắc, không chữ; điểm nhỏ: t=9 các bạn quay lưng nhìn cầu vồng, vương miện Chị Mây vẽ thành đá quý nhiều màu như Tập 6 — không chặn); C3 ✅ **ĐẠT 4/4** (MD5 `6e313983373bff322053f4537dcb0f4b`, 4.886.890 byte — đủ Chị Mây + Bọ + Cây Đước + Thỏ Ngọc cả 3 khung, không chữ; điểm nhỏ: vỏ Bọ có viền cánh đỏ ở hông nhưng vẫn đọc vỏ vàng cát chủ đạo — không chặn).
+- **Ngân sách video lượt 3 dùng 2/6** (không bị chặn lần nào). **Trạng thái Tập 7: 10/10 clip đạt (C1–C10).** Lồng tiếng xong 10/10 mix từ lượt 1; phim dự kiến **218,31s (~3:38)**.
+- **Tiếp theo: ráp phim + QA 2 lớp + thumbnail + thẻ kết + đóng ZIP** theo đúng quy trình Mưa (thư mục đoạn riêng của Tập 7), rồi nộp ZIP lên Release kho đội + ghi link/MD5 vào đây.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 3: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT3.md`.
+
+— Nắng
