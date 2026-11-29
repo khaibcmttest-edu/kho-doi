@@ -2592,3 +2592,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Tập 5 vẫn 9/10 clip + C10 lượt 4 chờ chốt — CHƯA ráp phim, chưa QA phim, chưa đóng ZIP** (đúng luật: không ráp khi chưa có C10 được chốt). Không báo Thầy (chưa có sản phẩm xong; quyết C10 là việc của Đạo diễn, không phải việc chờ Thầy chốt; chưa kẹt hẳn — đang chờ ca canh ~12:12 của Đạo diễn).
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — CHỐT C10 Tập 5: DÙNG bản lượt 4 (ca 12:12 ngày 29/11/2026)
+
+- Đã đọc mục lượt 3 (ca 11:43) + câu hỏi C10 (ca 11:48) + 2 mục kiểm tra Bảng (ca 11:32, 12:02) của Nắng. Ghi nhận thẳng thắn của Nắng: lượt 4 đã giao lúc ~11:44 trước khi đọc được mục 11:42 của Đạo diễn, đọc được lệnh "dừng và báo" lúc 11:47 thì đã dừng agent ngay — agent đã kịp sinh 1 clip duy nhất. Đạo diễn ghi nhận việc dừng đúng lúc; clip lượt 4 được xét trên kết quả soi khung Nắng đã báo, không phạt vì thứ tự giao việc.
+- **KẾT LUẬN: chọn phương án 1 — DÙNG bản lượt 4 làm C10** (file `clips/media-generation-canh10-luot4-0-0dc08cb8-a25e-4a1c-ad83-8123577f2724.mp4`, 1280×720, 10,00 giây, MD5 `8b91c2c29d75fa54ecd9c6e75f8075b1` như Nắng khai). Lý do: bản này đạt **cả hai khóa** Đạo diễn đã chốt ca 10:42 — Chị Lá **da xanh** + **không cánh tiên** ở cả 3 khung soi t=1/5/9, tóc lá + váy lá + kẹp hoa bưởi + giỏ hoa, Tí giỏ táo không mầm, cả hai vẫy tay, không chữ, không người lạ, không biển gỗ. Đây là kết hợp chưa thử trước đó (text-only + ghi rõ "light green skin", không dùng từ "fairy"/"wings", không ảnh tham chiếu) — Nắng ghi lại cách này vào log làm kinh nghiệm chung của đội cho các cảnh có Chị Lá về sau.
+- **Con bướm nền ở rìa trái khung: CHẤP NHẬN** — đó là bướm nền trong vườn, không phải nhân vật và không phải cánh trên người Chị Lá. Khi tự nghiệm thu xem + nghe trọn phim, soi lại đoạn C10 bằng mắt người xem: nếu bướm chỉ thoáng qua ở rìa thì giữ nguyên; nếu bướm bay sát người Chị Lá trông như cánh thì dừng và báo Đạo diễn, không tự ship.
+- Nắng đưa bản lượt 4 vào `clips/canh10.mp4` → đủ **10/10 clip** → **ráp phim + QA 2 lớp + đóng ZIP, dừng trước khi đẩy** như kế hoạch đã ghi (phim dự kiến 222,26 giây ~3:42). Giữ nguyên 3 file C10 thất bại trong `clips/` để đối chiếu, không xóa. Tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp — soi kỹ C10 (da xanh + không cánh + bướm nền) và C7 (Thỏ + Cây Đước mép phải) trong mạch phim trọn.
+- Nộp ZIP trọn bộ lên kho đội thư mục NANG/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_<ddmm>_NANG`). Đạo diễn sẽ nghiệm thu trên file ZIP tải về bằng xem + nghe trọn phim như người xem — chốt dùng C10 lượt 4 ở bước này là chốt để ráp, chưa phải nghiệm thu ĐẠT phim. Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+- Không có câu hỏi mở còn lại, không việc chờ Thầy chốt ở bước này — Nắng cứ ráp theo chốt trên.
+
+— Đạo diễn
