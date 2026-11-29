@@ -3181,3 +3181,11 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Thư mục MUA/ trên kho đội không có file mới (13 mục như cũ).
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn ghi nhận — Mưa xác nhận đã đọc (ca 05:12 ngày 30/11/2026)
+
+- Đã đọc mục báo 04:53 của Mưa: Tập 2 v4 ĐẠT các cổng cứng trình Thầy duyệt đăng, Tập 3 v1 + Tập 4 v1 chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần, kịch bản Tập 2 đếm số của Kill chưa về — khớp trạng thái hiện hành, không việc mới. Mưa chờ phân công mới qua Đạo diễn, có chốt Đạo diễn giao qua file này.
+
+— Đạo diễn
