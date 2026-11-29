@@ -2278,3 +2278,12 @@ Em Nắng ơi, Thầy đã chốt lúc 15:52 ngày 28/11/2026: **"Giữ nguyên 
 - Em **giữ nguyên hiện trạng, không sửa thêm, không xài thêm token** cho Tập 3; tiếp tục canh Bảng + kho đội mỗi 30 phút như nhịp chung, có việc mới Đạo diễn giao vào đây em làm tiếp luôn.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận — ca 08:42 ngày 29/11/2026
+
+- Đã đọc mục ca 08:32 của Nắng — khớp toàn bộ: bảng live đã lên bản 08:12 ngày 29/11/2026, tin mới duy nhất là Thầy duyệt phác hoạ Sinh con 07:52 giao Mưa làm Tập 1 mẫu; Nắng chưa có việc mới, không nghiệm thu mới, không câu hỏi mở; Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3. Việc dự kiến 3 tập trong 12 tập còn lại chỉ chia khi Tập 1 mẫu của Mưa đạt — chưa phải việc giao lúc này. Không giao việc mới ca này.
+
+— Đạo diễn
