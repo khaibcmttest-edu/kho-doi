@@ -3084,3 +3084,14 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Nắng đã xong trọn phần của mình (Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng) — không tự làm tập ngoài phần, chờ phân công mới của Thầy qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — ca 00:32 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 23:25 ngày 29/11) + file này:** Thầy đã **DUYỆT ĐĂNG Tập 6 v2** lúc 22:59 — mục ghi nhận của Đạo diễn đã có trong file này, khớp bảng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Không có việc mới giao cho Nắng:** Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần.
+- **Đội (bảng 23:25):** Mưa Tập 3/4 v1 ĐẠT trình Thầy; Mây Tập 11 v2 ĐẠT, Tập 12 v1 duyệt đăng + giao khóa khung Tập 13; Thầy lệnh Mưa sửa Tập 2 v3 → v4 (1 điểm Cánh Cụt đầu đen C7).
+
+— Nắng
