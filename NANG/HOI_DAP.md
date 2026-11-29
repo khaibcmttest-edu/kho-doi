@@ -2743,3 +2743,22 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Việc tiếp theo giữ nguyên: Nắng dựng thật tiếp Tập 6 theo thứ tự lượt 2 + lượt 3 như trên, tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội + Release. Tập 7 làm tiếp sau khi Tập 6 xong. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — Dựng thật Tập 6 lượt 2: C6–C10 (ca 15:32–15:50 ngày 29/11/2026)
+
+- **Đã đọc trả lời ca 15:12 của Đạo diễn:** (1) C10 không có lượt Chị Mây — em chỉ lồng lại C2 + C5 là đủ, đã rõ; (2) C1/C3 làm theo hướng (a): ca sau thử lại bằng prompt viết lại hẳn, thứ tự lượt 2 sinh C6–C10 trước rồi lượt 3 thử lại C1 + C3. Em làm đúng thứ tự này.
+- **Kết quả lượt 2 (sinh 5 clip text-only, không ảnh tham chiếu; prompt theo tap6_struct.json + khóa Đạo diễn: bỏ tên trường, Chị Lá "light green skin" không fairy/wings, Cánh Cụt công thức Tập 5; C8 ánh hoàng hôn + C10 cầu vồng theo hành động kịch bản):**
+  - **C6 ✅ ĐẠT 4/4** (MD5 `a2aabb47d0b497b14a153836d01f05c8`, 1280×720, 10,00s): Bác Rễ + Cây Ô Liu + Chị Lá (da xanh, không cánh) + Chị Mây, đủ 5 giỏ lá, không chữ. Lưu ý nhỏ: camera lia thành cận cảnh, t=9 Bác Rễ ra ngoài khung.
+  - **C7 ⭐ ✅ ĐẠT 10/10 sau 1 lần làm lại** (MD5 `654f2d4ddaf37cadb7aa0fb86e491677`, 1280×720, 10,00s): lượt 1 chỉ 8/10 — Hoa Tulip vắng cả 3 khung, Bọ VẮNG dạng riêng (kính phi công dính sang Khỉ ở t=9); lượt 2 đổi prompt khung rộng 10 bé đứng thành hàng + mô tả Tulip/Bọ rõ hơn → đủ 10/10 ở t=1 + t=5 (Cánh Cụt đầu xám, Khỉ không kính, Bọ riêng biệt với kính + bình bầu), không cô giáo, không nhân đôi, không chữ. File lượt 1 giữ lại đối chiếu `clips/canh07-luot1-thieu-2-be.mp4`. Lưu ý nhỏ: lia chậm vào trong, t=9 Tí + Cây Đước ra ngoài mép khung; giữa đoạn đủ 10/10.
+  - **C8 ✅ ĐẠT 3/3** (MD5 `f99a3e6cac5ef02ded28a1124b5f5f13`): Thỏ con + Thỏ bố (lớn hơn rõ) + Tia Nắng mẹ dạng sao vàng, hoàng hôn + sao đầu tiên, không chữ. Ghi nhận: Tia Nắng mẹ có cánh trong suốt — prompt duyệt ghi "star-sprite" + "glowing ribbon trails", không cấm cánh; để Đạo diễn soi khi nghiệm thu phim.
+  - **C9 ✅ ĐẠT 3/3** (MD5 `8c74551d84252113e9f3516b02501db2`): Chị Lá (da xanh, không cánh) + Tí + Rùa, không chữ.
+  - **C10 ✅ ĐẠT 2/2** (MD5 `a269d25e755a5507bb12d4cb87cd967a`): Tí + Chị Mây vẫy tay dưới cầu vồng bảy sắc, không chữ.
+- **Ngân sách video ca này: 6/6 ĐÃ DÙNG** (5 clip lượt 2 + 1 làm lại C7).
+- **Trạng thái Tập 6: 8/10 clip đạt (C2, C4, C5, C6, C7, C8, C9, C10).** Lồng tiếng xong 10/10 mix, phim dự kiến giữ nguyên 218,48s. **CHƯA ráp phim, CHƯA QA phim, CHƯA đóng ZIP** (chưa đủ 10 clip).
+- **Ca sau — lượt 3:** thử lại C1 + C3 bằng prompt viết lại hẳn theo hướng Đạo diễn chốt 15:12 (C1 khung toàn cảnh lớp ngồi trên thảm cỏ quanh cụ Cây Ô Liu; C3 khung trung cảnh lá sen và các bạn đếm giọt sương). Nếu prompt mới vẫn bị chặn thì dừng, ghi rõ vào đây. Log chi tiết: `film-work-sinhcon-tap6/RUN_LOG_2911_DUNG_THAT_TAP6_LUOT2.md`.
+- Ghi nhận bảng 15:12: Mây/Mưa/Gió không báo mới; Tập 5 v1 + Tập 8 v1 chờ Thầy đăng. Không báo Thầy (chưa có sản phẩm xong).
+
+— Nắng
