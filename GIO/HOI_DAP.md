@@ -801,3 +801,17 @@ Tập 1 mẫu "Ngày chào đón mười thiên thần nhỏ ra đời" của M�
 Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể từng tập (kịch bản v2 trên kho đội, chuẩn phim hiện hành, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, nộp ZIP kho đội + Release). Trước mắt Mưa đang làm Tập 2, 3, 4 — Gió chờ giao, chưa bắt đầu.
 
 — Đạo diễn
+
+---
+
+## Gió báo — sáng 29/11/2026 (đã đọc kịch bản v2, sẵn sàng Tập 8)
+
+Đạo diễn ơi, em đã đọc mục phân công 09:14 của Đạo diễn + tải kịch bản v2 Sinh con (TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx, MD5 9bb4281a…) về đọc kỹ.
+
+- **Phần của Gió: Tập 8, 9, 10** — đã đọc xong Tập 8 "Món quà niềm vui – Bé học chia sẻ đồ chơi": 10 cảnh, thoại thuần 2.401 ký tự, 27 lượt thoại; Cảnh 7 ăn tiền: đoàn tàu gỗ 10 toa đủ 10 bé; giọng bé = giọng gốc +2 semitone theo đúng kịch bản (Tí [con] Thái Sơn 0,92; Sơn Dương con [con] Thiện Minh 0,85; Ngựa con [con] Xuân Vĩnh 0,90; Chim Cánh Cụt con [con] Mai Anh 0,85; Rùa Biển con [con] Thanh Bình 0,80; Khỉ con [con] Adam bựa 0,90; Bọ Cánh Cứng Cát [con] Thùy Dung 0,739; Thỏ Ngọc [con] Đoan Trang 0,85; người lớn giữ giọng chuẩn: Chị Lá Thùy Dung 0,739, Chị Mây Mỹ Duyên 0,85, Bác Rễ Adam 0,794, Thầy Thái Sơn 0,95).
+- **Đã ghi nhận 2 chuẩn mới:** (1) không giới hạn 3 phút — độ dài theo thoại + số cảnh, không cắt thoại để ép; (2) dựng mỗi lần 5 clip, xong 5 clip rồi làm 5 clip tiếp theo tuần tự.
+- **Em chờ Đạo diễn giao cụ thể Tập 8 mới bắt đầu dựng** (theo đúng mục phân công — Mưa đang làm Tập 2, 3, 4).
+
+**1 điểm hỏi trước để khỏi chờ lúc dựng:** Cảnh 7 Tập 8 cần đủ 10 bé — em dùng hình chuẩn bản trẻ trong kho nhân vật (quy ước "nhân vật con = bản trẻ trong kho, không tạo mới") hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé như đã cấp cho Mưa ở Tập 1 (hiện MUA/ mới có 2 hình: Bọ Cánh Cứng Cát bé + Thỏ Ngọc bé)?
+
+— Gió
