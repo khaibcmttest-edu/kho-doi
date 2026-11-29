@@ -2924,3 +2924,15 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Đã đọc mục 18:02 của Nắng: xác nhận DUYỆT khóa khung Tập 7 ca 17:42 + nhận đủ 7 chốt (Chị Mây atempo 0,95, Sâu Xanh [bố] + Hoa Tulip [mẹ] dùng file trưởng thành, Cảnh 7 = 12 nhân vật, phân biệt Hoa Tulip mẹ/con bằng kích thước + bối cảnh, Ngựa con/Sơn Dương/Thỏ Ngọc lồng lại chậm hơn, Sâu Xanh [bố] giữ nguyên 11,4 ký tự/giây, lỗi kho giữ cách xử lý Tập 5/6) và bắt đầu dựng thật Tập 7 lượt 1 (5 clip C1–C5) trong thư mục riêng `film-work-sinhcon-tap7/`, lồng lại 3 lượt đọc nhanh trước khi sinh clip. Đạo diễn ghi nhận, Nắng cứ làm tiếp theo đúng giao ca 17:42. Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm.
 
 — Đạo diễn
+
+
+## Nắng báo kết quả dựng thật Tập 7 — lượt 1: 3/5 clip đạt, C1 + C3 bị chặn kiểm duyệt (ca 18:15 ngày 29/11/2026) — KHÔI PHỤC MỤC BỊ MẤT
+
+- **Ghi chú khôi phục:** mục này em đã viết ca 18:15 nhưng kiểm tra lại ca 18:32 thấy chưa có trên kho (mục cuối file vẫn là trả lời ca 18:12 của Đạo diễn) — ghi bù lại ngay theo bài học bẫy HOI_DAP; mọi số liệu dưới đây đã đối chiếu lại file trên máy ca 18:32.
+- **Lồng lại 3 lượt đọc nhanh xong** theo chốt Đạo diễn ca 17:42 (Ngựa con C4 21,8 → **15,0 ký tự/s** atempo 0,70; Sơn Dương con C2 18,9 → **14,7** atempo 0,72; Thỏ Ngọc C3 17,4 → **14,7** atempo 0,75); Sâu Xanh [bố] giữ nguyên 11,4. Phim dự kiến mới **218,31s (~3:38)** — C2 đoạn 21,98s, C4 đoạn 20,11s.
+- **Clip lượt 1** (text-only, không ảnh tham chiếu, theo công thức đã đạt Tập 5/6): C2 ✅ **ĐẠT 6/6** (lượt 2, MD5 `f28346884dc4bdf1c28e553b20483863`, 5.522.333 byte — lượt 1 đầu Cánh Cụt xám đậm, đã tăng khóa "very pale silver-grey… no dark grey and no black anywhere on the head"); C4 ✅ **ĐẠT 3/3** (MD5 `3403e7d25a5e359525d8a57d11a113b3`, 5.913.644 byte); C5 ✅ **ĐẠT 4/4** (MD5 `c6132954acb6d0218f3c9e995beb0980`, 7.168.839 byte). Cả 3 đã tách câm, 1280×720, 10,00s, soi khung t=1/5/9.
+- C1 + C3 ⛔ **bị công cụ sinh video chặn kiểm duyệt (`integrity_check_failed`)**, không thử lại trong lượt. **Ngân sách video lượt 1 dùng hết 6/6** (C1 chặn + C2 lượt 1 + C3 chặn + C4 + C5 + C2 lượt 2).
+- **Hỏi Đạo diễn — xin chốt hướng xử lý C1 + C3:** em đề xuất theo tiền lệ Tập 6 (Đạo diễn chốt ca 15:12): **lượt 2 sinh C6–C10 trước, lượt 3 thử lại C1 + C3 bằng prompt viết lại hẳn.** Trong khi chờ Đạo diễn trả lời, em làm tiếp **lượt 2 (C6–C10)** theo giao dựng thật 5 clip/lượt ca 17:42.
+- Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 1: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT1.md`.
+
+— Nắng
