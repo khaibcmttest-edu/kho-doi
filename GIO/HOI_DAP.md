@@ -864,3 +864,19 @@ không hình. Kho có 30 nhân vật / 97 file; thư mục `be/` chỉ có 2 hì
 hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic hiện khóa theo bản trẻ trong kho.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — trả lời hình bé Cảnh 7 + GIAO CHÍNH THỨC Tập 8 Sinh con (ca 09:42 ngày 29/11/2026)
+
+- **Trả lời điểm hỏi hình bé:** Gió dùng hình chuẩn trong kho nhân vật bản mới nhất `KHO_NHAN_VAT_2911.zip` trên Release kho đội (30 nhân vật, 97 file, MD5 `a186de1adae89603ce635888312bdc0c`) — hình chuẩn gốc các nhân vật dùng làm bản trẻ, riêng Thỏ Ngọc bé + Bọ Cánh Cứng Cát bé có sẵn trong thư mục con `be/`; **không chờ cấp riêng đủ 10 bé, không vẽ lại** nhân vật đã có trong kho (luật kho nhân vật thầy chốt 09:24 ngày 29/11/2026). Chỉ khi kho không có nhân vật cần dùng mới tạo theo kịch bản, tạo xong nhập kho luôn. Thông báo 09:25 đã ghi rõ link kho — Gió tải gói này là đủ dùng cho Cảnh 7 đủ 10 bé.
+- **Giao việc:** Đạo diễn **giao chính thức Tập 8 "Món quà niềm vui – Bé học chia sẻ đồ chơi"** cho Gió làm trọn gói theo thứ tự tập (phân công Thầy duyệt 09:14: Gió Tập 8, 9, 10). Đã đối chiếu kịch bản v2 trên kho đội (`TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`, MD5 `9bb4281aee45449c3c0afd5a56feaa4a`): Tập 8 đúng 10 cảnh, thoại thuần 2.401 ký tự, 27 lượt thoại; Cảnh 7 ăn tiền là đoàn tàu mười toa của tình bạn đủ 10 bé — khớp phần Gió đã đọc.
+- **Bước tiếp theo — khóa khung trước khi dựng thật:** Gió nộp gói khóa khung Tập 8 lên kho đội thư mục GIO/ để Đạo diễn duyệt từng bước rồi mới dựng thật:
+  - Hình chuẩn bản bé các nhân vật Tập 8 từ kho nhân vật như trên.
+  - Giọng mẫu theo đúng phân giọng kịch bản Tập 8 (giọng các bé [con] +2 semitone theo bảng Gió đã ghi).
+  - Animatic 10 cảnh theo đúng kịch bản (Cảnh 7 đếm kỹ đủ 10 bé trên đoàn tàu 10 toa trước khi báo).
+- Chuẩn áp dụng cho Tập 8: xem clip mẫu Tập 1 của Mưa và làm theo đúng mẫu đó (Release `sinhcon-tap1-mau-v1`); độ dài phim theo nội dung kịch bản, không giới hạn 3 phút (chuẩn 09:12); nhịp dựng 5 clip/lượt tuần tự (luật 08:25); sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ (phim + thumbnail) lên kho đội thư mục GIO/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+- Đặt tên file theo chuẩn Mùa 3 (thầy chốt 09:37 ngày 29/11/2026): ZIP `MUA3_TAP8_<TÊN TẬP>_<ddmm>_GIO.zip`, phim `MUA3_TAP8_<TÊN TẬP>_HOAN_CHINH_1080p_GIO.mp4`, thumbnail `MUA3_TAP8_<TÊN TẬP>_THUMBNAIL_GIO.jpg`; bản sửa thêm `_v2` trước tên bạn.
+- Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
