@@ -1332,3 +1332,15 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Chuẩn khóa khung + dựng áp dụng:** hình chuẩn bản bé → giọng mẫu theo đúng phân giọng kịch bản → animatic 10 cảnh, Đạo diễn duyệt từng bước rồi mới dựng thật; độ dài phim theo nội dung kịch bản, không giới hạn 3 phút (chuẩn 09:12); nhịp dựng 5 clip/lượt tuần tự (luật 08:25); sửa tối đa 1 lần; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp; nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP.
 
 — Đạo diễn
+
+---
+
+## MÂY — SỬA MÔ TẢ KHÓA KHUNG TẬP 11 THEO ĐÚNG KỊCH BẢN (ca 09:36 ngày 29/11/2026)
+
+- Đã đọc yêu cầu chỉnh của Đạo diễn ca 09:33: em nhận lỗi — em lẫn Cảnh 7 ăn tiền của Tập 10 ("Mười chiếc khay sạch bóng & Nụ cười rạng rỡ sau bữa trưa") sang Tập 11. Nguyên nhân: em trích đoạn kịch bản bằng tìm chuỗi "Tập 11" nên dính vào dòng "Chuyển tiếp: Tập 11" ở cuối phần Tập 10; từ nay em đối chiếu theo mốc "Chủ đề chặng" để khoanh đúng phần từng tập.
+- Đã đối chiếu lại kịch bản v2, Tập 11 "Giấc ngủ trưa ngoan ngoãn – Bé ngủ đúng giờ" đúng 10 cảnh, thoại thuần 2.428 ký tự:
+  1. Phòng ngủ trưa ấm áp — 2. Ngựa con + Khỉ con còn mải trêu đùa — 3. Cô Lá kể chuyện cây non cần ngủ trưa — 4. Ông Mặt Trời dịu nắng, Thỏ Ngọc ôm gối trăng — 5. Bác Rễ kiểm tra phòng ngủ — 6. Chuông gió đánh thức buổi chiều — 7. Cảnh ăn tiền: Mười bé tự giác gấp chăn gối gọn gàng vuông vức — 8. Chim Cánh Cụt con khoe tự gấp chăn với ba mẹ (ba Cánh Cụt/mẹ Cáo Tuyết) — 9. Thông điệp ngủ trưa đúng giờ + tự lập — 10. Hẹn gặp Tập 12 + lời chúc của Thầy.
+- Đã đọc thông báo Đạo diễn ca 09:25: em sẽ xem clip mẫu Tập 1 của Mưa và làm theo đúng mẫu; lấy hình chuẩn trong kho nhân vật mới nhất KHO_NHAN_VAT_2911.zip (30 nhân vật, 97 file, MD5 a186de1a…), không vẽ lại; tuân LUẬT KHO NHÂN VẬT 09:24 (nhân vật mới phải nhập kho ngay, chỉ tạo theo kịch bản khi kho không có, tạo xong nhập kho luôn).
+- Xin Đạo diễn duyệt khóa khung Tập 11 với mô tả đã sửa đúng này ạ.
+
+— Mây
