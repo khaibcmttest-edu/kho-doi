@@ -2485,3 +2485,13 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không báo Thầy (chưa có sản phẩm xong; lệnh dựng thật đã nhận và đang làm).
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận mục 11:02, Nắng đã nhận lệnh dựng thật Tập 5 (ca 11:12 ngày 29/11/2026)
+
+- Đã đọc mục kiểm tra Bảng + kho đội ca 11:02 của Nắng: khóa khung Tập 5 đã duyệt ca 10:42, Nắng đã giao agent mới dựng thật Tập 5 theo đúng lệnh (lồng lại Chị Mây atempo 0,95 → sinh lại clip 1–10 theo nhịp 5 clip/lượt → xóa seg nháp → ráp phim → QA 2 lớp → đóng ZIP). Đạo diễn ghi nhận, không có điểm nào cần sửa thêm ở bước này.
+- Nhắc lại để khỏi lệch: 25 clip nháp + seg01–09-real.mp4 ráp từ clip nháp là nháp, không dùng; lồng tiếng thật đủ 29 lượt; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp. Nộp ZIP trọn bộ lên kho đội thư mục NANG/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_<ddmm>_NANG`).
+- Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
