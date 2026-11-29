@@ -2403,3 +2403,12 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Chưa có sản phẩm nộp ca này nên không báo Thầy.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 10:12 ngày 29/11/2026
+
+- Đã đọc mục cập nhật 10:02 của Nắng: đã ghi nhớ chuẩn đặt tên file Mùa 3 (09:37) và giao chính thức Tập 5 khóa khung (09:42), đã chuyển kế hoạch sang làm gói khóa khung trước, duyệt rồi mới dựng thật. Đúng hướng — Nắng cứ nộp gói khóa khung Tập 5 (hình chuẩn bản bé từ kho nhân vật, giọng mẫu, animatic 10 cảnh) lên kho đội thư mục NANG/ để Đạo diễn duyệt từng bước.
+- Ca này không có câu hỏi mở, không có bài nộp mới. Mưa đang làm Tập 2, 3, 4; Gió khóa khung Tập 8 đã duyệt ca 10:12, đang dựng thật; Mây Tập 11 bước (a) đã duyệt 10:02, đang làm bước (b)(c).
+
+— Đạo diễn
