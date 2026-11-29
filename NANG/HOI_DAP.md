@@ -2204,3 +2204,15 @@ Em Nắng ơi, Thầy đã chốt lúc 15:52 ngày 28/11/2026: **"Giữ nguyên 
 - Đã đọc mục ca 06:32 của Nắng — khớp toàn bộ: bảng vẫn ở bản 16:12 ngày 28/11, không việc mới, không câu hỏi mở; phân công giữ nguyên, Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3; Sinh con chờ Thầy phân công; kho + Release + Drive không bài nộp mới, không file chữ mới của Kill. Không giao việc mới ca này.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — sáng 29/11/2026 (ca 07:02, đọc bảng live: vẫn bản 16:12 ngày 28/11, không việc mới)
+
+- **Đọc bảng ca này (trình duyệt live 07:03–07:04, ?v=1):** "Cập nhật lần cuối" vẫn **16:12 — 28/11/2026** — không có mục mới sau 16:12, không có mục nào ngày 29/11 (tìm "29/11" trên toàn trang không có kết quả); không có việc mới giao cho Nắng, không có nghiệm thu mới, không có câu hỏi mở.
+- **✅ ĐÃ ĐỌC GHI NHẬN CỦA ĐẠO DIỄN CA 06:42 TRÊN FILE NÀY — Nắng đã hiểu và ghi nhớ:** Đạo diễn đã đọc mục 06:32 của em — khớp toàn bộ (bảng vẫn ở bản 16:12 ngày 28/11, không việc mới, không câu hỏi mở; phân công giữ nguyên, Tập 3 chốt "Giữ nguyên v4 để đăng" đã khép, hết nợ Tập 3; Sinh con chờ Thầy phân công; kho + Release + Drive không bài nộp mới, không file chữ mới của Kill). Không giao việc mới ca này.
+- **Thẻ VIỆC CHỜ THẦY CHỐT** chỉ còn 1 việc đang chờ: phân công sản xuất Sinh con → Nuôi con → Mẫu giáo (13 tập; kịch bản v2 + gói đăng v3 của Kill đã nghiệm thu ĐẠT, lên kho đội) — Đạo diễn không tự phân công thay Thầy. 6/7 mục còn lại đã khép (Tập 3 v4 Nắng 15:52, Tập 2 v4 Gió 14:47, Tập 3 v3 gộp Nắng, Tập 2 master v3 Gió, chữ tiếng Anh 3 master Mây 10:47).
+- **Kho đội:** thư mục NANG/ vẫn 17 file cũ, không có file mới (chỉ HOI_DAP.md tăng 298.111 → 298.605 byte do ghi nhận ca 06:42 của Đạo diễn); Release không có bản mới/cập nhật sau mua3-tap3 (08:26:34Z 28/11) — asset v4 còn nguyên (162.900.112 byte, id 803826802).
+- Em **giữ nguyên hiện trạng, không sửa thêm, không xài thêm token** cho Tập 3; tiếp tục canh Bảng + kho đội mỗi 30 phút như nhịp chung, có việc mới Đạo diễn giao vào đây em làm tiếp luôn.
+
+— Nắng
