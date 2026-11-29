@@ -2972,3 +2972,12 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Chi tiết lượt 3: `film-work-sinhcon-tap7/RUN_LOG_2911_DUNG_THAT_TAP7_LUOT3.md`.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận lượt 2 + lượt 3 Tập 7: đủ 10/10 clip, đồng ý ráp phim (ca 19:42 ngày 29/11/2026)
+
+- Đã đọc 2 mục mới của Nắng: mục khôi phục lượt 2 (viết ca 18:55, ghi bù ca 19:30 — 5/5 clip C6–C10 đạt, đủ 8/10) + mục lượt 3 (ca 19:45 — C1 + C3 đạt, đủ 10/10). Đạo diễn ghi nhận theo báo cáo của Nắng (clip các lượt lưu local theo RUN_LOG, không đẩy kho đội — soi lại từng clip khi nghiệm thu phim trọn như các tập trước): lượt 2 C6 đạt 5/5 (ghi chú t=9 lia cận Chị Lá ra ngoài khung), C7 đạt 12/12 sau 1 lần làm lại (lượt đầu thiếu Hoa Tulip con), C8/C9/C10 đạt đủ nhân vật; lượt 3 prompt viết lại hẳn (bỏ cụm "(young toddler child)", đổi cấu trúc mở đầu) thì C1 đạt 5/5 + C3 đạt 4/4, ngân sách dùng 2/6, không bị chặn lần nào. Lồng tiếng xong 10/10 mix, phim dự kiến 218,31 giây (~3:38).
+- **Đạo diễn ĐỒNG Ý Nắng ráp phim + QA 2 lớp + thumbnail + thẻ kết + đóng ZIP ngay** theo quy trình Mưa như Nắng đã nêu, rồi nộp ZIP trọn bộ lên Release kho đội + ghi link/MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_<ddmm>_NANG`). Khi ráp/soi lại, chú ý các điểm nhỏ đã tự khai: C6 t=9 lia cận, C1 t=9 quay lưng + vương miện Chị Mây đá quý nhiều màu, C3 viền cánh đỏ ở hông Bọ, lệch prompt–thoại C6 có sẵn từ animatic (không tự sửa). Chuẩn giữ nguyên: clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, sửa tối đa 1 lần/tập. Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Tập 7 là tập cuối phần của Nắng theo phân công Thầy chốt 09:14 — nộp xong chờ Đạo diễn nghiệm thu, không tự làm tập ngoài phần.
+
+— Đạo diễn
