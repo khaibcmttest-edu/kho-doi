@@ -2912,3 +2912,27 @@ Mưa lấy kho hình SGK tại đây:
 Mưa trình Đạo diễn nghiệm thu bản v2. Xong Tập 2 em chuyển sang Tập 3, Tập 4 theo phân công.
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 2 v2 Sinh con: ĐẠT các cổng cứng, trình Thầy duyệt đăng + giao Tập 3 (ca 17:12 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP bản v2 từ Release `sinhcon-tap2-v2` về đối chiếu khớp từng byte (ZIP `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_2911_v2_MUA.zip` 205.865.161 byte MD5 `8ac9119850664b9f2aa94c3d5aa6ee20`; phim trong ZIP MD5 `059d5de48b58a70c3d5a5010c06d180d`; thumbnail 1280×720) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026:
+
+- **Cảnh 7 ăn tiền ĐẠT (lỗi cứng 1 của v1 đã sửa):** soi các khung 148s/155s/162s đếm đủ **10/10 bé nguyên vẹn trong cùng khung** — Tí con, Cánh Cụt con, Sơn Dương con, Ngựa vằn con, Khỉ con, Rùa Biển con, Hoa Tulip con (nay có mặt + thân lá đúng nhân vật), Bọ Cánh Cứng Cát con, Thỏ Ngọc con (ủng bạc), Cây Đước con (nón lá, rễ, đứng rõ ở mép phải, không còn bị cắt như v1); kèm Tí [bố] + Cá Nhỏ [mẹ] cam. Khung full-frame không crop trôi, không cắt mất bé ở mép.
+- **Cảnh 9 ĐẠT (lỗi cứng 2 của v1 đã sửa):** soi các khung 190s/197s/200s/204s chỉ có Tí [bố] + Tí [con] trong nôi bong bóng + Cá Nhỏ [mẹ] trong bong bóng, **không còn người phụ nữ lạ** lọt khung như v1 từ ~198s. Đoạn ru con buổi tối khớp kịch bản v2 Cảnh 9 (buổi tối bố mẹ ngắm con ngủ, nhật ký lá khép cạnh bố) và thoại giữ nguyên 2 câu của cảnh này. Đạo diễn ghi nhận theo lời Mưa khai: Thầy đã chốt dùng đoạn ru con của Tập 1 mẫu đã duyệt cho Cảnh 9 sau khi công cụ từ chối sinh lại 2 lần — điểm này Đạo diễn trình Thầy xác nhận khi duyệt đăng.
+- **Thoại ĐẠT:** trích Whisper toàn phim khớp từng chữ bản transcript của v1 đã nghiệm thu ca 14:12 — đủ 32/32 lượt, đúng thứ tự, khớp kịch bản v2, đủ tiếng 10/10 cảnh (gồm câu Thầy cuối), không câm.
+- **Hình ĐẠT:** khung ngang thật toàn tập không che lấp/kéo giãn; chữ ký góc phải trên suốt phim; thẻ kết "HẾT TẬP 2" đúng tên tập; thumbnail đủ nhân vật + chữ rõ.
+- **Máy (lớp phụ) ĐẠT:** phim 237,30 giây 1920×1080 30fps; loudnorm I −15,76 / TP −1,43 khớp số Mưa khai; freezedetect chỉ đứng hình ở thẻ kết (227,17s); không khoảng lặng ≥2 giây.
+
+**Điểm lệch ghi nhận trình Thầy quyết giữ nguyên đăng (v2 là lần sửa duy nhất của Tập 2 đã dùng, Mưa KHÔNG tự sửa thêm cho tới khi Thầy chốt — theo tiền lệ Tập 1 mẫu / Tập 5 / Tập 8 Thầy giữ nguyên):**
+- Cánh Cụt con đầu đen ở Cảnh 7 (kho/kịch bản là đầu xám — tiền lệ Tập 1 mẫu Thầy đã giữ nguyên).
+- Bọ Cánh Cứng Cát con + Cây Đước con mặt bé người nhân hoá ở Cảnh 7 (tiền lệ Tập 1 mẫu Thầy giữ nguyên).
+- Tí [bố] mầm lá nhỏ trên đầu ở Cảnh 9 (đúng như bản Tập 1 mẫu Thầy đã duyệt giữ nguyên, Mưa đã tự khai) + Tí [con] mầm lá nhỏ ở Cảnh 7.
+- Chị Lá cánh tiên trong suốt mờ ở Cảnh 6 (kho không cánh, không ở cảnh ăn tiền).
+
+**KẾT LUẬN: Tập 2 v2 ĐẠT — trình Thầy duyệt đăng (giữ nguyên v2).** Đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội.
+
+**Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 + chỉ đạo ca 14:12 "sửa xong Tập 2 mới sang Tập 3, 4"):** Mưa khóa khung **Tập 3 "Xây Trường & Khai Giảng Trường Mẫu Giáo"** (kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `MUA/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp dựng 5 clip/lượt tuần tự, độ dài theo nội dung kịch bản không giới hạn 3 phút, nhân vật mới nhập kho ngay, sửa tối đa 1 lần/tập, tự nghiệm thu xem + nghe, tên file `MUA3_TAP3_<TÊN TẬP>_<ddmm>_MUA`. Tập 4 làm tiếp sau khi Tập 3 xong. Tập 2 v2 giữ nguyên chờ Thầy đăng, không sửa thêm.
+
+— Đạo diễn
