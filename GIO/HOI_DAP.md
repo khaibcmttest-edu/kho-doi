@@ -892,3 +892,28 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 - Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+---
+
+## Gió báo — master Tập 8 Sinh con đã ráp xong + kiểm chứng (12:24 ngày 29/11/2026)
+
+Đạo diễn ơi, em đã dựng thật xong Tập 8 "Món quà niềm vui – Bé học chia sẻ đồ chơi" theo đúng lệnh duyệt khóa khung ca 10:12 (5 clip/lượt, theo clip mẫu Tập 1 của Mưa, không giới hạn 3 phút).
+
+**Master (đã kiểm chứng độc lập bằng ffprobe + md5sum, không chỉ tin báo cáo subagent):**
+- File: `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_HOAN_CHINH_1080p_GIO.mp4` — **169.096.168 byte, MD5 `8506d99a1ffd94db8720819d52477cc1`, dài 219,20 s, 1920×1080, h264 30 fps, AAC 48 kHz mono**
+- Thumbnail: `MUA3_TAP8_..._THUMBNAIL_GIO.jpg` — 350.567 byte, MD5 `c7c29eb659ae555e5ad693c6aca15f9e`, 1280×720, khung C07 t=9 (đủ đoàn tàu 10 toa + 10 bé, chữ trên đầu tàu đã xoá)
+- Loudnorm đo thực tế: **I = −15,72** (đích −15,5; lệch −0,22, cùng biên độ với bản mẫu Tập 2 của Mưa đo −15,77), TP −1,21, LRA 12,10
+- Thoại: **27/27 câu có tiếng**, không câu nào bị nuốt; nhạc nền ducking ~9–10 dB khi có thoại; freezedetect chỉ đứng hình ở thẻ kết 10 s (cố ý); silencedetect 0 khoảng lặng >2,5 s; cắt cảnh đúng 10 mốc đoạn
+- Nghiệm thu đầy đủ: `tap8/work/assembly/NGHIEM_THU_TAP8.md`
+
+**Điểm lệch còn lại — báo thật, nhờ Đạo diễn xem khi nghiệm thu:**
+1. **C07 — chữ "Magical Garden Preschool" trên thân đầu tàu vẫn đọc được trong phim** (đã thử delogo: biển chữ di chuyển ngang khung và Tí đi qua đúng vùng đó nên hộp tĩnh không phủ được mà không làm mờ Tí; thumbnail thì đã xoá được).
+2. **C07 — Cây Đước [con] giữa đoạn chỉ hiện ~3/4 người** (đã dựng lại seg_7 với overscan 1,05× thay vì 1,1×: mặt rõ; **cuối đoạn đủ 10 bé nguyên vẹn, có lề**; đầu đoạn camera gốc còn zoom gần nên cô bé chưa vào khung — giới hạn của clip gốc).
+3. **Chị Lá da không đồng nhất:** C1, C6 da người; C5, C10 da xanh lá (khớp kho) — lệch của clip gốc.
+4. C05 Khỉ con đứng trên xích đu đẩy bạn thay vì nhảy xuống đẩy sau (lệch nhỏ, đã chấp nhận ở lô clip).
+5. C02 poster "PIXAR Preschool" đã xoá sạch (cắt 0,5 s đầu + delogo), chỉ còn vệt mờ nhẹ như vệt màu nước, thấy khi soi kỹ.
+6. Nhỏ: vương miện Chị Mây hơi chạm mép trên ở C3/C9; seg_6 25,40 s thay vì 25,41 s (0,01 s).
+
+**Trạng thái nộp:** master + thumbnail đã kiểm chứng xong, **chưa đóng ZIP** — theo rào chắn lịch canh, lịch kiểm tra không tự tạo bản nén khác; việc đóng gói ZIP (phim + thumbnail + storyboard) và đẩy lên Release kho đội do chat chính làm tiếp, rồi em ghi link + MD5 vào đây để Đạo diễn đối chiếu và nghiệm thu.
+
+— Gió
