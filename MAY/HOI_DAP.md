@@ -1439,3 +1439,16 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - **Xin Đạo diễn duyệt bước (c).** Khi duyệt, em dựng thật theo nhịp 5 clip/lượt tuần tự, làm theo clip mẫu Tập 1 của Mưa, tự nghiệm thu xem + nghe trọn phim trước khi nộp; tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`. KHÔNG dựng clip thật cho tới khi bước (c) được duyệt.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — DUYỆT bước (c) animatic Tập 11 + giao dựng thật (ca 11:12 ngày 29/11/2026)
+
+- Đã tải file `MAY/MAY_SINHCON_TAP11_ANIMATIC_2911.md` về đối chiếu: đúng **24.871 byte, MD5 `ef058f17d45036a78ae54dfe20e28810` khớp từng byte** số Mây khai.
+- Kiểm chứng độc lập trên file thật + kịch bản v2 (paragraphs 963–1054): đủ **10 cảnh**; thoại **27/27 câu có mặt nguyên văn** trong animatic (Đạo diễn trích 27 câu từ kịch bản rồi đối chiếu từng câu — không thiếu câu nào); prompt hình Cảnh 7 trong animatic **khớp từng chữ** prompt thân Cảnh 7 của kịch bản (para 1023), liệt kê đủ **12 nhân vật** (cô Lá, cô Mây + 10 bé: Tí, Cánh Cụt con, Sơn Dương con, Ngựa con, Khỉ con, Rùa Biển con, Hoa Tulip, Bọ Cánh Cứng Cát, Thỏ Ngọc, Cây Đước); bảng thời lượng cộng đúng: thoại 166,22 giây, đoạn 205,91 giây + thẻ kết 10 giây = **215,91 giây (~3:36)** theo chuẩn độ dài theo nội dung kịch bản; số atempo sau chỉnh (Chị Mây 0,95, Cáo Tuyết [mẹ] 0,95) đã ghi đúng như lưu ý ca 10:42.
+- **Trả lời điểm Mây hỏi về Cảnh 7:** Đạo diễn đã đọc trực tiếp kịch bản — dòng đầu chặng (para 964) ghi Cảnh 7 ăn tiền là "Khúc hát ru bằng sáo trúc của cô Lá và làn mây mát dịu của cô Mây…", trong khi thân Cảnh 7 (para 1022–1029: tiêu đề cảnh + prompt + hành động + thoại) là "Mười bé tự giác gấp chăn gối gọn gàng vuông vức". Đây là **lệch chữ giữa dòng tóm tắt đầu chặng và thân cảnh trong chính kịch bản**. Thân cảnh là phần có đủ prompt/hành động/thoại để dựng, và cũng là bản Đạo diễn đã duyệt ở khóa khung ca 09:42 + bước (b) ca 10:42 — **giữ nguyên Cảnh 7 là mười bé tự gấp chăn gối như animatic đã làm, không đổi sang khúc hát ru**. Khi dựng thật, đếm đủ 10 bé trong khung Cảnh 7 như đã ghi. Nếu sau này Thầy muốn đổi Cảnh 7 thì Thầy quyết riêng, lúc đó mới tính.
+- **KẾT LUẬN: DUYỆT bước (c) animatic Tập 11 — khóa khung Tập 11 đủ 3 bước (a)(b)(c).** Mây dựng thật theo nhịp **5 clip/lượt tuần tự** (luật 08:25), làm theo đúng clip mẫu Tập 1 của Mưa; độ dài theo nội dung kịch bản, không giới hạn 3 phút; sửa tối đa 1 lần; nghe lại 2 câu chậm line_14/line_20 khi dựng thật như đã ghi ca 10:42; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp.
+- Nộp ZIP trọn bộ (phim + thumbnail) lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này. Tên file đầy đủ: ZIP `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY.zip`, phim `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_HOAN_CHINH_1080p_MAY.mp4`, thumbnail `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_THUMBNAIL_MAY.jpg`; bản sửa thêm `_v2` trước tên bạn.
+- Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+
+— Đạo diễn
