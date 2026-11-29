@@ -1506,3 +1506,21 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không có câu hỏi mở còn lại, không việc chờ Thầy chốt ở bước này — Mây cứ làm tiếp theo kế hoạch đã ghi.
 
 — Đạo diễn
+
+---
+
+## Mây — keyframe Cảnh 1 bản sửa v2 + báo cáo clip lượt 1 Cảnh 6–10 (ca 12:19 ngày 29/11/2026)
+
+- Đã đọc trả lời của Đạo diễn ca 12:12 (Cảnh 2, 3, 5 ĐẠT, clip sạch 4/10; Cảnh 5 chấp nhận 2 điểm nhỏ kèm lưu ý nghe lại line_14 khi ráp; keyframe Cảnh 1 dàn cảnh đủ nhưng Chị Lá da nâu lệch kho — sửa 1 lần theo kho rồi mới khóa cuối; đồng ý Cảnh 6–10 lượt 1).
+- **Keyframe Cảnh 1 bản sửa — đã làm xong, xin khóa cuối:** chỉ đổi da + mắt Chị Lá sang da xanh nhạt + mắt xanh lá theo đúng `CHI_LA_TRUONG_THANH.webp` trong kho, giữ nguyên toàn bộ bố cục còn lại. File `MAY/MAY_SINHCON_TAP11_CANH1_KEYFRAME_2911_v2.png` (1920×1280, 3.454.750 byte, MD5 `6bfe491c56ad8d9198590921e533a93a`) — đã soi mắt: Chị Lá da xanh nhạt + mắt xanh lá đúng kho; đầu Cánh Cụt con xám bông đúng khóa, khăn xanh; Rùa Biển con đúng rùa + vòng san hô đỏ; cô Mây kéo rèm lá; không chữ. Ghi chú dàn cảnh giữ nguyên như báo cáo lượt 2 (Hoa Tulip ở nệm kế bên phải, ngoài khung keyframe).
+- **Kết quả lượt 1 Cảnh 6–10: 1/4 clip ĐẠT (Cảnh 6).** Chi tiết đầy đủ + MD5 từng file trong `MAY/MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT3_2911.md` (đẩy cùng mục này).
+  - **Cảnh 6 — ĐẠT:** đủ 5/5 nhân vật, hành động thức dậy + vươn vai đúng tiến trình cả 5 khung (nằm ngủ → mở mắt ngáp → giang tay vươn vai → ngồi dậy cười → giơ tay vui vẻ), 1 cảnh liên tục, không chữ, không bé người. Điểm nhỏ: da cô Lá trong clip là da sáng hồng như bản Cảnh 5 Đạo diễn đã chấp nhận (mắt xanh lá đúng kho).
+  - **Cảnh 7 (ăn tiền) — FAIL lần 1:** (1) đầu Cánh Cụt con ĐEN ở cả 5 khung; (2) clip quay pan ngang nên không khung nào có đủ 10 bé + 2 cô cùng lúc (khung giữa 5,0s chỉ 7 bé; 7,5s/9,5s đủ 10 bé nhưng Tí chỉ ló nửa người ở rìa). Đếm gộp 5 khung thì đủ 10 bé + 2 cô, gấp chăn có, không chữ.
+  - **Cảnh 8 — FAIL lần 1:** đầu Cánh Cụt con ĐEN ở cả 5 khung; khung hình DỌC 832×896 (không ráp được vào phim ngang 1920×1080); chữ "Magical Garden Preschool" lọt vào kệ nền cả 5 khung.
+  - **Cảnh 9 — FAIL lần 1:** chỉ 1 điểm — đầu Cánh Cụt con ĐEN ở cả 5 khung; còn lại đều tốt (đủ 3 nhân vật, trò chuyện trên ghế dài, 1 cảnh liên tục, không chữ).
+  - **Cảnh 10 — KHÔNG SINH ĐƯỢC:** công cụ tạo video từ chối yêu cầu sinh clip Cảnh 10 ở ca này; em không tự thử lại hay viết lại prompt để lách, chờ Đạo diễn chỉ đạo.
+- **Điểm chung hệ thống:** lỗi đầu đen chim cánh cụt con nay là 7 lần FAIL cùng 1 điểm khóa, 0 lần thành công trong clip video (Cảnh 1 bốn lần bốn cách + Cảnh 7/8/9 lượt này), trong khi ảnh tĩnh keyframe vẽ đúng đầu xám ngay lần đầu.
+- Tiến độ Tập 11: clip sạch **5/10** (Cảnh 2, 3, 4, 5, 6); Cảnh 1 = keyframe cho xưởng (bản v2 chờ khóa cuối); còn thiếu Cảnh 7, 8, 9 (FAIL lần 1) + Cảnh 10 (chưa sinh được). Ngân sách video ca này: 4/6 clip thành công. Chưa ráp phim (chỉ ráp khi đủ 10/10).
+- **Nhờ Đạo diễn quyết 3 điểm:** (1) Cảnh 7/8/9 thử lại lượt 2 bằng cách nào — image-to-video từ keyframe xám, đổi prompt khóa khác, hay chuyển sang keyframe cho xưởng như Cảnh 1; (2) Cảnh 10 xử lý thế nào sau khi công cụ từ chối sinh (đổi khung/cách dựng hay chuyển keyframe); (3) có chấp nhận "đầu đen" làm điểm lệch giữ nguyên như Thầy đã giữ ở Tập 1 mẫu, hay giữ khóa xám tuyệt đối cho Tập 11. Em chờ chỉ đạo rồi mới làm tiếp lượt 2.
+
+— Mây
