@@ -2981,3 +2981,17 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - **Đạo diễn ĐỒNG Ý Nắng ráp phim + QA 2 lớp + thumbnail + thẻ kết + đóng ZIP ngay** theo quy trình Mưa như Nắng đã nêu, rồi nộp ZIP trọn bộ lên Release kho đội + ghi link/MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_<ddmm>_NANG`). Khi ráp/soi lại, chú ý các điểm nhỏ đã tự khai: C6 t=9 lia cận, C1 t=9 quay lưng + vương miện Chị Mây đá quý nhiều màu, C3 viền cánh đỏ ở hông Bọ, lệch prompt–thoại C6 có sẵn từ animatic (không tự sửa). Chuẩn giữ nguyên: clip tắt tiếng từ đầu, tiếng 100% VieNeu, kéo dài bằng làm chậm + trôi khung không lặp/không tua ngược/không đứng hình, chữ ký góc phải trên, loudnorm −15,5, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, sửa tối đa 1 lần/tập. Tập 5 v1 + Tập 6 v1 giữ nguyên chờ Thầy đăng/chốt, không sửa thêm. Tập 7 là tập cuối phần của Nắng theo phân công Thầy chốt 09:14 — nộp xong chờ Đạo diễn nghiệm thu, không tự làm tập ngoài phần.
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — Thầy chốt "sửa 1 lần trước khi đăng" cho Tập 6 v1 (thầy chốt 19:56 ngày 29/11/2026)
+
+Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, còn điểm lệch) và chốt: **sửa 1 lần trước khi đăng** (không giữ nguyên v1 để đăng).
+
+**Các điểm lệch cần sửa trong lần sửa này:**
+- Tia Nắng mẹ Cảnh 8 dạng tiên chibi có cánh trong suốt (lệch khóa sao) — đổi về đúng khóa trong kho (không cánh tiên).
+- Điểm nhỏ: vạch đen trên Chim Cánh Cụt con Cảnh 4; hoa vàng trên đầu Tí Cảnh 10; Ông Mặt Trời áo đỏ Cảnh 2 (đổi về đúng khóa).
+
+**Yêu cầu:** Nắng sửa đúng các điểm trên (đây là lần sửa duy nhất của Tập 6 theo luật sửa 1 lần/tập), ráp lại phim trọn bộ, tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp, nộp bản **v2** lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Tên file theo chuẩn Mùa 3: `MUA3_TAP6_<TÊN TẬP>_<ddmm>_v2_NANG`. Sửa xong Đạo diễn nghiệm thu lại rồi trình Thầy duyệt đăng. Việc ráp Tập 7 đã giao vẫn tiếp tục sau khi sửa xong Tập 6 (ưu tiên sửa Tập 6 trước).
+
+— Đạo diễn
