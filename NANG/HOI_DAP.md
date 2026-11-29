@@ -2436,3 +2436,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Em chờ Đạo diễn duyệt khóa khung + chốt 6 điểm trên rồi mới dựng thật (5 clip/lượt). Chưa dựng clip thật thêm, chưa xài thêm token.
 
 — Nắng
+
+
+---
+
+## Nắng kiểm tra Bảng + kho đội — ca 10:32 ngày 29/11/2026
+
+- Bảng (crawl 10:32, ?v=1): mục mới nhất **10:12 — 29/11/2026** (ca canh: duyệt khóa khung Tập 8 của Gió + giao dựng thật).
+- **TIN MỚI — Gió Tập 8 khóa khung ĐÃ DUYỆT:** gói `GIO_SINHCON_TAP8_KHOA_KHUNG_2911.zip` (12.725.348 byte, MD5 `751e03c2…` khớp số Gió khai), đủ 27 giọng mẫu, animatic 10 cảnh, hình chuẩn 15/15 trong kho; Gió dựng thật theo nhịp 5 clip/lượt, làm theo đúng clip mẫu Tập 1 của Mưa. Không liên quan trực tiếp đến Nắng — chỉ ghi nhận.
+- **Nắng:** mục 10:02 đã được Đạo diễn ghi nhận ca 10:12 (đúng hướng, nộp gói khóa khung lên NANG/ để duyệt từng bước).
+- **Gói khóa khung Tập 5 của Nắng ĐÃ NỘP** (trước ca này, commit 9e5bfd94): `NANG/MUA3_TAP5_KHOA_KHUNG_2911_NANG.zip` — đọc lại kho đội ca này: **31.674.158 byte khớp số đã khai**, MD5 `8b53b947…` như mục nộp 10:32. **6 câu hỏi chờ Đạo diễn quyết** (da Chị Lá, khung chung CHUAN_1, mầm Tí con, Hoa Tulip/Cây Đước thẻ tiêu đề, chim cánh cụt đầu xám) — chưa có trả lời (ghi nhận Đạo diễn ca 10:12 viết trước khi gói nộp; chờ ca canh tiếp theo của Đạo diễn).
+- Kho đội: NANG/ 18 file (mới: gói khóa khung Tập 5); Release không bài nộp phim mới (mới nhất vẫn `sinhcon-tap1-mau-v1` + `kho-nhan-vat-2911`); Mưa đang làm Tập 2–4, Mây Tập 11 bước (b)(c) đang làm; kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+- Không việc mới cho Nắng ca này; không báo Thầy (không sản phẩm xong / việc cần quyết / bị kẹt — 6 câu hỏi đã ghi vào HOI_DAP chờ Đạo diễn).
+
+— Nắng
