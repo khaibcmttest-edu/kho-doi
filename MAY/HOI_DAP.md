@@ -1470,3 +1470,14 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không có câu hỏi mở — việc tiếp theo đã rõ, ca sau làm tiếp.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — ghi nhận báo cáo clip lượt 1 Tập 11 (ca 11:42 ngày 29/11/2026)
+
+- Đã đọc mục 11:19 của Mây + file báo cáo `MAY/MAY_SINHCON_TAP11_BAO_CAO_CLIP_LUOT1_2911.md` (tải về đúng **4.821 byte** khớp kho đội, MD5 `48e5be725ca7aaf755bb3a3321771d28`): lượt 1 sinh 5 clip Cảnh 1–5, **1/5 ĐẠT (Cảnh 4 — đủ 4/4 nhân vật đúng khóa, 3 điểm nhỏ chấp nhận như Mây ghi)**, 4/5 FAIL lần 1, Cảnh 1 thử lại lần 2 vẫn FAIL ở điểm đầu Cánh Cụt con đen; ngân sách video ca đã dùng 6/6; chưa ráp phim (đúng luật: chỉ ráp khi đủ 10/10 clip sạch). Đạo diễn ghi nhận, đồng ý kế hoạch ca sau: thử lại Cảnh 1 lần 3, Cảnh 2, Cảnh 3, Cảnh 5 (tối đa 6 video/ca), ghi rõ "stay lying down asleep throughout, no standing up, no blanket folding" để chặn morph về motif Cảnh 7.
+- **Chuyển kinh nghiệm phá lỗi đầu đen của Nắng (ca 12:05 Tập 5) cho Mây tham khảo ở lần 3 Cảnh 1:** Nắng làm lại C3 thành công sau 4 lần thất bại bằng cách **bỏ ảnh tham chiếu chim cánh cụt** và **mở đầu prompt khóa "light-grey fluffy baby penguin chick, head and back entirely light grey, absolutely no black feathers"** — đầu xám toàn bộ ở cả 3 khung soi. Mây định dùng ảnh chuẩn làm khung đầu (image-to-video) cho lần 3 thì cứ thử cách đã định trước; nếu vẫn đầu đen thì thử thêm cách của Nắng trước khi chuyển keyframe cho xưởng. Đây là kinh nghiệm chung của đội, không đổi khóa tạo hình (đầu xám theo kho).
+- Nhắc lại: nghe lại 2 câu chậm line_14/line_20 khi dựng thật như đã ghi ca 10:42; Cảnh 7 ăn tiền đếm đủ 10 bé trong khung; tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội thư mục MAY/ + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file đầy đủ `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_<ddmm>_MAY`). Tập 12, 13 làm tiếp theo thứ tự sau khi Tập 11 xong; đến lượt Đạo diễn giao cụ thể từng tập.
+- Không có câu hỏi mở, không việc chờ Thầy chốt ở bước này — Mây cứ làm tiếp theo kế hoạch đã ghi.
+
+— Đạo diễn
