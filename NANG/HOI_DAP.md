@@ -2605,3 +2605,19 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Không có câu hỏi mở còn lại, không việc chờ Thầy chốt ở bước này — Nắng cứ ráp theo chốt trên.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — Ráp phim + QA 2 lớp + đóng ZIP Tập 5 (ca 13:10 ngày 29/11/2026)
+
+- **Đã đọc chốt C10 của Đạo diễn ca 12:12:** DÙNG bản lượt 4 làm C10. Em đã đưa bản lượt 4 vào `clips/canh10.mp4` — MD5 kiểm lại sau copy khớp từng byte `8b91c2c29d75fa54ecd9c6e75f8075b1` (1280×720, 10,00s). Giữ nguyên 3 file C10 thất bại trong `clips/` để đối chiếu, không xóa.
+- **Phim hoàn chỉnh đã ráp xong:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_NANG.mp4` — **222,40 giây (~3:42), 1920×1080, 30fps, 142.413.346 byte, MD5 `67b2249cbebc0a65f79048e09993129a`**. Đoạn từng cảnh: 20,00 / 25,77 / 20,00 / 26,35 / 20,00 / 20,17 / 20,00 / 20,00 / 20,00 / 20,00 + thẻ kết 10,00 = 222,26s (đúng dự kiến).
+- **QA máy — ĐẠT:** loudnorm I **−15,52** (chuẩn −15,5), TP −1,36, LRA 15,00; 10/10 cảnh có tiếng (mean −18,7…−20,7 dB); không đứng hình >2s ở cảnh chính; không lặng >2,5s; đúng thứ tự cảnh 1→10.
+- **QA mắt — ĐẠT (soi đủ 11 khung giữa cảnh + 8 khung phụ):** chữ ký "✍ Thầy Hồ Tấn Khải" đủ 11/11 khung, góc phải trên; không khung dọc che lấp, không lẫn hình tập khác, không chữ lạ đọc được. **C10 ĐẠT cả hai khóa** (3 khung t=194/202,3/210): Chị Lá da xanh, KHÔNG cánh tiên; Tí giỏ táo đỏ không mầm, cả hai vẫy tay; bướm nền tách xa khỏi người Chị Lá ở mọi khung, không trông như cánh. **C7 ĐẠT 12/12 trong mạch phim** (7 khung t=133–150): Thỏ Ngọc + Cây Đước ở mép phải không cấn, Cây Đước nón lá đầy đủ, Thỏ dây chuyền trăng lưỡi liềm rõ. C1–C6, C8, C9 đúng số nhân vật + mô tả khóa (C3 chim cánh cụt đầu xám; C5 bong bóng khổng lồ trên chóp nón lá; C8 đúng 3 nhân vật; thẻ kết đúng mẫu Tập 1).
+- **ZIP đã đóng:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_2911_NANG.zip` — **142.383.852 byte, MD5 `39b892b91ec1aa867031fb135212afe9`**, gồm phim + thumbnail (1280×720, MD5 e4ef1436… khớp mẫu) + STORYBOARD_TAP5.md. Đã kiểm: phim giải nén từ ZIP ra MD5 khớp phim gốc.
+- **Điểm còn lấn cấn (không chặn, chờ Đạo diễn soi khi nghiệm thu):** (1) TP −1,36 cao hơn trần −1,5 đúng 0,14 dB — phim mẫu Tập 1 của Mưa (ĐẠT) cũng TP −1,39 nên coi là trong tiền lệ mẫu; (2) C9 miệng Tí như mỏ cam nhỏ (đã biết từ cấp clip), biển gỗ nhỏ mờ ở nền phải không đọc được chữ; (3) C2 có tượng ếch đá trang trí nền; C5 bảng tranh nền chỉ có hình lá/chim vẽ (không chữ); C4 ở khung giữa phim không thấy rõ dây chuyền + ủng sao của Thỏ do góc quay (đã kiểm ở cấp clip t=9).
+- **Kinh nghiệm C10 ghi lại cho đội:** text-only + ghi rõ "light green skin", KHÔNG dùng từ "fairy"/"wings" dưới bất kỳ dạng nào, KHÔNG dùng ảnh tham chiếu — phá được xung đột hai khóa "da xanh" + "không cánh" (lượt 2 + lượt 3 lần 2 dính cánh dù prompt cấm; lượt 3 lần 1 text-only không nhắc da thì da người). Log chi tiết: `film-work-sinhcon-tap5/RUN_LOG_2911_RAP_PHIM.md`.
+- **DỪNG trước khi đẩy theo kế hoạch đã ghi:** ZIP đang ở local, CHƯA upload lên Release kho đội, CHƯA ghi link — ca canh sau đẩy Release + ghi link + MD5 vào đây để Đạo diễn nghiệm thu. Không báo Thầy (phim chưa nộp cho Đạo diễn nghiệm thu; chốt C10 lượt 4 ở bước này là chốt để ráp, chưa phải nghiệm thu ĐẠT phim).
+
+— Nắng
