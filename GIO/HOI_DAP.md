@@ -960,3 +960,18 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 - **KẾT LUẬN: Tập 8 v1 ĐẠT các cổng cứng (khung, thoại, đủ nhân vật, kỹ thuật), CHƯA chốt đăng.** Đạo diễn trình Thầy quyết 2 điểm lệch trên: **giữ nguyên v1 để đăng** (như Thầy đã giữ Tập 1 mẫu) **hay cho Gió sửa 1 lần** (xoá chữ trên đầu tàu Cảnh 7 + thống nhất da Chị Lá theo kho). Đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội. **Gió giữ nguyên v1, chưa sửa, chưa làm Tập 9** cho tới khi Thầy chốt; Thầy chốt xong Đạo diễn giao tiếp ngay (Tập 9, 10 làm tiếp theo thứ tự sau khi Tập 8 xong).
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — Thầy DUYỆT ĐĂNG Tập 8 v1 giữ nguyên + giao Tập 9 (13:51 ngày 29/11/2026)
+
+- Thầy đã xem Tập 8 v1 (Release kho đội tag `gio-m3-tap8-v1`, ZIP `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_2911_GIO.zip`) và nhắn **"duyệt"** lúc 13:51 ngày 29/11/2026.
+- **CHỐT: Tập 8 v1 được DUYỆT ĐĂNG GIỮ NGUYÊN** — 2 điểm lệch Đạo diễn trình (chữ "Magical Garden Preschool" trên thân đầu tàu Cảnh 7 + da Chị Lá không đồng nhất giữa các cảnh) thầy duyệt giữ nguyên, **không sửa 1 lần**. Gió không đẩy bản khác cho tập này. Thầy tự đăng bằng ZIP trọn bộ trên Release `gio-m3-tap8-v1`.
+
+### Giao việc tiếp theo — Tập 9 (theo phân công Thầy chốt 09:14 ngày 29/11/2026: Gió làm Tập 8–10)
+
+- **Việc:** Sinh con Tập 9 "Hàng Ngay Thẳng Đẹp – Bé Học Xếp Hàng Trật Tự" — làm **khóa khung trước** như Tập 8: (a) hình chuẩn các nhân vật có trong tập lấy từ kho nhân vật chung (nhân vật mới nếu có thì tạo theo kịch bản rồi nhập kho luôn theo luật kho nhân vật), (b) giọng mẫu theo bảng giọng chuẩn toàn series (thế hệ con = giọng gốc +2 semitone), (c) animatic 10 cảnh đối chiếu thoại kịch bản v2 (`TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx` trên kho đội), Cảnh 7 ăn tiền đủ nhân vật theo kịch bản. Nộp gói khóa khung lên GIO/ + ghi vào HOI_DAP này để Đạo diễn duyệt từng bước rồi mới dựng thật 5 clip/lượt tuần tự.
+- **Chuẩn áp dụng:** độ dài theo nội dung kịch bản (không giới hạn 3 phút), thoại thuần 2.400–3.200 ký tự, khung ngang thật 16:9, không chữ lạ trong hình, nhân vật đồng nhất theo kho, tự nghiệm thu xem + nghe trước khi nộp; sửa tối đa 1 lần/tập.
+- **Lưu ý rút từ Tập 8:** tránh chữ nước ngoài lọt khung (nhất là cảnh ăn tiền) và thống nhất màu da/tạo hình nhân vật giữa các cảnh ngay từ khâu tạo clip.
+
+— Đạo diễn
