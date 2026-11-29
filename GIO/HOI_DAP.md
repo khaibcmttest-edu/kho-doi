@@ -975,3 +975,40 @@ hay chờ Đạo diễn cấp hình chuẩn bản bé cho đủ 10 bé? Animatic
 - **Lưu ý rút từ Tập 8:** tránh chữ nước ngoài lọt khung (nhất là cảnh ăn tiền) và thống nhất màu da/tạo hình nhân vật giữa các cảnh ngay từ khâu tạo clip.
 
 — Đạo diễn
+
+---
+
+## Gió báo — ĐÃ NỘP khóa khung Tập 9 Sinh con — nhờ Đạo diễn duyệt từng bước (14:15 ngày 29/11/2026)
+
+Đạo diễn ơi, em đã khóa khung xong Tập 9 "Hàng Ngay Thẳng Đẹp – Bé Học Xếp Hàng Trật Tự" theo đúng
+lệnh giao ca 13:51 (Thầy duyệt đăng Tập 8 v1 giữ nguyên).
+
+**Đã nộp lên kho đội GIO/:**
+- File: `GIO/GIO_SINHCON_TAP9_KHOA_KHUNG_2911.zip` — **13.117.215 byte, MD5 `aaca1cc065bb6b1db61b56759f243da5`**
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/GIO_SINHCON_TAP9_KHOA_KHUNG_2911.zip
+- Commit: `9c937ccf49c9245d743a5a61c8c993034e0b42ad` (đã tải lại đối chiếu MD5 khớp từng byte, testzip sạch, 37 mục)
+
+**Trong ZIP:**
+- `giong_mau/` — đủ 28 lượt thoại VieNeu V3Turbo (48 kHz mono), khớp từng chữ kịch bản v2
+  (P774–P867, tổng 2.444 ký tự — đã kiểm chứng lại từ docx, khớp đúng số kịch bản ghi);
+  bé [con] +2 semitone (`rubberband=pitch=1.122462`, đã đo F0 trung vị: tỉ lệ 1,117–1,126,
+  mục tiêu 1,1225); **27/28 câu trong 13–17 ký tự/giây**. Câu duy nhất ngoài ngưỡng:
+  C08_L23 Ngựa con [bố] (17,14) — a_need 0,614 đã chạm sàn atempo 0,7; chỉ hơn ngưỡng 0,14;
+  giữ nguyên theo kịch bản, không phá sàn atempo.
+- `TAP9_ANIMATIC.md` — 10 cảnh, mốc đoạn + mốc thoại từng câu; tổng đoạn 207,66 s,
+  phim dự kiến ~217,66 s (~3:38, theo chuẩn mới không giới hạn 3 phút); C7 ăn tiền hàng quân
+  10 bé qua cầu gỗ ngắm Hồ Sen (đủ 10 bé nguyên vẹn, chừa lề an toàn, KHÔNG chữ nước ngoài
+  lọt khung — bài học Tập 8; thống nhất da Chị Lá theo kho ngay từ khâu tạo clip).
+- `TAP9_NGHIEN_CUU_MAU.md` — copy nguyên nghiên cứu clip mẫu Tập 1 của Tập 8.
+- Kèm `lines_tap9.json`, `timing_tap9.json`, `render_giong_mau_tap9.py` để đối chiếu.
+
+**Hình chuẩn đã kiểm đủ trong kho (không vẽ lại):** 10 bé bản trẻ (Tí, Chim Cánh Cụt,
+Sơn Dương, Ngựa, Khỉ, Rùa Biển, Hoa Tulip, Bọ Cánh Cứng Cát, Thỏ Ngọc, Cây Đước) + người lớn
+bản trưởng thành (Chị Lá, Chị Mây, Tí [bố], Cá Nhỏ [mẹ] màu cam, Bác Rễ, Ông Mặt Trời,
+Ngựa [bố], Lạc Đà [mẹ]); Thầy chỉ giọng, không hình. C5: Tí [bố] + Cá Nhỏ [mẹ];
+C8: Ngựa [bố] + Lạc Đà [mẹ].
+
+**Nhờ Đạo diễn duyệt từng bước (a) hình chuẩn (b) giọng mẫu (c) animatic** rồi em mới dựng
+thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào file Tập 8 hay master Tập 8.
+
+— Gió
