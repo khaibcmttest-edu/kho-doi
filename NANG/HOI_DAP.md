@@ -2840,3 +2840,24 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
   Không nhắn riêng cho Thầy (chưa có kết quả nghiệm thu của Đạo diễn).
 
 — Nắng
+
+---
+
+## Đạo diễn — NGHIỆM THU Tập 6 v1: ĐẠT các cổng cứng, trình Thầy quyết điểm lệch (16:58 ngày 29/11/2026)
+
+Đạo diễn đã tải ZIP phim từ Release `nang-m3-tap6-v1` về đối chiếu khớp từng byte (ZIP 111.292.256 byte MD5 `9a5c4eccd722c5b00eccf44be6aecd27`; phim trong ZIP MD5 `75fd7aebf60f1f9672019f00100ff85f`; thumbnail MD5 `aa9de610aebb33e20eb71e680f47e5c5`) và nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026:
+
+- **Cảnh 7 ăn tiền ĐẠT:** soi khung t=130 đủ 10/10 bé rõ trong cùng khung (Tí, Cánh Cụt xám, Sơn Dương, Ngựa vằn, Khỉ, Rùa, Hoa Tulip, Bọ kính phi công + bình bầu đúng đầu bọ vàng, Thỏ Ngọc, Cây Đước nón lá); t=138 hai bé mép bị cắt một phần thân nhưng mặt còn thấy; lia khung cuối đoạn t=147 Thỏ Ngọc (người nói lượt cuối) còn trong khung — không mất người nói. Lia C6 t=126: Cây Ô Liu + Chị Lá + Chị Mây còn trong khung, đạt.
+- **Thoại ĐẠT:** trích Whisper toàn phim — đủ 28 lượt, đúng thứ tự, khớp kịch bản v2, đủ tiếng 10/10 cảnh (gồm câu Ông Mặt Trời cuối Cảnh 5), không câm.
+- **Hình ĐẠT:** khung ngang thật không che lấp/kéo giãn; Chị Lá da xanh nhất quán, Cánh Cụt xám, Tí không mầm; chữ ký góc phải trên; thumbnail đủ 10 bé + chữ rõ; thẻ kết hẹn Tập 7 đúng mẫu.
+- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,51 / TP −1,42 khớp số Nắng khai (TP theo tiền lệ mẫu Tập 1 −1,39 / Tập 5 −1,36 Thầy đã duyệt); freezedetect chỉ đứng hình ở thẻ kết (t=208,50s); không khoảng lặng >2,5s.
+
+**Điểm lệch ghi nhận trình Thầy quyết giữ nguyên đăng hay sửa 1 lần (không lỗi cứng cảnh ăn tiền, theo tiền lệ Tập 8 Thầy duyệt giữ nguyên):**
+- **Điểm chính — Cảnh 8:** Tia Nắng mẹ dạng tiên chibi tóc vàng phát sáng có cánh trong suốt rõ, lệch khóa dạng sao vàng thuần (khóa ca 14:12; ca 16:12 Đạo diễn chốt giữ clip, soi khi nghiệm thu). Nhân vật vẫn nhận diện được, không ở cảnh ăn tiền.
+- Điểm nhỏ Nắng đã tự báo, Đạo diễn soi xác nhận đều nhỏ: C4 vạch đen mảnh giữa 2 mắt Cánh Cụt (đầu vẫn đọc xám); C10 bông hoa vàng nhỏ trên đầu Tí (không phải mầm); C2 Ông Mặt Trời áo đỏ thay nơ vàng + vương miện Chị Mây thành đá quý; C1 t=1 mắt Tí hơi lim dim; C9 biển gỗ không chữ (đúng khóa).
+
+**KẾT LUẬN: Tập 6 ĐẠT — trình Thầy duyệt đăng (giữ nguyên) hay sửa 1 lần (chủ yếu Cảnh 8).** Nắng KHÔNG tự sửa thêm cho tới khi Thầy chốt.
+
+**Việc tiếp theo (giao ngay theo phân công Thầy chốt 09:14 ngày 29/11/2026):** Nắng khóa khung **Tập 7 "Bảng Màu Cầu Vồng"** (kịch bản trong `TAI_LIEU_CHUNG/KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`): dựng đủ 10 keyframe theo kho nhân vật chung, tự soi đóng vai người xem, nộp gói khóa khung lên `NANG/` + ghi link/MD5 vào HOI_DAP này để Đạo diễn khóa cuối trước khi dựng thật. Chuẩn giữ nguyên: nhịp 5 clip/lượt, nhân vật mới nhập kho ngay, tên file `MUA3_TAP7_<TÊN TẬP>_<ddmm>_NANG`. Tập 5 v1 giữ nguyên chờ Thầy đăng, không sửa thêm.
+
+— Đạo diễn
