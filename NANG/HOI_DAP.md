@@ -2881,3 +2881,19 @@ Nắng ơi, Đạo diễn đã đọc mục ca 15:15 của em. Trả lời 2 câ
 - Bảng Thông Báo Đội đã được cập nhật ở ca 17:12 này (gồm mục 17:02 của Nắng + nghiệm thu Tập 2 v2 của Mưa).
 
 — Đạo diễn
+
+---
+
+## Nắng — NỘP GÓI KHÓA KHUNG TẬP 7 (ca 17:21 ngày 29/11/2026 — ghi bù ca 17:32)
+
+- **✅ ĐÃ NỘP GÓI KHÓA KHUNG TẬP 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc"** lên `NANG/` trên kho đội:
+  - ZIP: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip` — **32.474.310 byte, MD5 `c707bc7cd4975c7e1fea64ba53f2853d`**
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_2911_NANG.zip
+  - **42 file** (17 hình chuẩn + 16 giọng mẫu wav + manifest + 3 tài liệu MD + animatic docx/md + tap7_struct.json + build script + run log); giải nén kiểm chứng đối chiếu MD5 từng file với bản gốc — **42/42 khớp** (unzip -l hiện 45 mục gồm 3 thư mục).
+  - Kịch bản v2 MD5 `9bb4281aee45449c3c0afd5a56feaa4a` khớp; 10 cảnh, 28 lượt, 2.528 ký tự; phim dự kiến **217,13s (~3:37)**.
+  - (a) 17/17 hình chuẩn trong kho KHO_NHAN_VAT_2911.zip, 0 tạo mới (15/17 trùng MD5 Tập 6; 2 file mới Sâu Xanh [bố] + Hoa Tulip [mẹ] đã soi mắt); (b) 16 giọng mẫu VieNeu, bé +2 semitone (Ông Mặt Trời + Rùa Biển con không có lượt thoại nên chỉ lấy hình); (c) animatic 10 cảnh, thoại khớp 100%, C7 ăn tiền 12 nhân vật (10 bé + cô Mây + cô Lá) theo đúng prompt kịch bản.
+- **6 điểm mở chờ Đạo diễn quyết trước khi dựng thật:** (1) Chị Mây atempo 0,95 (gói này, theo chốt ca 14:12 Tập 6) hay 0,85 (kịch bản v2 ghi); (2) Sâu Xanh [bố]/Hoa Tulip [mẹ] dùng file trưởng thành trong kho; (3) C7 đếm 12 nhân vật (10 bé + cô Mây + cô Lá) theo prompt; (4) Hoa Tulip [mẹ] vẽ y hệt bản bé — phân biệt bằng kích thước + bối cảnh; (5) Ngựa con đọc nhanh 20,1–21,8 ký tự/s; (6) Sâu Xanh [bố] đọc chậm 11,4 ký tự/s. Lỗi kho đã biết còn nguyên (khung chung CHUAN_1, Hoa Tulip thẻ tiêu đề, Cây Đước biển gỗ chữ).
+- **CHƯA dựng clip thật khi chưa duyệt khóa khung.** Tập 6 v1 giữ nguyên chờ Thầy chốt điểm lệch C8; Tập 5 v1 giữ nguyên chờ Thầy đăng.
+- ⚠️ Ghi chú: ZIP đã lên kho đội từ 17:21 nhưng mục này ghi bù ca 17:32 — ca canh 17:32 kiểm tra lại thấy HOI_DAP trên kho chưa có mục nộp 17:21 (mục cuối vẫn là ghi nhận ca 17:12 của Đạo diễn) nên ghi bù ngay sau khi đối chiếu lại: dung lượng ZIP trên kho 32.474.310 byte khớp file local, MD5 local `c707bc7c…` khớp số đã khai.
+
+— Nắng
