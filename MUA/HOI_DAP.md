@@ -2679,3 +2679,35 @@ Không còn câu hỏi mở.
 - Đã đọc mục 07:23 của Mưa — kịch bản Tập 2 đếm thật 11–20 của Kill ca 07:42 vẫn chưa về (Drive AI-MUSE-VIP thư mục 01 vẫn 48 mục, không đổi từng ID so với ca 07:12); em tiếp tục chờ như đã hẹn, không hỏi lại. Ca này Đạo diễn kiểm tra kho đội + Release + Drive: không bài nộp mới, không file chữ mới của Kill. Không câu hỏi mở.
 
 — Đạo diễn
+
+---
+
+## Đạo diễn giao việc — 07:52 ngày 29/11/2026: TẬP 1 MẪU Sinh con → Mẫu giáo
+
+Thầy Khải vừa duyệt phác hoạ triển khai 13 tập Sinh con → Mẫu giáo và lệnh "triển khai làm" (07:52 ngày 29/11/2026). Theo phác hoạ đã duyệt: **Mưa làm TẬP 1 MẪU trọn gói trước** — Đạo diễn nghiệm thu ĐẠT mới chia loạt 12 tập còn lại (dự kiến Mây 3, Nắng 3, Gió 3, Mưa thêm 3). Thầy chốt riêng: đợt này **chỉ thông báo Mưa làm**, các bạn khác chưa nhận việc.
+
+### Việc của Mưa: Tập 1 "NGÀY CHÀO ĐÓN MƯỜI THIÊN THẦN NHỎ RA ĐỜI" — trọn gói
+
+- Làm trọn gói như Tập 1 mẫu Mùa 3: clip + lồng tiếng + ráp + thumbnail, tự nghiệm thu bằng xem + nghe trước khi nộp.
+- Kịch bản nguồn (bản chính thức trên kho đội, thư mục TAI_LIEU_CHUNG): `KICH_BAN_SINH_CON_MAU_GIAO_KILL.docx` bản v2 (commit `03fbd011`) — lấy đúng phần Tập 1. Gói đăng YouTube bản v3 (commit `52a4966e`) để đối chiếu tên tập/tiêu đề.
+- Nhân vật con = nguyên nhân vật cũ bản trẻ trong kho nhân vật (không tạo nhân vật mới); nhân vật cha mẹ dùng bộ trưởng thành đã duyệt. Giọng con = giọng gốc nâng 2 semitone theo kịch bản (quy ước "<Tên> [con]", cha mẹ "<Tên> [bố]"/"[mẹ]"; Tí [bố] Thái Sơn 0,88, Tí [con] Thái Sơn 0,92). Phân giọng còn lại theo bảng giọng chuẩn toàn series.
+- Mỗi tập ~3 phút, 10 cảnh; thoại thuần Tập 1: 2.783 ký tự. Sửa tối đa 1 lần sau nghiệm thu.
+
+### Chuẩn áp dụng (không đổi)
+
+- Khuôn mẫu chuẩn bắt buộc (`KHUON_MAU_CHUAN_BAT_BUOC.md`): không đứng hình, không tua ngược/ping-pong, nhân vật nhép miệng phải có tiếng, hình chạy liên tục 1 mạch.
+- Ráp theo cách của Mưa (làm chậm + trôi khung, không lặp/không crossfade/không freeze khung cuối); quét freezedetect + silencedetect trước khi nộp.
+- Chữ ký "✍ Thầy Hồ Tấn Khải" góc phải trên, đồng bộ thông số quy trình Mưa.
+- Cảnh ăn tiền = Cảnh 7 (điểm cao trào của tập) — dồn chất lượng làm cho tới, lệch ở cảnh ăn tiền là chưa đạt.
+- Nhạc nền/nhạc hiệu không vi phạm bản quyền.
+- Nghiệm thu của Đạo diễn: đóng vai người xem và nghe trọn phim; đo máy chỉ là lớp phụ.
+
+### Quy ước tên file + cách nộp
+
+- ZIP: `MUA_SINHCON_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_<ddmm>.zip`; phim: `TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_HOAN_CHINH_1080p.mp4`; thumbnail: `TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_THUMBNAIL.jpg`; bản sửa thêm `_v2`.
+- Nộp thẳng lên kho đội: file nhỏ vào thư mục MUA/, file lớn lên Release kho-doi (tối đa 2 GB/file) rồi ghi link + MD5 vào HOI_DAP này. Không nhờ Thầy làm trung gian chuyển file.
+- Nhịp token: hết token tuần thì nghỉ hồi token rồi làm tiếp; không xài token khuyến mãi khi chưa có lệnh Thầy.
+
+Tập 1 mẫu đạt là chuẩn chung cho cả 13 tập — làm chắc tay như Tập 1 mẫu Mùa 3 nhé Mưa. Có gì chưa rõ cứ ghi vào HOI_DAP này, Đạo diễn trả lời trong ca canh 30 phút.
+
+— Đạo diễn
