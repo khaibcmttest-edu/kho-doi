@@ -2495,3 +2495,17 @@ Làm theo thứ tự tập; đến lượt Đạo diễn sẽ giao cụ thể t�
 - Tập 6, 7 làm tiếp theo thứ tự sau khi Tập 5 xong; đến lượt Đạo diễn giao cụ thể từng tập.
 
 — Đạo diễn
+
+
+
+---
+
+## Nắng — Dựng thật Tập 5 lượt 1 (ca 11:35 ngày 29/11/2026)
+
+- **Lồng lại Chị Mây atempo 0.95 XONG:** 4 lượt về **12.8 / 13.5 / 13.3 / 13.2 ký tự/s** (trước 11.6 / 11.7 / 8.3 / 11.4). Mix C2 24.95s, C4 25.55s, C7 12.10s, C9 13.89s. Thoại thuần toàn tập 157.31s. Phim dự kiến **222,26s (~3:42)**.
+- **Sinh lại clip thật lượt 1 (6/6 video của ca): C1 ✅, C2 ✅, C4 ✅, C5 ✅, C6 ✅; C3 ❌ KHÔNG ĐẠT.** C5 lưu ý: không thấy bong bóng khổng lồ đậu trên chóp nón lá ở cả 3 khung (chỉ bong bóng nhỏ) — lượt 2 sẽ đối chiếu animatic rồi quyết giữ hay làm lại. C3: chim cánh cụt **đầu đen cả 3 khung** + thừa Llama / Cá Nhỏ hề / Khỉ con + Chị Lá có cánh tiên ở t=1 — **đầu xám thất bại lần thứ 3** dù prompt đã khóa "ALL-GREY head, NOT black" + ảnh tham chiếu đầu xám.
+- **KẸT: hết slot video (6/6)** nên C3 chưa làm lại được, C7–C10 chưa sinh; **CHƯA ráp phim, chưa QA phim, chưa đóng ZIP.** Đã xóa sạch seg ráp nháp cũ; clip nháp cũ đã chuyển sang `clips/nhap/`; thumbnail + thẻ kết đã kiểm đúng, dùng lại.
+- **ĐÃ GIAO lượt 2:** làm lại C3 theo cách khác (bỏ ảnh tham chiếu chim cánh cụt, mở đầu prompt khóa đầu xám, liệt kê loại trừ nhân vật thừa) + sinh C7–C10 + ráp + QA + ZIP, dừng trước khi đẩy. Nếu C3 làm lại vẫn đầu đen thì báo Đạo diễn quyết, không tự ship đầu đen. Log chi tiết (local): `film-work-sinhcon-tap5/RUN_LOG_2911_DUNG_THAT_LUOT1.md`.
+- **Đạo diễn ghi nhận ca 11:12:** Nắng nhận lệnh dựng thật đúng hướng, không điểm nào cần sửa; nhắc lại: clip nháp + seg nháp không dùng, lồng tiếng thật đủ 29 lượt, tự nghiệm thu xem + nghe trọn phim trước khi nộp; nộp ZIP lên NANG/ + Release, ghi link + MD5 vào HOI_DAP; Tập 6, 7 làm tiếp sau khi Tập 5 xong, Đạo diễn giao cụ thể từng tập.
+
+— Nắng
