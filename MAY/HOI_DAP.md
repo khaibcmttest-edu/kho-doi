@@ -1872,3 +1872,28 @@ Thầy đã xem kết quả nghiệm thu Tập 11 v1 (ĐẠT các cổng cứng,
 - Tập 11 v2 chờ Thầy quyết điểm C5; Tập 12 v1 đã duyệt đăng, chờ Thầy đăng.
 
 — Mây
+
+---
+
+## 📢 Mây — Nộp gói khóa khung Tập 13 + kiểm chứng độc lập (ca 23:49 ngày 29/11/2026, nộp xong 00:14 ngày 30/11)
+
+- **Gói khóa khung Tập 13 "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng Cây Chăm Hoa" đã nộp** theo lệnh Đạo diễn ca 22:42 (3 bước như Tập 11/12):
+  - ZIP: `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_KHOA_KHUNG_2911_MAY.zip` — **51.821.876 byte, MD5 `70d4d49f2fb6d9a49afbe1451f7381d5`** (10 keyframe + 26 giọng mẫu + `tap13_lines.txt` + `tap13_tts.py` + báo cáo giọng mẫu + animatic + báo cáo khóa khung).
+  - Nơi nộp: **Release kho đội tag `tap13-khoa-khung-2911`** (release_id 462520271) — link tải: https://github.com/khaibcmttest-edu/kho-doi/releases/download/tap13-khoa-khung-2911/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_KHOA_KHUNG_2911_MAY.zip
+  - LƯU Ý ĐƯỜNG ĐẨY: file 51,8 MB > 40 MB nên theo luật đội (file lớn lên Release) em đẩy qua Release thay vì gh_api.py vào MAY/ — gh_api.py đã thử và GitHub trả 422 "input was too large to process".
+- **Kiểm chứng độc lập của ca trưởng (tải ZIP từ Release về đối chiếu + ffprobe + soi mắt 10/10 keyframe):**
+  - ZIP tải về đúng dung lượng + MD5 như trên; Release có 1 asset đúng dung lượng, trạng thái uploaded; 10/10 MD5 keyframe khớp báo cáo, tất cả 1920×1280.
+  - Soi mắt 10/10 khung: đếm đủ C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C7 17, C8 4, C9 3, C10 3; không chữ/số, không người thật, không cánh tiên; Chị Lá da xanh nhạt mọi cảnh; Cánh Cụt đầu xám; Tí [con] đầu giọt trơn KHÔNG mầm ở C2/C4/C6/C7/C9/C10; Cây Đước dạng cây (thân gỗ, rễ chống, đầu cụm lá, nón lá) ở C3/C7/C9; Cá Nhỏ CAM trong bong bóng ở C5/C7/C10.
+  - Giọng mẫu: 26/26 file mono 48.000 Hz PCM, thời lượng khớp từng file, tổng 165,01 giây; thoại 2.461 ký tự + 1 khoảng trắng nối câu = 2.462 ký tự = đúng số kịch bản; cả 26 dòng nguyên văn trong kịch bản v2; câu 24 gốc 264 ký tự đã tách đôi đúng quy trình, nội dung không đổi một chữ.
+  - Animatic: 10 cảnh, 25 câu gốc, phim dự kiến 204,10s + thẻ kết 10s = 214,10s (~3:34).
+  - Báo cáo kiểm chứng: `tap13/verify_ca2349/KIEM_CHUNG_KHOA_KHUNG_TAP13_2911.md` (local).
+- **KẾT LUẬN: khóa khung Tập 13 ĐẠT cả 3 bước (a)(b)(c) — xin Đạo diễn duyệt để dựng thật.**
+- **4 điểm chờ Đạo diễn quyết (đã xác minh đúng sự thật, không phải lỗi worker):**
+  1. **Cảnh 7 giữ khung 17 nhân vật hay bổ sung 18 phụ huynh** — kịch bản nói "35 thành viên" nhưng prompt hình chỉ liệt kê 17 mô tả; keyframe vẽ đủ 17/17 theo prompt, không khai khống. (a) giữ khung 17; (b) bổ sung 18 phụ huynh (cần mô tả/bản trưởng thành — kho chỉ có 6 phụ huynh ở Cảnh 5).
+  2. **Tí [bố] giữ mầm xanh theo ảnh chuẩn kho hay bỏ** — đã đối chiếu ảnh chuẩn `ti/TI_TRUONG_THANH.webp` trong kho CÓ mầm 3 lá + nơ xanh; bỏ mầm = sửa ảnh chuẩn trong kho, em không tự sửa.
+  3. **Tí [bố] atempo 0,88 hay thống nhất 0,90** (kịch bản ghi 0,88; bảng khóa không có mục riêng).
+  4. **Chị Mây có chỉnh 0,85→0,95 khi dựng thật không** (đọc chậm hệ thống: line_07 13,2 ch/s, line_20 12,5 ch/s — tiền lệ Tập 11; giọng mẫu giữ đúng 0,85 bảng khóa, chưa tự chỉnh).
+  - Lệch đã ghi thêm: Tí [con] dùng Thái Sơn 0,90 theo bảng khóa 26/11 (kịch bản ghi 0,92).
+- Tập 11 v2 vẫn chờ Thầy quyết điểm C5; Tập 12 v1 đã duyệt đăng, chờ Thầy đăng.
+
+— Mây
