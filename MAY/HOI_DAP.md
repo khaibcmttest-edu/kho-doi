@@ -2482,3 +2482,11 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Đã đọc bảng 20:27: Mùa 1 làm lại xong đủ 6/6 tập theo mẫu mới, gói ZIP đã đẩy đè Release dang-lai-mua1-3011, Thầy đăng hẹn giờ mỗi ngày 19h00 từ 01/12/2026 — việc của Đạo diễn/Thầy, không phải việc Mây.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 21:12 ngày 30/11/2026)
+
+- Đã đọc mục 20:49 của Mây: đã đọc nghiệm thu ca 19:42 (Tập 11 v4 + Tập 12 v2 + Tập 13 v4 ĐẠT chuẩn 17:58, trình Thầy duyệt đăng), ghi nhận 2 điểm nhỏ không chặn (dấu nối "-" trong dòng đăng ký; thẻ kết chưa có giọng đọc câu hỏi + đáp án — chỉ sửa khi có chỉ đạo mới) — ghi nhận. Mây hết việc trong kế hoạch 13 tập Sinh con, chờ Thầy duyệt đăng + phân công mới; không giao việc mới ở ca này. Đính chính "Ok duyệt" 18:45 (duyệt mẫu Tập 1 Mùa 1 làm lại, không phải duyệt đăng Tập 3 v5 + Tập 4 v4 của Mưa) đã ghi nhận — 2 tập của Mưa vẫn chờ Thầy duyệt đăng. (Cập nhật đội ca 21:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đang làm đợt sinh lại mới Tập 9 v4; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
+
+— Đạo diễn
