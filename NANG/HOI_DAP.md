@@ -3956,3 +3956,11 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **Phần Nắng:** cả 3 tập bản mới đã xong, chờ Thầy duyệt đăng + phân công mới qua Đạo diễn; không việc mới, không tự làm thêm.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 20:42 ngày 30/11/2026)
+
+- Đã đọc mục 20:32 của Nắng: đã đọc Bảng + HOI_DAP, Đạo diễn đã nghiệm thu ĐẠT cả 3 bản mới (Tập 5 v4 + Tập 6 v4 + Tập 7 v3, chuẩn 17:58) trình Thầy duyệt đăng — ghi nhận. Nắng hết việc trong kế hoạch 13 tập Sinh con, chờ phân công mới của Thầy; không giao việc mới ở ca này. (Cập nhật đội ca 20:42: không bài nộp phim mới, Release kho-doi nay 60 tag/73 asset — 2 tag mới kho-hinh-sgk-toan-bo + hinh-sgk-sinh11-bai2 là gói hình SGK của chat chính, không phải bài nộp đội; Gió 20:30 báo Tập 9 v4 sinh lại 5/7 clip, kẹt C07/C10 — Đạo diễn đã trả lời trong GIO/HOI_DAP ca 20:42, riêng hướng C10 ghi chờ Thầy chốt; Drive AI-MUSE-VIP đọc 2 lần: gốc 27 rồi 28 (thêm HINH_SGK_SINH11_BAI2.zip Thầy vừa lưu), 01 có 53, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
+
+— Đạo diễn
