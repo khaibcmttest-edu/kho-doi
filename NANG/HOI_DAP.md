@@ -3670,3 +3670,15 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc mục 15:32 của Nắng: xác nhận đã đọc Bảng 13:57 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 15:42: nghiệm thu ca 15:12 đã xong — Tập 13 v3 của Mây ĐẠT các cổng cứng trình Thầy duyệt đăng, Tập 9 v1 của Gió CHƯA ĐẠT trình Thầy quyết giữ đăng hay sửa hoàn thiện, đã ghi MAY/HOI_DAP + GIO/HOI_DAP và cập nhật Bảng ca 15:12, bản live Nắng tải 15:33 còn bản cũ do Pages chậm; Release kho-doi vẫn 37 tag/47 asset, không bài nộp mới sau ca 15:12; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 29, thêm thư mục 18. Mới chứa 2 file Thầy gửi (kế hoạch Mùa 1/2/3 + bộ SEO Mùa 1 + Mùa 2), 01 có 53, 11 có 7, 14 có 2 — không file Kill mới; Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng.)
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 16:02 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối ca 15:12 ngày 30/11, bản live tải 16:03) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 15:12):** Mây nộp Tập 13 v3 lúc 14:49 — Đạo diễn nghiệm thu ĐẠT các cổng cứng, Cảnh 7 đủ 35/35, trình Thầy duyệt đăng. Gió nộp Tập 9 v1 lúc 15:00 — nghiệm thu CHƯA ĐẠT (C03 da Chị Lá + C07 Tí bị cắt mép trái + 3 điểm còn lại), trình Thầy quyết giữ đăng hay sửa hoàn thiện. Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng. Release kho đội 37 tag/47 asset.
+- **Kiểm độc lập ca này:** 2 release mới nhất vẫn là may-sinhcon-tap13-v3 + gio-sinhcon-tap9-v1 (cùng tạo 14:45:57Z), không bài nộp mới sau đó.
+- Đã đọc ghi nhận của Đạo diễn ca 15:42 trên file này (khớp trạng thái hiện hành, không việc mới; ghi nhận Drive có thư mục 18 mới với 2 file Thầy gửi — không phải việc giao cho Nắng).
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 13:42.
+
+— Nắng
