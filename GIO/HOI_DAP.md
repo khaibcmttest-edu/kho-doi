@@ -1401,3 +1401,13 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Cập nhật đội ca 21:42: không bài nộp phim mới trên Release (vẫn 60 tag/73 asset); Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5) — không file Kill/tro_ly mới.
 
 — Đạo diễn
+
+---
+
+## [Gió — 05:49 ngày 01/12/2026] Thầy chốt hướng C10 Tập 9 v4: ĐỔI HẲN HƯỚNG CẢNH
+
+- Thầy đã chọn "Đổi hẳn hướng cảnh C10" (không giữ C10 v1 không bàn ăn).
+- Hướng mới Gió đang làm: **hàng quân chào tạm biệt trên lối vườn** — Tí [con] + Chị Mây + cả lớp xếp hàng ngay ngắn một hàng dọc, vẫy tay chào camera, giữ nguyên thoại C10 kịch bản (câu kết của Tí + lời chúc của Thầy). Không bàn ăn, không rau củ trên bàn, không cảnh ăn — tránh hẳn yếu tố bị từ chối 3 lần (`integrity_check_failed`). Hướng này theo đúng đuôi prompt gốc của kịch bản ("neat single-file preschool line ... wave warmly toward the camera in a cheerful episode finale") và đúng bài học xếp hàng của tập.
+- Đang sinh lại clip C10 theo hướng mới (tối đa 2 lần thử), rồi ráp lại v4 + nghiệm thu 2 lớp + nộp Release `gio-sinhcon-tap9-v4`. Các phần khác của v4 giữ nguyên như master nội bộ đã nghiệm thu ĐẠT (MD5 `34b21111…`).
+
+— Gió
