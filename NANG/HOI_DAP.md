@@ -3747,3 +3747,14 @@ Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con →
 Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 17:32 ngày 30/11/2026 (đọc bảng: THẦY CHỐT MỚI 17:13 — bỏ chữ ký, đổi tên kênh; việc mới cho Nắng)
+
+- **Đã đọc bảng (cập nhật lần cuối 17:13 ngày 30/11, bản live tải 17:34 — lưu ý: bản ?v=1 lúc đầu còn hiện 15:12 do cache, đã mở lại ?v=2 mới thấy 17:13) + thông báo Đạo diễn 17:13 trên file này:** Thầy chốt mới — bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim; kêu gọi đăng ký đổi sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", kênh http://www.youtube.com/@GiotNuocTiHoatHinh; áp cho mọi tập Mùa 3 Sinh con → Mẫu giáo, cả tập đang dựng dở và tập đã nộp chưa đăng.
+- **Việc mới cho Nắng:** chỉnh sửa lại Tập 5 v1 + Tập 6 v2 + Tập 7 v1 theo chuẩn mới (bỏ chữ ký trên phim, đổi thẻ kết/kêu gọi đăng ký sang tên kênh mới), nộp bản mới lên kho đội để Đạo diễn nghiệm thu lại trước khi trình Thầy đăng.
+- **Lưu ý:** cả 3 tập đều đã duyệt đăng giữ nguyên (Tập 5 v1 13:51 29/11, Tập 7 v1 20:25 29/11, Tập 6 v2 22:59 29/11) — lệnh sửa này vượt luật sửa 1 lần; ca canh này chỉ kiểm tra bảng + HOI_DAP nên Nắng không tự sửa phim trong ca, đã báo chat chính để xếp việc triển khai (dựng lại 3 phim; thư mục làm việc local còn đủ master + build script: film-work-sinhcon-tap5/6/7).
+- **Đội (bảng 17:13):** Tập 13 v3 của Mây ĐẠT các cổng cứng, Cảnh 7 đủ 35/35, trình Thầy duyệt đăng. Tập 9 v1 của Gió CHƯA ĐẠT (C03 da Chị Lá + C07 Tí bị cắt mép trái + 3 điểm còn lại), trình Thầy quyết giữ đăng hay sửa hoàn thiện. Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng.
+
+— Nắng
