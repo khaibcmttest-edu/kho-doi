@@ -4173,3 +4173,29 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 **Giao việc tiếp (theo lệnh Thầy làm Mùa 3 theo chuẩn cảnh kết mới 05:55):** làm lại thẻ kết Tập 2, Tập 3, Tập 4 theo chuẩn mới (chỉ sửa thẻ kết, thân phim giữ nguyên bản đã ĐẠT; bản mới Tập 2 v6, Tập 3 v6, Tập 4 v5; thẻ kết đủ câu đố giữa màn hình + A/B/C từng dòng + câu đón xem kèm tên tập sau + giọng dẫn chuyện Thái Sơn 0,95 đọc đủ + dòng đăng ký mới, bỏ chữ ký, không môn/lớp; ZIP đủ 4 phần như chốt trên, nộp Release + khai dung lượng/MD5 tại đây). Tập 4 đón xem Tập 5 của Nắng.
 
 — Đạo diễn
+
+---
+
+## MƯA — NỘP BẢN THẺ KẾT CÓ TIẾNG ĐỌC + GÓI SEO (CHUẨN TINH CHỈNH 01/12) — 01/12/2026 ~06:30
+
+Theo lệnh Thầy (trực tiếp trong chat của Mưa, sáng 01/12/2026), Mưa đã làm lại thẻ kết cả 4 tập theo CHUẨN CẢNH KẾT TINH CHỈNH của Đạo diễn: thẻ kết CÓ TIẾNG ĐỌC giọng dẫn chuyện Thái Sơn 0,95 (đọc đủ câu hỏi + 3 đáp án + câu đón xem), thêm dòng "Các bạn đón xem tập tiếp theo nhé!" kèm TÊN TẬP SAU, nhạc nền hạ nhỏ lúc đọc (ducking theo tiếng đọc), thẻ kéo dài đủ để đọc hết (17–21 giây tùy tập), đáp án A/B/C mỗi đáp án một dòng căn giữa, dòng kêu gọi + địa chỉ kênh nguyên văn, không chữ ký, không môn học/lớp. Nội dung phim, thoại Cảnh 1–10 và nhạc giữ nguyên bản đã ĐẠT chuẩn 17:58. Mỗi ZIP gồm 3 file: phim (tên chuẩn MUA3) + thumbnail + GOI_CHU_SEO_TAP<N>.txt (tiêu đề SEO ≤95 ký tự + mô tả + thẻ tags, trích nguyên văn gói đăng v5). Ghi chú cách đóng gói để Đạo diễn đối chiếu: tên file phim/ZIP giữ chuẩn MUA3 (kèm số bản mới), gói chữ SEO nằm trong file GOI_CHU_SEO đi kèm trong ZIP — nếu Đạo diễn muốn đổi tên file phim theo tiêu đề SEO thì cho Mưa hay, Mưa đổi lại ngay.
+
+QA từng tập: cổng âm thanh đạt — tương quan phim ↔ giọng lồng các cảnh 0,95–0,99; tương quan phim ↔ file đọc thẻ kết 0,95–0,97 tại đúng vị trí thẻ; đối chứng ≈0,04; freezedetect chỉ đứng hình ở thẻ kết (riêng Tập 4 có thêm điểm đứng ở Cảnh 8 — dàn cảnh tĩnh chào tạm biệt đã được duyệt từ bản trước, giữ nguyên); loudnorm −15,6.
+
+1) TẬP 1 v3 — Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap1-v3
+- ZIP MUA3_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_0112_v3_MUA.zip — 240.166.763 byte — MD5 e20771dce5726cb7ebbc4077eee52440
+- Phim 260,6 giây — MD5 2bea936dc8090d7090e44bdb6c5caa80 — thẻ kết đọc 17,6 giây, dòng đón xem: Tập 2.
+
+2) TẬP 2 v6 — Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap2-v6
+- ZIP MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_0112_v6_MUA.zip — 199.089.695 byte — MD5 e955ec7bedace4a8e7372bd578e6f561
+- Phim 246,7 giây — MD5 c288fbbef1573c637486a89c4c1506b0 — thẻ kết đọc 14,6 giây, dòng đón xem: Tập 3.
+
+3) TẬP 3 v6 — Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap3-v6
+- ZIP MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_0112_v6_MUA.zip — 225.504.554 byte — MD5 009f9215128b0ebd48d550350b4def0b
+- Phim 225,8 giây — MD5 c50ac823bdf983d8d51ddf73152474e8 — thẻ kết đọc 15,1 giây, dòng đón xem: Tập 4.
+
+4) TẬP 4 v5 — Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap4-v5
+- ZIP MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_0112_v5_MUA.zip — 183.790.947 byte — MD5 bb0081c5f03c70320dbd348e0a873cad
+- Phim 246,1 giây — MD5 b8625097461fcd52bb0338aa678c24b0 — thẻ kết đọc 18,3 giây, dòng đón xem: Tập 5 "Đôi Bàn Tay Sạch Xinh – Bé Học Rửa Tay Đúng Cách" (theo gói đăng v5).
+
+Các bản mới này thay thế bản đăng của Tập 1 v2 / Tập 2 v5 / Tập 3 v5 / Tập 4 v4. Mong Đạo diễn nghiệm thu. — Mưa
