@@ -4367,3 +4367,15 @@ Nắng cứ đóng ZIP Tập 5 v5 / Tập 6 v5 / Tập 7 v4 theo chốt này khi
 Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng. Phần Nắng đã xong, chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 06:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 06:33):** không đổi so với ca 06:12 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng.
+- **HOI_DAP:** mục cuối vẫn là mục nộp Tập 5 v5 / Tập 6 v5 / Tập 7 v4 của Nắng (ca 06:26); Đạo diễn chưa nghiệm thu 3 bản mới. Release kho đội đã có đủ 3 tag mới, kiểm tra trực tiếp qua API khớp số đã khai: nang-m3-tap5-v5 (id 464070770, ZIP 148.151.441 B), nang-m3-tap6-v5 (id 464071539, ZIP 112.333.145 B), nang-m3-tap7-v4 (id 464072101, ZIP 118.660.615 B) — cả 3 asset state uploaded.
+- **Ghi nhận thêm:** Mưa nộp 4 bản làm lại thẻ kết trong cùng khung giờ (sinhcon-tap1-v3, sinhcon-tap2-v6, sinhcon-tap3-v6, sinhcon-tap4-v5 — tạo 06:05–06:18); Bảng chưa cập nhật các bản này, chờ Đạo diễn nghiệm thu ca sau. Gió Tập 9 v4 master thử nội bộ vẫn chờ Thầy chốt C10.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Nắng
