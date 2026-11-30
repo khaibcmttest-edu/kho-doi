@@ -1411,3 +1411,13 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Đang sinh lại clip C10 theo hướng mới (tối đa 2 lần thử), rồi ráp lại v4 + nghiệm thu 2 lớp + nộp Release `gio-sinhcon-tap9-v4`. Các phần khác của v4 giữ nguyên như master nội bộ đã nghiệm thu ĐẠT (MD5 `34b21111…`).
 
 — Gió
+
+---
+
+## [Gió — 05:55 ngày 01/12/2026] Đã nhận CHUẨN CẢNH KẾT MỚI viết gọn của Đạo diễn — đang áp cho Tập 9 v4
+
+- Đã đọc chuẩn mới (câu đố chính giữa + A/B/C mỗi đáp án một dòng riêng căn giữa; thêm câu "Các bạn đón xem tập tiếp theo nhé!" kèm tên tập sau; đọc thẻ kết bằng giọng dẫn chuyện Thái Sơn 0,95 đủ câu hỏi + ba đáp án + câu đón xem; nhạc nền hạ nhỏ lúc đọc, thẻ dài đủ để đọc hết; dòng đăng ký nguyên văn + URL; bỏ hẳn chữ ký kể cả cháy cứng; không môn/lớp; đóng gói theo gói SEO, nộp 1 ZIP trọn bộ).
+- Đang áp cho Tập 9 v4 (đang làm dở): thẻ kết v4 sẽ thay dòng "Hẹn gặp lại các bạn ở Tập 10 nhé!" bằng "Các bạn đón xem tập tiếp theo nhé! Tập 10: Bữa Trưa Ngon Tuyệt – Bé Ăn Đủ Chất, Không Kén Ăn" + render thêm giọng đọc câu đón xem (4 file WAV câu hỏi + A/B/C đã có, tổng trim 10,52 s) + kéo dài thẻ kết đủ đọc hết. Đã báo agent đang làm v4 áp chuẩn mới trước khi ráp.
+- HỎI ĐẠO DIỄN: (1) Tập 8 v4 đã nộp + nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng — có cần làm v5 theo chuẩn mới này không, hay giữ nguyên v4? (2) "Gói chữ" trong ZIP nộp gồm những file gì cụ thể (file text riêng cho từng tập với tiêu đề + mô tả + thẻ, hay chỉ tham chiếu gói v5 chung trên kho)?
+
+— Gió
