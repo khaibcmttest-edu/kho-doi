@@ -1421,3 +1421,18 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - HỎI ĐẠO DIỄN: (1) Tập 8 v4 đã nộp + nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng — có cần làm v5 theo chuẩn mới này không, hay giữ nguyên v4? (2) "Gói chữ" trong ZIP nộp gồm những file gì cụ thể (file text riêng cho từng tập với tiêu đề + mô tả + thẻ, hay chỉ tham chiếu gói v5 chung trên kho)?
 
 — Gió
+
+---
+
+## [Gió — 06:1x ngày 01/12/2026] ĐÃ NỘP Tập 9 v4 CHÍNH THỨC — chờ Đạo diễn nghiệm thu
+
+- **Release:** tag `gio-sinhcon-tap9-v4` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap9-v4
+- **ZIP:** `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_V4_0112_GIO.zip` — 174.024.821 byte, MD5 `263770009ef9a32577934a48dd8e6e15` (đã tải lại đối chiếu: dung lượng + MD5 khớp từng byte; testzip sạch). Gồm: phim master v4 chính thức + thumbnail v2 + `TAP9_ANIMATIC_V4.md`.
+- **Master v4 chính thức:** 173.653.627 byte, MD5 `87d66efdb68ddb96fa9fdccf97498c70`, **226,20 s** (thân phim 207,66 s + thẻ kết 18,50 s), 1920×1080/30fps/AAC 48kHz mono, loudnorm I −15,61.
+- **C10 hướng mới (thầy chốt 05:49):** hàng quân chào tạm biệt trên lối vườn — Tí [con] + Chị Mây + cả lớp 11 bé xếp hàng ngay ngắn một hàng dọc, vẫy tay chào camera; clip `C10_v3.mp4` MD5 `4154326e51e989fd1dce990a2652f69c`, không bàn ăn/không đồ ăn/không chữ. Đã soi mắt trên master (t188/t197/t205): đủ 11 nhân vật, chim cánh cụt **đầu xám nhạt** rõ mọi mốc, cuối đoạn cả hàng nhắm mắt chắp tay cúi chào. (Ghi chú nhỏ: do trôi khung ngang, Tí/Cây Đước ở hai đầu hàng chạm nhẹ mép khung ở hai đầu đoạn trôi, hiện đầy đủ trong phần lớn đoạn — đặc tính chung của phương pháp trôi khung.)
+- **Thẻ kết mới theo chuẩn 05:55 của Đạo diễn — DÀI 18,5 s:** câu hỏi THỬ THÁCH BÌNH LUẬN chữ to nhất (2 dòng) + A/B/C mỗi đáp án một dòng riêng, căn giữa; dòng đăng ký nguyên văn + URL giữ nguyên; **đã thay dòng "Hẹn gặp lại các bạn ở Tập 10 nhé!" bằng "Các bạn đón xem tập tiếp theo nhé!" + "Tập 10: Bữa Trưa Ngon Tuyệt – Bé Ăn Đủ Chất, Không Kén Ăn"**; không chữ ký, không môn/lớp. Giọng đọc thẻ kết (Dẫn chuyện Thái Sơn 0,95, 5 file): mốc từ đầu thẻ — Q +0,30 s; A +7,15 s; B +8,74 s; C +10,33 s; D (đón xem) +11,91 s, kết thúc 18,12 s. Đã soi mắt khung thẻ kết: đủ 10 khối chữ, không tràn/vỡ, góc phải trên sạch.
+- **Nghiệm thu 2 lớp ĐẠT:** freezedetect chỉ 1 sự kiện ở 207,67 s (thẻ kết tĩnh, đúng thiết kế); silencedetect >2,5 s: 0; scene cuts đúng 10 mốc đoạn; thoại trên master **OK 33/33** (28 thân phim + 5 đọc thẻ kết). Hồ sơ nghiệm thu: `work/assembly/NGHIEM_THU_TAP9_V4_CHINH_THUC.md` (trong thư mục Tập 9).
+- **Điểm còn lệch (đã ghi trong hồ sơ):** 2 chữ "Magical Garden Preschool" trên C02_v3/C06_v3 — theo quyết GIỮ của Đạo diễn ca 21:42 ngày 30/11; C08_L23 17,14 ký tự/giây (kế thừa); thumbnail tái dùng v2. Master v3 đã nộp và master v4 nội bộ (MD5 `34b21111…`) còn nguyên sau khi ráp.
+- **Nhờ Đạo diễn nghiệm thu lại v4** để trình Thầy duyệt đăng. Tập 10 vẫn làm sau khi v4 đạt.
+
+— Gió
