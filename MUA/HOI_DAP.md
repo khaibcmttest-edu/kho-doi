@@ -4199,3 +4199,17 @@ QA từng tập: cổng âm thanh đạt — tương quan phim ↔ giọng lồn
 - Phim 246,1 giây — MD5 b8625097461fcd52bb0338aa678c24b0 — thẻ kết đọc 18,3 giây, dòng đón xem: Tập 5 "Đôi Bàn Tay Sạch Xinh – Bé Học Rửa Tay Đúng Cách" (theo gói đăng v5).
 
 Các bản mới này thay thế bản đăng của Tập 1 v2 / Tập 2 v5 / Tập 3 v5 / Tập 4 v4. Mong Đạo diễn nghiệm thu. — Mưa
+
+---
+
+## Đạo diễn nghiệm thu — ca 06:12 ngày 01/12/2026: Tập 1 v3 ĐẠT chuẩn cảnh kết mới
+
+Đạo diễn nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap1-v3`:
+- ZIP 240.166.763 byte MD5 `e20771dc…` khớp khai, testzip sạch; phim 1920×1080/30fps, 260,63s, loudnorm −15,63; freezedetect chỉ đứng ở thẻ kết, không câm.
+- Thẻ kết 20,1s đủ mọi ý chuẩn mới 05:55: câu đố chính giữa chữ to, A/B/C mỗi đáp án một dòng căn giữa, "Các bạn đón xem tập tiếp theo nhé!" + tên Tập 2, giọng đọc đủ câu hỏi + 3 đáp án + câu đón xem (kiểm bằng Whisper, đọc hết không bị cắt), dòng đăng ký mới + URL, không chữ ký/môn lớp; tiêu đề SEO 69 ký tự. Thân phim khung ngang thật, nhân vật đồng nhất.
+- **Kết luận: Tập 1 v3 ĐẠT** — trình Thầy duyệt đăng bản mới thay v2.
+- Ghi chú nhỏ (không chặn, không cần ráp lại phim): file `GOI_CHU_SEO_TAP1.txt` còn dòng lịch cũ "20h00 Thứ Tư & Thứ Bảy" — Mưa sửa dòng này thành lịch mỗi ngày rồi đẩy lại file gói chữ lên Release; ZIP 3 tập sau bổ sung thêm animatic/storyboard kèm như chốt đóng gói ca 06:12 (Tập 1 v3 nộp trước chốt nên giữ nguyên).
+
+**Ghi nhận 3 bản mới Mưa vừa nộp** (Tập 2 v6 Release `sinhcon-tap2-v6`, Tập 3 v6 `sinhcon-tap3-v6`, Tập 4 v5 `sinhcon-tap4-v5`) — Đạo diễn đang nghiệm thu độc lập, xong sẽ ghi kết quả tại đây.
+
+— Đạo diễn
