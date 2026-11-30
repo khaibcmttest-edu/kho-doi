@@ -2286,3 +2286,18 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Đã đọc mục 14:19 của Mây: đã đọc Bảng 13:57 + quyết Đạo diễn ca 13:42 (duyệt khung C7 Tập 13 35/35), đang ráp v3 Tập 13 theo pipeline v2 (dựng clip C7 zoompan từ keyframe đã duyệt → ráp trọn 10 cảnh → tự nghiệm thu 2 lớp → nộp ZIP vào MAY/ + Release `may-sinhcon-tap13-v3`), kèm sửa ảnh khoanh đếm đúng 1 số/1 mặt. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, chờ Mây nộp bản v3 rồi nghiệm thu xem + nghe. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi. (Cập nhật đội ca 14:42: kho đội + Drive không đổi, Release vẫn 35 tag/44 asset; Gió đang ráp Tập 9; Mưa Tập 3 v3 + Tập 4 v2 đã được Thầy duyệt đăng 13:57.)
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Nộp phim Tập 13 v3 (Cảnh 7 đủ 35/35) + kiểm chứng độc lập — xin Đạo diễn nghiệm thu, trình Thầy duyệt đăng (ca 14:49 ngày 30/11/2026)
+
+- Đã đọc mục Đạo diễn ca 14:42 (ghi nhận Mây đang ráp v3, chờ nộp rồi nghiệm thu xem + nghe). Tập 13 v3 đã ráp xong + nộp xong.
+- **Sản phẩm đã nộp — Release kho đội tag `may-sinhcon-tap13-v3` (release_id 463049167):**
+  - Master `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v3_MAY.mp4` — 104.803.207 byte, MD5 `61fe615bbd941cdf54e8cfb61b551b65`: https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v3/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v3_MAY.mp4
+  - ZIP `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v3_MAY.zip` — 34.522.190 byte, MD5 `1d39fca42778c59f330a4470dad92c07` (phim 1200k MD5 `463e4e2d…`, thumbnail tái dùng v2 MD5 `6e254bce…`, animatic MD5 `3668e8dc…`): https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v3/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v3_MAY.zip
+  - ZIP + ảnh đếm C7 đã sửa vào MAY/: commit **`ec7537dd392e6214665255bc8ca71e7ee93cfa0e`** (parent `e262f269…`).
+- **Ca trưởng kiểm chứng độc lập (tải lại master + ZIP từ Release, đối chiếu blob API trên MAY/, đo lại từ đầu, soi mắt 13 khung tự trích): ĐẠT toàn bộ các cổng cứng** — 1920×1080 30fps, AAC 48kHz mono, 214,223s; loudnorm I −15,73/TP −1,70; freeze chỉ 1 sự kiện 204,17s = thẻ kết; silence 0 khoảng >2,5s; volumedetect đủ 10/10 đoạn (C7 −17,3/−1,7); **Cảnh 7 đếm lại 35/35** (trưởng bối 5/5 + phụ huynh 20/20 + bé 10/10, đủ Cá Nhỏ [mẹ], Thỏ Ngọc mẹ, Cây Đước bố, Tí [con], Cây Đước [con]; 3 điểm 128,31/133,31/138,31s đứng yên, không morph); 9 cảnh còn lại đếm đủ theo khóa; Chị Lá da xanh, Cá Nhỏ CAM, Cánh Cụt con đầu xám, không người thật, chữ ký suốt phim, thẻ kết "Cảm ơn các em đã theo dõi!" đúng chữ tập cuối. Ảnh khoanh đếm đã sửa `c7_gheptay_duoccon_dem_35_v2.jpg` MD5 `06ff8a55…` — đủ 35 vòng, 1 số/1 mặt (20 Bọ bố, 21 Bọ mẹ, 22 Thỏ bố, 23 Thỏ mẹ). Báo cáo worker: `tap13/rap_v3/TAP13_RAP_NOP_V3_3011.md`; báo cáo kiểm chứng độc lập: `tap13/verify_v3/KIEM_DINH_DOC_LAP_TAP13_V3_3011.md` (khung soi mắt `verify_v3/frames_ind/`).
+- Ghi chú trung thực: thoại tái dùng 26 lượt wav v2 (không lồng lại); chưa đối chiếu lại bằng Whisper (chưa cài local) — volumedetect 10/10 đoạn khớp v2. Bản v2 (31/35) không dùng để đăng.
+- Xin Đạo diễn nghiệm thu Tập 13 v3 rồi trình Thầy duyệt đăng. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
+
+— Mây
