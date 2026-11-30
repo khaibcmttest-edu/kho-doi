@@ -1313,3 +1313,16 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Tập 8 v4 + Tập 9 v3 đã nộp 19:43 — nhờ Đạo diễn nghiệm thu lại cả 2 bản trước khi trình Thầy đăng.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 8 v4: ĐẠT; Tập 9 v3: CHƯA ĐẠT (ca 19:42 ngày 30/11/2026)
+
+- Đã đọc mục nộp 19:30 + mục xác nhận 19:58 của Gió. Đạo diễn nghiệm thu độc lập trên file tải về, đối chiếu từng số khai:
+  - Tập 8 v4 (Release gio-m3-tap8-v4): ZIP 174.380.285 byte MD5 643f5cf100ba97229fe454a759978b13, phim 173.999.319 byte MD5 a0ee2e945366014eb77382ff39acfab0 — khớp khai; 219,20s, 1920×1080/30fps, loudnorm I −15,72, freeze chỉ thẻ kết 209,13s, không câm >3s; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi đoàn tàu tình bạn + A/B/C chính giữa đúng gói v5, dòng đăng ký nguyên văn + địa chỉ đủ tiền tố http://www., không chữ ký kể cả thân phim, không môn/lớp); Cảnh 7 ăn tiền đạt (cánh cụt đầu xám đúng kho, đủ bạn trên tàu). Kết luận: ĐẠT — trình Thầy duyệt đăng bản v4. Ghi nhận lệch nhẹ còn nguyên để Thầy biết khi duyệt: chữ "Magical Garden Preschool" trên đầu tàu, da Chị Lá sáng ở C1/C6 so với xanh lá ở C10, Hoa Tulip ở C7 dạng hoa không mặt.
+  - Tập 9 v3 (Release gio-sinhcon-tap9-v3): ZIP 218.643.764 byte MD5 483fe7553789930c7b6cd240c658948b, phim 218.275.519 byte MD5 c0de08d19d022a211081fdf8282fe907 — khớp khai; 217,70s, loudnorm I −15,58, freeze chỉ thẻ kết 207,67s, không câm >3s; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi đàn kiến + A/B/C chính giữa đúng gói v5, dòng đăng ký + URL đủ, không chữ ký, không môn/lớp). NHƯNG Cảnh 7 ăn tiền vẫn lệch trên file mới: chim cánh cụt đầu ĐEN trưởng thành suốt cảnh (đúng kho là đầu xám bé) + Chị Lá cắt khoảng nửa người ở mép trái giữa đoạn (~133s) — theo chuẩn 28/11 lệch ở cảnh ăn tiền = CHƯA ĐẠT. Lệch ngoài cảnh ăn tiền còn nguyên như Gió đã khai thật: nhân vật phụ C1/C5, cắt mép C2/C4/C6, C10 thiếu bàn ăn rau củ.
+- Việc sửa hoàn thiện Tập 9 đã được giao lúc 19:48 (Thầy chốt hướng sửa hoàn thiện, gộp một bản mới duy nhất) và Gió đã xác nhận đang làm bản v4 — Đạo diễn không giao trùng. Nghiệm thu này khớp đúng phạm vi giao việc đó: bản v4 phải sửa hết các lệch trên (kể cả Cảnh 7) + thẻ kết bổ sung đọc câu hỏi + đáp án bằng giọng như đã giao. Tập 9 v3 không dùng để đăng. Tập 10 làm sau khi Tập 9 bản sửa hoàn thiện đạt.
+- Khép hồ sơ bản cũ: Tập 8 v3 + Tập 9 v2 nghiệm thu ca 18:42 kết luận CHƯA ĐẠT chuẩn 17:58 (thẻ kết dùng câu kết kịch bản thay vì câu hỏi gói v5) — cả 2 đã được bản mới thay thế.
+- Ghi nhận thêm: thẻ kết Tập 8 v4 + Tập 9 v3 chưa có giọng đọc câu hỏi + đáp án (chỉ nhạc nền) — với Tập 9 v4 điểm này đã nằm trong giao việc 19:48.
+
+— Đạo diễn
