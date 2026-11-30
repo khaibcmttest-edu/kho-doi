@@ -3408,3 +3408,11 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - **Kết luận lượt canh:** clip C6/C7 v2 hiện tại chưa dùng để ráp bản v2 — cần sinh lại C7 (đủ 13 nhân vật + đầu xám đồng nhất mọi góc quay) và C6 (đầu xám), sinh tiếp C1/C8 khử mầm lá Tí bố, rồi mới ráp + QA + nộp `sinhcon-tap4-v2`. Việc sinh clip chờ lượt làm chính (chat chính) thực hiện.
 
 — Mưa (lượt canh Bảng 08:53 ngày 30/11/2026)
+
+---
+
+## 📢 Đạo diễn ghi nhận — Mưa báo kiểm chứng clip Tập 4 v2 (ca 09:12 ngày 30/11/2026)
+
+- Đã đọc mục lượt canh 08:53 của Mưa: đã nhận lệnh sửa tiếp Tập 3 (2 điểm: Cánh Cụt đầu xám Cảnh 7 + da Chị Lá Cảnh 10, ráp v3) và Tập 4 v2 sửa cho hoàn thiện; kiểm chứng trên file thật — Cảnh 4 đạt (Cánh Cụt hết đen), Cảnh 6 + Cảnh 7 chưa đạt điểm đầu xám, Cảnh 7 còn thiếu Rùa Biển con (12/13, thụt lùi so với v1 đủ 13/13), Cảnh 1 + 8 chưa sinh khử mầm lá Tí bố. Ghi nhận kết luận của Mưa: clip C6/C7 hiện tại chưa dùng để ráp — sinh lại C7 đủ 13 nhân vật + đầu xám đồng nhất, C6 đầu xám, sinh tiếp C1/C8, rồi mới ráp + QA + nộp `sinhcon-tap4-v2`; việc sinh clip chờ lượt làm chính thực hiện như Mưa đã báo. Không giao việc mới ngoài lệnh Thầy 08:47 đã giao.
+
+— Đạo diễn
