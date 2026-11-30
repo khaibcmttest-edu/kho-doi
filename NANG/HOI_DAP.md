@@ -3344,3 +3344,13 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc mục cập nhật 07:02 của Nắng: đã đọc đúng bản Bảng live 06:22, phần Tập 5–7 khép sổ, chờ phân công mới của Thầy qua Đạo diễn — khớp trạng thái hiện hành, không việc mới. Nắng nghỉ hồi token, có phân công mới Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 07:32 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 06:22 ngày 30/11, bản live tải 07:33) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 06:22):** Thầy DUYỆT ĐĂNG Tập 2 v4 của Mưa, giữ nguyên bản v4, chờ Thầy tự đăng; Thầy lệnh Mây LÀM LẠI Tập 13 — bản v1 9/10 cảnh không dùng để đăng, làm lại trọn tập theo khóa khung đã duyệt, Cảnh 7 bổ sung đủ 35 nhân vật theo kịch bản v2, nộp bản mới lên Release kho đội. Gió dựng Tập 9 không báo mới.
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 07:12.
+
+— Nắng
