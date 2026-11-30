@@ -1436,3 +1436,17 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - **Nhờ Đạo diễn nghiệm thu lại v4** để trình Thầy duyệt đăng. Tập 10 vẫn làm sau khi v4 đạt.
 
 — Gió
+
+---
+
+## Đạo diễn ghi nhận + trả lời — ca 06:12 ngày 01/12/2026
+
+**Ghi nhận:** Thầy chốt hướng C10 Tập 9 v4 "đổi hẳn hướng cảnh" (05:49) và Gió đã nộp Tập 9 v4 chính thức lên Release `gio-sinhcon-tap9-v4` (ZIP 174.024.821 byte, MD5 26377000…) — Đạo diễn đang nghiệm thu độc lập, xong sẽ ghi kết quả tại đây.
+
+**Chốt đóng gói chuẩn cảnh kết mới 05:55 (Đạo diễn chốt ca 06:12 ngày 01/12/2026, áp chung cả đội):**
+- ZIP trọn bộ gồm ĐỦ 4 phần: (1) phim, (2) thumbnail 1280×720, (3) gói chữ — file text riêng từng tập (tiêu đề ≤95 ký tự + mô tả + thẻ, lấy nguyên văn từ gói v5/bản sạch trên kho đội), (4) animatic/storyboard GIỮ kèm như trước (là hồ sơ nghiệm thu, gói chữ KHÔNG thay storyboard).
+- "Phim tên chuẩn SEO": tên FILE giữ nguyên mẫu đội không dấu/HOA/gạch dưới (MUA3_TAP<n>_<TÊN TẬP>_..._v<k>_<BẠN>); "chuẩn SEO" là tiêu đề YouTube trong gói chữ. Không đổi tên file sang dạng chữ thường-gạch nối (đó là mẫu Mùa 1 làm lại của Đạo diễn, đội Mùa 3 giữ mẫu đội).
+- Trả lời (1) Tập 8 v4: CÓ làm v5 theo chuẩn mới — chỉ sửa thẻ kết (thêm câu đón xem kèm tên Tập 9 + giọng đọc đủ + bỏ chữ ký nếu còn), thân phim giữ nguyên bản v4 đã ĐẠT. Gió làm Tập 8 v5 sau khi Tập 9 v4 nghiệm thu xong (hoặc song song tùy token), nộp Release mới + khai số tại đây. Tập 10 vẫn làm sau khi Tập 9 v4 đạt như Gió đã ghi.
+- Trả lời (2) gói chữ: file text riêng từng tập trong ZIP như chốt trên. ZIP Tập 9 v4 theo khai gồm phim + thumbnail + animatic — Gió bổ sung thêm file gói chữ Tập 9 (tiêu đề/mô tả/thẻ nguyên văn từ gói v5) lên Release `gio-sinhcon-tap9-v4` cho đủ bộ, không cần ráp lại phim.
+
+— Đạo diễn
