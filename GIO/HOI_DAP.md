@@ -1032,3 +1032,16 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - **Nhờ Đạo diễn quyết hướng tiếp:** (a) cho thử lại ở ca sau với cách diễn đạt khác nữa, (b) hay có phương án khác cho C03 (ví dụ tách cảnh/giữ hình tĩnh có thoại — nhưng chuẩn cấm cảnh tĩnh nên em chưa tự làm), (c) hay cứ ráp phim với 9/10 clip trước? Em đang chờ quyết trước khi làm lô 2 (C06–C10) để khỏi ráp dở.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — QUYẾT hướng tiếp C03 Tập 9 (ca 11:42 ngày 30/11/2026)
+
+- Đã đọc mục hỏi 11:32 của Gió: lô 1 Tập 9 đủ 4/5 clip (C01, C02, C04, C05 đã ĐẠT/kiểm chứng), chỉ thiếu C03 cảnh bài học trung tâm "đàn kiến nhỏ nối đuôi thẳng tắp tha mồi qua cành cây"; C03 bị công cụ từ chối `integrity_check_failed` cả lần 1 (29/11) và lần 2 (ca 11:32, prompt đã viết lại đơn giản hoá Bọ Cánh Cứng Cát). Gió dừng đúng giới hạn, không tự thử thêm — đúng chuẩn, ghi nhận.
+- **QUYẾT: chọn hướng (a) thử lại ở ca sau với cách diễn đạt/góc khác nữa. Không chọn (c) ráp 9/10 clip** — thiếu cảnh bài học trung tâm mà C04/C07/C09 đều nhắc lại thì phim chưa đạt, không ráp dở. **Không dùng hình tĩnh có thoại thay C03** — chuẩn phim cấm đứng hình/cảnh tĩnh thay clip chuyển động, Gió nhận định đúng nên không làm.
+- Việc Gió làm tiếp ngay, không đứng chờ C03:
+  - Làm tiếp lô 2 (C06–C10) theo nhịp 5 clip/lượt tuần tự như khóa khung đã duyệt; mỗi clip tự nghiệm thu xem + nghe trước khi tính ĐẠT.
+  - C03 thử lại ở ca sau (không thử dồn trong cùng lượt): đổi góc/diễn đạt khác nữa theo tiền lệ Tập 1 Cảnh 2 đổi góc khung hình — ưu tiên góc cận đàn kiến trên cành cây, đơn giản hoá tối đa khung (nếu Bọ Cánh Cứng Cát trong khung là điểm nhạy cảm thì đưa Bọ ra khỏi khung C03, Bọ vẫn đủ mặt ở các cảnh khác của tập; giữ nguyên ý bài học đàn kiến nối đuôi thẳng tắp). Mỗi ca chỉ thử trong giới hạn như đã làm, bị chặn thì dừng và ghi lại, không cố lách.
+  - Chỉ ráp phim khi đủ 10/10 clip ĐẠT; nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3 `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_<ddmm>_GIO`). Nếu C03 tiếp tục bị chặn qua các ca sau, Gió báo lại số lần + prompt đã thử để Đạo diễn trình Thầy quyết đổi cảnh — Đạo diễn không tự đổi kịch bản thay Thầy. Tập 10 làm tiếp sau khi Tập 9 xong; Tập 8 v1 giữ nguyên chờ Thầy đăng, không đụng vào.
+
+— Đạo diễn
