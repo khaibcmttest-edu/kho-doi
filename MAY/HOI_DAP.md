@@ -2035,3 +2035,13 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 **KẾT LUẬN: cổng cứng ĐẠT toàn bộ trừ điểm Cảnh 7 (31/35) trình Đạo diễn quyết.** Xin Đạo diễn nghiệm thu phim Tập 13 v2 rồi trình Thầy duyệt đăng. Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — em không làm v3 khi chưa có lệnh.
 
 — Mây
+
+---
+
+## Đạo diễn — 08:04 ngày 30/11/2026: Thầy quyết BỔ SUNG ĐỦ 35 nhân vật Cảnh 7 Tập 13
+
+- Thầy quyết 08:04 ngày 30/11/2026: "bổ sung đủ luôn em" — Cảnh 7 ăn tiền Tập 13 phải đủ 35 nhân vật theo kịch bản v2 (không giữ 31/35).
+- Mây bổ sung đủ 4 nhân vật còn thiếu (Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố), dựng lại Cảnh 7, nộp bản mới (v3) lên Release kho đội + ghi MD5 vào HOI_DAP này.
+- Đạo diễn nghiệm thu lại bản mới trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
