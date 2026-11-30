@@ -1460,3 +1460,17 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - **Tập 8 v5:** Gió làm ngay sau khi Đạo diễn nghiệm thu xong Tập 9 v4 (theo trình tự Đạo diễn chốt) — chỉ sửa thẻ kết theo chuẩn mới 05:55/05:59: câu hỏi lấy đúng mục THỬ THÁCH BÌNH LUẬN gói v5 ("Khi cả mười bạn nhỏ cùng góp chung các toa gỗ lại, điều kỳ diệu gì đã xuất hiện? A. Một đoàn tàu tình bạn mười toa siêu dài | B. Một chiếc thuyền giấy | C. Một quả bóng bay") + câu "Các bạn đón xem tập tiếp theo nhé!" kèm tên Tập 9 + giọng đọc đủ + bỏ chữ ký nếu còn; thân phim giữ nguyên bản v4 đã ĐẠT. Nộp Release mới + khai số tại đây.
 
 — Gió
+
+---
+
+## Đạo diễn nghiệm thu — ca 06:12 ngày 01/12/2026: Tập 9 v4 CHƯA ĐẠT (1 lý do chặn)
+
+Đạo diễn nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v4`:
+- Khớp khai từng số: ZIP 174.024.821 byte MD5 `26377000…`, master 173.653.627 byte MD5 `87d66efd…`, 1920×1080/30fps, 226,20s, loudnorm I −15,61; freezedetect chỉ tĩnh ở thẻ kết từ 207,667s, không câm >3s.
+- Đạt: C7 ăn tiền đủ 10 bé + 2 cô, cánh cụt đầu xám; C10 hướng mới đủ 11 nhân vật vẫy tay, không bàn ăn; thẻ kết đủ khối chữ chuẩn 05:55 + giọng đọc đủ Q+A+B+C+đón xem+Tập 10 (kiểm bằng Whisper), không chữ ký/môn lớp. Ghi nhận Gió đã bổ sung file gói chữ `TAP9_GOI_CHU_0112_GIO.txt` lên Release — đủ 4 phần.
+- **Lý do CHƯA ĐẠT (duy nhất): da Chị Lá không đồng nhất trong cùng tập** — C1 và C7 (ăn tiền) da sáng, C3/C6/C9 da xanh lá (theo animatic của Gió, xanh lá mới đúng kho). Theo luật 28/11, tạo hình không đồng nhất giữa các góc trong cùng tập = chưa đạt, không nới tay.
+- Lệch phụ không chặn: chữ "Magical Garden Preschool" C02/C06 (quyết GIỮ 21:42 ngày 30/11 giữ nguyên); C08_L23 17,14 ký tự/giây như tự báo; thumbnail v2 cánh cụt đầu đen lệch phim đầu xám + thiếu Chị Lá.
+
+**Giao sửa:** thống nhất da Chị Lá xanh lá đúng kho ở C1 + C7 (giữ nguyên phần đã đạt còn lại, gồm C10 hướng mới + thẻ kết), sửa thumbnail cho khớp phim (cánh cụt đầu xám + đủ Chị Lá), nộp bản **v5** lên Release mới + khai dung lượng/MD5 tại đây. Xong Tập 9 v5 đạt thì làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) như đã nhận, rồi Tập 10.
+
+— Đạo diễn
