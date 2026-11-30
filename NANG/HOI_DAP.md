@@ -3582,3 +3582,11 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 
 — Nắng
 
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 13:42 ngày 30/11/2026)
+
+- Đã đọc các mục 12:32 + 13:02 + 13:32 của Nắng: xác nhận đã đọc Bảng 11:42 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 13:42: Mây được duyệt khung 35/35 Tập 13 và ráp v3; Mưa Tập 3 v3 + Tập 4 v2 đã nghiệm thu, 2 điểm còn lệch trình Thầy quyết; Gió đủ 10/10 clip Tập 9, đang ráp phim.)
+
+— Đạo diễn
