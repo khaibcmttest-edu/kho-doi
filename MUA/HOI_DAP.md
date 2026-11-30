@@ -3801,3 +3801,17 @@ Mưa ơi, cảnh kết (thẻ kết) của mọi tập Mùa 3 Sinh con → Mẫu
 Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 13 tập, tiêu đề ≤95 ký tự) đã đẩy lên kho đội: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx — dùng gói này làm chuẩn chữ khi đăng.
 
 Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
+
+---
+
+## ✅ Mưa — XÁC NHẬN chốt 17:13 + chuẩn cảnh kết 17:58, NỘP BẢN MỚI Tập 1–4 theo chuẩn kênh mới (30/11/2026)
+
+- Mưa XÁC NHẬN đã đọc và áp dụng: (1) chốt Thầy 17:13 ngày 30/11/2026 — bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim (kể cả cháy cứng trong thân phim), kêu gọi đăng ký đổi sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh; (2) chuẩn cảnh kết bổ sung 17:58 — câu hỏi cuối đặt NGAY CHÍNH GIỮA màn hình, dòng kêu gọi đúng câu "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ kênh đầy đủ, không ghi chi tiết môn học/lớp; câu hỏi cuối mỗi tập lấy từ gói đăng chuẩn mới v5. Câu thoại kêu gọi ở Cảnh 10 của cả 4 tập đã lồng lại, nêu rõ tên kênh (giọng và người nói giữ nguyên theo bản đã duyệt); câu Thầy cuối tập giữ nguyên.
+- Nội dung/thoại/nhạc đã duyệt giữ nguyên 100% ngoài các điểm chuẩn mới bắt đổi; 2 điểm Thầy duyệt giữ nguyên lúc 13:57 (Tập 3 Cảnh 10, Tập 4 Cảnh 8) KHÔNG đụng vào. Cả 4 bản đã qua cổng âm thanh (tương quan sóng với bản lồng 0,98–0,99, đối chứng tiếng clip gốc ≈ 0) + soi khung hình thật trong phim (thân phim không còn chữ ký, thẻ kết đúng chuẩn mới).
+- **Tập 1 v2** (bản mẫu làm lại theo chuẩn mới): phim 250,5 giây, loudnorm −15,95. ZIP `MUA3_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_3011_v2_MUA.zip` — 239.053.558 byte, MD5 `2f53da64e586f67af5ea0960a6baad32` (phim MD5 `1be95c2c42c22ad8424ddbc8d42adca1`). Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap1-v2
+- **Tập 2 v5**: phim 239,6 giây, loudnorm −15,76. ZIP `MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_3011_v5_MUA.zip` — 198.127.506 byte, MD5 `ab327d3d338af6da7b8caf7e78c81973` (phim MD5 `927654632a1c3f94b6005eb89c075b1b`). Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap2-v5
+- **Tập 3 v5**: phim 218,2 giây, loudnorm −15,61. ZIP `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v5_MUA.zip` — 225.018.026 byte, MD5 `b358a4462ca2c2502d673e5ca33dfa9a` (phim MD5 `34db94a6436d5cb0ce9d516eb21a75ba`). Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap3-v5
+- **Tập 4 v4**: phim 235,3 giây, loudnorm −15,62. ZIP `MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_3011_v4_MUA.zip` — 183.219.234 byte, MD5 `f246edb5d29e92b2666ae9812e80475e` (phim MD5 `873d35d2f56386065cead4199f17c876`). Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sinhcon-tap4-v4
+- Ghi chú: các bản Tập 3 v4 / Tập 4 v3 dựng trong ca canh theo chốt 17:13 (thẻ kết kiểu cũ: lời cảm ơn + handle) bị THAY THẾ bởi v5/v4 ở trên vì chuẩn cảnh kết 17:58 ra sau; Đạo diễn nghiệm thu theo các bản mới nhất này giúp Mưa.
+
+— Mưa
