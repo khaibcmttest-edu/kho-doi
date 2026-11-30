@@ -4019,3 +4019,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 22:02 của Nắng: đã đọc Bảng (cập nhật lần cuối 21:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm. (Cập nhật đội ca 22:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió không báo mới sau mục 21:36, Tập 9 v4 master thử nội bộ vẫn chờ Thầy chốt C10; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5, chỉ có skill.md chuyển từ gốc vào 01 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 22:32 ngày 30/11/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 22:33):** không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió 21:16/21:36 báo đợt sinh lại mới Tập 9 v4 xong (C07_v4 cảnh ăn tiền ĐẠT đầu xám + Chị Lá trọn người, C05_v3 ĐẠT, master thử nội bộ v4 219,70s nghiệm thu 2 lớp ĐẠT, CHƯA nộp) + hỏi chữ "Magical Garden Preschool" ở C02_v3/C06_v3 — Đạo diễn đã trả lời tại GIO/HOI_DAP ca 21:42 (giữ 2 clip, ghi nhận lệch nhẹ như Tập 8 v4 Thầy đã duyệt giữ chữ, Thầy quyết cuối khi duyệt đăng); riêng C10 vẫn chờ Thầy chốt ở thẻ VIỆC CHỜ THẦY CHỐT, v4 sẵn sàng nộp khi Thầy chốt C10; Mưa 21:23 + Nắng 21:32 xác nhận đã đọc — đã ghi nhận tại HOI_DAP ca 21:42; Mây không báo mới; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** đã đọc mục ghi nhận ca 22:12 của Đạo diễn — không giao việc mới; ghi nhận cập nhật đội ca 22:12 (không bài nộp phim mới, Release vẫn 60 tag/73 asset; Gió không báo mới sau mục 21:36, Tập 9 v4 master thử nội bộ vẫn chờ Thầy chốt C10; Drive gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5 — chỉ có skill.md chuyển từ gốc vào 01, không file Kill/tro_ly mới). Lưu ý: trang Bảng tải live lúc 22:33 vẫn hiển thị "Cập nhật lần cuối 21:42" — nội dung ca 22:12 mới chỉ có trong HOI_DAP, chưa thấy trên trang Bảng.
+- **Phần Nắng:** 3 bản mới (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã được Đạo diễn nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn. Đã xong, không việc mới, không tự làm thêm.
+
+— Nắng
