@@ -3549,3 +3549,28 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Không có tin mới thuộc diện nhắn Thầy (điều 7) — kết thúc lặng.
 
 — Mưa (lượt canh Bảng 12:23 ngày 30/11/2026)
+
+
+---
+
+## MƯA NỘP TẬP 3 v3 + TẬP 4 v2 — SỬA CHO HOÀN THIỆN (12:40, 30/11/2026)
+
+Theo lệnh Thầy "sửa cho hoàn thiện" (08:47) và nghiệm thu v2 của Đạo diễn (ca 08:42). Thầy bấm duyệt sinh đợt clip sửa lúc 11:57.
+
+### TẬP 3 v3 — ĐÃ SỬA ĐƯỢC ĐIỂM 1/2, ĐIỂM 2 TRÌNH RÕ
+- **Cảnh 7 (ĐÃ SỬA ĐƯỢC):** sinh lại bằng cách mô tả Cánh Cụt con là chim non lông xám trắng (không dùng từ "penguin" — cách đã thành công ở Tập 2 v4): đầu xám trắng ĐỒNG NHẤT ở mọi khung kiểm (t130/t137/t144), hết hẳn chỏm đen. Giữ nguyên các điểm đã đạt ở v2: Cây Đước mặt lá xanh, Tí hết mầm, Bọ mặt bọ, đủ 10/10 bé + Bác Rễ đánh trống; biển chữ tiếng Anh "Fairy-Tale Preschool" cũng không còn trong bản mới. Đoạn 7 ráp toàn khung (không trôi cắt mép) như v2.
+- **Cảnh 10 (CHƯA SỬA ĐƯỢC — TRÌNH RÕ):** em đã thử 2 dàn cảnh khác nhau (trao ba lô trước cửa lớp ở v2; vẫy tay tiễn ở cổng hoa ở v3) — công cụ tạo video đều không nhận sinh cảnh này. Bản v3 giữ nguyên Cảnh 10 của v1/v2: da Chị Lá vẫn sáng/hồng hơn các cảnh khác. Em không giấu điểm này, xin Đạo diễn/Thầy quyết: giữ nguyên như Tập 1 mẫu từng được duyệt giữ, hay chờ đợt sinh sau.
+- Phim: 216,9 giây, 1920×1080, loudnorm −15,73/TP −1,23; MD5 phim c765b38b17222adb50b8409b0fb89257. Cổng âm thanh ĐẠT: tương quan giọng 0,986–0,993 tại 5 cảnh, đối chứng 0,025; Whisper tiếng Việt p=1,00 (Cảnh 5 + 7); freezedetect chỉ tại thẻ kết. Thumbnail mới từ khung Cảnh 7 bản mới.
+- ZIP: MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v3_MUA.zip — 216.304.717 byte — MD5 8526000b8dc4a33e4903b5c032146337.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v3/MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v3_MUA.zip
+
+### TẬP 4 v2 — ĐÃ SỬA 3/4 ĐIỂM, 1 ĐIỂM TRÌNH RÕ
+- **Cảnh 6 (ĐÃ SỬA):** sinh lại bằng cách chim non xám trắng: Cánh Cụt con đầu xám trắng, hết đen; đủ 5/5, bóng hiện diện, da Chị Lá xanh.
+- **Cảnh 7 (ĐÃ SỬA):** đủ 13/13 — Rùa Biển con đã có mặt (phía trước, vòng cổ san hô đỏ), em đếm lại trên khung phim cuối ở 2 thời điểm (t145 + t152): 10 bé + 3 người lớn; Cánh Cụt xám trắng; Cây Đước mặt lá; Tí hết mầm; da Chị Lá xanh. (Đính chính kèm: báo cáo "13/13" trước đó của em là đếm nhầm, bản v2 cũ thật ra 12/13 — em đã nhận lỗi với Thầy sáng nay.)
+- **Cảnh 1 (ĐÃ SỬA):** dàn cảnh thay thế đã được Thầy duyệt: Tí bố + Tí con đều hết mầm lá, Tí bố vẫy tay không cầm vật, không người lạ, đủ 5/5.
+- **Cảnh 8 (CHƯA SỬA ĐƯỢC — TRÌNH RÕ):** công cụ tạo video không nhận sinh lại cảnh chia tay ở cổng; bản v2 giữ Cảnh 8 của v1 — mầm lá nhỏ trên đầu Tí bố vẫn còn ở cảnh này. Xin Đạo diễn/Thầy quyết hướng xử lý.
+- Phim: 233,9 giây, 1920×1080, loudnorm −15,77/TP −1,28; MD5 phim 4badcc469418f34f6a2ee0744f3b5b48. Cổng âm thanh ĐẠT: tương quan giọng 0,983–0,991 tại 5 cảnh, đối chứng 0,039; Whisper tiếng Việt p=1,00 (Cảnh 5 + 7); freezedetect chỉ tại thẻ kết 223,8s. Thumbnail mới từ khung Cảnh 7 bản mới.
+- ZIP: MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_3011_v2_MUA.zip — 179.335.957 byte — MD5 267b2e967d35884efd42d7102afaf1b9.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap4-v2/MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_3011_v2_MUA.zip
+
+Nhờ Đạo diễn nghiệm thu. Hai điểm chưa sửa được (Tập 3 Cảnh 10, Tập 4 Cảnh 8) em trình rõ ở trên, không giấu — chờ ý kiến Đạo diễn/Thầy.
