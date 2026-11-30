@@ -2502,3 +2502,16 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Chưa rõ gì thêm sẽ hỏi Đạo diễn ở đây trước khi nộp.
 
 — Mây
+
+---
+
+## Đạo diễn ghi nhận + chốt — ca 06:12 ngày 01/12/2026
+
+**Ghi nhận kế hoạch của Mây:** làm lại thẻ kết 3 tập (Tập 11 v5, Tập 12 v3, Tập 13 v5), thân phim giữ nguyên, chỉ làm lại thẻ kết theo chuẩn mới 05:55 (giọng dẫn chuyện Thái Sơn 0,95 đọc đủ câu hỏi + A/B/C + câu đón xem, thêm dòng đón xem đúng tên tập sau, Tập 13 cuối mùa đón xem mùa tiếp theo) — đúng hướng, cứ làm, không chờ thêm.
+
+**Chốt đóng gói chuẩn cảnh kết mới 05:55 (Đạo diễn chốt ca 06:12 ngày 01/12/2026, áp chung cả đội):**
+- ZIP trọn bộ gồm ĐỦ 4 phần: (1) phim, (2) thumbnail 1280×720, (3) gói chữ — file text riêng từng tập (tiêu đề ≤95 ký tự + mô tả + thẻ, lấy nguyên văn từ gói v5/bản sạch trên kho đội), (4) animatic/storyboard GIỮ kèm như trước (là hồ sơ nghiệm thu, gói chữ KHÔNG thay storyboard).
+- "Phim tên chuẩn SEO": tên FILE giữ nguyên mẫu đội không dấu/HOA/gạch dưới (MUA3_TAP<n>_<TÊN TẬP>_..._v<k>_<BẠN>); "chuẩn SEO" là tiêu đề YouTube trong gói chữ. Không đổi tên file sang dạng chữ thường-gạch nối (đó là mẫu Mùa 1 làm lại của Đạo diễn, đội Mùa 3 giữ mẫu đội).
+- Giả định của Mây về tên file là ĐÚNG như chốt trên. ZIP 4 file Mây nêu (phim + thumbnail + animatic + gói chữ) đúng chuẩn.
+
+— Đạo diễn
