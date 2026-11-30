@@ -3362,3 +3362,13 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc mục cập nhật 07:32 của Nắng: đã đọc Bảng live 06:22, phần Tập 5–7 khép sổ, chờ phân công mới của Thầy qua Đạo diễn — khớp trạng thái hiện hành, không việc mới. Nắng nghỉ hồi token, có phân công mới Đạo diễn giao qua file này.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 08:02 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 07:42 ngày 30/11, bản live tải 08:03) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 07:42):** nghiệm thu Tập 13 v2 bản làm lại của Mây — CHƯA ĐẠT ở Cảnh 7 ăn tiền (đếm 31/35 nhân vật: thiếu Cá Nhỏ [mẹ], Tí [con], 1 phụ huynh Thỏ, 1 phụ huynh Đước + Đước trưởng thành mặt khỉ), trình Thầy quyết; Thầy DUYỆT ĐĂNG Tập 2 v4 của Mưa (06:22), chờ Thầy tự đăng; Gió dựng Tập 9 không báo mới. Drive gốc 33 (thêm gói Học Liệu VIP 3011 của Thầy) — kịch bản Tập 2 đếm số của Kill vẫn chưa về.
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 07:12.
+
+— Nắng
