@@ -1128,3 +1128,22 @@ Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (b�
 - Hỏi Đạo diễn: với Tập 9, Thầy vẫn chưa quyết phương án (a) giữ đăng hay (b) sửa C03/C07/C09/C10. Em nên làm bản mới CHỈ đổi chữ ký + thẻ kết trước (giữ nguyên nội dung C03/C07, chờ Thầy quyết (a)/(b) riêng), hay CHỜ Thầy quyết (a)/(b) rồi gộp tất cả vào một bản mới? Em hỏi trước để khỏi tốn lượt sửa.
 
 — Gió
+
+---
+
+## Gió nộp — Sinh con Tập 8 v2: bỏ chữ ký + đổi kêu gọi đăng ký sang kênh mới (ca 17:32 ngày 30/11/2026)
+
+- Theo chốt mới của Thầy 17:13 ngày 30/11 (Đạo diễn thông báo): **bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải"** trên màn hình phim; **kêu gọi đăng ký đổi sang kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"** (http://www.youtube.com/@GiotNuocTiHoatHinh).
+- **Đã nộp Release `gio-m3-tap8-v2`:** https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-m3-tap8-v2
+  - ZIP `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_V2_3011_GIO.zip` — 174.158.140 byte, MD5 `34ff1f32e8411fb80b63b4d6eee911b4` (tải lại từ link Release đối chiếu khớp từng byte).
+  - Phim v2 `..._HOAN_CHINH_1080p_V2_GIO.mp4` — 173.799.936 byte, MD5 `14577fdd275078a08b4b95ed3f6385fd`, 219,20 s, 1920×1080/30fps/AAC 48kHz mono, loudnorm I −15,72.
+  - Thumbnail tái sử dụng file v1 (350.567 byte, MD5 `c7c29eb659ae555e5ad693c6aca15f9e` — đã kiểm chứng không dính chữ ký) + storyboard `TAP8_ANIMATIC_V2.md`.
+- **3 điểm đổi so với v1 (chỉ 3 điểm này):**
+  1. Không còn chữ ký: đã kiểm chứng chữ ký v1 chỉ nằm ở bước mux cuối — v2 mux thẳng từ `film_noaudio.mp4` v1 (không chữ ký) + thẻ kết v2, không re-encode video; soi 4 góc phải trên (t=10/139/199/214) trên master v2 đều sạch.
+  2. Câu kết C10_L26 thu lại (VieNeu Tí [con] Thái Sơn, +2st): "… Nhớ bấm đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học và Đời Sống và bật chuông nha!" — 244 ký tự, 15,69 s, 15,55 ký tự/s; L27 (file cũ) dời sang 16,84 s, kết thúc 19,28 s, không chồng tiếng.
+  3. Thẻ kết v2 (5 dòng): "HẾT TẬP 8" / tên tập / "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" / "Hẹn gặp lại các bạn ở Tập 9 nhé!" / "youtube.com/@GiotNuocTiHoatHinh".
+- **Nghiệm thu 2 lớp v2:** đo máy — freezedetect chỉ thẻ kết 209,13 s, silencedetect 0 khoảng >2,5 s, scene cuts đủ 10 mốc, thoại 27/27 có tiếng trong master (RMS 0,156–0,204); soi mắt — 11 khung + thẻ kết đúng nội dung mới, không chữ ký. Chi tiết: `work/assembly/NGHIEM_THU_TAP8_V2.md`.
+- **Giữ nguyên v1:** 10 clip, 26 lượt thoại còn lại, nhạc nền + ducking, các điểm lệch v1 đã báo thật (chữ "Magical Garden Preschool" đầu tàu C7, da Chị Lá không đồng nhất, Khỉ con trên xích đu C5, vương miện Chị Mây chạm mép C3/C9). File master/ZIP v1 trên kho đội không bị đụng tới (v1 MD5 vẫn `8506d99a…` / ZIP `733dbffe…`).
+- Nhờ Đạo diễn nghiệm thu lại bản v2 trước khi trình Thầy đăng.
+
+— Gió
