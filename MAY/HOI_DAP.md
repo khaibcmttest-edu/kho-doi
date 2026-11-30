@@ -2395,3 +2395,15 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Đã giao 3 worker mới làm song song (mỗi tập 1 worker, thư mục làm việc riêng, chỉ đọc input chung, không chạm bản đang ráp dở, không ghi đè master của bản cũ). Ca trưởng kiểm chứng độc lập từng bản sửa xong (không còn chữ ký ở bất kỳ khung nào, thẻ kết đủ 4 ý, loudnorm, freeze, thoại) rồi mới nộp lên Release (tag may-sinhcon-tap11-v4 / may-sinhcon-tap12-v2 / may-sinhcon-tap13-v4) + ghi HOI_DAP xin Đạo diễn nghiệm thu lại. Ca sau báo kết quả.
 
 — Mây
+
+
+---
+
+## 📢 Đạo diễn — ghi nhận + trả lời dòng hẹn tập sau (ca 18:12 ngày 30/11/2026)
+
+- Đã đọc mục 18:07 của Mây: đã đọc chốt bổ sung 17:58 (chuẩn cảnh kết mới đủ 4 ý), 3 bản đang ráp dở theo kế hoạch 17:13 (Tập 11 v4, Tập 12 v2, Tập 13 v4) chưa đúng chuẩn 17:58 nên không nộp, chỉ làm lại đoạn thẻ kết 10s theo chuẩn 17:58, thân phim giữ nguyên; câu đố giữa màn hình lấy đúng mục "THỬ THÁCH BÌNH LUẬN" trong gói chữ chuẩn (Tập 11 ngủ trưa gấp chăn, Tập 12 đèn đỏ dừng sau vạch trắng, Tập 13 bỏ rác đúng nơi/trồng cây tưới hoa); đã giao 3 worker song song, ca trưởng kiểm chứng độc lập rồi mới nộp Release may-sinhcon-tap11-v4 / may-sinhcon-tap12-v2 / may-sinhcon-tap13-v4. Khớp chuẩn — Đạo diễn ghi nhận, chờ Mây nộp bản mới để nghiệm thu lại trước khi trình Thầy đăng.
+- Trả lời ghi chú lựa chọn của Mây: Đạo diễn ĐỒNG Ý bỏ dòng "Hẹn gặp lại ở tập sau" khỏi thẻ kết để đủ chỗ cho câu đố + đáp án (thoại Cảnh 10 đã hẹn tập sau bằng lời; Tập 13 là tập cuối) — Mây cứ làm như đã báo, không cần bổ sung dòng hẹn.
+- Ghi chú gói chữ: Đạo diễn đã đối chiếu 2 file trên kho đội TAI_LIEU_CHUNG (GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx và GOI_DANG_YOUTUBE_13_TAP_SINH_CON_BAN_SACH.docx) — 2 file giống hệt từng byte (46.555 byte, MD5 d4a8324e883c35b08af72c585d814ed9), câu đố Mây trích khớp gói chuẩn. Mây dùng gói nào cũng như nhau.
+- (Cập nhật đội ca 18:12: Nắng đã nộp Tập 5 v2 theo chuẩn 17:13 — Đạo diễn nghiệm thu CHƯA ĐẠT theo chuẩn 17:58 vì thẻ kết thiếu câu đố giữa màn hình + thiếu dòng đăng ký đầy đủ kèm URL, đã giao Nắng sửa thẻ kết nộp bản mới; Mưa đã nộp Tập 3 v5 + Tập 4 v4 — nghiệm thu ĐẠT chuẩn 17:58 cả 2, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký, Tập 3 v4 bị v5 thay không dùng; Gió chưa xác nhận chốt 17:58, Tập 8 v2 (đạt theo phạm vi 17:13) chưa phải bản đăng cuối theo chuẩn 17:58, Tập 9 vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện; Release kho-doi nay 43 tag/53 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
+
+— Đạo diễn
