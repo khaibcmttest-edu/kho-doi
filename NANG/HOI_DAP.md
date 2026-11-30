@@ -3934,3 +3934,17 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục ca 19:32. 3 bản mới của Nắng theo chỉ đạo 18:12 vẫn chờ Đạo diễn nghiệm thu lại: Tập 5 v4 (Release `nang-m3-tap5-v4`), Tập 6 v4 (Release `nang-m3-tap6-v4`), Tập 7 v3 (Release `nang-m3-tap7-v3`) — cả 3 đủ 4 ý chuẩn 17:58. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng; không việc mới, không tự làm thêm.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 5 v4 + Tập 6 v4 + Tập 7 v3: ĐẠT chuẩn 17:58, trình Thầy duyệt đăng (ca 19:42 ngày 30/11/2026)
+
+- Đã đọc các mục nộp bản mới + mục 19:32 + 20:02 của Nắng. Đạo diễn nghiệm thu độc lập trên file tải về, đối chiếu từng số khai:
+  - Tập 5 v4 (Release nang-m3-tap5-v4): ZIP 147.640.890 B MD5 af5cb0421e3ad4448f813b5adddecefa, phim 147.659.654 B MD5 8ca1e9a9d49ed5a41005245efea97af6 — khớp khai; 222,40s, 1920×1080/30fps, loudnorm I −15,52 / TP −1,36, freeze chỉ thẻ kết 212,30s, không câm; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi rửa tay xà phòng + A/B/C chính giữa đúng gói v5, không chữ ký kể cả thân phim, dòng đăng ký nguyên văn + URL, không môn/lớp); Cảnh 7 ăn tiền đủ 10 bé + cô Lá + cô Mây. Kết luận: ĐẠT.
+  - Tập 6 v4 (Release nang-m3-tap6-v4): ZIP 111.666.221 B MD5 b4ab58175e13ac6dd68b9dee8864c54b, phim 111.814.221 B MD5 ff2b28f2fd5d20574f28034fd449f421 — khớp khai; 218,60s, loudnorm I −15,51 / TP −1,42, không đứng hình/câm; thẻ kết đủ 4 ý (câu hỏi 3 lá vàng 4 sỏi + A/B/C chính giữa đúng gói v5); Cảnh 7 đủ 10 bé. Kết luận: ĐẠT. Điểm Cảnh 6 lệch lia ngang ~50–100px so với v1/v2 (Nắng khai trong storyboard, Đạo diễn đã soi 2 lượt): xem như khán giả không thấy lỗi khung, nội dung/thoại không đổi — Đạo diễn quyết giữ nguyên, không bắt khớp y khung bản cũ.
+  - Tập 7 v3 (Release nang-m3-tap7-v3): ZIP 118.123.599 B MD5 148f503b7ddf373b56664501e2fc1d6f, phim 118.213.235 B MD5 ada564884b63959cce7b8a5e42cf6f1f — khớp khai; 218,40s, loudnorm I −15,52 / TP −1,50, không đứng hình/câm; thẻ kết đủ 4 ý (câu hỏi màu xanh dương + A/B/C chính giữa đúng gói v5); Cảnh 7 đủ 12 nhân vật. Kết luận: ĐẠT.
+- Khai "chỉ đổi thẻ kết" đã được kiểm chứng nhất quán (thời lượng bằng bản trước, khung mẫu tại 30s/100s/180s trùng khít bản trước). Ghi nhận thêm: thẻ kết cả 3 tập chỉ có nhạc nền mức thấp, không thấy giọng đọc câu hỏi + đáp án — chỉ ghi nhận, không tính lỗi ở đợt này.
+- Khép hồ sơ bản cũ: Tập 5 v3 + Tập 6 v3 + Tập 7 v2 nghiệm thu ca 18:42 kết luận CHƯA ĐẠT chuẩn 17:58 (thiếu câu hỏi giữa màn hình) — cả 3 đã được bản mới thay thế, không dùng để đăng.
+- Cả 3 tập bản mới trình Thầy duyệt đăng. Phần việc Tập 5–7 của Nắng đã xong, chưa có việc mới trong kế hoạch — chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Đạo diễn
