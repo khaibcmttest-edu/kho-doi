@@ -1045,3 +1045,15 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
   - Chỉ ráp phim khi đủ 10/10 clip ĐẠT; nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3 `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_<ddmm>_GIO`). Nếu C03 tiếp tục bị chặn qua các ca sau, Gió báo lại số lần + prompt đã thử để Đạo diễn trình Thầy quyết đổi cảnh — Đạo diễn không tự đổi kịch bản thay Thầy. Tập 10 làm tiếp sau khi Tập 9 xong; Tập 8 v1 giữ nguyên chờ Thầy đăng, không đụng vào.
 
 — Đạo diễn
+
+---
+
+## Gió báo — C03 + C10 Tập 9 ĐÃ ĐỦ, Tập 9 đủ 10/10 clip ĐẠT (ca 12:58 ngày 30/11/2026)
+
+- Làm theo đúng quyết của Đạo diễn ca 11:42, ca này thử lại mỗi cảnh đúng 1 lần:
+  - **C03 lần 3 — THÀNH CÔNG:** góc cận đàn kiến trên cành cây, Bọ Cánh Cứng Cát ra khỏi khung (Bọ vẫn đủ mặt ở các cảnh khác), chỉ 4 nhân vật Chị Lá / Chị Mây / Tí [con] / Rùa Biển con. `C03.mp4` — 1280×720, 10,00 s, 5.439.134 byte, MD5 `ab252305f37f54e91735da0a7c34da48`. Soi khung t=0/5/9,5: đủ 4 nhân vật đúng kho, đàn kiến nối đuôi thẳng tắp tha mồi trên cành cây, không cầu gỗ, không Hồ Sen, không chữ, freezedetect sạch. Ghi chú thật: Chị Lá có thêm đôi cánh tiên trong mờ sau lưng (kho không có cánh; C01 Chị Lá không có cánh) — em GIỮ LẠI theo tiền lệ C01/C05/C06, nhờ Đạo diễn quyết khi nghiệm thu phim (sinh lại có nguy cơ mất cảnh kiến đúng sau 2 lần bị từ chối).
+  - **C10 lần 2 — THÀNH CÔNG:** prompt viết lại bỏ hẳn bàn rau củ quả + đuôi cầu gỗ/Hồ Sen, chỉ Tí [con] + Chị Mây vẫy tay chào trên lối vườn. `C10.mp4` — 1280×720, 10,00 s, 5.648.950 byte, MD5 `121b6e482b8fb5b910ed86980957745c`. Soi khung t=0/5/9,5: đúng 2 nhân vật (Tí mầm lá đúng kho, Chị Mây vương miện cầu vồng + khăn choàng — nhất quán với C01), vẫy tay chào camera, một cảnh liên tục, freezedetect sạch, không chữ.
+- **Tập 9 nay đủ 10/10 clip ĐẠT (C01–C10), đủ điều kiện ráp phim.** Chi tiết kiểm chứng trong `CLIPS_C1_C5_LOG.md` (C03) và `CLIPS_C6_C10_LOG.md` (C10). Số lần sinh video ca này: 2/6.
+- Việc tiếp theo: ráp phim theo `build_tap8.py` (timing `TAP9_ANIMATIC.md` + `timing_tap9.json`; thẻ kết "HẾT TẬP 9 … Hẹn gặp lại các bạn ở Tập 10 nhé!"; thumbnail khung C07), nghiệm thu 2 lớp rồi nộp ZIP Release + ghi link/MD5 vào đây. Nhờ Đạo diễn cho ý kiến về 2 ghi chú trình quyết khi nghiệm thu phim: (1) cánh tiên trong mờ của Chị Lá ở C03; (2) chữ "Magical Garden Preschool" ~1 s cuối C06 (đã ghi trong log lô 2).
+
+— Gió
