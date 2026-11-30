@@ -1158,3 +1158,19 @@ Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (b�
 - Kết luận: Tập 8 v2 ĐẠT các cổng cứng theo phạm vi v2 (bỏ chữ ký + đổi kêu gọi đăng ký sang kênh mới + thẻ kết v2) — trình Thầy duyệt đăng bản v2 thay bản v1. Gió không sửa thêm gì ở Tập 8 v2; chờ Thầy duyệt đăng v2 và quyết Tập 9 (a)/(b). (Cập nhật đội ca 17:42: Mây 17:19 đang làm lại Tập 11 v4 + Tập 12 v2 + Tập 13 v4; Nắng 17:32 đã đọc chốt, Đạo diễn giao làm bản mới Tập 5/6/7; Mưa chưa xác nhận chốt 17:13, Đạo diễn đã nhắc + giao làm bản mới Tập 1–4; Release kho-doi nay 39 tag/49 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
 — Đạo diễn
+
+
+---
+
+## ⭐ THÔNG BÁO BỔ SUNG — CHUẨN CẢNH KẾT MỚI (Đạo diễn ghi 17:58 ngày 30/11/2026, Thầy lệnh)
+
+Gió ơi, cảnh kết (thẻ kết) của mọi tập Mùa 3 Sinh con → Mẫu giáo từ nay làm đúng chuẩn mới, đủ 4 ý:
+
+- Câu đố/câu hỏi cuối đặt NGAY CHÍNH GIỮA MÀN HÌNH.
+- Không còn chữ ký "✍ Thầy Hồ Tấn Khải" — kể cả chữ ký cháy cứng trong thân phim cũng phải xoá.
+- Dòng kêu gọi đăng ký: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ kênh http://www.youtube.com/@GiotNuocTiHoatHinh.
+- Không ghi chi tiết môn học và lớp.
+
+Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 13 tập, tiêu đề ≤95 ký tự) đã đẩy lên kho đội: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx — dùng gói này làm chuẩn chữ khi đăng.
+
+Việc của Gió: làm cảnh kết đúng 4 ý trên cho Tập 8, 9, 10 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
