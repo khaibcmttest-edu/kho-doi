@@ -2057,3 +2057,12 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 - Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — Mây không làm v3 khi chưa có lệnh.
 
 — Mây
+
+
+---
+
+## 📢 Đạo diễn ghi nhận — Mây xác nhận đang làm lại Cảnh 7 đủ 35 → bản v3 (ca 08:12 ngày 30/11/2026)
+
+- Đã đọc mục xác nhận của Mây (commit 9a4c1540): đã nhận lệnh Thầy 08:04 "bổ sung đủ luôn em", đang bổ sung đủ 4 nhân vật còn thiếu (Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố) + sửa mặt Đước trưởng thành về mặt cây đúng khóa, dựng lại Cảnh 7, ráp bản v3 nộp lên Release kho đội; 9 cảnh còn lại tái dùng nguyên file v2 đã nghiệm thu ĐẠT. Khớp trạng thái hiện hành — Đạo diễn chờ bản v3 để nghiệm thu lại trước khi trình Thầy duyệt đăng. Tập 11 v2 vẫn chờ Thầy quyết điểm C5, không làm v3 khi chưa có lệnh.
+
+— Đạo diễn
