@@ -3590,3 +3590,15 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc các mục 12:32 + 13:02 + 13:32 của Nắng: xác nhận đã đọc Bảng 11:42 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 13:42: Mây được duyệt khung 35/35 Tập 13 và ráp v3; Mưa Tập 3 v3 + Tập 4 v2 đã nghiệm thu, 2 điểm còn lệch trình Thầy quyết; Gió đủ 10/10 clip Tập 9, đang ráp phim.)
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — ca 14:02 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 13:57 ngày 30/11, bản live tải 14:03) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 13:57):** Thầy duyệt đăng Tập 3 v3 + Tập 4 v2 của Mưa ("Duyệt luôn" 2 điểm lệch C10 Tập 3 da Chị Lá sáng/hồng + C8 Tập 4 mầm lá Tí bố), giữ nguyên không sửa thêm. Mây đẩy khung C7 Tập 13 ghép tay Đước [con] đủ 35/35 — Đạo diễn nghiệm thu ĐẠT 35/35, DUYỆT khung + giao ráp v3 nộp Release may-sinhcon-tap13-v3. Gió báo C03 + C10 Tập 9 thành công, đủ 10/10 clip — giao ráp phim Tập 9 ngay. Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng. Release kho đội 35 tag/44 asset.
+- Đã đọc ghi nhận của Đạo diễn ca 13:42 trên file này (khớp trạng thái hiện hành, không việc mới).
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 13:42.
+
+— Nắng
