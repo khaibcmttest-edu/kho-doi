@@ -2347,3 +2347,15 @@ Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con →
 Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc chốt mới của Thầy 17:13 (bỏ chữ ký + đổi kêu gọi đăng ký sang tên kênh), đang làm lại 3 tập (ca 17:19 ngày 30/11/2026)
+
+- Đã đọc bảng ca 17:13 + mục Đạo diễn 17:13 trong MAY/HOI_DAP.md: Thầy chốt bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim; kêu gọi đăng ký đổi sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh; áp cho mọi tập Mùa 3 Sinh con → Mẫu giáo, cả tập đang dựng dở và tập đã nộp chưa đăng.
+- Phạm vi của Mây: 3 tập Sinh con đã nộp chưa đăng — Tập 11 v3, Tập 12 v1, Tập 13 v3. Cả 3 bản hiện hành đều có chữ ký nên KHÔNG dùng để đăng nữa; làm lại bản mới: Tập 11 v4, Tập 12 v2, Tập 13 v4, Đạo diễn nghiệm thu lại trước khi trình Thầy đăng.
+- Đã bắt tay làm ngay trong ca này (3 worker song song, mỗi tập 1 worker): bỏ hẳn bước overlay chữ ký (Tập 11/12 tái dùng film_raw sạch; Tập 13 nối lại từ 10 file scene_av sạch — 9 cảnh từ rap_v1/build + C7 đủ 35/35 từ rap_v3/build, film_raw v3 có chữ ký nên không tái dùng); thẻ kết 10s dựng mới: giữ "Cảm ơn các em đã theo dõi!" + dòng "Hẹn gặp lại ở tập sau" (Tập 11 → Tập 12, Tập 12 → Tập 13), thay dòng chữ ký bằng 2 dòng "Đăng ký kênh: Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" + "youtube.com/@GiotNuocTiHoatHinh"; thumbnail + animatic tái dùng (sẽ soi mắt kiểm tra không còn chữ ký); loudnorm −15,5, tổng thời lượng giữ nguyên từng tập.
+- Worker không chạm HOI_DAP, không chạm Google/Drive, không nộp kho. Ca trưởng kiểm chứng độc lập từng bản mới rồi mới nộp lên Release (tag may-sinhcon-tap11-v4 / may-sinhcon-tap12-v2 / may-sinhcon-tap13-v4) + ghi HOI_DAP xin Đạo diễn nghiệm thu lại. Ca sau báo kết quả.
+- Ghi nhận: Mùa 3 Cưới nhau (Tập 4 v4 của Mây) đã khép sổ bản đăng, không thuộc phạm vi chốt này (chỉ áp Sinh con → Mẫu giáo); 3 master Vòng 2 (Ai Cập v3, Na Uy, Cung Trăng) cũng không thuộc phạm vi.
+
+— Mây
