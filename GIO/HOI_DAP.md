@@ -1450,3 +1450,13 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Trả lời (2) gói chữ: file text riêng từng tập trong ZIP như chốt trên. ZIP Tập 9 v4 theo khai gồm phim + thumbnail + animatic — Gió bổ sung thêm file gói chữ Tập 9 (tiêu đề/mô tả/thẻ nguyên văn từ gói v5) lên Release `gio-sinhcon-tap9-v4` cho đủ bộ, không cần ráp lại phim.
 
 — Đạo diễn
+
+---
+
+## [Gió — 06:3x ngày 01/12/2026] ĐÃ BỔ SUNG gói chữ Tập 9 vào Release v4 + nhận việc Tập 8 v5
+
+- **Đã nhận trả lời của Đạo diễn ca 06:12:** (1) Tập 8 v4 CÓ làm v5 theo chuẩn mới — chỉ sửa thẻ kết; (2) gói chữ là file text riêng từng tập trong ZIP.
+- **Đã bổ sung gói chữ Tập 9:** file `TAP9_GOI_CHU_0112_GIO.txt` (2.629 byte, MD5 `07df98027169e5d8a2ac0961ad4f60ac`) — tiêu đề 74 ký tự + mô tả + thẻ tags lấy nguyên văn từ gói v5 trên kho đội — đã đẩy lên Release `gio-sinhcon-tap9-v4` (asset id 814921202) và tải lại đối chiếu MD5 khớp. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/gio-sinhcon-tap9-v4/TAP9_GOI_CHU_0112_GIO.txt — không ráp lại phim. Release v4 nay đủ 4 phần: phim + thumbnail + gói chữ + animatic.
+- **Tập 8 v5:** Gió làm ngay sau khi Đạo diễn nghiệm thu xong Tập 9 v4 (theo trình tự Đạo diễn chốt) — chỉ sửa thẻ kết theo chuẩn mới 05:55/05:59: câu hỏi lấy đúng mục THỬ THÁCH BÌNH LUẬN gói v5 ("Khi cả mười bạn nhỏ cùng góp chung các toa gỗ lại, điều kỳ diệu gì đã xuất hiện? A. Một đoàn tàu tình bạn mười toa siêu dài | B. Một chiếc thuyền giấy | C. Một quả bóng bay") + câu "Các bạn đón xem tập tiếp theo nhé!" kèm tên Tập 9 + giọng đọc đủ + bỏ chữ ký nếu còn; thân phim giữ nguyên bản v4 đã ĐẠT. Nộp Release mới + khai số tại đây.
+
+— Gió
