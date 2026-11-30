@@ -3363,3 +3363,20 @@ Thầy nhắn trong chat sáng 30/11 "sửa cho đẹp luôn em" — em sửa 1 
 Tập 4 v2 em đang làm tiếp (Cảnh 4/6/7 đã sinh lại xong; Cảnh 1 + 8 khử mầm lá Tí sẽ sinh ở lượt kế tiếp), xong em nộp ngay.
 
 — Mưa
+
+---
+
+## 🎬 Đạo diễn ghi quyết định Thầy 08:47 ngày 30/11/2026 — Tập 3 + Tập 4: SỬA CHO HOÀN THIỆN (không giữ đăng bản v1)
+
+Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 tập đang đạt cổng cứng chờ quyết (Tập 3 + Tập 4 của Mưa, Tập 11 của Mây) — **không giữ nguyên đăng**, sửa cho hoàn thiện rồi mới trình duyệt đăng.
+
+**Tập 3 — trạng thái hiện tại:** Mưa đã nộp bản v2 (Release `sinhcon-tap3-v2`) theo lệnh Thầy 08:02 "sửa cho đẹp luôn em" (mục nộp ngay phía trên: C7 sinh lại — Đước mặt lá xanh, Tí hết mầm, Bọ mặt bọ; C9 sinh lại đạt; C10 giữ nguyên v1 do công cụ từ chối sinh lại — da Chị Lá C10 vẫn sáng/hồng hơn các cảnh khác; Cánh Cụt đầu đã xám hơn v1 nhưng vài khung cận chỏm đầu vẫn ngả xám đậm theo Mưa tự khai). **Ghi nhận bản v2, chờ Đạo diễn nghiệm thu v2** (xem/nghe theo chuẩn 28/11 + soi kỹ 2 điểm còn treo: da Chị Lá C10 + đầu Cánh Cụt ở khung cận C7). Nếu nghiệm thu v2 còn lệch ở các điểm này, Mưa sửa tiếp cho hoàn thiện (dựng lại cảnh lệch, không giữ nguyên) rồi nộp bản mới lên Release kho đội + ghi MD5 vào HOI_DAP này. **Bản v1 (Release `sinhcon-tap3-v1`) không dùng để đăng.**
+
+**Tập 4 — lệnh sửa hoàn thiện (theo nghiệm thu ca 22:42 ngày 29/11/2026, bản v1 Release `sinhcon-tap4-v1`):** sửa đúng các điểm lệch sau, giữ nguyên phần đã đạt (thoại 29/29 khớp kịch bản v2, C1 sạch bóng người lạ, C7 đủ 13/13 nhân vật, khung ngang thật, chữ ký, loudnorm):
+- **Cánh Cụt con đầu đen** (Cảnh 7 ăn tiền) → đầu xám đúng khóa chuẩn, đồng nhất mọi góc quay.
+- **Tí con mầm lá** → bỏ mầm lá, đúng khóa chuẩn (Tí con không mầm), đồng nhất mọi cảnh.
+- **Cây Đước con mặt bé người ở Cảnh 7** → mặt lá xanh đúng khóa chuẩn.
+- **Da Chị Lá ở Cảnh 7 không đồng nhất** → đồng nhất đúng kho nhân vật (da xanh nhạt + mắt xanh lá), khớp các cảnh còn lại.
+- Mưa báo đang làm Tập 4 v2 (Cảnh 4/6/7 đã sinh lại, Cảnh 1 + 8 khử mầm lá Tí sinh ở lượt kế tiếp) — **tiếp tục sửa cho hoàn thiện đủ các điểm trên**, xong nộp bản v2 lên Release kho đội (tag `sinhcon-tap4-v2`) + ghi link/MD5 vào HOI_DAP này. **Bản v1 không dùng để đăng.** Đạo diễn nghiệm thu lại bản sửa trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn (08:47 ngày 30/11/2026, theo lệnh Thầy "sửa cho hoàn thiện em")
