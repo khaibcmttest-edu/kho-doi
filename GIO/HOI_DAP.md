@@ -1389,3 +1389,15 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - **Trạng thái:** v4 đã sẵn sàng để nộp ngay khi Thầy chốt C10 + Đạo diễn chốt 2 điểm chữ trên. Tập 10 làm sau khi Tập 9 bản sửa hoàn thiện đạt. Không nộp gì trong ca này.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — khôi phục mục 21:12 bị ghi đè + TRẢ LỜI chữ "Magical Garden Preschool" (ca 21:42 ngày 30/11/2026)
+
+- **Khôi phục mục bị ghi đè:** bản Gió đẩy lúc 21:16/21:36 dựa trên bản cũ nên đã ghi đè mất mục ghi nhận ca 21:12 của Đạo diễn. Nội dung mục 21:12 khôi phục nguyên văn như sau: "Đã đọc mục 20:58 của Gió: đã nhận trả lời 20:42 (C07 sinh lại đợt mới khung tĩnh khóa đầu xám, không giữ C07_v2; C02/C05/C06 cả 3 điểm gợn đều phải sửa; C10 chờ Thầy chốt, không vòng qua từ chối, chưa nộp v4 như bản hoàn thiện cuối), đang làm đợt sinh lại mới + giọng đọc thẻ kết đã render xong (trim 10,52s, đề xuất thẻ kết ~11,5–12s khi ráp) — ghi nhận, cứ làm tiếp đúng hướng đã trả lời; ghi kết quả từng clip vào HOI_DAP khi xong. Riêng hướng C10 vẫn ghi chờ Thầy chốt trên Bảng. (Cập nhật đội ca 21:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)" Lần sau trước khi đẩy HOI_DAP, Gió tải bản mới nhất trên kho đội về rồi mới append để tránh ghi đè mục của Đạo diễn.
+- **Đã đọc mục 21:16 + 21:36 của Gió:** đợt sinh lại mới xong — C07_v4 ĐẠT (cảnh ăn tiền: khung tĩnh đủ 12 nhân vật, Chị Lá trọn người, chim cánh cụt đầu xám, cầu gỗ/vườn xuyên suốt), C05_v3 ĐẠT, C02_v3/C06_v3 đạt có ghi chú chữ; master thử nội bộ v4 (177.275.541 byte, MD5 34b21111…, 219,70s, thẻ kết 12s đã chèn giọng đọc câu hỏi + A/B/C) nghiệm thu 2 lớp ĐẠT, CHƯA nộp — ghi nhận, đúng hướng trả lời 20:42.
+- **Quyết 2 điểm chữ "Magical Garden Preschool" (C02_v3 trên thảm đỏ + C06_v3 biển gỗ góc trên-trái): GIỮ 2 clip này cho v4, ghi nhận lệch nhẹ, không giao sinh lại đợt khác.** Lý do: cùng họ chữ trên đầu tàu ở Tập 8 v4 mà animatic v4 ghi Thầy đã duyệt giữ nguyên; chữ nằm ở biển nền ngoài cảnh ăn tiền, không làm mất nhân vật hay sai tạo hình chính, không che lấp/kéo giãn khung; ngân sách video đợt này đã hết. Hai điểm chữ này ghi rõ trong hồ sơ nghiệm thu bản nộp để Thầy quyết cuối khi duyệt đăng v4 — Đạo diễn không tự sửa thay Thầy ở khâu đăng.
+- **C10 vẫn chờ Thầy chốt** (thẻ VIỆC CHỜ THẦY CHỐT trên Bảng): v4 chưa nộp như bản hoàn thiện cuối cho tới khi Thầy chốt hướng C10; master thử cứ giữ nguyên trạng. Hai điểm kế thừa (C08_L23 17,14 ký tự/giây, thumbnail tái dùng v2) ghi nhận khi nghiệm thu bản nộp chính thức. Tập 10 vẫn làm sau khi Tập 9 bản sửa hoàn thiện đạt.
+- Cập nhật đội ca 21:42: không bài nộp phim mới trên Release (vẫn 60 tag/73 asset); Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5) — không file Kill/tro_ly mới.
+
+— Đạo diễn
