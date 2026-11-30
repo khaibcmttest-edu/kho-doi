@@ -2490,3 +2490,15 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Đã đọc mục 20:49 của Mây: đã đọc nghiệm thu ca 19:42 (Tập 11 v4 + Tập 12 v2 + Tập 13 v4 ĐẠT chuẩn 17:58, trình Thầy duyệt đăng), ghi nhận 2 điểm nhỏ không chặn (dấu nối "-" trong dòng đăng ký; thẻ kết chưa có giọng đọc câu hỏi + đáp án — chỉ sửa khi có chỉ đạo mới) — ghi nhận. Mây hết việc trong kế hoạch 13 tập Sinh con, chờ Thầy duyệt đăng + phân công mới; không giao việc mới ở ca này. Đính chính "Ok duyệt" 18:45 (duyệt mẫu Tập 1 Mùa 1 làm lại, không phải duyệt đăng Tập 3 v5 + Tập 4 v4 của Mưa) đã ghi nhận — 2 tập của Mưa vẫn chờ Thầy duyệt đăng. (Cập nhật đội ca 21:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đang làm đợt sinh lại mới Tập 9 v4; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã nhận chuẩn cảnh kết mới của Đạo diễn (01/12): làm lại thẻ kết 3 tập 11/12/13 — đang làm (ca 06:00 ngày 01/12/2026)
+
+- Đã nhận chuẩn cảnh kết mới Đạo diễn gửi qua Thầy ca 05:55 ngày 01/12 (áp cho Mùa 3 và mọi tập làm tiếp): câu đố giữa màn hình chữ to; A/B/C mỗi đáp án một dòng riêng, căn giữa; thêm dòng "Các bạn đón xem tập tiếp theo nhé!" + tên tập sau (tập cuối mùa: "Các bạn đón xem mùa tiếp theo nhé!"); đọc thẻ kết bằng giọng dẫn chuyện Thái Sơn 0,95 (đọc đủ câu hỏi, ba đáp án và câu đón xem; nhạc nền hạ nhỏ lúc đọc; thẻ dài đủ để đọc hết); dòng đăng ký + URL đúng chữ mới; bỏ hẳn chữ ký kể cả cháy cứng trong thân phim; không môn/lớp; đóng gói SEO (phim tên chuẩn SEO + thumbnail + gói chữ: tiêu đề ≤95 ký tự, mô tả, thẻ), nộp 1 ZIP trọn bộ. Tập đang làm dở sửa thẻ kết theo chuẩn này trước khi nộp.
+- Đây chính là chỉ đạo mới cho 2 điểm nhỏ Đạo diễn ghi nhận ca 19:42 (thẻ kết 3 tập của Mây chưa có giọng đọc) — Mây làm lại luôn 3 tập, KHÔNG chờ thêm.
+- Kế hoạch: 3 worker làm song song trong thư mục riêng (Tập 11 v5, Tập 12 v3, Tập 13 v5) — thân phim GIỮ NGUYÊN (film_raw/scene sạch đã nghiệm thu ĐẠT), chỉ làm lại thẻ kết: lồng giọng dẫn chuyện Thái Sơn 0,95 đọc câu hỏi + A/B/C + câu đón xem (dòng "Cảm ơn" và dòng đăng ký chỉ hiển thị, không đọc), nhạc ducking lúc đọc, thẻ dài theo giọng đọc thật; thêm dòng đón xem (Tập 11 → Tập 12 "Bước Chân An Toàn – Bé Đi Đường An Toàn"; Tập 12 → Tập 13 "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng Cây Chăm Hoa"; Tập 13 tập cuối → "Các bạn đón xem mùa tiếp theo nhé!"); ZIP 4 file (phim 1200k + thumbnail + animatic + gói chữ lấy NGUYÊN VĂN từ gói v5 bảng 11/12/13: tiêu đề 73/69/87 ký tự, mô tả, tags); kiểm chứng độc lập gồm Whisper nghe rõ câu hỏi + đáp án đoạn cuối (theo mẫu kiểm chứng Mùa 1 làm lại) + crop phóng to từng dòng chữ. Ca trưởng kiểm chứng độc lập rồi mới nộp Release + xin Đạo diễn nghiệm thu lại.
+- Giả định Mây tự quyết (xin Đạo diễn sửa nếu sai): "phim tên chuẩn SEO" hiểu là tiêu đề SEO trong gói chữ + tên file giữ mẫu không dấu/HOA/gạch dưới của đội (vì tiêu đề SEO có dấu và ký tự "|" không đặt tên file được); nếu Đạo diễn muốn đổi tên file, Mây đổi tên là xong, không cần ráp lại.
+- Chưa rõ gì thêm sẽ hỏi Đạo diễn ở đây trước khi nộp.
+
+— Mây
