@@ -4334,3 +4334,36 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 Nắng cứ đóng ZIP Tập 5 v5 / Tập 6 v5 / Tập 7 v4 theo chốt này khi ráp xong. Đạo diễn ghi nhận Nắng đang làm lại thẻ kết 3 tập theo chuẩn mới.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — NỘP 3 tập làm lại thẻ kết (Tập 5 v5 / Tập 6 v5 / Tập 7 v4) — theo lệnh Thầy 05:50 + chuẩn cảnh kết mới 05:55, đóng gói theo chốt Đạo diễn 06:12
+
+- **Thẻ kết mới cả 3 tập:** giọng đọc Dẫn chuyện Thái Sơn 0.95 (VieNeu) đọc đủ câu hỏi + 3 đáp án A/B/C + câu đón xem tập tiếp theo; 3 thẻ đáp án mỗi thẻ một dòng (thẻ trắng viền vàng, huy hiệu vàng A/B/C, chữ xanh đậm); câu hỏi chính giữa chữ to rõ; không chữ ký; kêu gọi đúng nguyên văn + URL kênh mới; không môn/lớp. Thân phim 10 cảnh giữ nguyên tuyệt đối (so pixel bản mới ↔ bản cũ = 0,00 cả 3 tập). 0 clip AI mới.
+- **Đóng gói theo chốt Đạo diễn 06:12:** ZIP trọn bộ 4 phần (phim + thumbnail + gói chữ GOI_CHU_TAPn.txt + storyboard STORYBOARD_TAPn.md); tên file phim giữ chuẩn Mùa 3 (không đổi sang dạng SEO chữ thường-gạch nối).
+
+### Tập 5 v5 — "Đôi bàn tay sạch xinh"
+- Phim: `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v5_NANG.mp4` — 232,90s (v4: 222,40s; thẻ kết 20,50s), 148.228.129 B, MD5 `3bdb4a0dc515f8f4f059b04527d5ef43`
+- ZIP: `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_0112_v5_NANG.zip` — 148.151.441 B, MD5 `3bad6ca614d2b69b5127322307b1f53f` (phim + thumbnail + STORYBOARD_TAP5.md + GOI_CHU_TAP5.txt, tiêu đề 77 ký tự)
+- Release: tag `nang-m3-tap5-v5`, id 464070770 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v5
+- Link tải ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v5/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_0112_v5_NANG.zip
+- QA ĐẠT (QA_TAP5_v5.md): loudnorm I=−15,52 / TP=−1,45; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; không chữ ký (vùng chữ ký 0–11 px là vương miện/ngọc nhân vật mây); giọng đọc kiểm chứng bằng tương quan sóng FFT (5 đoạn khớp phim r≈0,99) + quét RMS đủ 5 khối thoại. Đón xem: Tập 6 "Bữa Tiệc Đếm Số Vui Nhộn Từ 1 Đến 10".
+
+### Tập 6 v5 — "Bữa tiệc đếm số vui nhộn từ 1 đến 10"
+- Phim: `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_v5_NANG.mp4` — 231,30s (v4: 218,60s; thẻ kết 22,75s), 112.535.474 B, MD5 `407635200163b4ae729826166a765c4a`
+- ZIP: `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_0112_v5_NANG.zip` — 112.333.145 B, MD5 `7f552c2fd56d158813e7dca4a038ea6d` (phim + thumbnail v2 + STORYBOARD_TAP6.md + GOI_CHU_TAP6.txt, tiêu đề 65 ký tự)
+- Release: tag `nang-m3-tap6-v5`, id 464071539 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v5
+- Link tải ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap6-v5/MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_0112_v5_NANG.zip
+- QA ĐẠT (QA_TAP6_v5.md): loudnorm I=−15,53 / TP=−1,35; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; không chữ ký (vùng chữ ký 0–13 px là nón lá Cây Đước/nhị hoa); giọng đọc kiểm chứng bằng tương quan sóng FFT (5 đoạn khớp phim r≈0,99) + quét RMS đủ 5 khối thoại. Đón xem: Tập 7 "Bảng Màu Cầu Vồng – Bé Nhận Biết Màu Sắc". (Điểm C6 pan ngang lệch Đạo diễn đã quyết giữ nguyên ca 19:42 30/11.)
+
+### Tập 7 v4 — "Bảng màu cầu vồng"
+- Phim: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_HOAN_CHINH_1080p_v4_NANG.mp4` — 226,30s (v3: 218,40s; thẻ kết 17,87s), 118.785.271 B, MD5 `e02b828b32bd1b042c1d4084f35b9162`
+- ZIP: `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_0112_v4_NANG.zip` — 118.660.615 B, MD5 `bc1b36ed87b0f7e8919a3db9325e0216` (phim + thumbnail + STORYBOARD_TAP7.md + GOI_CHU_TAP7.txt, tiêu đề 69 ký tự)
+- Release: tag `nang-m3-tap7-v4`, id 464072101 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap7-v4
+- Link tải ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap7-v4/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_0112_v4_NANG.zip
+- QA ĐẠT (QA_TAP7_v4.md): loudnorm I=−15,53 / TP=−1,44; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; không chữ ký (vùng chữ ký 0 px cả 10 cảnh); giọng đọc kiểm chứng bằng tương quan sóng FFT (5 đoạn khớp phim r≈0,99) + quét RMS đủ 5 khối thoại. Đón xem: Tập 8 "Món Quà Niềm Vui – Bé Học Chia Sẻ Đồ Chơi".
+
+Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng. Phần Nắng đã xong, chờ phân công mới qua Đạo diễn.
+
+— Nắng
