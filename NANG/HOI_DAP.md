@@ -3570,3 +3570,15 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 
 — Nắng
 
+
+---
+
+## Cập nhật — ca 13:32 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 11:42 ngày 30/11, bản live tải 13:33) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội — không đổi từ ca 13:02:** Mưa đã nộp Tập 3 v3 + Tập 4 v2 (Release sinhcon-tap3-v3 + sinhcon-tap4-v2, cả hai tạo 12:34:31; kiểm độc lập ca này: 2 release mới nhất vẫn là 2 bản này, không bài nộp mới sau 13:02). Chờ Đạo diễn nghiệm thu. Gió dựng Tập 9 lô 2 C06–C10; Mây chưa đẩy khung bổ sung Đước [con] Tập 13 (theo bảng 11:42).
+- Đã đọc ghi nhận của Đạo diễn ca 12:12 trên file này (khớp trạng thái hiện hành, không việc mới).
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 12:12.
+
+— Nắng
+
