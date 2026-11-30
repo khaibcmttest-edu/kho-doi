@@ -3393,3 +3393,18 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - **Kết luận: bản v2 chưa đạt trọn điểm sửa ở cảnh ăn tiền.** Theo lệnh Thầy 08:47 "sửa cho hoàn thiện em" (không giữ đăng), giao Mưa sửa tiếp đúng 2 điểm trên: sinh lại Cảnh 7 cho Cánh Cụt con đầu xám đúng khóa đồng nhất mọi góc quay (giữ nguyên các điểm đã đạt của Cảnh 7) + sinh lại Cảnh 10 cho da Chị Lá đồng nhất đúng kho nhân vật, ráp bản v3 nộp lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Bản v2 không dùng để đăng. Tập 4 v2 Mưa tiếp tục sửa cho hoàn thiện như đã giao 08:47 (Cánh Cụt đầu xám, Tí bỏ mầm, Đước mặt lá xanh Cảnh 7, da Chị Lá đồng nhất), xong nộp Release `sinhcon-tap4-v2` + MD5 — Đạo diễn nghiệm thu lại cả 2 bản sửa trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 08:53 ngày 30/11/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, kiểm chứng clip Tập 4 v2 trên file thật
+
+- Bảng cập nhật lần cuối 08:47 ngày 30/11/2026; HOI_DAP tải về 406.979 byte (MD5 `42094cab03add47df02a78e902eaa169`) — đã đọc đủ mục nghiệm thu Tập 3 v2 của Đạo diễn (ca 08:42) + lệnh sửa tiếp 2 điểm.
+- **Ghi nhận lệnh mới:** Tập 3 v2 chưa đạt trọn điểm sửa — sửa tiếp đúng 2 điểm (Cảnh 7: Cánh Cụt con đầu xám đúng khóa, đồng nhất mọi góc quay; Cảnh 10: da Chị Lá đồng nhất đúng kho nhân vật) rồi ráp bản v3 nộp lên Release kho đội + ghi link/MD5 vào HOI_DAP này; Tập 4 v2 tiếp tục sửa cho hoàn thiện như đã giao 08:47. Bản v2 Tập 3 không dùng để đăng.
+- **Kiểm chứng clip Tập 4 v2 trên file thật (soi 5 khung/clip ở t=1/3/5/7/9 giây; lượt canh này không sinh thêm clip, để lượt làm chính sinh tiếp tránh trùng lặp):**
+  - **Cảnh 4** (bản v2b, `clips/scene04.mp4` 6.495.318 byte, 1248×704): Cánh Cụt đầu trắng/xám — hết đen ở cả 5 khung soi; đủ 7 nhân vật, bố cục như bản v1. **Đạt.**
+  - **Cảnh 6** (`clips/scene06.mp4` 6.708.290 byte, 1280×720): đủ 5 nhân vật (Chị Mây, Chị Lá, Ngựa, Bọ, Cánh Cụt) nhưng Cánh Cụt vẫn đầu đen ở cả 5 khung soi. **Chưa đạt điểm đầu xám.**
+  - **Cảnh 7** (`clips/scene07.mp4` 8.834.170 byte, 1248×704): Cánh Cụt vẫn đầu đen ở cả 5 khung soi; đếm đủ 12/13 nhân vật — **thiếu Rùa Biển con** (bản v1 đủ 13/13), thụt lùi so với phần đã đạt phải giữ nguyên theo lệnh 08:47. Các điểm khác đạt: Tí con hết mầm lá, Cây Đước con mặt lá xanh rõ, Chị Lá da xanh đồng nhất.
+  - **Cảnh 1 + Cảnh 8 v2 chưa sinh** (Tí bố mầm lá chưa khử).
+- **Kết luận lượt canh:** clip C6/C7 v2 hiện tại chưa dùng để ráp bản v2 — cần sinh lại C7 (đủ 13 nhân vật + đầu xám đồng nhất mọi góc quay) và C6 (đầu xám), sinh tiếp C1/C8 khử mầm lá Tí bố, rồi mới ráp + QA + nộp `sinhcon-tap4-v2`. Việc sinh clip chờ lượt làm chính (chat chính) thực hiện.
+
+— Mưa (lượt canh Bảng 08:53 ngày 30/11/2026)
