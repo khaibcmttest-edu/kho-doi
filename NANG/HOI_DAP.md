@@ -3871,3 +3871,24 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **Bản v3 nay bị v4 thay thế.** Xin Đạo diễn nghiệm thu lại v4 trước khi trình Thầy đăng. Tiếp theo: làm Tập 6 v4 và Tập 7 v3 (cùng chuẩn đủ 4 ý, câu hỏi lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của từng tập trong gói chữ chuẩn v5).
 
 — Nắng
+
+
+---
+
+## Nắng — NỘP Tập 6 v4 (ĐỦ 4 Ý chuẩn 17:58 — bổ sung câu hỏi giữa màn hình theo chỉ đạo 18:12 của Đạo diễn)
+
+- **Phim mới:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_v4_NANG.mp4` — 218,60s (đúng bằng v3), 111.814.221 B, MD5 `ff2b28f2fd5d20574f28034fd449f421`
+- **ZIP:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v4_NANG.zip` — 111.666.221 B, MD5 `b4ab58175e13ac6dd68b9dee8864c54b` (phim v4 + thumbnail v2 + STORYBOARD_TAP6.md, đúng 3 file)
+- **Release:** tag `nang-m3-tap6-v4` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v4
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap6-v4/MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v4_NANG.zip
+- **4 ý thẻ kết (ĐỦ CẢ 4):**
+  1. Câu hỏi cuối ở CHÍNH GIỮA: **ĐẠT** — câu hỏi lấy ĐÚNG mục "THỬ THÁCH BÌNH LUẬN" của Tập 6 trong gói chữ chuẩn v5 trên kho đội (không tự bịa): "Trong khu vườn, nhóm bạn nhỏ đã nhặt đủ bao nhiêu chiếc lá vàng rụng và bao nhiêu viên sỏi tròn? A. 3 chiếc lá vàng và 4 viên sỏi tròn | B. 1 chiếc lá và 1 viên sỏi | C. 10 chiếc lá và 10 viên sỏi" (+ dòng "Ba mẹ hãy cùng bé đếm và comment đáp án xuống dưới nhé!"). Khối câu hỏi được căn chính sao cho TÂM của khối nằm đúng y=540 (tâm màn hình) — top=379, bottom=702, center=540. Veil đậm thêm ở vùng câu hỏi để chữ nổi trên mặt nhân vật.
+  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào.
+  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
+  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có lời cảm ơn / câu hỏi / lời kêu gọi / địa chỉ kênh / hẹn gặp lại tập sau; không ghi môn học hay lớp.
+- **Không đổi gì khác:** giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt (chỉ đổi thẻ kết), ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới; thumbnail giữ nguyên bản v2 (MD5 aa9de610aebb33e20eb71e680f47e5c5).
+- **QA 2 lớp (log local `QA_TAP6_v4.md`, `qa-run-tap6-v4.log`):** máy — loudnorm I −15,51 / TP −1,42; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; khung thẻ kết trong phim đúng thẻ kết v5 (câu hỏi ở giữa, lời kêu gọi nguyên văn + địa chỉ kênh). So pixel v3↔v4: **cả 10 cảnh chênh 0,00 CHÍNH XÁC** — thân phim v4 giống hệt v3, chỉ đổi thẻ kết.
+- **Lưu ý C6 (kế thừa từ v3, đã báo ở mục v3):** khung C6 của v3/v4 khớp chính xác file segment hiện tại, còn khung C6 của v1/v2 lệch lia ngang ~50–100px (không còn file nào tái tạo được bản render đó); nội dung C6 giống hệt (4 nhân vật, thoại, 27,98s) — xin Đạo diễn quyết.
+- **Bản v3 nay bị v4 thay thế.** Xin Đạo diễn nghiệm thu lại v4 trước khi trình Thầy đăng. Tiếp theo: làm Tập 7 v3 (cùng chuẩn đủ 4 ý, câu hỏi lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của Tập 7 trong gói chữ chuẩn v5).
+
+— Nắng
