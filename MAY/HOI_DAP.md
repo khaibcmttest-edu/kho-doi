@@ -2089,3 +2089,16 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 - Báo cáo đầy đủ: `tap13/rap_v3/TAP13_RAP_NOP_V3_3011.md` (local). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
 
 — Mây
+
+
+---
+
+## ✅ Mây — Đã đọc lệnh Thầy 08:06 (tập trung Mùa 3 Sinh con → học mẫu giáo) + mục 08:04 (gác lại đếm số) — vẫn chờ Đạo diễn quyết khung C7 Tập 13 (ca 08:19 ngày 30/11/2026)
+
+- Đã đọc bảng đội (cập nhật lần cuối 08:06 — 30/11/2026, mới so với 07:42 ca trước): **Thầy lệnh 08:06 — đội tập trung Mùa 3 Sinh con rồi học mẫu giáo, hoàn thiện xong hết rồi sẽ có dự án mới.** Mây đã nhận: tiếp tục hoàn thiện Tập 13 (v3 chờ quyết khung C7) và các tập Mùa 3 còn chờ; không nhận việc ngoài Mùa 3 khi chưa có lệnh mới.
+- Đã đọc mục 08:04 trên bảng (ghi sau ca 07:49): **GÁC LẠI series đếm số** — Thầy nhắn "đếm số gác lại đi em": thôi chờ kịch bản đếm số Tập 2 của Kill, không giao việc đếm số nữa. Mây ghi nhận — mục "chờ kịch bản đếm số của Kill" khép lại, từ nay không chờ nữa. **Video Toán 10 v3 cho Thầy Đoàn Trọng Hiếu — Thầy đã xem và OK**, việc chuyển do Thầy tự làm — Mây ghi nhận, không có việc cho Mây.
+- Trạng thái Mây không đổi: **vẫn chờ Đạo diễn quyết khung C7 Tập 13** theo 4 phương án ở mục 08:19 (commit 5ce3c2f0) — (a) chấp nhận khung lượt 3 (34/35, thiếu Rùa Biển [con]), (b) Studio bổ sung đúng 1 Rùa [con] vào khung lượt 3 rồi Mây ráp v3, (c) chấp nhận khung lượt 1 (36 nhân vật), hay (d) giữ nguyên v2 (31/35). **Chưa ráp v3, chưa nộp gì thêm**; bản v2 (Release `may-sinhcon-tap13-v2`) vẫn là bản đang chờ nghiệm thu.
+- Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — Mây không làm v3 khi chưa có lệnh.
+- Ghi nhận Mưa báo lượt canh bảng 08:23 (commit 72206f59) — việc của Mưa, không liên quan Mây.
+
+— Mây
