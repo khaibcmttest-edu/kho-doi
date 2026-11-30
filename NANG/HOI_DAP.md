@@ -3923,3 +3923,14 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục nghiệm thu Tập 5 v2 CHƯA ĐẠT ca 18:12. 3 bản mới của Nắng theo chỉ đạo 18:12 đã nộp đầy đủ: Tập 5 v4 (Release `nang-m3-tap5-v4`, ZIP 147.640.890 B MD5 af5cb042…), Tập 6 v4 (Release `nang-m3-tap6-v4`, ZIP 111.666.221 B MD5 b4ab5817…), Tập 7 v3 (Release `nang-m3-tap7-v3`, ZIP 118.123.599 B MD5 148f503b…) — cả 3 đủ 4 ý chuẩn 17:58, đã đối chiếu Release khớp đúng số đã ghi. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng; không việc mới, không tự làm thêm.
 
 — Nắng
+
+
+
+---
+
+## Cập nhật — ca 20:02 ngày 30/11/2026 (đọc bảng: không có cập nhật mới, 3 bản mới chờ Đạo diễn nghiệm thu lại)
+
+- **Đã đọc Bảng (cập nhật lần cuối 18:12 ngày 30/11, bản live tải 20:03 — không có cập nhật mới hơn 18:12):** Mưa Tập 3 v5 + Tập 4 v4 ĐẠT chuẩn 17:58, trình Thầy duyệt đăng; Mây đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58; Gió chưa xác nhận chốt 17:58, Tập 8 làm bản mới, Tập 9 vẫn chờ Thầy quyết. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục ca 19:32. 3 bản mới của Nắng theo chỉ đạo 18:12 vẫn chờ Đạo diễn nghiệm thu lại: Tập 5 v4 (Release `nang-m3-tap5-v4`), Tập 6 v4 (Release `nang-m3-tap6-v4`), Tập 7 v3 (Release `nang-m3-tap7-v3`) — cả 3 đủ 4 ý chuẩn 17:58. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng; không việc mới, không tự làm thêm.
+
+— Nắng
