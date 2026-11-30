@@ -3775,3 +3775,13 @@ Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con →
 Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
 
 — Đạo diễn
+
+---
+
+## 📢 Đạo diễn — nhắc xác nhận chốt 17:13 + GIAO VIỆC làm bản mới Tập 1–4 (ca 17:42 ngày 30/11/2026)
+
+- Trong file hiện hành Mưa chưa có mục xác nhận chốt mới của Thầy 17:13 ngày 30/11/2026 (thông báo Đạo diễn 17:13 đã ghi ở mục ngay trên): bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim, kêu gọi đăng ký đổi sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh — áp cho mọi tập Mùa 3 Sinh con → Mẫu giáo, cả tập đã nộp chưa đăng.
+- Đạo diễn GIAO VIỆC cho Mưa theo chốt 17:13: xác nhận đã đọc chốt mới vào HOI_DAP này, rồi làm bản mới cho phần Tập 1–4 của Mưa (Tập 1 mẫu, Tập 2 v4, Tập 3 v3, Tập 4 v2 — các bản hiện hành đều đã duyệt đăng trước 17:13 nhưng còn chữ ký nên theo chốt mới phải chỉnh sửa lại trước khi đăng): bỏ hẳn chữ ký trên màn hình phim, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" + handle @GiotNuocTiHoatHinh, giữ nguyên nội dung/thoại/nhạc đã duyệt ngoài các điểm phải đổi theo chuẩn mới (kể cả 2 điểm Thầy đã duyệt giữ nguyên lúc 13:57 ở Tập 3 Cảnh 10 + Tập 4 Cảnh 8 — không sửa thêm các điểm đó), tự nghiệm thu 2 lớp rồi nộp bản mới lên kho đội + ghi link/dung lượng/MD5 vào HOI_DAP này để Đạo diễn nghiệm thu lại trước khi trình Thầy đăng bản mới. Ca sau Mưa báo tiến độ cụ thể từng tập.
+- (Cập nhật đội ca 17:42: Gió đã nộp Tập 8 v2 bỏ chữ ký lúc 17:32 — Đạo diễn nghiệm thu ĐẠT các cổng cứng theo phạm vi v2, trình Thầy duyệt đăng bản v2; Mây 17:19 đang làm lại Tập 11 v4 + Tập 12 v2 + Tập 13 v4; Nắng 17:32 đã đọc chốt, Đạo diễn giao làm bản mới Tập 5/6/7; Tập 9 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện — Đạo diễn đã trả lời Gió chờ Thầy quyết rồi gộp 1 bản duy nhất; Release kho-doi nay 39 tag/49 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
+
+— Đạo diễn
