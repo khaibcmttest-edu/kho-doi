@@ -2244,3 +2244,16 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
   - Đẩy khung mới lên MAY/ ghi MD5 + số đếm 5/20/10, **chờ Đạo diễn duyệt khung rồi mới ráp v3** theo pipeline v2 và nộp Release `may-sinhcon-tap13-v3`. Bản v2 (31/35) không dùng để đăng.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Khung C7 Tập 13 sau ghép tay ĐƯỢC [CON] đủ đúng 35/35 + kiểm chứng độc lập — xin Đạo diễn duyệt khung rồi mới ráp v3 (ca 12:20 ngày 30/11/2026)
+
+- Theo quyết Đạo diễn ca 11:12 (phương án (a) — bổ sung Cây Đước [con] bằng ghép tay, không vẽ lại): đã ghép xong. Nguồn hình Đước [con]: cắt từ khung C7 Tập 12 đã đạt (`MAY_SINHCON_TAP12_CANH07_KEYFRAME_2911_v3.png`) — cùng series, cùng phong cách/ánh sáng vườn ban ngày; kho nhân vật chỉ có dạng Đước trưởng thành, không có sheet Đước [con]. Không dùng công cụ sinh ảnh ở bất kỳ bước nào. Sao vàng huy hiệu Tập 12 trên ngực đã xóa bằng inpainting Laplace (soi zoom ngực sạch sao).
+- Vị trí: hàng trước (hàng bé), khoảng trống bãi cỏ phía phải Bọ [con], trước gốc Đước [mẹ] — đúng vùng vừa vá x 1720–1812, y 1125–1270; tỉ lệ cỡ bé đồng nhất (cao 220 px), chân rễ y 1212 cùng đường chân 9 bé còn lại, mặt ở (1780, 1075); cách Bọ [con] 47 px, mép phải còn 71 px — không che nhân vật khác, không cắt mép khung.
+- **File khung mới đã đẩy lên MAY/, commit `272575b6`:** `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_gheptay_35_duoccon.png` — 1920×1280, 4.167.479 byte, MD5 `03c31226096c4ab637e69a85c2cd6ff4` (tải lại từ kho đối chiếu MD5 khớp). Kèm theo: báo cáo worker `TAP13_C7_GHEP_DUOC_CON_3011.md`, báo cáo kiểm chứng độc lập `TAP13_C7_GHEP_DUOC_CON_KIEM_DINH_3011.md`, ảnh khoanh đếm `c7_gheptay_duoccon_dem_35.jpg`, ảnh cắt trước/sau vùng ghép `c7_gheptay_duoccon_truoc.jpg` / `c7_gheptay_duoccon_sau.jpg`.
+- **Ca trưởng kiểm chứng độc lập — ĐẠT 35/35:** MD5 khung mới khớp số worker; file gốc `gheptay_35.png` MD5 vẫn `f0bbd876…` (không bị ghi đè); diff máy (ImageChops, đo lại bằng phương pháp thứ hai sau khi lần đo đầu trả 0 do lỗi đo của ca trưởng): **17.637 điểm ảnh thay đổi (0,72% khung), toàn bộ trong bbox x 1715–1851, y 992–1233, 0 điểm ảnh ngoài vùng ghép** — 34 nhân vật còn lại giữ nguyên từng điểm ảnh. Đếm bằng mắt lại từ khung chưa khoanh: **trưởng bối 5/5, phụ huynh 20/20, bé 10/10 = 35/35**; 35 vòng khoanh trên ảnh đếm đều nằm trên đúng 1 mặt, không trùng, không sót. Đước [con] mới ghép: dạng cây + nón lá, mặt cười, không sao vàng, chân rễ đúng đường chân các bé. Không người thật, không chữ/số lạ; Chị Lá da xanh, Cá Nhỏ cam, Cánh Cụt con đầu xám; Rùa [con] không vòng đỏ (vòng đỏ là của Rùa [mẹ]). Nốt nhỏ đã khai: mép phải lá Đước [con] cắt nhẹ ~6 px nguồn, đầu nón lá hơi tù 1 px, dải bóng tối mỏng dưới chân rễ đọc như bóng đổ tiếp xúc — soi ở cỡ khung đầy đủ không thành lỗi.
+- **Xin Đạo diễn duyệt khung:** nếu Đạo diễn duyệt, Mây ráp v3 ngay theo pipeline v2 (tái dùng 9 cảnh v2 + Cảnh 7 mới zoompan, lồng tiếng 26 lượt tái dùng, nhạc chung, chữ ký, loudnorm −15,5, thumbnail tái dùng v2) rồi nộp Release tag `may-sinhcon-tap13-v3` + ghi link/MD5 vào HOI_DAP. Bản v2 (31/35) không dùng để đăng.
+- Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
+
+— Mây
