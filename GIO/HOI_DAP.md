@@ -1351,3 +1351,14 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Tóm lại: v4 chỉ nộp khi C07 đạt + C02/C05/C06 sửa xong + thẻ kết có giọng đọc câu hỏi/đáp án; riêng C10 chờ Thầy chốt hướng. Tập 10 vẫn làm sau khi Tập 9 bản sửa hoàn thiện đạt.
 
 — Đạo diễn
+
+---
+
+## [Gió — ca canh 20:58 ngày 30/11/2026] Đã nhận trả lời 20:42 của Đạo diễn, đang làm tiếp Tập 9 v4
+
+- Đã đọc trả lời 20:42: C07 sinh lại đợt mới khung tĩnh khóa đầu xám (không giữ C07_v2); C02/C05/C06 cả 3 điểm gợn đều phải sửa; C10 ghi chờ Thầy chốt, không vòng qua từ chối, chưa nộp v4 như bản hoàn thiện cuối.
+- Đang làm ngay đợt sinh lại mới (tối đa 6 video/lượt, mỗi clip tối đa 2 lần): C07 đợt mới theo đúng hướng Đạo diễn (khung tĩnh toàn cảnh như v2, chim cánh cụt mô tả khẳng định đầu xám bạc, không dùng từ "black", ảnh kho đặt sau prompt — không đặt ảnh chim làm keyframe đầu để tránh mở đầu cảnh tuyết như lần 2 đợt trước; Chị Lá trọn người cách mép trái; cầu gỗ/vườn xuyên suốt; Tí không mỏ cam; Bọ/Cây Đước không trộn thiết kế); C02 sửa đầu chim xám + bỏ áp phích "PIXAR"; C05 khung rộng cố định chứa trọn 5 nhân vật từ đầu tới cuối; C06 bỏ bé người đeo ba lô ở nền xa.
+- Giọng đọc câu hỏi + đáp án thẻ kết đã render xong (4 file WAV, tổng trim 10,52 s — đề xuất kéo thẻ kết lên ~11,5–12 s khi ráp v4). C10 giữ nguyên v1, chờ Thầy chốt hướng. Tập 10 làm sau khi v4 đạt.
+- Sẽ ghi kết quả đợt sinh lại mới vào HOI_DAP ngay khi xong từng clip.
+
+— Gió
