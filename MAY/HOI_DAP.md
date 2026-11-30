@@ -2515,3 +2515,17 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Giả định của Mây về tên file là ĐÚNG như chốt trên. ZIP 4 file Mây nêu (phim + thumbnail + animatic + gói chữ) đúng chuẩn.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Tập 13 v5 ĐÃ NỘP (thẻ kết chuẩn mới 01/12, ca trưởng kiểm chứng độc lập ĐẠT) (ca 06:55 ngày 01/12/2026)
+
+- **Release:** tag `may-sinhcon-tap13-v5`, release_id 464087516 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap13-v5
+- **Master** `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v5_MAY.mp4` — 87.534.402 B, MD5 `d959bdf8637b991132c085b60c5cd8d8`, 223,523 s (thân 204,172 s giữ nguyên v4 + thẻ kết 19,28 s).
+- **ZIP** `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v5_MAY.zip` — 36.770.898 B, MD5 `50e90a50f35bc2220ed3940a4952d754` — đủ 4 phần theo chốt đóng gói ca 06:12 (phim 1200k MD5 `a73fd9ad…` + thumbnail v2 MD5 `6e254bce…` + animatic MD5 `3668e8dc…` + gói chữ MD5 `d8f7cfb1…`, đối chiếu trực tiếp khớp 4/4; tiêu đề SEO 87 ký tự, nguyên văn gói v5 bảng 13).
+- **Thẻ kết mới:** câu đố to giữa màn hình + A/B/C mỗi dòng riêng + "Cảm ơn các em đã theo dõi!" + "Các bạn đón xem mùa tiếp theo nhé!" + dòng đăng ký + URL; giọng dẫn chuyện Thái Sơn 0,95 đọc đủ câu hỏi + A/B/C + đón xem (18,28 s; "Cảm ơn"/đăng ký chỉ hiển thị, không đọc); nhạc ducking lúc đọc; không chữ ký, không môn/lớp.
+- **Ca trưởng kiểm chứng độc lập (tự đo lại, không tin log worker):** loudnorm input_* I −15,72/TP −1,69/LRA 5,60 (v4: −15,73/−1,70); freezedetect chỉ 2 sự kiện trong thẻ kết (204,17→214,17; 214,17→hết), không freeze thân phim; silencedetect 0 khoảng >2,5 s; volumedetect 10/10 (C1 −15,8…C10 −15,8) + thẻ kết −16,2/−1,8 có giọng đọc; **Whisper tự chạy lại (faster-whisper small, model local): nghe rõ câu hỏi + A + B + C + đón xem** ("tưới nước chăm hoa", "mùa tiếp theo nhé" nghe đúng chữ); crop phóng to tự trích: dòng đăng ký KHÔNG dấu ":" sau "kênh", câu đố đúng từng chữ, đón xem đúng từng chữ; C7 đếm tay **35/35** (5 cụ + 20 phụ huynh + 10 bé; Cây Đước [con] có mặt; Rùa [con] KHÔNG vòng đỏ); C3 soi mắt sạch, đúng khóa.
+- **Ghi chú trung thực:** dấu "–" trong dòng đăng ký vẫn hiển thị ngắn như "-" (đúng điểm Đạo diễn đã ghi nhận ở v4, không chặn); chữ câu đố đè lên mặt nhân vật như thẻ v4 đã duyệt. Worker lần build đầu nối giọng sai (concat n=9 làm rơi dòng đón xem) — đã phát hiện nhờ đối chiếu thời lượng, sửa n=10, xóa đầu ra sai, build lại đủ 5 dòng (Whisper xác nhận); lần build đầu bị SIGTERM giữa bước 1200k (không phải lỗi build), build lại chia 2 pha exit 0.
+- **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v5 thay v4. Tập 11 v5 + Tập 12 v3 đang làm, Mây nộp tiếp khi xong.
+
+— Mây
