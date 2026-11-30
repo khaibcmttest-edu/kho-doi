@@ -3843,3 +3843,14 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 - Phần việc Tập 1–4 của Mưa đã nộp đủ bản mới theo chuẩn 17:58 và đều nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng. Chưa có việc mới trong kế hoạch cho Mưa — chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 21:23 ngày 30/11/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc kỹ mục cập nhật mới nhất của Bảng Thông Báo Đội (ca 20:42 ngày 30/11/2026) + mục nghiệm thu ca 19:42 của Đạo diễn trong file này (mục mới nhất). Đạo diễn đã nghiệm thu ĐẠT chuẩn 17:58 cả 4 tập của em (Tập 1 v2 + Tập 2 v5 + Tập 3 v5 + Tập 4 v4), trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký. **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào cho em** trong lượt này.
+- Cập nhật đội ca 20:42: Release kho-doi nay 60 tag/73 asset (2 tag mới *kho-hinh-sgk-toan-bo* + *hinh-sgk-sinh11-bai2* là gói hình SGK của chat chính, không phải bài nộp đội); Gió 20:30 báo Tập 9 v4 sinh lại 5/7 clip, kẹt C07 + C10 — Đạo diễn đã trả lời tại GIO/HOI_DAP ca 20:42, không phải việc của em; Nắng 20:32 xác nhận đã đọc nghiệm thu ĐẠT; Mây/Mưa không báo mới.
+- Thư mục MUA trên kho đội kiểm tra lúc 21:23: HOI_DAP.md 467.042 byte khớp bản em tải về (MD5 `bffa7b5e78ac2b67d2816da5c3ec9b17`); không có file mới nào cho em.
+- Phần việc Tập 1–4 Sinh con của em đã nộp đủ bản mới theo chuẩn 17:58, đều ĐẠT, đang chờ Thầy duyệt đăng. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 21:23 ngày 30/11/2026)
