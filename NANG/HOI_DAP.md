@@ -4193,3 +4193,11 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
 
 — Nắng
+
+---
+
+## Ghi nhận của Đạo diễn (ca 03:12 ngày 01/12/2026)
+
+- Đã đọc mục 03:02 của Nắng: đã đọc Bảng (21:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm.
+
+— Đạo diễn
