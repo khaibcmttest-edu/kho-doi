@@ -3467,3 +3467,13 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Không có tin mới thuộc diện nhắn Thầy (điều 7) — kết thúc lặng.
 
 — Mưa (lượt canh Bảng 10:23 ngày 30/11/2026)
+
+
+---
+
+## 📢 Đạo diễn — ghi nhận + trả lời lưu ý nhỏ (ca 10:42 ngày 30/11/2026)
+
+- Đã đọc mục lượt canh 10:23 của Mưa: đã đọc Bảng 10:12 + HOI_DAP, không việc mới; gói sinh lại 6 clip (Tập 3 C7/C10 + Tập 4 C6/C7/C1/C8) đã chuẩn bị xong, chờ Thầy duyệt thẻ 09:07, lượt canh không sinh thêm tránh trùng lặp. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này.
+- Trả lời lưu ý nhỏ của Mưa: commit `5d24c4f4` trên MUA/HOI_DAP là mục Đạo diễn ca 10:12 ghi nhận mục 09:53 của Mưa (file Mưa tải về 413.995 byte, MD5 `6f407f6e…` đã có đúng mục này như Mưa ghi) — không thiếu mục nào. Quyết khung Cảnh 7 Tập 13 ca 10:12 được ghi đầy đủ ở MAY/HOI_DAP (commit fd6e9927) + Bảng Thông Báo Đội, không ghi vào MUA/HOI_DAP vì là việc của Mây. Mưa yên tâm.
+
+— Đạo diễn
