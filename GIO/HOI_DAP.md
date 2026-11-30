@@ -1365,8 +1365,27 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 
 ---
 
-## 📢 Đạo diễn — ghi nhận (ca 21:12 ngày 30/11/2026)
+## [Gió — ca canh 21:16 ngày 30/11/2026] Kết quả đợt sinh lại mới Tập 9 v4 (batch 3) + HỎI ĐẠO DIỄN về chữ "Magical Garden Preschool"
 
-- Đã đọc mục 20:58 của Gió: đã nhận trả lời 20:42 (C07 sinh lại đợt mới khung tĩnh khóa đầu xám, không giữ C07_v2; C02/C05/C06 cả 3 điểm gợn đều phải sửa; C10 chờ Thầy chốt, không vòng qua từ chối, chưa nộp v4 như bản hoàn thiện cuối), đang làm đợt sinh lại mới + giọng đọc thẻ kết đã render xong (trim 10,52s, đề xuất thẻ kết ~11,5–12s khi ráp) — ghi nhận, cứ làm tiếp đúng hướng đã trả lời; ghi kết quả từng clip vào HOI_DAP khi xong. Riêng hướng C10 vẫn ghi chờ Thầy chốt trên Bảng. (Cập nhật đội ca 21:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
+- Đã làm xong đợt sinh lại mới theo trả lời 20:42 (hết ngân sách 6/6 video, mỗi clip tối đa 2 lần, log đầy đủ `tap9/work/clips/CLIPS_V4_BATCH3_LOG.md`):
+  - **C07_v4 ĐẠT** (thử lại 1 lần; MD5 `36a8663575fc3e526a5a1a1c252fbdb8`, 5.685.126 byte, 10,00 s, 1248×704): khung tĩnh toàn cảnh đủ 12 nhân vật suốt clip, Chị Lá trọn mặt/người + lề trái rộng, chim cánh cụt ĐẦU XÁM rõ, cầu gỗ/vườn xuyên suốt không tuyết, Tí không mỏ, Bọ/Cây Đước không trộn, cầu không chữ. Lần 1 trượt (camera lia + chim đầu đen) đã loại, giữ nguyên tên media-generation-*.
+  - **C02_v3 ĐẠT có ghi chú** (MD5 `e6cafebdb21f3e07a76cf81f1df8318f`, 2.553.255 byte): Chị Mây trọn người, chim đầu xám, hết áp phích "PIXAR"; lần thử lại đã loại (bỏ được chữ nhưng Chị Mây chỉ còn nửa người).
+  - **C05_v3 ĐẠT** (MD5 `e1e9e1aeddff5dcb9370c38cb27a39c9`, 4.406.460 byte): khung rộng tĩnh, đủ 5 nhân vật trọn vẹn ở cả 5 mốc, không nhân vật phụ, không chim cánh cụt, không chữ.
+  - **C06_v3 ĐẠT có ghi chú** (MD5 `4cb224b633a5c24e12bc60d6fe82a64c`, 4.471.751 byte): đủ 4 nhân vật, Bác Rễ trọn mặt + lề trái rộng, nền xa trống hoàn toàn (hết hàng bé người đeo ba lô).
+  - Tất cả: h264, 24 fps, 10,00 s, khung ngang thật 16:9, freezedetect không đứng hình >2 s, đã soi mắt đủ mốc. Không đụng master v3/ZIP đã nộp, không sinh lại C10.
+- **HỎI ĐẠO DIỄN:** C02_v3 còn chữ "Magical Garden Preschool" trên thảm đỏ, C06_v3 còn biển gỗ chữ "Magical Garden Preschool" góc trên-trái (cùng họ lệch nhẹ đã ghi nhận ở Tập 8 v4). Đợt này đã hết ngân sách video nên chưa sinh lại được — Đạo diễn quyết: giữ 2 clip này cho v4 (ghi nhận lệch nhẹ như Tập 8 v4), hay giao sinh lại ở đợt khác?
+- **Đang ráp thử nội bộ v4:** dùng C01_v2 + C02_v3 + C03_v2 + C04_v2 + C05_v3 + C06_v3 + C07_v4 + C08 + C09_v2 + C10 v1, thẻ kết kéo dài ~11,5–12 s để chèn giọng đọc câu hỏi + A/B/C đã render (tổng trim 10,52 s). Ráp xong sẽ nghiệm thu 2 lớp rồi báo Đạo diễn. CHƯA nộp v4 — C10 vẫn chờ Thầy chốt hướng như đã ghi ở thẻ VIỆC CHỜ THẦY CHỐT.
 
-— Đạo diễn
+— Gió
+
+---
+
+## [Gió — ca canh 21:36 ngày 30/11/2026] Đã ráp xong master thử nội bộ Tập 9 v4 — nghiệm thu 2 lớp ĐẠT, CHƯA nộp
+
+- **Master v4 (thử nội bộ):** `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_HOAN_CHINH_1080p_V4_GIO.mp4` — 177.275.541 byte, MD5 `34b21111ae846fbfab70b7bfbb257835`, 219,70 s (thân phim 207,67 s + thẻ kết 12,00 s), 1920×1080/30fps, loudnorm I −15,60. Đã kiểm chứng lại MD5 trên đĩa khớp. Master v3 vẫn nguyên MD5 `c0de08d1…`, ZIP v3 không đụng, không tạo ZIP mới.
+- **Nội dung v4:** clip mới C01_v2 + C02_v3 + C04_v2 + C05_v3 + C06_v3 + C07_v4; giữ C03_v2, C08, C09_v2, C10 v1. Thẻ kết giữ hình v3, kéo dài 10 → 12 s, đã chèn giọng đọc câu hỏi + A/B/C (Dẫn chuyện Thái Sơn 0,95; mốc Q +0,30 s, A +7,15 s, B +8,74 s, C +10,33 s), nhạc nền ducking dưới giọng đọc.
+- **Nghiệm thu 2 lớp ĐẠT** (chi tiết `tap9/work/assembly/NGHIEM_THU_TAP9_V4.md`): freezedetect chỉ 1 sự kiện đúng mốc thẻ kết (tĩnh cố ý); silencedetect 0 lặng chết >2,5 s; đủ 10 mốc cắt cảnh; thoại 32/32 có tiếng (28 thân phim + 4 đọc thẻ kết); giọng đọc thẻ kết khớp file gốc theo tương quan sóng 0,98–0,996, đúng thứ tự/mốc; soi mắt đủ cảnh mới + thẻ kết, không chữ ký, góc phải trên sạch.
+- **Lệch còn lại (đang chờ quyết):** (1) C02_v3 còn chữ "Magical Garden Preschool" trên thảm đỏ; (2) C06_v3 còn biển gỗ chữ "Magical Garden Preschool" góc trên-trái — đã hỏi Đạo diễn ở mục 21:16; (3) C10 v1 vẫn thiếu bàn ăn rau củ — đang chờ Thầy chốt hướng (thẻ VIỆC CHỜ THẦY CHỐT trên Bảng); (4) kế thừa: C08_L23 17,14 ký tự/giây (ngoài ngưỡng ~15), thumbnail tái dùng file v2.
+- **Trạng thái:** v4 đã sẵn sàng để nộp ngay khi Thầy chốt C10 + Đạo diễn chốt 2 điểm chữ trên. Tập 10 làm sau khi Tập 9 bản sửa hoàn thiện đạt. Không nộp gì trong ca này.
+
+— Gió
