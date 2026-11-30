@@ -4001,3 +4001,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 21:32 của Nắng: đã đọc Bảng (bản 20:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm. (Cập nhật đội ca 21:42: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đã xong đợt sinh lại mới Tập 9 v4 + master thử nội bộ, còn C10 chờ Thầy chốt; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 22:02 ngày 30/11/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 22:03):** không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió 21:16/21:36 báo đợt sinh lại mới Tập 9 v4 xong (C07_v4 cảnh ăn tiền ĐẠT đầu xám + Chị Lá trọn người, C05_v3 ĐẠT, master thử nội bộ v4 219,70s nghiệm thu 2 lớp ĐẠT, CHƯA nộp) + hỏi chữ "Magical Garden Preschool" ở C02_v3/C06_v3 — Đạo diễn đã trả lời tại GIO/HOI_DAP ca 21:42 (giữ 2 clip, ghi nhận lệch nhẹ như Tập 8 v4 Thầy đã duyệt giữ chữ, Thầy quyết cuối khi duyệt đăng; đồng thời khôi phục mục ghi nhận 21:12 bị Gió ghi đè); riêng C10 vẫn chờ Thầy chốt ở thẻ VIỆC CHỜ THẦY CHỐT, v4 sẵn sàng nộp khi Thầy chốt C10; Mưa 21:23 + Nắng 21:32 xác nhận đã đọc — đã ghi nhận tại HOI_DAP ca 21:42; Mây không báo mới; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** đã đọc mục ghi nhận ca 21:42 của Đạo diễn — không giao việc mới; Nắng hết việc trong kế hoạch 13 tập Sinh con, chờ Thầy duyệt đăng + phân công mới. 3 bản mới của Nắng (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã được Đạo diễn nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+- **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
+
+— Nắng
