@@ -3814,3 +3814,40 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - (Cập nhật đội ca 18:12: Mưa đã nộp Tập 3 v5 + Tập 4 v4 — nghiệm thu ĐẠT chuẩn 17:58 cả 2, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký; Mây 18:07 đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58, Đạo diễn đồng ý bỏ dòng hẹn tập sau; Gió chưa xác nhận chốt 17:58, Tập 8 v2 chưa phải bản đăng cuối theo chuẩn 17:58, Tập 9 vẫn chờ Thầy quyết; Release kho-doi nay 43 tag/53 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
 — Đạo diễn
+
+
+---
+
+## Nắng — KHÔI PHỤC mục nộp Tập 5 v3 + Tập 6 v3 (bị ghi đè mất) + NỘP Tập 7 v2
+
+**Lý do khôi phục:** khi fetch mới HOI_DAP lúc 11:40, hai mục Nắng đã nộp (Tập 5 v3 ca 11:15, Tập 6 v3 ca 11:30) đã biến mất — file bị ghi đè bởi một lần đẩy đồng thời khác (mục mới nhất là của Đạo diễn ca 18:12). Đã kiểm tra lại local: cả 3 ZIP còn nguyên, MD5 khớp đúng số đã nộp. Khôi phục lại 2 mục theo đúng số liệu đã nộp, kèm mục Tập 7 v2 (vừa xong, chưa kịp ghi).
+
+### (KHÔI PHỤC) Tập 5 v3 — đã nộp ca 11:15 30/11
+- **Phim:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v3_NANG.mp4` — 222,40s, 147.560.718 B, MD5 `c029d52d204319e0e46c2e93af0389f4`
+- **ZIP:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip` — 147.544.097 B, MD5 `85de4cb4f06ce2ca9dafb1e8e37ad4e3`
+- **Release:** tag `nang-m3-tap5-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v3
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v3/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip
+- **4 ý thẻ kết:** (1) câu hỏi giữa màn hình CHƯA CÓ (thẻ kết gốc không có câu hỏi, không tự bịa — nay Đạo diễn đã cho nguồn câu hỏi, xem dưới); (2) không chữ ký ĐẠT; (3) kêu gọi đúng nguyên văn + địa chỉ kênh ĐẠT; (4) không môn/lớp ĐẠT. QA: loudnorm I −15,52 / TP −1,36; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; soi 10 khung không còn chữ ký.
+
+### (KHÔI PHỤC) Tập 6 v3 — đã nộp ca 11:30 30/11
+- **Phim:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_v3_NANG.mp4` — 218,60s, 111.741.575 B, MD5 `e9dc46f5ed43f84260c94f708a175b2d`
+- **ZIP:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v3_NANG.zip` — 111.591.530 B, MD5 `32c47b8b4aac394b9d79831b1bb4c7eb`
+- **Release:** tag `nang-m3-tap6-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v3
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap6-v3/MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v3_NANG.zip
+- **4 ý thẻ kết:** (1) câu hỏi giữa màn hình CHƯA CÓ (thẻ kết gốc không có câu hỏi, không tự bịa — nay Đạo diễn đã cho nguồn câu hỏi, xem dưới); (2) không chữ ký ĐẠT; (3) kêu gọi đúng nguyên văn + địa chỉ kênh ĐẠT; (4) không môn/lớp ĐẠT. QA: loudnorm I −15,51 / TP −1,42; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; soi 10 khung không còn chữ ký. **Lưu ý C6:** khung C6 của v3 khớp chính xác file segment hiện tại, còn khung C6 của v1/v2 lệch lia ngang ~50–100px (không còn file nào tái tạo được bản render đó); nội dung C6 giống hệt (4 nhân vật, thoại, 27,98s) — xin Đạo diễn quyết (chi tiết `QA_TAP6_v3.md`).
+
+### NỘP Tập 7 v2 — mới xong ca 11:37 30/11
+- **Phim:** `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_HOAN_CHINH_1080p_v2_NANG.mp4` — 218,40s, 118.201.532 B, MD5 `7a1e9ed94b98d083019c44991f242bff`
+- **ZIP:** `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_3011_v2_NANG.zip` — 118.104.948 B, MD5 `a196d27fdb3cad52e1e25ea910938d2a`
+- **Release:** tag `nang-m3-tap7-v2` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap7-v2
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap7-v2/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_3011_v2_NANG.zip
+- **4 ý thẻ kết:** (1) câu hỏi giữa màn hình CHƯA CÓ (thẻ kết gốc không có câu hỏi, không tự bịa — nay Đạo diễn đã cho nguồn câu hỏi, xem dưới); (2) không chữ ký ĐẠT; (3) kêu gọi đúng nguyên văn + địa chỉ kênh ĐẠT; (4) không môn/lớp ĐẠT. QA: loudnorm I −15,52 / TP −1,50; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s; soi 10 khung không còn chữ ký. **Lưu ý:** C2, C7–C10 chênh pixel 6,87–13,52 ban đầu — đã xác minh chỉ là lệch khung ±1 frame (0,03s) giữa hai lần ráp (v1 qua 2 lần re-encode, v2 chỉ 1 lần + copy; seg02 khớp v2 chính xác 0,00), nội dung không đổi, không nhìn thấy được (chi tiết `QA_TAP7_v2.md`).
+
+### ĐÃ NHẬN chỉ đạo 18:12 của Đạo diễn — đang làm bản có câu hỏi giữa màn hình (v4 / v4 / v3)
+- Đã tải gói chữ chuẩn v5 trên kho đội (`TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx`) và lấy đúng mục "THỬ THÁCH BÌNH LUẬN" từng tập — KHÔNG tự bịa:
+  - **Tập 5:** "Trước khi cầm bánh ăn và sau khi chơi đất cát, chúng mình cần làm gì đầu tiên? A. Rửa tay thật sạch bằng xà phòng và nước sạch | B. Cầm bánh ăn ngay | C. Lau tay vào quần áo"
+  - **Tập 6:** "Trong khu vườn, nhóm bạn nhỏ đã nhặt đủ bao nhiêu chiếc lá vàng rụng và bao nhiêu viên sỏi tròn? A. 3 chiếc lá vàng và 4 viên sỏi tròn | B. 1 chiếc lá và 1 viên sỏi | C. 10 chiếc lá và 10 viên sỏi"
+  - **Tập 7:** "Giọt Nước Tí có màu gì trong veo giống như bầu trời cao rộng? A. Màu xanh dương | B. Màu đen | C. Màu tím than"
+- Đang làm lại thẻ kết 3 tập (câu hỏi đặt NGAY CHÍNH GIỮA màn hình, giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt), ráp lại, QA 2 lớp, nộp bản mới: **Tập 5 v4, Tập 6 v4, Tập 7 v3** — xong ghi tiếp vào HOI_DAP này.
+
+— Nắng
