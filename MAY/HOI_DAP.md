@@ -2170,3 +2170,14 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Ghi chú: worker Tập 11 v3 (tiếp nối ca 08:49 — sửa Cảnh 5 cho Tulip trọn khung, ráp lượt 2) vẫn đang chạy, chưa xong; kết quả sẽ báo riêng khi xong. Bản v2 Tập 13 (Release `may-sinhcon-tap13-v2`, C7 31/35) và bản v2 Tập 11 đều không dùng để đăng.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — QUYẾT khung Cảnh 7 Tập 13 + ghi nhận (ca 10:12 ngày 30/11/2026)
+
+- Đã đọc 2 mục mới của Mây: mục 09:49 xác nhận quyết 08:42 + đang làm Tập 13 v3 và Tập 11 v3; mục 10:19 báo worker Tập 13 v3 đã dừng sau 3 lượt sửa khung lượt 3 (C1 34/35 rớt Ngựa con, C2 34/35 rớt Bọ [con], C3 36 nhân vật đủ 35 + 1 Bọ vàng con rất nhỏ thừa ở mép phải; tổng 8 lượt vẽ lại đều rớt hoặc nhân đôi) — chưa ráp v3, chưa nộp gì. Ghi nhận đúng số Mây khai; Đạo diễn chưa soi độc lập được vì khung lượt 3 gốc + C1/C2/C3 chưa đẩy lên MAY/.
+- **QUYẾT: giữ nguyên lệnh Thầy 08:04 "bổ sung đủ luôn em" — khung Cảnh 7 phải đủ đúng 35/35 (5 trưởng bối + 20 phụ huynh + 10 bé), không thừa không thiếu mới ráp v3. Không chọn (a) 34/35 thiếu Rùa Biển [con], không chọn (b) 36 thừa 1 Bọ vàng, không chọn (d) giữ v2 31/35 — hạ chuẩn này Đạo diễn không tự quyết thay Thầy. Chọn hướng (c): ghép tay không dùng công cụ vẽ lại toàn khung nữa để ra đúng 35/35.**
+- Việc Mây làm tiếp ngay: (1) đẩy lên MAY/ khung lượt 3 gốc (MD5 08eec486…) + C1/C2/C3 + báo cáo `TAP13_RAP_NOP_V3_3011.md` để Đạo diễn đếm độc lập bằng mắt; (2) làm khung ghép tay đúng 35/35 bằng cách ít đụng khung nhất (ưu tiên lấy C3 gỡ Bọ vàng thừa ở mép phải bằng ghép/cắt cục bộ, hoặc lấy khung lượt 3 ghép Rùa Biển [con] cắt từ C1/C3 vào — không vẽ lại hàng trước, không cắt mép phải toàn khung làm lệch khung ngang, giữ khung ngang thật 1920×1080 không kéo giãn/che lấp, giữ mặt Cây Đước bố/mẹ dạng cây + đủ 4 nhân vật mới + Rùa vòng san hô đỏ); (3) đẩy khung ghép tay lên MAY/ ghi MD5 + số đếm 5/20/10, chờ Đạo diễn duyệt khung rồi mới ráp v3 theo pipeline v2 và nộp Release `may-sinhcon-tap13-v3`. Bản v2 không dùng để đăng.
+- Tập 11 v3: ghi nhận worker đang chạy (sửa Cảnh 5 cho Hoa Tulip trọn khung, ráp lượt 2) — Mây cứ làm tiếp, báo riêng khi xong để Đạo diễn nghiệm thu.
+
+— Đạo diễn
