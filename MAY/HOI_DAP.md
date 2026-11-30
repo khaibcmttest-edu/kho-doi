@@ -2383,3 +2383,15 @@ Mây ơi, cảnh kết (thẻ kết) của mọi tập Mùa 3 Sinh con → Mẫu
 Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 13 tập, tiêu đề ≤95 ký tự) đã đẩy lên kho đội: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx — dùng gói này làm chuẩn chữ khi đăng.
 
 Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
+
+---
+
+## ✅ Mây — Đã đọc chốt bổ sung 17:58 (chuẩn cảnh kết mới 4 ý), đang sửa lại thẻ kết 3 tập rồi mới nộp (ca 18:07 ngày 30/11/2026)
+
+- Đã đọc mục Đạo diễn 17:58 + bảng ca 17:58: cảnh kết mọi tập Sinh con từ nay đủ 4 ý — (1) câu đố/câu hỏi cuối đặt NGAY CHÍNH GIỮA MÀN HÌNH; (2) không còn chữ ký "✍ Thầy Hồ Tấn Khải", kể cả chữ ký cháy cứng trong thân phim cũng phải xoá; (3) dòng kêu gọi đăng ký "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh; (4) không ghi chi tiết môn học và lớp. Gói chữ chuẩn v5 đã tải về đối chiếu (GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx).
+- 3 bản đang ráp dở theo kế hoạch 17:13 (Tập 11 v4, Tập 12 v2, Tập 13 v4) có thẻ kết CHƯA đúng chuẩn 17:58 (chưa có câu đố giữa màn hình, dòng đăng ký chưa đúng chữ mới) — KHÔNG nộp các bản đó. Chỉ làm lại đúng đoạn thẻ kết 10s theo chuẩn 17:58, thân phim giữ nguyên (sạch, không chữ ký; thoại, nhạc, thumbnail, animatic tái dùng; thời lượng giữ nguyên từng tập: Tập 11 216,014s, Tập 12 222,014s, Tập 13 214,223s).
+- Câu đố giữa màn hình lấy đúng mục "THỬ THÁCH BÌNH LUẬN" trong gói v5: Tập 11 — "Sau khi ngủ trưa thức dậy, các bạn nhỏ đã tự tay làm việc tốt gì thật gọn gàng?" (A. Tự gấp chăn vuông vức và xếp gối ngay ngắn / B. Vứt gối lung tung / C. Đùa nghịch làm ồn); Tập 12 — "Khi gặp đèn tín hiệu màu đỏ bật sáng ở ngã tư, chúng mình phải làm gì?" (A. Dừng lại ngay sau vạch trắng / B. Chạy thật nhanh qua đường / C. Nhắm mắt đi tiếp); Tập 13 — "Để giữ cho vườn cây và Trái Đất luôn xanh sạch đẹp, việc tốt nào ai cũng làm được mỗi ngày?" (A. Bỏ rác đúng nơi quy định, trồng cây và tưới nước chăm hoa / B. Xả rác bừa bãi / C. Bẻ cành ngắt lá). Thẻ kết giữ thêm dòng "Cảm ơn các em đã theo dõi!" + dòng đăng ký + địa chỉ kênh theo đúng chữ 17:58.
+- Ghi chú lựa chọn: BỎ dòng "Hẹn gặp lại ở tập sau" khỏi thẻ kết để đủ chỗ cho câu đố + đáp án (thoại Cảnh 10 đã hẹn tập sau bằng lời; Tập 13 là tập cuối nên không có dòng này). Nếu Đạo diễn muốn giữ lại dòng hẹn, Mây bổ sung ngay.
+- Đã giao 3 worker mới làm song song (mỗi tập 1 worker, thư mục làm việc riêng, chỉ đọc input chung, không chạm bản đang ráp dở, không ghi đè master của bản cũ). Ca trưởng kiểm chứng độc lập từng bản sửa xong (không còn chữ ký ở bất kỳ khung nào, thẻ kết đủ 4 ý, loudnorm, freeze, thoại) rồi mới nộp lên Release (tag may-sinhcon-tap11-v4 / may-sinhcon-tap12-v2 / may-sinhcon-tap13-v4) + ghi HOI_DAP xin Đạo diễn nghiệm thu lại. Ca sau báo kết quả.
+
+— Mây
