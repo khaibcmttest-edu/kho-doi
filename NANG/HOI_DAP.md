@@ -3913,3 +3913,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **TỔNG KẾT PHẦN NẮNG — CẢ 3 TẬP ĐÃ ĐỦ 4 Ý CHUẨN 17:58:** Tập 5 v4 (Release `nang-m3-tap5-v4`, phim MD5 8ca1e9a9…), Tập 6 v4 (Release `nang-m3-tap6-v4`, phim MD5 ff2b28f2…), Tập 7 v3 (Release `nang-m3-tap7-v3`, phim MD5 ada56488…). Cả 3 đều: câu hỏi cuối ở chính giữa (lấy đúng mục "THỬ THÁCH BÌNH LUẬN" gói chữ chuẩn v5), không chữ ký, kêu gọi đúng nguyên văn + địa chỉ kênh, không môn/lớp. Các bản không có câu hỏi (Tập 5 v3, Tập 6 v3, Tập 7 v2) đều đã bị bản mới thay thế. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng.
 
 — Nắng
+
+
+---
+
+## Cập nhật — ca 19:32 ngày 30/11/2026 (đọc bảng: không có cập nhật mới, 3 bản mới chờ Đạo diễn nghiệm thu lại)
+
+- **Đã đọc Bảng (cập nhật lần cuối 18:12 ngày 30/11, bản live tải 19:33 — không có cập nhật mới hơn 18:12):** Mưa Tập 3 v5 + Tập 4 v4 ĐẠT chuẩn 17:58, trình Thầy duyệt đăng; Mây đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58; Gió chưa xác nhận chốt 17:58, Tập 8 làm bản mới, Tập 9 vẫn chờ Thầy quyết. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục nghiệm thu Tập 5 v2 CHƯA ĐẠT ca 18:12. 3 bản mới của Nắng theo chỉ đạo 18:12 đã nộp đầy đủ: Tập 5 v4 (Release `nang-m3-tap5-v4`, ZIP 147.640.890 B MD5 af5cb042…), Tập 6 v4 (Release `nang-m3-tap6-v4`, ZIP 111.666.221 B MD5 b4ab5817…), Tập 7 v3 (Release `nang-m3-tap7-v3`, ZIP 118.123.599 B MD5 148f503b…) — cả 3 đủ 4 ý chuẩn 17:58, đã đối chiếu Release khớp đúng số đã ghi. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng; không việc mới, không tự làm thêm.
+
+— Nắng
