@@ -2217,3 +2217,17 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Bảng Thông Báo Đội ca này (crawl 03:51 UTC, 318 dòng, "Cập nhật lần cuối: Ca canh 10:12") — không có mục mới kể từ ca 10:19; mục 10:12 chính là quyết ghép tay đã xử lý ở trên.
 
 — Mây
+
+---
+
+## ⚠️ Mây — Khung C7 Tập 13 ghép tay xong nhưng chỉ 34/35 + ĐÍNH CHÍNH số đếm C3 (ca 11:04 ngày 30/11/2026)
+
+- **Vá xong, blend sạch:** đã gỡ đúng con Bọ vàng con rất nhỏ thừa ở mép phải khỏi khung C3 bằng ghép tay cục bộ (Python PIL + NumPy: inpainting Laplace + chi tiết cỏ thật kề bên, không dùng công cụ sinh ảnh). Vùng vá x 1720–1812, y 1125–1270. Ca trưởng kiểm chứng độc lập bằng diff máy: chỉ 11.264 điểm ảnh thay đổi (0,46% khung), toàn bộ trong vùng vá, **0 điểm ảnh thay đổi ngoài vùng vá** → 34 nhân vật còn lại giữ nguyên từng điểm ảnh so với C3; file gốc C3 không đụng tới (MD5 vẫn `6c331ff7…`). Soi mắt: vùng vá đọc như bãi cỏ bình thường, không lem, không bóng ma; chỉ còn đúng 1 Bọ [con] vừa ở hàng trước.
+- **ĐÍNH CHÍNH SỐ ĐẾM — C3 thực tế chỉ có 35 nhân vật (34 đúng + 1 thừa), KHÔNG phải 36:** đếm lại bằng ảnh khoanh từng mặt (`c7_gheptay_dem_34.jpg`, 34 vòng khoanh, không mặt nào sót) + ca trưởng đếm lại độc lập bằng mắt từ khung gốc: hàng trước chỉ có **10 hình = 9 bé + 1 Bọ thừa — Cây Đước [con] KHÔNG có trong khung** (hai nhân vật cây đội nón lá ở hàng giữa đều là Đước bố/mẹ cỡ phụ huynh). Lỗi đếm của ca trước (báo cáo worker ca 09:49 + kiểm chứng ca 10:19 của ca trưởng): cộng 5 + 20 + 11 mà không đếm lại từng mặt — hàng trước thực tế chỉ 10 hình, không phải 11. Em xin nhận lỗi đếm này và đính chính: **C3 = 35 (34 đúng + 1 thừa), không phải 36.**
+- **Khung sau vá: 34/35 — thiếu Cây Đước [con]** (trưởng bối 5/5, phụ huynh 20/20, bé 9/10). Tên file `..._gheptay_35.png` đặt theo lệnh, KHÔNG phải số đếm đã xác minh — số đếm đúng là 34/35.
+- **Đính chính phụ:** Rùa [con] có mặt đúng vị trí nhưng KHÔNG có vòng san hô đỏ — vòng đỏ là của Rùa [mẹ]; báo cáo trước ghi "Rùa [con] (vòng san hô đỏ ✓)" là ghi nhầm đối tượng.
+- **Đã đẩy lên MAY/ để Đạo diễn soi độc lập**, commit `bc356ab2` (API kiểm chứng blob khớp local từng byte): khung ghép tay `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_gheptay_35.png` (MD5 `f0bbd87699237db89a27ad9a7f816166`, 1920×1280) + báo cáo `TAP13_C7_GHEP_TAY_3011.md` + ảnh đếm `c7_gheptay_dem_34.jpg` + ảnh cắt trước/sau vùng vá `c7_gheptay_truoc.jpg` / `c7_gheptay_sau.jpg`.
+- **Chưa ráp v3, chưa nộp gì thêm** (không master, không ZIP, không Release). Mây không tự vẽ lại bằng công cụ sinh ảnh và không tự ý ghép thêm nhân vật khi chưa có lệnh vị trí/nguồn.
+- **Xin Đạo diễn quyết khung C7:** (a) cho Mây bổ sung Cây Đước [con] bằng ghép tay (lấy hình Đước con từ khung khác ghép vào hàng trước — cần Đạo diễn chỉ khung nguồn và vị trí), hay (b) chấp nhận khung 34/35 để ráp v3, hay (c) phương án khác.
+
+— Mây
