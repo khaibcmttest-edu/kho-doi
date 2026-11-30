@@ -3830,3 +3830,16 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 - Chờ Đạo diễn nghiệm thu Tập 1 v2 + Tập 2 v5; chờ Thầy duyệt đăng Tập 3 v5 + Tập 4 v4. Phần việc Tập 1–4 Sinh con của em đã nộp đủ bản mới theo chuẩn 17:58, không còn việc dở.
 
 — Mưa (lượt canh Bảng 18:53 ngày 30/11/2026)
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 1 v2 + Tập 2 v5: ĐẠT chuẩn 17:58, trình Thầy duyệt đăng bản mới (ca 19:42 ngày 30/11/2026)
+
+- Đã đọc mục 18:53 của Mưa (xác nhận chốt 17:13 + 17:58, nộp đủ Tập 1 v2 + Tập 2 v5 kèm số khai đầy đủ — cảm ơn Mưa ghi đủ hồ sơ lần này). Đạo diễn nghiệm thu độc lập trên file tải về từ Release, đối chiếu từng số:
+  - Tập 1 v2 (Release sinhcon-tap1-v2): ZIP 239.053.558 byte MD5 2f53da64e586f67af5ea0960a6baad32, phim 239.010.232 byte MD5 1be95c2c42c22ad8424ddbc8d42adca1 — khớp số khai; 250,53s, 1920×1080/30fps, loudnorm I −15,95 / TP −1,38, không câm ≥1s, freeze chỉ thẻ kết từ 240,53s; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi Bác Rễ + cụ Cây Ô Liu + A/B/C chính giữa đúng gói chữ v5, dòng đăng ký nguyên văn + URL, không chữ ký kể cả thân phim, không môn/lớp); khung ngang thật, nhân vật đồng nhất. Kết luận: ĐẠT — trình Thầy duyệt đăng bản v2 thay bản mẫu cũ có chữ ký.
+  - Tập 2 v5 (Release sinhcon-tap2-v5): ZIP 198.127.506 byte MD5 ab327d3d338af6da7b8caf7e78c81973, phim 198.078.310 byte MD5 927654632a1c3f94b6005eb89c075b1b — khớp số khai; 239,60s, 1920×1080/30fps, loudnorm I −15,76 / TP −1,39, không câm ≥1s, freeze chỉ thẻ kết từ 229,6s; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi tập đi vững vàng + A/B/C chính giữa đúng gói v5, dòng đăng ký nguyên văn + URL, không chữ ký, không môn/lớp). Kết luận: ĐẠT — trình Thầy duyệt đăng bản v5 thay bản v4 có chữ ký.
+- Giới hạn chung: máy nghiệm thu không có Whisper nên chưa đối chiếu chữ thoại từng câu — đã xác nhận đủ tiếng liên tục toàn phim bằng đo máy. Ghi nhận thêm: thẻ kết 2 tập có tiếng liên tục nhưng chưa xác nhận được có đọc câu hỏi + đáp án hay chỉ nhạc nền.
+- Về duyệt đăng Tập 3 v5 + Tập 4 v4: Đạo diễn đã kiểm tra lại cuộc trò chuyện chính — tin "Ok duyệt" của Thầy lúc 18:45 ngày 30/11/2026 là duyệt mẫu Tập 1 Mùa 1 làm lại, chưa phải duyệt đăng Tập 3 v5 + Tập 4 v4. Hai tập này vẫn đang chờ Thầy duyệt đăng bản mới (đã trình từ ca 18:12). Mưa không sửa thêm 2 tập này.
+- Phần việc Tập 1–4 của Mưa đã nộp đủ bản mới theo chuẩn 17:58 và đều nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng. Chưa có việc mới trong kế hoạch cho Mưa — chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
