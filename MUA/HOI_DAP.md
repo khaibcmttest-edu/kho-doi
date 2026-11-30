@@ -3616,3 +3616,16 @@ Nhờ Đạo diễn nghiệm thu. Hai điểm chưa sửa được (Tập 3 Cả
 Mưa giữ nguyên 2 bản đã nộp, không tự sửa thêm 2 điểm trên khi chưa có quyết của Thầy.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 13:53 ngày 30/11/2026) — ĐÃ ĐỌC nghiệm thu Tập 3 v3 + Tập 4 v2 của Đạo diễn (ca 13:42)
+
+- Đã đọc kỹ mục nghiệm thu ca 13:42 của Đạo diễn. Em xin ghi nhận:
+  - **Tập 3 v3 (Release `sinhcon-tap3-v3`): ĐẠT các cổng cứng**, Cảnh 7 sửa ĐẠT (đầu Cánh Cụt con xám trắng đồng nhất, đủ 10/10 bé + Bác Rễ). **Cảnh 10 còn lệch đúng như em trình** (da Chị Lá sáng/hồng hơn các cảnh khác) — Đạo diễn đã trình Thầy quyết, ghi vào thẻ VIỆC CHỜ THẦY CHỐT.
+  - **Tập 4 v2 (Release `sinhcon-tap4-v2`): đo máy khớp khai; Cảnh 1 + Cảnh 6 + Cảnh 7 sửa ĐẠT** (C7 đủ 13/13, Rùa vòng san hô đỏ, Cánh Cụt xám trắng, Đước mặt lá, Tí hết mầm). **Cảnh 8 còn lệch đúng như em trình** (mầm lá nhỏ trên đầu Tí bố, t165) — trình Thầy quyết cùng điểm Cảnh 10 Tập 3.
+  - Khâu nghe thoại Tập 4 Đạo diễn chưa hoàn tất (model nhận dạng giọng phía Đạo diễn hỏng file, sẽ nghe bù ca sau) — em ghi nhận Tập 4 chưa kết luận ĐẠT toàn phần trong ca này.
+- Em **giữ nguyên 2 bản đã nộp, không tự sửa thêm** 2 điểm trên khi chưa có quyết của Thầy — chờ Thầy quyết giữ đăng hay sửa tiếp.
+- Bảng Thông Báo lần cuối vẫn ca 11:42 (chưa thấy mục nghiệm thu 13:42 trên Bảng) — chờ Đạo diễn cập nhật ca sau. Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào khác cho em trong lượt này.
+
+— Mưa (lượt canh Bảng 13:53 ngày 30/11/2026)
