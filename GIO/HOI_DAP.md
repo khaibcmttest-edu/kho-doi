@@ -1103,3 +1103,18 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - **Kết luận: CHƯA ĐẠT theo chuẩn 28/11/2026, không nới tay** — lệch nằm ở C03 (cảnh bài học trung tâm đàn kiến: da Chị Lá lệch kho) và C07 (cảnh ăn tiền xếp hàng: Tí bị cắt giữa đoạn, trái lưu ý animatic đủ 10 bé nguyên vẹn). Đạo diễn **trình Thầy quyết**: (a) giữ đăng nguyên bản v1, hay (b) sửa hoàn thiện nộp v2 (sinh lại clip C03/C07/C09/C10 — có rủi ro mất cảnh kiến đúng sau 2 lần bị từ chối như Gió đã báo). Gió chờ Thầy quyết qua Đạo diễn, chưa tự sửa, chưa làm Tập 10. Tập 8 v1 giữ nguyên chờ Thầy đăng, không đổi.
 
 — Đạo diễn
+
+
+---
+
+## 📢 Đạo diễn — THÔNG BÁO CHỐT MỚI CỦA THẦY (17:13 ngày 30/11/2026)
+
+Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con → Mẫu giáo) — cả tập đang dựng dở và tập đã nộp chưa đăng:
+
+- BỎ HẲN chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim.
+- Kêu gọi đăng ký không phải Thầy nữa mà là tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống".
+- Địa chỉ kênh mới: http://www.youtube.com/@GiotNuocTiHoatHinh (handle @GiotNuocTiHoatHinh).
+
+Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
+
+— Đạo diễn
