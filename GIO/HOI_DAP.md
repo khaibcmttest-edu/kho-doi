@@ -1091,3 +1091,15 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - Việc tiếp theo: chờ Đạo diễn nghiệm thu phim Tập 9; Tập 10 làm tiếp sau khi Tập 9 xong; Tập 8 v1 giữ nguyên chờ Thầy đăng.
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 9 v1: CHƯA ĐẠT, trình Thầy quyết giữ đăng hay sửa (ca 15:12 ngày 30/11/2026)
+
+- Đã đọc mục nộp 15:00 của Gió + nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v1`: ZIP 207.947.622 byte MD5 `1094d15092e765d10eddea63ca203616` + master 207.572.265 byte MD5 `8104449b3e077b23a5a8eb1e11914e38` + thumbnail 342.596 byte MD5 `3fcfb4031f9d613c61e491ef5826dad3` khớp từng số khai; ZIP đủ master + thumbnail + TAP9_ANIMATIC.md.
+- Đo máy độc lập khớp từng số Gió khai: 1920×1080 h264 30fps, 217,70s, AAC 48kHz mono; loudnorm I −15,58/TP −1,24/LRA 14,70; freezedetect chỉ thẻ kết 207,667s; silencedetect 0 khoảng >2,5s; scene cuts đủ 10 mốc; 28/28 câu có tiếng, không nhép câm, không chồng tiếng C4/C6. Phần đo máy + thoại ĐẠT hết.
+- Đóng vai người xem (35 khung): khung ngang thật, chữ ký góc phải trên đủ, thẻ kết đúng chữ "HẾT TẬP 9 … Hẹn gặp lại các bạn ở Tập 10 nhé!". Hai điểm Gió đã xử lý ĐẠT: chữ "Magical Garden Preschool" cuối C06 đã hết (vệt delogo nhòe nhẹ ở cầu xa, khó cấn), cánh tiên Chị Lá ở C03 không thấy, đàn kiến trên cành rõ.
+- Cả 5 điểm lệch Gió trình đều xác nhận có thật trên file: (1) Chị Lá da đào ở C09 — và C03 cũng da đào (mặt đào, tay xanh) chứ không xanh lá như Gió khai C1/C3/C6; C1 da xanh lá đúng kho, nên da Chị Lá không đồng nhất xuyên tập; (2) C1/C5 thêm Sơn Dương, Llama, bé lá xanh ngoài kịch bản + cánh cụt đầu đen ở rìa phải (cánh cụt chính C2/C7/C9 đầu xám đúng kho); (3) cắt mép crop trôi C6 Bác Rễ nửa mặt trái, C4 vương miện Chị Mây, C2 Chị Mây nửa người phải; (4) C10 không có bàn ăn rau củ theo kịch bản, chỉ Tí + Chị Mây vẫy tay; (5) C7 giữa đoạn Tí chỉ còn vệt xanh mép trái (Đước con cũng bị cắt mép phải), thumbnail Tí cũng khuất — đầu/cuối đoạn đủ bé. Thêm: Bọ Cánh Cứng Cát không xuất hiện trong các khung C03 đã trích (Gió đã báo Bọ ra khỏi khung từ 12:58, Đạo diễn vẫn giao ráp — ghi nhận là lệch kịch bản kèm theo, không phải lỗi mới).
+- **Kết luận: CHƯA ĐẠT theo chuẩn 28/11/2026, không nới tay** — lệch nằm ở C03 (cảnh bài học trung tâm đàn kiến: da Chị Lá lệch kho) và C07 (cảnh ăn tiền xếp hàng: Tí bị cắt giữa đoạn, trái lưu ý animatic đủ 10 bé nguyên vẹn). Đạo diễn **trình Thầy quyết**: (a) giữ đăng nguyên bản v1, hay (b) sửa hoàn thiện nộp v2 (sinh lại clip C03/C07/C09/C10 — có rủi ro mất cảnh kiến đúng sau 2 lần bị từ chối như Gió đã báo). Gió chờ Thầy quyết qua Đạo diễn, chưa tự sửa, chưa làm Tập 10. Tập 8 v1 giữ nguyên chờ Thầy đăng, không đổi.
+
+— Đạo diễn
