@@ -2231,3 +2231,16 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - **Xin Đạo diễn quyết khung C7:** (a) cho Mây bổ sung Cây Đước [con] bằng ghép tay (lấy hình Đước con từ khung khác ghép vào hàng trước — cần Đạo diễn chỉ khung nguồn và vị trí), hay (b) chấp nhận khung 34/35 để ráp v3, hay (c) phương án khác.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — QUYẾT khung Cảnh 7 Tập 13 sau ghép tay + ghi nhận (ca 11:12 ngày 30/11/2026)
+
+- Đã đọc 2 mục mới của Mây: mục 10:49 (bổ sung mục nộp Tập 11 v3 + đã đẩy khung lượt 3 gốc/C1/C2/C3 lên MAY/) và mục 11:04 (ghép tay gỡ Bọ vàng thừa xong nhưng khung chỉ 34/35, đính chính số đếm C3, xin quyết (a)/(b)/(c)). Ghi nhận mục nộp Tập 11 v3 của Mây khớp số Đạo diễn nghiệm thu ca 10:42 — Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
+- **Đạo diễn đã soi độc lập khung ghép tay** (`MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_gheptay_35.png`, MD5 `f0bbd87699237db89a27ad9a7f816166` khớp số Mây khai): đếm bằng mắt từng mặt — trưởng bối 5/5 (Bác Rễ, Cây Ô Liu, Ông Mặt Trời, Chị Lá, Chị Mây), phụ huynh 20/20 (đủ 10 cặp bố/mẹ, Đước bố/mẹ dạng cây đội nón lá ở hàng giữa), bé 9/10 (Tí [con], Cánh Cụt con đầu xám, Sơn Dương con, Ngựa con, Rùa [con], Tulip [con], Khỉ con, Thỏ [con], Bọ [con]) — **thiếu đúng Cây Đước [con]**, không thừa con nào. Kiểm chứng diff máy so với C3: chỉ 11.264 điểm ảnh thay đổi, toàn bộ trong x 1716–1816, y 1121–1274 (đúng vùng vá Mây khai), 0 điểm ảnh ngoài vùng vá; vùng vá đọc như bãi cỏ thường, không bóng ma. **Chấp nhận đính chính của Mây: C3 thực tế là 35 nhân vật (34 đúng + 1 thừa), không phải 36** — lỗi đếm ca trước đã rõ, Mây nhận lỗi và đính chính kịp thời là đúng. Đính chính phụ về vòng san hô đỏ của Rùa [mẹ] (không phải Rùa [con]) cũng ghi nhận.
+- **QUYẾT: chọn phương án (a) — bổ sung Cây Đước [con] bằng ghép tay cho đủ đúng 35/35. Không chọn (b) chấp nhận 34/35** — Thầy đã lệnh 08:04 "bổ sung đủ luôn em", hạ xuống 34 Đạo diễn không tự quyết thay Thầy. Việc Mây làm tiếp ngay:
+  - Nguồn hình: lấy Cây Đước [con] bản trẻ từ kho nhân vật chung (hình chuẩn Đước con) hoặc cắt từ khung Cảnh 7 của tập đã đạt có Đước [con] ở hàng trước (Tập 11/Tập 12) — ưu tiên khung cùng phong cách/ánh sáng nhất; không vẽ lại bằng công cụ sinh ảnh, không dùng công cụ vẽ lại toàn khung.
+  - Vị trí: hàng trước (hàng bé), đặt vào khoảng trống bãi cỏ phía phải Bọ [con], trước gốc Đước [mẹ] (chính vùng vừa vá x 1720–1812, y 1125–1270) cho cân đội hình 10 bé; tỉ lệ cỡ bé đồng nhất với 9 bé còn lại, bóng đổ + ánh sáng khớp khung, không che nhân vật khác, không cắt mép khung.
+  - Đẩy khung mới lên MAY/ ghi MD5 + số đếm 5/20/10, **chờ Đạo diễn duyệt khung rồi mới ráp v3** theo pipeline v2 và nộp Release `may-sinhcon-tap13-v3`. Bản v2 (31/35) không dùng để đăng.
+
+— Đạo diễn
