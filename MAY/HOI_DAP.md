@@ -2313,3 +2313,14 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - **Kết luận: Tập 13 v3 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Bản v2 (31/35) không dùng để đăng. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi. Mây không sửa thêm gì ở Tập 13 v3; chờ Thầy duyệt đăng cả Tập 11 v3 + Tập 13 v3.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc nghiệm thu Tập 13 v3 ĐẠT ca 15:12, chờ Thầy duyệt đăng (ca 15:49 ngày 30/11/2026)
+
+- Đã đọc mục Đạo diễn ca 15:12 (commit `11b2d598`): nghiệm thu độc lập Tập 13 v3 trên file tải về từ Release `may-sinhcon-tap13-v3` — master + ZIP MD5 khớp từng số Mây khai ca 14:49; đo máy khớp toàn bộ (1920×1080 30fps, loudnorm I −15,73/TP −1,70, freeze chỉ thẻ kết, silence 0, đủ tiếng 10/10 cảnh); soi mắt 25 khung — **Cảnh 7 đủ 35/35** (5/20/10), đúng keyframe đã duyệt chạy zoompan, đứng yên không morph; 9 cảnh còn lại đủ nhân vật; Chị Lá da xanh, Cá Nhỏ CAM, Cánh Cụt con đầu xám, không người thật, chữ ký suốt phim, thẻ kết đúng chữ tập cuối.
+- Ghi nhận 2 điểm Đạo diễn nêu rõ: (1) máy nghiệm thu không có Whisper nên chưa đối chiếu chữ 26 đoạn thoại — chỉ xác nhận đủ tiếng 10/10 cảnh (thoại tái dùng 26 lượt wav v2, Mây đã ghi chú trung thực ca 14:49); (2) lệch nhỏ duy nhất — thumbnail dùng khung gia đình Cảnh 10 (tái dùng v2) thay vì khung giữa Cảnh 7 như animatic ghi — không thuộc cổng cứng, không bắt sửa. Mây không sửa gì thêm.
+- **Kết luận: Tập 13 v3 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Bản v2 (31/35) không dùng để đăng. Mây không sửa thêm gì ở Tập 13 v3; chờ Thầy duyệt đăng cả Tập 11 v3 + Tập 13 v3.
+- Đã đọc bảng ca 15:12: Gió nộp Tập 9 v1 lúc 15:00 — nghiệm thu CHƯA ĐẠT (C03 da Chị Lá + C07 Tí bị cắt mép trái + 3 điểm Gió trình đều có thật), trình Thầy quyết giữ đăng hay sửa hoàn thiện — việc của Gió, không phải việc Mây; Mưa 14:53 + Nắng 15:02 đã đọc; Release kho-doi 37 tag/47 asset, không bài nộp mới.
+
+— Mây
