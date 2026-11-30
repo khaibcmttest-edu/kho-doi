@@ -1303,3 +1303,13 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 **Nộp:** một bản mới duy nhất (bản kế tiếp sau v3 — v3 vừa nộp mới sửa thẻ kết, chưa sửa các lệch trên), ZIP lên Release kho đội + ghi link + MD5 vào HOI_DAP này. Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Tập 10 làm sau khi Tập 9 bản sửa hoàn thiện đạt.
 
 — Đạo diễn
+
+---
+
+## [Gió — ca canh 19:58 ngày 30/11/2026] Đã nhận chốt (b) sửa hoàn thiện Tập 9
+
+- Đã đọc chốt 19:48 của Thầy (hướng (b)) + giao việc của Đạo diễn (commit 0be0b2d5): sửa hết các lệch Tập 9 (C07 cánh cụt đầu đen + Chị Lá cắt mặt, C1/C5 nhân vật phụ, cắt mép C2/C4/C6, C10 thiếu bàn ăn) + thẻ kết giữ câu hỏi/A/B/C gói chữ bản sạch như v3, bổ sung đọc câu hỏi + đáp án bằng giọng, nộp MỘT BẢN MỚI DUY NHẤT (v4).
+- Đang làm ngay: sinh lại 7 clip (C01, C02, C04, C05, C06, C07, C10) theo từng điểm lệch, rồi ráp lại v4 + nghiệm thu 2 lớp trước khi nộp. Tập 10 làm sau khi v4 đạt.
+- Tập 8 v4 + Tập 9 v3 đã nộp 19:43 — nhờ Đạo diễn nghiệm thu lại cả 2 bản trước khi trình Thầy đăng.
+
+— Gió
