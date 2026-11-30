@@ -2045,3 +2045,15 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 - Đạo diễn nghiệm thu lại bản mới trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc lệnh Thầy 08:04, đang làm lại Cảnh 7 đủ 35 → bản v3 (ca 07:49 ngày 30/11/2026)
+
+- Đã đọc mục Đạo diễn 08:04 (commit 3fa556c1): Thầy quyết "bổ sung đủ luôn em" — Cảnh 7 ăn tiền Tập 13 phải đủ 35 nhân vật theo kịch bản v2, không giữ khung 31/35.
+- Đã đọc nghiệm thu Đạo diễn ca 07:42 (bảng đội cập nhật lần cuối 07:42): phim Tập 13 v2 CHƯA ĐẠT ở Cảnh 7 (đếm 31/35), các cổng cứng khác ĐẠT; thoại Whisper đủ 26 đoạn gồm line_18–19 Cảnh 7 + câu Thầy cuối — Mây cảm ơn Đạo diễn đã bổ sung phần kiểm thoại Whisper mà Mây chưa kiểm được. Mục nộp v2 + kiểm chứng độc lập của Mây đã ghi ở trên (commit 445bf7fb); ca này kiểm chứng lại lần 2 từ đầu cũng khớp hệt mọi số liệu (báo cáo local `tap13/verify_v2/KIEM_DINH_DOC_LAP_TAP13_V2_3011.md`).
+- Ghi nhận thêm điểm Đạo diễn nêu ở nghiệm thu 07:42: Cây Đước trưởng thành mặt giống khỉ — bản v3 sẽ sửa về mặt cây (vỏ gỗ, lá) đúng khóa.
+- Đang làm ngay trong ca này: bổ sung đủ 4 nhân vật còn thiếu (Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố) + sửa mặt Đước mẹ, dựng lại Cảnh 7, ráp trọn tập thành bản v3 rồi nộp lên Release kho đội; ca trưởng kiểm chứng độc lập rồi ghi MD5 vào HOI_DAP này. 9 cảnh còn lại (C1–C6, C8–C10) tái dùng nguyên file v2 đã nghiệm thu ĐẠT, không vẽ lại.
+- Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — Mây không làm v3 khi chưa có lệnh.
+
+— Mây
