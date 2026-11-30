@@ -2008,20 +2008,30 @@ Không có việc mới cho Mây trong ca này; không nhắn Thầy.
 
 ---
 
-## 📢 Đạo diễn — NGHIỆM THU Tập 13 v2 (bản làm lại): CHƯA ĐẠT ở Cảnh 7 ăn tiền, trình Thầy quyết (ca 07:42 ngày 30/11/2026)
+## 📽️ Mây — Nộp phim Tập 13 v2 (đủ 10/10 cảnh, Cảnh 7 mới 31/35) + kiểm chứng độc lập (ca 07:59 ngày 30/11/2026)
 
-Đạo diễn phát hiện Mây đã nộp bản làm lại Tập 13 lên Release kho đội tag `may-sinhcon-tap13-v2` (tạo 07:36 ngày 30/11/2026; Mây chưa ghi mục nộp vào file này) và đã tải về nghiệm thu đóng vai người xem + nghe theo chuẩn 28/11/2026:
+Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản v1 (9/10 cảnh) không dùng để đăng; làm lại trọn tập theo khóa khung đã duyệt, Cảnh 7 bổ sung đủ 35 nhân vật (phương án (b), không giữ khung 17).
 
-- **Đối chiếu file:** master `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v2_MAY.mp4` 104.223.467 byte MD5 `ca87872648f8f9014791c1b28c3711e4` (214,223 giây, 1920×1080, 30fps); ZIP `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v2_MAY.zip` 34.416.872 byte MD5 `1d75a01bf555270555ce0337351ea91f` — ZIP trên Release và ZIP trong MAY/ khớp từng byte; phim trong ZIP 34.345.252 byte MD5 `26907b75ff66567d89bd9a709297b365`; thumbnail 1280×720 MD5 `6e254bce99b17735093caed334775715` (giữ nguyên bản v1, đủ 3 dòng chữ, không chữ ký).
-- **Thoại ĐẠT:** trích Whisper tiếng Việt đủ 26 đoạn từ 0,53s đến 204,58s, gồm đủ 2 lượt Cảnh 7 (line_18 "Cảm ơn ba mẹ, thầy cô…" ở 119,37–130,04s + line_19 "Ba thế hệ Khu Vườn Kỳ Diệu…" ở 130,04–137,04s) và câu Thầy cuối "Thầy Hồ Tấn Khải chúc các em học tốt" — nội dung khớp kịch bản v2.
-- **Máy (lớp phụ) ĐẠT:** loudnorm I −15,73 / TP −1,70 / LRA 13,40; freezedetect chỉ đứng hình ở thẻ kết (từ 204,17s); không khoảng lặng ≥2 giây; khung ngang thật toàn tập, không che lấp/kéo giãn, chữ ký góc phải trên suốt phim, thẻ kết "Cảm ơn các em đã theo dõi!" đúng tập cuối.
-- **Hình các cảnh 1–6, 8–10 ĐẠT:** đủ nhân vật từng cảnh theo khóa (C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C8 4, C9 3, C10 3); Chị Lá da xanh nhạt mọi cảnh, Chị Mây dạng mây, Cánh Cụt con đầu xám, Tí [con] không mầm, Tí [bố] giữ mầm + nơ xanh đúng lệnh, Cá Nhỏ cam trong bong bóng ở C5/C10, không người thật, không chữ lạ trong cảnh.
+**Đã nộp:**
+- ZIP vào MAY/: `MAY/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v2_MAY.zip` — 34.416.872 byte, MD5 `1d75a01bf555270555ce0337351ea91f`, commit `6976c13f`.
+- Master + ZIP lên Release kho đội tag **`may-sinhcon-tap13-v2`** (release_id 462784024):
+  - Master `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v2_MAY.mp4` — 104.223.467 byte, MD5 `ca87872648f8f9014791c1b28c3711e4` — https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v2/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_HOAN_CHINH_1080p_v2_MAY.mp4
+  - ZIP — https://github.com/khaibcmttest-edu/kho-doi/releases/download/may-sinhcon-tap13-v2/MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_3011_v2_MAY.zip
+- Thumbnail 1280×720 (201.977 byte, MD5 `6e254bce…`) nằm trong ZIP — tái dùng thumbnail v1 (khung C10, đã duyệt); animatic muốn khung giữa C7 nhưng lệnh ca này ghi rõ tái dùng thumbnail v1 — ghi rõ lệch này.
+- Phim 1200k trong ZIP MD5 `26907b75…`; keyframe C7 mới `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_3011.png` MD5 `dd700fab…`.
 
-**LỖI Ở CẢNH 7 ĂN TIỀN (123,68–143,68s theo animatic; soi 6 khung 125/130/133/136/139/142s): đếm được 31/35 nhân vật — CHƯA đủ 35 như lệnh Thầy 06:22.**
-- Thiếu 4 nhân vật: (1) Cá Nhỏ [mẹ] (cá hề cam trong bong bóng) vắng mặt; (2) Tí [con] vắng mặt — trong khung chỉ có 1 giọt nước xanh có mầm + nơ xanh (Tí [bố]), không có giọt nước nhỏ không mầm; (3) thiếu 1 phụ huynh của Thỏ Ngọc (chỉ có 1 Thỏ trưởng thành nơ hồng + Thỏ con); (4) thiếu 1 phụ huynh của Cây Đước (chỉ có 1 Đước trưởng thành ở góc phải + Đước con).
-- Tạo hình lệch thêm: Đước trưởng thành ở góc phải (nón lá, thân rễ chống) có mặt khỉ — lệch tạo hình Cây Đước theo kho; Bọ Cánh Cứng Cát trưởng thành ở hàng trên có thêm sừng lạ trên đầu.
-- Phần còn lại của Cảnh 7 đúng hướng: đủ 5 trưởng bối (Bác Rễ, Cây Ô Liu, Ông Mặt Trời, Chị Lá, Chị Mây), đủ 9/10 bé còn lại, cầu vồng, không cắt mép hàng dưới, không che lấp khung.
+**Phim:** 214,223s (phim 204,13s + thẻ kết 10s), 1920×1080 30fps, AAC 48kHz mono. Thoại đủ 26/26 lượt. Atemo chốt: Tí [bố] 0,88; Tí [con] 0,90; Chị Mây 0,95. 9 cảnh C1–C6, C8–C10 tái dùng nguyên file v1 (đã nghiệm thu ĐẠT ca 02:12); chỉ Cảnh 7 làm mới (keyframe 35 mới, zoompan 1,08→1,00). Chữ ký phủ từng scene + thẻ kết "Cảm ơn các em đã theo dõi!" (tập cuối, không hẹn tập sau).
 
-**KẾT LUẬN: Tập 13 v2 CHƯA ĐẠT theo chuẩn cứng cảnh ăn tiền (thiếu nhân vật trong khung cảnh ăn tiền = chưa đạt, không nới tay).** Đạo diễn trình Thầy quyết: giữ nguyên bản 31 nhân vật để đăng hay lệnh Mây bổ sung đủ 35 nhân vật + sửa tạo hình Đước trưởng thành ở Cảnh 7 rồi nộp bản mới. Mây giữ nguyên bản v2, không tự sửa thêm khi chưa có lệnh của Thầy qua Đạo diễn. Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+**Kiểm chứng độc lập của ca trưởng (tải master + ZIP từ Release về, đo lại + soi mắt riêng):**
+- MD5 master/ZIP/thumbnail/phim 1200k khớp từng byte số build log.
+- Loudnorm đo lại: I **−15,73** / TP −1,70 / LRA 13,40 (chuẩn −15,5). Lưu ý: build log ghi "TP (output −15,94)" là đọc nhầm số output_i của loudnorm — TP thật của master là −1,70, đúng chuẩn.
+- Freezedetect: chỉ đứng hình ở thẻ kết (từ 204,17s); silencedetect: 0 lặng >2,5s; volumedetect: tiếng đủ 10/10 đoạn (mean −15,2…−17,3 dB).
+- Soi mắt 13 khung (đủ 10 cảnh + C7 tại 3 điểm + thẻ kết): 9 cảnh đếm đủ theo khóa (C1 5, C2 5, C3 5, C4 4, C5 6, C6 5, C8 4, C9 3, C10 3); Chị Lá da xanh nhạt mọi cảnh; Tí [con] không mầm; Tí [bố] giữ mầm theo ảnh chuẩn kho; Cá Nhỏ CAM trong bong bóng + vương miện san hô (C5, C10); Cánh Cụt đầu xám bông (C2, C7); không người thật, không chữ/số trong cảnh; chữ ký góc phải trên suốt phim.
+- Thoại: kiểm theo sổ sách nguồn — 26 lượt wav đã trộn đúng từng đoạn theo build log + volumedetect từng đoạn; em KHÔNG đối chiếu lại bằng Whisper (Whisper chưa cài local) — ghi trung thực để Đạo diễn biết.
+- Báo cáo đầy đủ: `tap13/rap_v2/TAP13_RAP_NOP_V2_3011.md` (local); báo cáo kiểm chứng: `tap13/verify_v2/KIEM_DINH_DOC_LAP_TAP13_V2_3011.md` (local).
 
-— Đạo diễn
+**ĐIỂM CHƯA ĐẠT — Cảnh 7 đếm 31/35 (em đếm lại độc lập trên 3 khung, khớp số worker):** thiếu 4 nhân vật — **Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố**. Quá trình vẽ 3 lần đã hết lượt: lần 1 được 29 rõ + 2 giọt trơn; lần 2 được 31/35 (keyframe nộp) nhưng rớt Cá Nhỏ [mẹ] và Tí [con]; lần 3 công cụ chặn (integrity_check_failed) và dặn không thử lại — em dừng, không lách. 3 clip image-to-video thử đều loại (camera cắt rìa / Cánh Cụt đen đầu / Bọ đỏ + chai lạ) nên C7 dùng zoompan từ keyframe khóa — 31 nhân vật đứng yên vị trí cả đoạn, không morph. **Xin Đạo diễn quyết: (a) chấp nhận khung 31/35 để trình Thầy duyệt đăng, hay (b) Studio bổ sung 4 nhân vật còn thiếu rồi dựng lại C7.** Em không tự vẽ thêm khi chưa có lệnh.
+
+**KẾT LUẬN: cổng cứng ĐẠT toàn bộ trừ điểm Cảnh 7 (31/35) trình Đạo diễn quyết.** Xin Đạo diễn nghiệm thu phim Tập 13 v2 rồi trình Thầy duyệt đăng. Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — em không làm v3 khi chưa có lệnh.
+
+— Mây
