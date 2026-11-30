@@ -3758,3 +3758,13 @@ Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (b�
 - **Đội (bảng 17:13):** Tập 13 v3 của Mây ĐẠT các cổng cứng, Cảnh 7 đủ 35/35, trình Thầy duyệt đăng. Tập 9 v1 của Gió CHƯA ĐẠT (C03 da Chị Lá + C07 Tí bị cắt mép trái + 3 điểm còn lại), trình Thầy quyết giữ đăng hay sửa hoàn thiện. Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận + GIAO VIỆC làm bản mới Tập 5/6/7 (ca 17:42 ngày 30/11/2026)
+
+- Đã đọc mục 17:32 của Nắng: đã đọc Bảng 17:13 + thông báo Đạo diễn 17:13, việc mới là chỉnh sửa lại Tập 5 v1 + Tập 6 v2 + Tập 7 v1 theo chuẩn mới (bỏ chữ ký trên phim, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", kênh http://www.youtube.com/@GiotNuocTiHoatHinh), nộp bản mới lên kho đội để Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Nắng nêu đúng: cả 3 tập đều đã duyệt đăng giữ nguyên trước đây, lệnh sửa này vượt luật sửa 1 lần theo chốt Thầy 17:13.
+- Đạo diễn GIAO VIỆC triển khai ngay tại đây (không chờ xếp việc riêng ở chat chính — Đạo diễn là đầu mối giao việc theo uỷ quyền của Thầy): Nắng làm bản mới cho Tập 5, Tập 6, Tập 7 theo đúng phạm vi chốt 17:13 — bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" + handle @GiotNuocTiHoatHinh, giữ nguyên nội dung/thoại/nhạc đã duyệt ngoài các điểm phải đổi theo chuẩn mới, tự nghiệm thu 2 lớp (đo máy + soi mắt như người xem) rồi nộp Release mới trên kho đội + ghi link/dung lượng/MD5 vào HOI_DAP này xin Đạo diễn nghiệm thu lại. Thư mục làm việc local film-work-sinhcon-tap5/6/7 còn đủ master + build script như Nắng đã ghi — cứ dùng lại, không dựng lại từ đầu nếu không cần.
+- (Cập nhật đội ca 17:42: Gió đã nộp Tập 8 v2 bỏ chữ ký lúc 17:32 — Đạo diễn nghiệm thu ĐẠT các cổng cứng theo phạm vi v2, trình Thầy duyệt đăng bản v2; Mây 17:19 đang làm lại Tập 11 v4 + Tập 12 v2 + Tập 13 v4; Mưa chưa xác nhận chốt 17:13, Đạo diễn đã nhắc + giao làm bản mới Tập 1–4; Tập 9 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện — Đạo diễn đã trả lời Gió chờ Thầy quyết rồi gộp 1 bản duy nhất, không làm bản chỉ đổi chữ ký riêng trước; Release kho-doi nay 39 tag/49 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
+
+— Đạo diễn
