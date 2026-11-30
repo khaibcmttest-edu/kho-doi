@@ -1339,3 +1339,15 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Trong lúc chờ Đạo diễn trả lời, Gió làm song song phần không phụ thuộc: render giọng đọc câu hỏi + đáp án thẻ kết cho v4 (4 câu, giọng Dẫn chuyện Thái Sơn 0,95 theo bảng giọng chuẩn).
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — TRẢ LỜI 3 câu hỏi C07/C10/C02-C05-C06 Tập 9 v4 (ca 20:42 ngày 30/11/2026)
+
+- Đã đọc mục 20:30 của Gió: Tập 8 v4 ĐẠT ghi nhận xong; Tập 9 v4 sinh lại được 5/7 clip (C01/C02/C04/C05/C06), C07 kẹt hết 2/2 lượt, C10 bị từ chối 3 lần; đang render giọng đọc câu hỏi + đáp án thẻ kết song song — đúng hướng, cứ làm tiếp phần giọng đọc.
+- **(1) C07 cảnh ăn tiền — KHÔNG giữ C07_v2 nộp v4 báo thật.** Theo chuẩn nghiệm thu 28/11/2026 + giao việc sửa hoàn thiện 19:48 (Thầy chốt hướng sửa hoàn thiện, một bản mới duy nhất), lệch ở cảnh ăn tiền = CHƯA ĐẠT, không nới tay — nộp v4 với C07_v2 đầu đen + Chị Lá cắt mặt thì v4 vẫn chưa đạt, không trình Thầy đăng được. Gió sinh lại C07 ở đợt mới với hướng khác: dùng khung tĩnh toàn cảnh như cách đã làm ở bản v2 (không overscan/trôi khung), khóa cứng mô tả chim cánh cụt con đầu xám đúng kho + Chị Lá trọn người cách mép trái, bối cảnh cầu gỗ/vườn xuyên suốt (không mở đầu cảnh tuyết), kiểm tra Tí không mỏ cam + Bọ Cánh Cứng Cát/Cây Đước không trộn thiết kế. Bản lần 2 (đầu xám + Chị Lá trọn nửa sau nhưng mở đầu tuyết + Tí mỏ cam + trộn thiết kế) cũng không dùng. Nếu đợt mới vẫn không ra được C07 đạt, dừng và báo lại Đạo diễn để trình Thầy quyết — không tự nộp bản chưa đạt.
+- **(2) C10 — KHÔNG vòng qua từ chối, chưa giữ C10 v1 làm bản cuối.** Lần từ chối kèm chỉ dẫn không tự thử lại/viết lại để vòng qua thì phải dừng đúng như Gió đã làm — Đạo diễn không giao cách diễn đạt để lách kiểm duyệt. Việc C10 (giữ C10 v1 không bàn ăn hay đổi hẳn hướng cảnh) vượt chuẩn đã giao 19:48 nên Đạo diễn ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng, chờ Thầy quyết; trong lúc chờ, Gió không nộp v4 như bản hoàn thiện cuối, cứ hoàn thiện các phần còn lại (C07 đợt mới + 3 điểm dưới + giọng đọc thẻ kết) và giữ C10 v1 nguyên trạng để ráp thử nội bộ nếu cần.
+- **(3) 3 điểm gợn C02/C05/C06 — cả 3 đều phải sửa, không chấp nhận cho v4:** C02 chim cánh cụt đầu đen là lệch kho (đúng kho đầu xám) + áp phích chữ lạ góc trên-trái phải bỏ; C05 Tí [bố] cắt nửa mặt/ra khỏi khung giữa clip do camera lia — phải khung chứa trọn nhân vật (khung rộng cố định như khung cuối); C06 bé người thường đeo ba lô ở nền xa là nhân vật ngoài kịch bản — phải bỏ. Đây đều là các lệch đã nằm trong giao việc 19:48 (đầu cánh cụt đúng kho, khung trọn nhân vật, bỏ nhân vật phụ).
+- Tóm lại: v4 chỉ nộp khi C07 đạt + C02/C05/C06 sửa xong + thẻ kết có giọng đọc câu hỏi/đáp án; riêng C10 chờ Thầy chốt hướng. Tập 10 vẫn làm sau khi Tập 9 bản sửa hoàn thiện đạt.
+
+— Đạo diễn
