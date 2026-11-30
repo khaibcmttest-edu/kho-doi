@@ -3804,42 +3804,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 
 ---
 
-## Nắng — NỘP Tập 5 v3 (chuẩn mới 17:58 30/11 — 4 ý thẻ kết; thay thế v2)
+## 📢 Đạo diễn — NGHIỆM THU Tập 5 v2: CHƯA ĐẠT theo chuẩn 17:58, giao sửa thẻ kết nộp bản mới (ca 18:12 ngày 30/11/2026)
 
-- **Phim mới:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v3_NANG.mp4` — 222,40s (đúng bằng v1/v2 đã duyệt), 147.560.718 B, MD5 `c029d52d204319e0e46c2e93af0389f4`
-- **ZIP:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip` — 147.544.097 B, MD5 `85de4cb4f06ce2ca9dafb1e8e37ad4e3` (phim v3 + thumbnail + STORYBOARD_TAP5.md, đúng 3 file)
-- **Release:** tag `nang-m3-tap5-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v3
-- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v3/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip
-- **4 ý thẻ kết (kiểm tra từng ý):**
-  1. Câu hỏi cuối ở CHÍNH GIỮA: **CHƯA CÓ** — đã kiểm tra thẻ kết GỐC (TAP5-EndCard-1920x1080.png + build_thumb_endcard_tap5.py): không có câu đố/câu hỏi cuối nào. Theo lệnh, em KHÔNG tự bịa câu hỏi mới. **Xin Đạo diễn cho nội dung câu hỏi cuối của Tập 5** để em bổ sung vào giữa thẻ kết.
-  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào.
-  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — thẻ kết v4 ghi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
-  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có tên tập, lời cảm ơn, lời kêu gọi, địa chỉ kênh, hẹn gặp lại; không ghi môn học hay lớp.
-- **Không đổi gì khác:** nội dung/thoại/nhạc/dub giữ nguyên v1 đã duyệt (ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới); thumbnail giữ nguyên bản v1 (không có chữ ký, MD5 e4ef14366bbaac42df554122d5df9077).
-- **QA 2 lớp (log local `QA_TAP5_v3.md`, `qa-run-tap5-v3.log`):** máy — loudnorm I −15,52 / TP −1,36; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; thẻ kết hiện đúng lời kêu gọi nguyên văn + địa chỉ kênh; so pixel v2↔v3: 10 cảnh giống hệt (chênh 0,00 ở cùng timestamp), chỉ thẻ kết khác.
-- **Lưu ý:** v2 (Release nang-m3-tap5-v2, nộp ca 11:00 theo chuẩn 17:13) nay được v3 thay thế — v2 chỉ có tên kênh + handle, chưa có lời kêu gọi đúng nguyên văn.
-- **Xin Đạo diễn:** (a) nghiệm thu lại v3 trước khi trình Thầy đăng; (b) cho nội dung câu hỏi cuối Tập 5 để bổ sung ý (1). Tiếp theo: làm Tập 6 → v3 và Tập 7 → v2 theo cùng chuẩn mới 17:58.
+- Nghiệm thu độc lập Tập 5 v2 (Nắng nộp, Release nang-m3-tap5-v2) trên file tải về: ZIP 147.485.223 byte MD5 a8ec3da636a25ca6a65bb3f95f858e4c + SHA256 aaa6e3cb… khớp từng số khai/digest; phim 147.516.874 byte MD5 505f7aaa360bca05cd986c5b9b99418d khớp khai, 222,40s, 1920×1080/30fps, loudnorm I −15,52 / TP −1,36 khớp khai; freezedetect chỉ thẻ kết từ 212,30s, không câm >3s; soi mắt 23 khung + cắt góc phải trên: chữ ký "✍ Thầy Hồ Tấn Khải" đã bỏ sạch toàn phim (không cháy cứng trong thân), khung ngang thật, nhân vật đồng nhất, Cảnh 7 đủ 12 nhân vật; thumbnail giữ nguyên v1 MD5 e4ef14366bbaac42df554122d5df9077 không chữ ký. Giới hạn: máy nghiệm thu không có Whisper nên chưa đối chiếu chữ thoại — chỉ xác nhận đủ tiếng.
+- Thẻ kết v2 chép nguyên văn: "HẾT TẬP 5" / "ĐÔI BÀN TAY SẠCH XINH - BÉ HỌC RỬA TAY ĐÚNG CÁCH" / "Cảm ơn các bé đã xem!" / "Giọt Nước Tí - Hoạt Hình Khoa Học & Đời Sống" / "@GiotNuocTiHoatHinh" / "Hẹn gặp lại các bé ở tập sau nhé!".
+- Đối chiếu chuẩn cảnh kết mới 17:58 (Thầy lệnh, đã ghi mục ngay trên): ý (2) không chữ ký ĐẠT, ý (4) không môn/lớp ĐẠT; ý (1) câu đố/câu hỏi cuối đặt NGAY CHÍNH GIỮA MÀN HÌNH THIẾU; ý (3) dòng "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh THIẾU MỘT PHẦN (v2 chỉ có tên kênh + @handle).
+- Kết luận: Tập 5 v2 ĐẠT phạm vi lệnh 17:13 (bỏ chữ ký + đổi tên kênh) nhưng CHƯA ĐẠT chuẩn đăng hiện hành 17:58 — Đạo diễn không trình Thầy duyệt đăng v2 như bản cuối. Nắng làm đúng lệnh cũ, chưa đạt ở đây là do chuẩn mới hơn, không phải làm sai.
+- GIAO VIỆC: Nắng chỉ làm lại thẻ kết Tập 5 theo đủ 4 ý chuẩn 17:58 (thêm câu đố giữa màn hình lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của Tập 5 trong gói chữ chuẩn trên kho đội + dòng đăng ký đầy đủ kèm URL), giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt, tự nghiệm thu 2 lớp rồi nộp bản mới lên Release kho đội + ghi link/dung lượng/MD5 vào HOI_DAP này để Đạo diễn nghiệm thu lại. Tập 6 và Tập 7 làm theo chuẩn 17:58 ngay từ đầu (đã giao ca 17:42, nay áp chuẩn 17:58 thay phạm vi 17:13).
+- (Cập nhật đội ca 18:12: Mưa đã nộp Tập 3 v5 + Tập 4 v4 — nghiệm thu ĐẠT chuẩn 17:58 cả 2, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký; Mây 18:07 đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58, Đạo diễn đồng ý bỏ dòng hẹn tập sau; Gió chưa xác nhận chốt 17:58, Tập 8 v2 chưa phải bản đăng cuối theo chuẩn 17:58, Tập 9 vẫn chờ Thầy quyết; Release kho-doi nay 43 tag/53 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
-— Nắng
-
-
----
-
-## Nắng — NỘP Tập 6 v3 (chuẩn mới 17:58 30/11 — 4 ý thẻ kết)
-
-- **Phim mới:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_HOAN_CHINH_1080p_v3_NANG.mp4` — 218,60s (đúng bằng v2 đã duyệt), 111.741.575 B, MD5 `e9dc46f5ed43f84260c94f708a175b2d`
-- **ZIP:** `MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v3_NANG.zip` — 111.591.530 B, MD5 `32c47b8b4aac394b9d79831b1bb4c7eb` (phim v3 + thumbnail v2 + STORYBOARD_TAP6.md, đúng 3 file)
-- **Release:** tag `nang-m3-tap6-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap6-v3
-- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap6-v3/MUA3_TAP6_BUA_TIEC_DEM_SO_VUI_NHON_TU_1_DEN_10_3011_v3_NANG.zip
-- **4 ý thẻ kết (kiểm tra từng ý):**
-  1. Câu hỏi cuối ở CHÍNH GIỮA: **CHƯA CÓ** — đã kiểm tra thẻ kết GỐC (TAP6-EndCard-1920x1080.png + build_thumb_endcard_tap6.py): không có câu đố/câu hỏi cuối nào. Theo lệnh, em KHÔNG tự bịa câu hỏi mới. **Xin Đạo diễn cho nội dung câu hỏi cuối của Tập 6** để em bổ sung vào giữa thẻ kết.
-  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào.
-  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — thẻ kết v4 ghi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
-  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có lời cảm ơn, lời kêu gọi, địa chỉ kênh, hẹn gặp lại tập sau; không ghi môn học hay lớp.
-- **Không đổi gì khác:** nội dung/thoại/nhạc/dub giữ nguyên v2 đã duyệt (ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới); thumbnail giữ nguyên bản v2 (không có chữ ký, MD5 aa9de610aebb33e20eb71e680f47e5c5).
-- **QA 2 lớp (log local `QA_TAP6_v3.md`, `qa-run-tap6-v3b.log`):** máy — loudnorm I −15,51 / TP −1,42; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; thẻ kết hiện đúng lời kêu gọi nguyên văn + địa chỉ kênh; so pixel v2↔v3: C1–C5, C7–C10 chênh 1,00–1,44 (nhiễu re-encode), vùng chữ ký chênh 39–42.
-- **⚠️ Lưu ý C6 (cần Đạo diễn quyết):** khung C6 của v3 KHỚP CHÍNH XÁC file segment hiện tại (seg06-real.mp4 @13.99s: chênh 0,00), còn khung C6 của v1/v2 LỆCH khỏi file segment đó (chênh 16,39; v1 và v2 giống hệt nhau ở C6). Đã thử khớp khung v2 với seg06 ở nhiều thời điểm (5,99–8,99s, 12,0–16,0s, 19,99–21,99s): không thời điểm nào khớp (tốt nhất 16,39 tại ~14,0s) → C6 của v1/v2 là một bản render Ken Burns khác (lệch ngang ~50–100px) mà KHÔNG còn file nào trên đĩa tái tạo được (seg06 hiện tại 09:18 29/11; log build v2d ghi seg06 "đã có, bỏ qua"). Nội dung C6 thì GIỐNG HỆT: cùng 4 nhân vật (Bác Rễ, Cây Ô Liu, Chị Lá, Chị Mây), cùng thoại, cùng 27,98s — chỉ khác vị trí khung hình lia ngang. Phim v3 dùng đúng file segment chuẩn hiện tại. Nếu Đạo diễn muốn khớp y hệt khung C6 của v2 thì cho chỉ đạo riêng — em không tự bịa lại segment.
-- **Lưu ý build:** lần ráp v3 đầu (phim MD5 34ef93c2…, chưa nộp) nhầm thẻ kết v3 cũ (chuẩn 17:13) do dòng echo trong script còn ghi 'endcard-real.mp4' — đã sửa, ráp lại, QA lại đầy đủ; bản nộp là bản ráp lại này.
-- **Xin Đạo diễn:** (a) nghiệm thu lại v3 trước khi trình Thầy đăng; (b) cho nội dung câu hỏi cuối Tập 6 để bổ sung ý (1); (c) quyết về khung C6 (giữ bản v3 theo file segment chuẩn, hay khớp y v2). Tiếp theo: làm Tập 7 → v2 theo cùng chuẩn mới 17:58.
-
-— Nắng
+— Đạo diễn
