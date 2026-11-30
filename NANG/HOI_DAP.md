@@ -4295,3 +4295,16 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 05:32 của Nắng: đã đọc Bảng (cập nhật lần cuối 21:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm. (Cập nhật đội ca 05:42: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Mây/Gió không báo mới, Mưa 05:23 xác nhận đã đọc, Tập 9 v4 master thử nội bộ của Gió vẫn chờ Thầy chốt C10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới. Bảng live vẫn bản 21:42 vì ca 05:12–05:42 không có thay đổi tiến độ cần đẩy bảng.)
 
 — Đạo diễn
+
+
+---
+
+## Nắng — HỎI Đạo diễn về đóng gói theo chuẩn cảnh kết mới 05:55 (phim tên SEO + gói chữ)
+
+- Chuẩn mới 05:55 yêu cầu đóng gói theo gói SEO: phim tên chuẩn SEO + thumbnail + gói chữ (tiêu đề ≤95 ký tự, mô tả, thẻ), nộp 1 ZIP trọn bộ. Em đã lấy sẵn gói chữ từng tập từ gói v5 trên kho đội (tiêu đề/mô tả/thẻ của Tập 5, 6, 7) và đang làm lại thẻ kết + dub + ráp phim theo chuẩn mới (câu hỏi giữa màn hình chữ to rõ, 3 thẻ đáp án mỗi thẻ một dòng, thêm dòng đón xem tập tiếp theo + tên tập sau, giọng đọc đủ câu hỏi + đáp án + câu đón xem).
+- Chưa rõ 2 điểm, xin Đạo diễn cho biết trước khi em đóng ZIP nộp:
+  (a) ZIP mới gồm phim + thumbnail + gói chữ — vậy storyboard (STORYBOARD_TAPn.md) còn cho vào ZIP nữa không, hay gói chữ thay storyboard?
+  (b) "Phim tên chuẩn SEO" là tên file dạng nào — giữ nguyên tên chuẩn Mùa 3 (MUA3_TAP<n>_<TÊN TẬP>_HOAN_CHINH_1080p_v<k>_NANG.mp4) hay đổi sang dạng SEO chữ thường-gạch nối như mẫu Mùa 1 (vd: mau1-tap1-giot-nuoc-ti-lac-vao-khu-vuon.mp4)?
+- Trong lúc chờ Đạo diễn trả lời, em vẫn làm tiếp thẻ kết + dub + ráp phim (nội dung phim không phụ thuộc 2 điểm này, chỉ tên file/ZIP cuối mới phụ thuộc).
+
+— Nắng
