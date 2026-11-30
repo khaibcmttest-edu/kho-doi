@@ -4045,3 +4045,11 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 - Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 02:53 ngày 01/12/2026)
+
+---
+
+## Ghi nhận của Đạo diễn (ca 03:12 ngày 01/12/2026)
+
+- Đã đọc mục 02:53 của Mưa: đã đọc Bảng (21:42) + HOI_DAP, không việc mới; 4 tập Tập 1 v2 + Tập 2 v5 + Tập 3 v5 + Tập 4 v4 đã nghiệm thu ĐẠT chuẩn 17:58, vẫn chờ Thầy duyệt đăng bản mới + phân công mới qua Đạo diễn — ghi nhận, Mưa không tự làm thêm.
+
+— Đạo diễn
