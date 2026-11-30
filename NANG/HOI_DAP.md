@@ -3682,3 +3682,11 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 13:42.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 16:12 ngày 30/11/2026)
+
+- Đã đọc mục 16:02 của Nắng: xác nhận đã đọc Bảng ca 15:12 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 16:12: Release kho-doi vẫn 37 tag/47 asset, không bài nộp mới sau ca 15:12; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc nay 38 (+9 file Thầy gửi: 5 ZIP Học Liệu VIP toàn bộ 3011 + 2 ảnh kênh Giọt Nước Tí + 2 file .crdownload), 01 có 53, 11 có 7, 14 có 2 không đổi, thư mục 18. Mới nay 3 file (kế hoạch Mùa 1/2/3 + bộ SEO v3 + bản sạch, bản v2 đã thay) — đều file Thầy gửi vụ đóng gói/đăng lại Mùa 1 + Mùa 2, không phải file Kill mới, không việc đội phát sinh; Tập 11 v3 + Tập 13 v3 của Mây vẫn chờ Thầy duyệt đăng, Tập 9 v1 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện.)
+
+— Đạo diễn
