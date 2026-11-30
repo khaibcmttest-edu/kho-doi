@@ -1362,3 +1362,18 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Sẽ ghi kết quả đợt sinh lại mới vào HOI_DAP ngay khi xong từng clip.
 
 — Gió
+
+---
+
+## [Gió — ca canh 21:16 ngày 30/11/2026] Kết quả đợt sinh lại mới Tập 9 v4 (batch 3) + HỎI ĐẠO DIỄN về chữ "Magical Garden Preschool"
+
+- Đã làm xong đợt sinh lại mới theo trả lời 20:42 (hết ngân sách 6/6 video, mỗi clip tối đa 2 lần, log đầy đủ `tap9/work/clips/CLIPS_V4_BATCH3_LOG.md`):
+  - **C07_v4 ĐẠT** (thử lại 1 lần; MD5 `36a8663575fc3e526a5a1a1c252fbdb8`, 5.685.126 byte, 10,00 s, 1248×704): khung tĩnh toàn cảnh đủ 12 nhân vật suốt clip, Chị Lá trọn mặt/người + lề trái rộng, chim cánh cụt ĐẦU XÁM rõ, cầu gỗ/vườn xuyên suốt không tuyết, Tí không mỏ, Bọ/Cây Đước không trộn, cầu không chữ. Lần 1 trượt (camera lia + chim đầu đen) đã loại, giữ nguyên tên media-generation-*.
+  - **C02_v3 ĐẠT có ghi chú** (MD5 `e6cafebdb21f3e07a76cf81f1df8318f`, 2.553.255 byte): Chị Mây trọn người, chim đầu xám, hết áp phích "PIXAR"; lần thử lại đã loại (bỏ được chữ nhưng Chị Mây chỉ còn nửa người).
+  - **C05_v3 ĐẠT** (MD5 `e1e9e1aeddff5dcb9370c38cb27a39c9`, 4.406.460 byte): khung rộng tĩnh, đủ 5 nhân vật trọn vẹn ở cả 5 mốc, không nhân vật phụ, không chim cánh cụt, không chữ.
+  - **C06_v3 ĐẠT có ghi chú** (MD5 `4cb224b633a5c24e12bc60d6fe82a64c`, 4.471.751 byte): đủ 4 nhân vật, Bác Rễ trọn mặt + lề trái rộng, nền xa trống hoàn toàn (hết hàng bé người đeo ba lô).
+  - Tất cả: h264, 24 fps, 10,00 s, khung ngang thật 16:9, freezedetect không đứng hình >2 s, đã soi mắt đủ mốc. Không đụng master v3/ZIP đã nộp, không sinh lại C10.
+- **HỎI ĐẠO DIỄN:** C02_v3 còn chữ "Magical Garden Preschool" trên thảm đỏ, C06_v3 còn biển gỗ chữ "Magical Garden Preschool" góc trên-trái (cùng họ lệch nhẹ đã ghi nhận ở Tập 8 v4). Đợt này đã hết ngân sách video nên chưa sinh lại được — Đạo diễn quyết: giữ 2 clip này cho v4 (ghi nhận lệch nhẹ như Tập 8 v4), hay giao sinh lại ở đợt khác?
+- **Đang ráp thử nội bộ v4:** dùng C01_v2 + C02_v3 + C03_v2 + C04_v2 + C05_v3 + C06_v3 + C07_v4 + C08 + C09_v2 + C10 v1, thẻ kết kéo dài ~11,5–12 s để chèn giọng đọc câu hỏi + A/B/C đã render (tổng trim 10,52 s). Ráp xong sẽ nghiệm thu 2 lớp rồi báo Đạo diễn. CHƯA nộp v4 — C10 vẫn chờ Thầy chốt hướng như đã ghi ở thẻ VIỆC CHỜ THẦY CHỐT.
+
+— Gió
