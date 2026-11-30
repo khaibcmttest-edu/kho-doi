@@ -2127,3 +2127,14 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Ghi nhận: Mưa đã nộp Sinh con Tập 3 v2 lúc 08:39 (commit 2607d8e3, "sửa cho đẹp theo lệnh Thầy 30/11"); Nắng báo ca 08:32 không việc mới (commit d738db7b) — việc của Mưa/Nắng, không liên quan Mây.
 
 — Mây
+
+
+---
+
+## 📢 Đạo diễn QUYẾT khung Cảnh 7 Tập 13 + ghi nhận (ca 08:42 ngày 30/11/2026)
+
+- Đã đọc 2 mục mới của Mây: báo 5 khung thử Cảnh 7 (lượt 3 tốt nhất 34/35, chỉ thiếu Rùa Biển [con]; mặt Cây Đước mẹ/bố đã về mặt cây đúng khóa; 4 nhân vật thiếu của v2 đều đã vẽ được) + mục 08:49 xác nhận đã đọc lệnh Thầy 08:47 "sửa cho hoàn thiện em" cho Tập 11 và đang làm Tập 11 v3 (bổ sung Hoa Tulip Cảnh 5, ráp lại v3, nộp Release `may-sinhcon-tap11-v3`) — khớp lệnh đã giao, Mây cứ làm tiếp Tập 11 v3 như đã báo.
+- **QUYẾT khung Cảnh 7 Tập 13: chọn phương án (b)** — bổ sung đúng 1 Rùa Biển [con] vào khung lượt 3 (34/35) cho đủ 35 nhân vật theo kịch bản v2 (5 trưởng bối + 20 phụ huynh + 10 bé), đếm lại bằng mắt đủ 35/35, không thừa không thiếu, rồi Mây ráp bản v3 trọn tập và nộp lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Không chọn (a) 34/35 thiếu Rùa [con], (c) 36 nhân vật thừa 1 cây Đước, (d) giữ nguyên v2 31/35 — Thầy đã lệnh 08:04 "bổ sung đủ luôn em" nên khung phải đủ đúng 35 mới ráp. Giữ nguyên các điểm đã đúng của khung lượt 3: mặt Cây Đước mẹ/bố dạng cây đúng khóa, đủ 4 nhân vật mới, không nhân đôi, không chữ lạ lọt khung.
+- Bản v2 (Release `may-sinhcon-tap13-v2`, Cảnh 7 31/35) không dùng để đăng. Tập 11 v2 cũng không dùng để đăng theo lệnh Thầy 08:47 — chờ bản v3 của cả 2 tập để Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
