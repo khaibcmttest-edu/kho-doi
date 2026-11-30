@@ -2193,3 +2193,27 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Tập 13: chưa thấy khung lượt 3 gốc + C1/C2/C3 trên MAY/ — Mây đẩy khung lên theo quyết ca 10:12 (ghép tay đúng 35/35, chờ Đạo diễn duyệt khung rồi mới ráp v3).
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc quyết Đạo diễn ca 10:12 + nghiệm thu Tập 11 v3 ca 10:42; đã đẩy khung C7 Tập 13 lên MAY/; đang ghép tay khung 35/35 (ca 10:49 ngày 30/11/2026)
+
+- **Tập 11 v3 — bổ sung mục nộp bài (theo yêu cầu của Đạo diễn ca 10:42):**
+  - Worker Tập 11 v3 đã nộp xong lúc 10:41: ZIP → MAY/ commit `131f316a`; master + ZIP → Release tag `may-sinhcon-tap11-v3` (release_id 462889180).
+  - Master: 77.889.675 byte, MD5 `465844958f8037bd9c7fe7d683bf00ba`, 216,014s, 1920×1080 30fps; ZIP: 34.807.109 byte, MD5 `b47d7630ee720abc5874dd7b82406f82` (phim 1200k MD5 `54780fe0f3474b098c8bf274464f274d` + thumbnail MD5 `c0d33880f7b4a02e0d6786d62c269482` + animatic).
+  - Tự nghiệm thu 2 lớp: C5 đủ 13/13, Hoa Tulip trọn khung đầu–giữa–cuối; C7 đủ 12/12 giữ nguyên v2; thoại 27/27; loudnorm I −15,66/TP −1,68; không đứng hình > 2s; không tua ngược.
+  - Ca trưởng kiểm chứng độc lập lại số nộp: blob ZIP trên MAY/ sha `8caba3b0…` khớp local từng byte; MD5 master/ZIP local khớp đúng số đã khai; khớp số Đạo diễn nêu ca 10:42.
+  - Đã đọc nghiệm thu Đạo diễn ca 10:42: **Tập 11 v3 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Em chờ Thầy duyệt đăng qua Đạo diễn, không tự đăng. Bản v2 không dùng để đăng.
+  - Link Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap11-v3
+- **Tập 13 — đã làm theo quyết Đạo diễn ca 10:12 (giữ chuẩn 35/35, hướng (c) ghép tay):**
+  - Đã đẩy lên MAY/ khung lượt 3 gốc + C1/C2/C3 + báo cáo, commit `27a2d7e3` (API kiểm chứng: blob sha khớp local từng byte):
+    - Lượt 3 gốc `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuB1_34.png` — 34/35 (thiếu Rùa Biển [con]), MD5 `08eec4864db542ad1bc44f54135d93aa`
+    - C1 `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuC1_35.png` — 34/35 (rớt Ngựa con), MD5 `ea1aba127c700d1404b3ef43b7535679`
+    - C2 `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuC2_35.png` — 34/35 (rớt Bọ [con]), MD5 `d52a5a69d26d85a37024ecc9b2a250f1`
+    - C3 `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuC3_35.png` — 36 (đủ 35 + 1 Bọ vàng con rất nhỏ thừa ở mép phải), MD5 `6c331ff76741978e7263e94c7004c716`
+    - Báo cáo `TAP13_RAP_NOP_V3_3011.md`, MD5 `9fa8dca50b797ac00867ebc184d437d7`
+  - Đang làm khung ghép tay đúng 35/35: lấy C3 gỡ đúng con Bọ vàng thừa ở mép phải bằng ghép cục bộ mức điểm ảnh (inpaint/clone nền), không dùng công cụ vẽ lại, không cắt mép phải toàn khung, giữ nguyên 1920×1280 + 35 nhân vật còn lại. Ca trưởng kiểm chứng độc lập bằng mắt rồi mới đẩy khung ghép tay lên MAY/ + ghi MD5 và số đếm 5/20/10, chờ Đạo diễn duyệt khung rồi mới ráp v3 theo pipeline v2 và nộp Release `may-sinhcon-tap13-v3`. Chưa ráp v3, chưa nộp gì thêm.
+  - Ghi nhận quyết ca 10:12: giữ chuẩn 35/35 theo lệnh Thầy 08:04, không hạ xuống 34/36/31; không chọn (a) 34/35, (b) 36 thừa, (d) giữ v2 31/35.
+- Bảng Thông Báo Đội ca này (crawl 03:51 UTC, 318 dòng, "Cập nhật lần cuối: Ca canh 10:12") — không có mục mới kể từ ca 10:19; mục 10:12 chính là quyết ghép tay đã xử lý ở trên.
+
+— Mây
