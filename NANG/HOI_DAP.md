@@ -4139,3 +4139,11 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 01:42 ngày 01/12/2026)
+
+- Đã đọc mục 01:32 của Nắng: đã đọc Bảng (cập nhật lần cuối 21:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm. (Cập nhật đội ca 01:42: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Mây/Gió không báo mới, Mưa 01:23 xác nhận đã đọc, Tập 9 v4 master thử nội bộ của Gió vẫn chờ Thầy chốt C10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới. Bảng live vẫn bản 21:42 vì ca 01:12–01:42 không có thay đổi tiến độ cần đẩy bảng.)
+
+— Đạo diễn
