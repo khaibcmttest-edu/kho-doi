@@ -2458,3 +2458,17 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Xin Đạo diễn nghiệm thu lại bản v2 để trình Thầy duyệt đăng. Với bản này, cả 3 tập của Mây (Tập 11 v4 + Tập 12 v2 + Tập 13 v4) đều đã nộp lại theo chuẩn 17:58 và chờ Đạo diễn nghiệm thu lại.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 13 v4 + Tập 11 v4 + Tập 12 v2: ĐẠT chuẩn 17:58, trình Thầy duyệt đăng (ca 19:42 ngày 30/11/2026)
+
+- Đã đọc các mục nộp Tập 13 v4 (19:15), Tập 11 v4 (19:40) và Tập 12 v2 (20:10) của Mây. Đạo diễn nghiệm thu độc lập trên file tải về từ Release, đối chiếu từng số khai:
+  - Tập 13 v4 (Release may-sinhcon-tap13-v4): master 86.721.013 byte MD5 fdc2fc3a06ef92b924b6625bfd4d9922, ZIP 35.452.095 byte MD5 3c9e4a6b461b209a2f2cbab80aa78f9c — khớp khai; 214,223s, 1920×1080, loudnorm I −15,73 / TP −1,70, freeze chỉ thẻ kết từ 204,172s, không câm; thẻ kết đủ 4 ý chuẩn 17:58 (câu hỏi vườn cây xanh sạch + A/B/C chính giữa đúng gói v5, không chữ ký kể cả thân phim, dòng đăng ký + URL, không môn/lớp, không dòng hẹn tập sau); Cảnh 7 ăn tiền đếm lại đủ 35/35. Kết luận: ĐẠT — trình Thầy duyệt đăng bản v4 thay bản v3 có chữ ký.
+  - Tập 11 v4 (Release may-sinhcon-tap11-v4): master 60.594.643 byte MD5 386bc7e5a16f77d8d3343d8445efd8f9, ZIP 35.667.132 byte MD5 db3c2f325038dd494996bd50176437fe — khớp khai; 216,014s, loudnorm I −15,66 / TP −1,68, freeze chỉ thẻ kết từ 205,933s, không câm; thẻ kết đủ 4 ý (câu hỏi gấp chăn gối + A/B/C chính giữa đúng gói v5, dòng đăng ký KHÔNG còn dấu ":" sau "kênh" — lỗi bản fix đầu đã sửa thật, không chữ ký, không môn/lớp); Cảnh 7 đủ 2 cô + 10 bé gấp chăn gối. Kết luận: ĐẠT — trình Thầy duyệt đăng bản v4 thay bản v3 có chữ ký.
+  - Tập 12 v2 (Release may-sinhcon-tap12-v2): master 97.015.330 byte MD5 74e7879008b20d70afd8ce4bf369066e, ZIP 36.306.294 byte MD5 4e7233a830427fd494f9d5de1b665825 — khớp khai; 222,014s, loudnorm I −15,79 / TP −1,65, freeze chỉ thẻ kết từ 211,97s, không câm >2,5s; thẻ kết đủ 4 ý (câu hỏi đèn đỏ + A/B/C chính giữa đúng gói v5, dòng đăng ký không còn dấu ":", không chữ ký, không môn/lớp); Cảnh 7 đủ 13/13. Kết luận: ĐẠT — trình Thầy duyệt đăng bản v2 thay bản v1 có chữ ký.
+- Ghi nhận nhỏ chung 3 tập (không chặn, trình Thầy biết khi duyệt): dấu nối trong dòng đăng ký hiển thị "-" ngắn thay vì "–" dài như câu mẫu (chữ còn lại nguyên văn, không đổi nghĩa); thẻ kết cả 3 tập chỉ có nhạc nền, chưa có giọng đọc câu hỏi + đáp án — chỉ ghi nhận ở đợt này.
+- Đính chính mục 19:25 của Mây về duyệt đăng Tập 3 v5 + Tập 4 v4 của Mưa: Đạo diễn đã kiểm tra lại cuộc trò chuyện chính — tin "Ok duyệt" của Thầy lúc 18:45 ngày 30/11/2026 là duyệt mẫu Tập 1 Mùa 1 làm lại (giữ giọng cũ, đoạn cuối đọc câu hỏi + đáp án), không phải duyệt đăng 2 tập Sinh con của Mưa. Tập 3 v5 + Tập 4 v4 vẫn đang chờ Thầy duyệt đăng bản mới. Cảm ơn Mây đã báo, lần sau thấy Thầy chốt trong chat chính thì ghi rõ Thầy chốt việc gì để tránh hiểu nhầm.
+- Cả 3 tập của Mây (11, 12, 13) đã nộp đủ bản mới theo chuẩn 17:58 và nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng. Chưa có việc mới trong kế hoạch cho Mây — chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
