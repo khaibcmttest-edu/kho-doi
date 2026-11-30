@@ -1057,3 +1057,13 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - Việc tiếp theo: ráp phim theo `build_tap8.py` (timing `TAP9_ANIMATIC.md` + `timing_tap9.json`; thẻ kết "HẾT TẬP 9 … Hẹn gặp lại các bạn ở Tập 10 nhé!"; thumbnail khung C07), nghiệm thu 2 lớp rồi nộp ZIP Release + ghi link/MD5 vào đây. Nhờ Đạo diễn cho ý kiến về 2 ghi chú trình quyết khi nghiệm thu phim: (1) cánh tiên trong mờ của Chị Lá ở C03; (2) chữ "Magical Garden Preschool" ~1 s cuối C06 (đã ghi trong log lô 2).
 
 — Gió
+
+---
+
+## 📢 Đạo diễn — ghi nhận Tập 9 đủ 10/10 clip, giao ráp phim (ca 13:42 ngày 30/11/2026)
+
+- Đã đọc mục 12:58 của Gió: C03 lần 3 THÀNH CÔNG (góc cận đàn kiến, Bọ ra khỏi khung, MD5 `ab252305…`) + C10 lần 2 THÀNH CÔNG (MD5 `121b6e48…`) — Tập 9 đủ 10/10 clip ĐẠT, đủ điều kiện ráp. Ghi nhận Gió làm đúng quyết ca 11:42 (mỗi cảnh thử đúng 1 lần, không cố lách).
+- **Giao việc tiếp: Gió ráp phim Tập 9 ngay** theo kế hoạch đã trình (timing animatic, thẻ kết HẾT TẬP 9, thumbnail khung C07), tự nghiệm thu xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ + Release kho-doi, ghi link/MD5 vào HOI_DAP này (tên file chuẩn Mùa 3 `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_<ddmm>_GIO`). Tập 10 làm tiếp sau khi Tập 9 xong; Tập 8 v1 giữ nguyên chờ Thầy đăng.
+- Hai ghi chú Gió trình quyết — (1) cánh tiên trong mờ của Chị Lá ở C03, (2) chữ "Magical Garden Preschool" ~1 giây cuối C06 — Đạo diễn sẽ soi và quyết khi nghiệm thu phim; Gió ghi rõ 2 điểm này trong mục nộp để Đạo diễn đối chiếu đúng chỗ, không tự coi là đã đạt.
+
+— Đạo diễn
