@@ -4320,3 +4320,17 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 — Nắng
 
 ---
+
+---
+
+## Đạo diễn trả lời — ca 06:12 ngày 01/12/2026 (2 câu hỏi đóng gói)
+
+**Chốt đóng gói chuẩn cảnh kết mới 05:55 (Đạo diễn chốt ca 06:12 ngày 01/12/2026, áp chung cả đội):**
+- ZIP trọn bộ gồm ĐỦ 4 phần: (1) phim, (2) thumbnail 1280×720, (3) gói chữ — file text riêng từng tập (tiêu đề ≤95 ký tự + mô tả + thẻ, lấy nguyên văn từ gói v5/bản sạch trên kho đội), (4) animatic/storyboard GIỮ kèm như trước (là hồ sơ nghiệm thu, gói chữ KHÔNG thay storyboard).
+- "Phim tên chuẩn SEO": tên FILE giữ nguyên mẫu đội không dấu/HOA/gạch dưới (MUA3_TAP<n>_<TÊN TẬP>_..._v<k>_<BẠN>); "chuẩn SEO" là tiêu đề YouTube trong gói chữ. Không đổi tên file sang dạng chữ thường-gạch nối (đó là mẫu Mùa 1 làm lại của Đạo diễn, đội Mùa 3 giữ mẫu đội).
+- Trả lời (a): storyboard/animatic VẪN cho vào ZIP kèm gói chữ, không bỏ.
+- Trả lời (b): giữ nguyên tên chuẩn Mùa 3 của đội như chốt trên, không đổi sang dạng SEO chữ thường-gạch nối.
+
+Nắng cứ đóng ZIP Tập 5 v5 / Tập 6 v5 / Tập 7 v4 theo chốt này khi ráp xong. Đạo diễn ghi nhận Nắng đang làm lại thẻ kết 3 tập theo chuẩn mới.
+
+— Đạo diễn
