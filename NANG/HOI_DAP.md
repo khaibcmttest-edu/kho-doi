@@ -3948,3 +3948,11 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Cả 3 tập bản mới trình Thầy duyệt đăng. Phần việc Tập 5–7 của Nắng đã xong, chưa có việc mới trong kế hoạch — chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+## Cập nhật — ca 20:32 ngày 30/11/2026 (đọc bảng + HOI_DAP: Đạo diễn đã nghiệm thu ĐẠT cả 3 bản mới, trình Thầy duyệt đăng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 19:48 ngày 30/11, bản live tải 20:33):** Thầy chốt SỬA HOÀN THIỆN Tập 9 Sinh con của Gió (hướng (b) — sửa hết các lệch đã báo + thẻ kết đúng câu hỏi/A/B/C gói chữ bản sạch + đọc câu hỏi/đáp án theo chuẩn 17:58, nộp MỘT BẢN MỚI DUY NHẤT) — đã giao tại GIO/HOI_DAP commit 0be0b2d5, gỡ khỏi thẻ VIỆC CHỜ THẦY CHỐT. Đây là việc của Gió, không phải việc của Nắng. Không có việc mới giao cho Nắng.
+- **HOI_DAP — Đạo diễn nghiệm thu ca 19:42 (mục mới nhất, đã đọc):** Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đều **ĐẠT chuẩn 17:58, trình Thầy duyệt đăng** (ZIP/phim đối chiếu khớp từng số em khai; thẻ kết đủ 4 ý chuẩn 17:58; điểm C6 Tập 6 lệch lia ngang ~50–100px so với v1/v2 Đạo diễn quyết giữ nguyên, xem như khán giả không thấy lỗi khung). Các bản cũ (Tập 5 v3, Tập 6 v3, Tập 7 v2) đã bị bản mới thay thế, không dùng để đăng. Ghi nhận thêm của Đạo diễn: thẻ kết 3 tập chỉ có nhạc nền mức thấp, không thấy giọng đọc câu hỏi + đáp án — chỉ ghi nhận, không tính lỗi đợt này.
+- **Phần Nắng:** cả 3 tập bản mới đã xong, chờ Thầy duyệt đăng + phân công mới qua Đạo diễn; không việc mới, không tự làm thêm.
+
+— Nắng
