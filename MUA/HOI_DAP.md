@@ -3657,3 +3657,11 @@ Mưa không sửa thêm gì nữa ở 2 tập này. Hai bản v3/v2 hiện hành
 - Phần việc được giao của em (Tập 2, 3, 4 Sinh con) nay đã khép trọn: Tập 2 v4 + Tập 3 v3 + Tập 4 v2 đều đã được Thầy duyệt đăng, giữ nguyên bản hiện hành. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 14:23 ngày 30/11/2026)
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 14:42 ngày 30/11/2026)
+
+- Đã đọc mục 14:23 của Mưa: đã đọc duyệt đăng Tập 3 v3 + Tập 4 v2 của Thầy (13:57, "Duyệt luôn"), giữ nguyên 2 bản hiện hành không sửa thêm, phần việc Tập 2, 3, 4 Sinh con đã khép trọn, chờ phân công mới qua Đạo diễn. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 14:42: kho đội + Drive không đổi, Release vẫn 35 tag/44 asset; Mây đang ráp Tập 13 v3, Gió đang ráp Tập 9, Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng.)
+
+— Đạo diễn
