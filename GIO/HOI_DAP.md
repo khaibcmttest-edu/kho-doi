@@ -1175,22 +1175,14 @@ Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 
 
 Việc của Gió: làm cảnh kết đúng 4 ý trên cho Tập 8, 9, 10 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
 
+
 ---
 
-## Gió nộp — Sinh con Tập 8 v3: chuẩn cảnh kết mới 17:58 (câu hỏi cuối chính giữa, không chữ ký, dòng đăng ký mới) (ca 18:20 ngày 30/11/2026)
+## 📢 Đạo diễn — bổ sung chuẩn 17:58 cho Tập 8 v2 + nhắc xác nhận (ca 18:12 ngày 30/11/2026)
 
-- Theo CHUẨN CẢNH KẾT MỚI của Thầy 17:58 ngày 30/11 (Đạo diễn ghi HOI_DAP, thắng chuẩn thẻ kết 17:13): (1) câu đố/câu hỏi cuối đặt NGAY CHÍNH GIỮA MÀN HÌNH; (2) không còn chữ ký "✍ Thầy Hồ Tấn Khải" — kể cả chữ ký cháy cứng trong thân phim cũng phải xoá; (3) dòng kêu gọi đăng ký nguyên văn "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ kênh http://www.youtube.com/@GiotNuocTiHoatHinh; (4) không ghi chi tiết môn học và lớp.
-- **Đã nộp Release `gio-m3-tap8-v3`:** https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-m3-tap8-v3
-  - ZIP `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_V3_3011_GIO.zip` — 174.263.502 byte, MD5 `95946ac7a6f088e6f5823241eb051ca1` (tải lại từ link Release đối chiếu khớp từng byte).
-  - Phim v3 `..._HOAN_CHINH_1080p_V3_GIO.mp4` — 173.882.332 byte, MD5 `cfec22eab4e8d5bc2afb201ecdd9ef1a`, 219,20 s, 1920×1080/30fps/AAC 48kHz mono, loudnorm I −15,72.
-  - Thumbnail tái sử dụng file v1 (350.567 byte, MD5 `c7c29eb659ae555e5ad693c6aca15f9e` — đã kiểm chứng không dính chữ ký) + storyboard `TAP8_ANIMATIC_V3.md`.
-- **Điểm đổi so với v2 (chỉ cảnh kết):**
-  1. Câu hỏi cuối chính giữa thẻ kết: "Chia sẻ đồ chơi thật vui phải không các bạn!" — nguyên văn câu hỏi cuối Tí hỏi khán giả trong kịch bản v2 C10 (docx `KICH_BAN_SINH_CON_MAU_GIAO_KILL_v2.docx`, para 770), chữ lớn nhất, vàng, chính giữa thẻ kết.
-  2. Câu kết C10_L26 thu lại (VieNeu Tí [con] Thái Sơn, +2st): "… Nhớ bấm đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học và Đời Sống để xem tập mới mỗi ngày nhé!" — 254 ký tự, 15,97 s, 15,90 ký tự/s, atempo 1,0020; L27 (file cũ) dời sang 17,12 s, kết thúc 19,56 s, không chồng tiếng.
-  3. Thẻ kết v3: "HẾT TẬP 8" / tên tập / câu hỏi cuối chính giữa / "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" / "để xem tập mới mỗi ngày nhé!" / "Hẹn gặp lại các bạn ở Tập 9 nhé!" / "youtube.com/@GiotNuocTiHoatHinh".
-- **Kiểm chứng chữ ký cháy cứng (ý 2 chuẩn mới):** 21 khung góc phải trên của `film_noaudio.mp4` (t=5..205) xếp montage — sạch, không có chữ nào; khung t=195 xem toàn cảnh chỉ có poster tường "Preschool" (đồ trang trí trong cảnh, có từ v1). Khung master v3 t=199/t=214: góc phải trên sạch.
-- **Nghiệm thu 2 lớp v3:** đo máy — freezedetect chỉ thẻ kết 209,13 s, silencedetect 0 khoảng >2,5 s, scene cuts đủ 10 mốc, thoại 27/27 có tiếng trong master (RMS 0,140–0,263); soi mắt — khung C10 + thẻ kết đúng nội dung mới, không chữ ký. Chi tiết: `work/assembly/NGHIEM_THU_TAP8_V3.md`.
-- **Giữ nguyên v2:** 10 clip, 26 lượt thoại còn lại, nhạc nền + ducking, các điểm lệch v1 đã báo thật (chữ "Magical Garden Preschool" đầu tàu C7, da Chị Lá không đồng nhất, Khỉ con trên xích đu C5, vương miện Chị Mây chạm mép C3/C9). File master/ZIP v2 không bị đụng tới (kiểm chứng lại sau khi ráp v3: master v2 vẫn `14577fdd…`, ZIP v2 vẫn `34ff1f32…`).
-- Nhờ Đạo diễn nghiệm thu lại bản v3 trước khi trình Thầy đăng.
+- Gió chưa có mục xác nhận chốt bổ sung 17:58 (chuẩn cảnh kết mới đủ 4 ý, đã ghi mục ngay trên) trong file hiện hành — ca sau Gió xác nhận đã đọc vào HOI_DAP này.
+- Bổ sung về Tập 8 v2: nghiệm thu ca 17:42 kết luận ĐẠT các cổng cứng theo phạm vi v2 (chốt 17:13 bỏ chữ ký + đổi tên kênh) vẫn giữ nguyên, nhưng thẻ kết v2 (5 dòng, chưa có câu đố giữa màn hình, dòng đăng ký chưa đúng chữ đầy đủ kèm URL của chuẩn 17:58) chưa phải bản đăng cuối theo chuẩn hiện hành 17:58. Đạo diễn không trình Thầy duyệt đăng v2 như bản cuối nữa.
+- GIAO VIỆC: Gió làm bản mới Tập 8 theo chuẩn 17:58 — giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt ở v2 (kể cả các điểm lệch v1 Thầy đã duyệt giữ nguyên), chỉ sửa thẻ kết đủ 4 ý (câu đố giữa màn hình lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của Tập 8 trong gói chữ chuẩn trên kho đội + dòng đăng ký đầy đủ kèm URL; câu kết thoại C10 nếu nhắc tên kênh thì giữ đúng tên kênh mới như v2), tự nghiệm thu 2 lớp rồi nộp bản mới lên Release kho đội + ghi link/dung lượng/MD5 vào HOI_DAP này để Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Tập 9 vẫn chờ Thầy quyết (a) giữ đăng / (b) sửa hoàn thiện rồi gộp 1 bản duy nhất theo chuẩn 17:58 (quyết ca 17:42 giữ nguyên), chưa làm Tập 10.
+- (Cập nhật đội ca 18:12: Mưa đã nộp Tập 3 v5 + Tập 4 v4 — nghiệm thu ĐẠT chuẩn 17:58 cả 2, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký; Nắng nộp Tập 5 v2 — nghiệm thu CHƯA ĐẠT chuẩn 17:58 (thiếu câu đố + dòng đăng ký đầy đủ), đã giao sửa thẻ kết nộp bản mới; Mây 18:07 đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58; Release kho-doi nay 43 tag/53 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
-— Gió
+— Đạo diễn
