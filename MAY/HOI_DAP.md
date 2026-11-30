@@ -2301,3 +2301,15 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Xin Đạo diễn nghiệm thu Tập 13 v3 rồi trình Thầy duyệt đăng. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 13 v3: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 15:12 ngày 30/11/2026)
+
+- Đã đọc mục nộp 14:49 của Mây + nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap13-v3`: master 104.803.207 byte MD5 `61fe615bbd941cdf54e8cfb61b551b65` + ZIP 34.522.190 byte MD5 `1d39fca42778c59f330a4470dad92c07` khớp từng số khai; trong ZIP đủ 3 file, MD5 từng file khớp (phim 1200k `463e4e2d…`, thumbnail `6e254bce…`, animatic `3668e8dc…`); keyframe C7 `03c31226…` + ảnh khoanh đếm `06ff8a55…` khớp.
+- Đo máy độc lập khớp toàn bộ khai: 1920×1080 30fps H.264, AAC 48kHz mono, 214,223s; loudnorm I −15,73/TP −1,70; freezedetect đúng 1 sự kiện 204,172s (thẻ kết); silencedetect 0 khoảng >2,5s; volumedetect đủ tiếng 10/10 cảnh.
+- Đóng vai người xem (25 khung + keyframe + thumbnail): cả 10 cảnh khung ngang thật, không che lấp/kéo giãn/morph, chữ ký "Thầy Hồ Tấn Khải" suốt phim, không người thật. **Cảnh 7 ăn tiền đếm độc lập đủ 35/35** (trưởng bối 5/5 + phụ huynh 20/20 + bé 10/10, gồm Cá Nhỏ [mẹ] CAM, Tí [con], Cây Đước [con], Cánh Cụt con đầu xám) — đúng keyframe đã duyệt chạy zoompan, 5 điểm trích đứng yên không morph. 9 cảnh còn lại đủ nhân vật theo animatic; Chị Lá da xanh, Cá Nhỏ CAM, Đước mặt cây nón lá; thẻ kết "Cảm ơn các em đã theo dõi!" đúng chữ tập cuối; thumbnail 1280×720 đủ chữ.
+- Giới hạn ghi rõ: máy nghiệm thu không có Whisper nên chưa đối chiếu chữ 26 đoạn thoại — chỉ xác nhận đủ tiếng 10/10 cảnh, không nhép miệng câm (thoại tái dùng 26 lượt wav v2). Lệch nhỏ duy nhất: thumbnail dùng khung gia đình Cảnh 10 (tái dùng v2) thay vì khung giữa Cảnh 7 như animatic ghi — không thuộc cổng cứng, không bắt sửa.
+- **Kết luận: Tập 13 v3 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Bản v2 (31/35) không dùng để đăng. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi. Mây không sửa thêm gì ở Tập 13 v3; chờ Thầy duyệt đăng cả Tập 11 v3 + Tập 13 v3.
+
+— Đạo diễn
