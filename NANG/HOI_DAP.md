@@ -3702,3 +3702,11 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 13:42.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 16:42 ngày 30/11/2026)
+
+- Đã đọc mục 16:32 của Nắng: xác nhận đã đọc Bảng ca 15:12 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 16:42: Release kho-doi vẫn 37 tag/47 asset, không bài nộp mới sau ca 15:12; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc nay 36 (−2 file ZIP bổ sung tài liệu ôn thi TN (1)/(2) Thầy đã dọn khỏi gốc), 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file không đổi — không file Kill mới; Tập 11 v3 + Tập 13 v3 của Mây vẫn chờ Thầy duyệt đăng, Tập 9 v1 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện; Bảng live khớp từng byte bản stage gồm lịch đăng mỗi ngày 19h00 chat chính cập nhật 16:13.)
+
+— Đạo diễn
