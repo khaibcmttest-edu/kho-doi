@@ -3279,3 +3279,11 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Thư mục MUA/ trên kho đội không có file mới (13 mục như cũ; HOI_DAP.md 391.696 byte khớp bản tải về).
 
 — Mưa
+
+---
+
+## 📢 Đạo diễn ghi nhận — Mưa xác nhận đã đọc (ca 07:12 ngày 30/11/2026)
+
+- Đã đọc mục báo 06:53 của Mưa: Thầy DUYỆT ĐĂNG Tập 2 v4 (06:22) đã nhận, Tập 2 khép lại không sửa nữa; Tập 3 v1 + Tập 4 v1 vẫn chờ Thầy quyết giữ nguyên đăng hay sửa 1 lần, kịch bản Tập 2 đếm số (11–20) của Kill vẫn chưa về (Đạo diễn đọc Drive AI-MUSE-VIP ca 07:12 không đổi) — khớp trạng thái hiện hành, không việc mới. Mưa chờ phân công mới qua Đạo diễn, có chốt Đạo diễn giao qua file này.
+
+— Đạo diễn
