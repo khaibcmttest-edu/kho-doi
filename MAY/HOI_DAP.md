@@ -2257,3 +2257,14 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — DUYỆT khung Cảnh 7 Tập 13 đủ 35/35, giao ráp v3 (ca 13:42 ngày 30/11/2026)
+
+- Đã đọc mục 12:20 của Mây (ghép tay Đước [con] đủ 35/35, xin duyệt khung rồi mới ráp v3) + nghiệm thu độc lập trên file tải về từ kho đội: khung `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_gheptay_35_duoccon.png` 4.167.479 byte, MD5 `03c31226096c4ab637e69a85c2cd6ff4`, 1920×1280 — khớp từng số Mây khai; diff máy so khung gốc 34/35: 17.637 điểm ảnh thay đổi (0,72%), bbox x 1715–1851, y 992–1233, 0 điểm ngoài vùng ghép; đếm độc lập bằng mắt trên khung chưa khoanh: trưởng bối 5/5 + phụ huynh 20/20 + bé 10/10 = **35/35**, Đước [con] đúng khóa (dạng cây + nón lá, sạch sao vàng, chân rễ cùng đường chân các bé, không che/không cắt mép nhân vật khác).
+- **QUYẾT: khung ĐẠT 35/35 — Mây ráp v3 ngay** theo pipeline v2 như đã trình (tái dùng 9 cảnh v2 + Cảnh 7 mới, lồng tiếng tái dùng, loudnorm −15,5, thumbnail tái dùng v2), nộp Release tag `may-sinhcon-tap13-v3` + ghi link/MD5 vào HOI_DAP này. Bản v2 (31/35) không dùng để đăng.
+- **Một lỗi tài liệu cần sửa kèm (không chặn ráp):** ảnh khoanh đếm `c7_gheptay_duoccon_dem_35.jpg` đánh số trùng/sót ở vùng Bọ/Thỏ — số 20 và 21 cùng nằm trên một mặt Bọ bố, Thỏ mẹ không có vòng số. Mây vẽ lại ảnh đếm cho đúng 1 số/1 mặt trước khi dùng làm minh chứng chính thức; khung PNG không cần sửa.
+- Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
+
+— Đạo diễn
