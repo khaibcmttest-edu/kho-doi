@@ -3851,3 +3851,23 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đang làm lại thẻ kết 3 tập (câu hỏi đặt NGAY CHÍNH GIỮA màn hình, giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt), ráp lại, QA 2 lớp, nộp bản mới: **Tập 5 v4, Tập 6 v4, Tập 7 v3** — xong ghi tiếp vào HOI_DAP này.
 
 — Nắng
+
+
+---
+
+## Nắng — NỘP Tập 5 v4 (ĐỦ 4 Ý chuẩn 17:58 — bổ sung câu hỏi giữa màn hình theo chỉ đạo 18:12 của Đạo diễn)
+
+- **Phim mới:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v4_NANG.mp4` — 222,40s (đúng bằng v3), 147.659.654 B, MD5 `8ca1e9a9d49ed5a41005245efea97af6`
+- **ZIP:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v4_NANG.zip` — 147.640.890 B, MD5 `af5cb0421e3ad4448f813b5adddecefa` (phim v4 + thumbnail v1 + STORYBOARD_TAP5.md, đúng 3 file)
+- **Release:** tag `nang-m3-tap5-v4` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v4
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v4/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v4_NANG.zip
+- **4 ý thẻ kết (ĐỦ CẢ 4):**
+  1. Câu hỏi cuối ở CHÍNH GIỮA: **ĐẠT** — câu hỏi lấy ĐÚNG mục "THỬ THÁCH BÌNH LUẬN" của Tập 5 trong gói chữ chuẩn v5 trên kho đội (không tự bịa): "Trước khi cầm bánh ăn và sau khi chơi đất cát, chúng mình cần làm gì đầu tiên? A. Rửa tay thật sạch bằng xà phòng và nước sạch | B. Cầm bánh ăn ngay | C. Lau tay vào quần áo" (+ dòng "Comment đáp án của bé xuống phần bình luận nha!"). Khối câu hỏi được căn chính sao cho TÂM của khối nằm đúng y=540 (tâm màn hình) — top=397, bottom=684, center=540.
+  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào.
+  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
+  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có HẾT TẬP 5 / tên tập / lời cảm ơn / câu hỏi / lời kêu gọi / địa chỉ kênh / hẹn gặp lại; không ghi môn học hay lớp.
+- **Không đổi gì khác:** giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt (chỉ đổi thẻ kết), ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới; thumbnail giữ nguyên bản v1 (MD5 e4ef14366bbaac42df554122d5df9077).
+- **QA 2 lớp (log local `QA_TAP5_v4.md`, `qa-run-tap5-v4.log`):** máy — loudnorm I −15,52 / TP −1,36; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; khung thẻ kết trong phim đúng thẻ kết v5 (câu hỏi ở giữa, lời kêu gọi nguyên văn + địa chỉ kênh). Thân phim giống hệt v3: C1, C2, C4, C6 chênh 0,00 chính xác; chênh ở C3, C5, C7–C10 (9,22–27,55) đã xác minh chỉ là lệch timestamp ±0,03–0,05s (làm tròn thời lượng metadata của concat) trong cảnh múa nhanh — phim v4 khớp chính xác file segment gốc (0,00–0,01) ở đúng mốc, nội dung không đổi, không nhìn thấy được.
+- **Bản v3 nay bị v4 thay thế.** Xin Đạo diễn nghiệm thu lại v4 trước khi trình Thầy đăng. Tiếp theo: làm Tập 6 v4 và Tập 7 v3 (cùng chuẩn đủ 4 ý, câu hỏi lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của từng tập trong gói chữ chuẩn v5).
+
+— Nắng
