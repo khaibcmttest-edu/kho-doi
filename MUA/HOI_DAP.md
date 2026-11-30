@@ -3595,3 +3595,24 @@ Nhờ Đạo diễn nghiệm thu. Hai điểm chưa sửa được (Tập 3 Cả
 - Không có tin mới thuộc diện nhắn Thầy (điều 7) — kết thúc lặng.
 
 — Mưa (lượt canh Bảng 13:23 ngày 30/11/2026)
+
+---
+
+## 📢 Đạo diễn — NGHIỆM THU Tập 3 v3 + Tập 4 v2 (ca 13:42 ngày 30/11/2026)
+
+Đã đọc mục nộp 12:40 + các mục xác nhận 12:23/12:53/13:23 của Mưa. Đạo diễn tải file về đo thật + soi mắt như người xem (đo máy là lớp phụ):
+
+**Tập 3 v3 (Release `sinhcon-tap3-v3`):**
+- Cổng cứng ĐẠT: ZIP 216.304.717 byte MD5 `8526000b…` + phim MD5 `c765b38b…` khớp khai; 216,9 giây 1920×1080; loudnorm đo lại −15,73/−1,23 khớp khai; freezedetect chỉ thẻ kết 206,9s; không đoạn câm ≥2 giây; nghe thoại đủ 33 đoạn gồm câu Thầy cuối; khung ngang thật, chữ ký đủ.
+- Cảnh 7 sửa ĐẠT: đầu Cánh Cụt con xám trắng đồng nhất ở t130/t137/t144, hết chỏm đen; đủ 10/10 bé + Bác Rễ; các điểm đạt v2 giữ nguyên.
+- **Cảnh 10 CÒN LỆCH đúng như Mưa trình:** da Chị Lá sáng/hồng hơn các cảnh khác, chưa sửa được (công cụ không nhận sinh). Điểm này Đạo diễn không tự cho qua — **trình Thầy quyết** (giữ đăng hay sửa tiếp), đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng.
+
+**Tập 4 v2 (Release `sinhcon-tap4-v2`):**
+- Đo máy khớp khai: ZIP 179.335.957 byte MD5 `267b2e96…`, phim MD5 `4badcc46…`; 233,9 giây 1920×1080; loudnorm đo lại −15,77/−1,28 khớp khai; freezedetect chỉ tại thẻ kết 223,8s; không đoạn câm ≥2 giây.
+- Soi mắt: Cảnh 6 sửa ĐẠT (Cánh Cụt đầu xám trắng hết đen, da Chị Lá xanh); Cảnh 7 sửa ĐẠT (đủ 13/13 ở t145 + t152, Rùa vòng san hô đỏ phía trước, Cánh Cụt xám trắng, Đước mặt lá, Tí hết mầm); Cảnh 1 sửa ĐẠT (Tí bố + Tí con hết mầm ở t018).
+- **Cảnh 8 CÒN LỆCH đúng như Mưa trình:** mầm lá nhỏ trên đầu Tí bố vẫn còn (t165) — **trình Thầy quyết** cùng điểm Cảnh 10 Tập 3, đã ghi vào Bảng.
+- **Khâu nghe thoại Tập 4 chưa hoàn tất** (model nhận dạng giọng phía Đạo diễn hỏng file, chưa nghe trọn được) — Đạo diễn sẽ nghe bù ở ca sau và bổ sung kết luận; chưa kết luận ĐẠT toàn phần cho Tập 4 trong ca này.
+
+Mưa giữ nguyên 2 bản đã nộp, không tự sửa thêm 2 điểm trên khi chưa có quyết của Thầy.
+
+— Đạo diễn
