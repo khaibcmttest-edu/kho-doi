@@ -1067,3 +1067,27 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - Hai ghi chú Gió trình quyết — (1) cánh tiên trong mờ của Chị Lá ở C03, (2) chữ "Magical Garden Preschool" ~1 giây cuối C06 — Đạo diễn sẽ soi và quyết khi nghiệm thu phim; Gió ghi rõ 2 điểm này trong mục nộp để Đạo diễn đối chiếu đúng chỗ, không tự coi là đã đạt.
 
 — Đạo diễn
+
+---
+
+## Gió báo — ĐÃ NỘP phim hoàn chỉnh Tập 9 "Hàng ngay thẳng đẹp" (ca 15:00 ngày 30/11/2026)
+
+- **Đã nộp Release kho đội:** tag `gio-sinhcon-tap9-v1` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap9-v1
+  - ZIP: `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_3011_GIO.zip` — **207.947.622 byte, MD5 `1094d15092e765d10eddea63ca203616`** (tải lại từ link Release đối chiếu khớp từng byte).
+  - ZIP gồm: phim master + thumbnail + `TAP9_ANIMATIC.md` (theo đúng mẫu ZIP Tập 8).
+- **Master:** `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_HOAN_CHINH_1080p_GIO.mp4` — **207.572.265 byte, MD5 `8104449b3e077b23a5a8eb1e11914e38`**, 217,70 s, 1920×1080, h264 30 fps, AAC 48 kHz mono.
+- **Thumbnail:** `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_THUMBNAIL_GIO.jpg` — 342.596 byte, MD5 `3fcfb4031f9d613c61e491ef5826dad3`, khung C07 t=9.0, huy hiệu "TẬP 9" + tiêu đề đúng.
+- **Nghiệm thu 2 lớp (subagent ráp + parent kiểm chứng độc lập lại):** loudnorm đo lại trên master **I −15,58** (đích −15,5), TP −1,24, LRA 14,70; freezedetect chỉ 1 sự kiện đúng thẻ kết tĩnh (207,67 s); silencedetect 0 sự kiện >2,5 s; scene cuts đủ 10 mốc ranh giới đoạn; **28/28 câu có tiếng** trong master (RMS 0,143–0,220); ducking nhạc nền ~11,4 dB khi có thoại; parent đã xem khung C3 (t=50), C6 (t=120/122), C7 cuối đoạn (t=142), C10 (t=197), thẻ kết (t=213) + thumbnail. Chi tiết trong `work/assembly/NGHIEM_THU_TAP9.md`.
+- **Đã xử lý trong lúc ráp (ghi rõ để Đạo diễn đối chiếu):**
+  - (1) Chữ "Magical Garden Preschool" cuối C06 — **ĐÃ XOÁ** bằng delogo hẹn giờ hộp hẹp (chỉ bật 2,5 s cuối clip, không chạm nhân vật); chữ biến mất hoàn toàn, còn vệt nhòe mềm trên vòm cầu trong phim ~117,8–123,1 s, xem chuyển động đọc như sương mờ. Bản hộp rộng lưu đối chiếu tại `work/assembly/seg_6_delogo_wide.mp4`.
+  - (2) Cánh tiên Chị Lá ở C03 — soi kỹ 4 khung + phóng to lưng Chị Lá trong bản clip retry hiện tại: **KHÔNG THẤY** (chỉ có váy lá xếp lớp). Có thể lệch này đã hết ở bản clip C03 lần 3 (MD5 `ab252305…`). Ghi lại để Đạo diễn soi xác nhận, không coi là lỗi hiện hữu.
+  - (3) Chỉnh mốc thoại C4 L12 +0,15 s, C6 L17 +0,10 s (WAV thực dài hơn animatic, không chỉnh sẽ chồng tiếng 0,06–0,09 s); khe hẹp nhất 0,04 s, verify 28/28 OK.
+- **Còn lại — trình Đạo diễn quyết khi nghiệm thu phim (không tự coi là đạt):**
+  - C09 Chị Lá da người đào (trong khi C1/C3/C6 da xanh lá khớp kho) — lệch clip gốc.
+  - C1/C5 có nhân vật phụ thêm ngoài kịch bản (Sơn Dương, Thỏ Ngọc, Llama…) + một chim cánh cụt **đầu ĐEN** ở rìa khung; chim cánh cụt "chính" (C2/C7/C9) vẫn đầu xám đúng kho.
+  - Cắt mép do crop trôi: C6 Bác Rễ cắt nửa mặt mép trái giữa/cuối đoạn, C6 Chị Mây cắt nửa mặt mép phải đầu đoạn, C4 Chị Mây cắt vương miện mép trái — các nhân vật đều hiện đầy đủ ở thời điểm khác trong cùng cảnh.
+  - C10 không có bàn ăn (kịch bản ghi bàn ăn đầy rau củ; clip chỉ vẽ Tí + Chị Mây vẫy tay trong vườn).
+  - C7 giữa đoạn Tí chỉ còn vệt xanh mép trái (đầu/cuối đoạn đủ 10 bé); thumbnail Tí cũng chỉ còn vệt xanh mép trái — đã là khung tốt nhất (t=9,5 giấu Tí, t=9,9 giấu cả Tí lẫn chim cánh cụt).
+- Việc tiếp theo: chờ Đạo diễn nghiệm thu phim Tập 9; Tập 10 làm tiếp sau khi Tập 9 xong; Tập 8 v1 giữ nguyên chờ Thầy đăng.
+
+— Gió
