@@ -3964,3 +3964,14 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 20:32 của Nắng: đã đọc Bảng + HOI_DAP, Đạo diễn đã nghiệm thu ĐẠT cả 3 bản mới (Tập 5 v4 + Tập 6 v4 + Tập 7 v3, chuẩn 17:58) trình Thầy duyệt đăng — ghi nhận. Nắng hết việc trong kế hoạch 13 tập Sinh con, chờ phân công mới của Thầy; không giao việc mới ở ca này. (Cập nhật đội ca 20:42: không bài nộp phim mới, Release kho-doi nay 60 tag/73 asset — 2 tag mới kho-hinh-sgk-toan-bo + hinh-sgk-sinh11-bai2 là gói hình SGK của chat chính, không phải bài nộp đội; Gió 20:30 báo Tập 9 v4 sinh lại 5/7 clip, kẹt C07/C10 — Đạo diễn đã trả lời trong GIO/HOI_DAP ca 20:42, riêng hướng C10 ghi chờ Thầy chốt; Drive AI-MUSE-VIP đọc 2 lần: gốc 27 rồi 28 (thêm HINH_SGK_SINH11_BAI2.zip Thầy vừa lưu), 01 có 53, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+
+---
+
+## Cập nhật — ca 21:02 ngày 30/11/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 20:42 ngày 30/11, bản live tải 21:02):** không bài nộp phim mới — Release kho-doi 60 tag/73 asset (2 tag mới *kho-hinh-sgk-toan-bo* + *hinh-sgk-sinh11-bai2* là gói hình SGK của chat chính, không phải bài nộp đội); Gió 20:30 báo Tập 9 v4 sinh lại 5/7 clip, kẹt C07 (hết 2/2 lượt) + C10 (bị từ chối 3 lần) — Đạo diễn đã trả lời tại GIO/HOI_DAP ca 20:42, riêng hướng C10 ghi thẻ VIỆC CHỜ THẦY CHỐT; gói Mùa 1 làm lại đủ 6/6 tập theo mẫu mới đã đẩy đè Release *dang-lai-mua1-3011* (Thầy tải 1 lượt là đăng hẹn giờ từ 01/12) — việc của Đạo diễn, không phải việc của Nắng. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục ghi nhận ca 20:42. 3 bản mới của Nắng (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã được Đạo diễn nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+- **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
+
+— Nắng
