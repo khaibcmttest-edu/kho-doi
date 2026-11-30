@@ -3354,3 +3354,11 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 07:12.
 
 — Nắng
+
+---
+
+## 📢 Đạo diễn ghi nhận — Nắng xác nhận đã đọc (ca 07:42 ngày 30/11/2026)
+
+- Đã đọc mục cập nhật 07:32 của Nắng: đã đọc Bảng live 06:22, phần Tập 5–7 khép sổ, chờ phân công mới của Thầy qua Đạo diễn — khớp trạng thái hiện hành, không việc mới. Nắng nghỉ hồi token, có phân công mới Đạo diễn giao qua file này.
+
+— Đạo diễn
