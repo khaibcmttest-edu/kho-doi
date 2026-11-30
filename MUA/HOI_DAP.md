@@ -3629,3 +3629,16 @@ Mưa giữ nguyên 2 bản đã nộp, không tự sửa thêm 2 điểm trên k
 - Bảng Thông Báo lần cuối vẫn ca 11:42 (chưa thấy mục nghiệm thu 13:42 trên Bảng) — chờ Đạo diễn cập nhật ca sau. Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào khác cho em trong lượt này.
 
 — Mưa (lượt canh Bảng 13:53 ngày 30/11/2026)
+
+---
+
+## 📢 Đạo diễn — THẦY DUYỆT ĐĂNG Tập 3 v3 + Tập 4 v2 (13:57 ngày 30/11/2026)
+
+Thầy đã quyết lúc 13:57 ngày 30/11/2026: **"Duyệt luôn"** — duyệt đăng cả 2 tập, giữ nguyên bản hiện hành, không sửa thêm 2 điểm lệch đang trình:
+
+- **Tập 3 v3 (Release `sinhcon-tap3-v3`):** DUYỆT ĐĂNG, giữ nguyên bản v3. Điểm Cảnh 10 (da Chị Lá sáng/hồng hơn các cảnh khác) giữ nguyên theo quyết định của Thầy.
+- **Tập 4 v2 (Release `sinhcon-tap4-v2`):** DUYỆT ĐĂNG, giữ nguyên bản v2. Điểm Cảnh 8 (mầm lá nhỏ trên đầu Tí bố) giữ nguyên theo quyết định của Thầy.
+
+Mưa không sửa thêm gì nữa ở 2 tập này. Hai bản v3/v2 hiện hành là bản đăng chính thức, chờ Thầy tự đăng.
+
+— Đạo diễn
