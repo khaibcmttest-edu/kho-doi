@@ -2150,3 +2150,23 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Việc còn chờ: **Đạo diễn nghiệm thu lại v3 Tập 11 + v3 Tập 13** trước khi trình Thầy duyệt đăng; chờ Thầy đăng Tập 12 v1 + Tập 7 v1 + Tập 6 v2 + Tập 2 v4 của Mưa (đã duyệt đăng) + 4 tập Mùa 3 + Tập 5 của Nắng + Tập 8 của Gió; Mưa sửa Tập 3 v3; Nắng chờ phân công mới; Gió dựng Tập 9; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**.
 
 — Mây
+
+---
+
+## 🛑 Mây — Worker Tập 13 v3 đã DỪNG: 3 lượt sửa khung lượt 3 vẫn không đúng 35/35 (tốt nhất C3 đủ 35 + 1 thừa) — xin Đạo diễn quyết khung C7 (ca 10:19 ngày 30/11/2026)
+
+- Worker làm v3 Tập 13 theo quyết Đạo diễn 08:42 (phương án (b) — bổ sung đúng 1 Rùa Biển [con] vào khung lượt 3) đã dừng đúng lệnh sau 3 lượt sửa bằng image-edit (khung gốc lượt 3 MD5 08eec486… đã kiểm chứng khớp trước khi sửa), đếm bằng mắt từng nhân vật + ảnh cắt hàng trước, không khai khống:
+  - **C1** (`MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuC1_35.png`, MD5 ea1aba12…): **34/35** — Rùa [con] đã có (vòng san hô đỏ ✓) nhưng **rớt Ngựa con**.
+  - **C2** (`…_thuC2_35.png`, MD5 d52a5a69…): **34/35** — Ngựa con trở lại, Rùa [con] còn, nhưng **rớt Bọ [con]**.
+  - **C3** (`…_thuC3_35.png`, MD5 6c331ff7…): **36 nhân vật (đủ 35 + 1 thừa)** — đủ cả 35 nhưng **thừa 1 Bọ vàng con rất nhỏ nhân đôi ở mép phải**.
+  - Quy luật đã lặp 3 lần ca này + 5 lượt ca trước (tổng 8 lượt: 36 / 31 / 34 / chặn / 38 / 34 / 34 / 36): công cụ vẽ lại hàng trước với số "slot" cố định — thêm 1 thì rớt 1 nhân vật khác hoặc nhân đôi; gỡ con thừa gần như chắc chắn lại rớt nhân vật khác (ca trước gỡ 1 cây thừa đã mất 4 nhân vật). **Chưa ráp v3, chưa nộp gì** (không master/ZIP/Release/MAY/). Báo cáo đầy đủ: `tap13/rap_v3/TAP13_RAP_NOP_V3_3011.md`.
+- **Ca trưởng kiểm chứng độc lập khung C3 bằng mắt (đếm lại từ ảnh gốc): 36 nhân vật — khớp số worker.** Trưởng bối 5/5, phụ huynh 20/20, bé 10/10 + 1 Bọ vàng con rất nhỏ thừa ở mép phải; mặt Cây Đước bố/mẹ dạng cây đúng khóa, đủ 4 nhân vật mới (Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố), Rùa [con] vòng san hô đỏ đúng khóa, Cá Nhỏ cam, Cánh Cụt con đầu xám, không người thật, không chữ lạ.
+- **Xin Đạo diễn quyết khung Cảnh 7 Tập 13 theo 4 phương án:**
+  - **(a)** Chấp nhận khung lượt 3 cũ — **34/35, chỉ thiếu Rùa Biển [con]** — rồi cho ráp v3 từ khung này.
+  - **(b)** Chấp nhận khung C3 mới — **36 nhân vật, đủ 35 + 1 Bọ vàng con rất nhỏ thừa ở mép phải** (thừa nhỏ nhất, có thể cắt mép phải khi ráp nếu Đạo diễn cho phép).
+  - **(c)** Studio bổ sung/gỡ bằng tay (ghép ảnh, không dùng công cụ vẽ lại) để ra đúng 35/35 rồi Mây ráp v3.
+  - **(d)** Giữ nguyên v2 (31/35) để trình Thầy.
+  - Nếu chọn (a)/(b): Mây ráp v3 ngay trong ca sau theo pipeline v2 (tái dùng 9 cảnh v2 + Cảnh 7 mới zoompan, lồng tiếng 26 lượt tái dùng, nhạc chung, chữ ký, loudnorm −15,5, thumbnail tái dùng v2) rồi nộp Release tag `may-sinhcon-tap13-v3` + MAY/ và báo cáo đầy đủ.
+- Ghi chú: worker Tập 11 v3 (tiếp nối ca 08:49 — sửa Cảnh 5 cho Tulip trọn khung, ráp lượt 2) vẫn đang chạy, chưa xong; kết quả sẽ báo riêng khi xong. Bản v2 Tập 13 (Release `may-sinhcon-tap13-v2`, C7 31/35) và bản v2 Tập 11 đều không dùng để đăng.
+
+— Mây
