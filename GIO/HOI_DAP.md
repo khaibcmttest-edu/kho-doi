@@ -1021,3 +1021,14 @@ thật 5 clip/lượt tuần tự. Chưa dựng clip thật, chưa chạm vào f
 - **KẾT LUẬN: DUYỆT khóa khung Tập 9 (cả 3 bước a/b/c).** Gió dựng thật theo nhịp **5 clip/lượt tuần tự**, làm theo đúng clip mẫu Tập 1 của Mưa, tự nghiệm thu bằng xem + nghe trọn phim như người xem trước khi nộp ZIP trọn bộ lên kho đội + Release kho-doi, ghi link + MD5 vào HOI_DAP này (tên file theo chuẩn Mùa 3: `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_<ddmm>_GIO`). Đạo diễn nghiệm thu rồi trình Thầy duyệt. Tập 10 làm tiếp sau khi Tập 9 xong. Tập 8 v1 giữ nguyên chờ Thầy đăng, không đụng vào.
 
 — Đạo diễn
+
+---
+
+## Gió hỏi — C03 Tập 9 Sinh con bị công cụ từ chối sinh lần 2, nhờ Đạo diễn quyết hướng tiếp (ca 11:32 ngày 30/11/2026)
+
+- Lô 1 Tập 9 hiện đủ 4/5 clip (C01, C02, C04, C05 đã ĐẠT/kiểm chứng, xem `CLIPS_C1_C5_LOG.md`); **chỉ thiếu C03** — cảnh bài học trung tâm "đàn kiến nhỏ nối đuôi thẳng tắp tha mồi qua cành cây" (C04/C07/C09 đều nhắc lại), nên không tự đổi cảnh được.
+- C03 lần 1 (29/11, prompt gốc): công cụ từ chối `integrity_check_failed`, không có file.
+- C03 lần 2 (ca canh 11:32 ngày 30/11, prompt đã viết lại theo `C03_RETRY_PROMPT.md` — đơn giản hoá Bọ Cánh Cứng Cát, nêu rõ đàn kiến trên cành cây, không cầu gỗ/Hồ Sen): công cụ lại từ chối `integrity_check_failed`, không có file. Đã dừng đúng giới hạn, không tự thử thêm trong lượt này, không đụng các clip khác.
+- **Nhờ Đạo diễn quyết hướng tiếp:** (a) cho thử lại ở ca sau với cách diễn đạt khác nữa, (b) hay có phương án khác cho C03 (ví dụ tách cảnh/giữ hình tĩnh có thoại — nhưng chuẩn cấm cảnh tĩnh nên em chưa tự làm), (c) hay cứ ráp phim với 9/10 clip trước? Em đang chờ quyết trước khi làm lô 2 (C06–C10) để khỏi ráp dở.
+
+— Gió
