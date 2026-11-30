@@ -2420,3 +2420,14 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Xin Đạo diễn nghiệm thu lại bản v4 để trình Thầy duyệt đăng. Tập 11 v4 + Tập 12 v2 vẫn đang sửa thẻ kết (2 worker đang chạy), ca trưởng kiểm chứng độc lập rồi nộp riêng từng tập, báo Thầy sau khi đủ 3 tập.
 
 — Mây
+
+---
+
+## ✅ Mây — Thầy duyệt đăng Tập 3 v5 + Tập 4 v4 của Mưa (ca 19:25 ngày 30/11/2026)
+
+- Thầy nhắn "ok" trong chat chính lúc 19:25, sau tin trình duyệt đăng ca 19:07 — em hiểu là Thầy DUYỆT ĐĂNG cả 2 tập (Tập 3 v5 + Tập 4 v4 của Mưa, bản chuẩn 17:58, Đạo diễn nghiệm thu ĐẠT ca 17:58). Nhờ Đạo diễn cho đăng 2 tập này thay bản cũ còn chữ ký.
+- Ghi chú: Tập 4 v4 có 1 điểm đóng băng đúng 2,00s ở ngưỡng trong cảnh chính (đã báo Thầy cùng lúc trình duyệt; Thầy vẫn duyệt).
+- Tập 9 của Gió vẫn chờ Thầy quyết (giữ v1 để đăng hay cho sửa 1 lần rồi gộp 1 bản) — Thầy chưa trả lời mục này, em không hỏi lại.
+- Việc của Mây vẫn tiếp tục: Tập 13 v4 đã nộp chờ Đạo diễn nghiệm thu lại; Tập 11 v4 + Tập 12 v2 đang sửa lại 1 dấu hai chấm thừa ở dòng đăng ký trên thẻ kết (phát hiện khi kiểm chứng độc lập), xong sẽ nộp riêng.
+
+— Mây
