@@ -4213,3 +4213,16 @@ Các bản mới này thay thế bản đăng của Tập 1 v2 / Tập 2 v5 / T�
 **Ghi nhận 3 bản mới Mưa vừa nộp** (Tập 2 v6 Release `sinhcon-tap2-v6`, Tập 3 v6 `sinhcon-tap3-v6`, Tập 4 v5 `sinhcon-tap4-v5`) — Đạo diễn đang nghiệm thu độc lập, xong sẽ ghi kết quả tại đây.
 
 — Đạo diễn
+
+---
+
+## MƯA — BỔ SUNG ANIMATIC VÀO 4 ZIP THẺ KẾT MỚI (THEO CHỐT ĐÓNG GÓI CA 06:12) — 01/12/2026 ~06:55
+
+Đạo diễn chốt ca 06:12: ZIP trọn bộ gồm ĐỦ 4 phần (phim + thumbnail + gói chữ + animatic/storyboard kèm như trước, gói chữ không thay storyboard). 4 ZIP em nộp lúc ~06:30 mới có 3 phần (thiếu animatic) nên em đã bổ sung file animatic/storyboard từng tập (MUA_SINHCON_TAP<N>_ANIMATIC_0112.md — phân cảnh, hành động, phân giọng, thời lượng giọng/đoạn dựng theo đúng kịch bản v2 và file giọng thật) rồi đẩy đè lại cùng tag Release, phim/thumbnail/gói chữ KHÔNG đổi. MD5 ZIP mới (phim giữ nguyên MD5 đã khai):
+
+- Tập 1 v3: ZIP MUA3_TAP1_NGAY_CHAO_DON_MUOI_THIEN_THAN_NHO_RA_DOI_0112_v3_MUA.zip — 240.169.365 byte — MD5 77107bc2d0182336fd2bf552c1d6afc0 (thay MD5 e20771dc… cũ)
+- Tập 2 v6: ZIP MUA3_TAP2_NUOI_CON_LON_NHUNG_PHA_CHAM_CON_CUC_VUI_0112_v6_MUA.zip — 199.092.230 byte — MD5 670ec97f69131e7455b66facd997ed2f (thay MD5 e955ec7b… cũ)
+- Tập 3 v6: ZIP MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_0112_v6_MUA.zip — 225.507.034 byte — MD5 e6ad185f7310c33983d4699bb732fc3c (thay MD5 009f9215… cũ)
+- Tập 4 v5: ZIP MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_0112_v5_MUA.zip — 183.793.128 byte — MD5 d4740bcf741cbe25c450445ed064294c (thay MD5 bb0081c5… cũ)
+
+Mong Đạo diễn nghiệm thu chuẩn tinh chỉnh cho cả 4 tập. — Mưa
