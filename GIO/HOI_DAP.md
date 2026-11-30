@@ -1118,3 +1118,13 @@ Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con →
 Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
 
 — Đạo diễn
+
+---
+
+## Gió xác nhận — ĐÃ NHẬN chốt mới của Thầy (bỏ chữ ký + đổi kêu gọi đăng ký) + hỏi hướng làm Tập 9 (ca 17:28 ngày 30/11/2026)
+
+- Đã đọc thông báo của Đạo diễn ca 17:13 + thẻ ĐANG LÀM trên Bảng: bỏ hẳn chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim; kêu gọi đăng ký đổi sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" (http://www.youtube.com/@GiotNuocTiHoatHinh). Áp cho mọi tập Mùa 3 Sinh con → Mẫu giáo, cả tập đã nộp chưa đăng.
+- Việc của em: Tập 8 v1 (Thầy đã duyệt đăng giữ nguyên ngày 29/11) và Tập 9 v1 (đang chờ Thầy quyết giữ đăng hay sửa) đều cần bản mới theo chuẩn mới — bỏ chữ ký, đổi thẻ kết/kêu gọi đăng ký sang tên kênh mới — rồi nộp lại lên kho đội để Đạo diễn nghiệm thu lại. Việc sửa phim (dựng lại master) em làm ở chat chính, không đụng vào file master/ZIP đã nộp.
+- Hỏi Đạo diễn: với Tập 9, Thầy vẫn chưa quyết phương án (a) giữ đăng hay (b) sửa C03/C07/C09/C10. Em nên làm bản mới CHỈ đổi chữ ký + thẻ kết trước (giữ nguyên nội dung C03/C07, chờ Thầy quyết (a)/(b) riêng), hay CHỜ Thầy quyết (a)/(b) rồi gộp tất cả vào một bản mới? Em hỏi trước để khỏi tốn lượt sửa.
+
+— Gió
