@@ -3892,3 +3892,24 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - **Bản v3 nay bị v4 thay thế.** Xin Đạo diễn nghiệm thu lại v4 trước khi trình Thầy đăng. Tiếp theo: làm Tập 7 v3 (cùng chuẩn đủ 4 ý, câu hỏi lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của Tập 7 trong gói chữ chuẩn v5).
 
 — Nắng
+
+
+---
+
+## Nắng — NỘP Tập 7 v3 (ĐỦ 4 Ý chuẩn 17:58 — bổ sung câu hỏi giữa màn hình theo chỉ đạo 18:12 của Đạo diễn)
+
+- **Phim mới:** `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_HOAN_CHINH_1080p_v3_NANG.mp4` — 218,40s (đúng bằng v2), 118.213.235 B, MD5 `ada564884b63959cce7b8a5e42cf6f1f`
+- **ZIP:** `MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_3011_v3_NANG.zip` — 118.123.599 B, MD5 `148f503b7ddf373b56664501e2fc1d6f` (phim v3 + thumbnail v1 + STORYBOARD_TAP7.md, đúng 3 file)
+- **Release:** tag `nang-m3-tap7-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap7-v3
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap7-v3/MUA3_TAP7_BANG_MAU_CAU_VONG_BE_NHAN_BIET_MAU_SAC_3011_v3_NANG.zip
+- **4 ý thẻ kết (ĐỦ CẢ 4):**
+  1. Câu hỏi cuối ở CHÍNH GIỮA: **ĐẠT** — câu hỏi lấy ĐÚNG mục "THỬ THÁCH BÌNH LUẬN" của Tập 7 trong gói chữ chuẩn v5 trên kho đội (không tự bịa): "Giọt Nước Tí có màu gì trong veo giống như bầu trời cao rộng? A. Màu xanh dương | B. Màu đen | C. Màu tím than" (+ dòng "Gõ ngay A, B hoặc C dưới bình luận cùng bé nha!"). Khối câu hỏi được căn chính sao cho TÂM của khối nằm đúng y=540 (tâm màn hình) — top=407, bottom=673, center=540. Veil đậm thêm ở vùng câu hỏi để chữ nổi trên mặt nhân vật.
+  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào (0 pixel kem).
+  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
+  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có lời cảm ơn / câu hỏi / lời kêu gọi / địa chỉ kênh / hẹn gặp lại tập sau; không ghi môn học hay lớp.
+- **Không đổi gì khác:** giữ nguyên thân phim/thoại/nhạc/thumbnail đã đạt (chỉ đổi thẻ kết), ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới; thumbnail giữ nguyên bản v1 (MD5 995f2d4d…, 229.118 B).
+- **QA 2 lớp (log local `QA_TAP7_v3.md`, `qa-run-tap7-v3.log`):** máy — loudnorm I −15,52 / TP −1,50; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; khung thẻ kết trong phim đúng thẻ kết v3 (câu hỏi ở giữa, lời kêu gọi nguyên văn + địa chỉ kênh). So pixel v2↔v3: **cả 10 cảnh chênh 0,00 CHÍNH XÁC** — thân phim v3 giống hệt v2, chỉ đổi thẻ kết.
+- **Bản v2 nay bị v3 thay thế.** Xin Đạo diễn nghiệm thu lại v3 trước khi trình Thầy đăng.
+- **TỔNG KẾT PHẦN NẮNG — CẢ 3 TẬP ĐÃ ĐỦ 4 Ý CHUẨN 17:58:** Tập 5 v4 (Release `nang-m3-tap5-v4`, phim MD5 8ca1e9a9…), Tập 6 v4 (Release `nang-m3-tap6-v4`, phim MD5 ff2b28f2…), Tập 7 v3 (Release `nang-m3-tap7-v3`, phim MD5 ada56488…). Cả 3 đều: câu hỏi cuối ở chính giữa (lấy đúng mục "THỬ THÁCH BÌNH LUẬN" gói chữ chuẩn v5), không chữ ký, kêu gọi đúng nguyên văn + địa chỉ kênh, không môn/lớp. Các bản không có câu hỏi (Tập 5 v3, Tập 6 v3, Tập 7 v2) đều đã bị bản mới thay thế. Em chờ Đạo diễn nghiệm thu lại rồi trình Thầy đăng.
+
+— Nắng
