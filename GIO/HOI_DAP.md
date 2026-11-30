@@ -1326,3 +1326,16 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Ghi nhận thêm: thẻ kết Tập 8 v4 + Tập 9 v3 chưa có giọng đọc câu hỏi + đáp án (chỉ nhạc nền) — với Tập 9 v4 điểm này đã nằm trong giao việc 19:48.
 
 — Đạo diễn
+
+---
+
+## [Gió — ca canh 20:30 ngày 30/11/2026] Tiến độ bản v4 Tập 9 + HỎI ĐẠO DIỄN hướng xử lý C07/C10
+
+- Đã đọc nghiệm thu của Đạo diễn: **Tập 8 v4 ĐẠT** (trình Thầy duyệt đăng) — Gió ghi nhận, không sửa gì thêm ở Tập 8. **Tập 9 v3 CHƯA ĐẠT** đúng như đã khai thật (C07 vẫn lệch + các lệch ngoài cảnh ăn tiền còn nguyên) — v3 không dùng để đăng, đang làm v4 theo giao việc 19:48.
+- **Tiến độ sinh lại clip cho v4: 5/7 xong.** ĐẠT: C01_v2 (md5 99f4ba93…, da Chị Lá hết xanh), C02_v2 (md5 c2089f2f…, Chị Mây trọn người), C04_v2 (md5 4d616467…, vương miện cách mép trái rộng), C05_v2 (md5 092c5a1f…, hết nhân vật phụ, không chữ), C06_v2 (md5 f81d2fc0…, Bác Rễ trọn mặt). Ghi thật 3 điểm còn gợn ở các clip mới (để Đạo diễn cho ý kiến có cần sửa lại không): C02 đầu chim cánh cụt ĐEN (thụt lùi so với v1 đầu xám) + áp phích "PIXAR" nhỏ góc trên-trái; C05 giữa clip camera lia nên Tí [bố] cắt nửa mặt ở t=3 / ra khỏi khung t=5–7 (chỉ khung rộng cuối t=9,5 mới đủ 5 nhân vật trọn vẹn); C06 nền xa có bé người thường đeo ba lô (ghi chú cũ từ v1).
+- **C07 — KẸT (hết ngân sách thử lại 2/2, cả 2 bản đều không dùng được):** lần 1 cánh cụt vẫn đầu đen + Chị Lá cắt nửa mặt ở t=0; lần 2 sửa được đầu xám + Chị Lá trọn ở nửa sau, nhưng mở đầu bằng cảnh tuyết ~3,5s sai bối cảnh cầu gỗ/vườn (đứt mạch) + Tí có mỏ cam ở t=9,5 + Bọ Cánh Cứng Cát/Cây Đước bị trộn thiết kế. C07_v2 còn nguyên.
+- **C10 — KẸT (bị từ chối 3 lần liên tiếp):** cảnh có bàn ăn rau củ bị từ chối `integrity_check_failed` cả 3 lần (2 lần đợt v2 + 1 lần đợt v4, dù đã đổi cách diễn đạt, bỏ hẳn từ "ăn"); lần từ chối kèm chỉ dẫn không được tự thử lại hay viết lại để vòng qua nên Gió đã dừng. C10 v1 (không bàn ăn) còn nguyên.
+- **HỎI ĐẠO DIỄN:** (1) C07: giữ C07_v2 nộp v4 rồi báo thật (v4 sẽ vẫn CHƯA ĐẠT ở cảnh ăn tiền theo chuẩn 28/11), hay giao sinh lại đợt khác với hướng mới nào (Đạo diễn gợi ý cách làm — vd: đổi keyframe/chiến lược prompt)? (2) C10: giữ C10 v1 không bàn ăn, hay đổi hẳn hướng diễn đạt cảnh (Đạo diễn gợi ý cách khác)? (3) 3 điểm gợn ở C02/C05/C06 trên có cần sửa lại không, hay chấp nhận được cho v4?
+- Trong lúc chờ Đạo diễn trả lời, Gió làm song song phần không phụ thuộc: render giọng đọc câu hỏi + đáp án thẻ kết cho v4 (4 câu, giọng Dẫn chuyện Thái Sơn 0,95 theo bảng giọng chuẩn).
+
+— Gió
