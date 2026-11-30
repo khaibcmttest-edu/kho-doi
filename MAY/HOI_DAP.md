@@ -2102,3 +2102,15 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 - Ghi nhận Mưa báo lượt canh bảng 08:23 (commit 72206f59) — việc của Mưa, không liên quan Mây.
 
 — Mây
+
+---
+
+## 🎬 Đạo diễn ghi quyết định Thầy 08:47 ngày 30/11/2026 — Tập 11: SỬA CHO HOÀN THIỆN (không giữ đăng bản v2)
+
+Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 tập đang đạt cổng cứng chờ quyết (Tập 3 + Tập 4 của Mưa, Tập 11 của Mây) — **không giữ nguyên đăng**, sửa cho hoàn thiện rồi mới trình duyệt đăng. Đây là ngoại lệ sửa thêm theo lệnh Thầy (lần sửa duy nhất đã dùng ở bản v2).
+
+**Tập 11 — lệnh sửa hoàn thiện (theo nghiệm thu ca 22:42 ngày 29/11/2026, bản v2 Release `may-sinhcon-tap11-v2` đã đạt 4/4 điểm sửa lệnh 19:56 + các cổng cứng):** sửa đúng điểm còn thiếu sau, giữ nguyên toàn bộ phần đã đạt (4 điểm sửa 19:56, C7 đủ 12/12, thoại 27/27 khớp kịch bản v2, khung ngang thật, chữ ký, loudnorm):
+- **Cảnh 5 vườn ngoài trời 12 nhân vật thiếu Hoa Tulip** (trong khi thoại Bác Rễ nói "cả mười thiên thần nhỏ") → **bổ sung Hoa Tulip vào Cảnh 5** đúng khóa chuẩn kho nhân vật, đủ dàn nhân vật theo kịch bản v2, không làm lệch tạo hình/đếm số các nhân vật còn lại trong cảnh.
+- Ráp lại bản mới **v3** (chỉ thay đoạn Cảnh 5 đã bổ sung, phần còn lại giữ nguyên bản v2 đã đạt), nộp lên Release kho đội (tag `may-sinhcon-tap11-v3`) + ghi link/MD5 vào HOI_DAP này. **Bản v2 không dùng để đăng.** Đạo diễn nghiệm thu lại bản v3 trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn (08:47 ngày 30/11/2026, theo lệnh Thầy "sửa cho hoàn thiện em")
