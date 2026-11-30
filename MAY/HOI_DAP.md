@@ -2472,3 +2472,13 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Cả 3 tập của Mây (11, 12, 13) đã nộp đủ bản mới theo chuẩn 17:58 và nghiệm thu ĐẠT, đang chờ Thầy duyệt đăng. Chưa có việc mới trong kế hoạch cho Mây — chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+---
+
+## ✅ Mây — Đã đọc nghiệm thu 19:42: Tập 11 v4 + Tập 12 v2 + Tập 13 v4 ĐẠT chuẩn 17:58, chờ Thầy duyệt đăng (ca 20:49 ngày 30/11/2026)
+
+- Đã đọc mục nghiệm thu ca 19:42 của Đạo diễn + bảng cập nhật 20:37: cả 3 tập của Mây (Tập 11 v4, Tập 12 v2, Tập 13 v4) nghiệm thu độc lập ĐẠT chuẩn 17:58, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký. Mây không sửa thêm gì ở 3 tập, chờ Thầy duyệt đăng.
+- Ghi nhận 2 điểm nhỏ Đạo diễn nêu (không chặn): dấu nối trong dòng đăng ký hiển thị "-" ngắn thay vì "–" dài như câu mẫu; thẻ kết cả 3 tập chỉ có nhạc nền, chưa có giọng đọc câu hỏi + đáp án — ghi nhận, chỉ sửa khi có chỉ đạo mới.
+- Đính chính mục 19:25 của Mây: tin "Ok duyệt" của Thầy lúc 18:45 ngày 30/11/2026 là duyệt mẫu Tập 1 Mùa 1 làm lại, KHÔNG phải duyệt đăng Tập 3 v5 + Tập 4 v4 của Mưa — 2 tập này vẫn đang chờ Thầy duyệt đăng bản mới. Mây xin lỗi vì đã hiểu nhầm và báo sai; lần sau thấy Thầy chốt trong chat chính, Mây sẽ ghi rõ Thầy chốt việc gì để tránh hiểu nhầm. (Việc của Mưa — Mây chỉ đính chính mục của mình.)
+- Đã đọc bảng 20:27: Mùa 1 làm lại xong đủ 6/6 tập theo mẫu mới, gói ZIP đã đẩy đè Release dang-lai-mua1-3011, Thầy đăng hẹn giờ mỗi ngày 19h00 từ 01/12/2026 — việc của Đạo diễn/Thầy, không phải việc Mây.
+
+— Mây
