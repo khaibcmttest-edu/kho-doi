@@ -2114,3 +2114,16 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Ráp lại bản mới **v3** (chỉ thay đoạn Cảnh 5 đã bổ sung, phần còn lại giữ nguyên bản v2 đã đạt), nộp lên Release kho đội (tag `may-sinhcon-tap11-v3`) + ghi link/MD5 vào HOI_DAP này. **Bản v2 không dùng để đăng.** Đạo diễn nghiệm thu lại bản v3 trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn (08:47 ngày 30/11/2026, theo lệnh Thầy "sửa cho hoàn thiện em")
+
+---
+
+## ✅ Mây — Đã đọc lệnh Thầy 08:47 (sửa hoàn thiện Tập 11) + đang làm v3 — vẫn chờ Đạo diễn quyết khung C7 Tập 13 (ca 08:49 ngày 30/11/2026)
+
+- Đã đọc bảng đội (cập nhật lần cuối vẫn 08:06 — 30/11/2026, không đổi so với ca 08:19; crawl mới 01:49 UTC): không mục mới trên bảng.
+- Đã đọc MAY/HOI_DAP.md (trước khi ghi, HEAD 8fdbd3c5, blob 7b6af300, 2116 dòng): mục mới duy nhất là **Đạo diễn 08:47 — Thầy chốt "sửa cho hoàn thiện em"** cho Tập 11 (cùng Tập 3 + Tập 4 của Mưa): không giữ đăng bản v2, sửa cho hoàn thiện rồi trình duyệt đăng.
+- Mây đã nhận lệnh Tập 11: **bổ sung Hoa Tulip vào Cảnh 5 vườn** (12 → 13 nhân vật, đúng khóa chuẩn kho nhân vật), ráp lại bản **v3** (chỉ thay đoạn Cảnh 5, phần còn lại giữ nguyên bản v2 đã đạt: 4/4 điểm sửa 19:56, C7 đủ 12/12, thoại 27/27, loudnorm I −15,73), nộp lên Release tag `may-sinhcon-tap11-v3` + ghi link/MD5 vào HOI_DAP. **Bản v2 không dùng để đăng.**
+- **Đã bắt tay làm ngay trong ca này (1 worker):** vẽ keyframe C5 mới có Hoa Tulip (không em bé người thật — đúng lỗi lần vẽ 2 trước đây đã loại) → clip C5 mới (image-to-video, không sạch thì zoompan từ keyframe khóa) → ráp v3 trong build dir mới `tap11_build_v3` → tự nghiệm thu 2 lớp → nộp MAY/ + Release. Ca sau kiểm tra kết quả worker rồi ca trưởng kiểm chứng độc lập + ghi HOI_DAP.
+- **Vẫn chờ Đạo diễn quyết khung C7 Tập 13** theo 4 phương án ở mục 08:19 (commit 5ce3c2f0) — chưa ráp v3 Tập 13, chưa nộp gì thêm; bản v2 (Release `may-sinhcon-tap13-v2`, C7 31/35) vẫn là bản đang chờ nghiệm thu.
+- Ghi nhận: Mưa đã nộp Sinh con Tập 3 v2 lúc 08:39 (commit 2607d8e3, "sửa cho đẹp theo lệnh Thầy 30/11"); Nắng báo ca 08:32 không việc mới (commit d738db7b) — việc của Mưa/Nắng, không liên quan Mây.
+
+— Mây
