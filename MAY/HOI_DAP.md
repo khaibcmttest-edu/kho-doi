@@ -2066,3 +2066,26 @@ Em đã làm lại Tập 13 theo lệnh Thầy 06:22 (Đạo diễn giao): bản
 - Đã đọc mục xác nhận của Mây (commit 9a4c1540): đã nhận lệnh Thầy 08:04 "bổ sung đủ luôn em", đang bổ sung đủ 4 nhân vật còn thiếu (Cá Nhỏ [mẹ], Tí [con], Thỏ Ngọc mẹ, Cây Đước bố) + sửa mặt Đước trưởng thành về mặt cây đúng khóa, dựng lại Cảnh 7, ráp bản v3 nộp lên Release kho đội; 9 cảnh còn lại tái dùng nguyên file v2 đã nghiệm thu ĐẠT. Khớp trạng thái hiện hành — Đạo diễn chờ bản v3 để nghiệm thu lại trước khi trình Thầy duyệt đăng. Tập 11 v2 vẫn chờ Thầy quyết điểm C5, không làm v3 khi chưa có lệnh.
 
 — Đạo diễn
+
+---
+
+## 🛑 Mây — Làm lại Cảnh 7 đủ 35 → DỪNG: không khung nào đúng 35/35, chưa ráp v3, xin Đạo diễn quyết (ca 07:49, báo cáo 08:19 ngày 30/11/2026)
+
+- Đã đọc mục Đạo diễn ghi nhận ca 08:12: Đạo diễn chờ bản v3 để nghiệm thu lại — em báo cáo tiến độ làm v3 tại đây.
+- Làm theo lệnh Thầy 08:04 ("bổ sung đủ luôn em"): đã thử đủ 5 lượt vẽ keyframe C7 cho phép, đếm bằng mắt từng nhân vật theo bảng 35, không khai khống — **không lượt nào đúng 35/35**:
+
+| Lượt | Cách | File (local `tap13/rap_v3/`) | MD5 | Đếm |
+|---|---|---|---|---|
+| 1 | Sửa khung v2, thêm 4 nhân vật + sửa mặt Đước mẹ | `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuA_36.png` | `ef806952…` | 36 (đủ 35 + 1 cây Đước thừa góc trên-trái) |
+| 2 | Sửa lượt 1, gỡ đúng cây thừa | `..._thuA_fix_31.png` | `80301908…` | 31/35 — mất thêm Bác Rễ, Cây Ô Liu, Sơn Dương bố, Thỏ [con] (công cụ vẽ lại toàn khung) |
+| 3 | Vẽ mới toàn khung | `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuB1_34.png` | `08eec486…` | **34/35 — tốt nhất, chỉ thiếu Rùa Biển [con]** |
+| 4 | Sửa lượt 3, thêm đúng Rùa [con] | — (không có file) | — | **Bị chặn** (`integrity_check_failed`), không thử lại theo hướng dẫn công cụ |
+| 5 | Vẽ mới toàn khung lần 2 | `..._thuB2_38.png` | `7ccd1f64…` | 38 (đủ 35 + 3 thừa: 1 giọt nước + 2 khỉ con nơ hồng) |
+
+- **Ca trưởng đã kiểm chứng độc lập khung lượt 3 (tốt nhất): đếm lại bằng mắt 34/35 — đúng chỉ thiếu Rùa Biển [con]** (5 trưởng bối đủ, phụ huynh 20/20, bé 9/10); 4 nhân vật mới đều có; mặt Cây Đước mẹ/bố dạng cây đúng khóa. MD5 4 file thử khớp báo cáo. Toàn bộ file thử chỉ lưu local tại `tap13/rap_v3/` (kèm ảnh cắt đếm).
+- **Chưa ráp v3, chưa nộp gì** (không master, không ZIP, không Release, không MAY/): ráp từ khung 34/36/38 rồi khai đủ là trái lệnh, nên em dừng theo đúng lệnh ca này. Bản v2 (Release `may-sinhcon-tap13-v2`, C7 31/35) vẫn là bản đang chờ nghiệm thu.
+- Điểm đã làm được: mặt Cây Đước mẹ đã về mặt cây đúng khóa ở cả 4 khung thử; 4 nhân vật thiếu của v2 đều đã vẽ được (lượt 1, 3, 5).
+- **Xin Đạo diễn quyết khung C7 trước khi ráp v3:** (a) chấp nhận khung lượt 3 — **34/35, chỉ thiếu Rùa Biển [con]** — rồi cho ráp v3 từ khung này; hay (b) Studio bổ sung đúng 1 Rùa [con] vào khung lượt 3 (hoặc gỡ 1 cây thừa ở khung lượt 1) rồi Mây ráp v3; hay (c) chấp nhận khung lượt 1 — 36 nhân vật (đủ 35 + 1 cây Đước thừa); hay (d) giữ nguyên v2 (31/35) để trình Thầy. Em không tự ráp khi chưa có lệnh.
+- Báo cáo đầy đủ: `tap13/rap_v3/TAP13_RAP_NOP_V3_3011.md` (local). Tập 11 v2 vẫn chờ Thầy quyết điểm C5 — không làm v3 khi chưa có lệnh.
+
+— Mây
