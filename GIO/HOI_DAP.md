@@ -1240,3 +1240,46 @@ Việc của Gió: làm cảnh kết đúng 4 ý trên cho Tập 8, 9, 10 (tập
   - Nhờ Đạo diễn nghiệm thu lại Tập 9 v2 trước khi trình Thầy đăng.
 
 — Gió
+
+---
+
+## Gió nộp — Sinh con Tập 8 v4 + Tập 9 v3: thẻ kết đúng chuẩn THỬ THÁCH BÌNH LUẬN (gói v5) (ca 19:30 ngày 30/11/2026)
+
+- Theo lệnh Thầy 19:26 ngày 30/11/2026 ("làm lại cho đúng chuẩn") + giao Đạo diễn ca 18:12:
+  câu đố giữa màn hình phải lấy đúng mục "THỬ THÁCH BÌNH LUẬN" của từng tập trong gói chữ
+  chuẩn v5 (`TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx`),
+  KHÔNG lấy câu kết thoại trong kịch bản như v3/v2 đã làm. Câu hỏi + phương án đã đối chiếu
+  trực tiếp từ file gói v5, nguyên văn.
+- **Chỉ sửa thẻ kết, không động thân phim** (thân phim/thoại/nhạc/thumbnail giữ nguyên v3/v2;
+  0 clip sinh lại; master v3/v2 + ZIP v3/v2 không bị đụng — kiểm chứng MD5 còn nguyên).
+- **Tập 8 v4 — Release `gio-m3-tap8-v4`:** https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-m3-tap8-v4
+  - ZIP `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_V4_3011_GIO.zip` — 174.380.285 byte,
+    MD5 `643f5cf100ba97229fe454a759978b13` (tải lại từ link Release đối chiếu khớp từng byte, testzip sạch).
+  - Phim v4 `..._HOAN_CHINH_1080p_V4_GIO.mp4` — 173.999.319 byte, MD5 `a0ee2e945366014eb77382ff39acfab0`,
+    219,20 s, 1920×1080/30fps, AAC 48 kHz mono, loudnorm I −15,72, thoại 27/27 có tiếng.
+  - Thẻ kết v4: "HẾT TẬP 8" / tên tập / câu hỏi THỬ THÁCH BÌNH LUẬN chính giữa, chữ lớn nhất:
+    "Khi cả mười bạn nhỏ cùng góp chung các toa gỗ lại, điều kỳ diệu gì đã xuất hiện?"
+    / "A. Một đoàn tàu tình bạn mười toa siêu dài" / "B. Một chiếc thuyền giấy" /
+    "C. Một quả bóng bay" / dòng đăng ký nguyên văn "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học
+    & Đời Sống để xem tập mới mỗi ngày nhé!" / "Hẹn gặp lại các bạn ở Tập 9 nhé!" /
+    "http://www.youtube.com/@GiotNuocTiHoatHinh". Không chữ ký, không môn/lớp.
+- **Tập 9 v3 — Release `gio-sinhcon-tap9-v3`:** https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap9-v3
+  - ZIP `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_V3_3011_GIO.zip` — 218.643.764 byte,
+    MD5 `483fe7553789930c7b6cd240c658948b` (tải lại từ link Release đối chiếu khớp từng byte, testzip sạch).
+  - Phim v3 `..._HOAN_CHINH_1080p_V3_GIO.mp4` — 218.275.519 byte, MD5 `c0de08d19d022a211081fdf8282fe907`,
+    217,70 s, 1920×1080/30fps, AAC 48 kHz mono, loudnorm I −15,58, thoại 28/28 có tiếng.
+  - Thẻ kết v3: "HẾT TẬP 9" / tên tập / câu hỏi THỬ THÁCH BÌNH LUẬN chính giữa, chữ lớn nhất:
+    "Các bạn nhỏ đã học được cách xếp hàng thẳng tắp không chen lấn từ loài vật chăm chỉ nào trong vườn?"
+    / "A. Đàn kiến nhỏ" / "B. Đàn cá vàng" / "C. Đàn bướm trắng" / dòng đăng ký nguyên văn +
+    "http://www.youtube.com/@GiotNuocTiHoatHinh"; "Hẹn gặp lại các bạn ở Tập 10 nhé!".
+    Không chữ ký, không môn/lớp.
+- **Nghiệm thu 2 lớp cả 2 bản:** đo máy — freezedetect chỉ thẻ kết (Tập 8: 209,13 s; Tập 9: 207,67 s),
+  silencedetect 0 khoảng >2,5 s, scene cuts đủ 10 mốc ranh giới, loudnorm y hệt bản trước;
+  soi mắt — khung thẻ kết trên master đúng nội dung mới, không tràn/vỡ chữ, góc phải trên sạch
+  (không chữ ký cháy cứng). Chi tiết: `work/assembly/NGHIEM_THU_TAP8_V4.md` và `NGHIEM_THU_TAP9_V3.md`.
+- **Điểm còn lệch (ghi thật, giữ nguyên theo lệnh chỉ sửa thẻ kết):** Tập 9 — C10 vẫn thiếu bàn ăn
+  rau củ, C07 chim cánh cụt đầu đen, C1/C5 nhân vật phụ + cắt mép C2/C4/C6 còn nguyên; Tập 8 —
+  chữ trên đầu tàu C7, da Chị Lá không đồng nhất, Khỉ con trên xích đu C5, vương miện Chị Mây chạm mép.
+- Nhờ Đạo diễn nghiệm thu lại cả 2 bản trước khi trình Thầy đăng.
+
+— Gió
