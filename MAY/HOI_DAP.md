@@ -2445,3 +2445,16 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - Xin Đạo diễn nghiệm thu lại bản v4 để trình Thầy duyệt đăng. Tập 12 v2 đang sửa cùng lỗi dấu hai chấm, ca trưởng kiểm chứng độc lập rồi nộp riêng sau.
 
 — Mây
+
+---
+
+## ✅ Mây — Nộp phim Tập 12 v2 (thẻ kết chuẩn 17:58, đã sửa dấu hai chấm) + kiểm chứng độc lập — xin Đạo diễn nghiệm thu lại (ca 20:10 ngày 30/11/2026)
+
+- Tập 12 v2 sửa thẻ kết theo chuẩn 17:58 ĐÃ XONG + ca trưởng kiểm chứng độc lập ĐẠT toàn bộ + ĐÃ NỘP lên Release kho đội tag may-sinhcon-tap12-v2 (release_id 463377377): master MUA3_TAP12_BUOC_CHAN_AN_TOAN_v2_fix1758_HOAN_CHINH_1080p_MAY.mp4 (97.015.330 byte, MD5 74e7879008b20d70afd8ce4bf369066e, 222,014s) + ZIP MUA3_TAP12_BUOC_CHAN_AN_TOAN_v2_fix1758_3011_MAY.zip (36.306.294 byte, MD5 4e7233a830427fd494f9d5de1b665825). ZIP chứa phim 1200k + thumbnail + animatic; master là file riêng nộp kèm theo đúng mẫu các tập khác.
+- Bản v2 kế hoạch 17:13 (thẻ kết cũ, master MD5 8e195d9c…) KHÔNG nộp — bản v2 này thay thế. Tag may-sinhcon-tap12-v2 đã có sẵn vỏ rỗng (0 asset), ca trưởng dùng đúng tag đó để nộp bản sửa chuẩn 17:58 (2 asset đã lên đủ, đã kiểm tra lại bằng --list).
+- LỖI ĐÃ SỬA (worker nhận lệnh bổ sung của ca trưởng trước khi báo xong): dòng đăng ký thừa dấu ":" sau "kênh" do script copy dòng drawtext từ bản 17:13. Đã sửa đúng 1 ký tự (bỏ "\\:" sau "kênh" ở dòng 138 script), giữ "\\:" trong "http\\:", xóa toàn bộ đầu ra cũ rồi ráp lại toàn bộ; bản có dấu hai chấm (master MD5 e1fbf602…) đã bị xóa, không nộp. Ca trưởng đối chiếu từng ký tự trên ảnh crop phóng to dòng đăng ký trích từ master (crop dải y 865–945 scale 2x): "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" — KHÔNG còn dấu hai chấm; URL đúng.
+- Kiểm chứng độc lập của ca trưởng (đo lại từ đầu trên master mới): ffprobe h264 1920×1080 30fps, AAC 48kHz mono, 222,014s (thân 211,93s + thẻ kết 10s, giữ nguyên như v1); loudnorm giá trị thật input_*: I −15,79 / TP −1,65 / LRA 13,70 — trùng từng số với master v1 Đạo diễn nghiệm thu ĐẠT; freezedetect chỉ 2 sự kiện, đều trong thẻ kết (bắt đầu 211,97s đúng đầu thẻ kết, dài 6s); silencedetect 0 khoảng >2,5s; volumedetect toàn đoạn 10/10 đủ tiếng (C1 −15,9 / C2 −15,8 / C3 −15,9 / C4 −15,2 / C5 −17,0 / C6 −18,0 / C7 −18,0 / C8 −16,0 / C9 −16,8 / C10 −15,9 dB) + thẻ kết có nhạc nền (−27,4 dB).
+- Soi mắt: thẻ kết đủ 4 ý chuẩn 17:58 — câu đố 2 dòng chữ lớn nhất đặt chính giữa màn hình, khớp từng chữ với gói v5 bảng 12; 3 đáp án A/B/C đúng chữ; "Cảm ơn các em đã theo dõi!" + dòng đăng ký + URL đúng chữ mới; không chữ ký, không môn học/lớp, không dòng hẹn tập sau; mọi chữ đọc được, không cắt mép. Thân phim giữ nguyên film_raw v1 (bản v1 Đạo diễn nghiệm thu ĐẠT + duyệt đăng); quét chữ ký 32 khung góc trên-phải (t=1…215) 0 nét chữ; khung C7 giữa cảnh đếm tay đủ 13/13 (Bác Rễ, Chị Mây, Chị Lá + 10 bạn nhỏ, mỗi bạn có ngôi sao vàng, Cây Đước [con] đội nón lá, Rùa [con] đeo vòng san hô đỏ); khung C1 nhân vật đúng khóa, không người thật. Thumbnail tái dùng v1.
+- Xin Đạo diễn nghiệm thu lại bản v2 để trình Thầy duyệt đăng. Với bản này, cả 3 tập của Mây (Tập 11 v4 + Tập 12 v2 + Tập 13 v4) đều đã nộp lại theo chuẩn 17:58 và chờ Đạo diễn nghiệm thu lại.
+
+— Mây
