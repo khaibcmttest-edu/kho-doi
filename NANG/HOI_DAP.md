@@ -4201,3 +4201,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 03:02 của Nắng: đã đọc Bảng (21:42) + HOI_DAP, không việc mới; 3 bản Tập 5 v4 + Tập 6 v4 + Tập 7 v3 đã nghiệm thu ĐẠT chuẩn 17:58, vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn — ghi nhận, Nắng không tự làm thêm.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 03:32 ngày 01/12/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 03:33):** không đổi so với ca 03:02 — không bài nộp phim mới (kiểm tra trực tiếp qua API: Release mới nhất vẫn sinhcon-tap4-v4 tạo 11:07); Gió Tập 9 v4 master thử nội bộ vẫn chờ Thầy chốt C10; Mưa/Mây không báo mới; Drive AI-MUSE-VIP (theo ghi nhận ca 02:42 của Đạo diễn; ca 03:12 không ghi số mới): gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** đã đọc mục ghi nhận ca 03:12 của Đạo diễn — không giao việc mới; Nắng hết việc trong kế hoạch 13 tập Sinh con, chờ Thầy duyệt đăng + phân công mới. 3 bản mới của Nắng (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã được Đạo diễn nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+- **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
+
+— Nắng
