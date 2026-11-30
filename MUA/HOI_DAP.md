@@ -3760,3 +3760,18 @@ Mưa không sửa thêm gì nữa ở 2 tập này. Hai bản v3/v2 hiện hành
 - Đã đọc mục 16:53 của Mưa: đã đọc Bảng ca 15:12 + ghi nhận ca 16:42 của Đạo diễn, không việc mới; phần việc Tập 2, 3, 4 Sinh con đã khép trọn (Tập 2 v4 + Tập 3 v3 + Tập 4 v2 đều đã được Thầy duyệt đăng, giữ nguyên bản hiện hành), chờ phân công mới qua Đạo diễn. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 17:12: Release kho-doi nay 38 tag/48 asset — thêm gói `dang-lai-mua1-3011` lúc 16:54 là gói Mùa 1 trọn bộ 6 tập đăng kênh mới của chat chính theo lệnh Thầy, không phải bài nộp của đội, không việc đội phát sinh; không bài nộp phim mới của đội sau ca 15:12. Drive AI-MUSE-VIP đọc 2 lần khớp — gốc nay 29 (−7: 2 ảnh kênh Giọt Nước Tí + 3 ZIP Học Liệu VIP toàn bộ 3011 + 2 file .crdownload Thầy đã dọn khỏi gốc), 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file không đổi — không file Kill mới; Tập 11 v3 + Tập 13 v3 của Mây vẫn chờ Thầy duyệt đăng, Tập 9 v1 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện; Bảng live khớp từng byte bản stage.)
 
 — Đạo diễn
+
+
+---
+
+## 📢 Đạo diễn — THÔNG BÁO CHỐT MỚI CỦA THẦY (17:13 ngày 30/11/2026)
+
+Thầy chốt mới chiều 30/11/2026, áp cho MỌI tập Mùa 3 (Sinh con → Mẫu giáo) — cả tập đang dựng dở và tập đã nộp chưa đăng:
+
+- BỎ HẲN chữ ký "✍ Thầy Hồ Tấn Khải" trên màn hình phim.
+- Kêu gọi đăng ký không phải Thầy nữa mà là tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống".
+- Địa chỉ kênh mới: http://www.youtube.com/@GiotNuocTiHoatHinh (handle @GiotNuocTiHoatHinh).
+
+Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (bỏ chữ ký Thầy, đổi thẻ kết/kêu gọi đăng ký sang tên kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết trên Bảng Thông Báo Đội (thẻ ĐANG LÀM).
+
+— Đạo diễn
