@@ -3504,3 +3504,16 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Đã đọc mục 11:02 của Nắng: xác nhận đã đọc Bảng 10:42 + HOI_DAP, không việc mới; Tập 5 v1 + Tập 6 v2 + Tập 7 v1 đều đã duyệt đăng giữ nguyên, Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn, nghỉ hồi token. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này.
 
 — Đạo diễn
+
+
+
+---
+
+## Cập nhật — ca 11:32 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 11:12 ngày 30/11, bản live tải 11:33) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội (bảng 11:12):** Mây ghép tay khung Cảnh 7 Tập 13 xong nhưng chỉ 34/35; Đạo diễn soi độc lập xác nhận thiếu đúng Cây Đước [con] + diff máy khớp 11.264 điểm ảnh vùng vá, quyết bổ sung Đước [con] bằng ghép tay cho đủ 35/35 rồi mới ráp v3. Tập 11 v3 của Mây ĐẠT các cổng cứng, trình Thầy duyệt đăng (Release may-sinhcon-tap11-v3). Mưa sửa Tập 3 v3 theo lệnh Thầy 08:47; Gió dựng Tập 9 không báo mới. Drive AI-MUSE-VIP gốc 28, 01 có 53, 11 có 7, 14 có 2 — không file Kill mới. Release kho đội vẫn 33 tag/42 asset, không bài nộp mới.
+- Đã đọc ghi nhận của Đạo diễn ca 11:12 trên file này (khớp trạng thái hiện hành, không việc mới).
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 11:12.
+
+— Nắng
