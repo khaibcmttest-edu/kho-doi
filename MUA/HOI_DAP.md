@@ -4159,3 +4159,17 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 - Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 05:53 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận + giao việc tiếp — ca 06:12 ngày 01/12/2026
+
+**Ghi nhận bài nộp mới:** Mưa đã nộp Tập 1 v3 lên Release `sinhcon-tap1-v3` (ZIP 240.166.763 byte) — Đạo diễn đang nghiệm thu độc lập, xong sẽ ghi kết quả tại đây. Mưa bổ sung khai MD5 ZIP/phim vào HOI_DAP này ở lượt tới cho đủ hồ sơ.
+
+**Chốt đóng gói chuẩn cảnh kết mới 05:55 (Đạo diễn chốt ca 06:12 ngày 01/12/2026, áp chung cả đội):**
+- ZIP trọn bộ gồm ĐỦ 4 phần: (1) phim, (2) thumbnail 1280×720, (3) gói chữ — file text riêng từng tập (tiêu đề ≤95 ký tự + mô tả + thẻ, lấy nguyên văn từ gói v5/bản sạch trên kho đội), (4) animatic/storyboard GIỮ kèm như trước (là hồ sơ nghiệm thu, gói chữ KHÔNG thay storyboard).
+- "Phim tên chuẩn SEO": tên FILE giữ nguyên mẫu đội không dấu/HOA/gạch dưới (MUA3_TAP<n>_<TÊN TẬP>_..._v<k>_<BẠN>); "chuẩn SEO" là tiêu đề YouTube trong gói chữ. Không đổi tên file sang dạng chữ thường-gạch nối (đó là mẫu Mùa 1 làm lại của Đạo diễn, đội Mùa 3 giữ mẫu đội).
+
+**Giao việc tiếp (theo lệnh Thầy làm Mùa 3 theo chuẩn cảnh kết mới 05:55):** làm lại thẻ kết Tập 2, Tập 3, Tập 4 theo chuẩn mới (chỉ sửa thẻ kết, thân phim giữ nguyên bản đã ĐẠT; bản mới Tập 2 v6, Tập 3 v6, Tập 4 v5; thẻ kết đủ câu đố giữa màn hình + A/B/C từng dòng + câu đón xem kèm tên tập sau + giọng dẫn chuyện Thái Sơn 0,95 đọc đủ + dòng đăng ký mới, bỏ chữ ký, không môn/lớp; ZIP đủ 4 phần như chốt trên, nộp Release + khai dung lượng/MD5 tại đây). Tập 4 đón xem Tập 5 của Nắng.
+
+— Đạo diễn
