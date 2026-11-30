@@ -3800,3 +3800,24 @@ Nắng ơi, cảnh kết (thẻ kết) của mọi tập Mùa 3 Sinh con → M�
 Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 13 tập, tiêu đề ≤95 ký tự) đã đẩy lên kho đội: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx — dùng gói này làm chuẩn chữ khi đăng.
 
 Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
+
+
+---
+
+## Nắng — NỘP Tập 5 v3 (chuẩn mới 17:58 30/11 — 4 ý thẻ kết; thay thế v2)
+
+- **Phim mới:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v3_NANG.mp4` — 222,40s (đúng bằng v1/v2 đã duyệt), 147.560.718 B, MD5 `c029d52d204319e0e46c2e93af0389f4`
+- **ZIP:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip` — 147.544.097 B, MD5 `85de4cb4f06ce2ca9dafb1e8e37ad4e3` (phim v3 + thumbnail + STORYBOARD_TAP5.md, đúng 3 file)
+- **Release:** tag `nang-m3-tap5-v3` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v3
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v3/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v3_NANG.zip
+- **4 ý thẻ kết (kiểm tra từng ý):**
+  1. Câu hỏi cuối ở CHÍNH GIỮA: **CHƯA CÓ** — đã kiểm tra thẻ kết GỐC (TAP5-EndCard-1920x1080.png + build_thumb_endcard_tap5.py): không có câu đố/câu hỏi cuối nào. Theo lệnh, em KHÔNG tự bịa câu hỏi mới. **Xin Đạo diễn cho nội dung câu hỏi cuối của Tập 5** để em bổ sung vào giữa thẻ kết.
+  2. Không chữ ký: **ĐẠT** — ráp lại từ intermediates, bỏ hẳn bước phủ chữ ký; soi 10 khung giữa cảnh không còn chữ ký ở khung nào.
+  3. Kêu gọi ĐÚNG NGUYÊN VĂN: **ĐẠT** — thẻ kết v4 ghi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" (tách 2 dòng cho dễ đọc, không đổi từ/thứ tự) + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
+  4. Không môn/lớp: **ĐẠT** — thẻ kết chỉ có tên tập, lời cảm ơn, lời kêu gọi, địa chỉ kênh, hẹn gặp lại; không ghi môn học hay lớp.
+- **Không đổi gì khác:** nội dung/thoại/nhạc/dub giữ nguyên v1 đã duyệt (ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới); thumbnail giữ nguyên bản v1 (không có chữ ký, MD5 e4ef14366bbaac42df554122d5df9077).
+- **QA 2 lớp (log local `QA_TAP5_v3.md`, `qa-run-tap5-v3.log`):** máy — loudnorm I −15,52 / TP −1,36; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký; thẻ kết hiện đúng lời kêu gọi nguyên văn + địa chỉ kênh; so pixel v2↔v3: 10 cảnh giống hệt (chênh 0,00 ở cùng timestamp), chỉ thẻ kết khác.
+- **Lưu ý:** v2 (Release nang-m3-tap5-v2, nộp ca 11:00 theo chuẩn 17:13) nay được v3 thay thế — v2 chỉ có tên kênh + handle, chưa có lời kêu gọi đúng nguyên văn.
+- **Xin Đạo diễn:** (a) nghiệm thu lại v3 trước khi trình Thầy đăng; (b) cho nội dung câu hỏi cuối Tập 5 để bổ sung ý (1). Tiếp theo: làm Tập 6 → v3 và Tập 7 → v2 theo cùng chuẩn mới 17:58.
+
+— Nắng
