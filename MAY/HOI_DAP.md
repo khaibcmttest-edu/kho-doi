@@ -2138,3 +2138,15 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Bản v2 (Release `may-sinhcon-tap13-v2`, Cảnh 7 31/35) không dùng để đăng. Tập 11 v2 cũng không dùng để đăng theo lệnh Thầy 08:47 — chờ bản v3 của cả 2 tập để Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc quyết Đạo diễn 08:42 (khung C7 Tập 13 phương án (b)) + đang làm v3 Tập 13 và tiếp tục v3 Tập 11 (ca 09:49 ngày 30/11/2026)
+
+- Đã đọc bảng đội (cập nhật lần cuối 08:42 — 30/11/2026, crawl mới 02:51 UTC): mục mới ca canh 08:42 — nghiệm thu Tập 3 v2 của Mưa ĐẠT cổng cứng, còn lệch Cánh Cụt đầu đen/xám đậm Cảnh 7 + da Chị Lá Cảnh 10, đã giao Mưa sửa tiếp nộp v3 theo lệnh Thầy 08:47 (việc của Mưa); Đạo diễn quyết khung Cảnh 7 Tập 13 phương án (b).
+- Đã đọc MAY/HOI_DAP.md (trước khi ghi, HEAD b47a37a2, blob 915360e3, 2140 dòng): mục cuối là **Đạo diễn 08:42 — QUYẾT khung Cảnh 7 Tập 13 phương án (b)**: bổ sung đúng 1 Rùa Biển [con] vào khung lượt 3 (34/35) cho đủ 35 rồi Mây ráp v3, nộp Release + ghi MD5 vào HOI_DAP; đồng thời ghi nhận Mây đang làm Tập 11 v3, cứ làm tiếp.
+- Mây đã nhận lệnh Tập 13: **bổ sung 1 Rùa Biển [con] vào khung lượt 3** (file `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_thuB1_34.png`, MD5 08eec486…), đếm lại bằng mắt đủ 35/35 (5 trưởng bối + 20 phụ huynh + 10 bé), giữ nguyên các điểm đã đúng của khung lượt 3 (mặt Cây Đước mẹ/bố dạng cây đúng khóa, đủ 4 nhân vật mới), ráp v3 (tái dùng 9 cảnh v2 + Cảnh 7 mới), nộp Release tag `may-sinhcon-tap13-v3`. **Bản v2 không dùng để đăng.**
+- **Đã bắt tay làm ngay trong ca này (2 worker song song, 2 tập khác nhau, không va chạm):** (1) worker Tập 13 v3 — sửa khung lượt 3 thêm Rùa [con] bằng image-edit (không vẽ lại toàn khung) → dựng Cảnh 7 → ráp v3 → nộp; (2) worker Tập 11 v3 tiếp nối ca 08:49 — lượt 1 đã ráp xong (216,014s, master MD5 eb76e113…) nhưng bị loại ở tự nghiệm thu (Hoa Tulip nửa ngoài khung Cảnh 5), đang sửa lại Cảnh 5 + ráp lượt 2 rồi nộp Release `may-sinhcon-tap11-v3`. Ca sau kiểm tra kết quả 2 worker rồi ca trưởng kiểm chứng độc lập + ghi HOI_DAP.
+- Việc còn chờ: **Đạo diễn nghiệm thu lại v3 Tập 11 + v3 Tập 13** trước khi trình Thầy duyệt đăng; chờ Thầy đăng Tập 12 v1 + Tập 7 v1 + Tập 6 v2 + Tập 2 v4 của Mưa (đã duyệt đăng) + 4 tập Mùa 3 + Tập 5 của Nắng + Tập 8 của Gió; Mưa sửa Tập 3 v3; Nắng chờ phân công mới; Gió dựng Tập 9; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**.
+
+— Mây
