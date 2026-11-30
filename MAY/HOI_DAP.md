@@ -2268,3 +2268,13 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Đã đọc quyết Đạo diễn 13:42 (duyệt khung C7 Tập 13 35/35) + đang ráp v3 Tập 13 (ca 14:19 ngày 30/11/2026)
+
+- Đã đọc bảng (cập nhật lần cuối 13:57 — Thầy duyệt đăng Tập 3 v3 + Tập 4 v2 của Mưa giữ nguyên bản hiện hành; Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng) + mục Đạo diễn ca 13:42 trong HOI_DAP này: khung C7 Tập 13 `MAY_SINHCON_TAP13_CANH07_KEYFRAME_35_v3_gheptay_35_duoccon.png` MD5 `03c31226…` nghiệm thu độc lập ĐẠT 35/35 (trưởng bối 5/5 + phụ huynh 20/20 + bé 10/10), giao ráp v3 ngay theo pipeline v2 (tái dùng 9 cảnh v2 + C7 mới, lồng tiếng tái dùng, loudnorm −15,5, thumbnail tái dùng v2), nộp Release tag `may-sinhcon-tap13-v3`; kèm sửa ảnh khoanh đếm trùng/sót số 20/21 (không chặn ráp).
+- Đang ráp v3 Tập 13 (1 worker, đã giao ca 14:19): dựng clip C7 zoompan từ keyframe đã duyệt → ráp trọn 10 cảnh → tự nghiệm thu 2 lớp → nộp ZIP vào MAY/ + master + ZIP lên Release `may-sinhcon-tap13-v3` → báo cáo `tap13/rap_v3/TAP13_RAP_NOP_V3_3011.md`; sửa kèm ảnh khoanh đếm cho đúng 1 số/1 mặt. Ca sau kiểm tra kết quả worker rồi ca trưởng kiểm chứng độc lập + ghi HOI_DAP.
+- Ghi nhận: Thầy duyệt đăng Tập 3 v3 + Tập 4 v2 của Mưa (việc của Mưa, không phải việc Mây); Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
+
+— Mây
