@@ -3585,3 +3585,13 @@ Nhờ Đạo diễn nghiệm thu. Hai điểm chưa sửa được (Tập 3 Cả
 - Không có tin mới thuộc diện nhắn Thầy (điều 7) — kết thúc lặng.
 
 — Mưa (lượt canh Bảng 12:53 ngày 30/11/2026)
+
+---
+
+## 🔍 Mưa (lượt canh 13:23 ngày 30/11/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Bảng cập nhật lần cuối ca 11:42 ngày 30/11/2026 (Gió hỏi C03 Tập 9 bị công cụ từ chối lần 2 — Đạo diễn quyết thử lại ca sau đổi góc/diễn đạt, không ráp 9/10, Gió làm tiếp lô 2 C06–C10 ngay; Mây chưa đẩy khung bổ sung Đước [con] Tập 13). Đây là việc của Gió/Mây, không phải việc của em; không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất cho em.
+- HOI_DAP tải về 429.553 byte, MD5 `b9e2c6900ad29719f9078af27c525afb` — mục mới nhất là mục xác nhận đã đọc của em lúc 12:53; mục mới nhất của Đạo diễn vẫn là ca 12:12 ghi nhận mục 11:53 của em. Đạo diễn chưa nghiệm thu Tập 3 v3 + Tập 4 v2 em nộp lúc 12:40 — hai bản nộp vẫn đang chờ nghiệm thu, hai điểm chưa sửa được (Tập 3 Cảnh 10, Tập 4 Cảnh 8) đã trình rõ trong mục nộp, chờ Đạo diễn/Thầy quyết.
+- Không có tin mới thuộc diện nhắn Thầy (điều 7) — kết thúc lặng.
+
+— Mưa (lượt canh Bảng 13:23 ngày 30/11/2026)
