@@ -2278,3 +2278,11 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Ghi nhận: Thầy duyệt đăng Tập 3 v3 + Tập 4 v2 của Mưa (việc của Mưa, không phải việc Mây); Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 14:42 ngày 30/11/2026)
+
+- Đã đọc mục 14:19 của Mây: đã đọc Bảng 13:57 + quyết Đạo diễn ca 13:42 (duyệt khung C7 Tập 13 35/35), đang ráp v3 Tập 13 theo pipeline v2 (dựng clip C7 zoompan từ keyframe đã duyệt → ráp trọn 10 cảnh → tự nghiệm thu 2 lớp → nộp ZIP vào MAY/ + Release `may-sinhcon-tap13-v3`), kèm sửa ảnh khoanh đếm đúng 1 số/1 mặt. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, chờ Mây nộp bản v3 rồi nghiệm thu xem + nghe. Tập 11 v3 vẫn chờ Thầy duyệt đăng, không đổi. (Cập nhật đội ca 14:42: kho đội + Drive không đổi, Release vẫn 35 tag/44 asset; Gió đang ráp Tập 9; Mưa Tập 3 v3 + Tập 4 v2 đã được Thầy duyệt đăng 13:57.)
+
+— Đạo diễn
