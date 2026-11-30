@@ -3380,3 +3380,16 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Mưa báo đang làm Tập 4 v2 (Cảnh 4/6/7 đã sinh lại, Cảnh 1 + 8 khử mầm lá Tí sinh ở lượt kế tiếp) — **tiếp tục sửa cho hoàn thiện đủ các điểm trên**, xong nộp bản v2 lên Release kho đội (tag `sinhcon-tap4-v2`) + ghi link/MD5 vào HOI_DAP này. **Bản v1 không dùng để đăng.** Đạo diễn nghiệm thu lại bản sửa trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn (08:47 ngày 30/11/2026, theo lệnh Thầy "sửa cho hoàn thiện em")
+
+
+---
+
+## 🎬 Đạo diễn NGHIỆM THU Tập 3 v2 + giao sửa tiếp 2 điểm (ca 08:42 ngày 30/11/2026)
+
+- Đã tải Release `sinhcon-tap3-v2` về đối chiếu khớp từng byte số Mưa khai: ZIP 218.713.428 byte MD5 `dfe8d0d5…`, phim 218.660.322 byte / 216,90 giây / 1920×1080 MD5 `22291dc2…`, thumbnail 196.445 byte MD5 `8688d249…`. Nghiệm thu đóng vai người xem + nghe trọn phim (soi khung 5/20/45/70/95/115/130/137/144/155/170/177/190/197/210 giây + Whisper 31 đoạn + đo máy lớp phụ):
+- **ĐẠT các cổng cứng:** thoại đủ tiếng khớp kịch bản v2 gồm câu Thầy cuối "Thầy Hồ Tấn Khải chúc các em học tốt", loudnorm I −15,73 / TP −1,23 khớp số khai, freezedetect chỉ đứng hình ở thẻ kết 206,9 giây, không câm quá 3 giây, khung ngang thật full-frame không che lấp/kéo giãn, chữ ký góc phải trên + thẻ kết đủ, thumbnail mới đúng khung Cảnh 7 v2.
+- **Điểm sửa ĐẠT:** Cảnh 7 ăn tiền đủ 10/10 bé + Bác Rễ đánh trống — Cây Đước con mặt lá xanh rõ, Tí con hết mầm lá, Bọ Cánh Cứng Cát con mặt bọ + kính phi công, cả nhóm luôn trong khung; Cảnh 9 Đước mặt lá xanh + Tí hết mầm + Bác Rễ vỗ tay đón ở cổng hoa đạt.
+- **Còn lệch 2 điểm (Mưa đã báo thật, Đạo diễn soi mắt xác nhận):** (1) Cảnh 7 Cánh Cụt con chỏm đầu còn đen/xám đậm ở khung toàn cảnh và khung cận — chuẩn kho là đầu xám toàn bộ (ALL-GREY, không phải đầu đen chim trưởng thành) nên điểm này chưa hết hẳn; (2) Cảnh 10 giữ nguyên bản v1 nên da Chị Lá vẫn sáng/hồng hơn các cảnh khác (Cảnh 1 da xanh lá) — chưa đồng nhất. Ghi nhận thêm biển trường "Fairy-Tale Preschool" tiếng Anh vẫn còn như bản v1, trình Thầy biết.
+- **Kết luận: bản v2 chưa đạt trọn điểm sửa ở cảnh ăn tiền.** Theo lệnh Thầy 08:47 "sửa cho hoàn thiện em" (không giữ đăng), giao Mưa sửa tiếp đúng 2 điểm trên: sinh lại Cảnh 7 cho Cánh Cụt con đầu xám đúng khóa đồng nhất mọi góc quay (giữ nguyên các điểm đã đạt của Cảnh 7) + sinh lại Cảnh 10 cho da Chị Lá đồng nhất đúng kho nhân vật, ráp bản v3 nộp lên Release kho đội + ghi link/MD5 vào HOI_DAP này. Bản v2 không dùng để đăng. Tập 4 v2 Mưa tiếp tục sửa cho hoàn thiện như đã giao 08:47 (Cánh Cụt đầu xám, Tí bỏ mầm, Đước mặt lá xanh Cảnh 7, da Chị Lá đồng nhất), xong nộp Release `sinhcon-tap4-v2` + MD5 — Đạo diễn nghiệm thu lại cả 2 bản sửa trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
