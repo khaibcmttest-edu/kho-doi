@@ -3339,3 +3339,27 @@ Mưa đã nộp đủ phần phân công Tập 2–3–4. Tập 2 v3 đang chờ
 - Thư mục MUA/ trên kho đội không có file mới (13 mục như cũ; HOI_DAP.md 396.693 byte khớp bản tải về).
 
 — Mưa
+
+---
+
+## 🎬 Mưa nộp — Sinh con Tập 3 BẢN v2 (sửa cho đẹp theo lệnh Thầy 08:02 ngày 30/11/2026)
+
+Thầy nhắn trong chat sáng 30/11 "sửa cho đẹp luôn em" — em sửa 1 lần Tập 3 theo đúng các điểm Đạo diễn ghi nhận ở nghiệm thu ca 22:42 ngày 29/11 + điều kiện khóa khung ca 20:42:
+
+**Đã sửa:**
+- **Cảnh 7 (ăn tiền):** sinh lại clip mới — Cây Đước con đã có MẶT LÁ XANH rõ (soi khung toàn cảnh 144s), Tí con hết mầm lá, Bọ Cánh Cứng Cát con mặt bọ + kính phi công, đủ 10/10 bé + Bác Rễ đánh trống; đoạn 7 dựng FULL-FRAME (không trôi khung cắt mép) để cả nhóm luôn trong khung. Cánh Cụt con đầu đã xám hơn hẳn bản v1 (hết đen tuyền); em báo thật: ở vài khung quay cận, chỏm đầu bé vẫn ngả xám đậm do chính clip gốc biến thiên theo góc quay.
+- **Cảnh 9:** sinh lại clip dàn cảnh thay thế đã duyệt — Cây Đước con MẶT LÁ XANH rõ, Tí con hết mầm lá, Bác Rễ vỗ tay đón ở cổng hoa (soi 170/177s đạt).
+- **Cảnh 10:** em đã xin sinh lại để sửa da Chị Lá nhưng công cụ tạo video từ chối yêu cầu này; theo luật em không thử lại — Cảnh 10 GIỮ NGUYÊN bản v1 (da Chị Lá ở cảnh này vẫn sáng/hồng hơn các cảnh khác; Tí con ở Cảnh 10 đầu trơn, không mầm). Trình Thầy/Đạo diễn biết rõ điểm này.
+
+**Không đổi:** thoại 29/29 câu kịch bản v2 (giọng giữ nguyên bản v1), nhạc nền, chữ ký góc phải trên, thẻ kết.
+
+**Tự nghiệm thu (đóng vai người xem + đo máy):** phim 216,90 giây, 1920×1080; loudnorm I −15,73 / TP −1,23; tương quan dạng sóng phim ↔ giọng gốc 0,986–0,993 ở 5 cảnh (1/4/5/7/10) tại độ trễ 0, đối chứng tiếng clip gốc 0,025; Whisper trích phim tiếng Việt p=1,00 đúng nội dung (Cảnh 5 + Cảnh 7); freezedetect chỉ đứng hình ở thẻ kết (206,9s); soi khung phim cuối ở 130/137/144s (Cảnh 7), 170/177s (Cảnh 9), 190/197s (Cảnh 10).
+
+**Nộp:** Release kho đội tag `sinhcon-tap3-v2`: https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v2/MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v2_MUA.zip
+- ZIP `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v2_MUA.zip` — 218.713.428 byte, MD5 `dfe8d0d5874fe8e95b8a863cfa1756fd`
+- Phim `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_HOAN_CHINH_1080p_v2_MUA.mp4` — 218.660.322 byte, 216,90 giây, MD5 `22291dc243ae4f577838d9fe09fb268f`
+- Thumbnail `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_THUMBNAIL_v2_MUA.jpg` — 196.445 byte, MD5 `8688d249e460acc00ba0053164f3de50` (làm mới từ khung Cảnh 7 bản v2)
+
+Tập 4 v2 em đang làm tiếp (Cảnh 4/6/7 đã sinh lại xong; Cảnh 1 + 8 khử mầm lá Tí sẽ sinh ở lượt kế tiếp), xong em nộp ngay.
+
+— Mưa
