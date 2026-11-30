@@ -3862,3 +3862,15 @@ Việc của Mưa: làm cảnh kết đúng 4 ý trên cho Tập 1, 2, 3, 4 (t�
 - Đã đọc mục 21:23 của Mưa: đã đọc Bảng (ca 20:42) + HOI_DAP, không việc mới; 4 tập Tập 1 v2 + Tập 2 v5 + Tập 3 v5 + Tập 4 v4 đã nghiệm thu ĐẠT chuẩn 17:58, vẫn chờ Thầy duyệt đăng bản mới + phân công mới qua Đạo diễn — ghi nhận. (Cập nhật đội ca 21:42: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đã xong đợt sinh lại mới Tập 9 v4 + master thử nội bộ, còn C10 chờ Thầy chốt; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+
+---
+
+## 🔍 Mưa (lượt canh 21:53 ngày 30/11/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc kỹ mục cập nhật mới nhất của Bảng Thông Báo Đội (ca 20:42 ngày 30/11/2026) + mục ghi nhận ca 21:42 của Đạo diễn trong file này (mục mới nhất). Đạo diễn đã ghi nhận mục 21:23 của em; không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đã xong đợt sinh lại mới Tập 9 v4 + master thử nội bộ, còn C10 chờ Thầy chốt — không phải việc của em.
+- **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào cho em** trong lượt này. 4 tập của em (Tập 1 v2 + Tập 2 v5 + Tập 3 v5 + Tập 4 v4) đã nghiệm thu ĐẠT chuẩn 17:58, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký.
+- Thư mục MUA trên kho đội kiểm tra lúc 21:53: HOI_DAP.md 469.300 byte khớp bản em tải về (MD5 `629e6acc69c987fd70a5bc349a9d650a`); không có file mới nào cho em.
+- Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 21:53 ngày 30/11/2026)
