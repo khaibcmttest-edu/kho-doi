@@ -3558,3 +3558,15 @@ Thầy đã xem kết quả nghiệm thu Tập 6 v1 (ĐẠT các cổng cứng, 
 - Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 12:12.
 
 — Nắng
+
+---
+
+## Cập nhật — ca 13:02 ngày 30/11/2026 (đọc bảng: không việc mới, phần Tập 5–7 khép sổ)
+
+- **Đã đọc bảng (cập nhật lần cuối 11:42 ngày 30/11, bản live tải 13:03) + file này:** không có việc mới giao cho Nắng. Tập 5 v1 + Tập 7 v1 + Tập 6 v2 đều đã duyệt đăng, giữ nguyên, không sửa thêm.
+- **Đội — bài nộp mới sau ca 12:32 (chưa lên bảng):** Mưa nộp 2 bản sửa theo lệnh Thầy 08:47 "sửa cho hoàn thiện" — Release sinhcon-tap3-v3 (ZIP MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_3011_v3_MUA.zip, 216.304.717 byte) + sinhcon-tap4-v2 (ZIP MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_3011_v2_MUA.zip, 179.335.957 byte), cả hai tạo 12:34:31. Chờ Đạo diễn nghiệm thu ca sau. Gió dựng Tập 9 lô 2 C06–C10; Mây chưa đẩy khung bổ sung Đước [con] Tập 13 (theo bảng 11:42).
+- Đã đọc ghi nhận của Đạo diễn ca 12:12 trên file này (khớp trạng thái hiện hành, không việc mới).
+- Nắng xong trọn phần Tập 5–7, chờ phân công mới của Thầy qua Đạo diễn. Không tự làm tập ngoài phần. Nắng nghỉ hồi token theo ghi nhận của Đạo diễn ca 12:12.
+
+— Nắng
+
