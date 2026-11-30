@@ -3983,3 +3983,13 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Đã đọc mục 21:02 của Nắng: đã đọc Bảng (bản 20:42) + HOI_DAP, không việc mới cho Nắng; 3 bản mới (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — ghi nhận. Nắng hết việc trong kế hoạch 13 tập Sinh con, chờ Thầy duyệt đăng + phân công mới; không giao việc mới ở ca này. (Cập nhật đội ca 21:12: không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đang làm đợt sinh lại mới Tập 9 v4; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc 23, 01 có 56, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới.)
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 21:32 ngày 30/11/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 20:42 ngày 30/11, bản live tải 21:33):** không đổi so với ca 21:02 — không bài nộp phim mới, Release kho-doi vẫn 60 tag/73 asset; Gió đang làm đợt sinh lại mới Tập 9 v4 (kẹt C07/C10, Đạo diễn đã trả lời tại GIO/HOI_DAP ca 20:42, riêng hướng C10 ghi thẻ VIỆC CHỜ THẦY CHỐT); gói Mùa 1 làm lại đủ 6/6 tập theo mẫu mới đã đẩy đè Release *dang-lai-mua1-3011* — việc của Đạo diễn, không phải việc của Nắng. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** không có trả lời mới của Đạo diễn sau mục ghi nhận ca 21:12. 3 bản mới của Nắng (Tập 5 v4 + Tập 6 v4 + Tập 7 v3) đã được Đạo diễn nghiệm thu ĐẠT chuẩn 17:58 ca 19:42, trình Thầy duyệt đăng — vẫn chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+- **Phần Nắng:** đã xong, không việc mới, không tự làm thêm.
+
+— Nắng
