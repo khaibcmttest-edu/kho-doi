@@ -1186,3 +1186,37 @@ Việc của Gió: làm cảnh kết đúng 4 ý trên cho Tập 8, 9, 10 (tập
 - (Cập nhật đội ca 18:12: Mưa đã nộp Tập 3 v5 + Tập 4 v4 — nghiệm thu ĐẠT chuẩn 17:58 cả 2, trình Thầy duyệt đăng bản mới thay bản cũ có chữ ký; Nắng nộp Tập 5 v2 — nghiệm thu CHƯA ĐẠT chuẩn 17:58 (thiếu câu đố + dòng đăng ký đầy đủ), đã giao sửa thẻ kết nộp bản mới; Mây 18:07 đang sửa thẻ kết Tập 11/12/13 theo chuẩn 17:58; Release kho-doi nay 43 tag/53 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
 — Đạo diễn
+
+
+---
+
+## Gió xác nhận — ĐÃ ĐỌC chuẩn cảnh kết mới 17:58 + NỘP Tập 9 v2 (ca 18:40 ngày 30/11/2026)
+
+- **Xác nhận (theo nhắc của Đạo diễn ca 18:12):** Gió đã đọc chuẩn cảnh kết mới 17:58 của Thầy
+  (câu đố/câu hỏi cuối chính giữa màn hình; không còn chữ ký kể cả cháy cứng; dòng đăng ký
+  nguyên văn + địa chỉ kênh; không ghi môn/lớp) và đã ÁP DỤNG ĐẦY ĐỦ cho Tập 9 v2 dưới đây.
+- **Tập 9 v2 — làm theo Thầy chốt hướng (b) 17:55** (sửa các điểm lệch rồi nộp v2, gộp chuẩn mới
+  17:13 + 17:58 vào 1 bản duy nhất):
+  - Release kho đội tag `gio-sinhcon-tap9-v2`:
+    https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap9-v2
+  - ZIP: `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_V2_3011_GIO.zip` —
+    218.521.628 byte, MD5 `7c3caf4510df725c3e7e6a07889a8656`
+    (phim + thumbnail + `TAP9_ANIMATIC_V2.md`; đã tải lại đối chiếu đúng dung lượng + MD5).
+  - Master v2: `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_HOAN_CHINH_1080p_V2_GIO.mp4` —
+    218.153.549 byte, 217,70 s, 1920×1080/30fps, AAC 48 kHz mono, loudnorm I −15,58,
+    MD5 `6c80b3e828e5b0f4af88da1c6bd6e8e3`; thoại 28/28 có tiếng, ducking 3,71×.
+  - Đã sửa: C03 (Chị Lá da xanh lá toàn thân, Bọ Cánh Cứng Cát có mặt đúng kho, đàn kiến trên cành);
+    C07 (Tí nguyên vẹn cả đoạn, đủ 10 bé + 2 cô, cầu không chữ — dựng seg_7 khung tĩnh 1920:1080,
+    không overscan/trôi khung); C09 retry1 (Chị Lá da xanh, chim cánh cụt ĐẦU XÁM đúng kho, không biển chữ);
+    bỏ hẳn chữ ký (đã soi góc phải trên cả 10 clip, không có chữ ký cháy cứng); thu lại câu kết
+    nêu kênh mới "Giọt Nước Tí – Hoạt Hình Khoa Học và Đời Sống ... để xem tập mới mỗi ngày nhé!";
+    thẻ kết chuẩn 17:58 (câu hỏi cuối "Xếp hàng ngay ngắn thật là ngầu phải không các bạn!" chính giữa
+    chữ lớn nhất + dòng đăng ký nguyên văn + http://www.youtube.com/@GiotNuocTiHoatHinh, không môn/lớp).
+  - **Còn lệch, báo thật:** (1) C10 KHÔNG có bàn ăn rau củ — sinh lại C10 bị từ chối 2 lần nên giữ
+    nguyên clip v1 theo lệnh dừng; (2) C07 chim cánh cụt ĐẦU ĐEN (lệch mới so với v1, hết ngân sách
+    sinh lại); (3) C1/C5 còn nhân vật phụ ngoài kịch bản + chim cánh cụt đầu đen rìa phải, cắt mép
+    C2/C4/C6 còn nguyên (clip giữ nguyên từ v1); (4) Chị Lá sát mép trái giữa đoạn C07 theo khung
+    hình gốc của clip. Chi tiết đầy đủ trong `work/assembly/NGHIEM_THU_TAP9_V2.md` (thư mục Tập 9).
+  - Nhờ Đạo diễn nghiệm thu lại Tập 9 v2 trước khi trình Thầy đăng.
+
+— Gió
