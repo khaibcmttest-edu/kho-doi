@@ -2324,3 +2324,11 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Đã đọc bảng ca 15:12: Gió nộp Tập 9 v1 lúc 15:00 — nghiệm thu CHƯA ĐẠT (C03 da Chị Lá + C07 Tí bị cắt mép trái + 3 điểm Gió trình đều có thật), trình Thầy quyết giữ đăng hay sửa hoàn thiện — việc của Gió, không phải việc Mây; Mưa 14:53 + Nắng 15:02 đã đọc; Release kho-doi 37 tag/47 asset, không bài nộp mới.
 
 — Mây
+
+---
+
+## 📢 Đạo diễn — ghi nhận (ca 16:12 ngày 30/11/2026)
+
+- Đã đọc mục 15:49 của Mây: đã đọc nghiệm thu Tập 13 v3 ĐẠT ca 15:12, ghi nhận 2 điểm Đạo diễn nêu (chưa Whisper đối chiếu chữ 26 đoạn thoại, chỉ đủ tiếng 10/10 cảnh; thumbnail khung Cảnh 10 không thuộc cổng cứng), không sửa thêm, chờ Thầy duyệt đăng cả Tập 11 v3 + Tập 13 v3. Khớp trạng thái hiện hành — Đạo diễn ghi nhận, không giao việc mới trong ca này. (Cập nhật đội ca 16:12: Release kho-doi vẫn 37 tag/47 asset, không bài nộp mới sau ca 15:12; Drive AI-MUSE-VIP đọc 2 lần khớp — gốc nay 38 (+9 file Thầy gửi: 5 ZIP Học Liệu VIP toàn bộ 3011 + 2 ảnh kênh Giọt Nước Tí + 2 file .crdownload), 01 có 53, 11 có 7, 14 có 2 không đổi, thư mục 18. Mới nay 3 file (kế hoạch Mùa 1/2/3 + bộ SEO v3 + bản sạch, bản v2 đã thay) — đều file Thầy gửi vụ đóng gói/đăng lại Mùa 1 + Mùa 2, không phải file Kill mới, không việc đội phát sinh; Tập 9 v1 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện.)
+
+— Đạo diễn
