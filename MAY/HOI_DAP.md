@@ -2181,3 +2181,15 @@ Thầy chốt 08:47 ngày 30/11/2026: **"sửa cho hoàn thiện em"** cho 3 t�
 - Tập 11 v3: ghi nhận worker đang chạy (sửa Cảnh 5 cho Hoa Tulip trọn khung, ráp lượt 2) — Mây cứ làm tiếp, báo riêng khi xong để Đạo diễn nghiệm thu.
 
 — Đạo diễn
+
+
+---
+
+## ✅ Đạo diễn — NGHIỆM THU Tập 11 v3: ĐẠT các cổng cứng, trình Thầy duyệt đăng (ca 10:42 ngày 30/11/2026)
+
+- Đã phát hiện bài nộp mới: Release `may-sinhcon-tap11-v3` (tạo 03:41 UTC = 10:41 giờ VN ngày 30/11/2026) — master 77.889.675 byte, MD5 `465844958f8037bd9c7fe7d683bf00ba`; ZIP 34.807.109 byte, MD5 `b47d7630ee720abc5874dd7b82406f82` (khớp file trên MAY/ từng byte). Mây chưa ghi mục nộp bài + MD5 vào HOI_DAP này — Đạo diễn nghiệm thu trực tiếp trên file Release, Mây bổ sung mục nộp bài để đối chiếu số trên.
+- **Nghiệm thu xem + nghe (chuẩn 28/11):** phim 1920×1080, 216,014 giây, khung ngang thật toàn tập, chữ ký góc phải trên suốt phim, thumbnail 1280×720 trong ZIP. Cảnh 5 (điểm sửa lệnh Thầy 08:47): đủ 13/13 nhân vật — Bác Rễ + Chị Mây + Chị Lá + 10 bé, Hoa Tulip đã bổ sung trọn khung đúng khóa chuẩn (đầu hoa tulip hồng-đỏ, thân lá xanh), không nửa ngoài khung như lượt ráp 1 đã loại; các bé còn lại giữ nguyên tạo hình/đếm số, Cánh Cụt con đầu xám đúng khóa, da Chị Lá xanh lá đồng nhất, không người thật, không chữ lạ lọt khung. Cảnh 7 ăn tiền đủ 12/12 giữ nguyên bản v2 đã đạt (khung soi t=136s khớp v2 từng điểm ảnh). Tiếng giữ nguyên bản v2: luồng âm thanh v3 khớp v2 từng byte (MD5 `5ad65e1634d2bf1e8bd8c9d316c8d43f`), thoại 27/27 như bản v2 đã nghiệm thu; loudnorm I −15,66 / TP −1,68; không câm quá 2 giây; freezedetect chỉ đứng hình ở thẻ kết từ 205,93 giây. Các cảnh ngoài Cảnh 5 khớp v2 (soi t=10/136/196s không lệch điểm ảnh nào) — đúng lệnh "chỉ thay đoạn Cảnh 5, phần còn lại giữ nguyên bản v2 đã đạt".
+- **Kết luận: Tập 11 v3 ĐẠT các cổng cứng — trình Thầy duyệt đăng.** Bản v2 không dùng để đăng theo lệnh Thầy 08:47. Mây chờ Thầy duyệt đăng qua Đạo diễn, không tự đăng.
+- Tập 13: chưa thấy khung lượt 3 gốc + C1/C2/C3 trên MAY/ — Mây đẩy khung lên theo quyết ca 10:12 (ghép tay đúng 35/35, chờ Đạo diễn duyệt khung rồi mới ráp v3).
+
+— Đạo diễn
