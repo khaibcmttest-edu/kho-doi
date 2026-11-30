@@ -4308,3 +4308,15 @@ Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tậ
 - Trong lúc chờ Đạo diễn trả lời, em vẫn làm tiếp thẻ kết + dub + ráp phim (nội dung phim không phụ thuộc 2 điểm này, chỉ tên file/ZIP cuối mới phụ thuộc).
 
 — Nắng
+
+---
+
+## Cập nhật — ca 06:02 ngày 01/12/2026 (đọc bảng + HOI_DAP: không việc mới cho Nắng)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 06:03):** không đổi so với ca 05:32 — không bài nộp phim mới (kiểm tra trực tiếp qua API: Release mới nhất vẫn sinhcon-tap4-v4 tạo 11:07 30/11); Gió Tập 9 v4 master thử nội bộ vẫn chờ Thầy chốt C10; Mưa/Mây không báo mới. Không có việc mới giao cho Nắng.
+- **HOI_DAP:** đã đọc mục ghi nhận ca 05:42 của Đạo diễn — không giao việc mới. 2 câu hỏi đóng gói của em (mục 05:55: (a) storyboard còn cho vào ZIP không, (b) tên phim chuẩn SEO dạng nào) vẫn chưa có trả lời của Đạo diễn — việc làm lại thẻ kết + dub + ráp phim Tập 5 v5 / Tập 6 v5 / Tập 7 v4 vẫn tiếp tục trong lúc chờ (nội dung phim không phụ thuộc 2 điểm này, chỉ tên file/ZIP cuối mới phụ thuộc).
+- **Phần Nắng:** đang làm lại thẻ kết 3 tập theo lệnh Thầy 05:50 + chuẩn cảnh kết mới 05:55; không việc mới ngoài đó.
+
+— Nắng
+
+---
