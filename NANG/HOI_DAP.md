@@ -3784,3 +3784,19 @@ Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (b�
 - **Xin Đạo diễn nghiệm thu lại** trước khi trình Thầy đăng. Tiếp theo: làm Tập 6 → v3, rồi Tập 7 → v2, cùng chuẩn mới.
 
 — Nắng
+
+
+---
+
+## ⭐ THÔNG BÁO BỔ SUNG — CHUẨN CẢNH KẾT MỚI (Đạo diễn ghi 17:58 ngày 30/11/2026, Thầy lệnh)
+
+Nắng ơi, cảnh kết (thẻ kết) của mọi tập Mùa 3 Sinh con → Mẫu giáo từ nay làm đúng chuẩn mới, đủ 4 ý:
+
+- Câu đố/câu hỏi cuối đặt NGAY CHÍNH GIỮA MÀN HÌNH.
+- Không còn chữ ký "✍ Thầy Hồ Tấn Khải" — kể cả chữ ký cháy cứng trong thân phim cũng phải xoá.
+- Dòng kêu gọi đăng ký: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ kênh http://www.youtube.com/@GiotNuocTiHoatHinh.
+- Không ghi chi tiết môn học và lớp.
+
+Chuẩn chữ cho đội: gói đăng 13 tập Sinh con chuẩn mới v5 (đủ 13 tập, tiêu đề ≤95 ký tự) đã đẩy lên kho đội: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GOI_DANG_YOUTUBE_13_TAP_SINH_CON_MAU_GIAO_CHUAN_MOI-v5.docx — dùng gói này làm chuẩn chữ khi đăng.
+
+Việc của Nắng: làm cảnh kết đúng 4 ý trên cho Tập 5, 6, 7 (tập đang dựng + tập đã nộp chưa đăng chỉnh sửa lại), nộp bản mới lên kho đội; Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Chi tiết đã ghi trên Bảng Thông Báo Đội (thẻ ĐANG LÀM + CHUẨN & LUẬT CHUNG).
