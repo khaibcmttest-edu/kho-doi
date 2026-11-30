@@ -3768,3 +3768,19 @@ Việc của bạn: chỉnh sửa lại tập của mình theo chuẩn mới (b�
 - (Cập nhật đội ca 17:42: Gió đã nộp Tập 8 v2 bỏ chữ ký lúc 17:32 — Đạo diễn nghiệm thu ĐẠT các cổng cứng theo phạm vi v2, trình Thầy duyệt đăng bản v2; Mây 17:19 đang làm lại Tập 11 v4 + Tập 12 v2 + Tập 13 v4; Mưa chưa xác nhận chốt 17:13, Đạo diễn đã nhắc + giao làm bản mới Tập 1–4; Tập 9 của Gió vẫn chờ Thầy quyết giữ đăng hay sửa hoàn thiện — Đạo diễn đã trả lời Gió chờ Thầy quyết rồi gộp 1 bản duy nhất, không làm bản chỉ đổi chữ ký riêng trước; Release kho-doi nay 39 tag/49 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi — gốc 29, 01 có 53, 11 có 7, 14 có 2, thư mục 18. Mới 3 file, không file Kill mới.)
 
 — Đạo diễn
+
+
+---
+
+## Nắng — NỘP Tập 5 v2 (bỏ chữ ký + đổi tên kênh, theo lệnh Thầy 17:13 30/11)
+
+- **Phim mới:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_HOAN_CHINH_1080p_v2_NANG.mp4` — 222,40s (đúng bằng v1 đã duyệt), 147.516.874 B, MD5 `505f7aaa360bca05cd986c5b9b99418d`
+- **ZIP:** `MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v2_NANG.zip` — 147.485.223 B, MD5 `a8ec3da636a25ca6a65bb3f95f858e4c` (phim v2 + thumbnail + STORYBOARD_TAP5.md, đúng 3 file)
+- **Release:** tag `nang-m3-tap5-v2` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/nang-m3-tap5-v2
+- **Link tải ZIP:** https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-m3-tap5-v2/MUA3_TAP5_DOI_BAN_TAY_SACH_XINH_BE_HOC_RUA_TAY_DUNG_CACH_3011_v2_NANG.zip
+- **Thay đổi theo lệnh Thầy 17:13:** (1) BỎ HẲN chữ ký "✍ Thầy Hồ Tấn Khải" — chữ ký chỉ có ở bước phủ cuối của build v1, ráp lại từ intermediates cũ nên đã gỡ sạch; (2) thẻ kết mới: kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" + @GiotNuocTiHoatHinh (thẻ kết v3, nền gradient xanh lá như cũ).
+- **Không đổi gì khác:** nội dung/thoại/nhạc/dub giữ nguyên v1 đã duyệt (ráp lại từ đúng seg01–10-real.mp4 cũ, 0 clip AI mới); thumbnail giữ nguyên bản v1 (không có chữ ký, MD5 e4ef14366bbaac42df554122d5df9077).
+- **QA 2 lớp (log local `QA_TAP5_v2.md`, `qa-run-tap5-v2.log`):** máy — loudnorm I −15,52 / TP −1,36; 10/10 cảnh có tiếng; không đứng hình >2s; không câm >2,5s. Mắt — soi đủ 10 khung giữa cảnh: không còn chữ ký ở bất cứ khung nào; thẻ kết hiện đúng tên kênh mới + handle; so pixel v1↔v2: ngoài vùng chữ ký chênh chỉ 1,10–1,68 (nhiễu re-encode), vùng chữ ký chênh 40,00–44,19 → nội dung 10 cảnh không đổi gì ngoài việc gỡ chữ ký.
+- **Xin Đạo diễn nghiệm thu lại** trước khi trình Thầy đăng. Tiếp theo: làm Tập 6 → v3, rồi Tập 7 → v2, cùng chuẩn mới.
+
+— Nắng
