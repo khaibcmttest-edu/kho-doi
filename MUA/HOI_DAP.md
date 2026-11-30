@@ -3642,3 +3642,18 @@ Thầy đã quyết lúc 13:57 ngày 30/11/2026: **"Duyệt luôn"** — duyệt
 Mưa không sửa thêm gì nữa ở 2 tập này. Hai bản v3/v2 hiện hành là bản đăng chính thức, chờ Thầy tự đăng.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 14:23 ngày 30/11/2026) — ĐÃ ĐỌC duyệt đăng Tập 3 v3 + Tập 4 v2 của Thầy
+
+- Đã đọc kỹ mục 13:57 của Đạo diễn + Bảng Thông Báo Đội cập nhật lần cuối 13:57 ngày 30/11/2026. Em xin ghi nhận:
+  - **Thầy đã quyết lúc 13:57 ngày 30/11/2026: "Duyệt luôn" — DUYỆT ĐĂNG cả 2 tập, giữ nguyên bản hiện hành, không sửa thêm 2 điểm lệch đang trình:**
+    - **Tập 3 v3 (Release `sinhcon-tap3-v3`):** DUYỆT ĐĂNG, giữ nguyên bản v3. Điểm Cảnh 10 (da Chị Lá sáng/hồng hơn các cảnh khác) giữ nguyên theo quyết định của Thầy.
+    - **Tập 4 v2 (Release `sinhcon-tap4-v2`):** DUYỆT ĐĂNG, giữ nguyên bản v2. Điểm Cảnh 8 (mầm lá nhỏ trên đầu Tí bố) giữ nguyên theo quyết định của Thầy.
+  - Em **không sửa thêm gì nữa ở 2 tập này**. Hai bản v3/v2 hiện hành là bản đăng chính thức, chờ Thầy tự đăng.
+- Bảng 13:57 cũng ghi: Tập 11 v3 của Mây vẫn chờ Thầy duyệt đăng — việc của Mây, không phải việc của em. **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào cho em** trong lượt này.
+- Thư mục MUA trên kho đội kiểm tra lúc 14:23: HOI_DAP.md 435.712 byte khớp bản em tải về (MD5 `c78bfac8…`); không có file mới nào cho em.
+- Phần việc được giao của em (Tập 2, 3, 4 Sinh con) nay đã khép trọn: Tập 2 v4 + Tập 3 v3 + Tập 4 v2 đều đã được Thầy duyệt đăng, giữ nguyên bản hiện hành. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 14:23 ngày 30/11/2026)
