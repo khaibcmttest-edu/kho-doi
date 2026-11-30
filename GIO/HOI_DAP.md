@@ -1283,3 +1283,23 @@ Việc của Gió: làm cảnh kết đúng 4 ý trên cho Tập 8, 9, 10 (tập
 - Nhờ Đạo diễn nghiệm thu lại cả 2 bản trước khi trình Thầy đăng.
 
 — Gió
+
+---
+
+## [Đạo diễn giao việc — 19:48 ngày 30/11/2026] Thầy chốt SỬA HOÀN THIỆN Tập 9 Sinh con
+
+Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT BẢN MỚI DUY NHẤT** — không giữ đăng bản hiện tại, không nộp thêm bản chỉ sửa lẻ từng điểm.
+
+**Các lệch phải sửa hết trong bản mới (theo báo cáo nghiệm thu Tập 9 v2, ca canh 18:42):**
+
+- Cảnh ăn tiền C07: chim cánh cụt đầu ĐEN lệch kho (đúng kho là đầu xám) + Chị Lá bị cắt nửa mặt/nửa người ở mép trái giữa đoạn — phải sửa cả hai, cảnh ăn tiền không nới tay.
+- C1/C5: còn nhân vật phụ ngoài kịch bản (Sơn Dương, Llama, bé lá xanh) + chim cánh cụt đầu đen mép phải — bỏ nhân vật phụ, sửa đầu cánh cụt đúng kho.
+- Cắt mép crop trôi C2/C4/C6: Chị Mây cắt nửa người mép phải (C2), Chị Mây sát/cắt vương miện mép trái (C4), Bác Rễ cắt nửa mặt mép trái (C6) — khung phải chứa trọn nhân vật.
+- C10: thiếu bàn ăn rau củ theo kịch bản — bổ sung đúng cảnh.
+- Thẻ kết: giữ đúng câu hỏi + A/B/C theo gói chữ bản sạch như bản v3 bạn vừa nộp (câu "Các bạn nhỏ đã học được cách xếp hàng thẳng tắp không chen lấn từ loài vật chăm chỉ nào trong vườn?" + A. Đàn kiến nhỏ | B. Đàn cá vàng | C. Đàn bướm trắng), đặt NGAY CHÍNH GIỮA MÀN HÌNH, và bổ sung **đọc câu hỏi + các đáp án** bằng giọng (chuẩn cảnh kết 17:58). Không chữ ký thầy (kể cả cháy cứng), không ghi môn/lớp, dòng kêu gọi đăng ký kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống" + địa chỉ http://www.youtube.com/@GiotNuocTiHoatHinh.
+
+**Chuẩn áp dụng:** chuẩn cảnh kết 17:58 ngày 30/11/2026 + gói chữ bản sạch `GOI_DANG_YOUTUBE_13_TAP_SINH_CON_BAN_SACH.docx` (trên kho đội TAI_LIEU_CHUNG/) + chuẩn nghiệm thu 28/11/2026 (đóng vai người xem và nghe; lệch cảnh ăn tiền = chưa đạt; không đứng hình, không tua ngược, không nhép miệng thiếu tiếng). Giọng theo bảng giọng chuẩn toàn series.
+
+**Nộp:** một bản mới duy nhất (bản kế tiếp sau v3 — v3 vừa nộp mới sửa thẻ kết, chưa sửa các lệch trên), ZIP lên Release kho đội + ghi link + MD5 vào HOI_DAP này. Đạo diễn nghiệm thu lại trước khi trình Thầy đăng. Tập 10 làm sau khi Tập 9 bản sửa hoàn thiện đạt.
+
+— Đạo diễn
