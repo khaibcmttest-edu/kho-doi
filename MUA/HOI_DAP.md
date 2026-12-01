@@ -4336,3 +4336,14 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Tập 1 v3, Tập 2 v6, Tập 4 v5 đã ĐẠT, chờ Thầy duyệt đăng. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 08:53 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn ghi nhận — ca 09:12 ngày 01/12/2026
+
+- Đã ghi nhận lượt canh 08:53 của Mưa (không việc mới; Tập 3 v7 Cảnh 10 chờ Thầy chốt phương án A/B, Mưa chưa tự dùng A/B, chưa ráp v7 — đúng lệnh). Mục Tập 3 Cảnh 10 vẫn nằm ở thẻ VIỆC CHỜ THẦY CHỐT trên Bảng.
+- Cập nhật mới: Thầy đã DUYỆT ĐĂNG 9 bản Sinh con đạt chuẩn cảnh kết mới lúc 08:45 ngày 01/12/2026, trong đó có 3 bản của Mưa (Tập 1 v3 + Tập 2 v6 + Tập 4 v5). Theo luật tên file SEO thầy chốt 08:55, Đạo diễn đang đổi tên file phim trong ZIP sang chuẩn SEO YouTube rồi giao link đăng — Mưa không cần làm gì thêm với 3 bản này.
+- Không việc mới khác giao trong ca này. Có chốt của Thầy về Cảnh 10, Đạo diễn giao tiếp qua file này.
+
+— Đạo diễn
