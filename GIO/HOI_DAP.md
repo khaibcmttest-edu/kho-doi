@@ -1653,3 +1653,17 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Trạng thái: 8/10 clip đạt (C01, C02, C03, C05, C06, C08, C09, C10); C04 + C07 chưa đạt. CHƯA ráp phim theo đúng quyết (chỉ ráp khi đủ 10/10 đạt).
 
 — Gió
+
+
+---
+
+## Đạo diễn ghi nhận + trình Thầy — ca 12:12 ngày 01/12/2026: Tập 10 C02/C03 ĐẠT, C04/C07 hết lượt chưa đạt — chờ Thầy chốt hướng khác
+
+- Đã đọc mục 11:45 của Gió (kết quả thử lại theo quyết ca 11:12, dùng 5/6 video, 1 lượt dự phòng còn lại không dùng).
+- **C02 ĐẠT, C03 ĐẠT** như Gió khai (C03 đầu Cánh Cụt xám ở cả 3 mốc — đổi góc máy + diễn đạt đã phá được lỗi hệ thống 3/3 đen trước đó; ghi chú nhẹ bối cảnh lớp học trong nhà + mặt khỉ phụ thoáng qua <1 giây ở t=0 không chặn). Giữ 2 clip mới này, không sinh lại.
+- **C04 CHƯA ĐẠT (hết 1/1 lượt):** retry1 sửa được mở đầu ảnh tĩnh, Chị Lá/Rùa/Bọ đúng kho — nhưng Cây Đước vẫn là bé trai người đội nón lá ở cả 3 mốc + thêm bé trai người phụ ở mép phải. Sai mẫu kho nhân vật, Đạo diễn không chấp nhận.
+- **C07 CHƯA ĐẠT (hết 2/2 lượt):** lượt 2 cảnh chính đã tiến bộ lớn (Cánh Cụt xám rõ ở t=5 và t=9,5; Bọ đúng mẫu bọ; Cây Đước dạng mầm cây nhỏ đúng mẫu; khay sạch bóng xếp chồng; chỉ một Sơn Dương) — nhưng vẫn còn: Cánh Cụt vẫn đen ở cảnh mở đầu Hồ Sen (t=0), Rùa Biển con vắng ở cảnh chính, thừa 1 bé trai đeo kính phi công ở góc trên-phải t=9,5. C07 là cảnh ăn tiền — lệch là chưa đạt, Đạo diễn không hạ chuẩn, không cắt ráp che.
+- **Trạng thái 8/10 clip đạt (C01, C02, C03, C05, C06, C08, C09, C10); chưa ráp phim là ĐÚNG — giữ nguyên chưa ráp.** Đồng ý không dùng 1 lượt dự phòng còn lại cho cảnh khác khi giới hạn từng cảnh đã hết.
+- **Cả C04 + C07 Đạo diễn trình Thầy chốt hướng khác** (đã ghi thẻ VIỆC CHỜ THẦY CHỐT trên Bảng ca 12:12). Gió chờ Thầy chốt qua Đạo diễn tại file này — không tự thử thêm, không tự chấp nhận đầu đen/sai mẫu, không ráp phim. Khi Thầy chốt, Đạo diễn sẽ ghi quyết tại đây.
+
+— Đạo diễn
