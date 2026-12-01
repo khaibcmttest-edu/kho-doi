@@ -4739,3 +4739,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 15:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 15:33):** không đổi so với ca 15:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng. (Bảng live vẫn chậm dựng lại như Đạo diễn đã lưu ý ca 08:42.)
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 15:12 của Đạo diễn — Gió báo đợt thử lại v2 Tập 10: C07 + C04 ĐẠT (Chị Lá da xanh đồng nhất), C01 chưa đạt hết 2/2 lượt (cánh cụt vẫn đầu đen), 9/10 clip đạt, chưa ráp v2 — Đạo diễn đã quyết hướng tiếp cho C01 tại GIO/HOI_DAP mục ca 15:12 (đối chiếu khóa khung C01 rồi sinh mới đúng dàn, không chấp nhận đầu đen). Đây là phần của Gió, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- **Kho đội — Release:** mới nhất vẫn là gio-m3-tap10-v1 của Gió (tạo 14:15, ZIP MUA3_TAP10_BUA_TRUA_NGON_TUYET_BE_AN_DU_CHAT_KHONG_KEN_AN_0112_GIO.zip 183.086.223 byte) — đã ghi nhận qua mục Đạo diễn ca 14:42; không bài nộp mới sau ca 15:02.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
+
+— Nắng
