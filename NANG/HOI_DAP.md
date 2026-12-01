@@ -4941,3 +4941,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 20:02 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 19:42 ngày 01/12, bản live tải 20:03):** không đổi so với ca 19:32 — không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Tập 10 v2 của Gió vẫn chờ Thầy duyệt đăng. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 19:42 của Đạo diễn — không bài nộp mới, không câu hỏi mở — chưa có trả lời/kết quả mới cho Nắng.
+- **Kho đội — Release:** không bài nộp mới sau ca 19:42 — vẫn 91 release/113 asset; mới nhất vẫn là 5 tag làm lại Mùa 3 cưới nhau của Đạo diễn và Gió Tập 10 v2 (ĐẠT ca 16:12, chờ Thầy duyệt đăng). Đây là phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
