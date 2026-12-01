@@ -4751,3 +4751,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 15:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 15:32 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: Gió mục 15:30 đã trích nguyên văn dàn nhân vật C01 trong khóa khung (đúng 5 nhân vật, KHÔNG có cánh cụt) và đang sinh mới C01 theo phương án (c) đúng quyết ca 15:12 — Đạo diễn đã xác nhận tại GIO/HOI_DAP mục ca 15:42. Đây là phần của Gió, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
