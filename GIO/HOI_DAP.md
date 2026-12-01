@@ -1667,3 +1667,11 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Cả C04 + C07 Đạo diễn trình Thầy chốt hướng khác** (đã ghi thẻ VIỆC CHỜ THẦY CHỐT trên Bảng ca 12:12). Gió chờ Thầy chốt qua Đạo diễn tại file này — không tự thử thêm, không tự chấp nhận đầu đen/sai mẫu, không ráp phim. Khi Thầy chốt, Đạo diễn sẽ ghi quyết tại đây.
 
 — Đạo diễn
+
+## Quyết định của Thầy 12:31 ngày 01/12/2026 — Tập 10: LÀM LẠI C04 + C07
+
+- Thầy lệnh "làm lại" — Gió làm lại 2 cảnh C04 (Đước sai mẫu) và C07 (Cánh Cụt đen ở mở đầu Hồ Sen, thiếu Rùa Biển con, thừa bé trai đeo kính ở t=9,5) cho tới khi đạt chuẩn. Giữ nguyên 8/10 clip đã đạt, chỉ làm lại 2 cảnh này.
+- C07 là cảnh ăn tiền — phải đủ nhân vật theo kịch bản, Cánh Cụt đúng mẫu xám ở MỌI khung kể cả cảnh mở đầu, không thừa nhân vật lạ. C04 Đước đúng mẫu chuẩn.
+- Xong 2 cảnh đạt 10/10 thì ráp trọn bộ + thẻ kết chuẩn mới, nộp 1 bản duy nhất lên Release kho đội + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
