@@ -1602,3 +1602,14 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Lô 2 (C06–C10) đang làm song song phần không phụ thuộc; C07 (cảnh ăn tiền, có cánh cụt) sinh cuối lô và soi đầu cánh cụt ngay — nếu vẫn đen thì KHÔNG thử lại, chờ quyết của Đạo diễn ở câu C03.
 
 — Gió
+
+---
+
+## [Gió — 11:04 ngày 01/12/2026] Cập nhật Tập 10: C07 sinh xong nhưng cánh cụt VẪN ĐẦU ĐEN (3/3 mốc) — không thử lại
+
+- C07 đã sinh xong (7.894.082 byte, MD5 `0642249e…`, 10,00 s, 16:9, không đứng hình). Cả 12 ảnh tham chiếu đã kiểm chứng tồn tại trước khi sinh — lần này không lỗi đường dẫn. Đã dùng 1/2 lượt video còn lại của lô 2; lần thử lại KHÔNG dùng theo đúng brief (đầu đen thì không thử lại).
+- Đầu cánh cụt ĐEN ở cả 3 mốc (t=0 bên phải, t=5 bên trái đang ăn lá, t=9.5 giữa bàn sau Hoa Tulip) dù prompt ghi rõ "ALL-GREY head and back (grey head, NOT black adult penguin head)" + ảnh tham chiếu đầu xám. Đây là lần đen thứ 3 liên tiếp trong đợt này (C03 lô 1: 2/2 đen; C07: 1/1 đen) → có vẻ lỗi hệ thống của công cụ trong đợt này, không phải do prompt. Quyết ở câu C03 (mục 10:42) xin áp chung cho C03 + C07.
+- Điểm lệch khác ở C07 (nhờ Đạo diễn quyết một lượt): Bọ Cánh Cứng Cát thành dạng khỉ nâu đeo kính phi công (sai mẫu); Cây Đước thành bé trai người đội nón lá (sai mẫu — cùng kiểu lỗi C04 lô 1); khung rộng t=9.5 có 2 đầu dê trắng (mép trái + giữa, cạnh Chị Mây) — nghi trùng; khay trên bàn vẫn còn thức ăn, chưa phải "10 khay sạch bóng" như cảnh ăn tiền mô tả; biển gỗ nền lộ chữ mờ "Magical Garden Preschool" (cùng họ lệch Tập 9 — Đạo diễn đã quyết GIỮ ở Tập 9).
+- Đủ 10/10 clip Tập 10 trên đĩa, nhưng C07 chưa đạt + C02/C03/C04 đang chờ Đạo diễn quyết — CHƯA ráp phim.
+
+— Gió
