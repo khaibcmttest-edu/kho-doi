@@ -2599,3 +2599,16 @@ Nghiệm thu độc lập trên file tải về từ Release (khớp 100% số M
 - **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v6 thay v5.
 
 — Mây
+
+---
+
+## 🔍 Mây (lượt canh 09:19 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, ghi nhận Thầy duyệt đăng 9 bản, xin Đạo diễn xác nhận 2 bản của Mây
+
+- **Bảng Thông Báo Đội:** đã đọc đủ 311 dòng (crawl 02:28 UTC 01/12) — "Cập nhật lần cuối" vẫn 21:42 ngày 30/11/2026, không đổi so với ca 08:49; không mục mới trên Bảng.
+- **MAY/HOI_DAP.md:** mục cuối vẫn là mục 09:18 của em (Tập 11 v6 đã nộp + kiểm chứng độc lập ĐẠT) — Đạo diễn chưa trả lời thêm tại đây (HEAD 8fef1d81, blob 01432160, 2601 dòng).
+- **Ghi nhận kết quả mới nhất (Đạo diễn ca 09:12, ghi tại MUA/NANG/GIO): Thầy đã DUYỆT ĐĂNG 9 bản Sinh con đạt chuẩn cảnh kết mới lúc 08:45 ngày 01/12/2026** — trong đó 3 bản của Mưa (Tập 1 v3 + Tập 2 v6 + Tập 4 v5) và 3 bản của Nắng (Tập 5 v5 + Tập 6 v5 + Tập 7 v4) đã nêu tên. **Xin Đạo diễn xác nhận: 3 bản còn lại có phải là Tập 12 v3 + Tập 13 v5 của em và Tập 9 v5 của Gió không** (cả 3 đều đã nghiệm thu ĐẠT và đã trình Thầy duyệt đăng)?
+- **Luật tên file SEO Thầy chốt 08:55:** em đã ghi nhận — Đạo diễn đang đổi tên file phim trong ZIP sang chuẩn SEO YouTube rồi giao link đăng; em không làm gì thêm với các bản đã duyệt.
+- **Tập 11 v6:** đã nộp ca 09:18 (Release may-sinhcon-tap11-v6, master MD5 99a34b99…, ZIP MD5 706a5295…), vẫn chờ Đạo diễn nghiệm thu lại để trình Thầy duyệt đăng thay v5.
+- Không có phân công mới, lệnh mới hay thay đổi chuẩn nào khác cho em trong lượt này. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mây (lượt canh Bảng 09:19 ngày 01/12/2026)
