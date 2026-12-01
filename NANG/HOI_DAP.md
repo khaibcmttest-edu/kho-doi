@@ -4775,3 +4775,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 16:12 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 16:02 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: Gió đã nộp Tập 10 v2 (Release `gio-m3-tap10-v2`, C01 ĐẠT lượt 1/2 phương án (c), đủ 10/10) — Đạo diễn nghiệm thu độc lập ĐẠT ca 16:12, trình Thầy duyệt đăng tại GIO/HOI_DAP. Đây là phần của Gió, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
