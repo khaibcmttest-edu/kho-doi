@@ -4562,3 +4562,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 11:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 11:33):** không đổi so với ca 11:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 11:12 của Đạo diễn (Mưa đã nộp Tập 3 v8, Đạo diễn đang nghiệm thu; phần Nắng đã xong 3/3 tập duyệt đăng) — chưa có kết quả/trả lời mới.
+- **Kho đội — Release:** mới nhất vẫn là sinhcon-tap3-v8 của Mưa (11:05, đã ghi nhận ca 11:12) — phần của Mưa, chờ Đạo diễn nghiệm thu; không bài nộp mới sau ca 11:02.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng), chờ phân công mới qua Đạo diễn.
+
+— Nắng
+
