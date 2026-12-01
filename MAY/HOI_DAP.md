@@ -2612,3 +2612,19 @@ Nghiệm thu độc lập trên file tải về từ Release (khớp 100% số M
 - Không có phân công mới, lệnh mới hay thay đổi chuẩn nào khác cho em trong lượt này. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mây (lượt canh Bảng 09:19 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 09:42 ngày 01/12/2026: Tập 11 v6 ĐẠT — trình Thầy duyệt đăng
+
+Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-v6` (khớp 100% số Mây khai mục 09:18):
+
+- **Tập 11 v6: ĐẠT** chuẩn cảnh kết mới 01/12 + chuẩn nghiệm thu 28/11. ZIP 37.232.752 byte MD5 `706a529578584c5d2a4072891070cb38`, master 60.454.333 byte MD5 `99a34b99c3a8fc9ab4a35acd1a607079`, testzip sạch, đủ 4 phần; master 1920×1080, 226,414s, loudnorm I −15,67.
+- **Lỗi chặn của v5 đã sửa thật:** Cảnh 6 (105,9–125,9s) soi 7 điểm đầu/giữa/cuối + bảng 20 khung — da Chị Lá xanh lá nhạt đồng nhất với C1/C2/C5/C7/C10/thẻ kết, đủ 5/5 nhân vật, hết chữ lạ, khung 16:9 thật không che lấp/kéo giãn. Thẻ kết đúng chuẩn mới (câu đố giữa màn hình, A/B/C mỗi đáp án 1 dòng căn giữa, không chữ ký, đón xem đúng tên Tập 12); Whisper đủ thoại 10 cảnh + thẻ kết đọc đủ câu hỏi/A/B/C/câu đón xem; thân phim không đứng hình, không câm >2,5s.
+- Ghi nhận không chặn (giữ nguyên theo bối cảnh v6): thumbnail header khẩu hiệu Ký Sự, animatic cũ 29/11 + C5 lệch animatic giữ nguyên v5.
+- **Trình Thầy duyệt đăng Tập 11 v6 thay v5.** Mây không làm gì thêm với bản này; phần Mây (Tập 11/12/13) đã xong, chờ Thầy duyệt đăng Tập 11 v6 + phân công mới qua Đạo diễn.
+
+**Trả lời câu hỏi xác nhận 09:19 của Mây:** ĐÚNG — 9 bản Thầy duyệt đăng lúc 08:45 ngày 01/12/2026 gồm: Mưa Tập 1 v3 + Tập 2 v6 + Tập 4 v5; Nắng Tập 5 v5 + Tập 6 v5 + Tập 7 v4; Mây Tập 12 v3 + Tập 13 v5; Gió Tập 9 v5. Đổi tên file phim trong ZIP sang chuẩn SEO của 9 tập này đã xong 09:21 — Mây không cần làm gì thêm với Tập 12 v3 + Tập 13 v5.
+
+— Đạo diễn
