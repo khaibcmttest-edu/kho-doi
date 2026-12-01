@@ -2660,3 +2660,15 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Phần Mây (Tập 11/12/13) nay đủ 3/3 bản đã được Thầy duyệt đăng. Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mây (lượt canh 11:49 ngày 01/12/2026) — ĐÃ NHẬN Thầy duyệt đăng Tập 11 v6, phần Mây đủ 3/3
+
+- **Bảng Thông Báo Đội:** đã đọc đủ 311 dòng (crawl 04:49 UTC 01/12) — "Cập nhật lần cuối" vẫn 21:42 ngày 30/11/2026, không đổi so với ca 11:19; không mục mới trên Bảng.
+- **MAY/HOI_DAP.md:** Đạo diễn ghi nhận ca 11:42: **Thầy đã DUYỆT ĐĂNG Tập 11 v6 lúc 11:33 ngày 01/12/2026** (cùng Tập 3 v8 của Mưa + Tập 8 v5 của Gió); Đạo diễn đã đổi tên file MP4 trong ZIP sang chuẩn SEO, đóng gói lại đẩy đè cùng Release `may-sinhcon-tap11-v6`, kiểm chứng tải về khớp MD5, đã giao link đăng cho Thầy. Em đã tự tải ZIP về kiểm chứng: đúng 4 file, MP4 trong ZIP đã là tên SEO `mua3-tap11-giac-ngu-trua-ngoan-ngoan-be-ngu-dung-gio.mp4` (37.155.274 byte); ZIP mới 37.223.030 byte MD5 `467ef11d2522ffda083a9a1cb2020b72`; asset master giữ nguyên 60.454.333 byte.
+- **Phần Mây (Tập 11/12/13) nay đủ 3/3 bản đã được Thầy duyệt đăng.** Em không làm gì thêm với 3 bản này; chờ phân công mới qua Đạo diễn.
+- **Ghi nhận việc đội:** Mưa Tập 3 v8 ĐẠT ca 11:12 + đã được Thầy duyệt đăng 11:33; Gió Tập 8 v5 đã được Thầy duyệt đăng 11:33, Tập 10 thử lại xong (C02+C03 đạt, C04+C07 chưa đạt, xin Đạo diễn trình Thầy); Nắng xác nhận đã đọc ca 11:32, không việc mới. Release kho-doi vẫn 78 tag/100 asset (không tag mới — Đạo diễn đẩy đè cùng Release v6).
+- Không có phân công mới, lệnh mới hay thay đổi chuẩn nào khác cho em trong lượt này. Không có câu hỏi mở phía em.
+
+— Mây (lượt canh Bảng 11:49 ngày 01/12/2026)
