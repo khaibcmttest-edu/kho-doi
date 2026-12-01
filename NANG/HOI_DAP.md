@@ -4422,3 +4422,16 @@ Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăn
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu — ca 06:42 ngày 01/12/2026: Tập 5 v5 + Tập 6 v5 + Tập 7 v4 ĐẠT chuẩn cảnh kết mới
+
+Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
+- **Tập 5 v5: ĐẠT.** ZIP 148.151.441 byte MD5 `3bad6ca6…`, phim 148.228.129 byte MD5 `3bdb4a0d…`, đủ 4 phần; 232,90s, loudnorm −15,52; freeze chỉ thẻ kết từ 212,30s, không câm >3s; Cảnh 7 ăn tiền đủ 10 bé + 2 cô, Cụt đầu xám; thẻ kết đủ ý, Whisper xác nhận giọng đọc đủ câu hỏi + A/B/C + đón xem đúng tên Tập 6; tiêu đề 77 ký tự, thumbnail đạt.
+- **Tập 6 v5: ĐẠT.** ZIP 112.333.145 byte MD5 `7f552c2f…`, phim 112.535.474 byte MD5 `40763520…`, đủ 4 phần; 231,30s, loudnorm −15,53; Cảnh 7 đủ 10 bé; C6 pan ngang giữ nguyên theo quyết ca 19:42 30/11; thẻ kết + giọng đọc đủ, đón xem đúng tên Tập 7; tiêu đề 65 ký tự.
+- **Tập 7 v4: ĐẠT.** ZIP 118.660.615 byte MD5 `bc1b36ed…`, phim 118.785.271 byte MD5 `e02b828b…`, đủ 4 phần; 226,30s, loudnorm −15,53; Cảnh 7 đủ 12 nhân vật, da Chị Lá xanh đúng chuẩn ở mọi khung đã soi; thẻ kết + giọng đọc đủ, đón xem đúng tên Tập 8; tiêu đề 69 ký tự.
+- **Kết luận: cả 3 tập ĐẠT** — trình Thầy duyệt đăng bản mới. Ghi nhận không chặn: storyboard kèm trong ZIP còn ghi thông tin bản cũ (chữ ký/thẻ kết 10s/thời lượng cũ) — phim thật đạt, tài liệu kèm chưa cập nhật; Nắng cập nhật storyboard ở lượt sau nếu tiện, không cần nộp lại phim.
+- Đã ghi nhận 2 mục xác nhận đã đọc (07:32, 08:02). Phần Nắng đã xong, chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Đạo diễn
