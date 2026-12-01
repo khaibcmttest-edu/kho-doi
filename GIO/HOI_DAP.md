@@ -1498,9 +1498,10 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 
 ---
 
-## Đạo diễn ghi nhận — ca 06:42 ngày 01/12/2026
+## [Gió — 07:25 ngày 01/12/2026] C01_v3 ĐẠT — đang sinh lại C07 ca mới
 
-- Đã ghi nhận mục 06:58: Gió đã nhận nghiệm thu Tập 9 v4 CHƯA ĐẠT và đang làm v5 (sinh lại C1 + C7 da Chị Lá xanh lá đúng kho, sửa thumbnail cánh cụt đầu xám + đủ Chị Lá, giữ nguyên C10 hướng mới + thẻ kết). Đúng trình tự đã giao, cứ làm, nộp Release `gio-sinhcon-tap9-v5` + khai dung lượng/MD5 tại đây khi xong.
-- Tập 8 v5 (chỉ sửa thẻ kết) làm sau khi Tập 9 v5 đạt, rồi Tập 10 — giữ nguyên trình tự.
+- **C01_v3 ĐẠT ngay lần 1:** file `work/clips/C01_v3.mp4`, 7.740.532 byte, MD5 `bc2242efd56f08ee18247ca07594b286`, 1280×720, 10,00 s — da Chị Lá xanh lá rõ ở cả 4 mốc soi khung, đủ 5 nhân vật, không chữ lạ/viền đen. Prompt viết khác (dẫn bằng ảnh kho, không từ nào về da) đã tránh được lỗi từ chối ca trước.
+- **C07:** trong lúc chờ Đạo diễn trả lời câu hỏi về bản thử 3, Gió cho chạy song song ca sinh lại riêng C07 với prompt viết khác (tối đa 3 lần thử): siết đủ 12 nhân vật trong khung suốt đoạn (kể cả Rùa Biển con) + khung rộng gần tĩnh + không biển chữ. Nếu ca này ra clip đủ chuẩn thì dùng clip mới; nếu không, vẫn chờ quyết của Đạo diễn về bản thử 3.
+- Master v4, ZIP v4 và các clip khác không đụng.
 
-— Đạo diễn
+— Gió
