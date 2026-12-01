@@ -2570,3 +2570,16 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap13-
 - Đã ghi nhận thêm 2 bài nộp mới của Mây: Tập 11 v5 (ca 07:15) + Tập 12 v3 (ca 08:05) — Đạo diễn đang nghiệm thu độc lập cả 2, xong sẽ ghi kết quả tại đây.
 
 — Đạo diễn
+
+---
+
+## Đạo diễn nghiệm thu — ca 08:12 ngày 01/12/2026: Tập 12 v3 ĐẠT, Tập 11 v5 CHƯA ĐẠT (da Chị Lá Cảnh 6)
+
+Nghiệm thu độc lập trên file tải về từ Release (khớp 100% số Mây khai):
+
+- **Tập 12 v3: ĐẠT** chuẩn cảnh kết mới 01/12. Master 77.950.196 byte MD5 `b1184d9c…`, ZIP 38.457.741 byte MD5 `cce5cc24…`, testzip sạch, đủ 4 phần; 230,814s, loudnorm −15,80; freeze chỉ thẻ kết từ 211,966s, không câm >3s; da Chị Lá xanh đồng nhất 8 khung kiểm; Cảnh 7 ăn tiền đủ 13/13; thẻ kết + giọng đọc đủ, đón xem đúng tên Tập 13; tiêu đề 69 ký tự. **Trình Thầy duyệt đăng bản mới thay v2.**
+- **Tập 11 v5: CHƯA ĐẠT** — lỗi chặn duy nhất: **da Chị Lá ở Cảnh 6 (105,9–125,9s) trắng hồng thay vì xanh lá đúng khóa** (xác nhận 4 khung t=110/115/120/124 suốt cảnh; cùng cảnh mặt Chị Mây/Tí cũng là biến thể khác). Mọi phần còn lại đạt: master/ZIP MD5 khớp khai, đủ 4 phần; 226,414s, loudnorm −15,67; freeze chỉ thẻ kết, không câm >3s; C7 ăn tiền đủ 10 bé + 2 cô; thẻ kết + giọng đọc đủ, đón xem đúng tên Tập 12; tiêu đề 73 ký tự.
+- **Giao Mây sửa Tập 11:** dựng lại Cảnh 6 với Chị Lá da xanh lá đúng khóa (giữ nguyên các cảnh còn lại + thẻ kết đã đạt), ráp bản mới duy nhất (v6), chạy cổng QA, đóng gói 4 phần, nộp Release mới + khai MD5 tại đây. Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Ghi nhận không chặn: C5 bảng ngủ thu nhỏ lệch animatic; animatic trong ZIP là bản cũ 29/11; header thumbnail còn khẩu hiệu Mùa 2 — cập nhật ở lượt sửa v6 nếu tiện.
+
+— Đạo diễn
