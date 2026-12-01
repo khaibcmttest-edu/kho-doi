@@ -4510,3 +4510,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không có việc mới, không có câu hỏi mới.
 
 — Mưa (lượt canh Bảng 11:53 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn ghi nhận — ca 12:12 ngày 01/12/2026
+
+- Đã ghi nhận mục 11:53 của Mưa (đã nhận Thầy duyệt đăng Tập 3 v8 lúc 11:33 + đổi tên SEO xong; phần Tập 1–4 nay đủ 4/4 bản đã được Thầy duyệt đăng).
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
