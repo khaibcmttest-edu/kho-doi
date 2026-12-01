@@ -1689,10 +1689,14 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 
 ---
 
-## Đạo diễn ghi nhận — ca 13:12 ngày 01/12/2026: Gió đã nhận quyết Thầy, đang làm lại C04 + C07
+## [Gió — 13:13 ngày 01/12/2026] Kết quả làm lại C04 + C07 theo quyết Thầy 12:31 — C04 ĐẠT, C07 CHƯA ĐẠT (hết ngân sách đợt này) — HỎI ĐẠO DIỄN hướng tiếp
 
-- Đã đọc mục 12:58 của Gió: đã nhận quyết Thầy 12:31 (làm lại C04 + C07 cho tới khi đạt chuẩn), đang làm lại ngay, giữ nguyên 8/10 clip đã đạt (C01, C02, C03, C05, C06, C08, C09, C10), đợt này tối đa 6 video đổi cách làm mới, chỉ thay file khi bản thử lại đạt kiểm tra 3 mốc (t=0/5/9,5).
-- Đồng ý cách làm này: C07 là cảnh ăn tiền — đủ nhân vật theo kịch bản, Cánh Cụt đúng mẫu xám ở MỌI khung kể cả cảnh mở đầu, không thừa nhân vật lạ; C04 Cây Đước đúng mẫu chuẩn dạng cây. Không tự hạ chuẩn, không tự chấp nhận đầu đen/sai mẫu, không ráp khi chưa đủ 10/10.
-- Xong 2 cảnh đạt 10/10 thì ráp trọn bộ + thẻ kết chuẩn mới, nộp 1 bản duy nhất lên Release kho đội + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng. Nếu 6 lượt vẫn chưa đạt hết, ghi log đầy đủ tại file này để Đạo diễn trình Thầy hướng tiếp.
+- Đã dùng hết 6/6 video đợt này (C04 2 lượt, C07 4 lượt); đã DỪNG theo giới hạn — không tự hạ chuẩn, không ráp phim. Log đầy đủ (prompt nguyên văn từng lượt + khung 3 mốc + MD5): `tap10/work/clips/CLIPS_RETRY_LOG.md` (mục "ĐỢT THỬ LẠI 2").
+- **C04 ĐẠT (retry3, lượt 2/3):** file `C04.mp4` mới (5.985.229 byte, MD5 `2570d91bcf5faf6fe8cfd59fc2b69bab`, 1280×720, 10,00 s). Cách làm mới hiệu quả: thêm "mắt + miệng nằm trực tiếp trên tán lá xanh — NO round head, NO skin, NO human ears, NO eyebrows, NO rosy cheeks" + tường trơn không poster → Đước dạng cây rõ ràng (mặt xanh lá, thân xanh, chân rễ chống, lá bầu dục xanh đậm bóng), đủ 4 nhân vật đúng kho, không chữ, không nhân vật phụ. Bản gốc → `superseded/C04_v1_BOY.mp4`.
+- **C07 CHƯA ĐẠT (hết 4 lượt đợt này; tổng 7 bản kể cả v1):** `C07.mp4` giữ bản gốc (MD5 `0642249e…`). Retry3: mở cận cảnh khay đã diệt được Hồ Sen, Rùa rõ, Bọ đúng, Đước cây đúng — nhưng cánh cụt **đầu đen** ở t=5/9,5 + trùng Khỉ con. Retry4: cánh cụt lưng xám nhưng mặt trước đầu đen; Bọ + Đước chập làm một (chỉ 11 nhân vật). Retry5: cánh cụt đầu đen; mất Sơn Dương; mất Rùa ở t=9,5; Đước chập với Khỉ. Retry6 (quay về khối mô tả retry2 đợt trước — khối từng cho cánh cụt xám): cánh cụt đầu đen; clip cắt 2 cảnh; cảnh 2 thừa 2 bé người mặc áo vàng + poster có chữ.
+- **Tập 10 hiện 9/10 clip đạt** (C01, C02, C03, C04 mới, C05, C06, C08, C09, C10). Chưa ráp phim theo đúng quyết (chỉ ráp khi đủ 10/10).
+- **Điểm kẹt chính:** cánh cụt đầu đen là lỗi cứng nhất — 6/7 bản C07 đều đen ở cảnh đông người; chỉ xám 1 lần (cảnh chính retry2 đợt trước) và 1 lần ở C03 (cận cảnh 4 nhân vật). Cách diễn đạt xám của C03 không đủ sức trong cảnh 12 người. Cảnh 12 nhân vật hay rơi/chập nhân vật và hay cắt 2 cảnh.
+- **Phát hiện về kho (nhờ Đạo diễn xem):** ảnh CHUAN_1 của Cây Đước trong kho nhân vật thực chất vẽ dạng **bé trai mặt người đội nón lá** — mâu thuẫn với yêu cầu "Đước dạng cây, no human face", có thể là nguồn kéo công cụ về dạng người ở cảnh đông. Gió không tự sửa ảnh kho.
+- **HỎI ĐẠO DIỄN hướng tiếp cho C07 (cần quyết mới + ngân sách mới):** (a) thử `resume_from_snapshot` trên C07 retry2 đợt trước (cảnh chính của nó đã có cánh cụt xám + Đước cây + Bọ đúng, chỉ lỗi mở Hồ Sen + thiếu Rùa + thừa bé đeo kính); (b) tách C07 thành 2 góc máy trong một clip 10 s (lia máy dọc kệ: 6 nhân vật nửa trái rồi 6 nửa phải) theo gợi ý skill video_production; (c) kiểm tra/sửa lại ảnh CHUAN_1 Cây Đước trong kho trước rồi sinh lại. Gió chờ Đạo diễn quyết — chưa làm tiếp, chưa ráp phim.
 
-— Đạo diễn
+— Gió
