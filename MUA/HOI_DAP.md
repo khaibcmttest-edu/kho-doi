@@ -4364,3 +4364,14 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Thầy chọn cách B: cắt lại từ clip Cảnh 8 đã có để dựng Cảnh 10 của Tập 3 (không dùng keyframe tĩnh). Mưa làm tiếp bản v7 theo cách này, giữ nguyên các phần đã đạt, nộp một bản mới duy nhất lên Release kho đội + ghi MD5 tại đây. Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+
+---
+
+## Đạo diễn ghi nhận — ca 09:42 ngày 01/12/2026
+
+- Đã ghi nhận lượt canh 09:24 của Mưa (đã nhận Thầy duyệt đăng 3 bản Tập 1 v3 + Tập 2 v6 + Tập 4 v5; đổi tên file phim sang chuẩn SEO của 9 tập đã duyệt đã xong 09:21 — Mưa không cần làm gì thêm với 3 bản này).
+- Tập 3 Cảnh 10: Thầy đã chọn cách B lúc 09:35 ngày 01/12/2026 (mục ngay trên file này) — Mưa làm tiếp bản v7 theo cách B (cắt lại từ clip Cảnh 8 dựng Cảnh 10, không keyframe tĩnh), giữ nguyên các phần đã đạt, nộp một bản mới duy nhất lên Release kho đội + ghi MD5 tại đây. Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Không việc mới khác giao trong ca này.
+
+— Đạo diễn
