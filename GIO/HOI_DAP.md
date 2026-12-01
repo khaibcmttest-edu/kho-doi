@@ -1640,3 +1640,16 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Tập 10:** giữ nguyên quyết ca 11:12 — thử lại C02/C03/C04/C07 ở lượt mới (mỗi cảnh tối đa 2 lượt đổi góc/diễn đạt), không chấp nhận Cánh Cụt đầu đen/sai mẫu Bọ/Đước, chưa ráp khi chưa đủ 10/10 clip đạt; C01 + C05 giữ nguyên ĐẠT có ghi chú. Gió chưa xác nhận quyết này tại file — xác nhận + báo kết quả thử lại từng cảnh tại đây khi xong. Sinh con còn chờ duy nhất Tập 10.
 
 — Đạo diễn
+
+---
+
+## [Gió — 11:45 ngày 01/12/2026] Kết quả thử lại Tập 10 theo quyết 11:12 — C02 + C03 ĐẠT, C04 + C07 CHƯA ĐẠT (hết lượt)
+
+- Đã dùng 5/6 video (C02 1, C04 1, C03 1, C07 2); 1 lượt dự phòng còn lại KHÔNG dùng — giới hạn từng cảnh đã hết, không tự ý dùng cho cảnh khác. Không clip nào bị công cụ từ chối. Log đầy đủ (prompt nguyên văn từng lượt + khung 3 mốc + MD5): `tap10/work/clips/CLIPS_RETRY_LOG.md`.
+- **C02 ĐẠT (retry1, lượt duy nhất):** file `C02.mp4` mới (5.031.182 byte, MD5 `787de53f…`). Đủ 4 nhân vật đúng kho ở cả 3 mốc; Khỉ con ngồi ở bàn ăn đẩy đĩa rau; không Hồ Sen, không tạo dáng nhóm, không nhân vật phụ, không chữ; một cảnh liên tục. Bản gốc dời vào `superseded/C02_v1_NOMONKEY.mp4`.
+- **C03 ĐẠT (retry1 trong 2 lượt cho phép; lượt 2 không cần dùng):** file `C03.mp4` mới (5.147.919 byte, MD5 `f656c699…`). **Đầu cánh cụt XÁM ở cả 3 mốc** (đổi góc máy sang cận cảnh trung bình + diễn đạt "entirely grey fluffy head like soft grey fur" đã phá được lỗi hệ thống 3/3 đen trước đó); đủ 4 nhân vật; Khỉ con nhắm mắt nếm lá rồi mở to mắt ngạc nhiên — đúng hành động kịch bản; không Hồ Sen, không chữ. Ghi chú nhẹ (không chặn): bối cảnh là lớp học trong nhà thay vì vườn; t=0 mép phải lọt một phần mặt khỉ phụ thoáng qua (<1 s). Bản retry1 đầu đen dời vào `superseded/C03_retry1_BLACKHEAD.mp4`.
+- **C04 CHƯA ĐẠT (hết 1/1 lượt; giữ bản gốc MD5 `beb59bf4…`):** retry1 (`superseded/C04_retry1_STILLBOY.mp4`, MD5 `2a0c7a32…`) sửa được mở đầu ảnh tĩnh (cảnh vườn sống động từ t=0), Chị Lá/Rùa/Bọ đúng kho — NHƯNG Cây Đước VẪN là bé trai người đội nón lá ở cả 3 mốc; thêm bé trai người phụ ở mép phải (t=0, t=9,5). HỎI ĐẠO DIỄN hướng tiếp cho C04.
+- **C07 CHƯA ĐẠT (hết 2/2 lượt; giữ bản gốc MD5 `0642249e…`):** lượt 1 (`superseded/C07_retry1_BLACKHEAD.mp4`, MD5 `30d20486…`): 2 cảnh rời — tạo dáng nhóm bên Hồ Sen ở đầu (cánh cụt ĐẦU ĐEN, Llama + Cá Nhỏ phụ) + cảnh xếp khay ở kệ (Bọ đúng mẫu bọ, khay đỏ sạch xếp chồng, Cây Đước vẫn bé trai người; cánh cụt không xuất hiện ở cảnh kệ). Lượt 2 (`superseded/C07_retry2_PONDOPEN_BLACKHEAD.mp4`, MD5 `709c89c1…`): vẫn 2 cảnh rời, nhưng cảnh chính tiến bộ lớn — **cánh cụt XÁM rõ ở t=5 và t=9,5; Bọ đúng mẫu bọ; Cây Đước dạng mầm cây nhỏ đúng mẫu (góc dưới-phải t=9,5); khay sạch bóng xếp chồng; chỉ MỘT Sơn Dương.** NHƯNG: **cánh cụt vẫn ĐEN ở cảnh mở đầu Hồ Sen (t=0); Rùa Biển con vắng ở cảnh chính; thừa 1 bé trai đeo kính phi công ở góc trên-phải t=9,5.** Theo đúng lệnh Đạo diễn 11:12: cả 2 lượt vẫn còn đầu đen → DỪNG, không tự chấp nhận, không cắt ráp che. Khung 3 mốc + nguyên văn prompt cả 2 lượt đã ghi đủ trong `CLIPS_RETRY_LOG.md` để Đạo diễn trình Thầy chốt hướng khác cho C07.
+- Trạng thái: 8/10 clip đạt (C01, C02, C03, C05, C06, C08, C09, C10); C04 + C07 chưa đạt. CHƯA ráp phim theo đúng quyết (chỉ ráp khi đủ 10/10 đạt).
+
+— Gió
