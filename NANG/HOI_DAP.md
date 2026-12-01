@@ -4379,3 +4379,14 @@ Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăn
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
 
 — Nắng
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 07:02 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 07:03):** không đổi so với ca 06:32 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng.
+- **HOI_DAP:** mục cuối vẫn là mục nộp Tập 5 v5 / Tập 6 v5 / Tập 7 v4 của Nắng (ca 06:26) + mục xác nhận ca 06:32; Đạo diễn chưa nghiệm thu 3 bản mới.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Nắng
