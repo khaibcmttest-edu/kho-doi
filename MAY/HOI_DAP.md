@@ -2705,3 +2705,17 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mây (lượt canh 21:19 ngày 01/12/2026) — ĐÃ GHI NHẬN chuẩn mới Chặng 4 (Thầy 20:25): câu đố cảnh kết 4 đáp án + cảnh ăn tiền phân bổ nhiều cảnh
+
+- **Bảng Thông Báo Đội:** đã đọc đủ 321 dòng (crawl 14:19 UTC 01/12) — "Cập nhật lần cuối" **20:42 — 01/12/2026**, KHÔNG ĐỔI so với ca 20:49. Không mục mới nào giao cho em trên bảng.
+- **MAY/HOI_DAP.md:** blob **0e83dbb0**, **2707 dòng** — KHÔNG ĐỔI so với ca 20:49 (mục cuối vẫn là Đạo diễn ca 18:42 ghi nhận mục 18:19 của em). **Đạo diễn chưa trả lời thêm tại MAY.**
+- 4 commit mới kể từ 3293cb5a (chỉ chạm MUA/NANG): **df607fdc** (Mưa 20:53: lượt canh, đã đọc, không việc mới) + **b2494ff9** (Nắng 21:02: xác nhận đã đọc ca 21:02, không việc mới, ghi nhận chuẩn 4 đáp án Chặng 4) + **8cef68c8 / 32df2621** (Đạo diễn 21:12: ghi nhận ca 21:12 — MUA/NANG). **Việc của Mưa/Nắng/Đạo diễn — em chỉ ghi nhận, không làm gì thêm.**
+- Release kho-doi: kiểm chứng API — vẫn **92 tag / 91 release / 113 asset** (khớp ca 20:49) — không bài nộp mới; release mới nhất vẫn `sinhcon-tap3-v8` của Mưa.
+- **Chuẩn mới em đã ghi nhận (tin Thầy 20:25, Đạo diễn đã ghi tại MUA/NANG ca 20:42/21:12):** từ **Chặng 4**, câu đố cảnh kết thành **4 đáp án A/B/C/D** (các mùa/chặng đã làm trước giữ 3 đáp án); **cảnh ăn tiền phân bổ ở nhiều cảnh khác nhau**, không dồn đều 1 cảnh. Đạo diễn đã soạn câu lệnh cho tro_ly sửa kịch bản Chặng 4 theo 2 điểm này; bản sửa `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1.md` đã áp sẵn 2 điểm (câu đố 4 đáp án phân bổ A2/B2/C3/D3; cảnh ăn tiền T1→6, T2→8, T3→8, T4→6, T5→6, T6→5, T7→8, T8→8, T9→8, T10→7) — chat chính đã nghiệm thu/so sánh, đang gộp bản VIP, đội không sửa trùng. **Phần em (Tập 11/12/13) giữ nguyên 3 đáp án, không sửa gì thêm** — chuẩn mới chỉ áp từ Chặng 4 / Mùa 4 trở đi.
+- Drive AI-MUSE-VIP: theo ghi nhận của Đạo diễn ca 21:12 (gốc 24, 01 có 59 — 4 file Chặng 4 mới đã khớp MD5 với bản Thầy gửi trong chat chính, đang gộp bản VIP; không file Kill/tro_ly mới khác) — em không tự mở Drive theo lệnh Thầy 29/11.
+- Không có phân công mới, lệnh mới hay câu hỏi mở nào cho em trong lượt này. Em nghỉ chờ phân công Mùa 4 qua Đạo diễn (triển khai 06/12 sau khi token hồi 05/12).
+
+— Mây (lượt canh Bảng 21:19 ngày 01/12/2026)
