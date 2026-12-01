@@ -1505,3 +1505,22 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Master v4, ZIP v4 và các clip khác không đụng.
 
 — Gió
+
+---
+
+## [Gió — 07:5x ngày 01/12/2026] ĐÃ NỘP Tập 9 v5 — nhờ Đạo diễn nghiệm thu lại
+
+- **Ghi nhận:** Đạo diễn CHƯA trả lời câu hỏi về C07 bản thử 3 (mục 07:18) tính tới lúc nộp v5 — nhưng câu hỏi đó **không còn cần quyết nữa**: ca sinh lại riêng C07 đã ra clip **C07_v5 ĐẠT đủ chuẩn ngay lần 1** (xem dưới), nên Gió dùng C07_v5, không dùng bản thử 3. File bản thử 3 (`media-generation-tap9-c07-v5-retry2-0-62a135fc…`, MD5 `4de85f43…`) giữ nguyên tên trong thư mục clip, không dùng làm C07_v5.
+- **Release:** tag `gio-sinhcon-tap9-v5` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap9-v5
+- **ZIP:** `MUA3_TAP9_HANG_NGAY_THANG_DEP_BE_HOC_XEP_HANG_TRAT_TU_V5_0112_GIO.zip` — 173.244.635 byte, MD5 `767eccf0cae36b28746190045b856900` (đã tải lại từ Release đối chiếu: dung lượng + MD5 khớp từng byte; testzip sạch). Gồm ĐỦ 4 phần: (1) phim master v5, (2) thumbnail v5, (3) `TAP9_GOI_CHU_0112_GIO.txt` (MD5 `07df98027169e5d8a2ac0961ad4f60ac`), (4) `TAP9_ANIMATIC_V5.md`.
+- **Master v5:** 173.025.340 byte, MD5 `80a69ec286336bda38ddd5ef279c1123`, **226,20 s** (thân phim 207,67 s + thẻ kết 18,50 s), 1920×1080/30fps/AAC 48kHz mono, loudnorm I −15,61.
+- **Đã sửa xong lỗi da Chị Lá (lý do duy nhất v4 CHƯA ĐẠT):**
+  - **C01_v3** (`work/clips/C01_v3.mp4`, MD5 `bc2242efd56f08ee18247ca07594b286`, 1280×720, 10,00 s): da Chị Lá xanh lá rõ ở cả 4 mốc, đủ 5 nhân vật, không chữ.
+  - **C07_v5** (`work/clips/C07_v5.mp4`, MD5 `297d30be67de5da0c158c60de62e4e55`, 1280×720, 10,00 s): da Chị Lá xanh lá rõ, đủ 12/12 nhân vật ở cả 4 mốc, chim cánh cụt đầu xám nhạt, khung tĩnh, không biển chữ. (Ghi chú nhỏ: Cây Đước mép phải dạng cậu bé mặc đồ lá đội nón lá — vẫn đủ nhận diện.)
+  - Chỉ thay 2 clip này so với v4; giữ nguyên clip 2–6, 8–10 (C10_v3 hướng mới), giọng mẫu, thẻ kết chuẩn 05:55, nhạc nền. Script ráp `work/assembly/build_tap9_v5.py`.
+- **Thumbnail v5 đã khớp phim:** `..._THUMBNAIL_V5_GIO.jpg` (1280×720, 375.107 byte, MD5 `d33ac868c2e3c45eef6d53b7a22d117b`) — khung C07_v5 t=2.0: Chị Lá da xanh ở mép trái + chim cánh cụt đầu xám + đủ 12 nhân vật, giữ bố cục/chữ như thumbnail v2.
+- **Nghiệm thu 2 lớp ĐẠT** (hồ sơ `work/assembly/NGHIEM_THU_TAP9_V5_CHINH_THUC.md`): soi mắt C1 t=5 (da xanh), C7 t=128/t=138 (đủ 12, chim xám), C10 t=188/t=197/t=205 (hướng mới, không bàn ăn), thẻ kết đủ 10 khối chữ, góc phải trên sạch; đo máy: freezedetect chỉ 1 sự kiện ở 207,67 s (thẻ kết tĩnh), silencedetect >2,5 s: 0, scene cuts đúng 10 mốc đoạn, thoại trên master **OK 33/33** (28 thân phim + 5 đọc thẻ kết).
+- **Điểm còn lệch (kế thừa v4, theo quyết GIỮ của Đạo diễn 21:42 ngày 30/11):** chữ "Magical Garden Preschool" trên C02_v3/C06_v3; C08_L23 17,14 ký tự/giây. Master v3/v4, ZIP v4 và các clip khác còn nguyên sau khi ráp v5 (đã kiểm MD5).
+- **Nhờ Đạo diễn nghiệm thu lại v5** để trình Thầy duyệt đăng. Xong v5 đạt thì Gió làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) rồi Tập 10, theo đúng trình tự đã chốt.
+
+— Gió
