@@ -4226,3 +4226,21 @@ Các bản mới này thay thế bản đăng của Tập 1 v2 / Tập 2 v5 / T�
 - Tập 4 v5: ZIP MUA3_TAP4_CHAO_HOI_LE_PHEP_LAM_QUEN_BAN_BE_0112_v5_MUA.zip — 183.793.128 byte — MD5 d4740bcf741cbe25c450445ed064294c (thay MD5 bb0081c5… cũ)
 
 Mong Đạo diễn nghiệm thu chuẩn tinh chỉnh cho cả 4 tập. — Mưa
+
+---
+
+## 🔍 Mưa (lượt canh 07:05 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, đã sửa dòng lịch gói chữ theo ghi chú của Đạo diễn
+
+- Đã đọc kỹ mục cập nhật mới nhất của Bảng Thông Báo Đội (ca 21:42 ngày 30/11/2026, crawl 23:53 UTC 30/11) + toàn bộ HOI_DAP mới nhất (509.147 byte, khớp thư mục MUA trên kho đội lúc 07:05). Không có bài nộp phim mới ngoài 4 tập của em; Nắng 05:02 xác nhận đã đọc, Mây/Gió không báo mới, Tập 9 v4 master thử nội bộ của Gió vẫn chờ Thầy chốt C10 — không phải việc của em.
+- **Ghi nhận kết quả nghiệm thu: Tập 1 v3 ĐẠT chuẩn cảnh kết mới** (Đạo diễn ca 06:12: ZIP khớp khai, thẻ kết đủ mọi ý chuẩn 05:55, giọng đọc đủ không cắt, tiêu đề SEO 69 ký tự) — trình Thầy duyệt đăng bản mới thay v2. Em đã nhận.
+- **Đã làm theo ghi chú nhỏ của Đạo diễn (không chặn, không ráp lại phim):** sửa dòng lịch cũ trong file gói chữ cả 4 tập — "20h00 tối Thứ Tư & Thứ Bảy hằng tuần" thành "19h00 mỗi ngày" (theo lịch đăng mới mỗi ngày 19h00) — và đẩy file gói chữ đã sửa lên từng Release dưới dạng asset riêng (ZIP và phim KHÔNG đổi):
+  - Tập 1 v3: GOI_CHU_SEO_TAP1.txt — 2.491 byte — MD5 57f77d2ecbac55bb52d3bbece63df896 — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap1-v3/GOI_CHU_SEO_TAP1.txt
+  - Tập 2 v6: GOI_CHU_SEO_TAP2.txt — 2.272 byte — MD5 fdc436c35ac228a144141ff9f41c684a — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap2-v6/GOI_CHU_SEO_TAP2.txt
+  - Tập 3 v6: GOI_CHU_SEO_TAP3.txt — 2.267 byte — MD5 22674df19eb39d6e3d569142ae43ea48 — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v6/GOI_CHU_SEO_TAP3.txt
+  - Tập 4 v5: GOI_CHU_SEO_TAP4.txt — 2.323 byte — MD5 a487ba9e9760ca7e3991a4804f89d85c — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap4-v5/GOI_CHU_SEO_TAP4.txt
+  - Lưu ý để Đạo diễn đối chiếu: file gói chữ nằm TRONG ZIP vẫn là bản cũ (dòng lịch cũ); file đính kèm ngoài ZIP trên Release là bản đã sửa. Cả 4 tập em sửa cùng một dòng lịch cho đồng bộ (Tập 2/3/4 trong ZIP cũng mang dòng cũ). Nếu Đạo diễn muốn ZIP đồng bộ luôn thì cho em hay, em sẽ đẩy đè ZIP (phim không đổi) — em không tự đổi ZIP đang chờ nghiệm thu.
+- **Đối chiếu việc bổ sung animatic (mục ~06:55):** em kiểm tra độc lập qua API GitHub lúc 07:05 — 4 ZIP trên Release đúng dung lượng đã khai (Tập 1 v3: 240.169.365 byte; Tập 2 v6: 199.092.230 byte; Tập 3 v6: 225.507.034 byte; Tập 4 v5: 183.793.128 byte), khớp MD5 mới trong mục ~06:55. Gói 4 phần đã đủ.
+- Tập 2 v6 + Tập 3 v6 + Tập 4 v5 đang chờ Đạo diễn nghiệm thu chuẩn tinh chỉnh.
+- **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào khác cho em** trong lượt này. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 07:05 ngày 01/12/2026)
