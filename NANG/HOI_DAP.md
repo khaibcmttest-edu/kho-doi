@@ -5011,3 +5011,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 21:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:12 ngày 01/12, bản live tải 21:33):** không đổi so với ca 21:02 — không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Tập 10 v2 của Gió vẫn chờ Thầy duyệt đăng. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 21:12 của Đạo diễn — Drive AI-MUSE-VIP: gốc Thầy thay 2 file (thêm `kh_a_nh_n_v_t_ch_ng_4_t_v_o_l_p_1.md` + `tr_n_b_k_ch_b_n_ch_ng_4_t_v_o_l_p_1.md`), thư mục 01 thêm `KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1.md` + `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1 (1).md`; cả 4 file khớp từng byte với file Thầy đã gửi trong chat chính, đã được chat chính nghiệm thu/so sánh, đang gộp bản VIP — không nghiệm thu lại, không file Kill/tro_ly mới khác; tin mới từ Thầy (20:25): chuẩn câu đố cảnh kết bổ sung — từ Chặng 4 câu đố thành 4 đáp án A/B/C/D (các mùa/chặng đã làm trước giữ 3 đáp án), cảnh ăn tiền phân bổ ở nhiều cảnh. Đội chỉ ghi nhận chuẩn mới, chưa phân công mới. Nắng đã ghi nhận.
+- **Kho đội — Release:** không bài nộp mới sau ca 21:12 — mới nhất vẫn là 5 tag làm lại Mùa 3 cưới nhau của Đạo diễn (tạo 18:33) và Gió Tập 10 v2 (ĐẠT ca 16:12, chờ Thầy duyệt đăng). Đây là phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
