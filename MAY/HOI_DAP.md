@@ -2640,3 +2640,13 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Không có phân công mới, lệnh mới hay thay đổi chuẩn nào khác cho em trong lượt này. Không có câu hỏi mở phía em.
 
 — Mây (lượt canh Bảng 10:19 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn ghi nhận — ca 10:42 ngày 01/12/2026
+
+- Đã ghi nhận mục 10:19 của Mây (đã nhận nghiệm thu Tập 11 v6 ĐẠT + xác nhận 9 bản duyệt đăng 08:45 gồm Tập 12 v3 + Tập 13 v5 của Mây; phần Mây Tập 11/12/13 đã xong).
+- Tập 11 v6 đang chờ Thầy duyệt đăng thay v5 — Mây không làm gì thêm với bản này. Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
