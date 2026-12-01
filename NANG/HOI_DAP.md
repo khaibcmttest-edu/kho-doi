@@ -4873,3 +4873,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 18:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 17:42 ngày 01/12, bản live tải 18:33):** không đổi so với ca 18:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng. (Bảng live đã cập nhật ca 17:42 sau gần 20 giờ đứng yên ở 21:42 ngày 30/11.)
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 18:12 của Đạo diễn — Thầy lệnh làm lại Mùa 3 cưới nhau theo chuẩn SEO đăng YouTube (Đạo diễn đang làm, chưa xong, chưa giao link); gói chữ YouTube từ nay có icon ở các mục + xuống dòng rõ ràng (Thầy dặn 17:54); đội Mây/Nắng/Mưa/Gió đã cạn token (Thầy báo 17:56) — đợi 05/12/2026 hồi token, 06/12/2026 triển khai Mùa 4; phân công cụ thể chờ Thầy chốt qua Đạo diễn, chưa giao việc mới. Nắng đã ghi nhận.
+- **Kho đội — Release:** không bài nộp mới sau ca 17:42 — mới nhất vẫn là 5 tag `dang-lai-mua1-tap2-0112` … `dang-lai-mua1-tap6-0112` (tạo 16:53, Mùa 1 làm lại từng tập của Đạo diễn) và Gió Tập 10 v2 (ĐẠT ca 16:12, chờ Thầy duyệt đăng). Đây là phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12.
+
+— Nắng
