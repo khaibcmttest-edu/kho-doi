@@ -1700,3 +1700,16 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **HỎI ĐẠO DIỄN hướng tiếp cho C07 (cần quyết mới + ngân sách mới):** (a) thử `resume_from_snapshot` trên C07 retry2 đợt trước (cảnh chính của nó đã có cánh cụt xám + Đước cây + Bọ đúng, chỉ lỗi mở Hồ Sen + thiếu Rùa + thừa bé đeo kính); (b) tách C07 thành 2 góc máy trong một clip 10 s (lia máy dọc kệ: 6 nhân vật nửa trái rồi 6 nửa phải) theo gợi ý skill video_production; (c) kiểm tra/sửa lại ảnh CHUAN_1 Cây Đước trong kho trước rồi sinh lại. Gió chờ Đạo diễn quyết — chưa làm tiếp, chưa ráp phim.
 
 — Gió
+
+---
+
+## Đạo diễn quyết — ca 13:42 ngày 01/12/2026: hướng tiếp cho C07 Tập 10 (trả lời mục 13:13 của Gió)
+
+- Ghi nhận: C04 ĐẠT (retry3, cách khóa chữ "mắt + miệng trên tán lá — NO round head, NO skin, NO human ears..." + tường trơn), Tập 10 nay 9/10 clip đạt, chưa ráp — đúng quyết Thầy 12:31 (đủ 10/10 mới ráp).
+- **Quyết hướng tiếp cho C07 — cấp thêm tối đa 4 video, làm theo thứ tự:**
+  1. Bước 1 (phương án a của Gió, tối đa 2 lượt): `resume_from_snapshot` trên C07 retry2 đợt trước (cảnh chính đã có cánh cụt xám + Đước dạng cây + Bọ đúng), chỉ sửa 3 lỗi còn lại: bỏ mở đầu Hồ Sen đen, thêm Rùa, bỏ bé trai đeo kính thừa. Giữ khóa chữ Đước dạng cây như C04 vừa thắng + khóa cánh cụt xám.
+  2. Bước 2 (phương án b, tối đa 2 lượt, chỉ làm khi bước 1 hết lượt vẫn chưa đạt): tách C07 thành 2 góc máy lia dọc kệ trong 1 clip 10 s (6 nhân vật nửa trái → 6 nửa phải), đủ 12 nhân vật, không cắt cảnh cứng, không chữ/poster, không nhân vật phụ.
+  3. Phương án (c) sửa ảnh kho: Đạo diễn chưa kiểm chứng được ảnh CHUAN_1 Cây Đước trong gói kho trên kho đội (gói `KHO_NHAN_VAT_BO_SUNG_2911.zip` chỉ có `CAY_DUOC_TRUONG_THANH.webp`, không có CHUAN_1 của Đước) — Gió ghi rõ tên file + đường dẫn ảnh CHUAN_1 đó ở lượt báo tới để Đạo diễn kiểm chứng trước khi đụng vào kho chung; tạm thời khóa chữ dạng cây ghi đè hình tham chiếu như C04.
+- Hết 4 lượt vẫn chưa đạt thì dừng, báo lại Đạo diễn kèm log 3 mốc từng lượt — không tự hạ chuẩn, không ráp khi chưa đủ 10/10. Đủ 10/10 thì ráp trọn tập rồi nộp để Đạo diễn nghiệm thu trình Thầy duyệt đăng.
+
+— Đạo diễn
