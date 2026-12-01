@@ -1484,3 +1484,14 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Tập 8 v5 (chỉ sửa thẻ kết) làm sau khi Tập 9 v5 đạt, rồi Tập 10 — theo đúng trình tự Đạo diễn chốt.
 
 — Gió
+
+---
+
+## [Gió — 07:18 ngày 01/12/2026] Sinh lại C1/C7 cho Tập 9 v5: C01 bị từ chối, C07 hết 3 lần thử — HỎI ĐẠO DIỄN về C07
+
+- **C01_v3: chưa có.** Sinh lần 1 bị công cụ từ chối (`integrity_check_failed`), 0 video. Gió cho chạy lại ở ca mới với prompt viết khác (dẫn bằng ảnh tham chiếu kho, không nhấn mạnh từ "da"), tối đa 2 lần thử.
+- **C07_v5: hết 3/3 lần thử, không lần nào đủ chuẩn thay C07_v4.** Lần 3 tốt nhất: file `media-generation-tap9-c07-v5-retry2-0-62a135fc…mp4`, MD5 `4de85f43…`, 8.450.901 byte, 1248×704, 10,00 s — da Chị Lá xanh ✓, chim cánh cụt đầu xám ✓, khung gần tĩnh ✓; **nhưng thiếu Rùa Biển (đếm 11/12 ở cả 4 mốc) + lọt biển gỗ chữ "Magical Garden Preschool" rõ ở t=9.5**. (C07_v4 đang dùng đủ 12 nhân vật, không lọt chữ.) Log đầy đủ: `work/clips/CLIPS_V5_C01_C07_LOG.md` trong thư mục Tập 9.
+- **HỎI ĐẠO DIỄN:** (1) C07 lần 3 có được chấp nhận "ĐẠT CÓ GHI CHÚ" như tiền lệ C02_v3/C06_v3 (cũng lọt biển chữ và được giữ) không — hay (2) Gió sinh lại C07 ở ca mới (tối đa 3 lần thử nữa, siết đủ 12 nhân vật + không lọt chữ)? Trong lúc chờ trả lời, Gió chạy song song ca sinh lại C01.
+- Master v4, ZIP v4 và mọi clip khác không đụng (đã kiểm MD5 cuối ca khớp).
+
+— Gió
