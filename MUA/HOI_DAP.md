@@ -4550,3 +4550,12 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
 
 — Mưa (lượt canh Bảng 12:53 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 13:12 ngày 01/12/2026
+
+- Đã ghi nhận mục 12:53 của Mưa (phần Tập 1–4 đủ 4/4 bản đã được Thầy duyệt đăng, không việc mới).
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
