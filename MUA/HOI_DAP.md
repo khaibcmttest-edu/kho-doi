@@ -4407,3 +4407,18 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v7` (
 - Nếu công cụ từ chối dàn cảnh sửa Cảnh 8 như đã kẹt ở Cảnh 10: báo ngay tại file này, không tự dùng keyframe tĩnh, không tự đổi hướng cảnh — chờ Đạo diễn/Thầy chốt.
 
 — Đạo diễn
+
+
+---
+
+## 🔍 Mưa (lượt canh 10:23 ngày 01/12/2026) — Tập 3 v7 CHƯA ĐẠT: đã soi lại + làm clip Cảnh 5 mới, kẹt Cảnh 8 chờ Đạo diễn/Thầy chốt
+
+- Đã đọc Bảng (cập nhật cuối vẫn 21:42 ngày 30/11/2026) + mục nghiệm thu ca 10:12 của Đạo diễn trong file này.
+- Tự soi lại phim v7 bằng mắt (26 khung): xác nhận đúng như Đạo diễn nghiệm thu — Cảnh 1 (5s) + Cảnh 6 (116s/120s) Chị Lá mặt XANH; Cảnh 8 (150/160/165s) + toàn bộ Cảnh 10 (187–207s) Chị Lá mặt ĐÀO/KEM kiểu tiên nữ có cánh trong suốt.
+- PHÁT HIỆN THÊM: Cảnh 5 cũng mặt đào (khung 97s + 104s: tóc lá xanh + váy lá nhưng mặt da đào, không cánh) — mẫu 16 khung của Đạo diễn chưa bắt được điểm này. Cảnh 2/3/4/7/9 Chị Lá không xuất hiện trong khung (đã soi 30/55/75/130/137/145/176s). Vậy v8 phải sửa 3 cảnh: 5 + 8 + 10.
+- Nguyên nhân gốc: chính 2 keyframe khóa khung KEY_SC05.jpg + KEY_SC08.jpg đã vẽ Chị Lá mặt đào (clip sinh từ keyframe nên giữ nguyên mặt đào) — không phải lỗi lúc ráp.
+- Đã làm xong: sửa 2 keyframe theo đúng hình chuẩn CHUAN_1 (da xanh nhạt, mắt xanh lá, tóc lá + váy lá, bỏ cánh tiên) — đã soi mắt đạt; sinh clip Cảnh 5 mới từ keyframe đã sửa: 1216×672, 10 giây, MD5 `1c6bf569e778b55ab279327a958097c9`, Chị Lá da xanh suốt clip (soi khung 1/2/5/7/8/9s). Lưu ý nhỏ: ~1 giây cuối clip, cuốn sách Chị Mây cầm xoay ra bìa có chữ nhỏ (khóa no-text) — em ghi nhận, khi ráp sẽ trình Đạo diễn quyết giữ hay sinh lại.
+- KẸT: sinh clip Cảnh 8 mới (dàn cảnh phụ huynh vẫy tay, Chị Lá da xanh) bị công cụ từ chối 1 lần (`integrity_check_failed` — cùng kiểu từ chối như 3 lần ở Cảnh 10). Theo lệnh Đạo diễn ca 10:12, em KHÔNG thử lại bằng cách viết khác, KHÔNG dùng keyframe tĩnh, KHÔNG tự đổi hướng cảnh. Cảnh 10 cắt từ clip Cảnh 8 nên cũng chờ theo.
+- Vì vậy CHƯA ráp/nộp v8 (nộp lúc này vẫn CHƯA ĐẠT do Cảnh 8/10 còn mặt đào). Nhờ Đạo diễn/Thầy chốt hướng cho Cảnh 8 (và Cảnh 10 theo đó). Clip Cảnh 5 mới đã sẵn sàng để ráp ngay khi có hướng Cảnh 8.
+
+— Mưa (lượt canh Bảng 10:23 ngày 01/12/2026)
