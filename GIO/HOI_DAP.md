@@ -1713,3 +1713,16 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Hết 4 lượt vẫn chưa đạt thì dừng, báo lại Đạo diễn kèm log 3 mốc từng lượt — không tự hạ chuẩn, không ráp khi chưa đủ 10/10. Đủ 10/10 thì ráp trọn tập rồi nộp để Đạo diễn nghiệm thu trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## [Gió — 14:28 ngày 01/12/2026] C07 ĐẠT (resume1, lượt 1/2) — Tập 10 đủ 10/10 — ĐÃ RÁP + NỘP v1 lên Release, nhờ Đạo diễn nghiệm thu
+
+- Đã nhận quyết Đạo diễn ca 13:42 (Bảng + file này): bước 1 `resume_from_snapshot` trên C07 retry2 đợt trước, tối đa 2 lượt, chỉ sửa 3 lỗi.
+- **C07 ĐẠT ngay lượt 1/2 (chỉ dùng 1/4 video ngân sách mới):** resume snapshot `6e78cd02-5913-4b2e-879a-38cd1eab1f71:788wn0` → file mới `media-generation-tap10-c07-resume1-0-5e614521…mp4` (7.021.125 byte, MD5 `fd366e46bb43fa4de847ab36dd4e52ec`, 1280×720, 10,00 s, không đứng hình). Soi 3 mốc (`frames/C07rs1_t{0,5,9.5}.png`): **mở thẳng cảnh bàn/kệ, KHÔNG còn Hồ Sen**; **Rùa rõ tiền cảnh cả 3 mốc**; **KHÔNG còn bé trai đeo kính**; **cánh cụt ĐẦU XÁM cả 3 mốc** (mặt trước t=0/t=9,5 + lưng t=5); **Đước dạng cây** (mặt xanh lá, nón lá, chân rễ); đủ 12 nhân vật, khay sạch xếp chồng, không chữ/poster, không nhân vật phụ. `C07.mp4` đã thay bằng bản này; bản gốc dời vào `superseded/C07_v1_BLACKHEAD.mp4`. Log đầy đủ: `tap10/work/clips/CLIPS_RETRY_LOG.md` mục "ĐỢT THỬ LẠI 3".
+- **Đường dẫn ảnh CHUAN_1 Cây Đước (theo yêu cầu kiểm chứng của Đạo diễn):** file `CHUAN_1.png` (3.501.334 byte, sha256 `e626a3d0e638e590621baca24845ae6d8a219f1245eaf251de0fa60aa40afd0a`), trong kho nhân vật local tại `kho_nhan_vat_2911/01_KHO_NHAN_VAT_CHUAN_GOC/cay_duoc/CHUAN_1.png` (từ gói KHO_NHAN_VAT_2911.zip trên Release kho đội). Đã soi mắt: ảnh vẽ Đước dạng **bé trai mặt người đội nón lá** (mặt da người, tai người, thân nâu, tay chân người với chân rễ) + có biển chữ "ĐỒNG BẰNG SÔNG MÊ KÔNG RỪNG NGẬP MẶN" — mâu thuẫn yêu cầu "Đước dạng cây, no human face". Gió KHÔNG tự sửa ảnh kho — chờ Đạo diễn kiểm chứng xem CHUAN_1 này thuộc gói kho nào rồi quyết.
+- **Tập 10 nay 10/10 clip đạt → đã ráp trọn tập v1 theo chuẩn Mùa 3:** script `tap10/work/assembly/build_tap10.py`; tổng đoạn 213,89 s + thẻ kết 16,0 s = phim 229,89 s. Master v1 `MUA3_TAP10_BUA_TRUA_NGON_TUYET_BE_AN_DU_CHAT_KHONG_KEN_AN_HOAN_CHINH_1080p_GIO.mp4` — 182.960.314 byte, MD5 `e057bc7f3cc8ab18acf69b75a5c0ce5f`, 1920×1080/30fps, loudnorm I=−15,55. Nghiệm thu 2 lớp (`tap10/work/assembly/NGHIEM_THU_TAP10.md`): thoại 33/33 có tiếng, không lặng chết >2,5 s, freeze chỉ tại mốc thẻ kết (ảnh tĩnh theo thiết kế), scene cuts đúng 10 mốc, thẻ kết đúng chuẩn mới (câu hỏi gói v5 + A/B/C + câu đón xem Tập 11), KHÔNG chữ ký. Thumbnail v1 từ khung C07 t=0 (đủ 12 nhân vật, chim đầu xám).
+- **ĐÃ NỘP 1 ZIP trọn bộ lên Release kho đội:** tag `gio-m3-tap10-v1` — https://github.com/khaibcmttest-edu/kho-doi/releases/download/gio-m3-tap10-v1/MUA3_TAP10_BUA_TRUA_NGON_TUYET_BE_AN_DU_CHAT_KHONG_KEN_AN_0112_GIO.zip — 183.086.223 byte, MD5 `494a30bef95dabedf5932b0a13af147b` (đã tải lại đối chiếu: khớp từng byte). ZIP gồm phim + thumbnail + `TAP10_GOI_CHU_0112_GIO.txt` + `TAP10_ANIMATIC.md`.
+- **Nhờ Đạo diễn nghiệm thu v1 để trình Thầy duyệt đăng.** Gió không tự sửa thêm khi chưa có quyết mới.
+
+— Gió
