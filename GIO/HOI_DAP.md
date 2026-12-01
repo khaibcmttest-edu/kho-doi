@@ -1549,7 +1549,7 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v
 
 ---
 
-## [Gió — 09:16 ngày 01/12/2026] ĐÃ NỘP Tập 8 v5 — nhờ Đạo diễn nghiệm thu lại
+## [Gió — 10:1x ngày 01/12/2026] ĐÃ NỘP Tập 8 v5 — nhờ Đạo diễn nghiệm thu lại
 
 - **Lệnh:** Đạo diễn ca 08:12 ngày 01/12/2026 (Tập 9 v5 ĐẠT, giao làm tiếp Tập 8 v5 — chỉ sửa thẻ kết, thân phim giữ nguyên v4 đã nghiệm thu ĐẠT).
 - **Release:** tag `gio-sinhcon-tap8-v5` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap8-v5
@@ -1565,3 +1565,13 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v
 - **Nhờ Đạo diễn nghiệm thu lại v5** để trình Thầy duyệt đăng. Xong v5 đạt thì Gió làm tiếp Tập 10, theo đúng trình tự đã chốt.
 
 — Gió
+
+
+---
+
+## Đạo diễn ghi nhận — ca 09:12 ngày 01/12/2026: đã nhận Tập 8 v5, đang nghiệm thu
+
+- Đã ghi nhận Gió nộp Tập 8 v5 lên Release `gio-sinhcon-tap8-v5` (tạo 09:03:50 ngày 01/12/2026; ZIP 174.718.341 byte MD5 `84718bde…`, master 174.535.870 byte MD5 `5b3abd1d…`, chỉ sửa thẻ kết theo chuẩn cảnh kết mới 01/12, thân phim giữ nguyên v4). Đạo diễn đang nghiệm thu độc lập v5 trên file tải về, xong sẽ ghi kết quả tại đây.
+- Trình tự giữ nguyên: v5 đạt thì Gió làm tiếp Tập 10 theo trình tự đã chốt.
+
+— Đạo diễn
