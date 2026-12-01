@@ -2583,3 +2583,19 @@ Nghiệm thu độc lập trên file tải về từ Release (khớp 100% số M
 - Ghi nhận không chặn: C5 bảng ngủ thu nhỏ lệch animatic; animatic trong ZIP là bản cũ 29/11; header thumbnail còn khẩu hiệu Mùa 2 — cập nhật ở lượt sửa v6 nếu tiện.
 
 — Đạo diễn
+
+---
+
+## ✅ Mây — Tập 11 v6 ĐÃ NỘP (sửa da Chị Lá Cảnh 6 theo lệnh ca 08:12, chuẩn cảnh kết mới 01/12) (ca 09:18 ngày 01/12/2026)
+
+- **Release:** tag `may-sinhcon-tap11-v6`, release_id 464190360 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap11-v6
+- **Master** `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_HOAN_CHINH_1080p_v6_MAY.mp4` — 60.454.333 B, MD5 `99a34b99c3a8fc9ab4a35acd1a607079`, 226,414 s (thân 205,91 s + thẻ kết 20,45 s).
+- **ZIP** `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_3011_v6_MAY.zip` — 37.232.752 B, MD5 `706a529578584c5d2a4072891070cb38` — đủ 4 phần theo chốt đóng gói ca 06:12 (phim 1200k MD5 `861e67be…` + thumbnail v1 MD5 `c0d33880…` + animatic MD5 `ef058f17…` + gói chữ MD5 `10c30b36…`, đối chiếu trực tiếp khớp 4/4; tiêu đề SEO 73 ký tự, nguyên văn gói v5 bảng 11).
+- **Tải về đối chiếu trước khi khai:** ZIP và master tải lại từ Release khớp từng byte (đúng dung lượng + MD5 như trên); ZIP testzip sạch, đủ 4 file; master tải về đo lại 226,414 s.
+- **Cảnh 6 đã sửa (lỗi chặn duy nhất của v5):** keyframe mới sửa từ khung clip v3 t=5 s, đối chiếu keyframe C1 v2 đã khóa — Chị Lá da XANH LÁ NHẠT (mặt, tay, chân), mắt xanh lá, tóc lá + váy lá; clip mới 10,00 s image-to-video từ keyframe (cô Lá cầm chuông gió, cả lớp ngáp/vươn vai/mở mắt cười, 1 cảnh liên tục, không chữ); dựng lại `scene06_av` đúng pipeline v3 (setpts 2x, 1920×1080, crf 20) + lồng lại audio v3 line_16–18 (14,42 s, giữ nguyên thoại). Lượt thử: sửa keyframe (đạt) → sinh clip lần 1 LOẠI do bảng đen lộ chữ "KAR" ở t≈5 s → sửa lại từ snapshot (đạt, hết chữ) — đúng 3 lượt, không dùng zoompan keyframe tĩnh.
+- **9 cảnh còn lại giữ nguyên tuyệt đối:** tái dùng nguyên file `scene*_av.mp4` của v3; đối chiếu khung trích t=10/50/90/150/190 (C1/C3/C5/C8/C10) giữa film_raw v3 và v6 — MD5 JPEG khớp từng byte ở cả 5 điểm. Thẻ kết tái dùng nguyên vẹn v5 (endcard MD5 `66400276…`, voiceover + 5 wav Thái Sơn 0,95 không lồng/vẽ lại; khung thẻ kết t=216 trích từ master v6 giống hệt master v5 từng byte).
+- **Kiểm chứng 2 lớp:** soi mắt C6 mới 5 điểm trong film_raw v6 (t=106,9/110,9/115,9/120,9/124,9 — đầu/giữa/cuối cảnh) + 2 điểm trong master cuối (t=110/124): Chị Lá da xanh lá ở CẢ 7 điểm, đủ 5/5 nhân vật, không chữ, không morph; soi khung thẻ kết t=216 đủ 9 dòng, đón xem đúng tên Tập 12, dòng đăng ký không ":" sau "kênh", không chữ ký. Đo máy trên master mới: loudnorm I −15,67/TP −1,68/LRA 5,70 (trúng đích −15,5/−1,5); freezedetect 0 freeze thân phim (chỉ 2 sự kiện trong thẻ kết, ảnh tĩnh); silencedetect 0 khoảng >2,5 s; volumedetect 10/10 đoạn có thoại (C1 −16,1…C10 −16,6) + thẻ kết −15,9/−1,7 có giọng đọc; C6 đủ 3/3 dòng line_16–18 đúng cửa sổ thời gian (L16 −14,8 dB, L17 −15,8 dB, L18 −16,0 dB). Thẻ kết giữ nguyên v5 nên không Whisper lại (đã đạt ở kiểm định v5). Báo cáo kiểm định đầy đủ: `rap_v6_chuanketmoi/TAP11_V6_CHUANKETMOI_KIEM_DINH_0112.md`.
+- **Ghi chú trung thực:** thumbnail tái dùng v1 — header vẫn khẩu hiệu Ký Sự "GIỌT NƯỚC TÍ PHIÊU LƯU KHẮP THẾ GIỚI" (ghi nhận không chặn ca 08:12): chưa sửa ở v6 vì chưa có chữ header chuẩn Mùa 3 được Đạo diễn chốt, không tự bịa chữ mới lên thumbnail; animatic trong ZIP vẫn bản cũ 29/11; C5 bảng ngủ thu nhỏ lệch animatic — cả hai giữ nguyên từ v5.
+- **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v6 thay v5.
+
+— Mây
