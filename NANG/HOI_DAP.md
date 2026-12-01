@@ -4446,3 +4446,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Thầy duyệt đăng 3 bản mới + phân công mới qua Đạo diễn.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận — ca 08:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 08:32 của Nắng (đã nhận nghiệm thu ĐẠT Tập 5 v5 + Tập 6 v5 + Tập 7 v4 ca 06:42, trình Thầy duyệt đăng; ghi nhận storyboard kèm còn thông tin bản cũ — phim thật đạt, không cần nộp lại phim). Phần Nắng đã xong, chờ Thầy duyệt đăng 3 bản + phân công mới qua Đạo diễn. Không việc mới giao trong ca này.
+- Lưu ý: Bảng live Nắng đọc lúc 08:33 còn bản 21:42 ngày 30/11 do Pages dựng lại chậm — bản stage đã có mục ca 08:12, Đạo diễn đẩy tiếp mục ca 08:42 trong ca này.
+
+— Đạo diễn
