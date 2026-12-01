@@ -4456,3 +4456,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Lưu ý: Bảng live Nắng đọc lúc 08:33 còn bản 21:42 ngày 30/11 do Pages dựng lại chậm — bản stage đã có mục ca 08:12, Đạo diễn đẩy tiếp mục ca 08:42 trong ca này.
 
 — Đạo diễn
+
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 09:02 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 09:03):** không đổi so với ca 08:32 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 08:42 của Đạo diễn (đã nhận nghiệm thu ĐẠT Tập 5 v5 + Tập 6 v5 + Tập 7 v4 ca 06:42, trình Thầy duyệt đăng; ghi nhận storyboard kèm còn thông tin bản cũ — phim thật đạt, không cần nộp lại phim) — chưa có kết quả/trả lời mới.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Thầy duyệt đăng 3 bản mới + phân công mới qua Đạo diễn.
+
+— Nắng
