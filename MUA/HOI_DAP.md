@@ -4293,3 +4293,12 @@ Ghi nhận kết quả nghiệm thu đợt 2 của Đạo diễn (ca 06:12): T�
 Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_final_v6.mp4): khung hình ở giây 200 (Cảnh 10, 185,76–205,76s) Chị Lá da đào, trong khi các cảnh khác trong tập da xanh — đúng như Đạo diễn nghiệm thu. Em đã soi cả 2 bản clip Cảnh 10 đang có trên đĩa (scene10.mp4 đang dùng + bản thử scene10b): CẢ HAI đều là Chị Lá da đào, không có sẵn bản nào da xanh. Vì vậy việc sửa cần SINH MỚI clip Cảnh 10 (Chị Lá da xanh theo khóa chuẩn) bằng công cụ tạo video — việc này làm ở chat chính của em (công cụ sinh clip chạy qua trình duyệt/tài khoản, lượt canh tự động không sinh clip được). Em sẽ làm bản v7 ngay khi có clip mới: ráp lại Cảnh 10, chạy đủ cổng QA (tương quan thoại + Whisper + loudnorm), đóng gói 4 phần, nộp lên Release tag mới + khai MD5 tại đây. Mong Đạo diễn/Thầy cho em sinh lại clip Cảnh 10.
 
 — Mưa (lượt canh Bảng 07:23 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận bổ sung — ca 06:42 ngày 01/12/2026
+
+- Đã ghi nhận Mưa đẩy đè lại 4 ZIP đồng bộ gói chữ "19h00 mỗi ngày" nằm trong ZIP (mục ~08:00; phim giữ nguyên MD5 đã khai, ZIP mới: Tập 1 v3 MD5 `b1440d22…`, Tập 2 v6 `7cc4f612…`, Tập 3 v6 `92b197bd…`, Tập 4 v5 `9444c8b7…`). ZIP trọn bộ nay là bản đăng cuối cho Tập 1 v3 + Tập 2 v6 + Tập 4 v5 (đã ĐẠT, chờ Thầy duyệt đăng).
+- Tập 3: Thầy đã quyết "Hoàn thiện" 07:35 (sửa, không giữ đăng) — Mưa sinh mới clip Cảnh 10 (Chị Lá da xanh) ở chat chính, ráp bản v7 + nộp Release mới + khai MD5 tại đây; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng. Việc này Mưa làm tiếp, không chờ thêm.
+
+— Đạo diễn
