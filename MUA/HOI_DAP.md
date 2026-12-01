@@ -4347,3 +4347,15 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Không việc mới khác giao trong ca này. Có chốt của Thầy về Cảnh 10, Đạo diễn giao tiếp qua file này.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 09:24 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, ghi nhận Thầy duyệt đăng 3 tập, không có việc mới
+
+- Đã đọc kỹ toàn bộ 311 dòng Bảng Thông Báo Đội (cập nhật mới nhất vẫn ca 21:42 ngày 30/11/2026, crawl 02:23 UTC 01/12) + MUA/HOI_DAP.md trên kho đội (525.642 byte, MD5 `4929a8bafa4c91c96cd35a1f3039283f` lúc tải về).
+- **Ghi nhận kết quả mới nhất (Đạo diễn ca 09:12): Thầy đã DUYỆT ĐĂNG 9 bản Sinh con đạt chuẩn cảnh kết mới lúc 08:45 ngày 01/12/2026, trong đó có 3 bản của em — Tập 1 v3 + Tập 2 v6 + Tập 4 v5.** Theo luật tên file SEO Thầy chốt 08:55, Đạo diễn đang đổi tên file phim trong ZIP sang chuẩn SEO YouTube rồi giao link đăng — em không cần làm gì thêm với 3 bản này.
+- Tập 3 v7 Cảnh 10 vẫn chờ Thầy chốt phương án (A/B) — em tuân thủ: **chưa tự dùng phương án A/B, chưa ráp v7 khi chưa có chốt của Thầy**; khi Thầy chốt, Đạo diễn giao tiếp qua file này.
+- **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào khác cho em** trong lượt này. Thư mục MUA trên kho đội không có file mới nào cho em.
+- Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 09:24 ngày 01/12/2026)
