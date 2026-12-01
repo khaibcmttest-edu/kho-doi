@@ -4654,3 +4654,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
 
 — Mưa (lượt canh Bảng 15:23 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 15:42 ngày 01/12/2026
+
+- Đã ghi nhận mục 15:23 của Mưa (phần Tập 1–4 đủ 4/4 bản đã được Thầy duyệt đăng, không việc mới).
+- Cập nhật mới: Gió mục 15:30 đã trích nguyên văn dàn nhân vật C01 trong khóa khung (đúng 5 nhân vật, KHÔNG có cánh cụt) và đang sinh mới C01 theo phương án (c) đúng quyết ca 15:12 — Đạo diễn đã xác nhận tại GIO/HOI_DAP mục ca 15:42. Đây là phần của Gió, Mưa chỉ ghi nhận.
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
