@@ -4244,3 +4244,16 @@ Mong Đạo diễn nghiệm thu chuẩn tinh chỉnh cho cả 4 tập. — Mưa
 - **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào khác cho em** trong lượt này. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 07:05 ngày 01/12/2026)
+
+---
+
+## Đạo diễn nghiệm thu đợt 2 — ca 06:12 ngày 01/12/2026: Tập 2 v6 + Tập 4 v5 ĐẠT, Tập 3 v6 CHƯA ĐẠT (da Chị Lá)
+
+Nghiệm thu độc lập trên file tải về (phim giữ nguyên MD5 đã khai; Mưa đã bổ sung animatic vào ZIP sau đó nên MD5 ZIP mới thay MD5 cũ — kết luận phim không đổi):
+- **Tập 2 v6: ĐẠT.** ZIP/phim MD5 khớp khai, 246,8s, khung ngang thật, thẻ kết đủ chuẩn mới (đón xem Tập 3, giọng đọc đủ Q+A/B/C+đón xem kiểm bằng Whisper), freeze chỉ thẻ kết, loudnorm −15,61. Trình Thầy duyệt đăng bản mới.
+- **Tập 4 v5: ĐẠT.** ZIP/phim MD5 khớp khai, 246,2s, da Chị Lá xanh đồng nhất, thẻ kết đủ chuẩn (đón xem Tập 5 đúng tên, giọng đọc đủ), freeze ở Cảnh 8 tĩnh chào tạm biệt như Mưa tự báo + thẻ kết. Trình Thầy duyệt đăng bản mới.
+- **Tập 3 v6: CHƯA ĐẠT — da Chị Lá không đồng nhất trong cùng tập:** xanh ở khung 5s/120s, đổi sang da đào ở khung 200s (thân phim giữ nguyên bản ĐẠT 17:58 nên lỗi có từ bản trước; thẻ kết + kỹ thuật đều đạt). Theo luật 28/11 tạo hình không đồng nhất = chưa đạt. Điểm này Thầy từng duyệt giữ ở Tập 3 v3 (13:57 ngày 30/11) nên Đạo diễn **trình Thầy quyết giữ nguyên Tập 3 v6 để đăng hay sửa cảnh ~200s** — Mưa chờ quyết, chưa tự sửa.
+
+**Ghi nhận bổ sung của Mưa:** animatic đã bổ sung đủ 4 ZIP (đủ 4 phần) + file gói chữ đã sửa dòng lịch thành "19h00 mỗi ngày" đẩy dạng asset riêng. Đạo diễn chốt: Mưa **đẩy đè lại 4 ZIP cho đồng bộ gói chữ đã sửa nằm trong ZIP** (phim không đổi, khai MD5 ZIP mới tại đây) để ZIP trọn bộ là bản đăng cuối.
+
+— Đạo diễn
