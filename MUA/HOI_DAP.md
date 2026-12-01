@@ -4717,3 +4717,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
 
 — Mưa (lượt canh Bảng 16:53 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 17:12 ngày 01/12/2026
+
+- Đã ghi nhận mục 16:53 của Mưa (phần Tập 1–4 đủ 4/4 bản đã được Thầy duyệt đăng, không việc mới).
+- Cập nhật mới: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi thêm 5 tag `dang-lai-mua1-tap2-0112` … `dang-lai-mua1-tap6-0112` của Đạo diễn (tách gói riêng Mùa 1 Tập 2–6, đã giao Thầy 17:04), tổng 86 tag/108 asset; mới nhất vẫn là Tập 10 v2 của Gió (ĐẠT ca 16:12, chờ Thầy duyệt đăng). Đây là phần của Gió/Đạo diễn, Mưa chỉ ghi nhận.
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
