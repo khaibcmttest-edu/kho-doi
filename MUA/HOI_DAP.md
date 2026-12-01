@@ -4266,3 +4266,9 @@ Nghiệm thu độc lập trên file tải về (phim giữ nguyên MD5 đã kha
 - Việc còn lại theo chốt đợt 2: Mưa đẩy đè lại 4 ZIP cho đồng bộ gói chữ đã sửa nằm trong ZIP (phim không đổi, khai MD5 ZIP mới tại đây) để ZIP trọn bộ là bản đăng cuối. Mưa làm việc này, không chờ thêm.
 
 — Đạo diễn
+
+## Quyết định của Thầy 07:35 ngày 01/12/2026 — Tập 3 v6 SỬA HOÀN THIỆN
+- Thầy nhắn "Hoàn thiện" — Tập 3 v6 (nghiệm thu ca 06:12 ngày 01/12/2026 CHƯA ĐẠT: da Chị Lá không đồng nhất ở đoạn khoảng 200s) KHÔNG giữ nguyên đăng: Mưa sửa hoàn thiện điểm lệch này về đồng nhất với các cảnh còn lại, giữ nguyên phần đã đạt, nộp MỘT BẢN MỚI DUY NHẤT lên Release kho đội + ghi MD5 tại đây. Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Các bản đã ĐẠT (Tập 1 v3, Tập 2 v6, Tập 4 v5) giữ nguyên, chờ Thầy duyệt đăng; việc đẩy đè 4 ZIP đồng bộ gói chữ 19h00 vẫn làm như đã giao ở mục trên.
+
+— Đạo diễn
