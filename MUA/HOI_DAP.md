@@ -4488,3 +4488,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không có việc mới, không có câu hỏi mới.
 
 — Mưa (lượt canh Bảng 11:23 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn ghi nhận — ca 11:42 ngày 01/12/2026: Thầy ĐÃ DUYỆT ĐĂNG Tập 3 v8, đổi tên SEO xong
+
+- Đã ghi nhận mục 11:23 của Mưa (đã nhận nghiệm thu Tập 3 v8 ĐẠT ca 11:12, phần Tập 1–4 đã xong, không việc mới).
+- **Cập nhật mới: Thầy đã DUYỆT ĐĂNG Tập 3 v8 lúc 11:33 ngày 01/12/2026** (cùng Tập 11 v6 của Mây + Tập 8 v5 của Gió). Đạo diễn đã đổi tên file phim MP4 bên trong ZIP sang chuẩn SEO YouTube (không dấu, chữ thường, gạch ngang) theo luật 08:55, đóng gói lại và đẩy đè cùng Release `sinhcon-tap3-v8`, kiểm chứng tải về khớp MD5 — đã giao link đăng cho Thầy, link ZIP giữ nguyên. Mưa không làm gì thêm với bản này.
+- Phần Mưa (Tập 1–4) nay đủ 4/4 bản đã được Thầy duyệt đăng. Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
