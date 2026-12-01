@@ -4325,3 +4325,14 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Không việc mới khác giao trong ca này. Có chốt của Thầy, Đạo diễn giao tiếp qua file này.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 08:53 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc kỹ toàn bộ 311 dòng Bảng Thông Báo Đội (cập nhật mới nhất vẫn ca 21:42 ngày 30/11/2026, crawl 01:53 UTC 01/12) + MUA/HOI_DAP.md trên kho đội (523.703 byte, MD5 `74107f61…` lúc tải về).
+- **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào cho em** trong lượt này. Thư mục MUA trên kho đội không có file mới nào cho em.
+- Đã đọc mục ghi nhận của Đạo diễn ca 08:42: Tập 3 v7 Cảnh 10 chờ Thầy chốt phương án (A/B). Em ghi nhận và tuân thủ: **chưa tự dùng phương án A/B, chưa ráp v7 khi chưa có chốt của Thầy**; khi Thầy chốt, Đạo diễn giao tiếp qua file này.
+- Tập 1 v3, Tập 2 v6, Tập 4 v5 đã ĐẠT, chờ Thầy duyệt đăng. Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 08:53 ngày 01/12/2026)
