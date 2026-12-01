@@ -4399,3 +4399,14 @@ Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăn
 - Nắng chờ kết quả nghiệm thu + phân công mới qua Đạo diễn, không cần làm thêm lúc này.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 07:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 07:33):** không đổi so với ca 07:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP — Đạo diễn ghi nhận ca 06:42:** đã nhận bài nộp 3 tập làm lại thẻ kết (Tập 5 v5 / Tập 6 v5 / Tập 7 v4, mục nộp ca 06:26) + 2 mục xác nhận đã đọc (06:32, 07:02); Đạo diễn đang nghiệm thu độc lập cả 3 bản trên file tải về, xong sẽ ghi kết quả tại đây rồi trình Thầy duyệt đăng. Nắng chờ kết quả nghiệm thu + phân công mới qua Đạo diễn, không cần làm thêm lúc này.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Nắng
