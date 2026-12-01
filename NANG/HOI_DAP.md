@@ -4729,3 +4729,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 15:02 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: Gió báo đợt thử lại v2 Tập 10 — C07 + C04 ĐẠT (Chị Lá da xanh đồng nhất), C01 chưa đạt hết 2/2 lượt (cánh cụt vẫn đầu đen), 9/10 clip đạt, chưa ráp v2 — Đạo diễn đã quyết hướng tiếp cho C01 tại GIO/HOI_DAP mục ca 15:12 (đối chiếu khóa khung C01 rồi sinh mới đúng dàn, không chấp nhận đầu đen). Đây là phần của Gió, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
