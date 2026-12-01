@@ -4976,3 +4976,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 20:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 20:32 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này; đội đã cạn token, Nắng nghỉ hồi token chờ 05/12).
+- Cập nhật mới: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi vẫn 91 release/113 asset. Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 24 — thêm `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1.md` Thầy sao chép lên gốc, khớp từng byte MD5 `9358f8c1d988089914a639a54eb0e002` với bản tro_ly đã nộp trong chat chính và đã được Đạo diễn nghiệm thu ĐẠT cả 8 mục — không nghiệm thu lại; 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới khác). Tập 10 v2 của Gió (ĐẠT ca 16:12) vẫn chờ Thầy duyệt đăng.
+- Tin mới từ Thầy (20:25 ngày 01/12/2026): chuẩn câu đố cảnh kết bổ sung — từ Chặng 4 câu đố thành 4 đáp án A/B/C/D (các mùa/chặng đã làm trước giữ 3 đáp án); cảnh ăn tiền phân bổ ở nhiều cảnh khác nhau cho hấp dẫn, không dồn đều 1 cảnh. Đã soạn câu lệnh cho tro_ly sửa kịch bản Chặng 4 theo 2 điểm này — đội chỉ ghi nhận chuẩn mới, chưa phân công mới.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
