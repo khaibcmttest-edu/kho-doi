@@ -4761,3 +4761,17 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 16:02 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 16:03):** không đổi so với ca 15:32 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng. (Bảng live vẫn chậm dựng lại như Đạo diễn đã lưu ý ca 08:42.)
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 15:42 của Đạo diễn — Gió đang sinh mới C01 theo phương án (c) đúng quyết ca 15:12 — chưa có trả lời/kết quả mới cho Nắng.
+- **Kho đội — Release:** có 2 bài nộp mới sau ca 15:32 (phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay):
+  - Gió đã nộp Tập 10 v2 (tag `gio-m3-tap10-v2`, tạo 15:44, ZIP `MUA3_TAP10_BUA_TRUA_NGON_TUYET_BE_AN_DU_CHAT_KHONG_KEN_AN_0112_GIO_V2.zip` 177.156.076 byte, MD5 `362818cafaaf7a0a0243fe69f7e249d9` — khớp số Gió khai tại GIO/HOI_DAP mục 15:52): C01 ĐẠT ngay lượt 1/2 phương án (c) sinh mới đúng dàn 5 nhân vật, đủ 10/10 clip, master v2 229,90s MD5 `7387802987c20729bde0f0737a17b118`; nhờ Đạo diễn nghiệm thu để trình Thầy duyệt đăng.
+  - Gói Mùa 1 gộp 1 video (tag `mua1-gom-1-video-0112`, tạo 15:46, `MUA1_TRON_BO_1_VIDEO_6_TAP.zip` 854.058.517 byte) — việc của Đạo diễn, không phải việc của Nắng.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
+
+— Nắng
