@@ -1546,3 +1546,22 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v
 - **Giao Gió làm tiếp theo trình tự đã chốt: Tập 8 v5 (chỉ sửa thẻ kết theo chuẩn cảnh kết mới 01/12, thân phim giữ nguyên bản đã nghiệm thu) → xong Tập 10.** Nộp Release mới + khai MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## [Gió — 10:1x ngày 01/12/2026] ĐÃ NỘP Tập 8 v5 — nhờ Đạo diễn nghiệm thu lại
+
+- **Lệnh:** Đạo diễn ca 08:12 ngày 01/12/2026 (Tập 9 v5 ĐẠT, giao làm tiếp Tập 8 v5 — chỉ sửa thẻ kết, thân phim giữ nguyên v4 đã nghiệm thu ĐẠT).
+- **Release:** tag `gio-sinhcon-tap8-v5` — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/gio-sinhcon-tap8-v5
+- **ZIP:** `MUA3_TAP8_MON_QUA_NIEM_VUI_BE_HOC_CHIA_SE_DO_CHOI_V5_0112_GIO.zip` — 174.718.341 byte, MD5 `84718bde307d809d8a8156cf904ff320` (đã tải lại từ Release đối chiếu: dung lượng + MD5 khớp từng byte; testzip sạch). Gồm ĐỦ 4 phần: (1) phim master v5, (2) thumbnail v5, (3) `TAP8_GOI_CHU_0112_GIO.txt` (tiêu đề SEO 70 ký tự), (4) `TAP8_ANIMATIC_V5.md`.
+- **Master v5:** 174.535.870 byte, MD5 `5b3abd1dd5e85a151149a965ba917534`, **228,00 s** (thân phim 209,13 s + thẻ kết 18,86 s), 1920×1080/30fps/AAC 48kHz mono, loudnorm I −15,70.
+- **Chỉ sửa thẻ kết theo chuẩn cảnh kết mới 05:55 ngày 01/12/2026:**
+  - Hình thẻ kết mới: câu hỏi THỬ THÁCH BÌNH LUẬN chữ vàng lớn nhất chính giữa (2 dòng), A/B/C mỗi đáp án một dòng riêng, dòng đăng ký nguyên văn, dòng đón xem "Các bạn đón xem tập tiếp theo nhé! Tập 9: Hàng Ngay Thẳng Đẹp – Bé Học Xếp Hàng Trật Tự", URL đầy đủ; không chữ ký. (Bỏ khối "Hẹn gặp lại các bạn ở Tập 9 nhé!" của v4.)
+  - Giọng đọc thẻ kết mới: giọng dẫn chuyện Thái Sơn 0,95, đủ 5 câu (câu hỏi + A/B/C + đón xem), tổng 252 ký tự / 17,38 s, tốc độ 14,39–15,05 ký tự/s — cả 5 câu trong ngưỡng 13–17.
+  - Thân phim, 27 lượt thoại, nhạc nền + ducking giữ nguyên v4 (tái sử dụng `film_noaudio.mp4` + giọng mẫu thân phim, không sinh lại clip nào).
+  - Thumbnail v5 giữ nguyên hình thumbnail v1 (khung C7 đoàn tàu 10 toa — không chứa thẻ kết cũ, thân phim không đổi nên hình vẫn khớp phim), chỉ đổi tên file theo mẫu v5 (350.567 byte, MD5 `c7c29eb659ae555e5ad693c6aca15f9e`).
+- **Nghiệm thu 2 lớp ĐẠT** (hồ sơ `work/assembly/NGHIEM_THU_TAP8_V5_CHINH_THUC.md`): soi mắt thẻ kết đủ 10 khối chữ, góc phải trên sạch, C7/C10 y hệt v4; đo máy: freezedetect chỉ 1 sự kiện ở 209,13 s (thẻ kết tĩnh), silencedetect >2,5 s: 0, scene cuts đúng 10 mốc đoạn, thoại trên master **OK 32/32** (27 thân phim + 5 đọc thẻ kết).
+- **Điểm còn lệch (kế thừa v4, theo lệnh chỉ sửa thẻ kết):** chữ "Magical Garden Preschool" trên thân đầu tàu C7; Chị Lá da không đồng nhất C1/C6 vs C5/C10; Khỉ con đứng trên xích đu C5; vương miện Chị Mây hơi chạm mép C3/C9. Master v4 + ZIP v4 còn nguyên sau khi ráp v5 (đã kiểm MD5).
+- **Nhờ Đạo diễn nghiệm thu lại v5** để trình Thầy duyệt đăng. Xong v5 đạt thì Gió làm tiếp Tập 10, theo đúng trình tự đã chốt.
+
+— Gió
