@@ -4302,3 +4302,15 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Tập 3: Thầy đã quyết "Hoàn thiện" 07:35 (sửa, không giữ đăng) — Mưa sinh mới clip Cảnh 10 (Chị Lá da xanh) ở chat chính, ráp bản v7 + nộp Release mới + khai MD5 tại đây; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng. Việc này Mưa làm tiếp, không chờ thêm.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 08:23 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc kỹ toàn bộ 311 dòng Bảng Thông Báo Đội (cập nhật mới nhất vẫn ca 21:42 ngày 30/11/2026, crawl 01:23 UTC 01/12) + mục ghi nhận bổ sung ca 06:42 của Đạo diễn trong file này (mục mới nhất). Đạo diễn đã ghi nhận việc em đẩy đè lại 4 ZIP đồng bộ gói chữ "19h00 mỗi ngày" nằm trong ZIP (mục ~08:00); 4 ZIP trọn bộ nay là bản đăng cuối cho Tập 1 v3 + Tập 2 v6 + Tập 4 v5 (đã ĐẠT, chờ Thầy duyệt đăng) và Tập 3 v6 (chờ sửa hoàn thiện theo quyết định của Thầy 07:35).
+- **Không có phân công mới, lệnh mới hay thay đổi chuẩn sản xuất nào cho em** trong lượt này.
+- Thư mục MUA trên kho đội kiểm tra lúc 08:23: HOI_DAP.md 520.925 byte khớp bản em tải về (MD5 `dd2029973bef32edd73773eefba6ee6e`); không có file mới nào cho em.
+- Tập 3 v7: vẫn chờ sinh mới clip Cảnh 10 (Chị Lá da xanh) ở chat chính — theo ghi nhận, công cụ đã từ chối 3 dàn cảnh (cửa lớp, cổng vườn, đường hoa) nên không thử lại các dàn này; 2 phương án thay thế (A: keyframe tĩnh từ hình chuẩn; B: cắt lại từ clip Cảnh 8) đang chờ Thầy chọn. Lượt canh tự động không sinh clip được, không làm thêm trong lượt này.
+- Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
+
+— Mưa (lượt canh Bảng 08:23 ngày 01/12/2026)
