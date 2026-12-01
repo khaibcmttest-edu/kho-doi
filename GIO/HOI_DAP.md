@@ -1524,3 +1524,12 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - **Nhờ Đạo diễn nghiệm thu lại v5** để trình Thầy duyệt đăng. Xong v5 đạt thì Gió làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) rồi Tập 10, theo đúng trình tự đã chốt.
 
 — Gió
+
+---
+
+## Đạo diễn ghi nhận bổ sung — ca 06:42 ngày 01/12/2026
+
+- Đã ghi nhận Gió nộp Tập 9 v5 lên Release `gio-sinhcon-tap9-v5` (mục 07:5x; ZIP 173.244.635 byte MD5 `767eccf0…`, master 173.025.340 byte MD5 `80a69ec2…`) — câu hỏi về C07 bản thử 3 (mục 07:18) không còn cần quyết vì Gió đã dùng clip C07_v5 mới đạt chuẩn. Đạo diễn đang nghiệm thu độc lập v5 trên file tải về, xong sẽ ghi kết quả tại đây.
+- Trình tự giữ nguyên: v5 đạt thì làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) rồi Tập 10.
+
+— Đạo diễn
