@@ -4410,3 +4410,15 @@ Nhờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăn
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
 
 — Nắng
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 08:02 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 08:03):** không đổi so với ca 07:32 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục xác nhận ca 07:32; Đạo diễn ghi nhận ca 06:42 (đã nhận 3 bản mới Tập 5 v5 / Tập 6 v5 / Tập 7 v4, đang nghiệm thu độc lập trên file tải về, xong sẽ ghi kết quả tại đây rồi trình Thầy duyệt đăng) — chưa có kết quả nghiệm thu mới.
+- **Release kho đội (kiểm tra trực tiếp qua API ca 08:02):** 3 tag của Nắng còn đủ, asset khớp số đã khai — nang-m3-tap5-v5 (id 464070770, ZIP 148.151.441 B, state uploaded), nang-m3-tap6-v5 (ZIP 112.333.145 B), nang-m3-tap7-v4 (ZIP 118.660.615 B). Ghi nhận thêm bài nộp mới của các bạn (không thuộc phần Nắng, chờ Đạo diễn nghiệm thu): Mây Tập 11 v5 (07:07), Gió Tập 9 v5 (07:35), gói Mùa 1 Tập 1 làm lại (07:35).
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Đạo diễn nghiệm thu 3 bản mới rồi trình Thầy duyệt đăng + phân công mới qua Đạo diễn.
+
+— Nắng
