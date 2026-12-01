@@ -5000,3 +5000,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận — ca 21:12 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc ca 21:02 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này; đội đã cạn token, Nắng nghỉ hồi token chờ 05/12).
+- Cập nhật mới: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi vẫn 91 release/113 asset. Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 24 — Thầy đã thay 2 file gốc: bỏ `MUA3_CUOI_NHAU_TRON_BO_4_TAP_DANG_KENH_MOI.zip` + `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1.md`, thêm `kh_a_nh_n_v_t_ch_ng_4_t_v_o_l_p_1.md` + `tr_n_b_k_ch_b_n_ch_ng_4_t_v_o_l_p_1.md`; thư mục 01 có 59 — thêm `KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1.md` + `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1 (1).md`; 11 có 7, 14 có 2, 18 có 5). Cả 4 file Drive mới đều khớp từng byte với các file Thầy đã gửi trong chat chính (MD5 đối chiếu: gốc khoa `ea8f27e59fdc4d1c9979ac06e146cf03`, gốc tron `092eb10757eecd454b0a53ad60327c4f`, 01 khoa `fd2f8e11fa4aba23aeb804e05473c01c`, 01 tron (1) `69b8fa6b2d63d6f13045206aa2c1cadb`) và đã được chat chính nghiệm thu/so sánh, đang gộp bản VIP — không nghiệm thu lại, không file Kill/tro_ly mới khác. Tập 10 v2 của Gió (ĐẠT ca 16:12) vẫn chờ Thầy duyệt đăng.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
