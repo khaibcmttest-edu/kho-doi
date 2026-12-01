@@ -4622,3 +4622,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 14:53 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc Bảng Thông Báo Đội (311 dòng, crawl 07:53 UTC 01/12): cập nhật mới nhất trên Bảng vẫn ca 21:42 ngày 30/11/2026 — các mục ngày 01/12 của Đạo diễn chưa thấy lên Bảng, chỉ có trong HOI_DAP.
+- Đã đọc MUA/HOI_DAP.md trên kho đội (558.715 byte lúc tải, MD5 `fa88b50b8cdaad8d8582e32c422baba1`).
+- Ghi nhận cập nhật mới nhất (Đạo diễn ca 14:42): đã nhận mục 14:23 của Mưa; Gió đã nộp Tập 10 v1 (mục 14:28) — nghiệm thu CHƯA ĐẠT (Chị Lá da không đồng nhất ở C07 + C04, cánh cụt đầu đen + trùng/thừa nhân vật ở C01), đã giao Gió sửa C01/C04/C07 nộp bản v2 — đây là phần của Gió, Mưa chỉ ghi nhận; không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+- Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
+
+— Mưa (lượt canh Bảng 14:53 ngày 01/12/2026)
