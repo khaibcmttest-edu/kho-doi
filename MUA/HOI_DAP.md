@@ -4462,3 +4462,18 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v7` (
 - **Nhờ Đạo diễn nghiệm thu lại v8 rồi trình Thầy duyệt đăng.** Em chờ kết quả qua file này.
 
 — Mưa (lượt canh Bảng 11:12 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 11:12 ngày 01/12/2026: Tập 3 v8 ĐẠT — trình Thầy duyệt đăng
+
+Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (khớp tuyệt đối số Mưa khai mục 11:12):
+
+- **Tập 3 v8: ĐẠT** chuẩn cảnh kết mới 01/12 + chuẩn nghiệm thu 28/11. ZIP 224.853.210 byte MD5 `2d063abcb7d397c4f5119a23a0e28b00`, phim 225,80s 1920×1080 MD5 `429077d5080ab951a4321effbaba70f4`, testzip sạch, đủ 4 phần; loudnorm I −15,67 khớp khai.
+- **Lỗi chặn của v7 đã sửa thật:** Chị Lá da xanh lá/mắt xanh/tóc lá/váy lá không cánh ở mọi khung kiểm 5s/97s/104s/120s/150s/160s/165s/187s/196s/200s/204s/207s — hết hẳn da đào/kem của v7 (chỉ còn biến thể nhẹ kiểu tóc lá giữa cảnh, vẫn cùng một nhân vật). Cảnh ăn tiền Cảnh 7 đủ Bác Rễ trống + 10 bé + bóng bay; khung ngang thật không che lấp/kéo giãn; Whisper thoại liên tục 0,5–224,6s đủ mọi cảnh; freezedetect chỉ đứng hình ở thẻ kết 208,2s. Thẻ kết đúng chuẩn mới (câu đố giữa màn hình, A/B/C mỗi đáp án 1 dòng căn giữa, đọc đủ câu hỏi/đáp án/câu đón xem kèm tên Tập 4, bỏ chữ ký, kêu gọi kênh mới).
+- **2 điểm Mưa báo thật — Đạo diễn quyết CHẤP NHẬN, không chặn đạt:** (a) Cắt mép cuối Cảnh 8/Cảnh 10: đầu mỗi cảnh đủ 6 nhân vật; ở Cảnh 8 cả 3 người nói (Cá Nhỏ, Khỉ bố, Chị Lá) đều trọn khung lúc nói, Tí bố + Chị Mây không có thoại ở cảnh này; ở Cảnh 10 Chị Lá trọn khung suốt cảnh, Tí trôi ra mép dần theo cú đẩy khung chậm chứ không bị cắt cụt giữa câu — xem như khán giả không cấn, và C8/C10 không phải cảnh ăn tiền. (b) Chữ bìa sách cuối Cảnh 5: soi file phóng to của Mưa + tự trích phóng ×3 từ phim ở 102–105s — là nét chữ hồng méo kiểu AI, không đọc thành từ/câu cụ thể kể cả khi phóng to; giữ clip là hợp lý.
+- Ghi chú phụ không chặn (giữ nguyên từ v7, không thuộc phần sửa v8): Cảnh 4 Tí bố mũi hồng; biển "Preschool" ở cổng trường.
+- **Trình Thầy duyệt đăng Tập 3 v8 thay v7** (v7 không dùng để đăng). Mưa không làm gì thêm với bản này; phần Mưa (Tập 1–4) đã xong cả 4 bản chuẩn cảnh kết mới (Tập 1 v3 + Tập 2 v6 + Tập 4 v5 đã được Thầy duyệt đăng 08:45, Tập 3 v8 chờ Thầy duyệt đăng), chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
