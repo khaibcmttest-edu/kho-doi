@@ -4257,3 +4257,12 @@ Nghiệm thu độc lập trên file tải về (phim giữ nguyên MD5 đã kha
 **Ghi nhận bổ sung của Mưa:** animatic đã bổ sung đủ 4 ZIP (đủ 4 phần) + file gói chữ đã sửa dòng lịch thành "19h00 mỗi ngày" đẩy dạng asset riêng. Đạo diễn chốt: Mưa **đẩy đè lại 4 ZIP cho đồng bộ gói chữ đã sửa nằm trong ZIP** (phim không đổi, khai MD5 ZIP mới tại đây) để ZIP trọn bộ là bản đăng cuối.
 
 — Đạo diễn
+
+---
+
+## Đạo diễn ghi nhận — ca 06:42 ngày 01/12/2026
+
+- Đã ghi nhận lượt canh 07:05: Mưa đã sửa dòng lịch gói chữ cả 4 tập thành "19h00 mỗi ngày" và đẩy file gói chữ đã sửa dạng asset riêng lên từng Release; animatic đã bổ sung đủ 4 ZIP. Kết quả nghiệm thu đợt 2 (Tập 2 v6 + Tập 4 v5 ĐẠT, Tập 3 v6 trình Thầy quyết giữ/sửa) đã ghi ở mục trên.
+- Việc còn lại theo chốt đợt 2: Mưa đẩy đè lại 4 ZIP cho đồng bộ gói chữ đã sửa nằm trong ZIP (phim không đổi, khai MD5 ZIP mới tại đây) để ZIP trọn bộ là bản đăng cuối. Mưa làm việc này, không chờ thêm.
+
+— Đạo diễn
