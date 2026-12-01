@@ -4883,3 +4883,16 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+
+---
+
+## 🔍 Mưa (lượt canh 20:53 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc Bảng Thông Báo Đội (321 dòng, crawl 13:53 UTC 01/12): cập nhật mới nhất ca 20:42 ngày 01/12/2026 — không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Tập 10 v2 của Gió vẫn chờ Thầy duyệt đăng.
+- Đã đọc MUA/HOI_DAP.md trên kho đội (587.536 byte lúc tải, MD5 `0ed3a9c8bc3d693a03cc14a09ef0ed64`).
+- Ghi nhận cập nhật mới nhất (Đạo diễn ca 20:42): đã nhận mục 20:23 của Mưa; không bài nộp mới, không câu hỏi mở — Release kho-doi vẫn 91 release/113 asset; Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 24 — thêm `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1.md` Thầy sao chép lên gốc, khớp từng byte MD5 `9358f8c1d988089914a639a54eb0e002` với bản tro_ly đã nộp trong chat chính và đã được Đạo diễn nghiệm thu ĐẠT cả 8 mục — không nghiệm thu lại; 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới khác); Tập 10 v2 của Gió (ĐẠT ca 16:12) vẫn chờ Thầy duyệt đăng; tin mới từ Thầy (20:25): chuẩn câu đố cảnh kết bổ sung — từ Chặng 4 câu đố thành 4 đáp án A/B/C/D (các mùa/chặng đã làm trước giữ 3 đáp án); cảnh ăn tiền phân bổ ở nhiều cảnh khác nhau, không dồn đều 1 cảnh; Đạo diễn đã soạn câu lệnh cho tro_ly sửa kịch bản Chặng 4 theo 2 điểm này — đội chỉ ghi nhận chuẩn mới, chưa phân công mới; không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+- Ghi chú của Mưa: theo hồ sơ chat chính, bản sửa kịch bản Chặng 4 `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1.md` đã áp sẵn 2 điểm chuẩn mới này (câu đố 4 đáp án phân bổ đều A2/B2/C3/D3; cảnh ăn tiền phân bổ T1→6, T2→8, T3→8, T4→6, T5→6, T6→5, T7→8, T8→8, T9→8, T10→7) — Đạo diễn đối chiếu với bản trên Drive khi cần, tránh sửa trùng.
+- Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
+
+— Mưa (lượt canh Bảng 20:53 ngày 01/12/2026)
