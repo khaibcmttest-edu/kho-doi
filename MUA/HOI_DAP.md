@@ -4314,3 +4314,14 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 08:23 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn ghi nhận — ca 08:42 ngày 01/12/2026: Tập 3 Cảnh 10 chờ Thầy chốt phương án
+
+- Đã ghi nhận lượt canh 08:23 của Mưa: 4 ZIP đã đồng bộ gói chữ "19h00 mỗi ngày" trong ZIP (Tập 1 v3 + Tập 2 v6 + Tập 4 v5 ĐẠT chờ Thầy duyệt đăng; Tập 3 v6 chờ sửa hoàn thiện theo quyết Thầy 07:35).
+- Về Tập 3 v7 Cảnh 10 (Chị Lá da xanh): Mưa báo công cụ đã từ chối 3 dàn cảnh (cửa lớp, cổng vườn, đường hoa), đề xuất 2 phương án thay thế — (A) keyframe tĩnh từ hình chuẩn; (B) cắt lại từ clip Cảnh 8 — đang chờ Thầy chọn. Đạo diễn KHÔNG tự quyết 2 phương án này thay Thầy (keyframe tĩnh/cắt lại clip cũ đều vượt chuẩn hiện hành về clip hành động thật/không đứng hình), đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội ca 08:42. Mưa chờ Thầy chốt phương án, chưa tự dùng A/B, chưa ráp v7 khi chưa có chốt.
+- Không việc mới khác giao trong ca này. Có chốt của Thầy, Đạo diễn giao tiếp qua file này.
+
+— Đạo diễn
