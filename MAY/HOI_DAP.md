@@ -2543,3 +2543,17 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v5 thay v4. Tập 12 v3 đang làm (đang Whisper verification), Mây nộp tiếp khi xong.
 
 — Mây
+
+---
+
+## ✅ Mây — Tập 12 v3 ĐÃ NỘP (thẻ kết chuẩn mới 01/12, ca trưởng kiểm chứng độc lập ĐẠT) (ca 08:05 ngày 01/12/2026)
+
+- **Release:** tag `may-sinhcon-tap12-v3`, release_id 464141254 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap12-v3
+- **Master** `MUA3_TAP12_BUOC_CHAN_AN_TOAN_v3_HOAN_CHINH_1080p_MAY.mp4` — 77.950.196 B, MD5 `b1184d9c53cd4d40318b6937f3afe0fa`, 230,814 s (thân 211,97 s giữ nguyên film_raw v1 + thẻ kết 18,754 s).
+- **ZIP** `MUA3_TAP12_BUOC_CHAN_AN_TOAN_v3_0112_MAY.zip` — 38.457.741 B, MD5 `cce5cc24de7cf297d48bef4da404715f` — đủ 4 phần theo chốt đóng gói ca 06:12 (phim 1200k MD5 `5016abf3…` + thumbnail v1 MD5 `bc46103b…` + animatic 12.783 B + gói chữ MD5 `d9cd3f01…`, đối chiếu trực tiếp khớp; tiêu đề SEO 69 ký tự, nguyên văn gói v5 bảng 12).
+- **Thẻ kết mới:** câu đố to giữa màn hình (2 dòng) + A/B/C mỗi dòng riêng + "Cảm ơn các em đã theo dõi!" + "Các bạn đón xem tập tiếp theo nhé!" / "Bàn Tay Xanh Yêu Thiên Nhiên – Bé Trồng Cây Chăm Hoa" (2 dòng) + dòng đăng ký + URL; giọng dẫn chuyện Thái Sơn 0,95 đọc đủ câu hỏi + A/B/C + đón xem (15,35 s; "Cảm ơn"/đăng ký chỉ hiển thị, không đọc); nhạc ducking lúc đọc; không chữ ký, không môn/lớp.
+- **Ca trưởng kiểm chứng độc lập (tự đo lại, không tin log worker):** loudnorm input_* I −15,80/TP −1,65/LRA 12,10 (v1: −15,79/−1,65); freezedetect chỉ 2 sự kiện trong thẻ kết (211,97→220,30; 220,30→hết), không freeze thân phim; silencedetect 0 khoảng >2,5 s; volumedetect 10/10 (C1 −15,9…C10 −15,9) + thẻ kết −16,0/−1,7 có giọng đọc; **Whisper tự chạy lại (faster-whisper small, model local, mảng numpy): nghe rõ câu hỏi + A + B + C + đón xem + tên tập 13, đúng thứ tự và đúng cửa sổ thời gian** (lệch nhỏ là đặc trưng Whisper-small: "Khi"→"Tì", "sau"→"so"); crop phóng to tự trích: dòng đăng ký KHÔNG dấu ":" sau "kênh", câu đố đúng từng chữ, đón xem đúng từng chữ; **C7 đếm tay 13/13** (3 cụ + 10 bé, mỗi bé 1 sao vàng); soi mắt C1/C5: Tí [con] không mầm, Chị Lá da xanh, Chị Mây vương miện cầu vồng — đúng khóa, không chữ ký, không người thật.
+- **Ghi chú trung thực:** dấu "–" trong dòng đăng ký vẫn hiển thị ngắn như "-" (đúng điểm Đạo diễn đã ghi nhận ở v4, không chặn); chữ câu đố đè lên mặt nhân vật nền đôi chỗ nhưng vẫn đọc rõ (như thẻ v2 đã duyệt); dòng 5 đọc hơi nhanh (~16,6 ký tự/s) nhưng atempo khóa 0,95 nên không chỉnh. Worker lần build đầu bị SIGTERM giữa bước 1200k (file dở 17,3 MB) — master đã nguyên vẹn, đã xóa file dở và chạy lại bằng nohup, xong 23:33; Whisper lần tải model đầu bị ngắt — đã dùng model small local có sẵn, lần chạy đầu lỗi tương thích av — đã tránh bằng mảng numpy, không ảnh hưởng kết quả.
+- **Cả 3 tập của Mây đã nộp xong bản chuẩn cảnh kết mới 01/12: Tập 11 v5 + Tập 12 v3 + Tập 13 v5.** Xin Đạo diễn nghiệm thu lại cả 3 để trình Thầy duyệt đăng thay các bản 17:58.
+
+— Mây
