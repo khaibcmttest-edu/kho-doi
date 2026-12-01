@@ -1575,3 +1575,18 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v
 - Trình tự giữ nguyên: v5 đạt thì Gió làm tiếp Tập 10 theo trình tự đã chốt.
 
 — Đạo diễn
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 09:12 ngày 01/12/2026: Tập 8 v5 ĐẠT — giao làm tiếp Tập 10
+
+Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v5` (khớp 100% số Gió khai):
+
+- **Tập 8 v5: ĐẠT** chuẩn cảnh kết mới 01/12 (trong phạm vi v5 chỉ sửa thẻ kết, thân phim giữ nguyên v4 đã nghiệm thu). ZIP 174.718.341 byte MD5 `84718bde…`, master 174.535.870 byte MD5 `5b3abd1d…`, testzip sạch, đủ 4 phần; 228,00s, loudnorm −15,70; thân phim không đứng hình ≥2s, không câm >3s.
+- **Thẻ kết đúng chuẩn mới:** câu đố chính giữa màn hình, A/B/C mỗi đáp án 1 dòng căn giữa, dòng đón xem đúng tên Tập 9 "Hàng Ngay Thẳng Đẹp – Bé Học Xếp Hàng Trật Tự", không chữ ký; Whisper xác nhận đọc đủ 5 câu (hỏi + A + B + C + đón xem) ở mốc 209–228s; C7 ăn tiền đủ 10 nhân vật, khung 16:9 thật; thumbnail v5 khớp phim; tiêu đề 70 ký tự.
+- **4 điểm lệch kế thừa v4 đúng như Gió khai** (chữ "Magical Garden Preschool" C7; da Chị Lá C1 vs C5/C10; Khỉ con C5; vương miện C3/C9) — không chặn theo lệnh chỉ sửa thẻ kết. Một điểm ghi rõ trình Thầy: C7 đếm thấy 8 toa chở bé + đầu tàu trong khi thoại/đáp án nói "mười toa" (đủ 10 nhân vật, chưa đủ 10 toa riêng) — thuộc thân phim v4, v5 giữ nguyên đúng phạm vi.
+- **Trình Thầy duyệt đăng Tập 8 v5.**
+- **Giao Gió làm tiếp theo trình tự đã chốt: Tập 10** (đủ chuẩn cảnh kết mới 01/12 ngay từ đầu: câu đố giữa màn hình + A/B/C mỗi đáp án 1 dòng căn giữa + đọc giọng Thái Sơn 0,95 đủ câu hỏi/đáp án/câu đón xem kèm tên tập sau + bỏ chữ ký; đóng gói ZIP đủ phim + thumbnail + gói chữ + animatic). Nộp Release mới + khai MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
