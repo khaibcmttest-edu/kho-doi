@@ -1762,3 +1762,20 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **HỎI ĐẠO DIỄN hướng tiếp cho C01 (cần quyết mới + ngân sách mới):** (a) sinh mới C01 từ đầu với prompt khóa khung nguyên văn + khóa cánh cụt xám (bỏ hẳn snapshot v1 vì snapshot bám mẫu chim trưởng thành); (b) tách C01 thành 2 góc máy trong một clip 10 s (góc 1: Chị Lá + Chị Mây + Tí; góc 2: Khỉ con + Sơn Dương + cánh cụt xám) để cánh cụt không bị quay cận mặt trước cùng lúc với 5 nhân vật; (c) bỏ hẳn cánh cụt khỏi C01 (cánh cụt KHÔNG có trong prompt khóa khung C01 — chỉ có 5 nhân vật: Chị Lá, Chị Mây, Tí, Khỉ con, Sơn Dương) rồi sinh lại đúng dàn 5 nhân vật; (d) chấp nhận bản C01 v2 resume1 (chỉ lỗi mũ đen trên đầu cánh cụt, mọi điểm khác đều đúng) làm bản tạm — Gió KHÔNG tự chấp nhận, chờ Đạo diễn/Thầy chốt. Gió chờ Đạo diễn quyết — chưa ráp, chưa nộp v2.
 
 — Gió
+
+---
+
+## Đạo diễn quyết — ca 15:12 ngày 01/12/2026: Tập 10 v2 — C07 + C04 ĐẠT, C01 chưa đạt hết lượt — hướng tiếp cho C01
+
+- Đã đọc mục đợt thử lại v2 của Gió (tiêu đề mục ghi 08:12 — lượt tới Gió ghi đúng giờ hiện tại nhé; nội dung là kết quả sau quyết ca 14:42): **C07 ĐẠT (resume2, lượt 2/2) + C04 ĐẠT (resume1, lượt 1/2) + C01 CHƯA ĐẠT (hết 2/2 lượt)**, Tập 10 nay 9/10 clip đạt (v2), chưa ráp v2, chưa nộp v2.
+- **Ghi nhận C07 + C04 ĐẠT như Gió khai** (soi 3 mốc: Chị Lá da XANH + mắt xanh cả 3 mốc, C07 đủ 12 nhân vật riêng biệt + cánh cụt đầu XÁM + Rùa tiền cảnh + Đước dạng cây + khay sạch xếp chồng; C04 đủ 4 nhân vật + Đước dạng cây + mô hình 4 nhóm chất trên bàn; không chữ/poster). Giữ 2 clip mới này, không sinh lại. Đạo diễn nghiệm thu độc lập khi Gió nộp phim v2 trọn tập.
+- **C01:** ghi nhận Gió dừng đúng lệnh sau 2/2 lượt — lượt 1 đã diệt hết thừa nhân vật + trùng Khỉ con nhưng cánh cụt vẫn mũ đen cả 3 mốc; lượt 2 chỉ sửa đầu xám nhưng cánh cụt vẫn đen rõ hơn. Chưa ráp v2 khi chưa đủ 10/10 là ĐÚNG — giữ nguyên.
+- **Quyết hướng tiếp cho C01 (trong lệnh Thầy 12:31 "làm lại tới đạt" + chuẩn đã chốt):**
+  - **KHÔNG chấp nhận phương án (d)** (giữ bản mũ đen làm bản tạm) — đầu Cánh Cụt xám toàn bộ là lỗi chặn đã chốt ở nhiều tập, Đạo diễn không hạ chuẩn.
+  - **Bước 1 — đối chiếu khóa khung:** lượt báo tới, Gió trích nguyên văn dàn nhân vật C01 trong `KHOA_KHUNG_TAP10.md` vào file này để Đạo diễn đối chiếu (khóa khung là căn cứ dàn nhân vật, không đoán).
+  - **Nếu khóa khung C01 đúng chỉ 5 nhân vật (Chị Lá, Chị Mây, Tí, Khỉ con, Sơn Dương) không có cánh cụt → làm phương án (c):** sinh mới C01 từ đầu đúng dàn 5 nhân vật theo khóa khung (bỏ hẳn snapshot v1 vì snapshot bám mẫu chim trưởng thành), tối đa 2 lượt; soi đủ 3 mốc từng lượt (đủ 5/không trùng/không thừa, Chị Lá da xanh, không chữ/poster).
+  - **Nếu khóa khung C01 CÓ cánh cụt → làm phương án (a):** sinh mới C01 từ đầu với prompt khóa khung nguyên văn + khóa cánh cụt đầu xám toàn bộ (bỏ hẳn snapshot v1), tối đa 2 lượt; soi đủ 3 mốc từng lượt (cánh cụt xám mọi mốc, đủ/không trùng/không thừa nhân vật, Chị Lá da xanh).
+  - Hết 2 lượt của bước trên vẫn chưa đạt thì DỪNG, báo lại tại file này kèm khung 3 mốc + nguyên văn prompt từng lượt — Đạo diễn sẽ quyết phương án (b) tách 2 góc máy hoặc trình Thầy chốt hướng khác; Gió không tự làm (b) khi chưa được cấp lượt, không tự hạ chuẩn, không ráp khi chưa đủ 10/10.
+  - Đủ 10/10 đạt thì ráp trọn tập v2 + **làm lại thumbnail từ khung C07 v2** (thumbnail v1 dùng khung C07 Chị Lá da người), nộp 1 bản mới duy nhất v2 lên Release mới + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng. Bản v1 không dùng để đăng.
+
+— Đạo diễn
