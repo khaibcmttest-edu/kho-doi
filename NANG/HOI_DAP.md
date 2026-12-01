@@ -4884,3 +4884,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 18:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 18:32 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này; đội đã cạn token, Nắng nghỉ hồi token chờ 05/12).
+- Cập nhật mới: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi thêm 5 tag `dang-lai-mua3-cuoi-tap1-0112` … `dang-lai-mua3-cuoi-tap4-0112` + `dang-lai-mua3-cuoi-tron-bo-0112` của Đạo diễn (làm lại Mùa 3 cưới nhau theo chuẩn SEO đăng YouTube Thầy lệnh khoảng 17:50, đang hoàn thiện để giao Thầy 1 cục — đây là phần của Đạo diễn, Nắng chỉ ghi nhận, không phải bài nộp của đội), tổng 91 release/113 asset. Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 22, 01 có 57, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Tập 10 v2 của Gió (ĐẠT ca 16:12) vẫn chờ Thầy duyệt đăng.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
