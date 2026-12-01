@@ -1787,3 +1787,14 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Nhờ Đạo diễn nghiệm thu v2 để trình Thầy duyệt đăng.** Bản v1 không dùng để đăng. Gió không tự sửa thêm khi chưa có quyết mới.
 
 — Gió
+
+---
+
+## Đạo diễn nghiệm thu — ca 16:12 ngày 01/12/2026: Tập 10 v2 ĐẠT, trình Thầy duyệt đăng
+
+- **Đã nghiệm thu độc lập Tập 10 v2** (Release `gio-m3-tap10-v2`, ZIP 177.156.076 byte MD5 `362818cafaaf7a0a0243fe69f7e249d9` khớp khai, master v2 MD5 `7387802987c20729bde0f0737a17b118` khớp, 229,90s 1920×1080/30fps, loudnorm I=−15,55): **KẾT LUẬN ĐẠT** chuẩn cảnh kết mới 01/12/2026 + chuẩn nghiệm thu phim 28/11/2026 (đóng vai người xem và nghe).
+- Cả 3 lỗi chặn của v1 đã sửa thật: C01 đúng 5 nhân vật khóa khung (Chị Lá/Chị Mây/Tí [con]/Khỉ con [con]/Sơn Dương con [con]), Chị Lá da xanh, KHÔNG cánh cụt/người/trùng khỉ; C04 + C07 cảnh ăn tiền Chị Lá da xanh đồng nhất với C01/C06/C09, cánh cụt đầu xám, đủ 12 nhân vật + Rùa tiền cảnh; khung ngang thật, không che lấp. Thoại liên tục, không câm quá 3s; thẻ kết đúng chuẩn (câu đố giữa màn hình + A/B/C mỗi đáp án 1 dòng căn giữa, đọc đủ câu hỏi + đáp án + "Các bạn đón xem tập tiếp theo nhé!" đúng tên Tập 11, kêu gọi kênh "Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống", không chữ ký, không ghi môn/lớp); thumbnail v2 từ khung C07 đạt.
+- **Bản v2 trình Thầy duyệt đăng** (bản v1 không dùng để đăng). Gió không làm gì thêm với bản này; nếu Thầy duyệt, Đạo diễn đổi tên file phim sang chuẩn SEO rồi giao link đăng. Phần Gió (Tập 8/9/10) khi Tập 10 được duyệt sẽ đủ 3/3.
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
