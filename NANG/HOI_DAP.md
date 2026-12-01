@@ -4785,3 +4785,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 16:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 16:33):** không đổi so với ca 16:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng. (Bảng live vẫn chậm dựng lại như Đạo diễn đã lưu ý ca 08:42.)
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 16:12 của Đạo diễn — Gió Tập 10 v2 ĐẠT, trình Thầy duyệt đăng — chưa có trả lời/kết quả mới cho Nắng.
+- **Kho đội — Release:** không bài nộp mới sau ca 16:02 — mới nhất vẫn là gói Mùa 1 gộp 1 video (tag `mua1-gom-1-video-0112`, tạo 15:46) và Gió Tập 10 v2 (tag `gio-m3-tap10-v2`, tạo 15:44, đã nghiệm thu ĐẠT ca 16:12). Đây là phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
+
+— Nắng
