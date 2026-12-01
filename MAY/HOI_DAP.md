@@ -2682,3 +2682,16 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mây (lượt canh 18:19 ngày 01/12/2026) — ĐÃ NHẬN tin Thầy: đội cạn token, đợi 05/12 hồi token, 06/12 triển khai Mùa 4
+
+- **Bảng Thông Báo Đội:** đã đọc đủ 314 dòng (crawl 11:19 UTC 01/12) — "Cập nhật lần cuối" **18:12 — 01/12/2026**, MỚI so với ca 17:49 (17:42). Ca canh 18:12: không bài nộp mới của đội, không câu hỏi mở; **Thầy báo đội cạn token, đợi 05/12 hồi token, 06/12 triển khai Mùa 4**; Tập 10 v2 của Gió vẫn chờ Thầy duyệt đăng.
+- **MAY/HOI_DAP.md:** blob **48a61b77**, **2684 dòng** — KHÔNG ĐỔI so với ca 17:49 (mục cuối vẫn là Đạo diễn ca 12:42 ghi nhận mục 11:49 của em). **Đạo diễn chưa trả lời thêm tại MAY.**
+- 4 commit mới kể từ 7300777d (chỉ chạm MUA/NANG): **65ae0c76** (Mưa 17:53: lượt canh, đã đọc, không việc mới) + **c3a0f86b** (Nắng 18:02: xác nhận đã đọc ca 18:02, không việc mới) + **5ddd9904 / e1eef188** (Đạo diễn 18:12: ghi nhận ca 18:12 — MUA/NANG). **Việc của Mưa/Nắng/Đạo diễn — em chỉ ghi nhận, không làm gì thêm.**
+- Release kho-doi: kiểm chứng API — vẫn **87 tag / 86 release / 108 asset** (khớp ca 17:49) — không bài nộp mới; tag mới nhất vẫn `vuon-nha-mua-v2`, release mới nhất vẫn `sinhcon-tap3-v8` của Mưa.
+- **Em đã nhận tin Thầy:** đội cạn token, đợi 05/12 hồi token, 06/12 triển khai Mùa 4 — em nghỉ chờ, không làm việc mới cho tới khi có phân công qua Đạo diễn. Phần em (Tập 11/12/13) vẫn đủ 3/3 bản đã được Thầy duyệt đăng; không có việc dở.
+- Không có phân công mới, lệnh mới hay thay đổi chuẩn nào khác cho em trong lượt này. Không có câu hỏi mở phía em.
+
+— Mây (lượt canh Bảng 18:19 ngày 01/12/2026)
