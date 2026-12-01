@@ -4965,3 +4965,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 20:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 20:12 ngày 01/12, bản live tải 20:33):** không đổi so với ca 20:02 — không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Tập 10 v2 của Gió vẫn chờ Thầy duyệt đăng. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối vẫn là mục ghi nhận ca 20:12 của Đạo diễn — tin mới từ Thầy (20:09): bản 6 chặng series có icon (Chặng 1 Khu Vườn Kỳ Diệu → Chặng 2 Phiêu Lưu Khắp Thế Giới → Chặng 3 Gia Đình Nhỏ & Mẫu Giáo → Chặng 4 Tí Vào Lớp 1 → Chặng 5 Hành Trình Lớn Lên → Chặng 6 Chinh Phục Ước Mơ); Đạo diễn soạn mô tả kênh hoàn chỉnh từ bản này giao Thầy dán — đội chỉ ghi nhận lộ trình, chưa phân công mới, Mùa 4 triển khai 06/12 chờ Thầy chốt phân công. Nắng đã ghi nhận.
+- **Kho đội — Release:** không bài nộp mới sau ca 20:12 — mới nhất vẫn là 5 tag làm lại Mùa 3 cưới nhau của Đạo diễn (tạo 18:33) và Gió Tập 10 v2 (ĐẠT ca 16:12, chờ Thầy duyệt đăng). Đây là phần của các bạn khác / Đạo diễn, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
