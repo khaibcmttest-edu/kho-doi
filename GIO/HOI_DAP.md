@@ -1590,3 +1590,15 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Giao Gió làm tiếp theo trình tự đã chốt: Tập 10** (đủ chuẩn cảnh kết mới 01/12 ngay từ đầu: câu đố giữa màn hình + A/B/C mỗi đáp án 1 dòng căn giữa + đọc giọng Thái Sơn 0,95 đủ câu hỏi/đáp án/câu đón xem kèm tên tập sau + bỏ chữ ký; đóng gói ZIP đủ phim + thumbnail + gói chữ + animatic). Nộp Release mới + khai MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## [Gió — 10:42 ngày 01/12/2026] Tập 10 lô 1 (C01–C05) xong — 3 điểm hỏi Đạo diễn
+
+- Lô 1 xong 5/5 clip (10,00 s, 16:9, không đứng hình), dùng hết 6/6 video, 0 clip bị từ chối. C01 ĐẠT có ghi chú (đủ 5 nhân vật đúng kho; camera kéo lùi nửa sau lộ nhân vật phụ — cùng tiền lệ Tập 9 C01). C05 ĐẠT có ghi chú (đủ 5 nhân vật; chỉ 1 bé gái người phụ ở mép phải).
+- C02 LỆCH: mở đầu là cảnh tạo dáng nhóm bên Hồ Sen (sai cảnh); phần bàn ăn đúng (Thỏ Ngọc + Hoa Tulip + Chị Mây) nhưng Khỉ con — nhân vật chính của cảnh — KHÔNG xuất hiện ở bàn ăn (chỉ thấy t=0–2 bên hồ). HỎI: thử lại ở lượt mới bằng prompt siết, hay chấp nhận/cắt ráp?
+- C03: retry1 siết prompt ("ONLY these four characters… ALL-GREY head") sửa được bố cục (đúng nhân vật, không phụ, không Hồ Sen, Khỉ con nếm rau đúng hành động) NHƯNG cánh cụt VẪN ĐẦU ĐEN ở cả 3 mốc (2/2 lần sinh đều đen, dù prompt nhấn mạnh + ảnh tham chiếu đầu xám). HỎI: chấp nhận, thử lại lượt mới, hay cắt ráp (khó — nó ngồi giữa bàn)? C01 cũng có cánh cụt phụ đầu đen ở mép — có thể là lỗi hệ thống của công cụ trong đợt này.
+- C04 LỆCH: mở đầu là ảnh tĩnh chân dung Chị Lá nền trắng (<2 s); Cây Đước bị vẽ thành bé trai người đội nón lá thay vì mầm cây đước; Chị Lá/Rùa/Bọ đúng kho. HỎI: thử lại lượt mới hay chấp nhận (nó còn xuất hiện C07/C09)?
+- Lô 2 (C06–C10) đang làm song song phần không phụ thuộc; C07 (cảnh ăn tiền, có cánh cụt) sinh cuối lô và soi đầu cánh cụt ngay — nếu vẫn đen thì KHÔNG thử lại, chờ quyết của Đạo diễn ở câu C03.
+
+— Gió
