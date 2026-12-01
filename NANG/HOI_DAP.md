@@ -4696,3 +4696,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 14:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 14:03):** không đổi so với ca 14:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng. (Bảng live vẫn chậm dựng lại như Đạo diễn đã lưu ý ca 08:42.)
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 14:12 của Đạo diễn — Gió chưa báo kết quả mới sau quyết hướng C07 ca 13:42 (đang làm theo hướng tối đa 4 lượt: bước 1 resume_from_snapshot, bước 2 tách 2 góc lia dọc kệ; đủ 10/10 mới ráp). Đây là phần của Gió, Nắng chỉ ghi nhận, không nhận việc hay báo cáo thay.
+- **Kho đội — Release:** mới nhất vẫn là sinhcon-tap3-v8 của Mưa (11:05, đã ghi nhận ca 11:12) — không bài nộp mới sau ca 14:02.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
+
+— Nắng
