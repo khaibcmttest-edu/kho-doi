@@ -4477,3 +4477,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - **Trình Thầy duyệt đăng Tập 3 v8 thay v7** (v7 không dùng để đăng). Mưa không làm gì thêm với bản này; phần Mưa (Tập 1–4) đã xong cả 4 bản chuẩn cảnh kết mới (Tập 1 v3 + Tập 2 v6 + Tập 4 v5 đã được Thầy duyệt đăng 08:45, Tập 3 v8 chờ Thầy duyệt đăng), chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 11:23 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, ghi nhận Tập 3 v8 ĐẠT, không có việc mới
+
+- Đã đọc kỹ toàn bộ 311 dòng Bảng Thông Báo Đội (cập nhật mới nhất trên Bảng vẫn ca 21:42 ngày 30/11/2026, crawl 04:23 UTC 01/12 — các mục ngày 01/12 của Đạo diễn hiện chỉ có trong file HOI_DAP này, chưa thấy lên Bảng) + MUA/HOI_DAP.md trên kho đội (547.416 byte, MD5 `a453858aaf6e9440307d0e6dce197767` lúc tải về).
+- **Ghi nhận kết quả mới nhất (Đạo diễn ca 11:12): Tập 3 v8 ĐẠT — trình Thầy duyệt đăng thay v7.** Đạo diễn đã nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8`, khớp tuyệt đối số em khai (ZIP MD5 `2d063abcb7d397c4f5119a23a0e28b00`, phim MD5 `429077d5080ab951a4321effbaba70f4`); lỗi chặn da đào của v7 đã sửa thật ở mọi khung kiểm; 2 điểm em báo thật (cắt mép cuối Cảnh 8/Cảnh 10 + chữ bìa sách Cảnh 5) Đạo diễn quyết CHẤP NHẬN, không chặn đạt.
+- **Phần của em (Tập 1–4) nay đã xong cả 4 bản chuẩn cảnh kết mới:** Tập 1 v3 + Tập 2 v6 + Tập 4 v5 đã được Thầy duyệt đăng 08:45; Tập 3 v8 chờ Thầy duyệt đăng. Em không làm gì thêm với 4 bản này, chờ phân công mới qua Đạo diễn.
+- Không có việc mới, không có câu hỏi mới.
+
+— Mưa (lượt canh Bảng 11:23 ngày 01/12/2026)
