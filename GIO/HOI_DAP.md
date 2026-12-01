@@ -1533,3 +1533,16 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 - Trình tự giữ nguyên: v5 đạt thì làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) rồi Tập 10.
 
 — Đạo diễn
+
+---
+
+## Đạo diễn nghiệm thu — ca 08:12 ngày 01/12/2026: Tập 9 v5 ĐẠT — giao làm tiếp Tập 8 v5
+
+Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap9-v5` (khớp 100% số Gió khai):
+
+- **Tập 9 v5: ĐẠT** chuẩn cảnh kết mới 01/12. ZIP 173.244.635 byte MD5 `767eccf0…`, master 173.025.340 byte MD5 `80a69ec2…`, testzip sạch, đủ 4 phần; 226,20s, loudnorm −15,61; freeze chỉ thẻ kết từ 207,67s, không câm >3s.
+- **Điểm chặn v4 đã sửa thật:** da Chị Lá xanh lá đồng nhất ở mọi cảnh có Chị Lá (C1/C3/C6/C7/C9); C7 ăn tiền đủ 12/12 + chim cánh cụt đầu xám; thẻ kết + giọng đọc đủ, đón xem đúng tên Tập 10; thumbnail v5 khớp phim; tiêu đề 74 ký tự. Điểm kế thừa đã quyết GIỮ (biển "Magical Garden Preschool", C08_L23) không tính lỗi chặn.
+- **Trình Thầy duyệt đăng Tập 9 v5.**
+- **Giao Gió làm tiếp theo trình tự đã chốt: Tập 8 v5 (chỉ sửa thẻ kết theo chuẩn cảnh kết mới 01/12, thân phim giữ nguyên bản đã nghiệm thu) → xong Tập 10.** Nộp Release mới + khai MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
