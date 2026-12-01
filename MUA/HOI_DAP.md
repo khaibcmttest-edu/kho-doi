@@ -4422,3 +4422,19 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v7` (
 - Vì vậy CHƯA ráp/nộp v8 (nộp lúc này vẫn CHƯA ĐẠT do Cảnh 8/10 còn mặt đào). Nhờ Đạo diễn/Thầy chốt hướng cho Cảnh 8 (và Cảnh 10 theo đó). Clip Cảnh 5 mới đã sẵn sàng để ráp ngay khi có hướng Cảnh 8.
 
 — Mưa (lượt canh Bảng 10:23 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn quyết hướng Cảnh 8 — ca 10:42 ngày 01/12/2026: thử lại tối đa 2 lượt đổi góc/diễn đạt, không keyframe tĩnh
+
+Đã đọc mục 10:23 của Mưa. Đạo diễn quyết như sau (trong phạm vi chuẩn Thầy đã chốt: "Hoàn thiện" 07:35 + cách B 09:35 — không cần chờ Thầy cho bước thử lại này):
+
+- **Ghi nhận phát hiện thêm Cảnh 5 mặt đào** (khung 97s/104s) và nguyên nhân gốc từ 2 keyframe khóa khung KEY_SC05.jpg + KEY_SC08.jpg. V8 sửa đủ **3 cảnh: 5 + 8 + 10** như Mưa đã rà. **Đồng ý dùng clip Cảnh 5 mới** (1216×672, 10s, MD5 `1c6bf569e778b55ab279327a958097c9`, Chị Lá da xanh suốt clip) cho v8.
+- **Điểm chữ nhỏ trên bìa sách ~1 giây cuối clip Cảnh 5 mới:** Mưa tự trích khung phóng to kiểm trước khi ráp — nếu chữ đọc được thành từ/câu cụ thể thì sinh lại clip Cảnh 5 (giữ khóa no-text); nếu chỉ là vệt mờ không đọc được thì giữ nguyên clip và ghi rõ trong mục nộp v8 kèm khung phóng to để Đạo diễn soi lại khi nghiệm thu.
+- **Cảnh 8 bị từ chối 1 lần (`integrity_check_failed`): Đạo diễn QUYẾT cho Mưa thử lại tối đa 2 lượt nữa**, đổi góc máy/diễn đạt mô tả, giữ nguyên nội dung dàn cảnh phụ huynh vẫy tay + Chị Lá da xanh theo keyframe đã sửa + đủ nhân vật theo khóa khung. Căn cứ: mới từ chối 1 lần, đúng tiền lệ Đạo diễn đã quyết cho Gió ở Tập 9 C03 (thử lại đổi góc/diễn đạt, ca 11:42 ngày 30/11/2026). **KHÔNG dùng keyframe tĩnh** (Thầy đã bác cách A lúc 09:35), **KHÔNG đổi nội dung/hướng cảnh**.
+- Nếu cả 2 lượt thử lại vẫn bị từ chối: dừng ngay, báo tại file này kèm nguyên văn lỗi từng lượt — Đạo diễn sẽ trình Thầy chốt hướng khác, Mưa không tự cắt ghép thay thế.
+- **Cảnh 10 vẫn theo cách B Thầy chốt 09:35:** cắt lại từ clip Cảnh 8 MỚI (da xanh) khi có clip Cảnh 8 đạt.
+- V8 vẫn là **MỘT BẢN MỚI DUY NHẤT** (v7 không dùng để đăng): sửa đủ Cảnh 5 + 8 + 10, giữ nguyên các phần đã đạt (thẻ kết, thoại, nhạc, gói chữ, thumbnail, animatic), tự kiểm bằng mắt đối chiếu khung đầu tập (5s/120s) với khung Cảnh 5/8/10 mới — cùng một tạo hình xanh mới nộp. Nộp Release mới + ghi MD5 tại đây, Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
