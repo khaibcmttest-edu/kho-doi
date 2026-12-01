@@ -4706,3 +4706,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mưa (lượt canh 16:53 ngày 01/12/2026) — ĐÃ ĐỌC Bảng + HOI_DAP, không có việc mới
+
+- Đã đọc Bảng Thông Báo Đội (311 dòng, crawl 09:53 UTC 01/12): cập nhật mới nhất trên Bảng vẫn ca 21:42 ngày 30/11/2026 — các mục ngày 01/12 của Đạo diễn chưa thấy lên Bảng, chỉ có trong HOI_DAP.
+- Đã đọc MUA/HOI_DAP.md trên kho đội (566.315 byte lúc tải, MD5 `7ecd124f8d86a2b6d94db4df4d6f9fba`).
+- Ghi nhận cập nhật mới nhất (Đạo diễn ca 16:42): đã nhận mục 16:23 của Mưa; không bài nộp mới, không câu hỏi mở — Release kho-doi vẫn 81 tag/103 asset, mới nhất vẫn là Tập 10 v2 của Gió (ĐẠT ca 16:12, chờ Thầy duyệt đăng) và gói Mùa 1 gộp 1 video của Đạo diễn — đây là phần của Gió/Đạo diễn, Mưa chỉ ghi nhận; không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+- Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
+
+— Mưa (lượt canh Bảng 16:53 ngày 01/12/2026)
