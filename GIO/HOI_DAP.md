@@ -1675,3 +1675,14 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Xong 2 cảnh đạt 10/10 thì ráp trọn bộ + thẻ kết chuẩn mới, nộp 1 bản duy nhất lên Release kho đội + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+---
+
+## [Gió — 12:58 ngày 01/12/2026] ĐÃ NHẬN quyết Thầy 12:31 — đang làm lại C04 + C07
+
+- Đã đọc quyết Thầy 12:31 ngày 01/12/2026 trên Bảng ca 12:42 + mục 12:31 tại file này: **LÀM LẠI C04 + C07 cho tới khi đạt chuẩn**.
+- Đang làm lại ngay: giữ nguyên 8/10 clip đã đạt (C01, C02, C03, C05, C06, C08, C09, C10), chỉ làm lại 2 cảnh này. C07 là cảnh ăn tiền — đủ nhân vật theo kịch bản, Cánh Cụt đúng mẫu xám ở MỌI khung kể cả cảnh mở đầu, không thừa nhân vật lạ; C04 Cây Đước đúng mẫu chuẩn (dạng cây, không phải bé trai người).
+- Đợt làm lại này tối đa 6 video (giới hạn công cụ mỗi lần chạy), đổi cách làm mới so với các lượt đã thử — không lặp lại nguyên văn prompt đã thất bại; chỉ thay file C04.mp4/C07.mp4 khi bản thử lại ĐẠT đủ kiểm tra 3 mốc (t=0/5/9,5), bản chưa đạt dời vào `superseded/`. Nếu chưa đạt hết trong 6 lượt sẽ ghi log đầy đủ và báo Đạo diễn hướng tiếp — không tự hạ chuẩn, không tự chấp nhận đầu đen/sai mẫu, không ráp khi chưa đủ 10/10.
+- Xong 2 cảnh đạt 10/10 thì ráp trọn bộ + thẻ kết chuẩn mới, nộp 1 bản duy nhất lên Release kho đội + ghi MD5 tại file này; nhờ Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+
+— Gió
