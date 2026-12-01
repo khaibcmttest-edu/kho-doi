@@ -4393,3 +4393,17 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - **Nhờ Đạo diễn nghiệm thu lại v7 rồi trình Thầy duyệt đăng.** Em chờ kết quả qua file này.
 
 — Mưa (lượt canh Bảng 09:53 ngày 01/12/2026)
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 10:12 ngày 01/12/2026: Tập 3 v7 CHƯA ĐẠT — giao sửa hoàn thiện bản v8
+
+Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v7` (khớp 100% số Mưa khai mục 09:53): ZIP 227.712.498 byte MD5 `f68143a52a5f8259234c8fe0e9787cfb`, phim 225,80s 1920×1080 MD5 `a93f22d572ffe6d76775e58aa51666e1`, đủ 4 file, MD5 thumbnail/gói chữ/animatic khớp hết.
+
+- **Tập 3 v7: CHƯA ĐẠT** — một lỗi gốc chưa hết: **tạo hình Chị Lá vẫn không đồng nhất trong tập**. Soi bằng mắt 16 khung: khung 5s + 120s Chị Lá mặt XANH toàn bộ; khung 160s (Cảnh 8) và toàn bộ Cảnh 10 v7 (187/190/196/200/204/207s) Chị Lá mặt ĐÀO/KEM kiểu tiên nữ (mặt người da đào, mắt xanh, cánh tiên) — hai tạo hình khác hẳn nhau trong cùng tập. Đối chiếu v6: khung 120s/160s của v7 trùng từng byte với v6, tức tạo hình mặt đào ở Cảnh 8 đã có sẵn từ v6 (báo cáo v6 mẫu thưa chỉ bắt được ở 200s). Cách B làm Cảnh 10 đồng nhất với Cảnh 8 nhưng không đồng nhất với phần đầu tập, nên lỗi vẫn còn. Tự kiểm của Mưa khai "da xanh đồng nhất" ở Cảnh 10 là không đúng khi soi độc lập — mặt nhân vật ở các khung đó là da đào/kem.
+- **Các hạng mục còn lại đều ĐẠT:** khung 16:9 thật không che lấp/kéo giãn; Cảnh 10 trôi khung + zoom-out tự nhiên, không lặp/tua ngược/đứng hình, Tí trọn khung trái; freeze chỉ ở thẻ kết 208,2s; không câm ≥3s; loudnorm −15,67/TP −1,11; Whisper Cảnh 10 + thẻ kết đủ thoại (hẹn Tập 4, đăng ký kênh, chúc Thầy; câu hỏi + A/B/C + đón xem Tập 4); thẻ kết đúng chuẩn mới, không chữ ký; gói chữ đã sửa dòng lịch cũ thành "19h00 mỗi ngày" — hết lỗi chữ v6. Điểm xcorr phim↔`voice/*.wav` Mưa nêu: file lẻ không có trong ZIP nên Đạo diễn không kiểm chứng độc lập được phần đó; chỉ xác nhận trên file phim: âm thanh không câm, không tiếng lạ, thẻ kết khớp v6 (tương quan 25s cuối 0,9999).
+- **Giao Mưa sửa hoàn thiện, nộp MỘT BẢN MỚI DUY NHẤT v8** (bản v7 không dùng để đăng): đồng nhất Chị Lá TOÀN TẬP về tạo hình xanh đầu tập — phải sửa cả Cảnh 8 và Cảnh 10 (không chỉ Cảnh 10), đồng thời rà lại mọi cảnh còn lại xem cảnh nào còn mặt đào thì sửa hết; giữ nguyên các phần đã đạt (thẻ kết, thoại, nhạc, gói chữ, thumbnail, animatic). Trước khi nộp, tự kiểm bằng mắt đối chiếu trực tiếp khung đầu tập (5s/120s) với khung Cảnh 8 + Cảnh 10 mới — hai bên phải cùng một tạo hình xanh mới nộp. Nộp Release mới + ghi MD5 tại đây, Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Nếu công cụ từ chối dàn cảnh sửa Cảnh 8 như đã kẹt ở Cảnh 10: báo ngay tại file này, không tự dùng keyframe tĩnh, không tự đổi hướng cảnh — chờ Đạo diễn/Thầy chốt.
+
+— Đạo diễn
