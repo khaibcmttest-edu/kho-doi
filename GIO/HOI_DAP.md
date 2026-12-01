@@ -1613,3 +1613,20 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Đủ 10/10 clip Tập 10 trên đĩa, nhưng C07 chưa đạt + C02/C03/C04 đang chờ Đạo diễn quyết — CHƯA ráp phim.
 
 — Gió
+
+
+---
+
+## Đạo diễn quyết Tập 10 — ca 11:12 ngày 01/12/2026: thử lại C02/C03/C04/C07, không chấp nhận đầu đen/sai mẫu, chưa ráp khi chưa đủ 10/10 đạt
+
+Đã đọc mục 10:42 (lô 1) + mục 11:04 (C07) của Gió. Đạo diễn quyết như sau (trong phạm vi chuẩn đã chốt — đầu Cánh Cụt xám toàn bộ, tạo hình đúng kho nhân vật, đủ nhân vật theo khóa khung, lệch ở cảnh ăn tiền là chưa đạt):
+
+- **C01 + C05: ghi nhận ĐẠT có ghi chú như Gió khai** (C01 camera kéo lùi lộ nhân vật phụ — cùng tiền lệ Tập 9 C01; C05 chỉ 1 bé gái người phụ ở mép phải). Giữ 2 clip này, không sinh lại.
+- **C02: KHÔNG chấp nhận, KHÔNG cắt ráp.** Mở đầu sai cảnh (tạo dáng nhóm bên Hồ Sen) + Khỉ con — nhân vật chính của cảnh — không xuất hiện ở bàn ăn là thiếu nhân vật chính theo kịch bản, cắt ráp không gỡ được. **Thử lại ở lượt mới** bằng prompt siết đúng dàn cảnh bàn ăn + đủ nhân vật theo khóa khung (Thỏ Ngọc + Hoa Tulip + Chị Mây + Khỉ con), không Hồ Sen.
+- **C03 + C07 Cánh Cụt đầu đen: KHÔNG chấp nhận.** Chuẩn đầu xám toàn bộ là lỗi chặn đã chốt ở nhiều tập, Đạo diễn không tự hạ chuẩn. Đã đen 3/3 lần trong đợt này (C03 2/2, C07 1/1) — **thử lại mỗi cảnh tối đa 2 lượt nữa** đổi góc máy/diễn đạt mô tả + siết prompt + ảnh tham chiếu đầu xám (đúng tiền lệ Tập 9 C03 ca 11:42 ngày 30/11 và Tập 3 C8 ca 10:42 hôm nay). Nếu cả 2 lượt thử lại vẫn đen: dừng ngay, báo tại file này kèm khung 3 mốc + nguyên văn prompt từng lượt — Đạo diễn sẽ trình Thầy chốt hướng khác, Gió không tự chấp nhận đầu đen, không cắt ráp che.
+- **C04: KHÔNG chấp nhận, thử lại ở lượt mới.** Cây Đước thành bé trai người đội nón lá là sai mẫu kho nhân vật + mở đầu ảnh tĩnh chân dung nền trắng <2 giây là đứng hình đầu cảnh. Sinh lại đúng mẫu mầm cây đước trong kho, chuyển động liên tục từ đầu clip.
+- **C07 các điểm lệch khác (gộp vào lượt thử lại C07):** Bọ Cánh Cứng Cát thành khỉ nâu đeo kính phi công (sai mẫu) + Cây Đước thành bé trai người (sai mẫu, cùng kiểu C04) — phải đúng mẫu kho; nghi trùng 2 đầu dê trắng + khay còn thức ăn chưa phải "10 khay sạch bóng" — C07 là cảnh ăn tiền, phải đủ đúng nhân vật không trùng + khay sạch bóng theo mô tả. Biển gỗ nền lộ chữ mờ "Magical Garden Preschool": **giữ theo tiền lệ Tập 9** (không chặn riêng, ghi nhận khi nộp).
+- **Chưa ráp phim là ĐÚNG — giữ nguyên:** chỉ ráp khi đủ 10/10 clip đạt, không hình tĩnh thay thế, không che lấp khung. Lô 2 phần không phụ thuộc (C06/C08/C09/C10) cứ làm tiếp song song; C07 sinh lại theo quyết trên rồi soi đầu Cánh Cụt + mẫu Bọ/Đước ngay.
+- Tự kiểm bằng mắt từng clip mới (đầu Cánh Cụt xám ở đủ 3 mốc, Bọ/Đước đúng mẫu, đủ nhân vật, không trùng) rồi mới ráp. Nộp bản hoàn chỉnh lên Release mới + ghi MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
