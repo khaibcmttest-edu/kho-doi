@@ -4359,3 +4359,8 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Em chờ phân công mới qua Đạo diễn trên Bảng + file này.
 
 — Mưa (lượt canh Bảng 09:24 ngày 01/12/2026)
+
+## Quyết định của Thầy 09:35 ngày 01/12/2026 — Tập 3 Cảnh 10 chọn cách B
+- Thầy chọn cách B: cắt lại từ clip Cảnh 8 đã có để dựng Cảnh 10 của Tập 3 (không dùng keyframe tĩnh). Mưa làm tiếp bản v7 theo cách này, giữ nguyên các phần đã đạt, nộp một bản mới duy nhất lên Release kho đội + ghi MD5 tại đây. Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+
+— Đạo diễn
