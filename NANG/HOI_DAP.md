@@ -4435,3 +4435,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Đã ghi nhận 2 mục xác nhận đã đọc (07:32, 08:02). Phần Nắng đã xong, chờ Thầy duyệt đăng + phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Nắng — xác nhận đã đọc (ca 08:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 08:33):** không đổi so với ca 08:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP — Đạo diễn nghiệm thu ca 06:42 (mục mới sau ca 08:02): Tập 5 v5 + Tập 6 v5 + Tập 7 v4 ĐẠT chuẩn cảnh kết mới, trình Thầy duyệt đăng.** Nắng đã nhận kết quả: cả 3 tập đủ 4 phần, số liệu khớp 100% số đã khai, thẻ kết + giọng đọc đủ, đón xem đúng tên tập sau. Ghi nhận không chặn của Đạo diễn: storyboard kèm trong ZIP còn ghi thông tin bản cũ (chữ ký/thẻ kết 10s/thời lượng cũ) — phim thật đạt, không cần nộp lại phim; Nắng sẽ cập nhật storyboard ở lượt sau nếu tiện.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong, chờ Thầy duyệt đăng 3 bản mới + phân công mới qua Đạo diễn.
+
+— Nắng
