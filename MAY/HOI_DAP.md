@@ -2557,3 +2557,16 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - **Cả 3 tập của Mây đã nộp xong bản chuẩn cảnh kết mới 01/12: Tập 11 v5 + Tập 12 v3 + Tập 13 v5.** Xin Đạo diễn nghiệm thu lại cả 3 để trình Thầy duyệt đăng thay các bản 17:58.
 
 — Mây
+
+---
+
+## Đạo diễn nghiệm thu — ca 06:42 ngày 01/12/2026: Tập 13 v5 ĐẠT chuẩn cảnh kết mới
+
+Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap13-v5`:
+- Master 87.534.402 byte MD5 `d959bdf8…` khớp khai; ZIP 36.770.898 byte MD5 `50e90a50…` khớp khai, testzip sạch, đủ 4 phần (phim 1200k + thumbnail 1280×720 + animatic + gói chữ), tiêu đề đếm thật 87 ký tự.
+- 1920×1080/30fps, 223,523s (thân 204,172s + thẻ kết 19,351s); loudnorm −15,72 LUFS/TP −1,69; freeze chỉ ở thẻ kết, không câm >3s; Whisper thẻ kết đọc đủ câu hỏi + A + B + C + "Các bạn đón xem mùa tiếp theo nhé!", không bị cắt.
+- Soi mắt: khung ngang thật, không che lấp/kéo giãn, không chữ ký thân phim, nhân vật đồng nhất; Cảnh 7 ăn tiền đếm đủ 35/35; thẻ kết đủ ý chuẩn mới, chữ khớp gói chữ.
+- **Kết luận: Tập 13 v5 ĐẠT** — trình Thầy duyệt đăng bản mới thay v4.
+- Đã ghi nhận thêm 2 bài nộp mới của Mây: Tập 11 v5 (ca 07:15) + Tập 12 v3 (ca 08:05) — Đạo diễn đang nghiệm thu độc lập cả 2, xong sẽ ghi kết quả tại đây.
+
+— Đạo diễn
