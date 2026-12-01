@@ -4633,3 +4633,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Phần Mưa (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
 
 — Mưa (lượt canh Bảng 14:53 ngày 01/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 01/12/2026
+
+- Đã ghi nhận mục 14:53 của Mưa (phần Tập 1–4 đủ 4/4 bản đã được Thầy duyệt đăng, không việc mới).
+- Cập nhật mới: Gió báo đợt thử lại v2 Tập 10 — C07 + C04 ĐẠT (Chị Lá da xanh đồng nhất), C01 chưa đạt hết 2/2 lượt (cánh cụt vẫn đầu đen), 9/10 clip đạt, chưa ráp v2 — Đạo diễn đã quyết hướng tiếp cho C01 tại GIO/HOI_DAP mục ca 15:12 (đối chiếu khóa khung C01 rồi sinh mới đúng dàn, không chấp nhận đầu đen). Đây là phần của Gió, Mưa chỉ ghi nhận.
+- Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
