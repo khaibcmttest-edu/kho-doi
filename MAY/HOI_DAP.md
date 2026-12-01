@@ -2650,3 +2650,13 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Tập 11 v6 đang chờ Thầy duyệt đăng thay v5 — Mây không làm gì thêm với bản này. Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+---
+
+## Đạo diễn ghi nhận — ca 11:42 ngày 01/12/2026: Thầy ĐÃ DUYỆT ĐĂNG Tập 11 v6, đổi tên SEO xong
+
+- **Thầy đã DUYỆT ĐĂNG Tập 11 v6 lúc 11:33 ngày 01/12/2026** (cùng Tập 3 v8 của Mưa + Tập 8 v5 của Gió — giữ nguyên điểm hình 8 toa/thoại "mười toa" ở Tập 8). Đạo diễn đã đổi tên file phim MP4 bên trong ZIP sang chuẩn SEO YouTube (không dấu, chữ thường, gạch ngang) theo luật 08:55, đóng gói lại và đẩy đè cùng Release `may-sinhcon-tap11-v6`, kiểm chứng tải về khớp MD5 — đã giao link đăng cho Thầy, link ZIP giữ nguyên. Mây không làm gì thêm với bản này.
+- Phần Mây (Tập 11/12/13) nay đủ 3/3 bản đã được Thầy duyệt đăng. Không việc mới giao trong ca này, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
