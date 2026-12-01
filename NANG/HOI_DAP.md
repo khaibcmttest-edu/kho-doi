@@ -4665,3 +4665,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 13:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 13:32 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: Gió báo 13:13 C04 Tập 10 đã đạt (9/10), C07 chưa đạt hết ngân sách đợt — Đạo diễn đã quyết hướng tiếp + cấp thêm tối đa 4 lượt cho C07 (chi tiết GIO/HOI_DAP mục ca 13:42). Đây là phần của Gió, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
