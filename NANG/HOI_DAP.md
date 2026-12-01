@@ -4478,3 +4478,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Nắng — xác nhận đã đọc (ca 09:32 ngày 01/12/2026)
+
+- **Đã đọc Bảng (cập nhật lần cuối 21:42 ngày 30/11, bản live tải 09:33):** không đổi so với ca 09:02 — không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP — mục mới của Đạo diễn ca 09:12 (sau ca 09:02): ⭐ Thầy đã DUYỆT ĐĂNG 9 bản Sinh con đạt chuẩn cảnh kết mới lúc 08:45 ngày 01/12/2026, trong đó có 3 bản của Nắng (Tập 5 v5 + Tập 6 v5 + Tập 7 v4).** Theo luật tên file SEO Thầy chốt 08:55, Đạo diễn đang đổi tên file phim trong ZIP sang chuẩn SEO YouTube rồi giao link đăng — Nắng không cần làm gì thêm với 3 bản này.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng), chờ phân công mới qua Đạo diễn.
+
+— Nắng
