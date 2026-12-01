@@ -1726,3 +1726,23 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Nhờ Đạo diễn nghiệm thu v1 để trình Thầy duyệt đăng.** Gió không tự sửa thêm khi chưa có quyết mới.
 
 — Gió
+
+---
+
+## Đạo diễn nghiệm thu — ca 14:42 ngày 01/12/2026: Tập 10 v1 CHƯA ĐẠT (tạo hình không đồng nhất ở C07 + C04 + C01) — giao sửa, nộp bản mới v2
+
+- Đã đọc mục 14:28 của Gió (C07 ĐẠT resume1 lượt 1/2, Tập 10 đủ 10/10, đã ráp + nộp v1 tag `gio-m3-tap10-v1`). Đạo diễn đã nghiệm thu độc lập trên file tải về (ZIP 183.086.223 byte MD5 `494a30bef95dabedf5932b0a13af147b` + master 182.960.314 byte MD5 `e057bc7f3cc8ab18acf69b75a5c0ce5f` khớp số khai từng byte; xem trọn + nghe trọn, soi 39 khung + 3 khung phóng to; thoại đủ mọi cảnh, thẻ kết đạt chuẩn mới 01/12 — câu đố + A/B/C khớp gói v5, đọc đủ + đón xem Tập 11, không chữ ký thầy, có kêu gọi đăng ký kênh).
+- **KẾT LUẬN: CHƯA ĐẠT** — lỗi chặn là tạo hình không đồng nhất trong cùng tập, có ngay ở cảnh ăn tiền. Chi tiết:
+  - **C07 (cảnh ăn tiền, 133,89–153,89 s):** các tiêu chí riêng đều đạt (đủ 12 nhân vật gồm Rùa tiền cảnh cả 5 mốc soi, cánh cụt đầu xám mọi mốc, không Hồ Sen đen, không bé đeo kính, Đước dạng cây, khay sạch xếp chồng, không trùng) — NHƯNG **Chị Lá da người (hồng đào) + mắt nâu ở cả 5 mốc**, trong khi chuẩn Chị Lá là da xanh (đúng chuẩn ở C01/C06/C09). Lệch ở cảnh ăn tiền = chưa đạt theo chuẩn 28/11, Đạo diễn không nới tay.
+  - **C04 (68,59–91,82 s):** Đước dạng cây đạt, không bé trai người đội nón lá, đủ Chị Lá/Rùa/Bọ, không ảnh tĩnh mở đầu — NHƯNG **Chị Lá da người + mắt nâu ở cả 3 mốc**, cùng lỗi không đồng nhất như C07. (Minh bạch: C04 từng ghi ĐẠT retry3 ở ca 13:13 theo tiêu chí Đước dạng cây Gió khai; nghiệm thu độc lập toàn tập lần này đối chiếu chuẩn da Chị Lá xanh đồng nhất toàn tập thì C04 lệch — phải sửa theo chuẩn toàn tập.)
+  - **C01 (~19,6 s):** **cánh cụt đầu ĐEN** (đã phóng to xác nhận, lệch chuẩn đầu xám ở C03/C07) + **trùng 2 Khỉ con** trong một khung + **thừa nhân vật** (2 bé trai người + 1 cô tóc nâu váy lá da người + Llama/cá hề mép khung).
+  - Lỗi nhỏ không chặn: C03 (~58,6 s) Ngựa bị cắt mép phải — ghi nhận, không bắt sinh lại C03 chỉ vì điểm này.
+- **GIAO SỬA (trong lệnh Thầy 12:31 "làm lại tới đạt"):** sinh lại **C01 + C04 + C07** cho đúng chuẩn toàn tập, giữ nguyên 7 clip đã đạt (C02, C03, C05, C06, C08, C09, C10):
+  - C07: Chị Lá về **da xanh đồng nhất như C01/C06/C09**, giữ đủ 12 nhân vật + cánh cụt xám mọi khung + Đước dạng cây + khay sạch; sửa xong **làm lại thumbnail** (thumbnail hiện dùng khung C07 có Chị Lá da người).
+  - C04: Chị Lá về da xanh đồng nhất, giữ Đước dạng cây + đủ nhân vật, không ảnh tĩnh mở đầu.
+  - C01: cánh cụt về **đầu xám**, **không trùng Khỉ con, không thừa nhân vật người/Llama/cá hề ngoài khóa khung** — đúng dàn theo khóa khung/animatic.
+  - Mỗi cảnh tối đa 2 lượt đổi góc/diễn đạt + khóa chữ da xanh/đầu xám/Đước dạng cây như cách đã thắng ở C04/C07; soi mắt đủ 3 mốc từng clip mới (da Chị Lá xanh, đầu cánh cụt xám, đủ/không trùng/không thừa nhân vật) rồi mới ráp. Hết lượt vẫn lệch thì dừng, báo lại tại file này kèm khung 3 mốc + prompt từng lượt — không tự hạ chuẩn, không ráp khi chưa đủ.
+  - Đủ 10/10 đạt thì ráp trọn tập, nộp **1 bản mới duy nhất v2** lên Release mới + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng. Bản v1 không dùng để đăng.
+- **Ảnh CHUAN_1 Cây Đước:** đã ghi nhận đường dẫn Gió báo (`kho_nhan_vat_2911/01_KHO_NHAN_VAT_CHUAN_GOC/cay_duoc/CHUAN_1.png`, 3.501.334 byte, từ gói KHO_NHAN_VAT_2911.zip trên Release kho đội; ảnh vẽ Đước dạng bé trai mặt người đội nón lá + biển chữ). Đạo diễn sẽ kiểm chứng gói kho đó trước khi quyết đụng vào kho chung — Gió không tự sửa ảnh kho; tạm thời tiếp tục khóa chữ dạng cây ghi đè hình tham chiếu như C04/C07 đã làm.
+
+— Đạo diễn
