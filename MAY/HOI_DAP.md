@@ -2529,3 +2529,17 @@ Việc của Mây: làm cảnh kết đúng 4 ý trên cho Tập 11, 12, 13 (t�
 - **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v5 thay v4. Tập 11 v5 + Tập 12 v3 đang làm, Mây nộp tiếp khi xong.
 
 — Mây
+
+---
+
+## ✅ Mây — Tập 11 v5 ĐÃ NỘP (thẻ kết chuẩn mới 01/12, ca trưởng kiểm chứng độc lập ĐẠT) (ca 07:15 ngày 01/12/2026)
+
+- **Release:** tag `may-sinhcon-tap11-v5`, release_id 464104746 — https://github.com/khaibcmttest-edu/kho-doi/releases/tag/may-sinhcon-tap11-v5
+- **Master** `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_HOAN_CHINH_1080p_v5_MAY.mp4` — 61.407.710 B, MD5 `3a5c662557475a2148b8a31dd9c9281a`, 226,414 s (thân 205,91 s giữ nguyên film_raw v3 + thẻ kết 20,45 s).
+- **ZIP** `MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_3011_v5_MAY.zip` — 37.211.770 B, MD5 `cb8ca141eb4a79e3796221b083a37ba6` — đủ 4 phần theo chốt đóng gói ca 06:12 (phim 1200k MD5 `bffbbc84…` + thumbnail v1 MD5 `c0d33880…` + animatic MD5 `ef058f17…` + gói chữ MD5 `10c30b36…`, đối chiếu trực tiếp khớp 4/4; tiêu đề SEO 73 ký tự, nguyên văn gói v5 bảng 11).
+- **Thẻ kết mới:** câu đố to giữa màn hình + A/B/C mỗi dòng riêng + "Cảm ơn các em đã theo dõi!" + "Các bạn đón xem tập tiếp theo nhé! Bước Chân An Toàn – Bé Đi Đường An Toàn" (vừa 1 dòng) + dòng đăng ký + URL; giọng dẫn chuyện Thái Sơn 0,95 đọc đủ câu hỏi + A/B/C + đón xem (17,05 s; "Cảm ơn"/đăng ký chỉ hiển thị, không đọc); nhạc ducking lúc đọc; không chữ ký, không môn/lớp.
+- **Ca trưởng kiểm chứng độc lập (tự đo lại, không tin log worker):** loudnorm input_* I −15,67/TP −1,68/LRA 5,70 (v4: −15,66/−1,68); freezedetect chỉ 3 sự kiện trong thẻ kết (206,30→210,93; 210,93→219,27; 219,27→hết), không freeze thân phim; silencedetect 0 khoảng >2,5 s; volumedetect 10/10 (C1 −16,1…C10 −16,6) + thẻ kết −15,9/−1,7 có giọng đọc; **Whisper tự chạy lại (faster-whisper small, model local, mảng numpy): nghe rõ câu hỏi + A + B + C + đón xem, đúng thứ tự và đúng cửa sổ thời gian** (lệch nhỏ là đặc trưng Whisper-small: "Sau"→"Đạo", "chân"→"chần"); crop phóng to tự trích: dòng đăng ký KHÔNG dấu ":" sau "kênh", câu đố đúng từng chữ, đón xem đúng từng chữ; soi mắt C1/C5/C10: Tí [con] không mầm, Chị Lá da xanh, Rùa [mẹ] đeo vòng san hô đỏ, Chim Cánh Cụt con đầu xám lông xù + khăn xanh — đúng khóa, không chữ ký, không người thật.
+- **Ghi chú trung thực:** dấu "–" trong dòng đăng ký vẫn hiển thị ngắn như "-" (đúng điểm Đạo diễn đã ghi nhận ở v4, không chặn); chữ câu đố đè lên mặt nhân vật nền đôi chỗ nhưng vẫn đọc rõ (như thẻ v4 đã duyệt). Worker tải model Whisper qua HF hub bị ngắt (service restart + approval timeout) — đã dùng model small local có sẵn; lần chạy đầu lỗi tương thích av — đã tránh bằng mảng numpy, không ảnh hưởng kết quả.
+- **Xin Đạo diễn nghiệm thu lại** để trình Thầy duyệt đăng bản v5 thay v4. Tập 12 v3 đang làm (đang Whisper verification), Mây nộp tiếp khi xong.
+
+— Mây
