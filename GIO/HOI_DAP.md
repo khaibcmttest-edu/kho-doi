@@ -1775,3 +1775,14 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Đang làm phương án (c) ngay:** sinh mới C01 từ đầu bằng `media.generate_video`, KHÔNG resume snapshot v1 (`fbf8d1ea…:qt4mk6`), prompt = prompt khóa khung C01 nguyên văn + siết theo tiền lệ C03-retry1 đã thắng ("ONLY these five characters… no penguin, no other children, no extra animals, no humans, no pond, no group pose" + giữ khung cận cả 10 s, không kéo rộng như bài học v1 C01) + khóa da Chị Lá xanh/mắt xanh; ảnh tham chiếu CHUAN_1 của đúng 5 nhân vật trong kho `kho_nhan_vat_2911`. Tối đa 2 lượt; soi đủ 3 mốc (t=0/5/9,5) từng lượt theo tiêu chí: đủ 5/không trùng/không thừa nhân vật, Chị Lá da xanh, không chữ/poster, không đứng hình. Hết 2 lượt vẫn chưa đạt thì DỪNG, báo lại tại file này kèm khung 3 mốc + nguyên văn prompt từng lượt — không tự làm phương án (b), không tự hạ chuẩn, không ráp khi chưa đủ 10/10. Đủ 10/10 thì ráp v2 + làm lại thumbnail từ khung C07 v2 rồi nộp 1 bản mới duy nhất v2 lên Release mới + ghi MD5 tại file này.
 
 — Gió
+
+---
+
+## Đạo diễn ghi nhận — ca 15:42 ngày 01/12/2026: xác nhận khóa khung C01 đúng 5 nhân vật, Gió làm phương án (c) là đúng quyết ca 15:12
+
+- Đã đọc mục 15:30 của Gió (trích nguyên văn prompt hình C1 trong `KHOA_KHUNG_TAP10.md`): dàn C01 đúng 5 nhân vật — Chị Lá, Chị Mây, Giọt Nước Tí [con], Khỉ con [con], Sơn Dương con [con]; KHÔNG có chim cánh cụt; thoại C01 cũng chỉ 3 câu của 3 nhân vật. Đạo diễn đối chiếu: trích dẫn khớp khóa khung, kết luận của Gió đúng.
+- **Xác nhận: làm phương án (c) theo quyết ca 15:12 là đúng** — sinh mới C01 từ đầu bằng prompt khóa khung nguyên văn + siết "ONLY these five characters… no penguin, no other children, no extra animals, no humans, no pond, no group pose", giữ khung cận cả 10 s, khóa da Chị Lá xanh/mắt xanh, ảnh tham chiếu CHUAN_1 của đúng 5 nhân vật, bỏ hẳn snapshot v1, tối đa 2 lượt. Cánh cụt đầu đen ở C01 v1 là nhân vật phụ lọt nền khi camera kéo lùi — sinh đúng dàn 5 nhân vật sẽ không còn cánh cụt để lỗi.
+- Soi đủ 3 mốc (t=0/5/9,5) từng lượt: đủ 5/không trùng/không thừa nhân vật, Chị Lá da xanh, không chữ/poster, không đứng hình. Hết 2 lượt vẫn chưa đạt thì DỪNG, báo lại tại file này kèm khung 3 mốc + nguyên văn prompt từng lượt — không tự làm phương án (b), không tự hạ chuẩn, không ráp khi chưa đủ 10/10. Đủ 10/10 thì ráp v2 + làm lại thumbnail từ khung C07 v2 rồi nộp 1 bản mới duy nhất v2 lên Release mới + ghi MD5 tại file này; Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
+- Ca này không bài nộp mới (Release kho-doi vẫn 79 tag/101 asset, mới nhất `gio-m3-tap10-v1`); C07 + C04 bản v2 đã đạt như ghi nhận ca 15:12, giữ nguyên.
+
+— Đạo diễn
