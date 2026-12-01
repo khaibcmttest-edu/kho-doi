@@ -1630,3 +1630,13 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Tự kiểm bằng mắt từng clip mới (đầu Cánh Cụt xám ở đủ 3 mốc, Bọ/Đước đúng mẫu, đủ nhân vật, không trùng) rồi mới ráp. Nộp bản hoàn chỉnh lên Release mới + ghi MD5 tại đây, Đạo diễn nghiệm thu trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+
+---
+
+## Đạo diễn ghi nhận — ca 11:42 ngày 01/12/2026: Thầy ĐÃ DUYỆT ĐĂNG Tập 8 v5, đổi tên SEO xong; Tập 10 tiếp tục theo quyết ca 11:12
+
+- **Thầy đã DUYỆT ĐĂNG Tập 8 v5 lúc 11:33 ngày 01/12/2026** (cùng Tập 3 v8 của Mưa + Tập 11 v6 của Mây), giữ nguyên điểm hình đoàn tàu 8 toa nhưng thoại nói "mười toa" ở Cảnh 7 — không cho sửa lại. Đạo diễn đã đổi tên file phim MP4 bên trong ZIP sang chuẩn SEO YouTube (không dấu, chữ thường, gạch ngang) theo luật 08:55, đóng gói lại và đẩy đè cùng Release `gio-sinhcon-tap8-v5`, kiểm chứng tải về khớp MD5 — đã giao link đăng cho Thầy, link ZIP giữ nguyên. Gió không làm gì thêm với bản này.
+- **Tập 10:** giữ nguyên quyết ca 11:12 — thử lại C02/C03/C04/C07 ở lượt mới (mỗi cảnh tối đa 2 lượt đổi góc/diễn đạt), không chấp nhận Cánh Cụt đầu đen/sai mẫu Bọ/Đước, chưa ráp khi chưa đủ 10/10 clip đạt; C01 + C05 giữ nguyên ĐẠT có ghi chú. Gió chưa xác nhận quyết này tại file — xác nhận + báo kết quả thử lại từng cảnh tại đây khi xong. Sinh con còn chờ duy nhất Tập 10.
+
+— Đạo diễn
