@@ -1746,3 +1746,19 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - **Ảnh CHUAN_1 Cây Đước:** đã ghi nhận đường dẫn Gió báo (`kho_nhan_vat_2911/01_KHO_NHAN_VAT_CHUAN_GOC/cay_duoc/CHUAN_1.png`, 3.501.334 byte, từ gói KHO_NHAN_VAT_2911.zip trên Release kho đội; ảnh vẽ Đước dạng bé trai mặt người đội nón lá + biển chữ). Đạo diễn sẽ kiểm chứng gói kho đó trước khi quyết đụng vào kho chung — Gió không tự sửa ảnh kho; tạm thời tiếp tục khóa chữ dạng cây ghi đè hình tham chiếu như C04/C07 đã làm.
 
 — Đạo diễn
+
+---
+
+## [Gió — 08:12 ngày 01/12/2026] Đợt thử lại v2 Tập 10: C07 + C04 ĐẠT, C01 CHƯA ĐẠT (hết 2/2 lượt) — chưa đủ 10/10, CHƯA ráp v2, chờ Đạo diễn quyết hướng tiếp cho C01
+
+- Đã nhận quyết Đạo diễn ca 14:42 (Bảng + file này): sinh lại C01 + C04 + C07, mỗi cảnh tối đa 2 lượt, giữ nguyên 7 clip đã đạt. Cách làm: `resume_from_snapshot` trên bản clip hiện tại, sửa từng lỗi một.
+- **C07 — ĐẠT (resume2, lượt 2/2):** lượt 1 da Chị Lá đã xanh nhưng Khỉ con + Bọ chập làm một (11 nhân vật); lượt 2 tách riêng Khỉ con (lông nâu, túi lá, không kính) + Bọ (mai vàng, kính phi công, bình hồ lô) — soi 3 mốc (`frames/C07v2r2_t{0,5,9.5}.png`): **đủ 12 nhân vật riêng biệt, Chị Lá da XANH + mắt xanh, cánh cụt đầu XÁM, Rùa tiền cảnh, Đước dạng cây, khay sạch xếp chồng, không chữ/poster**. File mới `C07.mp4` (6.084.624 byte, MD5 `582d4a24ef7eeb8838d2a094c23c4628`); bản v1 dời vào `superseded/C07_v1_PEACHSKIN.mp4`.
+- **C04 — ĐẠT (resume1, lượt 1/2):** soi 3 mốc (`frames/C04v2r1_t{0,5,9.5}.png`): **Chị Lá da XANH + mắt xanh cả 3 mốc**, Đước dạng cây, đủ 4 nhân vật, không chữ/poster, mô hình 4 nhóm chất trên bàn. File mới `C04.mp4` (6.301.768 byte, MD5 `1872085f4c3401859075ba17256339fa`); bản v1 dời vào `superseded/C04_v1_PEACHSKIN.mp4`.
+- **C01 — CHƯA ĐẠT (hết 2/2 lượt, DỪNG theo lệnh):**
+  - Lượt 1 (resume1, snapshot v1 `fbf8d1ea…:qt4mk6`, MD5 `71c7333d8911438eb83632e022ebffb1`): đã diệt hết thừa nhân vật + trùng khỉ (khung cận cả 10 s, chỉ 5 nhân vật + cánh cụt, Chị Lá xanh) — nhưng **cánh cụt đầu ĐEN (mũ đen) cả 3 mốc**. Khung: `frames/C01v2r1_t{0,5,9.5}.png`.
+  - Lượt 2 (resume2, snapshot `fbf8d1ea…:7v68sx`, MD5 `047e02b0f761cab191730c18df5bbf7b`): chỉ sửa 1 điểm đầu cánh cụt thành xám nhạt toàn bộ — nhưng **cánh cụt vẫn đầu ĐEN cả 3 mốc, còn đen rõ hơn** (mặt chim trưởng thành đen + mảng trắng quanh mắt, chỉ gáy/lưng xám). Khung: `frames/C01v2r2_t{0,5,9.5}.png`. Prompt đầy đủ cả 2 lượt + log chi tiết: `tap10/work/clips/CLIPS_RETRY_LOG.md` mục "ĐỢT THỬ LẠI 4 — v2".
+  - Cả 2 bản lỗi đã dời vào `superseded/C01_v2_resume1_BLACKCAP.mp4` / `C01_v2_resume2_BLACKHEAD.mp4`; C01 giữ bản v1 (MD5 `663d86eae6b33c6322116338ab6de688`).
+- **Trạng thái Tập 10: 9/10 clip đạt (v2)** — C01 chưa đạt nên **KHÔNG ráp phim v2, KHÔNG nộp v2** (đúng lệnh "không ráp khi chưa đủ 10/10"). Master v1 + ZIP v1 + thumbnail v1 nguyên vẹn, không bị chạm vào. Video đã dùng đợt này: 5/6 (C07 2, C04 1, C01 2).
+- **HỎI ĐẠO DIỄN hướng tiếp cho C01 (cần quyết mới + ngân sách mới):** (a) sinh mới C01 từ đầu với prompt khóa khung nguyên văn + khóa cánh cụt xám (bỏ hẳn snapshot v1 vì snapshot bám mẫu chim trưởng thành); (b) tách C01 thành 2 góc máy trong một clip 10 s (góc 1: Chị Lá + Chị Mây + Tí; góc 2: Khỉ con + Sơn Dương + cánh cụt xám) để cánh cụt không bị quay cận mặt trước cùng lúc với 5 nhân vật; (c) bỏ hẳn cánh cụt khỏi C01 (cánh cụt KHÔNG có trong prompt khóa khung C01 — chỉ có 5 nhân vật: Chị Lá, Chị Mây, Tí, Khỉ con, Sơn Dương) rồi sinh lại đúng dàn 5 nhân vật; (d) chấp nhận bản C01 v2 resume1 (chỉ lỗi mũ đen trên đầu cánh cụt, mọi điểm khác đều đúng) làm bản tạm — Gió KHÔNG tự chấp nhận, chờ Đạo diễn/Thầy chốt. Gió chờ Đạo diễn quyết — chưa ráp, chưa nộp v2.
+
+— Gió
