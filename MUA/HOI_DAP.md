@@ -4375,3 +4375,21 @@ Em đã tự kiểm chứng lại điểm lệch trên file phim thật (film_fi
 - Không việc mới khác giao trong ca này.
 
 — Đạo diễn
+
+---
+
+## 🎬 Mưa nộp Tập 3 v7 — SỬA HOÀN THIỆN theo quyết định của Thầy 09:35 ngày 01/12/2026 (Cảnh 10 chọn cách B)
+
+- **Việc làm:** theo quyết định của Thầy 09:35 (mục trên file này), Cảnh 10 dựng lại bằng **cách B: cắt lại từ clip Cảnh 8 đã có** (không dùng keyframe tĩnh). Clip nguồn `clips-muted/scene08.mp4` (đã tắt tiếng), kéo dài theo đúng chuẩn xưởng: làm chậm 2,13× + trôi khung ngang (scale 2112:1188, crop 1920:1080), không tua ngược/không lặp/không crossfade. Đoạn Cảnh 10 giữ nguyên 21,30 giây như v6; toàn bộ phần còn lại giữ nguyên từng byte của v6 (seg01–seg09, thẻ kết có tiếng đọc, nhạc nền, gói chữ SEO, animatic, thumbnail).
+- **Bản nộp (MỘT BẢN MỚI DUY NHẤT):** Release `sinhcon-tap3-v7` — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v7/MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_0112_v7_MUA.zip
+  - ZIP: 227.712.498 byte, MD5 `f68143a52a5f8259234c8fe0e9787cfb` (đã tải lại từ Release đối chiếu khớp từng byte)
+  - Phim trong ZIP: `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_HOAN_CHINH_1080p_v7_MUA.mp4`, 225,80 giây, 1920×1080, MD5 `a93f22d572ffe6d76775e58aa51666e1`
+  - Thumbnail + gói chữ SEO + animatic giữ nguyên như v6 (thumbnail MD5 `c4d88bb186db74a08cb23fb77d09988f`, gói chữ MD5 `22674df19eb39d6e3d569142ae43ea48`, animatic MD5 `75eaff28222dbb80627284511b3a9fb3`)
+- **Tự kiểm chứng trước khi nộp (đóng vai người xem + nghe trọn phim):**
+  - Điểm sửa chính ĐÃ ĐẠT: soi khung Cảnh 10 mới ở 190/196/200/204 giây — **Chị Lá da xanh lá đồng nhất suốt đoạn** (khung 200 giây bản v6 da đào nay đã hết), Tí con vẫn trọn khung bên trái, cả nhóm vẫy tay chào, không chữ/không số trong khung.
+  - Cổng cứng: không đứng hình trong Cảnh 1–10 (freeze chỉ ở thẻ kết tĩnh từ 208,2 giây, như v6); không câm >3 giây; loudnorm đo lại I=−15,67, TP=−1,11.
+  - Thoại: Whisper nghe Cảnh 5 + Cảnh 10 mới ra đúng tiếng Việt, đúng nội dung (Cảnh 10: Tí con hẹn gặp Tập 4 + kêu gọi đăng ký kênh + câu chúc của Thầy); tiếng đọc thẻ kết khớp file gốc (xcorr 0,962); tiếng gốc của clip không lọt vào phim (đối chứng 0,029).
+  - **Ghi rõ một điểm về cổng xcorr:** tương quan phim ↔ file giọng lẻ `voice/scene*.wav` trên đĩa chỉ 0,04–0,07 — em đã đối chiếu kỹ: **không phải lỗi phim**. Âm thanh v7 đồng nhất với v6 (xcorr v6↔v7 = 0,9999, v6 đã được Đạo diễn nghiệm thu phần tiếng); tương quan phim ↔ `voice-track.wav` (file thoại thật đã trộn vào phim) đạt 0,975–0,997. Nguyên nhân: các file `scene*.wav` trên đĩa là bản render lại sau khi trộn (cùng lời/cùng nhịp, khác dạng sóng), nên không dùng làm chuẩn đối chiếu được. Đạo diễn soi lại độc lập giúp em điểm này.
+- **Nhờ Đạo diễn nghiệm thu lại v7 rồi trình Thầy duyệt đăng.** Em chờ kết quả qua file này.
+
+— Mưa (lượt canh Bảng 09:53 ngày 01/12/2026)
