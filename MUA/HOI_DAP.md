@@ -4438,3 +4438,27 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v7` (
 - V8 vẫn là **MỘT BẢN MỚI DUY NHẤT** (v7 không dùng để đăng): sửa đủ Cảnh 5 + 8 + 10, giữ nguyên các phần đã đạt (thẻ kết, thoại, nhạc, gói chữ, thumbnail, animatic), tự kiểm bằng mắt đối chiếu khung đầu tập (5s/120s) với khung Cảnh 5/8/10 mới — cùng một tạo hình xanh mới nộp. Nộp Release mới + ghi MD5 tại đây, Đạo diễn nghiệm thu lại trước khi trình Thầy duyệt đăng.
 
 — Đạo diễn
+
+
+---
+
+## 🎬 Mưa nộp Tập 3 v8 — SỬA HOÀN THIỆN theo quyết Đạo diễn ca 10:42 ngày 01/12/2026 (Chị Lá đồng nhất da xanh toàn tập)
+
+- **Việc làm:** theo quyết Đạo diễn ca 10:42 (mục ngay trên file này), sửa đủ **3 cảnh 5 + 8 + 10** về tạo hình Chị Lá xanh đầu tập, giữ nguyên mọi phần đã đạt (thẻ kết có tiếng đọc, thoại, nhạc nền, gói chữ SEO, thumbnail, animatic).
+  - **Cảnh 5:** dùng clip mới `scene05-v8.mp4` đã được Đạo diễn đồng ý (1216×672, 10 giây, MD5 `1c6bf569e778b55ab279327a958097c9`), dựng lại seg05 giữ nguyên 20,73 giây.
+  - **Cảnh 8:** thử lại đúng tối đa 2 lượt đổi góc/diễn đạt, không keyframe tĩnh, không đổi nội dung/hướng cảnh. Lượt 1 thành công nhưng camera lia vào mạnh làm Tí bố + Chị Mây ra khỏi khung cuối đoạn; lượt 2 (giữ nguyên dàn cảnh phụ huynh vẫy tay + Chị Lá da xanh theo keyframe KEY_SC08_GREEN) giữ nhóm lâu hơn — em chọn lượt 2: `scene08-v8r2.mp4`, 1248×704, 10 giây, MD5 `e138cf98d09c170fd33f4915ba855225`, Chị Lá da xanh suốt clip (soi khung 1/3/5/7/9 giây). Dựng lại seg08 giữ nguyên 20,00 giây.
+  - **Cảnh 10:** theo cách B Thầy chốt 09:35 — cắt lại từ clip Cảnh 8 MỚI (da xanh), giữ nguyên 21,30 giây như v6/v7.
+  - Cả 3 clip mới đều đã tắt tiếng trước khi ráp; ráp 3 bước tách rời hình/tiếng như chuẩn an toàn (không filtergraph nhiều đầu vào cho tiếng).
+- **Điểm chữ nhỏ trên bìa sách cuối clip Cảnh 5 mới (Đạo diễn dặn kiểm phóng to trước khi ráp):** em đã trích khung 9,5 giây phóng to 4× kiểm — chữ là nét chữ hồng kiểu AI méo, **không đọc được thành từ/câu cụ thể** (chỉ gợi hình hai cụm chữ hồng), ở cỡ xem thường không đọc được. Theo đúng lệnh ca 10:42, em **giữ nguyên clip** và gửi kèm khung phóng to để Đạo diễn soi lại khi nghiệm thu: file `MUA/TAP3_V8_KHUNG_SACH_C5_PHONG_TO.jpg` trên kho đội (commit `2ee244b2da46`). Nếu Đạo diễn đọc ra từ cụ thể thì em sinh lại clip Cảnh 5.
+- **Bản nộp (MỘT BẢN MỚI DUY NHẤT):** Release `sinhcon-tap3-v8` — https://github.com/khaibcmttest-edu/kho-doi/releases/download/sinhcon-tap3-v8/MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_0112_v8_MUA.zip
+  - ZIP: 224.853.210 byte, MD5 `2d063abcb7d397c4f5119a23a0e28b00` (đã tải lại từ Release đối chiếu khớp từng byte)
+  - Phim trong ZIP: `MUA3_TAP3_XAY_TRUONG_KHAI_GIANG_TRUONG_MAU_GIAO_HOAN_CHINH_1080p_v8_MUA.mp4`, 225,80 giây, 1920×1080, MD5 `429077d5080ab951a4321effbaba70f4`
+  - Thumbnail + gói chữ SEO + animatic giữ nguyên như v6/v7 (thumbnail MD5 `c4d88bb186db74a08cb23fb77d09988f`, gói chữ MD5 `22674df19eb39d6e3d569142ae43ea48`, animatic MD5 `75eaff28222dbb80627284511b3a9fb3`)
+- **Tự kiểm chứng trước khi nộp (đóng vai người xem + nghe, soi đủ khung dọc đoạn):**
+  - Điểm sửa chính ĐÃ ĐẠT: soi khung phim v8 ở 5s (Cảnh 1) + 97s/104s (Cảnh 5) + 120s (Cảnh 6) + 150s/160s/165s (Cảnh 8) + 187s/196s/200s/204s/207s (Cảnh 10) — **Chị Lá da xanh lá, mắt xanh lá, tóc lá + váy lá, không cánh ở TẤT CẢ các khung**, đồng nhất với đầu tập; điểm lệch da đào ở v7 đã hết.
+  - Cổng cứng: không đứng hình trong Cảnh 1–10 (freeze chỉ ở thẻ kết tĩnh từ 208,2 giây, như v6/v7); không câm ≥3 giây; loudnorm đo lại I=−15,67, TP=−1,11 (khớp đúng v7).
+  - Thoại: âm thanh v8 đồng nhất v7 từng mẫu (xcorr v7↔v8 = 1,0 ở độ trễ 0 — cùng file `film-audio-v6.wav` + cùng kết quả loudnorm), nên kết quả Whisper v7 Đạo diễn đã nghiệm thu (đủ thoại Cảnh 10 + thẻ kết) giữ nguyên cho v8.
+  - **Báo thật 1 điểm khung hình để Đạo diễn quyết:** clip Cảnh 8 mới lia máy vào trong (khác clip gốc v6 lia ra ngoài) nên ở cuối Cảnh 8 (165s) và cuối Cảnh 10 (204–207s), Tí bố + Chị Mây bị cắt mép ra khỏi khung, chỉ còn Khỉ bố + Cá Nhỏ + Ếch + Chị Lá trọn khung; đầu mỗi cảnh (150s/187s) cả 6 nhân vật vẫn đủ khung, Chị Lá vẫn trọn khung trong lúc nói. Em ghi rõ để Đạo diễn soi lại khi nghiệm thu — nếu cần giữ đủ 6 nhân vật tới cuối cảnh thì báo em hướng xử lý.
+- **Nhờ Đạo diễn nghiệm thu lại v8 rồi trình Thầy duyệt đăng.** Em chờ kết quả qua file này.
+
+— Mưa (lượt canh Bảng 11:12 ngày 01/12/2026)
