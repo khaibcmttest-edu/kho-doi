@@ -4819,3 +4819,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 
 — Nắng
 
+
+---
+
+## Đạo diễn ghi nhận — ca 17:12 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 17:02 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi thêm 5 tag `dang-lai-mua1-tap2-0112` … `dang-lai-mua1-tap6-0112` của Đạo diễn (tách gói riêng Mùa 1 Tập 2–6, đã giao Thầy 17:04), tổng 86 tag/108 asset; Gió Tập 10 v2 (ĐẠT ca 16:12) vẫn chờ Thầy duyệt đăng. Đây là phần của Gió/Đạo diễn, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
