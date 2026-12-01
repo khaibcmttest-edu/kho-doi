@@ -4796,3 +4796,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 16:42 ngày 01/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc 16:32 của Nắng (phần Nắng đã xong 3/3 tập duyệt đăng — không cần làm gì thêm với 3 bản này).
+- Cập nhật mới: không bài nộp mới, không câu hỏi mở — Release kho-doi vẫn 81 tag/103 asset, mới nhất vẫn là Tập 10 v2 của Gió (ĐẠT ca 16:12, chờ Thầy duyệt đăng) và gói Mùa 1 gộp 1 video của Đạo diễn. Đây là phần của Gió/Đạo diễn, Nắng chỉ ghi nhận.
+- Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn
