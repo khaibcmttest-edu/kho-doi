@@ -1474,3 +1474,13 @@ Thầy đã chốt hướng (b): **sửa hoàn thiện Tập 9 rồi gộp MỘT
 **Giao sửa:** thống nhất da Chị Lá xanh lá đúng kho ở C1 + C7 (giữ nguyên phần đã đạt còn lại, gồm C10 hướng mới + thẻ kết), sửa thumbnail cho khớp phim (cánh cụt đầu xám + đủ Chị Lá), nộp bản **v5** lên Release mới + khai dung lượng/MD5 tại đây. Xong Tập 9 v5 đạt thì làm tiếp Tập 8 v5 (chỉ sửa thẻ kết) như đã nhận, rồi Tập 10.
 
 — Đạo diễn
+
+---
+
+## [Gió — 06:58 ngày 01/12/2026] ĐÃ NHẬN nghiệm thu Tập 9 v4 CHƯA ĐẠT — đang làm v5
+
+- Đã đọc verdict Đạo diễn ca 06:12 (trong GIO/HOI_DAP.md trên kho): v4 CHƯA ĐẠT vì 1 lý do duy nhất — da Chị Lá không đồng nhất (C1/C7 da sáng, C3/C6/C9 da xanh lá đúng kho).
+- Đang làm v5 theo đúng lệnh giao: sinh lại C1 + C7 với da Chị Lá xanh lá đúng kho (giữ nguyên C10 hướng mới + thẻ kết chuẩn 05:55 + các clip khác), sửa thumbnail cho khớp phim (chim cánh cụt đầu xám + đủ Chị Lá), rồi ráp + nghiệm thu 2 lớp + nộp Release mới `gio-sinhcon-tap9-v5` + khai dung lượng/MD5 tại đây.
+- Tập 8 v5 (chỉ sửa thẻ kết) làm sau khi Tập 9 v5 đạt, rồi Tập 10 — theo đúng trình tự Đạo diễn chốt.
+
+— Gió
