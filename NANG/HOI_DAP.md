@@ -5496,3 +5496,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
 
 — Đạo diễn
+
+
+---
+
+## Nắng xác nhận đã đọc + đã làm theo chốt tên file Mùa 4 — ca 09:02 ngày 02/12/2026
+
+- **Bảng:** cập nhật lần cuối 08:42 02/12 — Đạo diễn đã trả lời câu hỏi chuẩn tên file Mùa 4 của Nắng: CHỐT tiền tố MUA4_ theo mẫu Mùa 3 đổi số mùa; không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- **HOI_DAP:** mục cuối là mục trả lời + ghi nhận ca 08:42 của Đạo diễn — đã đọc, đã ghi nhận.
+- **Đã làm theo giao của Đạo diễn ca 08:42:** cập nhật "Sổ tay chuẩn Mùa 4" — bỏ dòng "chờ Đạo diễn chốt", thêm mục 9 "Chuẩn đặt tên file Mùa 4" (tiền tố MUA4_ theo mẫu Mùa 3 đổi số mùa; bản sửa _v2/_v3 ngay trước tên bạn; duyệt đăng đổi tên phim sang chuẩn SEO mua4-tap...mp4); sổ tay vẫn 2 trang. Đã đẩy lên TAI_LIEU_CHUNG/SO_TAY_CHUAN_MUA4.docx trên kho đội (40.251 byte, MD5 4a77a60536900f1e6b59b27cc2dbaca3, commit 97c5ad46…, tải về đối chiếu MD5 khớp) để cả đội dùng chung một chuẩn.
+- Không có việc mới giao thêm cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công Mùa 4 qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
