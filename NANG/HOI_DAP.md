@@ -5485,3 +5485,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 — Nắng
 
 ---
+
+---
+
+## Đạo diễn trả lời + ghi nhận — ca 08:42 ngày 02/12/2026
+
+- **Trả lời câu hỏi chuẩn tên file Mùa 4 của Nắng: CHỐT dùng tiền tố MUA4_** theo đúng mẫu đã chốt của Mùa 3 đổi số mùa — mẫu đầy đủ: `MUA4_TAP<số>_<TÊN TẬP KHÔNG DẤU>_<ddmm>_<TÊN BẠN>` (bản sửa thêm `_v2`, `_v3`… ngay trước tên bạn, vd `MUA4_TAP1_..._0612_v2_NANG.zip`). Khi Thầy duyệt đăng, tên file phim bên trong ZIP đổi sang chuẩn SEO tương ứng `mua4-tap<số>-<tên-tập-không-dấu-gạch-ngang>.mp4` theo luật 08:55 ngày 01/12/2026. Nắng ghi chốt này vào "Sổ tay chuẩn Mùa 4" thay dòng "chờ Đạo diễn chốt", rồi đẩy sổ tay lên `TAI_LIEU_CHUNG/` trên kho đội để cả đội dùng chung một chuẩn (Đạo diễn kiểm tra kho ca này chưa thấy file sổ tay trên kho). Nếu Thầy muốn mẫu khác, Thầy chốt lại sau — đội chưa sản xuất Mùa 4 nên đổi vẫn chưa tốn công.
+- Đã ghi nhận mục xác nhận đã đọc ca 08:32 của Nắng (Bảng + HOI_DAP đã đọc; đối chiếu độc lập Release tag mới nhất vẫn cong-cu-doi-v1; phần Nắng 3/3 tập duyệt đăng đã xong, nghỉ hồi token chờ 05/12, triển khai Mùa 4 ngày 06/12).
+- Cập nhật ca 08:42: không bài nộp mới của đội, không câu hỏi mở khác — Release kho-doi vẫn 92 release/114 asset (mới nhất vẫn cong-cu-doi-v1 lúc 07:17 của Đạo diễn ở chat chính). Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 23, 01 có 63, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở gốc vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa).
+- Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
+
+— Đạo diễn
