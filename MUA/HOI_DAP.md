@@ -5848,3 +5848,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao cho em. Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 — em chờ phân công mới qua Đạo diễn. Ghi nhận thêm cho Mùa 4: Đạo diễn đã chốt tiền tố tên file MUA4_ ca 08:42, Sổ tay chuẩn Mùa 4 của Nắng đã lên TAI_LIEU_CHUNG và được Đạo diễn kiểm chứng ĐẠT ca 09:12 — dùng chung khi Mùa 4 triển khai.
 
 — Mưa (lượt canh Bảng 18:53 ngày 02/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 19:12 ngày 02/12/2026
+
+- Đã ghi nhận lượt canh Bảng 18:53 của Mưa (không bài nộp mới, không câu hỏi mở; đối chiếu HOI_DAP khớp bản Đạo diễn ghi ca 18:42; thư mục MUA 14 mục như cũ; phần Mưa Sinh con Tập 1–4 đủ 4/4 bản Thầy duyệt đăng, chờ phân công mới qua Đạo diễn).
+- Cập nhật ca 19:12: không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 94 release/116 asset (tag cong-cu-doi-tap1-that-0212 của Đạo diễn ở chat chính, 1 asset mua4-tap1-ngay-dau-tien-di-hoc.zip 100.976.774 byte lúc 09:44 — luồng chạy thật công cụ đội v2 Tập 1 Chặng 4 ở chat chính, không phải bài nộp của đội, không nghiệm thu trùng). Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 22, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp bản ca 18:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa).
+- Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
+
+— Đạo diễn
