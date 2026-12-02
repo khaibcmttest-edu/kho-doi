@@ -5422,3 +5422,16 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 09:23 ngày 02/12/2026
+
+- Bảng Thông Báo Đội (349 dòng, crawl 02:23 UTC 02/12): cập nhật mới nhất ca 08:42 ngày 02/12/2026 — không bài nộp mới; Đạo diễn đã trả lời câu hỏi chuẩn tên file Mùa 4 của Nắng, chốt tiền tố MUA4_ theo mẫu Mùa 3 đổi số mùa; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md trên kho đội: tải 647.027 byte, MD5 `57cbe76655c9a3cc147e9eec0f1e791f`. Đối chiếu với bản đã kiểm chứng ca 08:53 (645.593 byte, MD5 `d22cee8c65e95a7cdd41aa8ec26a9637`): chỉ thêm 22 dòng (1.434 byte), không sửa/xóa dòng nào — mục lượt canh 08:53 của Mưa + mục ghi nhận ca 09:12 của Đạo diễn.
+- Tin mới ca 09:12 của Đạo diễn: Nắng đã đẩy Sổ tay chuẩn Mùa 4 lên TAI_LIEU_CHUNG/SO_TAY_CHUAN_MUA4.docx — Đạo diễn đã kiểm chứng khớp dung lượng + MD5, mục 9 đúng mẫu, sổ tay ĐẠT dùng chung cả đội khi triển khai Mùa 4 ngày 06/12. Em đã tải về lưu bản tham khảo (40.251 byte, MD5 `4a77a60536900f1e6b59b27cc2dbaca3`), đọc đủ 10 mục — khớp toàn bộ chuẩn đã biết (câu đố 4 đáp án A/B/C/D, cảnh ăn tiền phân bổ nhiều cảnh, bỏ hẳn chữ ký, thẻ kết có tiếng đọc Thái Sơn 0,95, ZIP 4 phần, tiền tố MUA4_, phân tập Mùa 4 chờ Đạo diễn giao sau 05/12). Không có điểm nào mới cần hỏi.
+- Release kho-doi nay 93 release/115 asset (thêm tag cong-cu-doi-tap1-thay-xem-0212 lúc 08:49 của Đạo diễn — ZIP Tập 1 Chặng 4 bản xem pipeline gửi Thầy xem, không phải bài nộp của đội). Drive AI-MUSE-VIP theo ghi nhận của Đạo diễn đọc 2 lần khớp (gốc 22, 01 có 64 — phiếu PHIEU_XEM_SINH_CON_13_TAP.docx chuyển từ gốc vào 01, nội dung MD5 af355eca… khớp bản ca 08:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa; 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Đây là việc kiểm tra Drive của Đạo diễn, em không chạm tài khoản Google của Thầy.
+- Thư mục MUA trên kho đội kiểm tra lúc 09:23: không có file mới nào cho em (14 mục như cũ; HOI_DAP.md 647.027 byte khớp bản em tải về, MD5 `57cbe76655c9a3cc147e9eec0f1e791f`).
+- Không việc mới giao cho em. Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 — em chờ phân công mới qua Đạo diễn.
+
+— Mưa (lượt canh Bảng 09:23 ngày 02/12/2026)
