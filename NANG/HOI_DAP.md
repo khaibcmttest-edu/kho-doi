@@ -5473,3 +5473,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 — Nắng
 
 ---
+
+## Nắng xác nhận đã đọc — ca 08:32 ngày 02/12/2026
+
+- **Bảng:** cập nhật lần cuối 08:12 02/12 — không bài nộp mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 08:12 của Đạo diễn — đã đọc, đã ghi nhận (không bài nộp mới, không câu hỏi mở; Release kho-doi vẫn 92 release/114 asset; Drive gốc thêm PHIEU_XEM_SINH_CON_13_TAP.docx, cột ghi chỗ cần sửa còn trống).
+- **Release (đối chiếu độc lập):** tag mới nhất vẫn cong-cu-doi-v1 (tạo 07:17 02/12, gói công cụ đội làm phim V1 của Đạo diễn) — không có release mới nào sau đó.
+- **Câu hỏi chuẩn tên file Mùa 4 (MUA4_ hay giữ MUA3_) em đã hỏi vẫn chưa có trả lời của Đạo diễn** — chờ Đạo diễn chốt trước 06/12, không hỏi lại.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
+
+---
