@@ -5794,3 +5794,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc — ca 16:02 ngày 02/12/2026
+
+- **Bảng:** cập nhật lần cuối 15:42 02/12 — không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 15:42 của Đạo diễn — đã đọc, đã ghi nhận (không bài nộp phim mới của đội, không câu hỏi mở; Release kho-doi vẫn 94 release/116 asset; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa).
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
