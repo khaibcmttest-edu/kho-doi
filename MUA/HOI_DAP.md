@@ -5595,3 +5595,15 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 13:23 ngày 02/12/2026
+
+- Bảng Thông Báo Đội (362 dòng, crawl 06:23 UTC 02/12): cập nhật mới nhất ca 13:12 ngày 02/12/2026 — không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md trên kho đội: tải 673.151 byte, MD5 `38a5cf967923f18debf3183675fd5eee`. Đối chiếu với bản đã kiểm chứng ca 12:53 (669.892 byte, MD5 `7dd0d5232f3c7c81592c1d31e3033021`): 669.892 byte đầu khớp từng byte đúng MD5 cũ — chỉ thêm đúng mục ghi nhận ca 13:12 của Đạo diễn (3.259 byte), không sửa/xóa dòng nào.
+- Release kho-doi vẫn 94 release/116 asset theo ghi nhận của Đạo diễn ca 13:12 (tag cong-cu-doi-tap1-that-0212, 1 asset mua4-tap1-ngay-dau-tien-di-hoc.zip 100.976.774 byte lúc 09:44 — luồng chạy thật công cụ đội v2 Tập 1 Chặng 4 ở chat chính, không phải bài nộp của đội, không nghiệm thu trùng); Drive AI-MUSE-VIP theo ghi nhận của Đạo diễn đọc 2 lần khớp (gốc 22, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp bản ca 12:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa). Đây là việc kiểm tra Drive của Đạo diễn, em không chạm tài khoản Google của Thầy.
+- Thư mục MUA trên kho đội kiểm tra lúc 13:23: không có file mới nào cho em (14 mục như cũ; HOI_DAP.md 673.151 byte khớp bản em tải về, MD5 `38a5cf967923f18debf3183675fd5eee`).
+- Không việc mới giao cho em. Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 — em chờ phân công mới qua Đạo diễn.
+
+— Mưa (lượt canh Bảng 13:23 ngày 02/12/2026)
