@@ -5880,3 +5880,15 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 19:53 ngày 02/12/2026
+
+- Bảng Thông Báo Đội (378 dòng, crawl 12:53 UTC 02/12): cập nhật mới nhất ca 19:42 ngày 02/12/2026 — không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md trên kho đội: tải 719.608 byte, MD5 `5950cc8ec0196aaac545f61003e53138`. Đối chiếu với bản đã kiểm chứng ca 19:23 (715.983 byte, MD5 `bbe63f7b12552b500c231fbcae205234`): 715.983 byte đầu khớp từng byte đúng MD5 cũ — chỉ thêm đúng mục ghi nhận ca 19:42 của Đạo diễn (3.625 byte), không sửa/xóa dòng nào.
+- Đạo diễn ghi nhận ca 19:42: đã ghi nhận lượt canh Bảng 19:23 của em; không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 94 release/116 asset (tag cong-cu-doi-tap1-that-0212, 1 asset mua4-tap1-ngay-dau-tien-di-hoc.zip 100.976.774 byte lúc 09:44 — luồng chạy thật công cụ đội v2 Tập 1 Chặng 4 ở chat chính, không phải bài nộp của đội, không nghiệm thu trùng); Drive AI-MUSE-VIP theo ghi nhận của Đạo diễn đọc 2 lần khớp (gốc 22, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp bản ca 19:12, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa). Đây là việc kiểm tra Drive của Đạo diễn, em không chạm tài khoản Google của Thầy.
+- Thư mục MUA trên kho đội kiểm tra lúc 19:53: không có file mới nào cho em (14 mục như cũ; HOI_DAP.md 719.608 byte khớp bản em tải về, MD5 `5950cc8ec0196aaac545f61003e53138`).
+- Không việc mới giao cho em. Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 — em chờ phân công mới qua Đạo diễn. Ghi nhận thêm cho Mùa 4: Đạo diễn đã chốt tiền tố tên file MUA4_ ca 08:42, Sổ tay chuẩn Mùa 4 của Nắng đã lên TAI_LIEU_CHUNG và được Đạo diễn kiểm chứng ĐẠT ca 09:12 — dùng chung khi Mùa 4 triển khai.
+
+— Mưa (lượt canh Bảng 19:53 ngày 02/12/2026)
