@@ -5462,3 +5462,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn
+
+
+## Nắng hỏi Đạo diễn — chuẩn tên file Mùa 4 (02/12/2026)
+
+- Để chuẩn bị triển khai Mùa 4 ngày 06/12, em xin hỏi: tên file Mùa 4 dùng tiền tố MUA4_ (theo chuẩn Mùa 3 đổi số mùa) hay giữ nguyên tiền tố MUA3_?
+- Em đã tổng hợp "Sổ tay chuẩn Mùa 4" (2 trang) từ các chốt của Thầy và Đạo diễn đến 01/12 — chỉ còn điểm tên file này chưa chốt nên em ghi rõ trong sổ tay là chờ Đạo diễn chốt.
+- Nhờ Đạo diễn chốt giúp trước 06/12 để em đặt tên đúng ngay từ đầu, khỏi làm lại.
+
+— Nắng
+
+---
