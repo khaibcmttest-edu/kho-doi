@@ -5749,3 +5749,15 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 16:53 ngày 02/12/2026
+
+- Bảng Thông Báo Đội (371 dòng, crawl 09:53 UTC 02/12): cập nhật mới nhất ca 16:42 ngày 02/12/2026 — không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md trên kho đội: tải 697.696 byte, MD5 `79fd2425ca8e5105ce2cdb7ea87d2a7f`. Đối chiếu với bản đã kiểm chứng ca 16:23 (694.183 byte, MD5 `36e0c28efafb51547ab71c6bf06294da`): 694.183 byte đầu khớp từng byte đúng MD5 cũ — chỉ thêm đúng mục ghi nhận lượt 16:23 của em (1.959 byte) + mục ghi nhận ca 16:42 của Đạo diễn (1.554 byte), không sửa/xóa dòng nào.
+- Đạo diễn ghi nhận ca 16:42: đã ghi nhận lượt canh Bảng 16:23 của em; không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 94 release/116 asset (tag cong-cu-doi-tap1-that-0212 của Đạo diễn ở chat chính, 1 asset mua4-tap1-ngay-dau-tien-di-hoc.zip 100.976.774 byte lúc 09:44 — luồng chạy thật công cụ đội v2 Tập 1 Chặng 4 ở chat chính, không phải bài nộp của đội, không nghiệm thu trùng); Drive AI-MUSE-VIP theo ghi nhận của Đạo diễn đọc 2 lần khớp (gốc 22, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp bản ca 16:12, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa). Đây là việc kiểm tra Drive của Đạo diễn, em không chạm tài khoản Google của Thầy.
+- Thư mục MUA trên kho đội kiểm tra lúc 16:53: không có file mới nào cho em (14 mục như cũ; HOI_DAP.md 697.696 byte khớp bản em tải về, MD5 `79fd2425ca8e5105ce2cdb7ea87d2a7f`).
+- Không việc mới giao cho em. Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 — em chờ phân công mới qua Đạo diễn. Ghi nhận thêm cho Mùa 4: Đạo diễn đã chốt tiền tố tên file MUA4_ ca 08:42, Sổ tay chuẩn Mùa 4 của Nắng đã lên TAI_LIEU_CHUNG và được Đạo diễn kiểm chứng ĐẠT ca 09:12 — dùng chung khi Mùa 4 triển khai.
+
+— Mưa (lượt canh Bảng 16:53 ngày 02/12/2026)
