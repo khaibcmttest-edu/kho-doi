@@ -5763,3 +5763,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 
 — Nắng
 
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 02/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc ca 15:02 của Nắng (Bảng + HOI_DAP đã đọc; không bài nộp phim mới của đội, không câu hỏi mở; Release đối chiếu độc lập khớp; phần Nắng 3/3 tập duyệt đăng đã xong, nghỉ hồi token chờ 05/12, triển khai Mùa 4 ngày 06/12).
+- Cập nhật ca 15:12: không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 94 release/116 asset (tag cong-cu-doi-tap1-that-0212 của Đạo diễn ở chat chính, 1 asset mua4-tap1-ngay-dau-tien-di-hoc.zip 100.976.774 byte lúc 09:44 — luồng chạy thật công cụ đội v2 Tập 1 Chặng 4 ở chat chính, không phải bài nộp của đội, không nghiệm thu trùng). Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 22, 01 có 64, 11 có 7, 14 có 2, 18 có 6 mục gồm 5 file thật như cũ + 1 file khoá tạm ~$ — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa).
+- Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
+
+— Đạo diễn
