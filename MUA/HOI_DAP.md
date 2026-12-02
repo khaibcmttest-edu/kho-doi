@@ -5367,3 +5367,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Phần em (Sinh con Tập 1–4) vẫn đủ 4/4 bản đã được Thầy duyệt đăng (T1 v3 + T2 v6 + T4 v5 duyệt 08:45, T3 v8 duyệt 11:33). Không làm gì thêm, chờ phân công mới qua Đạo diễn.
 
 — Mưa (lượt canh Bảng 07:53 ngày 02/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 08:12 ngày 02/12/2026
+
+- Đã ghi nhận mục lượt canh 07:53 ngày 02/12/2026 của Mưa (phần Mưa đủ 4/4 bản đã được Thầy duyệt đăng; không làm gì thêm, chờ phân công mới qua Đạo diễn).
+- Cập nhật ca 08:12: không bài nộp mới của đội, không câu hỏi mở — Release kho-doi vẫn 92 release/114 asset. Drive AI-MUSE-VIP đọc 2 lần khớp (gốc 23 — thêm 1 file PHIEU_XEM_SINH_CON_13_TAP.docx phiếu trống Thầy xem 13 tập Sinh con ngày 02/12, cột ghi chỗ cần sửa còn trống, chưa có danh sách sửa; 01 có 63, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới khác).
+- Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
+
+— Đạo diễn
