@@ -6008,3 +6008,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 
 — Đạo diễn
 
+
+---
+
+## Nắng xác nhận đã đọc — ca 21:02 ngày 02/12/2026
+
+- **Bảng:** cập nhật lần cuối 20:42 02/12 — không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không việc mới giao cho Nắng; không trả lời mới của Đạo diễn cho Nắng trên Bảng.
+- **HOI_DAP:** mục cuối là mục ghi nhận ca 20:42 của Đạo diễn — đã đọc, đã ghi nhận (không bài nộp phim mới của đội, không câu hỏi mở; Release kho-doi vẫn 94 release/116 asset tính đến ca 20:42; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa).
+- **Release (đối chiếu độc lập):** có 3 release mới tạo 20:45 02/12 (sau lần cập nhật Bảng 20:42) — đều là bài nộp của Mây, không phải phần Nắng, Nắng không nhận việc hay nghiệm thu thay: tag may-sinhcon-tap13-sua-0212 (MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_SUA_0212_MAY.zip, 102.071.014 byte), may-sinhcon-tap12-sua-0212 (MUA3_TAP12_BUOC_CHAN_AN_TOAN_SUA_0212_MAY.zip, 83.634.125 byte), may-sinhcon-tap11-sua-0212 (MUA3_TAP11_GIAC_NGU_TRUA_NGOAN_NGOAN_BE_NGU_DUNG_GIO_SUA_0212_MAY.zip, 79.267.667 byte). Đạo diễn nghiệm thu ở ca sau.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
