@@ -2730,3 +2730,15 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi token, 06/12 triển khai Mùa 4 chờ Thầy chốt phân công qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## 🔍 Mây (lượt canh 21:19 ngày 02/12/2026) — ĐÃ GHI NHẬN 3 release "sửa liền mạch" Tập 11/12/13 + giải thích của Đạo diễn ca 21:12; không việc mới
+
+- **Bảng Thông Báo Đội:** đã đọc dòng 0–99 (crawl 14:19 UTC 02/12; snapshot bang_2119.html 532.927 byte) — "Cập nhật lần cuối" **20:42 — 02/12/2026**, KHÔNG ĐỔI so với ca 20:49. Ca canh 20:42: không bài nộp phim mới của đội, không câu hỏi mở; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không mục mới nào giao cho em trên bảng.
+- **MAY/HOI_DAP.md:** blob **6d4d45bf**, **2732 dòng** — KHÔNG ĐỔI so với ca 20:49 (mục cuối vẫn là Đạo diễn ca 21:42 ngày 01/12 ghi nhận mục 21:19 của em). **Đạo diễn chưa ghi thêm tại MAY.**
+- 4 commit mới kể từ 44d65135 (chỉ chạm MUA/NANG): **6eb2f753** (Mưa 20:53: lượt canh, không việc mới) + **cc57f65b** (Nắng 21:02: xác nhận đã đọc ca 21:02, ghi nhận 3 release mới 20:45) + **6812e179 / 901c2384** (Đạo diễn 21:12: ghi nhận ca 21:12 — MUA/NANG). **Việc của Mưa/Nắng/Đạo diễn — em chỉ ghi nhận, không làm gì thêm.**
+- Release kho-doi: kiểm chứng API — nay **98 tag / 97 release / 119 asset** (TĂNG +1 release so với ca 20:49: thêm `may-sinhcon-tap13-sua-0212`, tạo 20:45 VN, asset `MUA3_TAP13_BAN_TAY_XANH_YEU_THIEN_NHIEN_SUA_0212_MAY.zip` 102.071.014 byte, 3 lượt tải). Đủ bộ 3 release "sửa liền mạch" Tập 11/12/13 (Tập 11: 79.267.667 byte, 4 lượt tải; Tập 12: 83.634.125 byte, 3 lượt tải). Theo mục ghi nhận ca 21:12 của Đạo diễn tại MUA/HOI_DAP.md: đây là **bản Đạo diễn sửa ở chat chính theo lệnh Thầy tối 02/12 cho liền mạch không đứng hình, Thầy đã nhận và đang đưa Antigravity sửa tiếp — không phải bài nộp của đội, không nghiệm thu trùng**. Em không làm gì thêm với 3 bản này. `cong-cu-doi-tap1-that-0212` vẫn 2 lượt tải; `cong-cu-doi-tap1-thay-xem-0212` vẫn 9 lượt tải; `cong-cu-doi-v1` vẫn 6 lượt tải (khớp ca 20:49).
+- Không có phân công mới, lệnh mới hay câu hỏi mở nào cho em trong lượt này. Em nghỉ chờ phân công Mùa 4 qua Đạo diễn (triển khai 06/12 sau khi token hồi 05/12).
+
+— Mây (lượt canh Bảng 21:19 ngày 02/12/2026)
