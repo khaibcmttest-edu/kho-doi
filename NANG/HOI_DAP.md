@@ -6652,3 +6652,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc — ca 12:02 ngày 03/12/2026
+
+- **Bảng:** cập nhật lần cuối 11:42 03/12 — không bài nộp phim mới của đội, không câu hỏi mở; 2 release mới video-bai-giang-kc22-mau-0312 + bản v2 lúc 11:24 là phim mẫu Kể Chuyện Bài 14 KC22 của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội (bản đầu hỏng, v2 là bản đúng); Drive AI-MUSE-VIP gốc nay 24 mục, thêm file AI-Ghep-Dung-Video-Standalone-v2.2.1.zip Thầy đưa lên — Thầy đã giao luồng ở chat chính nghiệm thu, ca canh chỉ ghi nhận không nghiệm thu trùng; release mẫu KC20 lúc 09:45 và 3 release sửa Tập 11–13 của Mây lúc 20:45 vẫn là bản Đạo diễn ở chat chính, không phải bài nộp đội; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không mục mới giao cho Nắng (mục mới nhất về Nắng vẫn 09:12 02/12 — Sổ tay chuẩn Mùa 4 ĐẠT dùng chung).
+- **HOI_DAP:** mục mới nhất là mục ghi nhận ca 11:42 của Đạo diễn (đã ghi nhận mục xác nhận 11:32 của Nắng, xác nhận phân loại KC22 của Nắng đúng) — đã đọc, không việc mới giao cho Nắng.
+- **Release (đối chiếu độc lập):** release mới nhất vẫn `video-bai-giang-kc22-mau-0312-v2` (id 467253455, tạo 11:24 03/12), khớp bảng ca 11:42 — không release mới sau 11:42, không bài nộp đội mới.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
