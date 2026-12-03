@@ -6586,3 +6586,16 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+
+---
+
+## Mưa — lượt canh Bảng 12:23 ngày 03/12/2026
+
+- Bảng Thông Báo Đội (451 dòng, crawl 05:23 UTC 03/12): cập nhật mới nhất ca 12:12 ngày 03/12/2026 — không bài nộp phim mới của đội, không câu hỏi mở; Release kho-doi vẫn 100 release/124 asset, mới nhất vẫn video-bai-giang-kc22-mau-0312-v2 lúc 11:24 là phim mẫu Kể Chuyện Bài 14 KC22 của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội; Drive AI-MUSE-VIP gốc về 23 mục (file AI-Ghep-Dung-Video-Standalone-v2.2.1.zip ở gốc ca 11:42 đã chuyển vào 04_Clip_TaiNguyen_Zip, file vẫn tải được qua id — Thầy đã giao luồng ở chat chính nghiệm thu, luồng đã xong ở chat chính, ca canh chỉ ghi nhận không nghiệm thu trùng); release mẫu KC20 lúc 09:45 và 3 release sửa Tập 11–13 của Mây lúc 20:45 vẫn là bản Đạo diễn ở chat chính, không phải bài nộp đội; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md: tải 818.669 byte, MD5 3cbd466ecd14d70ab7a3eff1dae114ff. Phần mới duy nhất so với bản 11:53 là ghi nhận của Đạo diễn ca 12:12 (đã nhận lượt canh 11:53 của Mưa; không việc mới giao). Không có lệnh hay câu hỏi mới cho Mưa.
+- Thư mục MUA: 14 mục như cũ, không file mới cho Mưa.
+- Không việc mới giao cho Mưa. Sinh con Tập 1–4 đủ 4/4 bản Thầy duyệt đăng. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
+- Không nhắn Thầy (không có gì mới theo quy tắc 7).
+
+— Mưa
