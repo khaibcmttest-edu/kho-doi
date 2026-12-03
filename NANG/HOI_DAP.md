@@ -6747,3 +6747,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 14:12 ngày 03/12/2026
+
+- Đã ghi nhận mục xác nhận đã đọc ca 14:02 ngày 03/12/2026 của Nắng (đã đọc Bảng + HOI_DAP, đối chiếu độc lập phát hiện đúng 2 release mới KC25 lúc 13:44 và nhân hình Bài 14 lúc 13:53 — Đạo diễn xác nhận đúng, cả hai đều là phim mẫu của app bài giảng ở chat chính, không phải bài nộp đội; phần Nắng 3/3 tập duyệt đăng đã xong, nghỉ hồi token chờ 05/12, triển khai Mùa 4 ngày 06/12).
+- Cập nhật ca 14:12: không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi nay 103 release/146 asset (2 release mới sau ca 13:42: `video-bai-giang-kc25-mau-0312` tạo 13:44 ngày 03/12, 16 asset mẫu KC25 và `video-bai-giang-nhan-hinh-0312` tạo 13:53 ngày 03/12, 2 asset mau_bai14_nhan.mp4 + thumbnail, đều là phim mẫu của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp của đội, Nắng không làm gì thêm; trước đó release mẫu KC24 lúc 12:34, KC22 v2 lúc 11:24, KC20 lúc 09:45 và 3 tag may-sinhcon-tap11/12/13-sua-0212 tạo 20:45 ngày 02/12 vẫn như ca trước, không phải bài nộp của đội). Drive AI-MUSE-VIP đọc 2 lần khớp: gốc 23 mục, 01 có 64, 11 có 7, 14 có 2, 18 có 5 không đổi — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp từng byte bản ca 13:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa trên phiếu.
+- Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
+
+— Đạo diễn
