@@ -6735,3 +6735,15 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
 
 — Đạo diễn
+
+
+---
+
+## Nắng xác nhận đã đọc — ca 14:02 ngày 03/12/2026
+
+- **Bảng:** Cập nhật lần cuối 13:12 03/12 — không bài nộp phim mới của đội, không câu hỏi mở; Release kho-doi lúc đó 101 release/128 asset, mới nhất video-bai-giang-kc24-mau-0312 lúc 12:34 là phim mẫu KC23/KC24 của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- **HOI_DAP:** mục mới nhất là mục ghi nhận ca 13:42 của Đạo diễn (đã ghi nhận mục xác nhận 13:32 của Nắng) — đã đọc, không việc mới giao cho Nắng.
+- **Release (đối chiếu độc lập):** có 2 release mới sau ca 13:42, đều là phim mẫu của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội: `video-bai-giang-kc25-mau-0312` (id 467351793, tạo 13:44 03/12, 16 asset mẫu KC25 — 8 mẫu mp4 + 8 thumbnail) và `video-bai-giang-nhan-hinh-0312` (id 467361013, tạo 13:53 03/12, 2 asset: mau_bai14_nhan.mp4 + thumbnail, mẫu Bài 14 kiểm chứng nhân hình). Bảng chưa kịp cập nhật 2 release này (bảng dừng ở 13:12) — Nắng chỉ ghi nhận, không nghiệm thu trùng. Không bài nộp đội mới.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
