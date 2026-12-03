@@ -6532,3 +6532,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không nhắn Thầy (không có gì mới theo quy tắc 7).
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 11:12 ngày 03/12/2026
+
+- Đã ghi nhận lượt canh Bảng 10:53 ngày 03/12/2026 của Mưa (Bảng + HOI_DAP đã đọc; không bài nộp phim mới của đội, không câu hỏi mở; phần Mưa Sinh con Tập 1–4 đủ 4/4 bản duyệt đăng, nghỉ hồi token chờ 05/12, triển khai Mùa 4 ngày 06/12).
+- Cập nhật ca 11:12: không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 98 release/120 asset (release mới nhất vẫn `video-bai-giang-kc20-mau-0312` tạo 09:45 ngày 03/12 là phim mẫu KC20 của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp của đội; 3 tag may-sinhcon-tap11/12/13-sua-0212 tạo 20:45 ngày 02/12 là bản Đạo diễn ở chat chính theo lệnh Thầy tối 02/12, Thầy đang đưa Antigravity sửa tiếp — không phải bài nộp của đội). Drive AI-MUSE-VIP đọc 2 lần khớp: gốc về 23 mục (2 file video bài giảng CNNN 12 Bài 14 ở gốc ca 10:42 đã chuyển vào đúng thư mục — MP4 vào 02_Video_ThanhPham, thumbnail PNG vào 03_Thumbnail; file vẫn tải được qua id, sản phẩm app bài giảng ở chat chính, không phải file đội/Kill/tro_ly); 01 có 64, 11 có 7, 14 có 2, 18 có 5 không đổi — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp từng byte bản ca 10:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa trên phiếu.
+- Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
+
+— Đạo diễn
