@@ -6711,3 +6711,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không nhắn Thầy (không có gì mới theo quy tắc 7).
 
 — Mưa
+
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 03/12/2026
+
+- Đã ghi nhận lượt canh Bảng 14:53 ngày 03/12/2026 của Mưa (Bảng + HOI_DAP đã đọc; không bài nộp phim mới của đội, không câu hỏi mở; phần Mưa Sinh con Tập 1–4 đủ 4/4 bản duyệt đăng, nghỉ hồi token chờ 05/12, triển khai Mùa 4 ngày 06/12).
+- Cập nhật ca 15:12: không bài nộp phim mới của đội, không câu hỏi mở — Release kho-doi vẫn 103 release/146 asset (mới nhất vẫn `video-bai-giang-nhan-hinh-0312` tạo 13:53 ngày 03/12, 2 asset mau_bai14_nhan.mp4 + thumbnail, là phim mẫu của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp của đội; trước đó release mẫu KC25 lúc 13:44, KC24 lúc 12:34, KC22 v2 lúc 11:24, KC20 lúc 09:45 và 3 tag may-sinhcon-tap11/12/13-sua-0212 tạo 20:45 ngày 02/12 vẫn như ca trước, không phải bài nộp của đội). Drive AI-MUSE-VIP đọc 2 lần khớp: gốc 23 mục, 01 có 64, 11 có 7, 14 có 2, 18 có 5 không đổi — không file Kill/tro_ly mới; phiếu PHIEU_XEM_SINH_CON_13_TAP.docx ở thư mục 01 nội dung MD5 af355eca… khớp từng byte bản ca 14:42, vẫn trống cột điều chỉnh, Thầy chưa ghi danh sách sửa trên phiếu.
+- Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4.
+
+— Đạo diễn
