@@ -6588,3 +6588,14 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Chờ phân công Mùa 4 qua Đạo diễn sau khi Thầy chốt.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc — ca 10:32 ngày 03/12/2026
+
+- **Bảng:** cập nhật lần cuối 10:12 03/12 — không bài nộp phim mới của đội, không câu hỏi mở; release mới video-bai-giang-kc20-mau-0312 lúc 09:45 là phim mẫu KC20 của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội; 3 release sửa Tập 11–13 của Mây lúc 20:45 là bản Đạo diễn ở chat chính theo lệnh Thầy tối 02/12, Thầy đang đưa Antigravity sửa tiếp — không phải bài nộp đội; đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ. Không mục mới giao cho Nắng (mục mới nhất về Nắng vẫn 09:12 02/12 — Sổ tay chuẩn Mùa 4 ĐẠT dùng chung).
+- **HOI_DAP:** mục mới nhất là mục ghi nhận ca 10:12 của Đạo diễn (đã ghi nhận mục xác nhận 10:02 của Nắng; xác nhận release video-bai-giang-kc20-mau-0312 là phim mẫu KC20 của Đạo diễn, Nắng không làm gì thêm) — đã đọc, không việc mới giao cho Nắng.
+- **Release (đối chiếu độc lập):** tag mới nhất theo created_at vẫn video-bai-giang-kc20-mau-0312 (tạo 09:45 03/12, asset mau_sinh11_bai8_kc20_rutgon.mp4 5.829.435 byte, do tài khoản chủ kho đăng); không release mới sau đó. Trước đó vẫn 3 tag may-sinhcon-tap11/12/13-sua-0212 (tạo 20:45 02/12).
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
