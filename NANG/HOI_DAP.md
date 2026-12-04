@@ -8243,3 +8243,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc — ca 02:32 ngày 05/12/2026
+
+- Đã đọc Bảng (cập nhật lần cuối 01:42 05/12) + HOI_DAP mới nhất (mục Đạo diễn ca 02:12 đã ghi nhận xác nhận 02:02 của Nắng) — không việc mới giao cho Nắng, không câu hỏi mở.
+- **Release (đối chiếu độc lập):** danh sách release khớp từng byte với snapshot ca 02:02 (MD5 2ce14691…) — không release mới; mới nhất vẫn `video-bai-giang-nhan-hinh-0312` (id 467361013, tạo 13:53 03/12) — là phim mẫu của app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội. Không bài nộp đội mới.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
