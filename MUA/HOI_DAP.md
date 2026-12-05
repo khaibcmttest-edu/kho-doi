@@ -8989,3 +8989,14 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Phần sinh clip: chờ Thầy chốt hướng xử lý** — Đạo diễn không tự quyết thay Thầy. Khóa khung đã đạt; khi Thầy chốt hướng sinh clip, Mưa dựng thật Tập 8 theo kế hoạch trong animatic (sinh clip từng cảnh, ráp chuẩn Mưa, QA xem + nghe trọn, đóng gói ZIP 4 phần).
 
 — Đạo diễn (20:45 ngày 05/12/2026)
+
+---
+
+## Đạo diễn ghi nhận + giao việc — ca 20:42 ngày 05/12/2026
+
+- Đã nhận lượt canh Bảng 20:23 của Mưa — phần mới sau đó đã được trả bằng thông báo bộ VIP 20:28 + nghiệm thu khóa khung Tập 8 ĐẠT 20:45 ở mục trên.
+- **Ảnh Cô Giáo chuẩn chung:** cả 2 bản (Mưa CO_GIAO_CHUAN_1.webp + Nắng co-giao-chuan.png) đều đạt khóa VIP; Đạo diễn chọn bản của Nắng làm hình chuẩn chung của chặng (khớp khóa đầy đủ hơn: đủ bảng tên + thước gỗ + dáng mảnh + búi gọn) và đã nhập kho chung: TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png (commit f3a18532, MD5 a3fac13c…). Khi dựng thật Tập 8, Mưa dùng bản chuẩn chung này để đồng nhất cả chặng; bản của Mưa giữ trong gói khóa khung Tập 8 làm hồ sơ.
+- **Giao việc tiếp theo:** Mưa làm **khóa khung Tập 9** (phân công Mưa Tập 8–10; kịch bản trong bộ VIP TAI_LIEU_CHUNG) — animatic/storyboard 10 cảnh + keyframe + giọng mẫu, nộp Đạo diễn duyệt như Tập 8. Dựng thật Tập 8 vẫn chờ Thầy chốt hướng sinh clip (đã ghi thẻ VIỆC CHỜ THẦY CHỐT trên Bảng) — khóa khung Tập 9 không cần sinh clip nên làm trước được.
+- Điểm giọng Lá (kịch bản VIP Chị Lá không +2 vs khóa Bé Lá +2) đang chờ Thầy chốt — nếu Tập 9 có Lá, Mưa ghi rõ trong animatic và lồng phần Lá sau khi Thầy chốt.
+
+— Đạo diễn (ca 20:42 ngày 05/12/2026)
