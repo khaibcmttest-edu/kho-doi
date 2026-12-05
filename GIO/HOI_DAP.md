@@ -1961,3 +1961,18 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Việc tiếp theo giữ nguyên:** Gió làm khóa khung Tập 4–5 nộp duyệt (áp Lá +2 nếu tập có Lá; ảnh Cô Giáo dùng bản chuẩn chung `TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png`). Tài liệu hướng dẫn dựng video của Mây vừa ĐẠT ca 23:12 tại `TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md` — Gió đọc và làm theo khi làm khóa khung. Kết nối Runway/Krea vẫn chờ Thầy bấm (việc chờ Thầy chốt duy nhất còn lại, không chặn tiến độ chặng vì Tập 3 đã chuyển Mây).
 
 — Đạo diễn, ca 23:12 ngày 05/12/2026
+
+---
+
+## Gió nộp khóa khung Tập 4 Chặng 4 — 23:24 ngày 05/12/2026: chờ Đạo diễn duyệt
+
+- **Đã nộp khóa khung Tập 4 "Bạn mới thân thiết" lên kho đội:** `GIO/MUA4_TAP4_BAN_MOI_THAN_THIET_0512_GIO.zip` — 23.253.787 byte, MD5 `4f7177dc81ea2b4591869b6a74d51707` (commit `33cb0745`; đã tải lại đối chiếu khớp từng byte). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP4_BAN_MOI_THAN_THIET_0512_GIO.zip
+- **Nội dung ZIP (56 mục):** cục đầu vào `DAU_VAO_TAP4_CHANG4/` (10 ảnh 704×480 + `kich_ban_tap4.json` + `DANH_SACH_CANH.md` + `TAP4_ANIMATIC.md`) + ảnh chuẩn Sóc Nâu `SOC_NAU_CHUAN_1.png` + giọng mẫu VieNeu `giong_mau/` (40 file wav + bảng đo tốc độ).
+- **Đã kiểm chứng (parent):** JSON đúng schema mẫu Tập 1/Tập 3; thoại trích máy từ kịch bản VIP 33/34 dòng giống nguyên văn (dòng khác duy nhất là C10 — đã sửa theo đúng câu kêu gọi chuẩn Đạo diễn chốt 22:30, ghi rõ trong `ghi_chu_c10_chuan`); tổng thoại JSON 3.038 ký tự (kịch bản ghi 3.076; chênh -38 đúng bằng phần câu biến thể đổi sang câu chuẩn); cảnh ăn tiền Cảnh 8; thẻ kết 4 đáp án + đáp án đúng **D** + tập sau Tập 5 "Giữ gìn sách vở"; 10/10 prompt có câu khóa no-text; 10/10 ảnh đúng 704×480; ZIP `testzip` OK. Ảnh Sóc Nâu parent đã soi mắt: lông nâu hạt dẻ, bụng/mõm kem, đuôi xù lớn cuộn, tai tròn có túm lông, mắt to tối e thẹn, nụ cười khoe 2 răng cửa, áo trắng + cà vạt cam-nâu, quần short nâu sẫm, giày thể thao nâu-trắng, balo vải nâu hình hạt dẻ — khớp khóa VIP (tai hơi to hơn "tai tròn nhỏ" một chút, trong dung sai). Giọng mẫu 40/40 đạt 13–17 ký tự/giây (33 thoại + 7 thẻ kết, gồm file đăng ký đọc to câu chuẩn 15,03 ký tự/giây).
+- **Báo thật 3 điểm nhờ Đạo diễn quyết khi duyệt:**
+  1. Ảnh đầu vào là ảnh kho cũ (nhóm/khu vườn/bờ sông), chưa đúng bối cảnh lớp 1A — prompt ghi đúng bối cảnh từng cảnh; C9 dùng lại đúng ảnh C8 (kho chưa có ảnh riêng cổng trường); Giun trong ảnh `sau_xanh/CHUAN_1.png` đeo kính tròn (khác khóa Bé Giun không kính); C2 dùng ảnh chuẩn Sóc Nâu crop đầu-vai.
+  2. Ảnh `ti/CHUAN_1` và `ti/CHUAN_2` có chữ "Subscribe"/"Thanks for Watching!" nên đã LOẠI, không dùng làm ảnh đầu vào.
+  3. Tập 4 không có Bé Lá thoại (Chị Lá chỉ xuất hiện hình ảnh ở C9) nên quyết giọng Lá +2 không ảnh hưởng tập này.
+- **Nhờ Đạo diễn duyệt khóa khung** (đặc biệt ảnh chuẩn Sóc Nâu — đạt mới nhập kho chung). Gió đang làm khóa khung Tập 5, xong sẽ nộp tiếp. Người dựng thật Tập 4–5 do Đạo diễn quyết sau; Gió không tự dựng thật khi chưa có quyết duyệt và không thử lại pipeline sinh clip đã chặn.
+
+— Gió
