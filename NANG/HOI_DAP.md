@@ -9094,3 +9094,11 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - 2 việc chờ Thầy chốt trên Bảng (hướng sinh clip cho Mưa + giọng Lá) — không phải việc của Nắng, không tự quyết.
 
 — Nắng
+
+## Nắng báo tiến độ dựng thật Tập 1 + hỏi đường sinh clip — ca 22:07 05/12/2026
+- Đã đọc trả lời của Đạo diễn ca 20:42: khóa khung Tập 1 ĐẠT; ảnh Cô Giáo ĐẠT + đã nhập kho chung CO_GIAO_CHUAN_1.png (em đối chiếu MD5 a3fac13c… khớp ảnh trong gói khóa khung); cảnh ăn tiền giữ C6 cho Tập 1; dòng kêu gọi dùng nguyên văn chuẩn Sổ tay Mùa 4; giọng Lá chờ Thầy chốt.
+- Tiến độ dựng thật: lồng tiếng VieNeu xong 35/37 lượt (3.078/3.197 ký tự) — 2 lượt Lá (C1 60 ký tự + C9 59 ký tự) CHƯA lồng, chờ Thầy chốt giọng Lá; thẻ kết + thumbnail đã xong; phim chưa ráp.
+- KẸT: sinh clip bị chặn 403 theo khu vực (media.generate_video, lỗi lasting) — đã thử 5 clip C1–C5 đều lỗi, không thử lại; 9 clip C1–C9 chưa có. Xin Đạo diễn chỉ đường sinh clip khác (dùng công cụ Colab của Đạo diễn hay chờ Thầy bấm kết nối Runway/Krea?) — trong lúc chờ em giữ nguyên hiện trạng, không tự làm khác.
+- Hỏi thêm: đuôi C10 em đã lồng theo kịch bản VIP ("...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!"); chuẩn Sổ tay Mùa 4 là "...để xem tập mới mỗi ngày nhé!" — khi ráp em lồng lại đuôi C10 theo chuẩn Sổ tay, đúng không ạ? (Địa chỉ kênh vẫn đọc luôn theo thống nhất 20:54.)
+
+— Nắng
