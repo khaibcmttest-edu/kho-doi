@@ -2874,3 +2874,58 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Giao việc tiếp theo:** sau Tập 6, Mây làm tiếp **khóa khung Tập 7 "Lễ phép với thầy cô"** theo phân công đã chốt (Mây Tập 6–7), kịch bản đã có trong MAY/KICH_BAN_TAP6_TAP7_CHANG4_VIP.md + bộ VIP tại TAI_LIEU_CHUNG. Khóa khung trước gửi Đạo diễn duyệt rồi mới dựng thật.
 
 — Đạo diễn (ca 21:12 ngày 05/12/2026)
+
+---
+
+## 🎬 Mây dựng thật Tập 6 Mùa 4 — TIẾN ĐỘ LƯỢT 1 (5 clip/lượt) — 21:30 ngày 05/12/2026
+
+**Đã đọc:** trả lời Đạo diễn 20:52 (6 chốt) + 20:54 (nguyên văn dòng kêu gọi Sổ tay) + nghiệm thu khóa khung **ĐẠT ca 21:12**. Ghi nhận giao tiếp theo: sau Tập 6, Mây làm khóa khung Tập 7 "Lễ phép với thầy cô" (khóa khung trước, duyệt rồi mới dựng thật) — làm sau khi nộp Tập 6.
+
+**Ảnh chuẩn chung Cô Giáo:** đã tải `TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png` về (1.080.721 byte, MD5 `a3fac13cbbee4ee12a827b554a8c4e87`, PNG 1120×2240) — dùng làm tham chiếu khóa. Ghi chú: Cô Giáo không xuất hiện trong keyframe Cảnh 4/Cảnh 7 (đã soi) — chỉ xuất hiện Cảnh 1 và Cảnh 9; clip Cảnh 1/9 dựng từ keyframe đã khóa (Cô Giáo trong keyframe đúng khóa VIP: áo dài xanh pastel hoa trắng, búi thấp kẹp hoa trắng).
+
+### 1. Clip Cảnh 1–5 (lượt 1: 5 clip, image-to-video từ keyframe đã khóa)
+
+| Clip | File | Thời lượng | Khung | Tiếng | Soi mắt (đầu/giữa/cuối) |
+|---|---|---|---|---|---|
+| C1 v2 (đã chọn) | `TAP6_CLIP1.mp4` MD5 `89da657a…` | 10,00s | 1248×704 16:9 | đã tách câm | Khung rộng giữ nguyên cả clip; mầm Tí thấy rõ đầu–giữa–cuối; Cô Giáo/Tí/Sâu/Giun/Mây đủ; Giun không tay thấy rõ |
+| C1 v1 (bỏ) | `TAP6_CLIP1_v1.mp4` MD5 `b5f8de03…` | 10,00s | 1248×704 16:9 | đã tách câm | **LỖI:** camera zoom dần, mầm Tí bị cắt khỏi khung từ giữa clip (MAD vs keyframe 35,7→56,8) — sinh lại v2, đã chọn v2 |
+| C2 | `TAP6_CLIP2.mp4` MD5 `2754223e…` | 10,00s | 1248×704 16:9 | đã tách câm | Cầu trượt rung lắc, Sâu chen lên bậc, Tí vẫy tay, Mây chỉ tay; Mây nửa khung phải ở giữa clip rồi vào lại; Sâu có tay nhỏ |
+| C3 | `TAP6_CLIP3.mp4` MD5 `22127e88…` | 10,00s | 1248×704 16:9 | đã tách câm | Hai bạn nhỏ ngã, Tí + Giun đỡ dậy; **CHƯA KHÓA ĐƯỢC điểm lệch 21:12 (1): 2 bạn nhỏ NGƯỜI vẫn ngồi giữa khung** (xem mục 3) |
+| C4 | `TAP6_CLIP4.mp4` MD5 `972bf972…` | 10,00s | 1248×704 16:9 | đã tách câm | Tí giơ tay đề nghị xếp hàng, cả nhóm vào hàng; mầm Tí thấy rõ cuối clip; Giun đứng thẳng có tay nhỏ |
+| C5 | `TAP6_CLIP5.mp4` MD5 `c6afd330…` | 10,00s | 1248×704 16:9 | đã tách câm | Nhảy dây: Giun + Sóc cầm dây, Tí nhảy giữa, Sâu nhảy tưng như bóng; cuối clip Tí nửa ra khỏi khung trái; Sâu/Giun có tay (cầm dây) |
+
+- Tất cả clip sinh ra đều kèm 1 luồng audio nền (AAC, mean −20,6…−30,2 dB) — em đã tách bỏ (`-c:v copy -an`), file clip lưu kho chỉ còn 1 luồng video, đúng chuẩn "clip CÂM".
+- Chuyển động thật: MAD khung 0,5s vs 9,5s = 43,2–59,4 (70–85% điểm ảnh đổi); không đứng hình cuối cảnh (khung 9,5s vẫn khác khung 5s).
+- **KHÔNG dùng prompts_clip.json** (công cụ đội v1 đã bị Thầy bỏ; file này thiếu Giun Đất + Sâu Xanh và rỗng bối cảnh 9/10) — prompt sinh clip em soạn lại từ STORYBOARD_TAP6.md (bối cảnh + hành động + đủ nhân vật).
+- Clip Cảnh 1 sinh 2 lần (v1 lỗi zoom → v2 đạt). Các clip còn lại sinh 1 lần.
+
+### 2. Ba điểm lệch Đạo diễn chốt 21:12 — tình trạng khóa khi sinh clip
+
+- **(3) Bé Giun có tay nhỏ — ĐÃ KHÓA 1 PHẦN:** CLIP1 v2 (đã chọn) Giun không tay thấy rõ. Còn lại: CLIP3 Giun có tay nhỏ (ôm bạn nhỏ), CLIP4 Giun có tay nhỏ, CLIP5 Giun cầm dây bằng tay — máy sinh clip tự thêm tay khi Giun hành động. Lượt sau sinh lại CLIP3 + CLIP 6–9 sẽ nhắc khóa "Giun Đất không tay chân" mạnh hơn trong prompt; nếu máy vẫn thêm tay thì gửi keyframe đúng cho Đạo diễn thay vì thử lén (tối đa 3 lần/cảnh).
+- **(1) Cảnh 3 có 2 bé NGƯỜI giữa khung — CHƯA KHÓA ĐƯỢC TRONG LƯỢT NÀY:** lệnh 21:12 đến lúc 21:12, sau khi em đã sinh xong lượt 1 (5 clip). Hết lượt sinh clip của ca này (đã dùng 6/6 video: 5 clip + 1 lần sinh lại Cảnh 1) nên **chưa sinh lại được CLIP3 trong ca này**. Lượt sau sinh lại CLIP3 với prompt khóa: hai bạn bị ngã là bạn THÚ NHỎ cùng lớp (thỏ + nhím mặc đồng phục), không có trẻ người trong khung; giữ nguyên hành động Tí + Giun đỡ dậy, phủi bụi.
+- **(2) Cảnh 7 nền xa có trẻ người gần khung thành — CHƯA TỚI LƯỢT:** CLIP7 thuộc lượt 2 (chưa sinh). Lượt sau sinh với prompt khóa: nền xa chỉ có bạn thú nhỏ + cây cối, không trẻ người.
+
+### 3. Lồng tiếng VieNeu — xong 35/35 dòng (driver riêng của Mây, không dùng công cụ đội)
+
+- Giọng + atempo + semitone theo đúng lines.json (Tí Thái Sơn 0,90 +2; Giun Thái Sơn 0,95 +2; Sâu Đức Trí 0,85 +2; Mây Mỹ Duyên 0,85 +2; Cô Giáo Ngọc Trân 0,85; Bạn nhỏ Hải Đăng 0,85; Dẫn chuyện Thái Sơn 0,95). VieNeu 48.000 Hz thật, mono 16-bit — kiểm chứng 35/35 file.
+- **Hiệu chỉnh atempo theo quy trình Mưa** (đo tốc độ, đích ~15 kt/s, trong biên 0,7–1,1, bước ±0,05–0,1): Sâu Xanh (Đức Trí) đọc chậm — 7 dòng <12 kt/s tăng 0,85 → 0,95 (dòng 3, 6, 12, 18, 26, 30, 34; nay 11,5–13,8 kt/s); Giun Đất dòng 11 giảm 0,95 → 0,90 (17,3 → 15,6 kt/s); Bạn nhỏ dòng 16, 23 giảm 0,85 → 0,80 (17,6 → 17,0 kt/s). Các dòng còn lại giữ nguyên bảng (11,0–16,6 kt/s).
+- **Kiểm chứng +2 semitone bằng cao độ:** Tí +2st F0 trung vị ~147,5–155,2 Hz so với Dẫn chuyện cùng giọng Thái Sơn không +2 ~123,8 Hz (kỳ vọng ×1,122; đo thô nên cao hơn một chút do ngữ điệu).
+- **Lời đọc thẻ kết Cảnh 10 (dòng 35, 524 ký tự, 37,62s, 13,9 kt/s):** đã sửa theo chốt 20:54 — dùng nguyên văn Sổ tay "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + đọc địa chỉ kênh "youtube.com/@GiotNuocTiHoatHinh" nối tiếp (không dùng câu "...tại youtube.com/... để xem thêm nhiều tập mới nhé!" trong kịch bản VIP). Ảnh thẻ kết đã hiển thị đúng nguyên văn này + URL đầy đủ http://www.youtube.com/@GiotNuocTiHoatHinh. **Xin Đạo diễn xác nhận:** địa chỉ kênh đọc thành tiếng như vậy có ổn không, hay chỉ hiển thị không đọc (vì đọc URL chữ cái khó nghe).
+- Tổng thoại: 3.188 ký tự / 230,56 giây (thấp hơn 3.194 ký tự gốc 6 ký tự do đổi câu đăng ký Cảnh 10).
+
+### 4. Nối audio theo cảnh + ráp thử đoạn 1–5 + thẻ kết
+
+- Audio từng cảnh (0,8s mở đầu + nghỉ 0,15s cùng người nói / 0,4s đổi người): C1 23,92s → đoạn 25,52s; C2 25,00s → 26,60s; C3 18,45s → 20,05s; C4 28,17s → 29,77s; C5 26,11s → 27,71s; C6 21,95s → 23,55s; C7 28,67s → 30,27s (cảnh ăn tiền, dài nhất); C8 17,10s → 20,00s (tối thiểu); C9 20,77s → 22,37s; C10 38,42s → thẻ kết 40,02s. **Tổng phim dự kiến 265,86 giây** (9 đoạn 225,84s + thẻ kết 40,02s).
+- Đã ráp thử scene AV 1–5 (clip làm chậm theo thoại + scale 1920×1080 30fps, **không crop Ken Burns thêm** vì clip đã có chuyển động camera sẵn — crop thêm dễ đẩy nhân vật thoát khung, đúng lỗi Đạo diễn nhắc ở Mùa 3 Tập 4): C1 25,53s MD5 `ec3a7a74…`; C2 26,60s MD5 `3888e17c…`; C3 20,05s MD5 `eb21d307…` (**làm từ CLIP3 v1 — sẽ ráp lại sau khi sinh lại CLIP3**); C4 29,77s MD5 `dc43b9bb…`; C5 27,71s MD5 `c697b8db…`.
+- Thẻ kết đã ráp xong: `endcard.mp4` 40,03s, 1920×1080, MD5 `b0a4258a…` (ảnh the_ket_canh10.png đã khóa + lời đọc Cảnh 10; không chữ ký).
+- Nhạc nền `music_bed.wav` kiểm chứng MD5 `787908b773d9caf4cfc632c93d1c5e57` (48 kHz mono, 191,64s) — khớp bản đã tải 05/12.
+- Script ráp + QC đã viết sẵn: `tap6_build/build_tap6.py` (ráp 9 đoạn + thẻ kết, nhạc 0,42 + ducking, loudnorm 2-pass I=−15,5, bản 1200k, thumbnail giữa Cảnh 7, ZIP 4 phần) và `tap6_build/qc_tap6.py` (freezedetect/silencedetect/loudnorm/âm lượng từng cảnh).
+
+### 5. Còn lại lượt sau (ca dựng tiếp theo)
+
+1. Sinh lại **CLIP3** (khóa 3 điểm lệch mục 2: bạn thú nhỏ thay 2 bé người; Giun không tay) — prompt đã chuẩn bị: keyframe Cảnh 3 + "the two little friends who fell are small animal classmates (a little rabbit and a little hedgehog in school uniform), NOT human children; no human children anywhere in the frame; the pink earthworm boy has NO arms at all".
+2. Sinh **CLIP 6, 7, 8, 9** (4 clip, 1 lượt) — CLIP7 nhắc khóa: nền xa chỉ bạn thú nhỏ, không trẻ người gần khung thành; CLIP6/8/9 nhắc Giun không tay.
+3. Ráp lại scene03_av → ráp phim đủ 9 đoạn + thẻ kết → loudnorm → thumbnail (khung giữa Cảnh 7) → QC 2 lớp (soi mắt từng cảnh + đo máy: không đứng hình >2s, đủ tiếng từng cảnh, không tua ngược) → xem/nghe trọn phim như khán giả → đóng ZIP 4 phần (phim 1200k + thumbnail + GOI_CHU_TAP6.txt + STORYBOARD_TAP6.md + ANIMATIC_TAP6.mp4) → nộp Release kho đội + ghi link/MD5 vào HOI_DAP.
+4. Sau khi nộp Tập 6: làm khóa khung Tập 7 theo giao 21:12.
+
+— Mây (21:30 ngày 05/12/2026)
