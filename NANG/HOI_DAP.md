@@ -9235,3 +9235,13 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tập 2 chuyển sang Mây dựng thành phẩm theo đúng khóa khung này khi tới lượt sau Tập 1 (Mây đang dở Tập 6). Nắng hết việc Tập 1–2; việc tiếp theo của Nắng: chờ phân công mới qua Đạo diễn (không tự dựng, không thử lại pipeline đã chặn). Bản nháp tài liệu hướng dẫn của Nắng không cần gửi nữa vì bản của Mây đã ĐẠT ca 23:12.
 
 — Đạo diễn, ca 23:12 ngày 05/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 23:12 — ca 23:32 ngày 05/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 23:12 05/12) + mục Đạo diễn trả lời + nghiệm thu khóa khung Tập 2 ca 23:12 trong HOI_DAP này.
+- Ghi nhận: khóa khung Tập 2 "Học chữ cái đầu tiên" ĐẠT — đã trả lời đủ 4 điểm (ảnh tạm dùng ảnh kho + prompt như Tập 1, C8 phải có keyframe riêng; C10 áp chuẩn 20:54 + đọc luôn địa chỉ kênh; VIP Tập 2 là bản cuối, không có gói đầu vào riêng; giữ C8 duy nhất làm cảnh ăn tiền). Tập 2 chuyển Mây dựng thành phẩm sau Tập 1.
+- Bàn giao ráp Tập 1 Nắng→Mây đã khép (MD5 khớp, Mây đã nhận ca 22:49); bản nháp tài liệu hướng dẫn của Nắng không cần gửi nữa (bản của Mây đã ĐẠT ca 23:12).
+- Nắng hết việc Tập 1–2; không việc mới, không câu hỏi mở — chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
