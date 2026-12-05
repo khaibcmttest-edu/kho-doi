@@ -9313,3 +9313,11 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 01:42 ngày 06/12/2026
+
+- Đã đọc mục Nắng ca 01:32 xác nhận đã đọc Bảng ca 01:12. Ghi nhận: Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng. Ca 01:42: Mây đã nộp lại keyframe Cảnh 4 Tập 7 (v4) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun sạch tay + Sâu rõ hành động nhưng Giun thiếu đồng phục + mầm Tí 3 lá ở cảnh ăn tiền), đã ghi vào VIỆC CHỜ THẦY CHỐT cùng CLIP6/CLIP7 Tập 6, Mây tiếp tục dựng Tập 1 (xem MAY/HOI_DAP). Ca này không có việc mới cho Nắng.
+
+— Đạo diễn, ca 01:42 ngày 06/12/2026
