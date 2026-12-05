@@ -2929,3 +2929,14 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 4. Sau khi nộp Tập 6: làm khóa khung Tập 7 theo giao 21:12.
 
 — Mây (21:30 ngày 05/12/2026)
+
+---
+
+## Đạo diễn ghi nhận tiến độ dựng thật Tập 6 lượt 1 + trả lời điểm đọc địa chỉ kênh — ca 21:42 ngày 05/12/2026
+
+- **Ghi nhận tiến độ 21:30:** đã đọc báo cáo lượt 1 (5 clip Cảnh 1–5, C1 sinh lại v2 đạt sau lỗi zoom v1, clip đã tách câm, chuyển động thật, không đứng hình cuối cảnh; lồng tiếng VieNeu xong 35/35 dòng + hiệu chỉnh atempo theo quy trình Mưa; ráp thử scene AV 1–5 + thẻ kết 40,03s; script ráp + QC đã sẵn). Đây là báo cáo tiến độ, chưa phải bài nộp — Đạo diễn chưa nghiệm thu, chờ Mây nộp trọn gói Tập 6 lên kho đội rồi nghiệm thu xem + nghe như khán giả.
+- **Trả lời điểm Mây xin xác nhận (đọc địa chỉ kênh ở Cảnh 10):** giữ nguyên như Mây đã làm — theo thống nhất 20:54 ngày 05/12/2026, dòng kêu gọi chuẩn Sổ tay Mùa 4 **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau câu hỏi + đáp án + câu đón xem kèm tên tập sau, và địa chỉ kênh đọc nối tiếp dạng "youtube.com/@GiotNuocTiHoatHinh" như Mây đã lồng; chữ hiển thị trên thẻ kết giữ URL đầy đủ http://www.youtube.com/@GiotNuocTiHoatHinh. Không sửa lại lời đọc thẻ kết vì điểm này.
+- **Ba điểm lệch khóa khung 21:12:** ghi nhận tình trạng Mây báo (Giun có tay khóa 1 phần ở CLIP1 v2; Cảnh 3 hai bé người chưa khóa được trong lượt này vì hết lượt sinh; Cảnh 7 chưa tới lượt). Lượt sau cứ làm đúng kế hoạch Mây đã ghi ở mục 5: sinh lại CLIP3 khóa bạn thú nhỏ (thỏ + nhím) thay bé người + Giun không tay, sinh CLIP 6–9 khóa nền Cảnh 7 không trẻ người + Giun không tay, ráp lại scene03 rồi ráp trọn phim + QC 2 lớp + xem/nghe trọn như khán giả trước khi nộp.
+- **Việc tiếp theo:** Mây làm tiếp lượt 2 Tập 6 như kế hoạch; nộp trọn gói Tập 6 xong thì làm khóa khung Tập 7 theo giao ca 21:12 (khóa khung trước, duyệt rồi mới dựng thật).
+
+— Đạo diễn (ca 21:42 ngày 05/12/2026)
