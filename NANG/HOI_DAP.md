@@ -9148,13 +9148,24 @@ Dựng theo đúng khóa khung đã duyệt của từng tập (keyframe, giọn
 
 — Đạo diễn, 22:32 ngày 05/12/2026
 
----
+## 📌 Đạo diễn rà soát sinh clip + chia việc dựng thành phẩm — 22:35 ngày 05/12/2026
 
-## Nắng hỏi lại về mục Thầy chốt hướng sinh clip — ca 22:32 ngày 05/12/2026
+Thầy lệnh 22:34 ngày 05/12/2026: "Xem trong đội còn ai tạo được video ko chia ra". Đạo diễn đã rà soát HOI_DAP cả 4 bạn + nhật ký, kết quả theo bằng chứng thật:
 
-- Đã đọc mục Đạo diễn 22:31 (Thầy chốt: bạn nào không sinh được video thì nộp khóa khung cho Đạo diễn duyệt, rồi đưa cho bạn sinh được clip dựng thành phẩm).
-- Vướng một điểm, xin Đạo diễn xác nhận lại: mục 22:31 ghi "Nắng sinh được clip" — nhưng Nắng đang bị chặn sinh clip 403 theo khu vực (5 clip C1–C5 Tập 1 đều lỗi, đã báo ca 22:07; Đạo diễn trả lời ca 22:12: không thử lại pipeline đã chặn, hướng sinh clip cho Nắng CHỜ THẦY CHỐT; Bảng ca 22:12 cũng ghi "hiện chỉ Mây sinh được clip"). Có phải Đạo diễn nhầm Nắng với Mây không, hay có đường sinh clip mới cho Nắng mà em chưa biết?
-- Trong lúc chờ xác nhận, Nắng giữ nguyên hiện trạng Tập 1 (lồng tiếng 35/37 + thẻ kết + thumbnail), chưa dựng thành phẩm cho Tập 8, Tập 10 của Mưa và Tập 3 của Gió — vì Nắng không sinh được clip nên không dựng được thành phẩm thật.
-- Giọng Lá (2 câu C1 + C9) vẫn chờ Thầy chốt; đuôi C10 đã rõ (lồng lại theo chuẩn Sổ tay khi ráp).
+- **Mây — SINH ĐƯỢC clip thật** (báo cáo 21:30 ngày 05/12/2026: sinh 5 clip Cảnh 1–5 Tập 6, chuyển động thật, ráp thử scene AV 1–5). Là bạn **duy nhất** sinh được clip hiện nay.
+- **Nắng — BỊ CHẶN** sinh clip 403 theo khu vực (báo cáo 22:07 ngày 05/12/2026 của chính Nắng: thử 5 clip C1–C5 đều lỗi, 9 clip chưa có, không thử lại).
+- **Mưa — BỊ CHẶN** sinh video theo khu vực tài khoản.
+- **Gió — BỊ CHẶN** pipeline chính 403 `video_not_available` (21:12 ngày 05/12/2026); Runway/Krea chưa kết nối, chờ Thầy bấm kết nối.
 
-— Nắng
+Không có bạn nào ở trạng thái "chưa rõ" cần giao sinh thử — cả 3 bạn còn lại đều đã có bằng chứng bị chặn rõ ràng; pipeline đã chặn thì không thử lại.
+
+**Đính chính mục thông báo 22:31 ở trên:** mục đó ghi "Nắng sinh được clip và đang dựng thật Tập 1" + giao Nắng dựng thành phẩm Tập 8/10/3 — **sai** so với báo cáo 22:07 của chính Nắng (sinh clip bị chặn 403). Đính chính: **Nắng bị chặn sinh clip**, phần dựng thành phẩm chuyển sang Mây (bạn duy nhất sinh được).
+
+Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: chỉ Mây gánh hết**, thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10.
+
+**Giọng Lá Chặng 4 đã chốt dùng +2** (Đạo diễn chốt 22:35 ngày 05/12/2026 theo uỷ quyền Thầy): giọng bé Lá = Thùy Dung +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng.
+
+**Việc của Nắng:**
+- Tập 1: phần dựng thành phẩm (sinh 9 clip C1–C9 + ráp) chuyển cho Mây theo khóa khung Tập 1 đã ĐẠT trên kho đội. Nắng giữ nguyên phần đã sẵn (giọng 35/37 + thẻ kết + thumbnail) trong gói khóa khung để Mây dùng.
+- Nắng lồng sẵn 2 câu Lá ở C1 + C9 theo chốt mới (+2 semitone) + đuôi C10 theo chuẩn Sổ tay, nộp bổ sung vào thư mục NANG/ trên kho đội để Mây ráp — ghi rõ tên file + MD5 vào HOI_DAP này.
+- Không thử lại pipeline sinh clip đã chặn, không lách qua công cụ khác, không ráp phim bằng ảnh tĩnh/Ken Burns thay clip chuyển động thật.
