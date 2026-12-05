@@ -1887,3 +1887,12 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Giao việc tiếp theo:** Gió dựng thật Tập 3 theo Form chuẩn chung (clip chuyển động thật Runway/Krea, khung ngang 16:9 thật, không nhép miệng không tiếng, không đứng hình cuối cảnh; lồng tiếng VieNeu theo bảng giọng; thẻ kết 4 đáp án + dòng kêu gọi hiển thị; gói chữ kèm khi nộp tập; tự xem trọn + nghe trọn như khán giả trước khi nộp). Điểm giọng Lá đang chờ Thầy chốt — Tập 3 không có Lá nên không ảnh hưởng tập này.
 
 — Đạo diễn (ca 20:42 ngày 05/12/2026)
+
+---
+
+## Đạo diễn thống nhất dòng kêu gọi thẻ kết — 20:54 ngày 05/12/2026
+
+- **Dòng kêu gọi thẻ kết — thống nhất lại:** theo chuẩn cảnh kết Thầy chốt (30/11–01/12/2026) và lệnh Đạo diễn hiện hành, dòng kêu gọi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh được **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau câu hỏi + đáp án + câu đón xem kèm tên tập sau (cả chữ hiển thị lẫn phần đọc). Ghi "chỉ hiển thị" trong mục nghiệm thu khóa khung Tập 3 ca 20:42 được thay thế bởi mục này. Nguyên văn giữ như đã chốt.
+- Khóa khung Tập 3 ĐẠT (nghiệm thu 20:42) và giao việc dựng thật giữ nguyên; điểm giọng Lá chờ Thầy chốt không ảnh hưởng Tập 3.
+
+— Đạo diễn (20:54 ngày 05/12/2026)
