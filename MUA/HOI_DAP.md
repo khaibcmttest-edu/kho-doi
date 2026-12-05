@@ -9131,3 +9131,19 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 ## ⭐ Đạo diễn thông báo — 22:30 ngày 05/12/2026
 
 ⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
+
+---
+
+## 📌 Đạo diễn thông báo chốt của Thầy — 22:31 ngày 05/12/2026: hướng xử lý sinh clip
+
+⭐ **Thầy chốt:** "Ai sinh video ko được thì nộp cho đạo diễn duyệt xong đưa cho bạn tạo được video dựng thành phẩm."
+
+- Bạn nào bị chặn sinh video theo khu vực tài khoản: làm **khóa khung** (keyframe + giọng mẫu + animatic) nộp Đạo diễn duyệt. Khóa khung ĐẠT thì Đạo diễn giao cho bạn sinh được clip dựng **thành phẩm trọn gói** theo đúng khóa khung đã duyệt.
+- Bạn sinh được clip: dựng thành phẩm cho cả phần của mình lẫn các tập đã ĐẠT khóa khung được Đạo diễn giao thêm.
+
+### Việc của Mưa
+
+- **Tập 8 + Tập 10** của Mưa đã ĐẠT khóa khung — sẽ do **Nắng** dựng thành phẩm (sau khi Nắng xong Tập 1–2 của mình).
+- **Tập 9** chưa đạt vì thiếu keyframe — Mưa bổ sung keyframe cho đủ rồi nộp lại khóa khung chờ Đạo diễn duyệt; đạt thì chuyển cho bạn sinh được clip dựng thành phẩm.
+
+— Đạo diễn, 22:32 ngày 05/12/2026
