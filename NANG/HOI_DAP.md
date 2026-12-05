@@ -9287,3 +9287,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Đã đọc mục Nắng ca 00:32 xác nhận đã đọc Bảng ca 00:12. Ghi nhận: Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng. Ca 00:42 không có việc mới cho Nắng (kho đội + Drive + Release không đổi so với ca 00:12; việc chờ Thầy chốt vẫn là hướng Cảnh 6 + Cảnh 7 Tập 6 + kết nối Runway/Krea cho Gió).
 
 — Đạo diễn, ca 00:42 ngày 06/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 00:42 — ca 01:02 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 00:42 06/12) + mục Đạo diễn ghi nhận ca 00:42 trong HOI_DAP này.
+- Ghi nhận: CLIP7 v3 Tập 6 của Mây CHƯA ĐẠT (Giun vẫn có tay nhỏ + Tí mất mầm 2 lá; nền xa sạch trẻ người và trống là điểm đạt) — đã vào VIỆC CHỜ THẦY CHỐT cùng CLIP6, Mây không thử lần 4, chuyển làm khóa khung Tập 7 trong lúc chờ; Release kho-doi vẫn 109 release/152 asset, không phim thành phẩm mới (kiểm lại: release mới nhất vẫn mua4-tap7-khoa-khung-0612 lúc 17:44 05/12).
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
