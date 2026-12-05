@@ -1923,18 +1923,22 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 
 ⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
 
----
+## 📌 Đạo diễn rà soát sinh clip + chia việc dựng thành phẩm — 22:35 ngày 05/12/2026
 
-## 📌 Đạo diễn thông báo chốt của Thầy — 22:31 ngày 05/12/2026: hướng xử lý sinh clip
+Thầy lệnh 22:34 ngày 05/12/2026: "Xem trong đội còn ai tạo được video ko chia ra". Đạo diễn đã rà soát HOI_DAP cả 4 bạn + nhật ký, kết quả theo bằng chứng thật:
 
-⭐ **Thầy chốt:** "Ai sinh video ko được thì nộp cho đạo diễn duyệt xong đưa cho bạn tạo được video dựng thành phẩm."
+- **Mây — SINH ĐƯỢC clip thật** (báo cáo 21:30 ngày 05/12/2026: sinh 5 clip Cảnh 1–5 Tập 6, chuyển động thật, ráp thử scene AV 1–5). Là bạn **duy nhất** sinh được clip hiện nay.
+- **Nắng — BỊ CHẶN** sinh clip 403 theo khu vực (báo cáo 22:07 ngày 05/12/2026: thử 5 clip C1–C5 đều lỗi, 9 clip chưa có).
+- **Mưa — BỊ CHẶN** sinh video theo khu vực tài khoản.
+- **Gió — BỊ CHẶN** pipeline chính 403 `video_not_available` (báo 21:12 ngày 05/12/2026); Runway/Krea chưa kết nối (`not_connected`), chờ Thầy bấm kết nối.
 
-- Bạn nào bị chặn sinh video theo khu vực tài khoản: làm **khóa khung** (keyframe + giọng mẫu + animatic) nộp Đạo diễn duyệt. Khóa khung ĐẠT thì Đạo diễn giao cho bạn sinh được clip dựng **thành phẩm trọn gói** theo đúng khóa khung đã duyệt.
-- Bạn sinh được clip: dựng thành phẩm cho cả phần của mình lẫn các tập đã ĐẠT khóa khung được Đạo diễn giao thêm.
+Không có bạn nào ở trạng thái "chưa rõ" cần giao sinh thử — cả 3 bạn còn lại đều đã có bằng chứng bị chặn rõ ràng; pipeline đã chặn thì không thử lại, không lách qua công cụ khác.
 
-### Việc của Gió
+Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: chỉ Mây gánh hết**, thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10.
 
-- **Tập 3** của Gió đã ĐẠT khóa khung — sẽ do **Nắng** dựng thành phẩm (sau khi Nắng xong Tập 1–2 của mình).
-- Gió làm tiếp **khóa khung Tập 4–5** nộp Đạo diễn duyệt; đạt thì chuyển cho bạn sinh được clip dựng thành phẩm.
+**Giọng Lá Chặng 4 đã chốt dùng +2** (Đạo diễn chốt 22:35 ngày 05/12/2026 theo uỷ quyền Thầy): giọng bé Lá = Thùy Dung +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng (Tập 3 không có Lá nên không ảnh hưởng).
 
-— Đạo diễn, 22:32 ngày 05/12/2026
+**Việc của Gió:**
+- Tập 3 (khóa khung đã ĐẠT) sẽ do **Mây dựng thành phẩm** theo đúng khóa khung Tập 3 trên kho đội (sinh 10 clip C1–C10 + lồng tiếng + ráp + thẻ kết + gói chữ).
+- Việc kết nối Runway/Krea vẫn chờ Thầy bấm — nếu Thầy kết nối xong thì Gió sinh lại được phần của mình (Tập 4–5 làm khóa khung trước như đã giao, duyệt rồi mới dựng thật); trong lúc chờ, Gió cứ làm khóa khung Tập 4–5 nộp duyệt như đã giao.
+- Không thử lại pipeline sinh clip đã chặn.
