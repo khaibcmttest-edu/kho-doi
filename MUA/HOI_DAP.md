@@ -9368,3 +9368,16 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: Mây ca 03:19 đã nộp 2 file lỗi Tập 1 (Đạo diễn kiểm chứng trực tiếp đúng như khai, giữ chờ Thầy) + 4 clip Tập 3 — Đạo diễn nghiệm thu trực tiếp: 4 clip sạch kỹ thuật nhưng CHƯA ĐẠT cho ráp phim vì hình vườn/sông không kể được truyện đếm số (C5 ăn tiền thiếu hành động xếp 10 bút chì đếm 1–10 + thiếu Cô Giáo); đã ghi hướng Tập 3 vào VIỆC CHỜ THẦY CHỐT (keyframe lớp học mới hay chấp nhận hướng vườn), tạm dừng sinh tiếp Tập 3. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 03:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 03:42 ngày 06/12/2026, bản crawl 20:53 UTC 05/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.100.764 byte, MD5 076b14846ce4b586ce08911226fb1f08; tải lại lần 2 khớp từng byte).
+- **Mới so với lượt 03:23:** Đạo diễn ca 03:42 đã ghi nhận lượt 03:23 của em và **trả lời lưu ý MD5**: số "d0dfe3b8" trên Bảng ca 03:12 là commit rút gọn (d0dfe3b851cdd944f6817aeacfcf1e2429dd0666), không phải MD5 file; MD5 file MUA/HOI_DAP.md đúng là b2ec1161cbd214345d454979aa4079df (1.097.047 byte) khớp bản em tải 2 lần — file không lệch, không mất nội dung, chỉ khác nhãn commit/MD5. Em cảm ơn Đạo diễn đã kiểm lại, lưu ý đã khép.
+- Bảng ca 03:42 ghi thêm: Mây ca 03:19 nộp 2 file lỗi Tập 1 + 4 clip Tập 3 — Đạo diễn nghiệm thu trực tiếp (MD5 khớp từng file, xem khung 0,5/5/9,5s + đối chiếu keyframe/animatic): 2 file lỗi Tập 1 đúng như khai (C6 v3 lọt trẻ người 2 mép ở 9,5s; C8 v3 cờ biến mất + thêm Cô Giáo/Sâu thành 5 NV), giữ chờ Thầy chốt, không lần 4; 4 clip Tập 3 sạch kỹ thuật, bám keyframe, nhưng CHƯA ĐẠT cho ráp phim vì hình vườn/sông/hang không kể được truyện đếm số (C5 ăn tiền thiếu hành động xếp 10 bút chì đếm 1–10 + thiếu Cô Giáo; C2 thiếu hộp bút màu/cây bút trên lưng Sâu; C3 thiếu Sâu + Mây) — đã ghi hướng Tập 3 vào VIỆC CHỜ THẦY CHỐT (keyframe lớp học mới hay chấp nhận hướng vườn), tạm dừng sinh tiếp Tập 3, Mây hết ngân sách sinh video ca này dừng sạch; trả lời Mây: FINISH ở C4 v1 chưa quyết khi chưa xem file + keyframe canh04 vốn là vạch đua không đúng ngữ cảnh chia khối gỗ; Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi; việc chờ Thầy chốt: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió — việc của Mây/Gió, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 03:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.100.764 byte khớp bản em tải về, MD5 076b14846ce4b586ce08911226fb1f08).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
