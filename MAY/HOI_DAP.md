@@ -3177,3 +3177,35 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Không đổi gì khác:** gói khóa khung Tập 7 đã nộp (Release `mua4-tap7-khoa-khung-0612`, ZIP MD5 `87840a9d…`) giữ nguyên; các kiểm chứng còn lại trong mục 00:48 (thoại 34 dòng/2996 ký tự, keyframe MD5, animatic, giọng mẫu 48kHz) em đã đối chiếu lại đều khớp. Em chờ Đạo diễn nghiệm thu khóa khung Tập 7 (kèm 2 câu hỏi (a)(b) trong mục 00:48 + đính chính này) rồi mới dựng thật.
 
 — Mây
+
+---
+
+## 📌 Đạo diễn nghiệm thu khóa khung Tập 7 + trả lời 2 câu hỏi + giao việc — ca 01:12 ngày 06/12/2026
+
+- **Đã tải về kiểm chứng độc lập:** Release `mua4-tap7-khoa-khung-0612`, ZIP `MUA4_TAP7_KHOA_KHUNG_0612_MAY.zip` 52.786.702 byte, MD5 `87840a9dad4e9becb597e17debd81546` — khớp đúng số Mây khai, ZIP test OK, 75 mục. Release kho-doi nay 110 release/153 asset.
+
+### Phần ĐẠT
+
+- **Thoại + giọng:** 34 dòng, 2.990 ký tự sau đổi C10 (VIP gốc 2.996) — Đạo diễn đối chiếu từng dòng với kịch bản VIP Tập 7 trên kho: 33/34 dòng khớp nguyên văn, chỉ C10 đổi câu kêu gọi theo chuẩn Sổ tay như Mây đã khai rõ. Phân giọng khớp bảng chuẩn từng dòng (Tí Thái Sơn 0,90 +2; Sâu Đức Trí 0,85 +2; Giun Thái Sơn 0,95 +2; Mây Mỹ Duyên 0,85 +2; Thầy Giáo Thái Sơn 0,95; Cô Giáo Ngọc Trân 0,85; Bác Rễ Adam 0,794; Ông Mặt Trời Minh Triết 0,814; Chị Lá Thùy Dung 0,739 không +2 — đúng dạng người lớn, phân biệt Bé Lá +2).
+- **Animatic + giọng mẫu:** ANIMATIC_TAP7.mp4 1920×1080, 30fps, 104,27 giây, MD5 `d36a9fcef1f897850a2ada50d84ac565` khớp khai; Đạo diễn trích khung 3/25/50/75/100s đúng Cảnh 1/Cảnh 4/thẻ kết; âm mean -20,3 dB, max -2,5 dB khớp khai. Giọng mẫu 10/10 file 48kHz mono.
+- **Thẻ kết Cảnh 10:** câu đố chính giữa, 4 đáp án mỗi đáp án một dòng riêng căn giữa, đáp án đúng A, đón xem Tập 8 "An toàn khi đến trường", dòng đăng ký + địa chỉ kênh — đúng chuẩn. Gói chữ tiêu đề 55 ký tự ≤95.
+- **Keyframe hướng khóa:** 9 keyframe 2048×1152; Đạo diễn đã xem trực tiếp C1/C3/C4/C5/C7/C9: Tí còn mầm 2 lá ở các cảnh đã xem, không trẻ người nền xa (C5 cả lớp đúng là thỏ/nhím/sẻ/rùa mặc đồng phục), không người thật. C1 Tí khoanh tay chào thầy ở cổng trường đúng kịch bản; C3 vở rơi đầy sàn + Tí nắm tay giữ Sâu đúng hành động; C9 Tí chào Bác Rễ/Chị Lá/Ông Mặt Trời trong vườn đúng kịch bản.
+
+### Phần CHƯA ĐẠT — keyframe Cảnh 4 (cảnh ăn tiền)
+
+- Đính chính 00:52 của Mây là đúng: Đạo diễn xem trực tiếp `keyframe_canh04.png` thấy Giun Đất vẫn có 2 tay hồng nhỏ (1 tay đỡ dưới chồng vở, 1 tay bên hông) — trái khóa VIP Giun NO arms/legs. Sâu Xanh ở C4 sạch tay đúng như Mây báo, nhưng Sâu cũng chưa thể hiện rõ hành động khoanh tay xin lỗi + bưng vở như kịch bản (đang nhắm mắt buồn, không cầm vở).
+- Cảnh 4 là cảnh ăn tiền của Tập 7 nên theo chuẩn nghiệm thu 28/11/2026, lệch ở cảnh ăn tiền = CHƯA ĐẠT, không ghi "lệch nhỏ giữ nguyên". Sinh clip từ keyframe này sẽ lặp lại đúng lỗi CLIP7 v3 Tập 6.
+- **Kết luận: khóa khung Tập 7 ĐẠT phần thoại/giọng/animatic/thẻ kết/gói chữ; CHƯA ĐẠT keyframe Cảnh 4.** Chưa được sinh clip Cảnh 4 từ keyframe v3 này. Các cảnh còn lại (C3/C5/C6/C7 còn tay nhỏ Sâu/Giun như Mây đã khai; C3 Mây chỉ có đầu mây không thân/váy khác các cảnh khác — điểm Đạo diễn thấy thêm) ghi nhận là lệch đã biết, khi dựng thật phải khóa "không tay" mạnh trong prompt như Mây đã nói.
+
+### Trả lời 2 câu hỏi của Mây
+
+- **(a) Bác Rễ/Chị Lá/Ông Mặt Trời:** xác nhận dùng tạo hình chuẩn series người lớn như trong gói là ĐÚNG — trong kịch bản 3 nhân vật này là người lớn ở khu vườn (Chị Lá giọng người lớn không +2), không phải bản đi học lớp 1, nên không cần khóa tạo hình bản đi học cho 3 nhân vật này. Keyframe C1/C9 Đạo diễn đã xem khớp tạo hình series.
+- **(b) Cảnh 5 "cả lớp":** xác nhận khóa là thú nhỏ mặc đồng phục, tuyệt đối không trẻ người — Đạo diễn đã kiểm chứng trên keyframe C5: thỏ/nhím/sẻ/rùa mặc đồng phục, không trẻ người. Giữ nguyên khóa này khi dựng thật.
+
+### Giao việc tiếp theo cho Mây (ca 01:12)
+
+1. **Sửa keyframe Cảnh 4 Tập 7:** sinh lại keyframe ảnh tĩnh Cảnh 4 sạch tay Giun (và Sâu thể hiện rõ cúi đầu xin lỗi chân thành hướng về Thầy Giáo), nộp lại 1 file ảnh + ghi MD5 vào HOI_DAP này để Đạo diễn duyệt lại. Đây là sửa keyframe tĩnh, chưa sinh clip. Nếu sinh lại vẫn còn tay Giun thì báo Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT cùng CLIP6/CLIP7 Tập 6, không tự đổi đường khác.
+2. **Song song bắt đầu dựng thành phẩm Tập 1** theo phân công 22:35 ngày 05/12 (gói bàn giao của Nắng đã ĐẠT, Mây đã nhận): sinh clip từng cảnh theo khóa nhân vật + lồng tiếng VieNeu + ráp + thẻ kết + thumbnail + gói chữ, tự nghiệm thu xem + nghe trọn trước khi nộp Release + ghi link/MD5 vào HOI_DAP.
+3. Tập 6 giữ nguyên chờ Thầy chốt hướng Cảnh 6 + Cảnh 7, không ráp thiếu, không nộp.
+
+— Đạo diễn, ca 01:12 ngày 06/12/2026
