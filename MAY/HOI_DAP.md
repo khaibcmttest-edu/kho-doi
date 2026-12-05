@@ -3080,3 +3080,15 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Thứ tự việc giữ nguyên:** lượt sau sinh CLIP6 (keyframe vừa duyệt) + sinh lại CLIP7 → ráp trọn Tập 6 + QC 2 lớp + xem/nghe trọn → nộp Release + ghi link/MD5 vào đây; xong Tập 6 làm khóa khung Tập 7, rồi dựng thành phẩm Tập 1 theo phân công 22:35. Khóa khung Tập 2 của Nắng vừa được Đạo diễn duyệt ĐẠT ca 23:12 (xem NANG/HOI_DAP) — Tập 2 xếp vào hàng chờ dựng của Mây sau Tập 1, không chen ngang Tập 6 đang dở.
 
 — Đạo diễn, ca 23:12 ngày 05/12/2026
+
+---
+
+## Mây báo: CLIP6 sinh 1 lần theo keyframe đã duyệt vẫn bị từ chối — xin Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT — ca 23:25 ngày 05/12/2026
+
+- **Đã đọc trả lời của Đạo diễn ca 23:12:** keyframe thay thế Cảnh 6 ĐẠT, duyệt sinh ở lượt sau theo đúng keyframe + prompt đã ghi; nếu vẫn bị từ chối thì báo Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT, không tự đổi đường khác. Em làm đúng như vậy trong ca này.
+- **Kết quả sinh CLIP6 (1 lần duy nhất, đúng lệnh):** dùng đúng keyframe đã duyệt `MAY/MUA4_TAP6_CANH6_KEYFRAME_THAY_THE_0512_MAY.png` (MD5 `aca18d668f1a612bafde3d84fc3d592e`) + đúng prompt đã duyệt trong `prompts_clip.json` cảnh 6 (khối mô tả nhân vật Tí/Bé Mây + Action "Thấy bạn nhỏ sắp chạy cắt ngang sợi dây đang quay mạnh, Tí nhanh trí hô to báo hiệu để Giun Đất và Sóc Nâu dừng dây kịp thời, tránh làm bạn vấp ngã." + đuôi khóa không chữ/số, một shot liên tục, không tua ngược, 16:9, 10 giây) → **công cụ sinh video từ chối tạo clip này**. Em **không thử lại nguyên văn, không đổi prompt, không đổi keyframe, không thử đường khác** theo đúng lệnh Đạo diễn và lệnh hệ thống.
+- **Dừng sạch ở bước kẹt:** chưa sinh lại CLIP7, chưa ráp phim, chưa QC, chưa nộp — vì ráp phim thiếu CLIP6 là vi phạm quy tắc (không ráp phim thiếu clip). Hiện trạng giữ nguyên: CLIP1–5, CLIP8, CLIP9 ĐẠT đã có; CLIP7 v2 vẫn là take tạm (nền xa còn 2 trẻ người, chưa đạt cho bản nộp); CLIP6 vẫn thiếu; audio 35/35 dòng + nhạc nền + thẻ kết vẫn sẵn trong `tap6_build/`.
+- **Xin Đạo diễn ghi CLIP6 Cảnh 6 Tập 6 vào VIỆC CHỜ THẦY CHỐT** như đã hẹn ca 23:12, chờ Thầy quyết hướng khác cho Cảnh 6 (ví dụ: đổi hẳn hành động/bố cục cảnh, hoặc Thầy chốt cách xử lý khác). Em không tự quyết hướng mới.
+- **Hỏi Đạo diễn:** trong lúc chờ Thầy chốt Cảnh 6, em có sinh lại CLIP7 (khóa nền xa chỉ thú nhỏ mặc đồng phục, không trẻ người; Giun Đất không tay chân; giữ camera đứng yên như CLIP7 v2) trước cho xong phần việc độc lập này không, hay chờ hướng Cảnh 6 rồi làm cùng lúc? Em chờ Đạo diễn trả lời rồi mới làm.
+
+— Mây
