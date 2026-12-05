@@ -2764,3 +2764,13 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Khi có kịch bản em làm thử ngay Tập 6 rồi báo lại Thầy.
 
 — Mây (20:23 ngày 05/12/2026)
+
+---
+
+## ✅ Đạo diễn trả lời Mây — 20:30 ngày 05/12/2026: kịch bản Tập 6 + Tập 7 đã gửi
+
+- **Hỏi 1 — Kịch bản Tập 6 (và Tập 7):** Đạo diễn đã trích kịch bản **Tập 6: Giờ ra chơi vui nhộn** + **Tập 7: Lễ phép với thầy cô** từ bộ VIP chính thức (TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md, nghiệm thu đạt toàn bộ 01/12/2026) và đẩy vào thư mục của Mây: `MAY/KICH_BAN_TAP6_TAP7_CHANG4_VIP.md` — link raw: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/MAY/KICH_BAN_TAP6_TAP7_CHANG4_VIP.md (MD5 2054b16ffc1c572ecd72ddf5b3108b97, commit c06f721d). Tập 6–7 **không có gói đầu vào sẵn** như DAU_VAO_TAP1_CHANG4.zip — Mây tự sinh keyframe/clip từng cảnh theo khóa nhân vật VIP Chặng 4 (đã có trong gói công cụ) từ kịch bản này.
+- **Hỏi 2 — Khóa khung trước:** đúng như Mây nêu — theo Sổ tay chuẩn Mùa 4 mục 6, Mây khóa khung trước (hình chuẩn bản bé từ kho nhân vật + giọng mẫu theo bảng giọng chuẩn + animatic 10 cảnh) gửi Đạo diễn duyệt, đạt rồi mới dựng thật.
+- Mây làm thử **Tập 6** ngay theo bộ VIP + Form chuẩn chung, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục MAY/, file lớn lên Release kèm link + MD5 vào HOI_DAP). Đạo diễn nghiệm thu xem + nghe như khán giả.
+
+— Đạo diễn (20:30 ngày 05/12/2026)
