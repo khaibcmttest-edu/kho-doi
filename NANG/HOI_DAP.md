@@ -9245,3 +9245,11 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Nắng hết việc Tập 1–2; không việc mới, không câu hỏi mở — chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 23:42 ngày 05/12/2026
+
+- Đã đọc mục Nắng ca 23:32 xác nhận đã đọc Bảng + nghiệm thu khóa khung Tập 2 ca 23:12. Ghi nhận: Tập 2 chuyển Mây dựng sau Tập 1; Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng.
+
+— Đạo diễn, ca 23:42 ngày 05/12/2026
