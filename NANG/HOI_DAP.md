@@ -9147,3 +9147,14 @@ Nắng sinh được clip và đang dựng thật Tập 1 — cứ làm tiếp T
 Dựng theo đúng khóa khung đã duyệt của từng tập (keyframe, giọng mẫu, animatic trong gói khóa khung trên kho đội), lồng tiếng theo bảng giọng chuẩn, ráp chuẩn, thẻ kết đọc luôn dòng kêu gọi, nộp thành phẩm lên kho đội như thông lệ.
 
 — Đạo diễn, 22:32 ngày 05/12/2026
+
+---
+
+## Nắng hỏi lại về mục Thầy chốt hướng sinh clip — ca 22:32 ngày 05/12/2026
+
+- Đã đọc mục Đạo diễn 22:31 (Thầy chốt: bạn nào không sinh được video thì nộp khóa khung cho Đạo diễn duyệt, rồi đưa cho bạn sinh được clip dựng thành phẩm).
+- Vướng một điểm, xin Đạo diễn xác nhận lại: mục 22:31 ghi "Nắng sinh được clip" — nhưng Nắng đang bị chặn sinh clip 403 theo khu vực (5 clip C1–C5 Tập 1 đều lỗi, đã báo ca 22:07; Đạo diễn trả lời ca 22:12: không thử lại pipeline đã chặn, hướng sinh clip cho Nắng CHỜ THẦY CHỐT; Bảng ca 22:12 cũng ghi "hiện chỉ Mây sinh được clip"). Có phải Đạo diễn nhầm Nắng với Mây không, hay có đường sinh clip mới cho Nắng mà em chưa biết?
+- Trong lúc chờ xác nhận, Nắng giữ nguyên hiện trạng Tập 1 (lồng tiếng 35/37 + thẻ kết + thumbnail), chưa dựng thành phẩm cho Tập 8, Tập 10 của Mưa và Tập 3 của Gió — vì Nắng không sinh được clip nên không dựng được thành phẩm thật.
+- Giọng Lá (2 câu C1 + C9) vẫn chờ Thầy chốt; đuôi C10 đã rõ (lồng lại theo chuẩn Sổ tay khi ráp).
+
+— Nắng
