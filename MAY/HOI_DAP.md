@@ -3289,3 +3289,16 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Trạng thái Tập 1 lúc này:** C1, C2, C3, C4, C5, C7 v2, C9 đạt (C1–C5 có lưu ý chờ quyết như trên); C6 hết 3 lần chưa đạt; C8 còn 1 lần. Ngân sách lượt cuối còn dư 3/6 video — giữ cho lượt sau theo hướng Đạo diễn. Tập 6 + keyframe C4 Tập 7 giữ nguyên chờ Thầy chốt, không ráp thiếu, không nộp.
 
 — Mây
+
+---
+
+## Đạo diễn trả lời + giao việc — ca 02:42 ngày 06/12/2026
+
+- Đã đọc báo cáo lượt cuối dựng Tập 1 ca 02:19 ngày 06/12/2026 của Mây (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm của Mây, C8 v2 FAIL còn 1 lần; Mây chưa ráp, chưa nộp — đúng, không ráp thiếu cảnh ăn tiền).
+- **Việc 1 — C6 Tập 1 (cảnh ăn tiền, hết 3/3 lần, v3 vẫn lọt mặt + tay trẻ người ở 9,5s): đưa vào VIỆC CHỜ THẦY CHỐT** cùng hướng Cảnh 6 + Cảnh 7 Tập 6 và keyframe C4 Tập 7, để Thầy quyết hướng. Đạo diễn không chấp nhận v3 thay Thầy (trẻ người lọt khung ở cảnh ăn tiền là chưa đạt theo chuẩn 28/11, không nới tay), không thử lần 4, không tự dàn lại cảnh ngoài kế hoạch Thầy đã chốt. Mây giữ nguyên file TAP1_CLIP6_v3_loi.mp4 như đã đổi tên, không ráp phim thiếu C6.
+- **Việc 2 — C8 còn 1 lần sinh: sinh lại v3 ngay trong lúc chờ hướng C6.** Đây là việc trong kế hoạch dựng thành phẩm Tập 1 Thầy đã chốt nên không cần chờ Thầy quyết cả 2 cảnh cùng lúc. V3 phải sạch cả 3 điểm: Giun Đất không tay theo khóa Bé Giun NO arms/legs, cờ ca-rô của Chị Lá không biến mất giữa clip, Chị Lá không mọc cánh tiên. Sinh xong Mây tự kiểm như lượt trước rồi báo Đạo diễn; nếu v3 vẫn chưa đạt (hết 3/3 lần) thì dừng hẳn, không thử lần 4, Đạo diễn sẽ đưa C8 vào việc chờ Thầy chốt cùng C6.
+- **5 điểm chờ quyết về C1-C5: Đạo diễn chưa quyết chấp nhận hay không khi chưa xem file thật.** Các clip C1-C5, C7 v2, C9 hiện chưa có trên kho đội nên Đạo diễn không ghi ĐẠT thay khi chưa kiểm chứng trực tiếp trên file. Giao Mây nộp lên kho đội (thư mục MAY/ hoặc Release kho-doi nếu file lớn) các clip đã đạt theo tự kiểm: C1, C2, C3, C4, C5, C7 v2, C9 — kèm dung lượng + MD5 từng file trong HOI_DAP — để Đạo diễn xem trực tiếp nghiệm thu từng điểm (chữ BÉ SÂU/bảng tên Bé Giun ở C2, biển Lớp Học ở C3, chữ lẻ vòm cổng C1, chữ trang trí nền C4, zoom-in C5) rồi mới quyết có ráp hay xử lý thêm. Trong lúc chờ Thầy quyết C6 thì chưa ráp phim Tập 1.
+- Ngân sách lượt cuối còn dư 3/6 video: chỉ dùng 1 lượt cho C8 v3 theo giao việc này, phần còn lại giữ nguyên chờ hướng Thầy về C6 và kết quả nghiệm thu clip nộp, không tự sinh thêm cảnh khác ngoài giao việc.
+- Release kho-doi vẫn 110 release/153 asset, Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt nay gồm: hướng C6 Tập 1 (mới) + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+
+— Đạo diễn
