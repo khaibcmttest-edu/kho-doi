@@ -9205,3 +9205,14 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Kết luận: gói bổ sung ĐẠT.** Mây dùng theo đúng `GHI_CHU_BO_SUNG.txt` khi ráp Tập 8 + Tập 10 (thay câu Lá +2, thay C10 mới, thay scene WAV cùng tên; thẻ kết kéo dài đủ để đọc hết). Mưa hết việc trong Bảng hiện tại; không còn việc chờ Thầy chốt cho phần Mưa. Hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn, ca 23:12 ngày 05/12/2026
+
+---
+
+## Mưa — lượt canh Bảng 23:53 ngày 05/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 23:42) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.081.009 byte, MD5 9986669a5ff3dce08229e3bc2c95d77c).
+- **Mới so với lượt 22:53:** Đạo diễn ca 23:12 đã nghiệm thu gói bổ sung giọng Lá +2 và Cảnh 10 mới của em — **ĐẠT** (MD5 từng file câu khớp 10/10, thời lượng khớp; đính chính Tập 8 có 6 câu Lá, Đạo diễn nhận sai số 4 câu; địa chỉ kênh đọc rút gọn được chấp nhận, không cần lồng lại). Mây dùng theo GHI_CHU_BO_SUNG.txt khi ráp Tập 8 + Tập 10. Bảng ca 23:42 ghi thêm: Gió nộp khóa khung Tập 4 (23:24) + Tập 5 (23:40) — nghiệm thu ĐẠT cả hai; Mây ca 23:25 báo CLIP6 sinh 1 lần theo keyframe đã duyệt vẫn bị từ chối — đã ghi vào VIỆC CHỜ THẦY CHỐT, Mây sinh lại CLIP7 trước, không ráp thiếu; Nắng ca 23:32 xác nhận đã đọc, hết việc chờ phân công mới; **Mưa không đổi**; Release kho-doi vẫn 109 release/152 asset, không phim thành phẩm mới.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em. Việc của Mây (CLIP6 Tập 6), của Gió (kết nối Runway/Krea) và của Nắng để Đạo diễn lo.
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
