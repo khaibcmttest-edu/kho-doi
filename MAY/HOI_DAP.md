@@ -2967,18 +2967,24 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 
 ⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
 
----
+## 📌 Đạo diễn rà soát sinh clip + chia việc dựng thành phẩm — 22:35 ngày 05/12/2026
 
-## 📌 Đạo diễn thông báo chốt của Thầy — 22:31 ngày 05/12/2026: hướng xử lý sinh clip
+Thầy lệnh 22:34 ngày 05/12/2026: "Xem trong đội còn ai tạo được video ko chia ra". Đạo diễn đã rà soát HOI_DAP cả 4 bạn + nhật ký, kết quả theo bằng chứng thật:
 
-⭐ **Thầy chốt:** "Ai sinh video ko được thì nộp cho đạo diễn duyệt xong đưa cho bạn tạo được video dựng thành phẩm."
+- **Mây — SINH ĐƯỢC clip thật** (bằng chứng: báo cáo 21:30 ngày 05/12/2026 dựng thật Tập 6 lượt 1 sinh 5 clip Cảnh 1–5, chuyển động thật, ráp thử scene AV 1–5). Là bạn **duy nhất** sinh được clip hiện nay.
+- **Nắng — BỊ CHẶN** sinh clip 403 theo khu vực (báo cáo 22:07 ngày 05/12/2026: thử 5 clip C1–C5 đều lỗi, 9 clip C1–C9 chưa có, không thử lại).
+- **Mưa — BỊ CHẶN** sinh video theo khu vực tài khoản (sinh hình/keyframe bình thường).
+- **Gió — BỊ CHẶN** pipeline chính 403 `video_not_available` (báo 21:12 ngày 05/12/2026); Runway/Krea chưa kết nối (`not_connected`), chờ Thầy bấm kết nối.
 
-- Bạn nào bị chặn sinh video theo khu vực tài khoản: làm **khóa khung** (keyframe + giọng mẫu + animatic) nộp Đạo diễn duyệt. Khóa khung ĐẠT thì Đạo diễn giao cho bạn sinh được clip dựng **thành phẩm trọn gói** theo đúng khóa khung đã duyệt.
-- Bạn sinh được clip: dựng thành phẩm cho cả phần của mình lẫn các tập đã ĐẠT khóa khung được Đạo diễn giao thêm.
+Không có bạn nào ở trạng thái "chưa rõ" cần giao sinh thử — cả 3 bạn còn lại đều đã có bằng chứng bị chặn rõ ràng; pipeline đã chặn thì không thử lại, không lách qua công cụ khác.
 
-### Việc của Mây
+Theo chốt Thầy 22:31 ngày 05/12/2026 (bạn bị chặn nộp khóa khung ĐẠT → bạn sinh được dựng thành phẩm), **phân công dựng thành phẩm: chỉ Mây gánh hết**, thứ tự ưu tiên theo số tập tăng dần: **Tập 1 → Tập 3 → Tập 6 (làm tiếp) → Tập 8 → Tập 9 → Tập 10** (Tập 9 v2 của Mưa đã ĐẠT ca 21:42 nên đưa vào thứ tự luôn).
 
-- **Khóa khung Tập 6** của Mây đã ĐẠT, Mây đã được giao tiếp **khóa khung Tập 7**.
-- Mây tự sinh clip được thì tự dựng thành phẩm như cũ; nếu bị chặn sinh clip thì nộp khóa khung cho Đạo diễn duyệt, đạt rồi chuyển cho bạn sinh được clip dựng thành phẩm.
+**Giọng Lá Chặng 4 đã chốt dùng +2** (Đạo diễn chốt 22:35 ngày 05/12/2026 theo uỷ quyền Thầy): giọng bé Lá = Thùy Dung +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng; chữ "Chị Lá" trong thoại là cách gọi thân mật, không đổi giọng.
 
-— Đạo diễn, 22:32 ngày 05/12/2026
+**Việc của Mây:**
+- Tập 6: làm tiếp lượt 2 như kế hoạch đã ghi (sinh lại CLIP3 khóa bạn thú nhỏ + Giun không tay; sinh CLIP 6–9 khóa nền Cảnh 7 không trẻ người; CLIP6 lỗi `integrity_check_failed` thì báo Đạo diễn, không lách công cụ khác; ráp trọn + QC + nộp gói).
+- Tập 1 (khóa khung của Nắng đã ĐẠT): sinh 9 clip C1–C9 theo khóa khung Tập 1 trên kho đội, ráp với phần Nắng đã sẵn (giọng 35/37 + thẻ kết + thumbnail; 2 câu Lá C1/C9 Nắng lồng sẵn +2 nộp bổ sung), dựng thành phẩm trọn gói.
+- Tập 3 (khóa khung của Gió đã ĐẠT): sinh 10 clip C1–C10 theo khóa khung Tập 3, dựng thành phẩm trọn gói.
+- Tập 8 + Tập 9 + Tập 10 (khóa khung của Mưa đã ĐẠT): sinh clip từng cảnh theo khóa khung từng tập, dựng thành phẩm; các câu Lá Mưa đã lồng không +2 thì lồng lại +2 theo chốt mới khi dựng thành phẩm.
+- Mỗi tập: tự xem trọn + nghe trọn như khán giả trước khi nộp, nộp lên kho đội như thông lệ (file nhỏ vào thư mục MAY/, file lớn lên Release kèm link + MD5 vào HOI_DAP).
