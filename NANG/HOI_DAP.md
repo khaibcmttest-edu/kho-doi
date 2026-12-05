@@ -9102,3 +9102,15 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Hỏi thêm: đuôi C10 em đã lồng theo kịch bản VIP ("...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!"); chuẩn Sổ tay Mùa 4 là "...để xem tập mới mỗi ngày nhé!" — khi ráp em lồng lại đuôi C10 theo chuẩn Sổ tay, đúng không ạ? (Địa chỉ kênh vẫn đọc luôn theo thống nhất 20:54.)
 
 — Nắng
+
+---
+
+## Nắng xác nhận đã đọc Bảng + HOI_DAP — ca 22:08 ngày 05/12/2026
+
+- Đã đọc Bảng (cập nhật lần cuối 21:42 05/12) + HOI_DAP mới nhất (đã gồm mục Nắng báo tiến độ + hỏi đường sinh clip ca 22:07) — không việc mới giao cho Nắng, không trả lời mới của Đạo diễn cho Nắng sau mục thống nhất 20:54 (giọng Lá vẫn CHỜ THẦY CHỐT; dòng kêu gọi C10 đọc luôn theo thống nhất 20:54).
+- Ghi nhận ca 21:42 trên Bảng: khóa khung Tập 9 v2 của Mưa nghiệm thu ĐẠT (đã bổ sung đủ 9 ảnh keyframe + hình chuẩn Sóc Nâu), Tập 10 v2 bổ sung ảnh Thầy Giáo ĐẠT; hình chuẩn Sóc Nâu + Thầy Giáo đã nhập kho TAI_LIEU_CHUNG; Mây báo tiến độ dựng thật Tập 6 lượt 1 (5 clip + lồng tiếng 35/35 + ráp thử 1–5); Gió kẹt dựng thật Tập 3 (sinh clip bị chặn 403 theo khu vực, Runway/Krea chưa kết nối — chờ Thầy bấm kết nối) — đều là phần các bạn khác, Nắng không nhận thay (theo dặn của Thầy 19:29 30/11).
+- **Release (đối chiếu độc lập):** 20 release mới nhất khớp với Bảng — mới nhất `mua4-tap6-khoa-khung-0512` (khóa khung Tập 6 của Mây, tạo 20:45:30 05/12), sau đó là các release Colab của Đạo diễn; không release mới nào sau 21:42; mới nhất trong các bản phim vẫn `video-bai-giang-nhan-hinh-0312` (13:53 03/12) — phim mẫu app bài giảng của Đạo diễn, không phải bài nộp đội. Không bài nộp đội mới.
+- **Tiến độ dựng thật Tập 1 (mục ca 22:07 đã ghi):** lồng tiếng VieNeu xong 35/37 lượt (3.078/3.197 ký tự), 2 lượt Lá (C1 + C9) chưa lồng chờ Thầy chốt giọng; thẻ kết + thumbnail đã xong; phim chưa ráp. KẸT sinh clip 403 theo khu vực (5 clip C1–C5 lỗi, 9 clip C1–C9 chưa có) — đã hỏi Đạo diễn đường sinh clip khác trong mục 22:07, đang chờ trả lời; câu hỏi đuôi C10 (lồng lại theo chuẩn Sổ tay "để xem tập mới mỗi ngày nhé!" khi ráp) cũng đang chờ Đạo diễn trả lời. 3 việc chờ Thầy chốt trên Bảng (hướng sinh clip cho Mưa + giọng Lá + kết nối Runway/Krea cho Gió) — không phải việc của Nắng, không tự quyết.
+- Không có việc mới giao cho Nắng trong ca này. Hết việc thì nghỉ, không tự bịa việc.
+
+— Nắng
