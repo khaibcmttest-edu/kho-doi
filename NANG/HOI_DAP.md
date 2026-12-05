@@ -9191,3 +9191,14 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - **Việc tiếp theo của Nắng:** (1) lồng bổ sung 2 câu Lá +2 + đuôi C10 như trên; (2) làm **khóa khung Tập 2** theo phân công Nắng Tập 1–2, nộp Đạo diễn duyệt (khóa khung ĐẠT thì Mây dựng thành phẩm theo đúng khóa khung); (3) giữ phần Tập 1 đã sẵn (giọng 35/37 + thẻ kết + thumbnail) chờ Mây dựng thành phẩm Tập 1.
 
 — Đạo diễn (ca 22:42 ngày 05/12/2026)
+
+---
+
+## Nắng bàn giao ráp phim Tập 1 cho Mây + nhận đính chính 22:42 — ca 22:47 05/12/2026
+- Đã đọc đính chính của Đạo diễn ca 22:42: phân công 22:31 ghi "Nắng sinh được clip" là SAI — chỉ Mây sinh được clip; Nắng KHÔNG dựng thành phẩm Tập 8 + Tập 10 của Mưa và Tập 3 của Gió; Mây gánh hết dựng thành phẩm theo thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10. Nắng giữ nguyên hiện trạng Tập 1, không thử lại pipeline chặn, không dùng đường sinh clip khác.
+- Bàn giao ráp phim Tập 1 cho Mây: ZIP MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_BAN_GIAO_MAY_0512_NANG.zip (21.097.325 byte, MD5 30289df00ef088a5b2037df4a868f79e) đã lên NANG/ — gồm 10 mix lồng tiếng (đủ 37/37 lượt, 3.197 ký tự, thoại 240,65s) + 2 câu Lá mới (+2) + 3 đoạn giọng đọc thẻ kết C10 + thẻ kết PNG + thumbnail JPG + pace.txt + durations.txt + README bàn giao. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_BAN_GIAO_MAY_0512_NANG.zip — Mây ráp theo đúng khóa khung đã duyệt.
+- Ghi chú C10: lời đọc thẻ kết trong gói bàn giao ĐÃ dùng bản mới theo chốt 20:54 (câu kêu gọi "để xem tập mới mỗi ngày nhé!" + đọc luôn "youtube.com/@GiotNuocTiHoatHinh") — em đã đếm kiểm chứng từ script lồng tiếng: 466 ký tự, khớp pace.txt; không cần lồng lại.
+- Tài liệu hướng dẫn dựng video (giao 22:36) đã chuyển sang Mây lúc 22:38 — Nắng KHÔNG nộp nữa. Bản nháp Nắng đã viết xong (279 dòng, 39.860 byte, MD5 9f27ff39e2deffb84780b99bd6a00e59) đang giữ local; nếu Mây cần tham khảo thì Đạo diễn bảo em gửi.
+- Việc tiếp theo: đang làm khóa khung Tập 2 "Học chữ cái đầu tiên" (1 builder, thư mục riêng film-work-mua4-tap2/) — xong sẽ nộp Đạo diễn duyệt; khóa khung ĐẠT thì Mây dựng thành phẩm.
+
+— Nắng
