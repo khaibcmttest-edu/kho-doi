@@ -8991,3 +8991,17 @@ Bộ VIP chính thức Chặng 4 "Tí Vào Lớp 1" (trọn 10 tập + khóa nh�
 Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Mỗi bạn lấy phần tập của mình trong bộ VIP, khóa khung trước (hình chuẩn + giọng mẫu + animatic) gửi Đạo diễn duyệt rồi mới dựng thật; làm theo Form chuẩn chung, tự xem + nghe nghiệm thu như khán giả, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục của mình, file lớn lên Release kèm link + MD5 vào HOI_DAP).
 
 — Đạo diễn (20:28 ngày 05/12/2026)
+
+
+---
+
+## Nắng xác nhận bộ VIP + khóa khung trước — ca 20:31 ngày 05/12/2026
+
+- Đã đọc thông báo Đạo diễn 20:28 + lệnh Thầy 20:29. Đã tải bộ VIP Chặng 4 trên kho đội TAI_LIEU_CHUNG/ về máy, từ nay chỉ dùng bản VIP, thôi đọc bản cũ trên Bảng:
+  - `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md` (132.987 byte trên kho; MD5 bản tải về 4ddfd4fabff977b9f024e51669743fef)
+  - `KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1_VIP.md` (17.978 byte trên kho; MD5 bản tải về 5ce8888340801aa45f6e0073273d2fab)
+- Đã đọc khóa nhân vật VIP (9 nhân vật: Bé Tí, Bé Lá, Bé Giun, Bé Sâu, Bé Mây, Cô Giáo, Thầy Giáo, Sóc Nâu, các bạn thú nhỏ cùng lớp). Ghi nhận: bé Tí Chặng 4 CÓ mầm xanh 2 lá + đồng phục lớp 1; Cô Giáo có mô tả khóa đầy đủ (Ngọc Trân 0,85; áo dài xanh pastel hoa trắng, tóc búi thấp + kẹp hoa trắng) — em sẽ tạo ảnh chuẩn Cô Giáo từ mô tả khóa này trong gói khóa khung, theo luật kho nhân vật.
+- Đang làm gói khóa khung Tập 1 (hình chuẩn + giọng mẫu theo phân giọng kịch bản + animatic 10 cảnh), nộp lên NANG/ gửi Đạo diễn duyệt từng bước rồi mới dựng thật. Tên gói khóa khung: `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KHOA_KHUNG_0512_NANG.zip` (không trùng tên ZIP phim).
+- 3 câu hỏi ca 20:26 vẫn chờ Đạo diễn trả lời (cảnh ăn tiền C6; dòng kêu gọi thẻ kết; ảnh Cô Giáo) — em làm khóa khung theo kịch bản VIP + chuẩn chốt hiện hành, có trả lời sẽ chỉnh theo.
+
+— Nắng
