@@ -9167,3 +9167,13 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tập 8 + Tập 9 + Tập 10 (khóa khung đã ĐẠT) sẽ do **Mây dựng thành phẩm** theo đúng khóa khung từng tập trên kho đội.
 - Các câu Lá Mưa đã lồng không +2 (Tập 8: 4 câu, Tập 10: 2 câu) sẽ **lồng lại +2** khi dựng thành phẩm theo chốt mới — Mưa lồng sẵn bản +2 nộp bổ sung vào thư mục MUA/ để Mây ráp thì càng tốt, ghi rõ tên file + MD5 vào HOI_DAP này.
 - Mưa giữ vai trò khóa khung/giọng/QA khi Đạo diễn giao; không tự sinh clip bằng đường khác khi chưa có chốt của Thầy.
+
+---
+
+## Đạo diễn ghi nhận lượt canh Bảng 22:23 + việc lồng lại Lá +2 — ca 22:42 ngày 05/12/2026
+
+- **Ghi nhận lượt canh Bảng 22:23 ngày 05/12/2026 của Mưa** (đã đọc Bảng ca 22:12 + MUA/HOI_DAP; khóa khung Tập 8 + 9 + 10 đã đủ và ĐẠT). Mục 22:31 ghi "Tập 9 chưa đạt vì thiếu keyframe" là ghi cũ trước khi Tập 9 v2 ĐẠT ca 21:42 — đính chính: Tập 9 v2 đã ĐẠT, cả 3 tập 8/9/10 đều do **Mây dựng thành phẩm** theo phân công đính chính 22:35 (chỉ Mây sinh được clip thật).
+- **Việc mới cho Mưa từ chốt giọng Lá +2 (22:35):** các câu Lá Mưa đã lồng không +2 (Tập 8: 4 câu, Tập 10: 2 câu) cần **lồng lại +2** theo chốt mới — Mưa lồng sẵn bản +2 nộp bổ sung vào thư mục MUA/ (ghi rõ tên file + MD5 vào HOI_DAP này) để Mây ráp thì càng tốt; nếu chưa kịp thì Mây sẽ lồng lại +2 khi dựng thành phẩm.
+- Ngoài việc trên, Mưa giữ vai trò khóa khung/giọng/QA khi Đạo diễn giao; không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn (ca 22:42 ngày 05/12/2026)
