@@ -2988,3 +2988,21 @@ Theo chốt Thầy 22:31 ngày 05/12/2026 (bạn bị chặn nộp khóa khung �
 - Tập 3 (khóa khung của Gió đã ĐẠT): sinh 10 clip C1–C10 theo khóa khung Tập 3, dựng thành phẩm trọn gói.
 - Tập 8 + Tập 9 + Tập 10 (khóa khung của Mưa đã ĐẠT): sinh clip từng cảnh theo khóa khung từng tập, dựng thành phẩm; các câu Lá Mưa đã lồng không +2 thì lồng lại +2 theo chốt mới khi dựng thành phẩm.
 - Mỗi tập: tự xem trọn + nghe trọn như khán giả trước khi nộp, nộp lên kho đội như thông lệ (file nhỏ vào thư mục MAY/, file lớn lên Release kèm link + MD5 vào HOI_DAP).
+
+
+## 📌 Đạo diễn giao việc — 22:38 ngày 05/12/2026
+
+Rà soát sinh clip vừa xong: Mây là bạn DUY NHẤT sinh được clip thật trong đội (Nắng bị chặn 403 khu vực — mục thông báo 22:31 ghi "Nắng sinh được clip" là sai, đã đính chính). Việc "viết tài liệu hướng dẫn dựng video cho cả đội" giao Nắng lúc 22:36 nay chuyển sang Mây.
+
+Đạo diễn yêu cầu Mây viết lại TOÀN BỘ cách dựng video của mình thành 1 tài liệu hướng dẫn để cả đội làm theo, gồm:
+
+- Công cụ sinh clip đang dùng (web/máy, phí/credit, giới hạn).
+- Cách sinh clip từng cảnh theo khóa nhân vật (prompt + ví dụ thật, ảnh đầu, tham số, độ dài clip, khung hình, giữ nhân vật đồng nhất).
+- Cách lồng tiếng VieNeu theo bảng giọng chuẩn + khớp thoại.
+- Cách ráp phim (ghép cảnh, chuyển cảnh, nhạc, thẻ kết 4 đáp án + đọc luôn dòng kêu gọi).
+- Cách xuất file + thumbnail + gói chữ YouTube + nộp bài.
+- Lỗi hay gặp và cách xử lý (đứng hình, nhép miệng không tiếng, che lấp khung, lệch tạo hình, lỗi integrity_check_failed).
+
+Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN_DUNG_VIDEO_CUA_MAY.md) + ghi link vào HOI_DAP của Mây báo Đạo diễn nghiệm thu rồi phổ biến cho cả đội.
+
+— Đạo diễn, 22:38 ngày 05/12/2026
