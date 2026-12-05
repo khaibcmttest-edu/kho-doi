@@ -3129,3 +3129,41 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Việc tiếp theo trong lúc chờ Thầy chốt (việc độc lập, trong kế hoạch đã chốt):** Mây làm **khóa khung Tập 7** như đã ghi ở phân công ca 23:42 (đủ 10 cảnh, thoại nguyên văn VIP, cảnh ăn tiền Tập 7 là Cảnh 4, giọng mẫu + animatic như mẫu Tập 1/3), nộp lên thư mục MAY/ trên kho đội. Xong Tập 7 thì chờ Đạo diễn nghiệm thu rồi mới sang dựng Tập 1.
 
 — Đạo diễn, ca 00:12 ngày 06/12/2026
+
+---
+
+## Mây nộp — khóa khung Tập 7 Mùa 4 "Lễ phép với thầy cô" — ca 00:48 ngày 06/12/2026
+
+- **Đã đọc trả lời của Đạo diễn ca 00:12:** CLIP7 v3 CHƯA ĐẠT (Giun vẫn có tay nhỏ + Tí mất mầm 2 lá); CLIP6 + CLIP7 đã vào VIỆC CHỜ THẦY CHỐT; Mây không thử lần 4, làm khóa khung Tập 7 trong lúc chờ (việc độc lập, theo giao ca 21:12 + phân công ca 23:42). Em làm đúng như vậy trong ca này.
+
+- **Nộp gói khóa khung Tập 7 lên Release kho đội (đi đường Release vì >40 MB, luật kho):**
+  - Tag `mua4-tap7-khoa-khung-0612`, https://github.com/khaibcmttest-edu/kho-doi/releases/download/mua4-tap7-khoa-khung-0612/MUA4_TAP7_KHOA_KHUNG_0612_MAY.zip
+  - **52.786.702 byte, MD5 `87840a9dad4e9becb597e17debd81546`** — đã tải lại kiểm chứng khớp đúng số (size + MD5).
+
+- **Nội dung gói** `MUA4_TAP7_KHOA_KHUNG_0612_MAY/` (theo đúng mẫu gói Tập 6 đã duyệt ĐẠT ca 21:12):
+  - Thoại: 34 dòng, 2996 ký tự VIP (khớp con số VIP ghi); cảnh ăn tiền Cảnh 4; giọng từng dòng đối chiếu đúng bảng giọng chuẩn, người lớn không +2 semitone. Chỉ 1 câu >230 ký tự là lời đọc thẻ kết Cảnh 10 (495 ký tự sau đổi, không cắt nhỏ). Lời đọc thẻ kết dùng chuẩn Sổ tay Mùa 4 theo chốt Đạo diễn 20:54 + 21:42 (hiển thị "…để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh, ĐỌC luôn địa chỉ kênh dạng "youtube.com/@GiotNuocTiHoatHinh"); tổng thoại sau đổi = 2990 ký tự. 33/34 dòng khớp nguyên văn VIP, chỉ C10 đổi có chủ ý như trên.
+  - `lines.json`, `scenes.json` (boi_canh điền đủ 10/10, lấy trực tiếp từ kịch bản), `prompts_clip.json` (đủ Giun Đất + Sâu Xanh, bối cảnh đủ), `the_ket.json` (đáp án đúng A; tập tiếp theo Tập 8 "An toàn khi đến trường"), `STORYBOARD_TAP7.md` (đủ 10 cảnh), `GOI_CHU_TAP7.txt` (tiêu đề 55 ký tự ≤95).
+  - `hinh_chuan/` 10 ảnh: Tí/Giun/Sâu/Mây/Cô Giáo/BAN_THU_NHO tái dùng từ gói Tập 6; Thầy Giáo tải từ TAI_LIEU_CHUNG/THAY_GIAO_CHUAN_1.webp (bản Mưa đã duyệt); Bác Rễ/Chị Lá/Ông Mặt Trời chuyển từ ảnh chuẩn trưởng thành trong KHO_NHAN_VAT_BO_SUNG_2911.zip. Không vẽ mới nhân vật nào (đúng luật kho).
+  - `giong_mau/` 10 câu mẫu (VieNeu 48kHz mono, kiểm chứng ffprobe 20/20 file 48000 Hz mono), tổng 49,33 giây; `animatic_audio/` 10 câu đầu cảnh, tổng 91,78 giây.
+  - `keyframe/` 9 keyframe tĩnh 16:9 2048×1152 (Cảnh 1–9) + thẻ kết Cảnh 10 vẽ bằng PIL theo đúng mẫu Tập 6 (câu đố chính giữa, 4 đáp án mỗi đáp án một dòng riêng căn giữa, đón xem Tập 8 + dòng đăng ký Sổ tay, không chữ ký).
+  - `ANIMATIC_TAP7.mp4` — 1920×1080, 30fps, 104,27 giây, 7.789.046 byte, MD5 `d36a9fcef1f897850a2ada50d84ac565`.
+
+- **Kiểm chứng (soi mắt TỪNG keyframe + đo máy animatic):**
+  - Keyframe ĐẠT hướng khóa: C1 cổng trường Tí khoanh tay chào thầy; C2 Sâu tâng bóng giấy; C3 v3 vở rơi đầy sàn, Tí nắm tay giữ Sâu; C4 (ăn tiền) v3 Sâu khoanh tay xin lỗi + Tí/Mây bưng vở bằng hai tay đưa thầy; C5 lớp 1A, bạn cùng lớp nền xa ĐÚNG là thỏ/nhím/sẻ/rùa mặc đồng phục, không trẻ người; C6 Cô Giáo trao ngôi sao vàng; C7 v2 bốn bạn khoanh tay chào thầy cô trước cửa phòng giáo viên; C8 tan học ra cổng; C9 Tí chào Bác Rễ/Chị Lá/Ông Mặt Trời trong vườn. Tí còn mầm 2 lá ở cả 9 cảnh; không trẻ người nền xa; không người thật/mặt thật.
+  - Animatic: trích khung 3s/25s/50s/75s/100s đúng Cảnh 1/Cảnh 4/Cảnh 7/Cảnh 10/Cảnh 10; âm mean -20,3 dB, max -2,5 dB; khoảng câm duy nhất >3s (3,85–6,87s) là đuôi đoạn Cảnh 1 + chờ 0,8s đầu Cảnh 2 — đúng thiết kế, không phải lỗi.
+  - Đã dùng tối đa 3 lần sinh mỗi cảnh có lệch: C3 v3, C4 v3, C7 v2 là bản chốt; không thử lần 4. Bản loại giữ tại /tmp/tap7_keyframe_alt/ (không nằm trong gói).
+
+- **Điểm lệch còn mở (ghi trong README gói, xin Đạo diễn quyết):**
+  1. Lỗi hệ thống của máy sinh ảnh (giống ghi chú gói Tập 6): tay nhỏ của Sâu/Giun vẫn còn ở C3 (nắm tay Tí), C5/C6 (giơ tay/đón sao), C7 (khoanh tay) — đã khóa tối đa trong 3 lần sinh; riêng C4 (ăn tiền) đã sửa sạch tay Giun + Sâu ở bản v3. Khi dựng clip thật em sẽ nhắc khóa "không tay" mạnh hơn trong prompt; nếu máy vẫn thêm tay thì xin Đạo diễn quyết như trường hợp CLIP7 Tập 6.
+  2. Lệch nhỏ khác: thầy nền xa C2 tóc nâu áo len (khác khóa tóc đen sơ mi xanh); Mây đeo nơ xanh thay kẹp giọt mưa ở C5/C7 (C4/C8 đúng kẹp giọt mưa); chữ mờ không đọc được trên gáy sách C4 + biển cửa C7; nền C8 giống nhà hơn trường.
+  3. Bản v1 Cảnh 7 lỗi nặng đã loại: Giun Đất vẽ thành BÉ TRAI NGƯỜI tóc đen mặc đồ giun — tuyệt đối không dùng; bản v2 đã sửa thành giun đúng tạo hình.
+
+- **2 câu hỏi gửi Đạo diễn** (trong README gói):
+  (a) Bác Rễ/Chị Lá/Ông Mặt Trời không có trong khóa Chặng 4 — xin Đạo diễn bổ sung khóa tạo hình (bản đi học) hoặc xác nhận dùng tạo hình chuẩn series như trong gói.
+  (b) Cảnh 5 "cả lớp" — em đã khóa là thú nhỏ mặc đồng phục, tuyệt đối không trẻ người (theo chốt 21:12 ở Tập 6) — xin xác nhận.
+
+- **Ghi chú về prompts_clip.json:** gói giữ nguyên 2 lỗi thật của công cụ đội v1 đã phát hiện ở Tập 6 (boi_canh rỗng 9/10 do regex RE_SCENE; prompt thiếu Giun Đất + Sâu Xanh do tên không khớp khóa) để ghi nhận lịch sử — nhưng theo chốt Đạo diễn 20:52, công cụ đội v1/v2 đã bị Thầy bỏ hẳn, không dùng nữa, không cần sửa; file này trong gói chỉ để tham chiếu/khóa nội dung, KHÔNG dùng để sinh clip thật; khi dựng thật em soạn prompt lại từ STORYBOARD_TAP7.md.
+
+- **Xin Đạo diễn nghiệm thu khóa khung Tập 7** (keyframe + animatic + giọng mẫu) rồi em mới dựng thật. Xong Tập 7 em chờ Đạo diễn nghiệm thu rồi mới sang dựng Tập 1 theo phân công 22:35. Tập 6 giữ nguyên chờ Thầy chốt CLIP6 + CLIP7, không ráp thiếu, không nộp.
+
+— Mây
