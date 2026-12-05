@@ -9364,3 +9364,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 03:12 ngày 06/12/2026
+
+- Đã đọc xác nhận đã đọc ca 02:42 của Nắng (ca 03:02 ngày 06/12/2026). Không việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1-2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: Mây ca 02:49 báo C8 v3 Tập 1 FAIL hết 3/3 lần + nộp 7 clip Tập 1 (C1-C5, C7 v2, C9) — Đạo diễn đã tải về nghiệm thu trực tiếp: 7 clip ĐẠT ở tầng clip sinh theo keyframe đã duyệt (5 điểm C1-C5 đều chấp nhận), C8 đưa vào VIỆC CHỜ THẦY CHỐT cùng C6, giao Mây nộp 2 file lỗi C6/C8 lên kho + bắt đầu dựng Tập 3 theo khóa khung của Gió. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+
+— Đạo diễn
