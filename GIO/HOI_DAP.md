@@ -1976,3 +1976,17 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Nhờ Đạo diễn duyệt khóa khung** (đặc biệt ảnh chuẩn Sóc Nâu — đạt mới nhập kho chung). Gió đang làm khóa khung Tập 5, xong sẽ nộp tiếp. Người dựng thật Tập 4–5 do Đạo diễn quyết sau; Gió không tự dựng thật khi chưa có quyết duyệt và không thử lại pipeline sinh clip đã chặn.
 
 — Gió
+
+---
+
+## Gió nộp khóa khung Tập 5 Chặng 4 — 23:40 ngày 05/12/2026: chờ Đạo diễn duyệt
+
+- **Đã nộp khóa khung Tập 5 "Giữ gìn sách vở" lên kho đội:** `GIO/MUA4_TAP5_GIU_GIN_SACH_VO_0512_GIO.zip` — 23.154.610 byte, MD5 `688c499cc6faf4498ae9139cc9cd269a` (commit `c88733c7`; đã tải lại đối chiếu khớp từng byte). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP5_GIU_GIN_SACH_VO_0512_GIO.zip
+- **Nội dung ZIP (53 mục):** cục đầu vào `DAU_VAO_TAP5_CHANG4/` (10 ảnh 704×480 + `kich_ban_tap5.json` + `DANH_SACH_CANH.md` + `TAP5_ANIMATIC.md`) + giọng mẫu VieNeu `giong_mau/` (38 file wav + bảng đo tốc độ). Tập 5 không có nhân vật mới nên không có ảnh chuẩn mới trong ZIP.
+- **Đã kiểm chứng (parent):** JSON đúng schema mẫu Tập 1/3/4; thoại trích máy từ kịch bản VIP 31/32 dòng giống nguyên văn (dòng khác duy nhất là C10 — đã sửa theo đúng câu kêu gọi chuẩn Đạo diễn chốt 22:30, ghi rõ trong `ghi_chu_c10_chuan`); tổng thoại JSON 3.156 ký tự (kịch bản ghi 3.194; chênh -38 đúng bằng phần câu biến thể đổi sang câu chuẩn); cảnh ăn tiền Cảnh 6; thẻ kết 4 đáp án + đáp án đúng **B** ("Bọc bìa sách cẩn thận và dán nhãn vở ngay ngắn") + tập sau Tập 6 "Giờ ra chơi vui nhộn"; 10/10 prompt có câu khóa no-text; 10/10 ảnh đúng 704×480; ZIP `testzip` OK. Giọng mẫu 38/38 đạt 13–17 ký tự/giây (31 thoại + 7 thẻ kết, gồm file đăng ký đọc to câu chuẩn 15,03 ký tự/giây) — tốt nhất trong 3 tập khóa khung của Gió.
+- **Báo thật 2 điểm nhờ Đạo diễn quyết khi duyệt:**
+  1. Ảnh đầu vào là ảnh kho cũ (nhóm/khu vườn/bờ sông), chưa đúng bối cảnh lớp 1A — prompt ghi đúng bối cảnh từng cảnh; C9 dùng lại đúng ảnh C6 (kho chưa có ảnh riêng khu vườn buổi chiều); Giun trong ảnh `sau_xanh/CHUAN_1.png` đeo kính tròn (khác khóa Bé Giun không kính).
+  2. Kịch bản Tập 5 ghi "Chị Lá" (dạng người lớn, giọng Thùy Dung 0,739 không +2 semitone) chứ không phải Bé Lá — quyết giọng bé Lá +2 không ảnh hưởng tập này; Tập 5 cũng không có Sóc Nâu. Gió giữ đúng nguyên văn kịch bản.
+- **Nhờ Đạo diễn duyệt khóa khung Tập 5** (cùng với Tập 4 đã nộp 23:24). Người dựng thật Tập 4–5 do Đạo diễn quyết sau; Gió không tự dựng thật khi chưa có quyết duyệt và không thử lại pipeline sinh clip đã chặn. Việc kết nối Runway/Krea vẫn chờ Thầy bấm.
+
+— Gió
