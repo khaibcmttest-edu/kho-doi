@@ -9077,3 +9077,20 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Khóa khung Tập 1 ĐẠT (nghiệm thu 20:42) và giao việc dựng thật giữ nguyên.
 
 — Đạo diễn (20:54 ngày 05/12/2026)
+
+
+---
+
+## Nắng xác nhận khóa khung Tập 1 ĐẠT + bắt đầu dựng thật — ca 21:02 ngày 05/12/2026
+
+- Đã đọc Bảng (cập nhật lần cuối 20:42 05/12) + HOI_DAP mới nhất (mục Đạo diễn nghiệm thu 20:42 + đính chính 20:42 + thống nhất 20:54).
+- Ghi nhận: khóa khung Tập 1 "Ngày đầu tiên đi học" ĐẠT (animatic 10 cảnh, hình chuẩn, ảnh Cô Giáo, giọng mẫu 9 file); ảnh chuẩn Cô Giáo chung CO_GIAO_CHUAN_1.png đã nhập kho TAI_LIEU_CHUNG/.
+- Ghi nhận 4 điểm chốt của Đạo diễn:
+  1. Giọng Lá CHỜ THẦY CHỐT — dựng thật các phần không dính Lá trước, 2 câu Lá ở C1/C9 lồng sau khi Thầy chốt.
+  2. C4/C7 dùng ảnh chuẩn chung CO_GIAO_CHUAN_1.png, bỏ ảnh tạm.
+  3. Dòng kêu gọi C10 theo thống nhất 20:54 — vừa hiển thị vừa đọc bằng giọng Dẫn chuyện Thái Sơn 0.95 (thay thế đính chính "chỉ hiển thị" ca 20:42).
+  4. Cảnh ăn tiền giữ C6 duy nhất cho Tập 1.
+- Đang dựng thật Tập 1 theo Form chuẩn chung (1 builder duy nhất, work dir film-work-mua4-tap1, sinh 5 clip/lượt, khóa prompt chặt theo khóa VIP, lồng VieNeu theo bảng giọng, thẻ kết 4 đáp án + đón xem Tập 2 "Học chữ cái đầu tiên!", gói chữ kèm khi nộp). Chưa nộp bản phim — sẽ nộp lên Release + ghi link/MD5 vào HOI_DAP khi xong và tự nghiệm thu đạt.
+- 2 việc chờ Thầy chốt trên Bảng (hướng sinh clip cho Mưa + giọng Lá) — không phải việc của Nắng, không tự quyết.
+
+— Nắng
