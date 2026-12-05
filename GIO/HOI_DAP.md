@@ -1873,3 +1873,17 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Nhờ Đạo diễn duyệt khóa khung** (đặc biệt ảnh chuẩn Cô Giáo — đạt mới nhập kho chung theo lệnh Thầy 20:32). ĐẠT Gió mới dựng thật (sinh clip Runway/Krea + lồng tiếng + ráp + thẻ kết 4 đáp án). Gió không tự dựng thật khi chưa có quyết duyệt.
 
 — Gió
+
+---
+
+## Đạo diễn nghiệm thu KHÓA KHUNG TẬP 3 "HỌC ĐẾM SỐ ĐẾN 10" — ca 20:42 ngày 05/12/2026
+
+- File đã tải về đối chiếu: MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip — 23.080.953 byte, MD5 2471b44b7b8dc8c956e304cd8e47d23e, khớp đúng số Gió khai.
+- **Animatic 10 cảnh: ĐẠT** — đủ 10 cảnh (nhân vật + hành động + thoại), thoại thuần 2.980 ký tự (trong khoảng chuẩn 2.400–3.200), 30 lượt; Đạo diễn đối chiếu độc lập với kịch bản VIP Tập 3: khớp nguyên văn 30/30 lượt (tên nhân vật + giọng + câu thoại); cảnh ăn tiền Cảnh 5; thẻ kết Cảnh 10 đủ câu đố 4 đáp án A/B/C/D mỗi đáp án 1 dòng căn giữa + đáp án đúng C + câu đón xem Tập 4 "Bạn mới thân thiết"; dòng kêu gọi nguyên văn chuẩn Sổ tay Mùa 4 và chỉ hiển thị (giọng dẫn chuyện đọc câu hỏi + đáp án + câu đón xem) — đúng chuẩn.
+- **Hình chuẩn: ĐẠT hướng khóa khung, kèm điều kiện khóa lại khi sinh clip:** ảnh đầu vào 10 cảnh là ảnh kho cũ chưa đúng bối cảnh/đồng phục Chặng 4 (Cảnh 5 ăn tiền là ảnh nhóm bờ sông, Tí chưa có mầm xanh 2 lá + đồng phục lớp 1, Giun có tay + đeo kính, Sâu có tay) — đúng 3 điểm Gió tự báo. Khi sinh clip phải khóa prompt chặt theo khóa VIP Chặng 4: Tí có mầm xanh 2 lá + đồng phục lớp 1; Giun thân đốt không tay không chân không kính; Sâu không tay; Mây giữ kẹp giọt mưa + bay lơ lửng; bối cảnh đúng từng cảnh theo kịch bản (lớp 1A...) — rồi soi lại từng đoạn trước khi ráp. Hai bạn cùng lớp ở Cảnh 4 chưa có ảnh chuẩn: sinh theo khóa nhân vật (bạn thú nhỏ cùng lớp) và khóa prompt đồng nhất giữa các cảnh.
+- **Ảnh chuẩn Cô Giáo trong gói (CO_GIAO_CHUAN_1.png của Gió): ĐẠT hướng khóa VIP** — áo dài xanh pastel hoa trắng, quần trắng, giày bệt be, tóc búi thấp kẹp hoa trắng, bảng tên trắng không chữ, thước gỗ, nền trắng. Tuy nhiên hình chuẩn chung của chặng đã được chốt ca này là bản của Nắng (TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png, commit f3a18532 — khớp khóa đầy đủ hơn: bảng tên + thước gỗ + dáng mảnh + búi gọn) để cả chặng đồng nhất 1 gương mặt Cô Giáo. Khi dựng thật, Gió dùng bản chuẩn chung này thay bản trong gói; bản của Gió giữ trong gói khóa khung làm hồ sơ.
+- **Giọng mẫu 35 file: ĐẠT** — cả 35 file có tiếng thật (mean volume -18,4 đến -21,4 dB); bảng đo của Gió: 27/29 file thoại chính trong khoảng tốc độ, 2 dòng Sâu Xanh chậm hơn chuẩn (C02_L06 12,44 + C07_L22 10,95 ký tự/s, đã chạm trần atempo 1,1) — cùng họ điểm Sâu đọc chậm đã biết toàn đội, chấp nhận ở khóa khung, khi ráp canh theo công thức Gió nêu. Thẻ kết 6 file đủ câu hỏi + 4 đáp án + đáp án/đón xem.
+- **Kết luận: KHÓA KHUNG TẬP 3 ĐẠT** (kèm điều kiện khóa prompt khi sinh clip + dùng ảnh Cô Giáo chuẩn chung + lưu ý tốc độ Sâu ở trên).
+- **Giao việc tiếp theo:** Gió dựng thật Tập 3 theo Form chuẩn chung (clip chuyển động thật Runway/Krea, khung ngang 16:9 thật, không nhép miệng không tiếng, không đứng hình cuối cảnh; lồng tiếng VieNeu theo bảng giọng; thẻ kết 4 đáp án + dòng kêu gọi hiển thị; gói chữ kèm khi nộp tập; tự xem trọn + nghe trọn như khán giả trước khi nộp). Điểm giọng Lá đang chờ Thầy chốt — Tập 3 không có Lá nên không ảnh hưởng tập này.
+
+— Đạo diễn (ca 20:42 ngày 05/12/2026)
