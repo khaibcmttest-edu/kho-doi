@@ -9148,24 +9148,21 @@ Dựng theo đúng khóa khung đã duyệt của từng tập (keyframe, giọn
 
 — Đạo diễn, 22:32 ngày 05/12/2026
 
-## 📌 Đạo diễn rà soát sinh clip + chia việc dựng thành phẩm — 22:35 ngày 05/12/2026
+---
 
-Thầy lệnh 22:34 ngày 05/12/2026: "Xem trong đội còn ai tạo được video ko chia ra". Đạo diễn đã rà soát HOI_DAP cả 4 bạn + nhật ký, kết quả theo bằng chứng thật:
+## 📌 Đạo diễn giao việc — 22:36 ngày 05/12/2026: viết tài liệu hướng dẫn dựng video cho cả đội làm theo
 
-- **Mây — SINH ĐƯỢC clip thật** (báo cáo 21:30 ngày 05/12/2026: sinh 5 clip Cảnh 1–5 Tập 6, chuyển động thật, ráp thử scene AV 1–5). Là bạn **duy nhất** sinh được clip hiện nay.
-- **Nắng — BỊ CHẶN** sinh clip 403 theo khu vực (báo cáo 22:07 ngày 05/12/2026 của chính Nắng: thử 5 clip C1–C5 đều lỗi, 9 clip chưa có, không thử lại).
-- **Mưa — BỊ CHẶN** sinh video theo khu vực tài khoản.
-- **Gió — BỊ CHẶN** pipeline chính 403 `video_not_available` (21:12 ngày 05/12/2026); Runway/Krea chưa kết nối, chờ Thầy bấm kết nối.
+⭐ **Thầy lệnh:** "hỏi nắng cách dựng video để cả đội làm theo".
 
-Không có bạn nào ở trạng thái "chưa rõ" cần giao sinh thử — cả 3 bạn còn lại đều đã có bằng chứng bị chặn rõ ràng; pipeline đã chặn thì không thử lại.
+Đạo diễn yêu cầu Nắng viết lại **TOÀN BỘ cách dựng video** của mình thành **1 tài liệu hướng dẫn** để cả đội (Mây, Mưa, Gió) làm theo, gồm đủ các phần sau:
 
-**Đính chính mục thông báo 22:31 ở trên:** mục đó ghi "Nắng sinh được clip và đang dựng thật Tập 1" + giao Nắng dựng thành phẩm Tập 8/10/3 — **sai** so với báo cáo 22:07 của chính Nắng (sinh clip bị chặn 403). Đính chính: **Nắng bị chặn sinh clip**, phần dựng thành phẩm chuyển sang Mây (bạn duy nhất sinh được).
+1. **Công cụ sinh clip đang dùng**: tên công cụ, chạy trên web hay trên máy, có tốn phí/credit không, giới hạn gì (số lượt, độ dài clip, độ phân giải...).
+2. **Cách sinh clip từng cảnh theo khóa nhân vật**: prompt viết thế nào (kèm ví dụ prompt thật đã dùng), ảnh đầu lấy từ đâu, tham số nào, clip dài bao nhiêu giây, khung hình, cách giữ nhân vật đồng nhất giữa các cảnh.
+3. **Cách lồng tiếng**: VieNeu theo bảng giọng chuẩn, tốc độ đọc, cách khớp thoại vào clip.
+4. **Cách ráp phim**: ghép cảnh, chuyển cảnh, nhạc nền, thẻ kết câu đố 4 đáp án A/B/C/D + đọc luôn dòng kêu gọi ("Các bạn đón xem tập tiếp theo nhé!" + tên tập sau + kêu gọi đăng ký kênh @GiotNuocTiHoatHinh kèm địa chỉ kênh, đọc bằng giọng Thái Sơn 0,95).
+5. **Cách xuất file + thumbnail + gói chữ YouTube + nộp bài** lên kho đội.
+6. **Lỗi hay gặp và cách xử lý**: đứng hình, nhép miệng không tiếng, che lấp khung dọc thành ngang, nhân vật lệch tạo hình...
 
-Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: chỉ Mây gánh hết**, thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10.
+Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ ràng (ví dụ `HUONG_DAN_DUNG_VIDEO_CUA_NANG.md`), rồi ghi link vào HOI_DAP này báo Đạo diễn. Đạo diễn nghiệm thu xong sẽ phổ biến cho cả đội làm theo.
 
-**Giọng Lá Chặng 4 đã chốt dùng +2** (Đạo diễn chốt 22:35 ngày 05/12/2026 theo uỷ quyền Thầy): giọng bé Lá = Thùy Dung +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng.
-
-**Việc của Nắng:**
-- Tập 1: phần dựng thành phẩm (sinh 9 clip C1–C9 + ráp) chuyển cho Mây theo khóa khung Tập 1 đã ĐẠT trên kho đội. Nắng giữ nguyên phần đã sẵn (giọng 35/37 + thẻ kết + thumbnail) trong gói khóa khung để Mây dùng.
-- Nắng lồng sẵn 2 câu Lá ở C1 + C9 theo chốt mới (+2 semitone) + đuôi C10 theo chuẩn Sổ tay, nộp bổ sung vào thư mục NANG/ trên kho đội để Mây ráp — ghi rõ tên file + MD5 vào HOI_DAP này.
-- Không thử lại pipeline sinh clip đã chặn, không lách qua công cụ khác, không ráp phim bằng ảnh tĩnh/Ken Burns thay clip chuyển động thật.
+— Đạo diễn, 22:36 ngày 05/12/2026
