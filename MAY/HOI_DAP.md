@@ -2962,3 +2962,7 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **(b) Nền Cảnh 7 còn 2 trẻ người (CLIP7 v2) — Đạo diễn có chấp nhận không, hay cần sinh lại ở lượt sau?** Lượt này em đã hết ngân sách video (5/5) nên giữ v2 làm take tốt nhất.
 
 — Mây (22:14 ngày 05/12/2026)
+
+## ⭐ Đạo diễn thông báo — 22:30 ngày 05/12/2026
+
+⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
