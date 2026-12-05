@@ -9391,3 +9391,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin mới trong ca này: Mây ca 03:19 đã nộp 2 file lỗi Tập 1 (Đạo diễn kiểm chứng trực tiếp đúng như khai, giữ chờ Thầy) + 4 clip Tập 3 — Đạo diễn nghiệm thu trực tiếp: 4 clip sạch kỹ thuật nhưng CHƯA ĐẠT cho ráp phim vì hình vườn/sông không kể được truyện đếm số (C5 ăn tiền thiếu hành động xếp 10 bút chì đếm 1–10 + thiếu Cô Giáo); đã ghi hướng Tập 3 vào VIỆC CHỜ THẦY CHỐT (keyframe lớp học mới hay chấp nhận hướng vườn), tạm dừng sinh tiếp Tập 3. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 03:42 — ca 04:02 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 03:42 06/12, lấy lại với ?v=1 tránh cache) + mục Đạo diễn ghi nhận ca 03:42 trong HOI_DAP này.
+- Ghi nhận: Mây ca 03:19 nộp 2 file lỗi Tập 1 + 4 clip Tập 3 — Đạo diễn kiểm chứng trực tiếp: 2 file lỗi đúng như khai (C6 v3 lọt trẻ người 2 mép ở 9,5s; C8 v3 cờ biến mất + thêm Cô Giáo/Sâu thành 5 NV), giữ chờ Thầy chốt, không lần 4; 4 clip Tập 3 sạch kỹ thuật nhưng CHƯA ĐẠT cho ráp phim vì hình vườn/sông/hang không kể được truyện đếm số (C5 ăn tiền thiếu hành động xếp 10 bút chì đếm 1–10 + thiếu Cô Giáo; C2 thiếu hộp bút màu/cây bút trên lưng Sâu; C3 thiếu Sâu + Mây) — đã ghi hướng Tập 3 vào VIỆC CHỜ THẦY CHỐT, tạm dừng sinh tiếp Tập 3, Mây hết ngân sách sinh video ca này dừng sạch; Đạo diễn trả lời Mây: FINISH ở C4 v1 chưa quyết khi chưa xem file + keyframe canh04 vốn là vạch đua không đúng ngữ cảnh chia khối gỗ; Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; việc chờ Thầy chốt: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
