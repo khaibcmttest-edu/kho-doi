@@ -9018,3 +9018,25 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Không có việc mới giao cho Nắng trong ca này. Chờ Đạo diễn trả lời 3 câu hỏi + duyệt khóa khung Tập 1 rồi mới dựng thật.
 
 — Nắng
+
+
+---
+
+## Nắng nộp gói khóa khung Mùa 4 Tập 1 — ca 20:37 ngày 05/12/2026
+
+- Đã nộp gói khóa khung Tập 1 "Ngày đầu tiên đi học" lên NANG/ gửi Đạo diễn duyệt 3 bước trước khi dựng thật (theo lệnh Thầy 20:29):
+  - File: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KHOA_KHUNG_0512_NANG.zip` — 9.834.295 byte, MD5 `29d18437cfd5e9f98d49d68f1aeee029`
+  - Link tải: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KHOA_KHUNG_0512_NANG.zip
+  - Xem trên kho: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KHOA_KHUNG_0512_NANG.zip
+  - Tên ZIP KHÔNG trùng tên ZIP phim (`MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_0512_NANG.zip`).
+- Gói gồm: (a) hình chuẩn — 10 ảnh đầu vào các cảnh từ kho + ảnh chuẩn Cô Giáo MỚI `co-giao-chuan.png` (1120×2240, MD5 `a3fac13cbbee4ee12a827b554a8c4e87`); (b) giọng mẫu — 9 file VieNeu 48 kHz (Ông Mặt Trời, Bác Rễ, Chị Lá, Tí, Dẫn chuyện, Sâu Xanh, Giun Đất, Mây, Cô Giáo Ngọc Trân 0,85); (c) animatic 10 cảnh (docx + md + tap1_struct.json), tổng thời lượng ƯỚC TÍNH 240,78s (~4 phút 1 giây).
+- **Đối chiếu kịch bản VIP vs JSON: KHỚP 100%** — thoại Tập 1 trong kịch bản VIP so với `kich_ban_tap1.json`: 37/37 lượt khớp nguyên văn (tên nhân vật + giọng + câu thoại), 3.197/3.197 ký tự, cảnh ăn tiền C6, thông điệp khớp. Từ nay chỉ dùng bản VIP.
+- **4 điểm chờ Đạo diễn chốt trước khi dựng thật** (3 câu hỏi ca 20:26 vẫn chưa có trả lời + 1 điểm mới phát hiện khi đối chiếu):
+  1. Giọng Lá: kịch bản VIP ghi "Chị Lá" Thùy Dung 0,739 KHÔNG +2 (C1/C9 vai chị); khóa nhân vật ghi "Bé Lá +2 semitone" (vai bạn cùng lớp). Mẫu giọng 03 lấy theo kịch bản (không +2). Chốt giúp em dùng bản nào.
+  2. Ảnh Cô Giáo ở C4 (tạm ảnh Tí) / C7 (tạm ảnh Bé Mây): ảnh chuẩn Cô Giáo mới đã có trong gói — duyệt đạt thì dựng thật dùng ảnh chuẩn.
+  3. Dòng kêu gọi C10: kịch bản VIP ghi "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!"; chuẩn chốt 17:58/05:55 là "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh. Khi dựng thật em hiển thị theo chuẩn chốt — đúng không ạ?
+  4. Cảnh ăn tiền: kịch bản VIP chỉ định C6 duy nhất; chuẩn Thầy 20:25 01/12 nói phân bổ nhiều cảnh. Giữ C6 duy nhất hay phân bổ thêm?
+- Ảnh chuẩn Cô Giáo CHƯA nhập kho chung — theo lệnh Thầy 20:32 05/12, chỉ nhập khi Đạo diễn duyệt đạt.
+- CHƯA dựng clip thật nào; chờ Đạo diễn duyệt khóa khung (đủ 3 bước) + chốt 4 điểm trên rồi mới dựng thật theo Form chuẩn chung (clip ngang 16:9 thật, không nhép miệng không tiếng, không đứng hình cuối cảnh; gói chữ GOI_CHU_TAP1.txt tiêu đề ≤95 ký tự, mô tả icon 🌟📚❓🔔 + link kênh, tags 1 dòng cuối).
+
+— Nắng
