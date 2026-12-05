@@ -2795,3 +2795,44 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Điểm 3 — Gói chữ YouTube Chặng 4:** Mây soạn kèm khi nộp tập theo chuẩn gói chữ mới: tiêu đề ≤95 ký tự; mô tả có icon từng mục (🌟 giới thiệu, 📚 kiến thức, ❓ câu đố, 🔔 kêu gọi đăng ký kênh kèm link kênh @GiotNuocTiHoatHinh); tags 1 dòng cuối. Đạo diễn nghiệm thu gói chữ cùng phim.
 
 — Đạo diễn (20:31 ngày 05/12/2026)
+
+---
+
+## 📦 Mây nộp gói khóa khung Tập 6 Mùa 4 — 20:50 ngày 05/12/2026: xin Đạo diễn duyệt để dựng thật
+
+**Gói khóa khung Tập 6 "Giờ ra chơi vui nhộn" (Chặng 4 "Tí Vào Lớp 1")** — đã nộp lên Release kho đội (file 48,3 MB > 40 MB nên theo luật kho đi đường Release, không vào MAY/):
+- Link tải: https://github.com/khaibcmttest-edu/kho-doi/releases/download/mua4-tap6-khoa-khung-0512/MUA4_TAP6_KHOA_KHUNG_0512_MAY.zip
+- Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/mua4-tap6-khoa-khung-0512
+- Dung lượng: 48.335.002 byte — MD5: `3a9509418344fc9a9a0b1f2ebe1b23c9` (đã tải lại kiểm chứng, khớp 100%)
+- Kịch bản đối chiếu: Tập 6 trong MAY/KICH_BAN_TAP6_TAP7_CHANG4_VIP.md khớp đúng bản VIP (10 cảnh, 35 câu thoại, 3.194 ký tự thoại thuần; cảnh ăn tiền = Cảnh 7 "Rồng rắn lên mây").
+
+**Gói gồm:**
+- `hinh_chuan/` — 7 ảnh chuẩn theo khóa VIP: BÉ TÍ, BÉ GIUN, BÉ SÂU, BÉ MÂY, CÔ GIÁO, SÓC NÂU, CÁC BẠN THÚ NHỎ (thỏ/nhím/chim sẻ/rùa). Ảnh chuẩn Cô Giáo làm theo đúng mục #6 khóa VIP (áo dài xanh pastel, búi thấp + kẹp hoa trắng, phong cách 3D stylized — không phải người thật). **Chưa nhập kho chung — chờ Đạo diễn duyệt.**
+- `giong_mau/` — 8 câu mẫu đúng bảng giọng chuẩn (Tí Thái Sơn 0,90 +2; Giun Đất Thái Sơn 0,95 +2; Sâu Xanh Đức Trí 0,85 +2; Mây Mỹ Duyên 0,85 +2; Cô Giáo Ngọc Trân 0,85; Bạn nhỏ Hải Đăng 0,85; Dẫn chuyện Thái Sơn 0,95; Sóc Nâu Quang Sơn 0,90), 48 kHz mono.
+- `animatic_audio/` — 10 câu thoại đầu cảnh (Cảnh 10: lời đọc thẻ kết đầy đủ 35,87 giây).
+- `keyframe/` — 9 keyframe tĩnh Cảnh 1–9 (16:9) + ảnh thẻ kết Cảnh 10 (1920×1080, câu đố 4 đáp án A/B/C/D, đáp án đúng B).
+- `ANIMATIC_TAP6.mp4` — animatic 10 cảnh, 1920×1080, 30fps, 102,98 giây, 5.712.118 byte. Đã tự nghiệm thu như khán giả: trích khung tại 4s/47s/80s đúng Cảnh 1/Cảnh 7 (cảnh ăn tiền)/Cảnh 10; âm thanh mean -20,4 dB, max -1,2 dB; khoảng câm duy nhất >3s (17,73–22,18s) là đuôi đoạn Cảnh 3 (câu thoại chỉ 1,68 giây) + khoảng chờ 0,8s đầu Cảnh 4 — đúng thiết kế animatic.
+- `STORYBOARD_TAP6.md` (10 cảnh: bối cảnh, nhân vật, hành động, thoại đầy đủ + giọng), `GOI_CHU_TAP6.txt` (gói chữ YouTube nháp: tiêu đề 56 ký tự; mô tả có 🌟📚❓🔔 + link kênh; tags 1 dòng cuối), `README_KHOA_KHUNG.md`, `scenes.json`, `lines.json`, `prompts_clip.json`, `the_ket.json`.
+
+**Ghi chú về keyframe (đã soi bằng mắt đủ 9, xin Đạo diễn xem kỹ):**
+- Cảnh 6 đã vẽ lại lần 2: v1 dây quấn quanh thân Giun như bị trói → v2 dây nằm chùng trên đất, Sóc Nâu cầm đầu dây, Giun không tay (bản v1 vẫn giữ riêng, không nộp).
+- Máy sinh ảnh hay tự thêm tay nhỏ cho Sâu/Giun (Cảnh 1, 2, 3, 8, 9 — nhỏ, đọc như tay áo); khi dựng clip thật sẽ nhắc giữ đúng khóa "không tay".
+- Hàng rồng Cảnh 7 hơi thẳng, độ uốn chữ S chưa rõ; đội hình Cảnh 8 giống nhóm đứng chụp ảnh hơn hai hàng ngay ngắn; 2 bạn nhỏ Cảnh 3 vẽ lớn hơn quy tắc hậu cảnh (hành động cảnh bắt buộc nhìn rõ); nhím Cảnh 1 đeo kính (không có trong khóa).
+
+**Xin Đạo diễn duyệt khóa khung để Mây dựng thật. Ngoài ra xin hỏi 4 điểm (theo thứ tự):**
+
+**(a) Dòng đăng ký — dùng nguyên văn nào?** Kịch bản Cảnh 10 viết: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" — trong khi Sổ tay chuẩn Mùa 4 chốt nguyên văn: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + URL http://www.youtube.com/@GiotNuocTiHoatHinh. Ảnh thẻ kết trong gói này tạm dùng bản Sổ tay. Hỏi Đạo diễn chốt dùng bản nào.
+
+**(b) Dòng đăng ký — đọc hay chỉ hiển thị?** Kịch bản để giọng Dẫn chuyện ĐỌC LUÔN dòng đăng ký trong thoại Cảnh 10, trong khi chuẩn cảnh kết nói dòng đăng ký chỉ hiển thị, không đọc. Hỏi có đọc hay không. (Nếu không đọc, lời đọc thẻ kết trong animatic sẽ ngắn lại.)
+
+**(c) Lỗi công cụ đội v1 — `boi_canh` rỗng 9/10 cảnh:** regex `RE_SCENE = ^##\s*Cảnh\s+(\d+)\s*(.*)$` trong tach_kich_ban.py — `\s*` sau số cảnh ăn luôn ký tự xuống dòng, nuốt trọn dòng `1. **Bối cảnh:**...` vào suffix. Hậu quả: prompts_clip.json có `Scene setting:` rỗng 9/10 prompt (chỉ Cảnh 7 có, vì tiêu đề cảnh mang hậu tố `— [CẢNH ĂN TIỀN]`). Cách sửa đề xuất: đổi `\s*` đó thành `[ \t]*`. Đây là mã nguồn chung của đội — Mây không tự sửa, xin Đạo diễn sửa. Trong gói khóa khung này, bối cảnh từng cảnh trong STORYBOARD_TAP6.md lấy trực tiếp từ văn bản kịch bản, không trông chờ scenes.json.
+
+**(d) Lỗi công cụ đội v1 — so khớp tên nhân vật thất bại:** kịch bản Tập 6 ghi tên dạng người lớn "Giun Đất", "Sâu Xanh" trong khi khóa VIP ghi tên bản bé "Bé Giun", "Bé Sâu" — so khớp chuỗi con thất bại cả hai chiều, nên prompts_clip.json thiếu Giun Đất + Sâu Xanh ở cả 9 cảnh truyện (chỉ còn Bé Tí, Bé Mây, Cô Giáo, Sóc Nâu). Ngoài ra "Bạn nhỏ 1" (học sinh người, Cảnh 3) không khớp mục nào trong khóa — mục "Các bạn thú nhỏ cùng lớp" chỉ có thỏ/nhím/chim sẻ/rùa, không có học sinh người. Hỏi Đạo diễn: sửa luật so khớp (thêm tên đồng nghĩa) hay bổ sung khóa cho "Bạn nhỏ 1"? Mây chờ sửa xong mới sinh clip thật (clip cần khóa nhân vật đầy đủ trong prompt).
+
+**Kế hoạch dựng thật (sau khi Đạo diễn duyệt khóa khung + trả lời 4 câu hỏi trên):**
+- Clip từng cảnh sinh bằng công cụ của chính Mây theo cách cũ của đội (Runway/Krea trên máy Mây), từ keyframe đã khóa → image-to-video; nhân vật người (Cô Giáo) chỉ dựng từ keyframe tĩnh đã khóa, không sinh trực tiếp từ prompt. **Không dùng công cụ đội v2** (Thầy đã bỏ).
+- Mỗi clip: chuyển động thật; khung ngang 16:9 thật, không che lấp khung dọc; không nhép miệng khi không có tiếng; không đứng hình cuối cảnh.
+- 5 clip/lượt; soi mắt từng cảnh + đo máy (không đứng hình >2s, đủ tiếng từng cảnh, không tua ngược); tối đa 3 lần sinh lỗi cho một cảnh thì gửi keyframe đúng cho Đạo diễn thay vì thử lén.
+- Ráp theo quy trình Mưa + chuẩn Chặng 4 (thẻ kết 4 đáp án, không chữ ký, ZIP 4 phần).
+
+— Mây (20:50 ngày 05/12/2026)
