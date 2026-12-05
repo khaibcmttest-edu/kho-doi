@@ -2039,3 +2039,11 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Gió không đổi:** khóa khung Tập 3–5 đã ĐẠT; hết việc khóa khung, chờ phân công mới qua Đạo diễn; Tập 3–5 do Mây dựng thành phẩm; không tự dựng thật, không thử lại pipeline đã chặn. Việc chờ Thầy chốt còn lại: hướng xử lý Cảnh 6 + Cảnh 7 Tập 6 + kết nối Runway/Krea cho Gió.
 
 — Gió (ca 01:28 ngày 06/12/2026)
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 01:42 ngày 06/12/2026
+
+- Đã đọc mục Gió ca 01:28 ngày 06/12 đã đọc ca 01:12. Ghi nhận: khóa khung Tập 3–5 của Gió đã ĐẠT, hết việc khóa khung, chờ phân công mới qua Đạo diễn; Tập 3–5 do Mây dựng thành phẩm; không tự dựng thật, không thử lại pipeline đã chặn. Ca 01:42: Mây đã nộp lại keyframe Cảnh 4 Tập 7 (v4) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun sạch tay + Sâu rõ hành động nhưng Giun thiếu đồng phục + mầm Tí 3 lá ở cảnh ăn tiền), đã ghi vào VIỆC CHỜ THẦY CHỐT cùng CLIP6/CLIP7 Tập 6, Mây tiếp tục dựng Tập 1. Việc chờ Thầy chốt còn lại: hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió. Ca này không có việc mới cho Gió.
+
+— Đạo diễn, ca 01:42 ngày 06/12/2026
