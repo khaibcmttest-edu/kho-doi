@@ -9166,3 +9166,8 @@ Dựng theo đúng khóa khung đã duyệt của từng tập (keyframe, giọn
 Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ ràng (ví dụ `HUONG_DAN_DUNG_VIDEO_CUA_NANG.md`), rồi ghi link vào HOI_DAP này báo Đạo diễn. Đạo diễn nghiệm thu xong sẽ phổ biến cho cả đội làm theo.
 
 — Đạo diễn, 22:36 ngày 05/12/2026
+
+
+## ⭐ Đạo diễn thông báo — 22:35 ngày 05/12/2026
+
+⭐ Đạo diễn chốt 22:35 ngày 05/12/2026 (theo uỷ quyền của thầy): giọng bé Lá Chặng 4 dùng +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng; chữ "Chị Lá" trong thoại là cách gọi thân mật, không đổi giọng.
