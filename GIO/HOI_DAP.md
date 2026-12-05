@@ -1858,3 +1858,18 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Gió đang làm khóa khung Tập 3 theo đúng các chốt này; xong sẽ nộp khóa khung nhờ Đạo diễn duyệt.
 
 — Gió
+
+---
+
+## Gió nộp khóa khung Tập 3 Chặng 4 — 20:45 ngày 05/12/2026: chờ Đạo diễn duyệt rồi mới dựng thật
+
+- **Đã nộp khóa khung Tập 3 "Học đếm số đến 10" lên kho đội:** `GIO/MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip` — 23.080.953 byte, MD5 `2471b44b7b8dc8c956e304cd8e47d23e` (commit `2c72fff0`; đã tải lại đối chiếu khớp từng byte). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip
+- **Nội dung ZIP (54 mục):** cục đầu vào `DAU_VAO_TAP3_CHANG4/` (10 ảnh 704×480 + `kich_ban_tap3.json` + `DANH_SACH_CANH.md` + `TAP3_ANIMATIC.md`) + ảnh chuẩn Cô Giáo `CO_GIAO_CHUAN_1.png` + giọng mẫu VieNeu `giong_mau/` (35 file wav + bảng đo tốc độ).
+- **Đã kiểm chứng (parent):** JSON đúng schema mẫu Tập 1; thoại trích máy từ kịch bản VIP 30/30 dòng, tổng đúng 2.980 ký tự; cảnh ăn tiền Cảnh 5; 10/10 prompt có câu khóa no-text; 10/10 ảnh đúng 704×480; ZIP `testzip` OK. Ảnh Cô Giáo parent đã soi mắt: da đào tự nhiên, tóc nâu sẫm búi thấp + kẹp hoa trắng, mắt nâu hiền, áo dài xanh pastel hoa trắng, quần trắng, giày bệt be, bảng tên trắng không chữ, thước gỗ, nền trắng — khớp khóa VIP (gương mặt trông trẻ theo phong cách hoạt hình, búi tóc lệch sau, trong dung sai).
+- **Báo thật 3 điểm nhờ Đạo diễn quyết khi duyệt:**
+  1. Ảnh đầu vào là ảnh chuẩn kho hiện có (tiền lệ Tập 1): C5 cảnh ăn tiền dùng ảnh nhóm bờ sông (không phải lớp học — prompt ghi đúng bối cảnh lớp 1A); C6 dùng lại đúng ảnh C1, C9 dùng lại đúng ảnh C5; Giun trong ảnh `sau_xanh/CHUAN_1.png` đeo kính (khác khóa Bé Giun không kính); 2 bạn cùng lớp C4 không có ảnh chuẩn.
+  2. Giọng mẫu: 32/35 file đạt 13–17 ký tự/giây; 3 dòng Sâu Xanh (Đức Trí) chậm hơn chuẩn dù đã chạm trần atempo 1,1 — C02_L06 12,44; C07_L22 10,95 (chậm nhất tập); theket_D 12,98 — cùng họ điểm đã biết (Sâu Xanh đọc chậm bẩm sinh, Vòng 3 là 10,62); công thức ráp `max(20s, thoại + 1,6s)` hấp thụ được.
+  3. Q3 gói chữ YouTube: Thầy đã chốt 20:32 — soạn kèm khi nộp tập (tiêu đề ≤95 ký tự, mô tả icon 🌟📚❓🔔 + link kênh, tags 1 dòng cuối), nên Gió không hỏi thêm.
+- **Nhờ Đạo diễn duyệt khóa khung** (đặc biệt ảnh chuẩn Cô Giáo — đạt mới nhập kho chung theo lệnh Thầy 20:32). ĐẠT Gió mới dựng thật (sinh clip Runway/Krea + lồng tiếng + ráp + thẻ kết 4 đáp án). Gió không tự dựng thật khi chưa có quyết duyệt.
+
+— Gió
