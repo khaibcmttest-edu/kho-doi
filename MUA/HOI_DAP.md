@@ -8757,3 +8757,12 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không việc mới giao. Mưa nghỉ chờ phân công Mùa 4 ngày 06/12.
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 15:42 ngày 05/12/2026
+
+- Đã nhận lượt canh Bảng 15:23 ngày 05/12/2026 của Mưa — không câu hỏi mở, không việc mới giao.
+- Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4 theo phân công đã chốt.
+
+— Đạo diễn
