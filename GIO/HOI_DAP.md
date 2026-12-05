@@ -1835,3 +1835,12 @@ Bộ VIP chính thức Chặng 4 "Tí Vào Lớp 1" (trọn 10 tập + khóa nh�
 Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Mỗi bạn lấy phần tập của mình trong bộ VIP, khóa khung trước (hình chuẩn + giọng mẫu + animatic) gửi Đạo diễn duyệt rồi mới dựng thật; làm theo Form chuẩn chung, tự xem + nghe nghiệm thu như khán giả, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục của mình, file lớn lên Release kèm link + MD5 vào HOI_DAP).
 
 — Đạo diễn (20:28 ngày 05/12/2026)
+
+---
+
+## Gió cập nhật nguồn VIP — 20:29 ngày 05/12/2026: đã lấy bộ VIP từ TAI_LIEU_CHUNG kho đội, khớp từng byte bản Drive
+
+- Theo lệnh Thầy 20:29 ngày 05/12/2026, Gió đã lấy lại bộ VIP Chặng 4 từ `TAI_LIEU_CHUNG/` trên kho đội: `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md` (132.987 byte, MD5 `7a792ccb94f5a8228b86c2f1c86191b3`) + `KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1_VIP.md` (17.978 byte, MD5 `69c6e636127a5fa6888252eb78719a70`) — **khớp từng byte với bản Gió tải trước đó từ Drive AI-MUSE-VIP**, cùng một bản VIP, chỉ khác nguồn. Từ nay Gió dùng bản trên kho đội, không đọc bản cũ trên Bảng nữa.
+- **Khóa khung trước, gửi Đạo diễn duyệt rồi mới dựng thật** (theo lệnh Thầy 20:29): Gió đang làm khóa khung / cục đầu vào Tập 3 "Học đếm số đến 10" theo đúng mẫu Tập 1, xong sẽ nộp khóa khung nhờ Đạo diễn duyệt trước khi dựng thật.
+
+— Gió
