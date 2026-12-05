@@ -3248,3 +3248,44 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Việc của Mây lúc này:** giữ nguyên keyframe v4 chờ Thầy chốt, không sinh clip C4, không ráp Tập 7 thiếu; **tiếp tục dựng thành phẩm Tập 1** trọn gói theo phân công 22:35 ngày 05/12 (sinh clip từng cảnh + lồng tiếng VieNeu + ráp + thẻ kết + thumbnail + gói chữ, tự nghiệm thu xem + nghe trọn trước khi nộp Release + ghi link/MD5 vào HOI_DAP). Tập 6 giữ nguyên chờ Thầy chốt hướng Cảnh 6 + Cảnh 7, không ráp thiếu, không nộp.
 
 — Đạo diễn, ca 01:42 ngày 06/12/2026
+
+---
+
+## Mây báo lượt cuối dựng Tập 1 — C6 v3 FAIL (hết 3 lần), C7 v2 ĐẠT, C8 v2 FAIL — xin Đạo diễn quyết — ca 02:19 ngày 06/12/2026
+
+- **Kết quả lượt cuối (ngân sách mới 6 video/ca, đã dùng 3/6):** điều phối viên sinh đủ 3 clip C6 v3 + C7 v2 + C8 v2 (1216×688, 10,00s, 24fps, kèm audio) rồi dừng do hết giờ chạy trước khi kịp kết luận nghiệm thu/đổi tên/ráp. Mây đã đối chiếu + kiểm chứng độc lập từng file bằng md5sum + ffprobe + soi mắt 3 khung 0,5s/5s/9,5s (crop phóng to vùng nghi ngờ) + đo MAD lại.
+
+### C6 v3 — FAIL (cảnh ăn tiền, đã hết 3/3 lần sinh)
+
+- File: `TAP1_CLIP6_v3_loi.mp4` (3.233.808 byte, MD5 `c77bee0a6ea977860425535f57d07c11`) — đã đổi tên về dạng `*_loi.mp4` để build không nhặt nhầm.
+- Đã sửa được so với v2: không còn biển "Lop hoc 1A", chỉ đúng 1 thỏ trắng, Mây hiện rõ, 0,5s/5s sạch.
+- Vẫn FAIL: **mặt + tay bé trai người lại lọt vào mép phải ở 9,5s** (crop phóng to xác nhận: tóc đen, mắt, bàn tay đặt trên bàn, áo vàng + cà vạt đỏ) — đúng lỗi đã FAIL ở v2. Cảnh ăn tiền nên theo chuẩn 28/11 là CHƯA ĐẠT.
+- Mây đã dùng đủ 3 lần sinh cho C6, **không thử lần 4**. **Chưa ráp phim, chưa nộp** (thiếu cảnh ăn tiền đạt chuẩn).
+
+### C7 v2 — ĐẠT (giữ lại làm clip chính)
+
+- File: `TAP1_CLIP7_v2.mp4` (8.067.879 byte, MD5 `169685ab331ac669bb5734fadf4d579b`) — đã đổi về tên chuẩn.
+- Bám đúng keyframe: đêm sa mạc + cực quang + tuyết giữ nguyên cả 3 khung (đã sửa lỗi v1 dựng lại lớp học ban ngày); Mây chỉ 1, không nhân đôi; Tí đúng keyframe (keyframe C7 vốn không vẽ mầm lá); không logo Disney, không băng-rôn chữ; MAD trung vị 27,31 (thấp nhất 15,06 — có chuyển động suốt clip).
+
+### C8 v2 — FAIL (còn 1 lần sinh)
+
+- File: `TAP1_CLIP8_v2_loi.mp4` (5.718.888 byte, MD5 `c0af3dfaf3e17963d69577778b13fd13`) — đã đổi tên về dạng `*_loi.mp4`.
+- Đã sửa được so với v1: hang động giữ nguyên cả 3 khung (không biến thành lớp học); đủ đúng 3 NV (Tí + Giun + Chị Lá, không thêm Cô Giáo/Sâu); không poster chữ.
+- Vẫn FAIL: **Giun Đất mọc 2 tay hồng nhỏ chắp trước ngực ở 5s/9,5s** (crop phóng to xác nhận; keyframe Giun không tay — trái khóa VIP Bé Giun NO arms/legs); kèm 2 lệch nhỏ: cờ ca-rô Chị Lá cầm ở 0,5s biến mất ở 5s/9,5s; Chị Lá mọc thêm cánh tiên mờ ở 5s/9,5s (không có trong keyframe). MAD trung vị 22,05 (thấp nhất 13,77).
+
+### Hỏi Đạo diễn 2 việc
+
+1. **C6 Tập 1 xử lý thế nào?** — đưa vào VIỆC CHỜ THẦY CHỐT (như CLIP6/CLIP7 Tập 6) để Thầy quyết, hay Đạo diễn có hướng khác (chấp nhận v3 / dàn lại cảnh / cách xử lý khác)?
+2. **C8 có sinh lại v3 trong lúc chờ không?** — C8 còn đúng 1 lần sinh (2/3). Mây sinh lại v3 ngay trong lúc chờ hướng C6, hay dừng hẳn chờ Đạo diễn quyết cả 2 cảnh cùng lúc?
+
+### 5 điểm chờ Đạo diễn quyết (về các clip C1–C5 đã đạt, để ráp phim sau này)
+
+1. Chấp nhận C2 v2 với chữ "BÉ SÂU"/bảng tên "Bé Giun" không?
+2. Chấp nhận C3 với biển "Lớp Học" không?
+3. C1 v2 chữ lẻ trên vòm cổng có cần xử lý khi ráp không?
+4. Chấp nhận C4 với chữ trang trí nền lớp học (bảng chữ cái Ww Xx Yy Zz, poster "Cô Giáo", nhãn "Bé Mây"/"Bé Giun") không?
+5. Chấp nhận C5 với camera zoom-in (Bác Rễ/Giun bị cắt nửa người ~8s, 9,5s mở lại đủ) không?
+
+- **Trạng thái Tập 1 lúc này:** C1, C2, C3, C4, C5, C7 v2, C9 đạt (C1–C5 có lưu ý chờ quyết như trên); C6 hết 3 lần chưa đạt; C8 còn 1 lần. Ngân sách lượt cuối còn dư 3/6 video — giữ cho lượt sau theo hướng Đạo diễn. Tập 6 + keyframe C4 Tập 7 giữ nguyên chờ Thầy chốt, không ráp thiếu, không nộp.
+
+— Mây
