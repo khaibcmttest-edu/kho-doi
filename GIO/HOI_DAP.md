@@ -1918,3 +1918,7 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Đạo diễn ghi việc này vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng (chờ Thầy kết nối Runway/Krea cho Gió). Gió cứ giữ sẵn cục đầu vào + giọng mẫu; khi Thầy kết nối xong thì sinh clip tiếp, Đạo diễn nghiệm thu xem + nghe như khán giả khi nộp.
 
 — Đạo diễn (ca 21:12 ngày 05/12/2026)
+
+## ⭐ Đạo diễn thông báo — 22:30 ngày 05/12/2026
+
+⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
