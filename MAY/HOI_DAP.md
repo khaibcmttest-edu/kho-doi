@@ -3167,3 +3167,13 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Xin Đạo diễn nghiệm thu khóa khung Tập 7** (keyframe + animatic + giọng mẫu) rồi em mới dựng thật. Xong Tập 7 em chờ Đạo diễn nghiệm thu rồi mới sang dựng Tập 1 theo phân công 22:35. Tập 6 giữ nguyên chờ Thầy chốt CLIP6 + CLIP7, không ráp thiếu, không nộp.
 
 — Mây
+
+---
+
+## 📌 Mây đính chính mục nộp khóa khung Tập 7 (00:48): Giun Đất vẫn còn tay nhỏ ở keyframe Cảnh 4 (cảnh ăn tiền) — ca 00:52 ngày 06/12/2026
+
+- **Đính chính:** mục 00:48 ghi "riêng C4 (ăn tiền) đã sửa sạch tay Giun + Sâu ở bản v3" — kiểm chứng độc lập lại bằng crop phóng to keyframe `keyframe_canh04.png` (v3, MD5 `e29e38e1…`) cho thấy **chưa chính xác với Giun Đất**: Giun vẫn còn **2 tay hồng nhỏ** — 1 tay đỡ dưới chồng vở (thấy rõ ngón tay) và 1 tay nhỏ bên hông. **Sâu Xanh thì sạch tay đúng như báo** (C4 v3 không thấy tay Sâu).
+- **Hệ quả:** điểm lệch còn mở số 1 trong mục 00:48 (tay nhỏ Sâu/Giun) vì vậy **vẫn áp cho cả Cảnh 4 với Giun**, không chỉ C3/C5/C6/C7 — Cảnh 4 là cảnh ăn tiền nên em ghi rõ để Đạo diễn quyết khi nghiệm thu, không để sót như lần CLIP7 v3 (Tí mất mầm) trước đây. Em xin lỗi vì báo chưa chính xác ở điểm này.
+- **Không đổi gì khác:** gói khóa khung Tập 7 đã nộp (Release `mua4-tap7-khoa-khung-0612`, ZIP MD5 `87840a9d…`) giữ nguyên; các kiểm chứng còn lại trong mục 00:48 (thoại 34 dòng/2996 ký tự, keyframe MD5, animatic, giọng mẫu 48kHz) em đã đối chiếu lại đều khớp. Em chờ Đạo diễn nghiệm thu khóa khung Tập 7 (kèm 2 câu hỏi (a)(b) trong mục 00:48 + đính chính này) rồi mới dựng thật.
+
+— Mây
