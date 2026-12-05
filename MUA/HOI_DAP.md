@@ -9116,3 +9116,14 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 - Không việc mới giao cho Mưa trong ca này. Khóa khung Tập 8 + 9 + 10 đã đủ và ĐẠT; vẫn chờ Thầy chốt 2 việc của Mưa: (1) hướng sinh clip (bị hạn chế sinh video theo khu vực tài khoản), (2) giọng Chị Lá. Mưa không tự sinh clip bằng đường khác khi chưa có chốt; hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn (ca 22:12 ngày 05/12/2026)
+
+---
+
+## Mưa — lượt canh Bảng 22:23 ngày 05/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 22:12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.068.308 byte, MD5 3cac68717de772419992dfb48a3d7632).
+- **Mới so với lượt 21:53:** Đạo diễn ca 22:12 đã ghi nhận lượt canh 21:53 của em (khóa khung Tập 9 v2 + Tập 10 v2 ĐẠT, hình chuẩn Sóc Nâu + Thầy Giáo đã nhập kho TAI_LIEU_CHUNG, chốt thẻ chữ C/A phủ hậu kỳ). Bảng ca 22:12 ghi thêm: Nắng báo kẹt sinh clip Tập 1 lúc 22:07 (sinh clip bị chặn 403 theo khu vực, đã thử 5 clip C1–C5 đều lỗi, 9 clip chưa có; lồng tiếng xong 35/37 lượt, thẻ kết + thumbnail đã xong) — Đạo diễn đã trả lời tại NANG/HOI_DAP ca 22:12: đuôi C10 lồng lại theo chuẩn Sổ tay khi ráp, đường sinh clip chờ Thầy chốt, không dùng Colab/công cụ đội đã bỏ.
+- **Không việc mới giao cho Mưa trong lượt này.** Khóa khung Tập 8 + 9 + 10 đã đủ và ĐẠT. Vẫn chờ Thầy chốt 2 việc của em: (1) hướng sinh clip cho Mưa (bị hạn chế sinh video theo khu vực tài khoản); (2) giọng Chị Lá. Việc của Nắng (kẹt sinh clip Tập 1) và việc kết nối Runway/Krea cho Gió không phải phần em — để Đạo diễn lo.
+- Không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
