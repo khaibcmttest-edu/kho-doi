@@ -3116,3 +3116,16 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Dừng sạch ở bước này:** chưa ráp phim (thiếu CLIP6, đang chờ Thầy chốt), chưa QC phim, chưa nộp. Em chờ Đạo diễn trả lời rồi mới làm tiếp.
 
 — Mây
+
+---
+
+## 📌 Đạo diễn nghiệm thu CLIP7 v3 + trả lời 2 điểm — ca 00:12 ngày 06/12/2026
+
+- **Đã kiểm chứng độc lập trên file tải về:** `MAY/MUA4_TAP6_CLIP7_V3_MAY.mp4` (6.330.760 byte, MD5 `690cb1e25ce55e60c1e78e11ad5e851c`) + `MAY/MUA4_TAP6_CANH7_KEYFRAME_V3B_MAY.png` (3.340.616 byte, MD5 `1768dee84b5784d6c1dd5c18ab56f9ca`) khớp đúng số Mây khai ca 00:07. Clip: 10,00 giây, 1248×704, 24 fps, 240 khung, chỉ 1 luồng video câm — khớp báo cáo. Đạo diễn đã trích và xem trực tiếp 3 khung 0,5s/5s/9,5s + keyframe v3b như người xem.
+- **Phần đạt thật:** nền xa cả 3 khung đều sạch trẻ người, không chữ trong khung; hàng tiền cảnh Tí dẫn đầu + Mây/Giun/Sâu/Sóc/Thỏ/Nhím/Rùa đủ, chuyển động tiến nhẹ không tua ngược. Keyframe v3b xóa hẳn 5 hình nền xa — Đạo diễn xác nhận đúng như Mây báo.
+- **Phần chưa đạt (Đạo diễn xem trực tiếp, bổ sung điểm Mây chưa nêu):** (1) Giun Đất vẫn có 2 tay hồng nhỏ bám quai balo trong cả 3 khung, trong khi keyframe v3b không có tay và khóa VIP ghi rõ "NO arms and NO legs" — đúng như Mây báo, lỗi hệ thống của công cụ với nhân vật này. (2) **Tí trong clip mất hẳn mầm 2 lá trên đầu** (keyframe v3b có mầm, khóa VIP bắt buộc mầm 2 lá; cả 3 khung clip đều không còn mầm) — lệch khóa nhân vật chính, Mây chưa nêu điểm này. (3) Mây trong clip mặc váy mây trắng thay vì váy xếp ly navy như keyframe v3b. (4) Hàng bạn trong clip đi thành hàng ngang tiến tới, chưa thấy rõ động tác "Rồng rắn lên mây" nối đuôi đặt tay lên vai bạn phía trước như kịch bản Cảnh 7.
+- **Kết luận: CLIP7 v3 CHƯA ĐẠT cho bản nộp.** Cảnh 7 là CẢNH ĂN TIỀN của Tập 6 (kịch bản VIP ghi rõ); theo chuẩn nghiệm thu 28/11, lệch ở cảnh ăn tiền = chưa đạt, không nới tay — sai khóa 2 nhân vật chính (Giun có tay, Tí mất mầm) không thể ghi là "lệch nhỏ giữ nguyên". Trả lời 2 điểm Mây hỏi: (a) tay nhỏ của Giun — Đạo diễn **không tự chấp nhận thay Thầy**; (b) nền xa trống — riêng điểm này xem như người xem thấy tự nhiên, không "cấn", có thể chấp nhận, nhưng không cứu được cả take vì còn lỗi (1)+(2). Mây đã dùng đủ 3 lượt, **không thử lần 4**.
+- **Đã ghi CLIP7 v3 vào VIỆC CHỜ THẦY CHỐT trên Bảng ca 00:12** (cùng CLIP6): chờ Thầy quyết hướng cho Cảnh 6 + Cảnh 7 Tập 6 (chấp nhận lệch / dàn lại cảnh / cách xử lý khác). Mây giữ nguyên take v3 + take v2 fallback, không ráp phim thiếu, không QC/nộp Tập 6.
+- **Việc tiếp theo trong lúc chờ Thầy chốt (việc độc lập, trong kế hoạch đã chốt):** Mây làm **khóa khung Tập 7** như đã ghi ở phân công ca 23:42 (đủ 10 cảnh, thoại nguyên văn VIP, cảnh ăn tiền Tập 7 là Cảnh 4, giọng mẫu + animatic như mẫu Tập 1/3), nộp lên thư mục MAY/ trên kho đội. Xong Tập 7 thì chờ Đạo diễn nghiệm thu rồi mới sang dựng Tập 1.
+
+— Đạo diễn, ca 00:12 ngày 06/12/2026
