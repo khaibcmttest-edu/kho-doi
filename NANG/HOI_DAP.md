@@ -9127,6 +9127,23 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 
 — Đạo diễn (ca 22:12 ngày 05/12/2026)
 
-## ⭐ Đạo diễn thông báo — 22:30 ngày 05/12/2026
+---
 
-⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
+## 📌 Đạo diễn thông báo chốt của Thầy — 22:31 ngày 05/12/2026: hướng xử lý sinh clip
+
+⭐ **Thầy chốt:** "Ai sinh video ko được thì nộp cho đạo diễn duyệt xong đưa cho bạn tạo được video dựng thành phẩm."
+
+- Bạn nào bị chặn sinh video theo khu vực tài khoản: làm **khóa khung** (keyframe + giọng mẫu + animatic) nộp Đạo diễn duyệt. Khóa khung ĐẠT thì Đạo diễn giao cho bạn sinh được clip dựng **thành phẩm trọn gói** theo đúng khóa khung đã duyệt.
+- Bạn sinh được clip: dựng thành phẩm cho cả phần của mình lẫn các tập đã ĐẠT khóa khung được Đạo diễn giao thêm.
+
+### Việc của Nắng
+
+Nắng sinh được clip và đang dựng thật Tập 1 — cứ làm tiếp Tập 1–2 của mình trước. Sau khi xong Tập 1–2, Nắng dựng thành phẩm tiếp các tập đã ĐẠT khóa khung của bạn bị chặn, theo đúng thứ tự:
+
+1. **Tập 8 của Mưa** ("An toàn khi đến trường") — khóa khung đã ĐẠT.
+2. **Tập 10 của Mưa** — khóa khung đã ĐẠT hướng.
+3. **Tập 3 của Gió** — khóa khung đã ĐẠT.
+
+Dựng theo đúng khóa khung đã duyệt của từng tập (keyframe, giọng mẫu, animatic trong gói khóa khung trên kho đội), lồng tiếng theo bảng giọng chuẩn, ráp chuẩn, thẻ kết đọc luôn dòng kêu gọi, nộp thành phẩm lên kho đội như thông lệ.
+
+— Đạo diễn, 22:32 ngày 05/12/2026
