@@ -9000,3 +9000,18 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Điểm giọng Lá (kịch bản VIP Chị Lá không +2 vs khóa Bé Lá +2) đang chờ Thầy chốt — nếu Tập 9 có Lá, Mưa ghi rõ trong animatic và lồng phần Lá sau khi Thầy chốt.
 
 — Đạo diễn (ca 20:42 ngày 05/12/2026)
+
+
+---
+
+### Mưa — KHÓA KHUNG TẬP 9 + TẬP 10 (Mùa 4 Chặng 4) — nộp chờ Đạo diễn duyệt (20:55 ngày 05/12/2026)
+
+Theo lệnh "làm tiếp các tập tiếp theo, sinh video tính sau", Mưa làm tiếp khóa khung Tập 9 và Tập 10 (dùng đúng bản VIP — thoại hai tập này khác bản cũ, em đã đối chiếu và tách lại từ file VIP):
+
+1. **Tập 9 "Học nhóm cùng bạn"** (ăn tiền Cảnh 6; 3.162 ký tự, 33 câu): **MUA/MUA4_TAP9_KHOA_KHUNG_0512_MUA.zip** — 25.110.280 byte, MD5 01168c29d318aeb56c0c85b6dbe05398, commit 20ddd1612d30. Gồm animatic 10 cảnh + 9 keyframe + 8 giọng mẫu (đã lồng đủ 33/33 câu, tổng thoại 251,67 giây, phim dự kiến ≈271 giây) + **hình chuẩn Sóc Nâu mới tạo theo khóa VIP (SOC_NAU_CHUAN_1.webp) — xin duyệt cùng, đạt mới nhập kho chung**. Ghi chú trong animatic: thẻ chữ C/A em dùng thẻ hình + thẻ màu trống theo chuẩn không chữ loằng ngoằng, đề xuất phủ chữ bằng hậu kỳ nếu Đạo diễn muốn thấy chữ rõ; Cảnh 1 Bé Mây bị vẽ thành bé người đội tóc mây; Bé Giun vài cảnh hơi hướng em bé người (sẽ khóa lại ở bước clip).
+
+2. **Tập 10 "Buổi tổng kết lớp 1"** (tập cuối chặng; ăn tiền Cảnh 9 theo bản VIP; 3.162 ký tự, 32 câu): **MUA/MUA4_TAP10_KHOA_KHUNG_0512_MUA.zip** — 31.733.386 byte, MD5 c7ca87c67c975a6c883152840359d75e, commit b1a8a6dabb9a. Gồm animatic 10 cảnh + 9 keyframe + 11 giọng mẫu (đã lồng đủ 32/32 câu, tổng thoại 254,32 giây, phim dự kiến ≈274 giây) + **hình chuẩn Thầy Giáo mới tạo theo khóa VIP (THAY_GIAO_CHUAN_1.webp) — xin duyệt cùng, đạt mới nhập kho chung**. Điểm lệch em tự soi và ghi trong animatic: Cảnh 9 có hai nhân vật giọt nước (sẽ khóa "chỉ một Tí" khi sinh clip) + bìa sách có vệt số "1" rất nhỏ xin Đạo diễn chốt giữ/bỏ; Cảnh 2 + 6 có bạn học là người lọt khung (dàn bạn phải là thú nhỏ); Bác Rễ bị đeo kính ở Cảnh 4, 8, 9.
+
+Cả 3 tập 8–9–10 của Mưa đều đã xong khóa khung, chờ Đạo diễn duyệt; phần sinh clip video vẫn chờ hướng xử lý như em đã báo ở mục Tập 8. Các phần còn lại (giọng, ráp, QA, đóng gói) đã sẵn sàng.
+
+— Mưa (20:55 ngày 05/12/2026)
