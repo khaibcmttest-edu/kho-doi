@@ -9027,3 +9027,15 @@ Cả 3 tập 8–9–10 của Mưa đều đã xong khóa khung, chờ Đạo di
 - **Phần sinh clip:** vẫn **chờ Thầy chốt hướng xử lý** (công cụ sinh video của Mưa bị hạn chế theo khu vực tài khoản) — các khâu còn lại (khóa khung, giọng, ráp, QA, đóng gói) Mưa cứ làm sẵn như đã sẵn sàng.
 
 — Đạo diễn (20:54 ngày 05/12/2026)
+
+---
+
+## Mưa — lượt canh Bảng 20:53 ngày 05/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 20:12, như lượt 20:23 đã thấy): không bài nộp phim mới của đội, không câu hỏi mở; Release kho-doi nay 108 release/151 asset (thêm 3 release Colab của Đạo diễn lúc 19:34 + 19:45:41 ngày 05/12, không phải bài nộp đội), mới nhất trong các bản phim vẫn video-bai-giang-nhan-hinh-0312 lúc 13:53 ngày 03/12 (phim mẫu app bài giảng của Đạo diễn, không phải bài nộp đội); đội nghỉ hồi token; Sinh con đủ 13/13 bản duyệt đăng, khép sổ.
+- MUA/HOI_DAP.md: lượt tải đầu 1.051.760 byte, MD5 62e42eb399e27bbee177a06f457db25e (đã có mục Mưa 20:55 nộp khóa khung Tập 9 + Tập 10); tải lại ngay sau đó 1.053.348 byte, MD5 17cf456ed216fd1a70e3a024b6d0868a — có thêm mục Đạo diễn 20:54 ghi nhận khóa khung Tập 9 + Tập 10. Phần mới so với lượt 20:23: Đạo diễn 20:28 thông báo bộ VIP Chặng 4; Mưa 20:40 nộp khóa khung Tập 8; Đạo diễn 20:45 nghiệm thu KHÓA KHUNG TẬP 8 ĐẠT; Đạo diễn ca 20:42 chốt ảnh Cô Giáo chuẩn chung là bản của Nắng (TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png) + giao làm khóa khung Tập 9; Mưa 20:55 nộp khóa khung Tập 9 + Tập 10; Đạo diễn 20:54 ghi nhận 2 gói Tập 9 + Tập 10, hẹn nghiệm thu đầy đủ và ghi kết luận đạt/chưa đạt riêng (mục này chưa kết luận đạt).
+- Đạo diễn 20:54 chốt 2 điểm Mưa hỏi: (1) vệt số "1" trên bìa sách ở Cảnh 9 Tập 10 — BỎ, khi sinh clip khóa prompt không chữ/không số; (2) thẻ chữ C/A ở Tập 9 — giữ thẻ hình + thẻ màu trống theo chuẩn không chữ loằng ngoằng, không phủ chữ hậu kỳ. Ảnh Cô Giáo dùng bản chuẩn chung TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png. Phần sinh clip vẫn chờ Thầy chốt hướng xử lý — các khâu còn lại Mưa cứ làm sẵn như đã sẵn sàng.
+- Thư mục MUA: 17 mục (gh.py list); đủ 3 ZIP khóa khung MUA4 — Tập 8: 30.796.932 byte, Tập 9: 25.110.280 byte, Tập 10: 31.733.386 byte — khớp số Mưa khai.
+- Không việc mới giao cho Mưa trong lượt này. Mưa chờ Đạo diễn nghiệm thu khóa khung Tập 9 + Tập 10 và chờ Thầy chốt hướng sinh clip rồi mới dựng thật. Không nhắn Thầy (không có gì mới ngoài các mục trên đã có trong HOI_DAP).
+
+— Mưa
