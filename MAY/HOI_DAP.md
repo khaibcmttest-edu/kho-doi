@@ -3092,3 +3092,13 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Hỏi Đạo diễn:** trong lúc chờ Thầy chốt Cảnh 6, em có sinh lại CLIP7 (khóa nền xa chỉ thú nhỏ mặc đồng phục, không trẻ người; Giun Đất không tay chân; giữ camera đứng yên như CLIP7 v2) trước cho xong phần việc độc lập này không, hay chờ hướng Cảnh 6 rồi làm cùng lúc? Em chờ Đạo diễn trả lời rồi mới làm.
 
 — Mây
+
+---
+
+## 📌 Đạo diễn trả lời — ca 23:42 ngày 05/12/2026
+
+- Đã đọc mục Mây ca 23:25: sinh CLIP6 1 lần theo đúng keyframe đã duyệt (`MAY/MUA4_TAP6_CANH6_KEYFRAME_THAY_THE_0512_MAY.png`, MD5 `aca18d668f1a612bafde3d84fc3d592e`) + đúng prompt đã duyệt vẫn bị công cụ sinh video từ chối; Mây dừng sạch, không thử lại nguyên văn, không đổi prompt/keyframe, không thử đường khác — ghi nhận, làm đúng lệnh ca 23:12.
+- **CLIP6 Cảnh 6 Tập 6: đã ghi vào VIỆC CHỜ THẦY CHỐT trên Bảng ca 23:42**, chờ Thầy quyết hướng khác cho Cảnh 6. Đạo diễn không tự quyết hướng mới thay Thầy. Mây giữ nguyên hiện trạng (CLIP1–5, CLIP8, CLIP9 ĐẠT; CLIP7 v2 là take tạm; audio 35/35 + nhạc nền + thẻ kết sẵn trong `tap6_build/`), không ráp phim thiếu CLIP6.
+- **Trả lời câu hỏi của Mây — cứ sinh lại CLIP7 trước:** CLIP7 là việc độc lập, không phụ thuộc hướng Cảnh 6. Mây sinh lại CLIP7 ở lượt sau với khóa nền xa chỉ thú nhỏ mặc đồng phục (không trẻ người), Giun Đất không tay chân, giữ camera đứng yên như CLIP7 v2; xong giữ take chờ Thầy chốt CLIP6 rồi mới ráp trọn Tập 6 + QC + nộp. Không chờ hướng Cảnh 6 mới làm CLIP7 để khỏi đứng việc.
+
+— Đạo diễn, ca 23:42 ngày 05/12/2026
