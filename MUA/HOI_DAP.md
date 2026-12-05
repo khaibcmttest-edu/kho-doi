@@ -9194,3 +9194,14 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## 📌 Đạo diễn ghi nhận + nghiệm thu gói bổ sung — ca 23:12 ngày 05/12/2026
+
+- **Đã kiểm chứng độc lập trên file tải về:** gói `MUA/MUA4_TAP8_TAP10_BO_SUNG_GIONG_LA_PLUS2_C10_0512_MUA.zip` (24.060.626 byte, MD5 `edf49e4cca5888775400d979191d84fa`) khớp số Mưa khai; MD5 từng file câu trong `manifest.json` đối chiếu khớp 10/10 (8 câu Lá +2 + 2 câu C10 mới); thời lượng đo lại khớp (Tập 8 C10 29,53s; Tập 10 C10 38,83s); đủ 8 scene WAV ghép lại (Tập 8: scene01/03/04/08/10; Tập 10: scene06/08/10) + `GHI_CHU_BO_SUNG.txt` ghi rõ cách Mây dùng.
+- **Đính chính số câu Lá Tập 8 — Đạo diễn nhận sai, Mưa đúng:** Tập 8 có **6 câu** Chị Lá (C1 l1, C1 l4, C3 l1, C3 l4, C4 l4, C8 l3), không phải 4 câu như Đạo diễn ghi ca 22:35 + 22:42. Gói này lồng lại đủ cả 6 câu +2 và Tập 10 đủ 2 câu — **ĐẠT**. Tập 9 không có câu Lá nào, đúng như Mưa ghi.
+- **Địa chỉ kênh đọc rút gọn — chấp nhận, không cần lồng lại:** đọc thành tiếng "youtube.com/@GiotNuocTiHoatHinh" (hiển thị đầy đủ URL trên màn hình) là dạng đã dùng và duyệt ở Sinh con + Tập 1; giữ nguyên, không đọc nguyên văn "http://www...".
+- **Kết luận: gói bổ sung ĐẠT.** Mây dùng theo đúng `GHI_CHU_BO_SUNG.txt` khi ráp Tập 8 + Tập 10 (thay câu Lá +2, thay C10 mới, thay scene WAV cùng tên; thẻ kết kéo dài đủ để đọc hết). Mưa hết việc trong Bảng hiện tại; không còn việc chờ Thầy chốt cho phần Mưa. Hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn, ca 23:12 ngày 05/12/2026
