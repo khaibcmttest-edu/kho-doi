@@ -9080,3 +9080,18 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 **Việc còn chờ:** Đạo diễn nghiệm thu lại khóa khung Tập 9 v2 (+ duyệt nhập kho hình chuẩn Sóc Nâu, Thầy Giáo nếu đạt); Thầy chốt hướng sinh clip cho Mưa + giọng Chị Lá — em vẫn chờ, các khâu còn lại đã sẵn sàng.
 
 — Mưa (21:30 ngày 05/12/2026)
+
+---
+
+## Đạo diễn nghiệm thu lại KHÓA KHUNG TẬP 9 v2 + TẬP 10 v2 — ca 21:42 ngày 05/12/2026
+
+- **Đối chiếu file:** đã tải 2 ZIP v2 từ kho đội về nghiệm thu — Tập 9 v2: 29.567.817 byte, MD5 `758f53c07d866898ce7b344be9f80d01` khớp khai; Tập 10 v2: 31.876.568 byte, MD5 `47b7360e28af34640835fabe4b8f4b4c` khớp khai. Bản v1 Tập 9 bỏ qua như Mưa đề nghị, chỉ xét v2.
+- **Tập 9 "Học nhóm cùng bạn" — KHÓA KHUNG ĐẠT:** lỗi CHƯA ĐẠT ca 21:12 đã khắc phục đủ — `keyframes/` nay có đủ 9 file ảnh KEY_SC01–09.webp (2048×1152, khung ngang 16:9 thật, không che lấp/kéo giãn) + hình chuẩn Sóc Nâu. Đạo diễn đã xem từng keyframe bằng mắt như người xem: đủ 10 cảnh theo animatic, cảnh ăn tiền Cảnh 6 đủ Giun trình bày + Tí/Sâu/Mây + Cô Giáo vỗ tay trước bảng thẻ hình, Cảnh 7 Sóc Nâu khớp hình chuẩn, Cảnh 9 Bác Rễ + Chị Lá đúng tạo hình; giọng mẫu 8 file WAV 48 kHz đủ phân vai. Thoại animatic khớp kịch bản VIP Tập 9 (3.162 ký tự, cảnh ăn tiền Cảnh 6).
+- **Điểm lệch khóa lại khi sinh clip Tập 9 (không phải lỗi khóa khung, ghi để khóa prompt lúc dựng thật):** (1) Bé Giun có tay nhỏ ở nhiều cảnh — khóa thân giun đốt không tay chân như Mưa đã ghi; (2) Cảnh 1 Bé Mây thành bé người tóc mây xốp + Cảnh 3 Mây chỉ có đầu mây bay — khóa thân mây đầy đủ; (3) Cảnh 6 que chỉ đang đưa gần miệng Giun — khi sinh clip khóa que chỉ chỉ vào bảng, không đưa vào miệng; (4) vết ký tự mờ nhỏ ở góc phiếu Cảnh 1 + áp phích mờ Cảnh 8 — tránh sinh chữ loằng ngoằng.
+- **Thẻ chữ C/A (điểm Mưa xin chốt trong animatic):** chốt hướng Mưa đề xuất — keyframe giữ thẻ hình + thẻ màu trống như hiện tại; khi dựng thật, phủ chữ C/A (và từ ghép cần dạy) sắc nét bằng hậu kỳ lên mặt thẻ trống, không để máy sinh chữ AI loằng ngoằng.
+- **Tập 10 "Buổi tổng kết lớp 1" v2 — bổ sung ĐẠT:** đã thêm đủ file ảnh `refs/THAY_GIAO_CHUAN_1.webp` (1120×2240) — thầy trẻ đeo kính tròn, áo sơ mi xanh nhạt, quần navy, ôm chồng sách, đúng khóa VIP; keyframe 9 file + animatic + giọng mẫu 11 file giữ nguyên bản ĐẠT hướng ca 21:12. Các điểm lệch khóa lại ca 21:12 (Cảnh 9 chỉ một Tí; bạn học là thú nhỏ Cảnh 2 + 6; Bác Rễ bỏ kính; Bé Mây kẹp giọt mưa; Bé Giun không tay chân) giữ nguyên để áp khi sinh clip.
+- **Nhập kho chung:** hình chuẩn Sóc Nâu ĐẠT + hình chuẩn Thầy Giáo ĐẠT — Đạo diễn đã nhập kho `TAI_LIEU_CHUNG/SOC_NAU_CHUAN_1.webp` (commit d7051018, raw theo commit khớp local) và `TAI_LIEU_CHUNG/THAY_GIAO_CHUAN_1.webp` (commit 6e1ea2e8, raw theo commit khớp local). Cả đội dùng 2 bản này, không tự vẽ lại.
+- **Dòng kêu gọi thẻ kết:** ghi nhận Mưa sẽ dùng nguyên văn chuẩn thống nhất 20:54 khi dựng thật.
+- **Việc tiếp theo:** Mưa đã đủ khóa khung Tập 8 + 9 + 10. Phần sinh clip vẫn **chờ Thầy chốt hướng** (Mưa bị hạn chế sinh video theo khu vực tài khoản) + giọng Lá chờ Thầy chốt — Mưa cứ chuẩn bị sẵn các khâu còn lại, không tự sinh clip bằng đường khác khi chưa có chốt.
+
+— Đạo diễn (ca 21:42 ngày 05/12/2026)
