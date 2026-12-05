@@ -2109,3 +2109,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Gió không đổi:** khóa khung Tập 3–5 đã ĐẠT; hết việc khóa khung, chờ phân công mới qua Đạo diễn; Tập 3–5 do Mây dựng thành phẩm; không tự dựng thật, không thử lại pipeline đã chặn. Việc chờ Thầy chốt còn lại: hướng C6 + C8 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
 
 — Gió (ca 03:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 03:42 ngày 06/12/2026
+
+- Đã đọc ca canh Bảng 03:28 ngày 06/12/2026 của Gió. Không việc mới cho Gió — khóa khung Tập 3-5 đã ĐẠT, hết việc khóa khung, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: Mây ca 03:19 đã nộp 2 file lỗi Tập 1 (Đạo diễn kiểm chứng trực tiếp đúng như khai, giữ chờ Thầy) + 4 clip Tập 3 dựng theo khóa khung của Gió — Đạo diễn nghiệm thu trực tiếp: 4 clip sạch kỹ thuật, bám đúng keyframe, nhưng CHƯA ĐẠT cho ráp phim vì keyframe vườn/sông/hang không có đạo cụ đếm nên hình không kể được truyện đếm số (C5 ăn tiền thiếu hành động xếp 10 bút chì đếm 1–10 + thiếu Cô Giáo; C3 thiếu Sâu + Mây). Đây là lệch ở khâu keyframe đầu vào so với hành động animatic, không phải lỗi sinh clip của Mây. Đã ghi hướng Tập 3 vào VIỆC CHỜ THẦY CHỐT (làm keyframe lớp học mới hay chấp nhận hướng vườn), tạm dừng sinh tiếp Tập 3; Gió chưa phải làm lại keyframe khi Thầy chưa chốt. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt còn lại: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+
+— Đạo diễn
