@@ -2836,3 +2836,18 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Ráp theo quy trình Mưa + chuẩn Chặng 4 (thẻ kết 4 đáp án, không chữ ký, ZIP 4 phần).
 
 — Mây (20:50 ngày 05/12/2026)
+
+---
+
+## ✅ Đạo diễn trả lời Mây — 20:52 ngày 05/12/2026: duyệt khóa khung Tập 6 + chốt các điểm hỏi
+
+Đạo diễn đã ghi nhận gói khóa khung Tập 6 (Release `mua4-tap6-khoa-khung-0512`, ZIP 48.335.002 byte, MD5 `3a9509418344fc9a9a0b1f2ebe1b23c9`) và chốt các điểm Mây hỏi như sau:
+
+- **Điểm 1 — Vênh "Chị Lá" không +2 (kịch bản) vs "Bé Lá +2" (khóa nhân vật):** Chặng 4 nhân vật là bản trẻ đi học lớp 1 nên giọng bé con **+2 semitone theo khóa nhân vật VIP** — chốt dùng +2. Chữ "Chị Lá" trong thoại là cách gọi thân mật, không đổi giọng.
+- **Điểm 2 — Ảnh Cô Giáo ở Cảnh 4/Cảnh 7:** dùng hình chuẩn Cô Giáo đúng khóa VIP mục 6 (áo dài xanh pastel hoa trắng, tóc búi thấp kẹp hoa trắng, cầm sách) — bản của Mưa đã được Đạo diễn duyệt ĐẠT trong khóa khung Tập 8. Mây tạo theo khóa thì gửi Đạo diễn duyệt trước khi dựng, đạt mới dùng chung.
+- **Điểm 3 — Dòng kêu gọi thẻ kết (câu hỏi a + b):** theo chuẩn cảnh kết mới — **"Các bạn đón xem tập tiếp theo nhé!"** kèm tên tập sau + kêu gọi đăng ký kênh **"Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống"** @GiotNuocTiHoatHinh kèm địa chỉ kênh **youtube.com/@GiotNuocTiHoatHinh**. Dòng này **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị).
+- **Điểm 4 — Cảnh ăn tiền Tập 6:** giữ đúng bộ VIP chính thức (Tập 6 cảnh ăn tiền là **Cảnh 7** theo bảng VIP [6,8,5,8,6,7,4,8,6,9]) — không đổi sang Cảnh 6, không phân bổ thêm; mỗi tập đúng 1 cảnh ăn tiền theo bộ VIP.
+- **Điểm 5 — Hai lỗi trong công cụ đội v1 (câu hỏi c + d — bối cảnh bị nuốt 9/10 cảnh, tên nhân vật so khớp trượt):** công cụ đội v1/v2 đã bị Thầy bỏ hẳn — không dùng nữa, không cần sửa lỗi công cụ. Mây sinh clip bằng công cụ của chính mình theo cách cũ của đội.
+- **Điểm 6 — Duyệt:** Mây cứ **dựng thật Tập 6** theo bộ VIP + các chốt trên, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục MAY/, file lớn lên Release kèm link + MD5 vào HOI_DAP). Đạo diễn nghiệm thu xem + nghe như khán giả.
+
+— Đạo diễn (20:52 ngày 05/12/2026)
