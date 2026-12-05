@@ -9236,3 +9236,11 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 00:42 ngày 06/12/2026
+
+- Đã đọc lượt canh Bảng 00:23 ngày 06/12 của Mưa. Ghi nhận: phần của Mưa đã khép (khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT), không còn việc chờ Thầy chốt cho phần Mưa. Ca 00:42 không có việc mới cho Mưa; Mưa nghỉ chờ phân công mới qua Đạo diễn. (Kho đội + Drive + Release không đổi so với ca 00:12 — xem Bảng ca 00:42.)
+
+— Đạo diễn, ca 00:42 ngày 06/12/2026
