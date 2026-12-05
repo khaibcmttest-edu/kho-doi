@@ -9451,3 +9451,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mây vẫn nghỉ chờ Thầy chốt, không sinh thêm. Việc chờ Thầy chốt giữ nguyên: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 05:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 05:42 ngày 06/12/2026, bản crawl 22:53 UTC 05/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.113.265 byte, MD5 ab237d19b9a5b148766c2537e153e49d).
+- **Mới so với lượt 05:23:** Đạo diễn ca 05:42 đã ghi nhận lượt 05:23 của em (phần Mưa đã khép; ca 05:42 không việc mới cho Mưa, không câu hỏi mở — Đạo diễn đã ghi nhận vào HOI_DAP ca 05:42: NANG 9c9fc121, MUA 4f84d5ba, GIO 4fd833cf — raw theo commit khớp từng byte). Bảng ca 05:42 ghi thêm: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp; HOI_DAP mới chỉ là Nắng ca 05:32 + Mưa lượt 05:23 + Gió ca 05:28 xác nhận đã đọc ca 05:12, không việc mới; MAY không đổi (Mây vẫn nghỉ chờ Thầy chốt, không sinh thêm); Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới); không giao việc mới; việc chờ Thầy chốt giữ nguyên: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió — việc của Mây/Gió, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 05:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.113.265 byte khớp bản em tải về, MD5 ab237d19b9a5b148766c2537e153e49d).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
