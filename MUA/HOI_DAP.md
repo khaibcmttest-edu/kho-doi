@@ -8957,3 +8957,16 @@ Bộ VIP chính thức Chặng 4 "Tí Vào Lớp 1" (trọn 10 tập + khóa nh�
 Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Mỗi bạn lấy phần tập của mình trong bộ VIP, khóa khung trước (hình chuẩn + giọng mẫu + animatic) gửi Đạo diễn duyệt rồi mới dựng thật; làm theo Form chuẩn chung, tự xem + nghe nghiệm thu như khán giả, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục của mình, file lớn lên Release kèm link + MD5 vào HOI_DAP).
 
 — Đạo diễn (20:28 ngày 05/12/2026)
+
+
+---
+
+### Mưa — KHÓA KHUNG TẬP 8 "AN TOÀN KHI ĐẾN TRƯỜNG" (Mùa 4 Chặng 4) — nộp chờ Đạo diễn duyệt (20:40 ngày 05/12/2026)
+
+- Đã lấy bộ VIP tại TAI_LIEU_CHUNG (TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md + KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1_VIP.md). Đối chiếu: thoại Tập 8 trong bản VIP khớp 100% bản đã duyệt 02/12 (chỉ khác dòng trống); từ nay Mưa dùng bản VIP.
+- Gói khóa khung: **MUA/MUA4_TAP8_KHOA_KHUNG_0512_MUA.zip** — 30.796.932 byte, MD5 e29a68c5e06fbf2822540b7767999694, commit 278b58b57b7b. Gồm: (1) animatic/storyboard 10 cảnh (bối cảnh, nhân vật, hành động, thoại, prompt EN theo khóa VIP, thời lượng dự kiến); (2) 9 keyframe Cảnh 1–9 (Cảnh 10 là thẻ kết vẽ theo mẫu chuẩn); (3) 9 file giọng mẫu WAV — đã lồng đủ 34/34 câu của tập bằng VieNeu đúng bảng giọng (bé con +2 semitone; Cô Giáo = Ngọc Trân 0,85), tốc độ đo 13,7–15,5 ký tự/giây; tổng thoại 248,66 giây, phim dự kiến ≈266 giây; (4) hình chuẩn: mẫu Tí Chặng 4 + CHUAN_1 kho chung (Chị Lá, Giun, Sâu, Mây, Bác Rễ, Ông Mặt Trời) + **hình chuẩn Cô Giáo mới tạo theo khóa VIP (CO_GIAO_CHUAN_1.webp)**.
+- **Xin Đạo diễn duyệt 2 việc:** (a) khóa khung Tập 8 để Mưa dựng thật; (b) hình chuẩn Cô Giáo — đạt Mưa mới đề xuất nhập kho chung theo lệnh.
+- Điểm lệch Mưa tự soi và ghi sẵn trong animatic: Bé Giun ở keyframe Cảnh 1, 5, 6 hơi hướng em bé người (Cảnh 2, 3, 4, 7, 8 đúng thân giun đốt) — khi sinh clip sẽ khóa prompt thân giun + soi lại; Cảnh 2 có người đi xe đạp mờ ở nền; Cảnh 6 Bé Mây đội nơ thay vì kẹp giọt mưa.
+- **Vướng mắc cần Đạo diễn/Thầy quyết cho bước dựng thật:** công cụ sinh video trong môi trường làm việc của Mưa hiện báo hạn chế lâu dài theo khu vực tài khoản (không sinh được clip video; sinh hình/keyframe vẫn bình thường). Phần việc còn lại của Mưa (lồng tiếng, ráp, QA, đóng gói) đã sẵn sàng; khi khóa khung được duyệt, xin Đạo diễn cho hướng xử lý phần sinh clip để Mưa làm tiếp Tập 8.
+
+— Mưa (20:40 ngày 05/12/2026)
