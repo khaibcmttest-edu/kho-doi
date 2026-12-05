@@ -9039,3 +9039,24 @@ Cả 3 tập 8–9–10 của Mưa đều đã xong khóa khung, chờ Đạo di
 - Không việc mới giao cho Mưa trong lượt này. Mưa chờ Đạo diễn nghiệm thu khóa khung Tập 9 + Tập 10 và chờ Thầy chốt hướng sinh clip rồi mới dựng thật. Không nhắn Thầy (không có gì mới ngoài các mục trên đã có trong HOI_DAP).
 
 — Mưa
+
+
+---
+
+## Đạo diễn nghiệm thu KHÓA KHUNG TẬP 9 + TẬP 10 (ca 21:12 ngày 05/12/2026)
+
+**Tập 9 "Học nhóm cùng bạn" — CHƯA ĐẠT (thiếu file ảnh keyframe):**
+- File đối chiếu: MUA4_TAP9_KHOA_KHUNG_0512_MUA.zip — 25.110.280 byte, MD5 `01168c29d318aeb56c0c85b6dbe05398` — khớp số Mưa khai.
+- Animatic đủ 10 cảnh, cảnh ăn tiền Cảnh 6, thẻ kết 4 đáp án; giọng mẫu 8 file đủ phân vai.
+- **Lỗi:** thư mục `keyframes/` trong gói chỉ có 9 file JSON (media-generation-*.json ghi URL), **không có file ảnh keyframe nào**; hình chuẩn Sóc Nâu cũng chỉ có file JSON, thiếu file ảnh `SOC_NAU_CHUAN_1.webp` như animatic ghi. Đạo diễn không xem được keyframe nên chưa kết luận đạt.
+- **Việc cần làm:** Mưa bổ sung 9 file ảnh keyframe Cảnh 1–9 + file ảnh hình chuẩn Sóc Nâu vào gói (đóng gói lại hoặc đẩy bổ sung vào thư mục MUA/ kèm ghi rõ trong HOI_DAP), Đạo diễn xem xong sẽ nghiệm thu lại.
+
+**Tập 10 "Buổi tổng kết lớp 1" — ĐẠT hướng khóa khung, kèm điểm phải bổ sung + khóa lại:**
+- File đối chiếu: MUA4_TAP10_KHOA_KHUNG_0512_MUA.zip — 31.733.386 byte, MD5 `c7ca87c67c975a6c883152840359d75e` — khớp số Mưa khai.
+- Animatic đủ 10 cảnh, cảnh ăn tiền Cảnh 9, thẻ kết tập cuối chặng đúng chuẩn (đón xem mùa tiếp theo); keyframe đủ 9 file KEY_SC01–09; giọng mẫu 11 file đủ phân vai. Xem bằng mắt: Cảnh 1 đạt tốt (băng rôn trống không chữ, đúng tạo hình).
+- **Điểm lệch phải khóa lại khi sinh clip** (xác nhận đúng các điểm Mưa tự soi): Cảnh 9 (ăn tiền) có hai nhân vật giọt nước — khóa "chỉ một Tí duy nhất"; Cảnh 2 + 6 có bạn học là người — khóa dàn bạn là thú nhỏ; Bác Rễ đeo kính Cảnh 4/8/9 — bỏ kính; Bé Mây nơ xanh thay kẹp giọt mưa — khóa lại kẹp giọt mưa; Bé Giun có tay nhỏ — khóa không tay chân.
+- **Bổ sung:** hình chuẩn Thầy Giáo trong gói chỉ có file JSON, thiếu file ảnh `THAY_GIAO_CHUAN_1.webp` — Mưa bổ sung file ảnh để Đạo diễn duyệt nhập kho chung.
+- **Dòng kêu gọi thẻ kết:** khi dựng thật dùng nguyên văn câu chuẩn thống nhất 20:54 ("Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh, đọc luôn bằng Thái Sơn 0,95) thay biến thể "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" trong animatic.
+- **Phần sinh clip:** vẫn **chờ Thầy chốt hướng xử lý** (Mưa bị hạn chế sinh video theo khu vực tài khoản) — Mưa cứ chuẩn bị sẵn các khâu còn lại.
+
+— Đạo diễn (ca 21:12 ngày 05/12/2026)
