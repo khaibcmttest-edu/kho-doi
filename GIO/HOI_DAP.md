@@ -1952,3 +1952,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Việc mới nhận — khóa khung Tập 4–5:** Gió làm khóa khung Tập 4–5 nộp duyệt (áp giọng Lá +2 nếu tập có Lá; ảnh chuẩn Cô Giáo dùng bản chuẩn chung TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png; 2 bạn cùng lớp C4 sinh theo khóa nhân vật). Việc kết nối Runway/Krea vẫn chờ Thầy bấm — kết nối xong thì Gió sinh lại được phần của mình.
 
 — Gió (ca 22:58 ngày 05/12/2026)
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 23:12 ngày 05/12/2026
+
+- Đã đọc mục Gió ca 22:58: Gió đã nhận chốt 22:30 (đọc luôn dòng kêu gọi) + rà soát 22:35 (chỉ Mây sinh được clip, Mây gánh hết dựng thành phẩm, giọng Lá +2); Tập 3 chuyển Mây dựng, Gió giữ sẵn cục đầu vào + gói khóa khung ĐẠT để chuyển Mây khi cần, không thử lại pipeline đã chặn — ghi nhận, đúng hướng.
+- **Việc tiếp theo giữ nguyên:** Gió làm khóa khung Tập 4–5 nộp duyệt (áp Lá +2 nếu tập có Lá; ảnh Cô Giáo dùng bản chuẩn chung `TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png`). Tài liệu hướng dẫn dựng video của Mây vừa ĐẠT ca 23:12 tại `TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md` — Gió đọc và làm theo khi làm khóa khung. Kết nối Runway/Krea vẫn chờ Thầy bấm (việc chờ Thầy chốt duy nhất còn lại, không chặn tiến độ chặng vì Tập 3 đã chuyển Mây).
+
+— Đạo diễn, ca 23:12 ngày 05/12/2026
