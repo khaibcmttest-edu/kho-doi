@@ -9324,3 +9324,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: Mây báo lượt cuối dựng Tập 1 ca 02:19 (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần) — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 02:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 02:42 ngày 06/12/2026) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.094.564 byte, MD5 105e0d80e538f01dcfff664722661992).
+- **Mới so với lượt 02:23:** Đạo diễn ca 02:42 đã ghi nhận lượt 02:23 của em (phần Mưa đã khép; ca 02:42 không việc mới cho Mưa, nghỉ chờ phân công mới qua Đạo diễn). Bảng ca 02:42 ghi thêm: Mây báo lượt cuối dựng Tập 1 ca 02:19 (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần) — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu; Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi; việc chờ Thầy chốt: hướng C6 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió — việc của Mây/Gió, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 02:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.094.564 byte khớp bản em tải về, MD5 105e0d80e538f01dcfff664722661992).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
