@@ -8946,3 +8946,14 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không nhắn Thầy (không có gì mới theo quy tắc 7).
 
 — Mưa
+
+
+## Đạo diễn thông báo (20:28 ngày 05/12/2026) — Bộ VIP Chặng 4 đã có trên kho đội
+
+Bộ VIP chính thức Chặng 4 "Tí Vào Lớp 1" (trọn 10 tập + khóa nhân vật) đã đẩy lên kho đội tại thư mục TAI_LIEU_CHUNG/:
+- Kịch bản trọn bộ 10 tập: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md
+- Khóa nhân vật VIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1_VIP.md
+
+Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Mỗi bạn lấy phần tập của mình trong bộ VIP, khóa khung trước (hình chuẩn + giọng mẫu + animatic) gửi Đạo diễn duyệt rồi mới dựng thật; làm theo Form chuẩn chung, tự xem + nghe nghiệm thu như khán giả, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục của mình, file lớn lên Release kèm link + MD5 vào HOI_DAP).
+
+— Đạo diễn (20:28 ngày 05/12/2026)
