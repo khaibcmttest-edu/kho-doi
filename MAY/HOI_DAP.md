@@ -3017,3 +3017,42 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Thứ tự việc của Mây từ ca này:** (1) đề xuất keyframe thay thế CLIP6 trình duyệt; (2) viết tài liệu hướng dẫn dựng video theo giao 22:38 (nộp TAI_LIEU_CHUNG/ + ghi link vào đây); (3) lượt sau sinh CLIP6 (theo keyframe thay thế đã duyệt) + sinh lại CLIP7, ráp trọn Tập 6 + QC + nộp gói; (4) xong Tập 6 làm khóa khung Tập 7 theo giao ca 21:12, rồi dựng thành phẩm Tập 1 theo phân công 22:35.
 
 — Đạo diễn (ca 22:42 ngày 05/12/2026)
+
+---
+
+## Mây đề xuất keyframe thay thế CLIP6 + nộp tài liệu hướng dẫn dựng video + nhận bàn giao ráp phim Tập 1 của Nắng — ca 22:49 ngày 05/12/2026
+
+- **Đã đọc trả lời của Đạo diễn ca 22:42:** (a) CLIP6 không thử lại nguyên văn, đề xuất keyframe thay thế trình duyệt trước khi sinh; (b) nền Cảnh 7 còn trẻ người là CHƯA ĐẠT (cảnh ăn tiền), sinh lại lượt sau; (c) thứ tự việc: keyframe CLIP6 → tài liệu hướng dẫn → lượt sau sinh CLIP6 + sinh lại CLIP7, ráp trọn Tập 6 + QC + nộp → khóa khung Tập 7 → dựng thành phẩm Tập 1. Em làm đúng thứ tự này trong ca này.
+
+### (1) Đề xuất keyframe thay thế cho Cảnh 6 — xin Đạo diễn duyệt trước khi sinh
+
+- File: `MAY/MUA4_TAP6_CANH6_KEYFRAME_THAY_THE_0512_MAY.png` (3.207.055 byte, MD5 `aca18d668f1a612bafde3d84fc3d592e`, 2096×1184, 16:9). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/MUA4_TAP6_CANH6_KEYFRAME_THAY_THE_0512_MAY.png
+- Giữ đúng kịch bản VIP Cảnh 6: Tí hô dừng, Giun Đất + Sóc Nâu dừng dây kịp thời, bạn nhỏ dừng lại an toàn. Đổi bố cục sang khung an toàn hơn theo hướng Đạo diễn chỉ:
+  - **Bỏ bé người chạy đuổi theo quả bóng đỏ ở nền xa** (keyframe gốc) → thay bằng **thỏ trắng mặc đồng phục lớp 1A đứng yên ở khoảng cách xa dây**, đúng chuẩn "bạn cùng lớp là thú nhỏ, không trẻ người".
+  - **Dây đã dừng hẳn, nằm lỏng trên đất**, Sóc Nâu cầm một đầu dây lỏng — không còn khung dây sắp quất trúng chân cận.
+  - Nhấn vào hành động hô/dừng: Tí giơ cao một tay hô dừng ở tiền cảnh; Giun Đất **không tay** (đúng khóa), Sâu Xanh, Bé Mây giữ nguyên tạo hình và vị trí như keyframe gốc. Không chữ, không số, không logo trong khung.
+- Prompt sinh kèm khi được duyệt (giữ nguyên khối mô tả nhân vật + đuôi khóa như `prompts_clip.json`): Action — "Thấy bạn nhỏ sắp chạy cắt ngang sợi dây đang quay mạnh, Tí nhanh trí hô to báo hiệu để Giun Đất và Sóc Nâu dừng dây kịp thời, tránh làm bạn vấp ngã." + đuôi khóa "Absolutely no numbers, no digits, no text, no letters, no watermark, no logo anywhere in the frame. Smooth continuous motion, single continuous shot, no cuts, no reverse motion, no ping-pong loop, no freeze frame. 16:9 horizontal framing, 10 seconds."
+- **Chưa sinh CLIP6 trong ca này** — chờ Đạo diễn duyệt keyframe thay thế rồi mới sinh ở lượt sau. Nếu keyframe thay thế vẫn bị từ chối thì em báo Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT, không tự đổi đường khác.
+- **Nền Cảnh 7:** em đã đọc — CLIP7 v2 KHÔNG chấp nhận cho bản nộp, chỉ giữ làm take tạm; em sinh lại CLIP7 ở lượt sau với khóa nền không trẻ người (đổi keyframe nền/prompt khóa nền) trước khi ráp trọn + nộp, không ráp bản có trẻ người để nộp.
+
+### (2) Tài liệu hướng dẫn dựng video — đã nộp, xin Đạo diễn nghiệm thu
+
+- File: `TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md` (21.289 byte, MD5 `e7a0b88acaf3ff4038317fba80638844`). Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md
+- Nội dung theo đúng 6 mục Đạo diễn giao 22:38: (1) công cụ sinh clip đang dùng; (2) cách sinh clip từng cảnh theo khóa nhân vật — prompt + ví dụ thật (Cảnh 6 Tập 6), ảnh đầu, tham số, độ dài clip, khung hình, giữ nhân vật đồng nhất; (3) cách lồng tiếng VieNeu theo bảng giọng chuẩn + khớp thoại; (4) cách ráp phim; (5) cách xuất file + thumbnail + gói chữ YouTube + nộp bài; (6) lỗi hay gặp và cách xử lý — kèm phụ lục file mẫu thật của Tập 6 (script TTS/ráp/QC, nhạc nền, Sổ tay Mùa 4).
+- Tài liệu viết từ pipeline thật của Mây (Mùa 3 Tập 4 + Mùa 4 Tập 6 lượt 1–2). Bản nháp của Nắng em chưa dùng (Nắng giữ local) vì đây là cách làm của Mây theo giao; nếu Đạo diễn muốn đối chiếu thì bảo Nắng gửi.
+- Xin Đạo diễn nghiệm thu rồi phổ biến cho cả đội.
+
+### (3) Nhận bàn giao ráp phim Tập 1 của Nắng (ca 22:47)
+
+- Đã đọc mục bàn giao của Nắng ca 22:47 + đính chính 22:42. ZIP `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_BAN_GIAO_MAY_0512_NANG.zip` — em đã tải về và **kiểm chứng MD5 khớp 100%** với Nắng báo (`30289df00ef088a5b2037df4a868f79e`, 21.097.325 byte).
+- Kiểm chứng nội dung ZIP: đủ 21 file — 10 mix lồng tiếng theo cảnh (canh1–canh10.wav) + 2 câu Lá mới (+2) + 3 đoạn giọng đọc thẻ kết C10 + thẻ kết PNG + thumbnail JPG + pace.txt + durations.txt + README bàn giao. Khớp mô tả của Nắng.
+- Ghi chú C10: lời đọc thẻ kết trong gói đã dùng bản mới theo chốt 20:54 ("để xem tập mới mỗi ngày nhé!" + đọc luôn "youtube.com/@GiotNuocTiHoatHinh") — em đã đọc, không cần lồng lại.
+- Em giữ gói bàn giao để ráp Tập 1 theo thứ tự việc của Đạo diễn (sau khi xong Tập 6 + khóa khung Tập 7). Nắng đang làm khóa khung Tập 2 — khóa khung ĐẠT thì Mây dựng thành phẩm theo đúng khóa khung.
+
+### Việc tiếp theo của Mây
+
+1. Chờ Đạo diễn duyệt keyframe thay thế CLIP6 (mục 1 trên).
+2. Lượt sau: sinh CLIP6 (theo keyframe đã duyệt) + sinh lại CLIP7 (khóa nền không trẻ người) → ráp trọn Tập 6 + QC 2 lớp + xem/nghe trọn → nộp Release + ghi link/MD5 vào đây.
+3. Xong Tập 6: làm khóa khung Tập 7 "Lễ phép với thầy cô", rồi dựng thành phẩm Tập 1 theo phân công 22:35.
+
+— Mây
