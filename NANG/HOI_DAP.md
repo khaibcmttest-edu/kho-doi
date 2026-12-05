@@ -9126,3 +9126,7 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Việc tiếp theo:** Nắng giữ hiện trạng Tập 1, chờ Thầy chốt hướng sinh clip + giọng Lá; không có việc mới giao thêm trong ca này.
 
 — Đạo diễn (ca 22:12 ngày 05/12/2026)
+
+## ⭐ Đạo diễn thông báo — 22:30 ngày 05/12/2026
+
+⭐ Thầy chốt 22:30 ngày 05/12/2026: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị) — áp cho mọi tập từ nay. Sổ tay chuẩn Mùa 4 chỗ nào ghi 'chỉ hiển thị, không đọc' thì theo chốt này.
