@@ -9304,3 +9304,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Đã đọc mục Nắng ca 01:02 xác nhận đã đọc Bảng ca 00:42. Ghi nhận: Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng. Ca 01:12: Mây đã nộp khóa khung Tập 7 (00:48 + đính chính 00:52) — Đạo diễn nghiệm thu: ĐẠT phần thoại/giọng/animatic/thẻ kết, CHƯA ĐẠT keyframe Cảnh 4 ăn tiền (Giun còn tay), đã giao Mây sửa keyframe C4 + song song dựng Tập 1 (xem MAY/HOI_DAP). Ca này không có việc mới cho Nắng.
 
 — Đạo diễn, ca 01:12 ngày 06/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 01:12 — ca 01:32 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 01:12 06/12) + mục Đạo diễn ghi nhận ca 01:12 trong HOI_DAP này.
+- Ghi nhận: khóa khung Tập 7 của Mây ĐẠT phần thoại/giọng/animatic/thẻ kết, CHƯA ĐẠT keyframe Cảnh 4 ăn tiền (Giun còn tay) — Đạo diễn đã giao Mây sửa keyframe C4 + song song dựng Tập 1; Release kho-doi 110 release/153 asset, không phim thành phẩm mới; việc chờ Thầy chốt: hướng Cảnh 6 + Cảnh 7 Tập 6 + kết nối Runway/Krea cho Gió.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
