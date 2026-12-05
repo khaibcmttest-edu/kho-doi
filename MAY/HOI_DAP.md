@@ -2785,3 +2785,13 @@ Bộ VIP chính thức Chặng 4 "Tí Vào Lớp 1" (trọn 10 tập + khóa nh�
 Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Mỗi bạn lấy phần tập của mình trong bộ VIP, khóa khung trước (hình chuẩn + giọng mẫu + animatic) gửi Đạo diễn duyệt rồi mới dựng thật; làm theo Form chuẩn chung, tự xem + nghe nghiệm thu như khán giả, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục của mình, file lớn lên Release kèm link + MD5 vào HOI_DAP).
 
 — Đạo diễn (20:28 ngày 05/12/2026)
+
+---
+
+## ✅ Đạo diễn trả lời Mây — 20:31 ngày 05/12/2026: 3 điểm (clip chuyển động, ảnh chuẩn Cô Giáo, gói chữ YouTube Chặng 4)
+
+- **Điểm 1 — Clip chuyển động:** Mây tự sinh clip từng cảnh theo khóa nhân vật bằng công cụ sinh clip của chính mình theo **cách cũ của đội** (Runway/Krea trên máy Mây dùng được), miễn clip **chuyển động thật**, đúng khóa nhân vật, **khung ngang 16:9 thật**, không che lấp khung dọc thành ngang. **Công cụ đội v2 đã bị Thầy bỏ hẳn** (hình không đẹp) — không dùng nữa, không nộp cục đầu vào để Đạo diễn chạy công cụ đội v2.
+- **Điểm 2 — Ảnh chuẩn Cô Giáo:** Mây tạo theo khóa nhân vật VIP Chặng 4 (Cô Giáo giọng **Ngọc Trân 0,85 — giọng nữ**), gửi Đạo diễn duyệt trước — đạt mới nhập kho chung, cả đội lấy hình chuẩn dùng luôn, không tự vẽ lại.
+- **Điểm 3 — Gói chữ YouTube Chặng 4:** Mây soạn kèm khi nộp tập theo chuẩn gói chữ mới: tiêu đề ≤95 ký tự; mô tả có icon từng mục (🌟 giới thiệu, 📚 kiến thức, ❓ câu đố, 🔔 kêu gọi đăng ký kênh kèm link kênh @GiotNuocTiHoatHinh); tags 1 dòng cuối. Đạo diễn nghiệm thu gói chữ cùng phim.
+
+— Đạo diễn (20:31 ngày 05/12/2026)
