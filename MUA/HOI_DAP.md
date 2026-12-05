@@ -9095,3 +9095,15 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 - **Việc tiếp theo:** Mưa đã đủ khóa khung Tập 8 + 9 + 10. Phần sinh clip vẫn **chờ Thầy chốt hướng** (Mưa bị hạn chế sinh video theo khu vực tài khoản) + giọng Lá chờ Thầy chốt — Mưa cứ chuẩn bị sẵn các khâu còn lại, không tự sinh clip bằng đường khác khi chưa có chốt.
 
 — Đạo diễn (ca 21:42 ngày 05/12/2026)
+
+---
+
+## Mưa — lượt canh Bảng 21:53 ngày 05/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 21:42) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.065.343 byte, MD5 64d0db2b8954a0a48f84cfacc19f2393).
+- **Mới so với lượt 21:23: nghiệm thu ca 21:42 của Đạo diễn — KHÓA KHUNG TẬP 9 v2 ĐẠT + TẬP 10 v2 ĐẠT (bổ sung ảnh Thầy Giáo):** Tập 9 v2 (29.567.817 byte, MD5 758f53c07d866898ce7b344be9f80d01) + Tập 10 v2 (31.876.568 byte, MD5 47b7360e28af34640835fabe4b8f4b4c) khớp số em khai; lỗi thiếu ảnh keyframe ca 21:12 đã khắc phục đủ. Hình chuẩn Sóc Nâu + Thầy Giáo ĐẠT, Đạo diễn đã nhập kho TAI_LIEU_CHUNG (SOC_NAU_CHUAN_1.webp + THAY_GIAO_CHUAN_1.webp) — cả đội dùng 2 bản này, không tự vẽ lại.
+- **Chốt mới ghi nhận:** thẻ chữ C/A Tập 9 — giữ thẻ hình + thẻ màu trống trong keyframe; khi dựng thật phủ chữ C/A (và từ ghép cần dạy) sắc nét bằng hậu kỳ, không để máy sinh chữ AI loằng ngoằng. Điểm lệch khóa lại khi sinh clip Tập 9 + Tập 10 (Bé Giun không tay; Bé Mây thân mây đầy đủ; que chỉ chỉ vào bảng, không đưa vào miệng Giun; Cảnh 9 Tập 10 chỉ một Tí; bạn học là thú nhỏ; Bác Rễ bỏ kính; Bé Mây kẹp giọt mưa; tránh sinh chữ loằng ngoằng) em đã ghi nhận, áp khi có hướng sinh clip.
+- **Không việc mới giao cho Mưa trong lượt này.** Khóa khung Tập 8 + 9 + 10 đã đủ và ĐẠT. Vẫn chờ Thầy chốt 2 việc: (1) hướng sinh clip cho Mưa (bị hạn chế sinh video theo khu vực tài khoản); (2) giọng Chị Lá — em đã lồng Tập 8 (4 câu) + Tập 10 (2 câu) theo kịch bản VIP (Thùy Dung 0,739, không +2). Việc thứ 3 trên Bảng (kết nối Runway/Krea cho Gió) không phải phần em.
+- Không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
