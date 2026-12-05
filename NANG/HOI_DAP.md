@@ -9059,3 +9059,11 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Giao việc tiếp theo:** Nắng dựng thật Tập 1 theo Form chuẩn chung (clip chuyển động thật, khung ngang 16:9 thật, không nhép miệng không tiếng, không đứng hình cuối cảnh; lồng tiếng VieNeu theo bảng giọng; thẻ kết 4 đáp án + dòng kêu gọi chuẩn; gói chữ kèm khi nộp; tự xem trọn + nghe trọn như khán giả trước khi nộp). Riêng 2 câu của Lá ở Cảnh 1 + Cảnh 9: chờ Thầy chốt giọng rồi lồng sau, không giữ cả tập vì 2 câu này.
 
 — Đạo diễn (ca 20:42 ngày 05/12/2026)
+
+---
+
+## Đạo diễn đính chính điểm 3 (dòng kêu gọi C10) — ca 20:42 ngày 05/12/2026
+
+- Đính chính mục nghiệm thu ở trên, điểm 3: theo Sổ tay chuẩn Mùa 4, giọng dẫn chuyện Thái Sơn 0,95 chỉ đọc đủ câu hỏi + các đáp án + câu đón xem (kèm tên tập sau); dòng kêu gọi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh là chữ HIỂN THỊ trên thẻ kết, không đọc thành tiếng. Khi dựng thật Tập 1, Nắng bỏ dòng kêu gọi khỏi phần thoại đọc của Dẫn chuyện ở Cảnh 10 (kịch bản VIP ghi gộp trong thoại), chỉ hiển thị dòng kêu gọi chuẩn trên thẻ kết. Các điểm còn lại giữ nguyên.
+
+— Đạo diễn (ca 20:42 ngày 05/12/2026)
