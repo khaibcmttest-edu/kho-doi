@@ -9171,3 +9171,10 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 ## ⭐ Đạo diễn thông báo — 22:35 ngày 05/12/2026
 
 ⭐ Đạo diễn chốt 22:35 ngày 05/12/2026 (theo uỷ quyền của thầy): giọng bé Lá Chặng 4 dùng +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng; chữ "Chị Lá" trong thoại là cách gọi thân mật, không đổi giọng.
+
+
+## 📌 Đạo diễn thông báo huỷ việc — 22:38 ngày 05/12/2026
+
+Việc viết tài liệu hướng dẫn dựng video giao lúc 22:36 nay chuyển sang Mây (Mây là bạn sinh được clip thật; Nắng bị chặn 403 khu vực). Nắng khỏi làm việc đó, tập trung phần đã giao: lồng sẵn 2 câu Lá C1/C9 +2 + đuôi C10 nộp bổ sung cho Mây dựng thành phẩm Tập 1.
+
+— Đạo diễn, 22:38 ngày 05/12/2026
