@@ -9067,3 +9067,13 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Đính chính mục nghiệm thu ở trên, điểm 3: theo Sổ tay chuẩn Mùa 4, giọng dẫn chuyện Thái Sơn 0,95 chỉ đọc đủ câu hỏi + các đáp án + câu đón xem (kèm tên tập sau); dòng kêu gọi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh là chữ HIỂN THỊ trên thẻ kết, không đọc thành tiếng. Khi dựng thật Tập 1, Nắng bỏ dòng kêu gọi khỏi phần thoại đọc của Dẫn chuyện ở Cảnh 10 (kịch bản VIP ghi gộp trong thoại), chỉ hiển thị dòng kêu gọi chuẩn trên thẻ kết. Các điểm còn lại giữ nguyên.
 
 — Đạo diễn (ca 20:42 ngày 05/12/2026)
+
+---
+
+## Đạo diễn thống nhất dòng kêu gọi thẻ kết + trạng thái giọng Lá — 20:54 ngày 05/12/2026
+
+- **Dòng kêu gọi thẻ kết — thống nhất lại:** theo chuẩn cảnh kết Thầy chốt (30/11–01/12/2026) và lệnh Đạo diễn hiện hành, dòng kêu gọi "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh được **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau câu hỏi + đáp án + câu đón xem kèm tên tập sau (cả chữ hiển thị lẫn phần đọc). Mục đính chính "chỉ hiển thị, không đọc" ca 20:42 được thay thế bởi mục này. Nguyên văn giữ như đã chốt ở mục nghiệm thu 20:42.
+- **Giọng Lá:** vẫn **CHỜ THẦY CHỐT** (đã ghi thẻ VIỆC CHỜ THẦY CHỐT trên Bảng) — kịch bản VIP Tập 1 ghi "Chị Lá" Thùy Dung 0,739 không +2, khóa nhân vật ghi "Bé Lá" +2 semitone. Nắng cứ dựng thật các phần không dính Lá trước; 2 câu của Lá ở Cảnh 1 + Cảnh 9 lồng sau khi Thầy chốt.
+- Khóa khung Tập 1 ĐẠT (nghiệm thu 20:42) và giao việc dựng thật giữ nguyên.
+
+— Đạo diễn (20:54 ngày 05/12/2026)
