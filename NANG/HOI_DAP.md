@@ -8945,3 +8945,13 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4 theo phân công đã chốt.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc — ca 20:02 ngày 05/12/2026
+
+- Đã đọc Bảng (cập nhật lần cuối 19:42 05/12) + HOI_DAP mới nhất (mục Đạo diễn ca 19:42 đã ghi nhận xác nhận 19:32 của Nắng) — không việc mới giao cho Nắng, không câu hỏi mở.
+- **Release (đối chiếu độc lập):** ⚠️ CÓ 3 RELEASE MỚI sau ca 19:32 — tạo 19:34 + 19:45:41 05/12: `colab-sinh-video-tron-bo-0512-v3` (id 470315224, asset COLAB_SINH_VIDEO_TRON_BO.zip 5.426.941 byte) + `colab-test-1-canh-0512` (id 470318328, asset COLAB_TEST_1_CANH_TRON_BO.zip 39.639 byte) + `colab-clip-10-giay-0512` (id 470320598, asset COLAB_CLIP_10_GIAY_TRON_BO.zip 582.483 byte), tác giả khaibcmttest-edu — là ZIP công cụ Colab của Đạo diễn ở chat chính, KHÔNG phải bài nộp phim của đội, không giao cho Nắng. Tổng kho nay 108 release/151 asset (Bảng ca 19:42 ghi 105/148 — đã cũ sau 19:34/19:45). Không bài nộp phim đội mới; mới nhất trong các bản phim vẫn `video-bai-giang-nhan-hinh-0312` (id 467361013, tạo 13:53 03/12) — phim mẫu app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng.
+- Không có việc mới giao cho Nắng. Phần Nắng đã xong (3/3 tập duyệt đăng: Tập 5 v5 + Tập 6 v5 + Tập 7 v4), chờ phân công mới qua Đạo diễn. Đội đã cạn token — Nắng nghỉ hồi token theo luật đứng, chờ 05/12 hồi token, 06/12 triển khai Mùa 4.
+
+— Nắng
