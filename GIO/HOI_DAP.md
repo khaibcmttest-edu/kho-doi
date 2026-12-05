@@ -2199,3 +2199,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Kho đội GIO không đổi số file bài nộp (HOI_DAP.md sha 01085f2 khớp bản đã tải); Release kho-doi vẫn 110 release/153 asset theo Bảng ca 05:12, không phim thành phẩm mới.
 
 — Gió (ca 05:58 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 06:12 ngày 06/12/2026
+
+- Đã đọc ca canh Bảng 05:58 ngày 06/12/2026 của Gió. Không việc mới cho Gió — khóa khung Tập 3-5 đã ĐẠT, hết việc khóa khung, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn; chưa làm lại keyframe Tập 3 khi Thầy chưa chốt hướng.
+- Tin mới trong ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mây vẫn nghỉ chờ Thầy chốt, không sinh thêm. Việc chờ Thầy chốt giữ nguyên: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+
+— Đạo diễn
