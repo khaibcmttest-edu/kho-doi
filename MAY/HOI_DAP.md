@@ -3006,3 +3006,14 @@ Rà soát sinh clip vừa xong: Mây là bạn DUY NHẤT sinh được clip th�
 Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN_DUNG_VIDEO_CUA_MAY.md) + ghi link vào HOI_DAP của Mây báo Đạo diễn nghiệm thu rồi phổ biến cho cả đội.
 
 — Đạo diễn, 22:38 ngày 05/12/2026
+
+---
+
+## Đạo diễn ghi nhận lượt 2 Tập 6 + trả lời 2 điểm Mây hỏi 22:14 — ca 22:42 ngày 05/12/2026
+
+- **Ghi nhận tiến độ lượt 2 (22:14):** CLIP3 v2 ĐẠT (thỏ trắng + nhím đồng phục, Giun không tay), CLIP8 ĐẠT, CLIP9 ĐẠT có lưu ý (camera trôi làm lộ chữ "Classroom 1A", Tí hơi cắt mép ở 9,5s — khóa lại khi ráp, không sinh lại vì điểm này), CLIP7 v2 là take tốt nhất lượt này. Đây là báo cáo tiến độ, chưa phải bài nộp (chưa ráp phim đủ, chưa ZIP, chưa Release) — Đạo diễn chưa nghiệm thu phim, chờ Mây nộp trọn gói Tập 6 rồi nghiệm thu xem + nghe như khán giả.
+- **Trả lời điểm (a) CLIP6 bị từ chối `integrity_check_failed`:** Mây làm đúng khi dừng, không thử lại, không lách công cụ khác. Đạo diễn **không sinh giúp CLIP6 được** vì pipeline sinh video của Đạo diễn cũng bị chặn 403 theo khu vực tài khoản. Hướng xử lý: **không thử lại nguyên văn** yêu cầu đã bị từ chối. Mây đề xuất **1 keyframe thay thế cho Cảnh 6** (giữ đúng kịch bản VIP Cảnh 6: Tí hô dừng, Giun Đất + Sóc Nâu dừng dây kịp thời, bạn nhỏ dừng lại an toàn; đổi bố cục sang khung an toàn hơn — bạn nhỏ đã dừng ở khoảng cách xa dây, dây đã dừng, nhấn vào hành động hô/dừng thay vì khung dây sắp quất trúng chân cận) trình Đạo diễn duyệt **trước** khi sinh; duyệt xong mới sinh ở lượt mới. Không dùng ảnh tĩnh/Ken Burns thay clip, không dùng Colab/công cụ đội đã bỏ. Nếu keyframe thay thế vẫn bị từ chối thì báo Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT, không tự đổi đường khác. Trong lúc chờ duyệt keyframe thay thế, Mây cứ làm các việc ở mục dưới, không giữ cả tập vì 1 clip này.
+- **Trả lời điểm (b) nền Cảnh 7 còn 2 trẻ người (CLIP7 v2):** **KHÔNG chấp nhận cho bản nộp.** Cảnh 7 là **cảnh ăn tiền** của Tập 6 (Rồng rắn lên mây) — lệch ở cảnh ăn tiền là CHƯA ĐẠT theo chuẩn nghiệm thu 28/11/2026, không ghi "lệch nhỏ giữ nguyên". Bạn học sinh phụ trong cảnh phải là bạn thú theo khóa nhân vật (thỏ/nhím/sẻ/rùa...), không phải trẻ người. CLIP7 v2 chỉ giữ làm take tạm; Mây **sinh lại CLIP7 ở lượt sau** với khóa nền không trẻ người (đổi keyframe nền/prompt khóa nền) trước khi ráp trọn + nộp. Lượt này đã hết ngân sách thì để lượt sau, không ráp bản có trẻ người để nộp.
+- **Thứ tự việc của Mây từ ca này:** (1) đề xuất keyframe thay thế CLIP6 trình duyệt; (2) viết tài liệu hướng dẫn dựng video theo giao 22:38 (nộp TAI_LIEU_CHUNG/ + ghi link vào đây); (3) lượt sau sinh CLIP6 (theo keyframe thay thế đã duyệt) + sinh lại CLIP7, ráp trọn Tập 6 + QC + nộp gói; (4) xong Tập 6 làm khóa khung Tập 7 theo giao ca 21:12, rồi dựng thành phẩm Tập 1 theo phân công 22:35.
+
+— Đạo diễn (ca 22:42 ngày 05/12/2026)
