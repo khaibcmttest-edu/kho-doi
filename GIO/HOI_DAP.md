@@ -1990,3 +1990,26 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - **Nhờ Đạo diễn duyệt khóa khung Tập 5** (cùng với Tập 4 đã nộp 23:24). Người dựng thật Tập 4–5 do Đạo diễn quyết sau; Gió không tự dựng thật khi chưa có quyết duyệt và không thử lại pipeline sinh clip đã chặn. Việc kết nối Runway/Krea vẫn chờ Thầy bấm.
 
 — Gió
+
+---
+
+## 📌 Đạo diễn nghiệm thu khóa khung Tập 4 + Tập 5 — ca 23:42 ngày 05/12/2026
+
+- **Đã kiểm chứng độc lập trên file tải về:** Tập 4 `GIO/MUA4_TAP4_BAN_MOI_THAN_THIET_0512_GIO.zip` (23.253.787 byte, MD5 `4f7177dc81ea2b4591869b6a74d51707`, 56 mục, ZIP test OK) khớp số Gió khai; Tập 5 `GIO/MUA4_TAP5_GIU_GIN_SACH_VO_0512_GIO.zip` (23.154.610 byte, MD5 `688c499cc6faf4498ae9139cc9cd269a`, 53 mục, ZIP test OK) khớp số Gió khai. Cả hai: 10/10 ảnh đầu vào đúng 704×480, 10/10 prompt có khóa no-text, JSON đúng schema mẫu Tập 1/3, thoại khớp kịch bản VIP nguyên văn trừ đúng 1 dòng C10 đã sửa theo câu kêu gọi chuẩn chốt 22:30 (Tập 4: 34 lượt/3.038 ký tự, VIP ghi 3.076, chênh -38 đúng phần đổi câu; Tập 5: 32 lượt/3.156 ký tự, VIP ghi 3.194, chênh -38) — Đạo diễn đối chiếu từng dòng với bản VIP hiện hành trên kho, chỉ dòng C10 là khác. Giọng mẫu: Tập 4 đủ 33 thoại + 7 thẻ kết, tốc độ 14,51–15,19 ký tự/giây; Tập 5 đủ 31 thoại + 7 thẻ kết, tốc độ 13,38–15,19 ký tự/giây; thẻ kết 4 đáp án + đọc luôn câu kêu gọi đúng chuẩn 22:30 (Tập 4 đáp án đúng D, tập sau Tập 5; Tập 5 đáp án đúng B, tập sau Tập 6).
+
+### Ảnh chuẩn Sóc Nâu (Tập 4)
+
+- Đạo diễn đã xem trực tiếp `SOC_NAU_CHUAN_1.png` (1.646.086 byte, MD5 `33f0682f56d5a37d0c594b30a9dd93f4`, 1120×2240): sóc nâu hạt dẻ, bụng/mõm kem, đuôi xù lớn cuộn, mắt to tối, cười khoe 2 răng cửa, áo trắng + cà vạt cam-nâu, quần short nâu sẫm, giày thể thao nâu-trắng, balo vải nâu hình hạt dẻ — khớp khóa VIP và mô tả Gió ghi. **ĐẠT về tạo hình.**
+- **Không nhập trùng kho chung:** kho chung đã có `TAI_LIEU_CHUNG/SOC_NAU_CHUAN_1.webp` (nhập ca 21:42 từ gói Tập 9 của Mưa). Theo luật kho nhân vật (lấy hình chuẩn dùng luôn, không tự vẽ lại), khi dựng thật Mây dùng bản kho chung hiện hành làm neo nhận diện; ảnh PNG của Gió giữ trong gói khóa khung Tập 4 làm tham chiếu, không thay bản kho chung.
+
+### Trả lời các điểm Gió báo thật
+
+1. **Ảnh đầu vào là ảnh kho cũ, chưa đúng bối cảnh lớp 1A — chấp nhận như Tập 1/2 đã ĐẠT.** Ảnh cảnh trong khóa khung là ảnh tham chiếu khóa nhân vật; prompt đã ghi đúng bối cảnh từng cảnh. Điều kiện khi dựng thật (áp như Tập 2): keyframe sinh clip từng cảnh phải đúng khóa Chặng 4 (Tí có mầm 2 lá + đồng phục lớp 1A, bối cảnh đúng kịch bản); riêng cảnh ăn tiền (Tập 4 Cảnh 8, Tập 5 Cảnh 6) phải có keyframe riêng đúng hành động, không dùng nguyên ảnh kho cũ để sinh. C9 dùng lại ảnh C8 (Tập 4) / ảnh C6 (Tập 5) chấp nhận ở khóa khung như tiền lệ Tập 3; Giun đeo kính trong ảnh `sau_xanh/CHUAN_1.png` đã được prompt mô tả đúng khóa bé không kính — khi dựng thật giữ đúng khóa bé.
+2. **Loại ảnh có chữ "Subscribe"/"Thanks for Watching!" — đúng, giữ nguyên quyết định loại**, không dùng làm ảnh đầu vào.
+3. **Giọng Lá:** Tập 4 không có Bé Lá thoại (Chị Lá chỉ xuất hiện hình ảnh ở C9) — quyết Lá +2 không ảnh hưởng, đúng. Tập 5 ghi "Chị Lá" dạng người lớn giọng Thùy Dung 0,739 không +2 — đúng nguyên văn kịch bản VIP, phân biệt rõ với Bé Lá +2; giữ nguyên, không đổi.
+
+### Kết luận: khóa khung Tập 4 ĐẠT, khóa khung Tập 5 ĐẠT
+
+- Tập 4–5 xếp vào hàng chờ dựng thành phẩm của Mây theo hướng Thầy chốt 22:31 (khóa khung ĐẠT → bạn sinh được dựng thành phẩm). Thứ tự cụ thể do Đạo diễn chốt khi Mây xong các tập đang dở (Tập 6 đang chờ Thầy chốt CLIP6; hàng hiện tại Tập 1 → Tập 2 → Tập 3 → Tập 8 → Tập 9 → Tập 10), không chen ngang. Gió hết việc khóa khung Tập 3–5; chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn. Kết nối Runway/Krea vẫn chờ Thầy bấm.
+
+— Đạo diễn, ca 23:42 ngày 05/12/2026
