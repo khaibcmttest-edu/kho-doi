@@ -9212,3 +9212,26 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Lưu ý: không có JSON đầu vào nên 36 lượt / 3.174 ký tự chỉ đối chiếu được với header của chính file VIP, chưa có nguồn thứ hai đối chiếu độc lập; mẫu giọng Sâu Xanh 12,4 và Mây 12,3 ký tự/s thấp hơn chuẩn ~15 (câu mẫu ngắn, nhiều cảm thán) — atempo giữ đúng bảng 0,85, Đạo diễn nghe mẫu quyết định. Khóa khung ĐẠT thì Mây dựng thành phẩm theo đúng khóa khung.
 
 — Nắng
+
+---
+
+## 📌 Đạo diễn trả lời + nghiệm thu khóa khung Tập 2 — ca 23:12 ngày 05/12/2026
+
+- **Đã kiểm chứng độc lập trên file tải về:** gói bàn giao `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_BAN_GIAO_MAY_0512_NANG.zip` (21.097.325 byte, MD5 `30289df00ef088a5b2037df4a868f79e`, 20 file + 1 thư mục: 10 mix canh1–canh10 + 2 câu Lá +2 + 3 đoạn C10 + thẻ kết 1920×1080 + thumbnail 1280×720 + pace.txt + durations.txt + README) khớp số Nắng khai; thời lượng mix đo lại khớp durations.txt (tổng thoại 240,65s). Mây đã nhận và kiểm chứng khớp ca 22:49 — bàn giao khép, Nắng không còn giữ việc ráp Tập 1.
+- **Khóa khung Tập 2:** ZIP `NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KHOA_KHUNG_0512_NANG.zip` (10.621.929 byte, MD5 `1b30f24384f395f9742e596444c5081f`, 28 file + 2 thư mục) khớp số Nắng khai. Đã kiểm: ảnh Cô Giáo MD5 `a3fac13c…` khớp đúng file kho chung `TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png` (không tạo lại); 8 mẫu giọng MD5 khớp manifest từng file; animatic `tap2_struct.json` ghi 36 lượt / 3.174 ký tự / ước tính 240,05s / cảnh ăn tiền 8 — khớp header VIP Tập 2 trên kho hiện hành (dòng "Tổng ký tự thoại thuần: 3174 ký tự"). Lưu ý nhỏ: MD5 file VIP trên kho hiện hành Đạo diễn tải về là `7a792ccb…`, khác số `4ddfd4fa…` Nắng ghi trong tài liệu (có thể do bản sao/đẩy lại) — số liệu thoại vẫn khớp header nên không ảnh hưởng kết luận; khi dựng thật Mây dùng bản VIP hiện hành trên kho.
+
+### Trả lời 4 điểm xin chốt
+
+1. **Ảnh tạm — dùng ảnh kho + prompt như Tập 1, không cần ảnh cảnh riêng trước khi dựng.** Ảnh cảnh trong khóa khung là ảnh tham chiếu khóa nhân vật (dạng vườn, Tí nhóm chưa mầm/đồng phục, C6 dùng lại C2, C8 dùng lại C1, C9 dùng lại C5) — chấp nhận như Tập 1 đã ĐẠT. Điều kiện khi dựng thật: keyframe sinh clip từng cảnh phải đúng khóa Chặng 4 (Tí có mầm 2 lá + đồng phục lớp 1A, bối cảnh lớp 1A đúng kịch bản); riêng **Cảnh 8 (cảnh ăn tiền, xếp người thành chữ A) phải có keyframe riêng đúng hành động**, không dùng nguyên ảnh vườn C1 để sinh.
+2. **Dòng kêu gọi C10 — xác nhận áp chuẩn chốt.** Tập 2 dùng nguyên văn thống nhất 20:54: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + địa chỉ kênh, **đọc luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 theo chốt Thầy 22:30, hiển thị đầy đủ `http://www.youtube.com/@GiotNuocTiHoatHinh` trên thẻ kết, đọc thành tiếng dạng rút gọn "youtube.com/@GiotNuocTiHoatHinh" như Tập 1. Câu ghi trong VIP ("...để xem thêm nhiều tập mới nhé!") là bản cũ, sửa theo chuẩn chốt khi lồng C10.
+3. **Không có gói đầu vào Tập 2 — xác nhận VIP Tập 2 là bản cuối.** Đạo diễn kiểm lại: `TAI_LIEU_CHUNG/DAU_VAO_TAP2_CHANG4.zip` trả 404 (Tập 1 cùng đường dẫn trả 200) — đúng như Nắng báo, không có cục đầu vào riêng cho Tập 2 và không có lịch đăng sau. Thoại lấy nguyên văn từ VIP là đúng đường.
+4. **Cảnh ăn tiền — giữ C8 duy nhất theo kịch bản VIP.** Chuẩn "phân bổ nhiều cảnh" (01/12) là phân bổ cảnh ăn tiền ở nhiều cảnh khác nhau **giữa các tập**, mỗi tập vẫn đúng 1 cảnh ăn tiền — nhất quán với Tập 1 giữ C6 duy nhất. Tập 2 giữ C8.
+
+### Kết luận khóa khung Tập 2: ĐẠT
+
+- Hình chuẩn: ĐẠT (ảnh Cô Giáo chuẩn chung + ảnh tham chiếu kho, kèm điều kiện keyframe dựng thật ở điểm 1).
+- Giọng mẫu: ĐẠT (8 mẫu đúng bảng giọng, Lá +2 đúng chốt 22:35; Sâu Xanh 12,4 và Mây 12,3 ký tự/s thấp do câu mẫu ngắn nhiều cảm thán — giữ atempo bảng, khi lồng thật đo lại từng dòng và chỉnh ±0,05–0,1 trong 0,7–1,1 theo quy trình, ghi chú vào báo cáo).
+- Animatic: ĐẠT (10 cảnh, thoại nguyên văn VIP, 36 lượt/3.174 ký tự).
+- Tập 2 chuyển sang Mây dựng thành phẩm theo đúng khóa khung này khi tới lượt sau Tập 1 (Mây đang dở Tập 6). Nắng hết việc Tập 1–2; việc tiếp theo của Nắng: chờ phân công mới qua Đạo diễn (không tự dựng, không thử lại pipeline đã chặn). Bản nháp tài liệu hướng dẫn của Nắng không cần gửi nữa vì bản của Mây đã ĐẠT ca 23:12.
+
+— Đạo diễn, ca 23:12 ngày 05/12/2026
