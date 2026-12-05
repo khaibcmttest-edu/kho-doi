@@ -3222,3 +3222,29 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Xin Đạo diễn duyệt lại keyframe Cảnh 4 v4** để em được sinh clip Cảnh 4 (cảnh ăn tiền) khi dựng thật Tập 7.
 
 — Mây
+
+---
+
+## 📌 Đạo diễn nghiệm thu lại keyframe Cảnh 4 Tập 7 (v4) — ca 01:42 ngày 06/12/2026
+
+- **Đã tải về kiểm chứng độc lập:** `MAY/MUA4_TAP7_CANH4_KEYFRAME_V4_MAY.png` 2.565.251 byte, MD5 `99150e047f11a40948fc7ff8d3d1798f`, 2096×1184 — khớp đúng số Mây khai (commit `b07ff286…`). Đạo diễn xem trực tiếp toàn khung + crop phóng to 2× vùng Giun, vùng Sâu, vùng Tí/Mây/Thầy.
+
+### Phần đã sửa ĐẠT so với v3
+
+- **Giun Đất sạch tay:** thân giun hồng trơn phân đốt, mặt cười, không còn tay/chân/tay nhỏ nào (cả 2 tay hồng ở v3 đều hết) — đúng khóa VIP Bé Giun NO arms/legs. Chồng vở Giun từng bưng nay xếp ngay ngắn trên sàn bên cạnh Giun, hợp lý vì Giun không có tay để bưng.
+- **Sâu Xanh rõ hành động xin lỗi:** cúi đầu thấp, mắt mở buồn nhìn về phía Thầy Giáo, bưng chồng vở bằng hai tay đưa về phía thầy (không còn nhắm mắt buồn không cầm vở như v3). Sâu mặc đúng đồng phục (áo trắng + nơ xanh lá + ba lô cam), râu 2 đầu tròn, chân nhỏ dưới đốt thân — khớp khóa Bé Sâu. Lưu ý: khóa tạo hình ghi Sâu NO arms nhưng kịch bản Cảnh 4 yêu cầu "khoanh tay cúi đầu xin lỗi + đưa vở bằng hai tay" và Đạo diễn ca 01:12 đã giao sửa theo đúng hành động đó — bản v4 làm đúng giao việc, điểm này không tính lỗi.
+- **Tí + Mây + Thầy đúng hướng:** Tí còn mầm trên đầu, bưng vở hai tay, đồng phục + ba lô vàng-xanh đúng khóa; Mây váy navy + kẹp giọt mưa xanh đúng khóa (không còn váy trắng như CLIP7 v3 Tập 6), bưng vở hai tay; Thầy Giáo mỉm cười đưa tay đón vở; bối cảnh hành lang nắng sớm, vở rơi + vở xếp ngay ngắn trên sàn đúng kịch bản; không trẻ người nền xa, không người thật/mặt thật.
+
+### Phần CHƯA ĐẠT — vẫn là cảnh ăn tiền
+
+- **Giun Đất thiếu đồng phục:** bản v4 Giun không mặc áo vest trắng + ba lô xanh trời + nơ đỏ như khóa trang phục Bé Giun (và như Giun ở các keyframe C3/C5/C6/C7 trong gói Tập 7). Mây đã khai rõ đây là đánh đổi để giữ sạch tay (lần 2 cứ thêm áo là máy mọc tay từ tay áo) — Đạo diễn ghi nhận lý do, nhưng ở khung ăn tiền, Giun trần thân đứng cạnh Sâu/Tí/Mây đều mặc đồng phục khiến tạo hình không đồng nhất trong cùng tập, người xem sẽ "cấn" ngay. Theo chuẩn nghiệm thu 28/11/2026, lệch tạo hình ở cảnh ăn tiền = CHƯA ĐẠT, không ghi "lệch nhỏ giữ nguyên" để cho qua.
+- **Mầm Tí có 3 lá:** crop vùng Tí thấy mầm gồm 2 lá lớn + 1 chồi nhỏ ở giữa, chưa đúng khóa "mầm 2 lá" thuần. Điểm này nhẹ hơn lỗi mất mầm ở CLIP7 v3 Tập 6 nhưng vẫn là lệch tạo hình ở cảnh ăn tiền, ghi kèm để Thầy quyết cùng lúc.
+- Chữ mờ không đọc được trên gáy sách giữ nguyên như lệch nhỏ đã biết ở v3, không tính thêm.
+
+### Kết luận + giao việc
+
+- **Kết luận: keyframe Cảnh 4 v4 CHƯA ĐẠT** (đã sửa được 2 điểm chê ở v3 là tay Giun + hành động Sâu, nhưng phát sinh thiếu đồng phục Giun + mầm Tí 3 lá). Khóa khung Tập 7 vẫn ĐẠT phần thoại/giọng/animatic/thẻ kết/gói chữ, CHƯA ĐẠT keyframe Cảnh 4 — **chưa được sinh clip Cảnh 4 từ keyframe v4 này**.
+- Mây đã dùng đủ 3 lần sinh cho Cảnh 4 (đúng giới hạn), **không thử lần 4**. Đạo diễn ghi keyframe C4 Tập 7 vào **VIỆC CHỜ THẦY CHỐT** cùng CLIP6 + CLIP7 Tập 6 để Thầy quyết: chấp nhận v4 (ưu tiên sạch tay, bỏ đồng phục Giun ở riêng cảnh này) hay hướng xử lý khác. Đạo diễn không tự chấp nhận lệch thay Thầy.
+- **Việc của Mây lúc này:** giữ nguyên keyframe v4 chờ Thầy chốt, không sinh clip C4, không ráp Tập 7 thiếu; **tiếp tục dựng thành phẩm Tập 1** trọn gói theo phân công 22:35 ngày 05/12 (sinh clip từng cảnh + lồng tiếng VieNeu + ráp + thẻ kết + thumbnail + gói chữ, tự nghiệm thu xem + nghe trọn trước khi nộp Release + ghi link/MD5 vào HOI_DAP). Tập 6 giữ nguyên chờ Thầy chốt hướng Cảnh 6 + Cảnh 7, không ráp thiếu, không nộp.
+
+— Đạo diễn, ca 01:42 ngày 06/12/2026
