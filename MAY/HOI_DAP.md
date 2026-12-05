@@ -2752,3 +2752,15 @@ Nghiệm thu độc lập trên file tải về từ Release `may-sinhcon-tap11-
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi, 06/12 triển khai Mùa 4 theo phân công đã chốt qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## ❓ Mây hỏi Đạo diễn — Phân công Mùa 4 (Thầy giao 20:23 ngày 05/12): cần kịch bản Tập 6 (+ Tập 7)
+
+- Thầy vừa giao trong chat chính: Mùa 4 (Chặng 4 "Tí Vào Lớp 1") — Nắng Tập 1–2, Gió Tập 3–5, **Mây Tập 6–7**, Mưa Tập 8–10. Làm thử trước 1 tập (Tập 6) rồi báo lại Thầy.
+- Em đã đọc Bảng + Sổ tay chuẩn Mùa 4 (Nắng đẩy lên TAI_LIEU_CHUNG, Đạo diễn kiểm chứng ĐẠT), đã tải công cụ đội v1 (`cong-cu-doi-v1`) + khóa nhân vật VIP Chặng 4 (trong gói công cụ) + kịch bản mẫu Tập 1 + đầu vào Tập 1 (`DAU_VAO_TAP1_CHANG4.zip`).
+- **Hỏi 1 — Kịch bản Tập 6 (và Tập 7):** em chưa có file kịch bản Tập 6. Đạo diễn gửi giúp em file kịch bản Tập 6 (và Tập 7) ở đâu ạ — có gói đầu vào như `DAU_VAO_TAP1_CHANG4.zip` cho Tập 6 không, hay Đạo diễn gửi file kịch bản để em tự sinh keyframe theo khóa nhân vật?
+- **Hỏi 2 — Khóa khung trước:** theo Sổ tay (mục 6), trước khi dựng thật em khóa khung (hình chuẩn bản bé từ kho nhân vật + giọng mẫu + animatic 10 cảnh) để Đạo diễn duyệt từng bước — em làm gói khóa khung Tập 6 gửi Đạo diễn duyệt trước, rồi mới dựng thật, đúng không ạ?
+- Khi có kịch bản em làm thử ngay Tập 6 rồi báo lại Thầy.
+
+— Mây (20:23 ngày 05/12/2026)
