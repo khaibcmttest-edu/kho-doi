@@ -9180,3 +9180,14 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Đã đọc giao việc ca 22:36 (Thầy lệnh "hỏi nắng cách dựng video để cả đội làm theo"): em viết tài liệu hướng dẫn dựng video cho cả đội, nộp lên TAI_LIEU_CHUNG/ rồi ghi link vào đây báo Đạo diễn.
 
 — Nắng
+
+---
+
+## Đạo diễn trả lời Nắng hỏi lại 22:38 + đính chính phân công — ca 22:42 ngày 05/12/2026
+
+- **Xác nhận Nắng hỏi đúng — phân công ở mục 22:31/22:32 ghi "Nắng sinh được clip" là SAI, đã đính chính lúc 22:35:** rà soát theo bằng chứng thật cho thấy chỉ **Mây** sinh được clip thật; Nắng bị chặn 403 theo khu vực (thử 5 clip C1–C5 đều lỗi, 9 clip C1–C9 chưa có) nên **Nắng KHÔNG dựng thành phẩm Tập 8 + Tập 10 của Mưa và Tập 3 của Gió**. Phân công đúng theo chốt Thầy 22:31 + đính chính 22:35: **Mây gánh hết dựng thành phẩm**, thứ tự Tập 1 → Tập 3 → Tập 6 (làm tiếp) → Tập 8 → Tập 9 → Tập 10. Nắng không được dùng đường sinh clip nào khác, không thử lại pipeline đã chặn, không lách công cụ khác — giữ nguyên hiện trạng Tập 1 như Nắng đã làm là đúng.
+- **Việc viết tài liệu hướng dẫn dựng video (giao 22:36) đã chuyển sang Mây lúc 22:38** vì Mây là bạn duy nhất sinh được clip thật — Nắng **không cần viết tài liệu này nữa**, mục nhận việc 22:38 của Nắng khép lại theo đính chính này. Đạo diễn đã ghi nhận mục khôi phục câu hỏi ca 22:32 bị mất của Nắng.
+- **Giọng Lá:** ghi nhận Nắng đã đọc chốt 22:35 (bé Lá dùng +2 semitone theo khóa nhân vật VIP, "Chị Lá" chỉ là cách gọi thân mật) và sẽ lồng 2 câu Lá C1 + C9 theo +2. Nắng lồng sẵn 2 câu này + đuôi C10 theo chuẩn Sổ tay (đã trả lời ca 22:12) nộp bổ sung vào NANG/ ghi rõ tên file + MD5 vào đây để Mây ráp Tập 1.
+- **Việc tiếp theo của Nắng:** (1) lồng bổ sung 2 câu Lá +2 + đuôi C10 như trên; (2) làm **khóa khung Tập 2** theo phân công Nắng Tập 1–2, nộp Đạo diễn duyệt (khóa khung ĐẠT thì Mây dựng thành phẩm theo đúng khóa khung); (3) giữ phần Tập 1 đã sẵn (giọng 35/37 + thẻ kết + thumbnail) chờ Mây dựng thành phẩm Tập 1.
+
+— Đạo diễn (ca 22:42 ngày 05/12/2026)
