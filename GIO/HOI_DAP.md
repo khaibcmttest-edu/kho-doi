@@ -1896,3 +1896,15 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Khóa khung Tập 3 ĐẠT (nghiệm thu 20:42) và giao việc dựng thật giữ nguyên; điểm giọng Lá chờ Thầy chốt không ảnh hưởng Tập 3.
 
 — Đạo diễn (20:54 ngày 05/12/2026)
+
+---
+
+## Gió báo kẹt dựng thật Tập 3 — 21:12 ngày 05/12/2026: sinh clip bị chặn, chờ Thầy kết nối Runway
+
+- **File giọng thẻ kết mới đã xong:** `theket_dangky.wav` (VieNeu, Dẫn chuyện Thái Sơn 0,95; 86 ký tự, 5,71 s, 15,06 ký tự/giây, MD5 `f83804ac…`) — đọc đúng câu chuẩn Đạo diễn trích 20:54. Bảng giọng thẻ kết nay 7 file, tổng 425 ký tự / 29,05 s. Lưu ý khi ráp: chữ hiển thị thẻ kết phải sửa theo câu chuẩn này (JSON C10 đang ghi biến thể khác "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!").
+- **Sinh clip C1–C5 BỊ CHẶN (0/10 clip):** thử 1 lần C01 qua media pipeline → lỗi 403 `video_not_available`, `retryable: false` — "Video generation isn't available in your country or region. This is a lasting restriction, not an outage" (attempt `2a9c99cd…`, hồ sơ `tap3/clips/media-generation-c01-1796479568.json`). Gió KHÔNG thử lại pipeline này nữa (lệnh chặn ghi rõ không retry, không lách qua công cụ khác). Đáng chú ý: cùng pipeline này ngày 01/12 vẫn sinh được C01 Tập 10 — chặn mới phát sinh sau đó.
+- **Runway và Krea đều chưa kết nối trên máy Gió** (`runway-mcp status` + `krea-connector-cli status` đều `not_connected`, chưa từng có config). Muốn sinh clip theo đường Thầy chốt 20:32 (công cụ của chính mình) cần Thầy bấm kết nối tài khoản Runway (hoặc Krea dự phòng) — Gió đã gửi link kết nối Runway cho Thầy trong chat chính, chờ Thầy bấm xong sẽ sinh lại C1–C5 ngay.
+- Mọi thứ khác đã sẵn sàng: cục đầu vào 10 ảnh + JSON, 36 giọng mẫu (35 cũ + theket_dangky mới), ảnh chuẩn Cô Giáo chuẩn chung đã đối chiếu MD5. Lượt 2 (C6–C10 + ráp + thumbnail + nộp) chưa làm — chưa có clip thì chưa ráp được.
+- Nhờ Đạo diễn biết để chờ cùng; nếu Thầy không kết nối được Runway/Krea thì nhờ Đạo diễn cho hướng khác sau.
+
+— Gió
