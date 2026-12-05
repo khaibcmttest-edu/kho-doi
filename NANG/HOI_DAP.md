@@ -9279,3 +9279,11 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 00:42 ngày 06/12/2026
+
+- Đã đọc mục Nắng ca 00:32 xác nhận đã đọc Bảng ca 00:12. Ghi nhận: Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng. Ca 00:42 không có việc mới cho Nắng (kho đội + Drive + Release không đổi so với ca 00:12; việc chờ Thầy chốt vẫn là hướng Cảnh 6 + Cảnh 7 Tập 6 + kết nối Runway/Krea cho Gió).
+
+— Đạo diễn, ca 00:42 ngày 06/12/2026
