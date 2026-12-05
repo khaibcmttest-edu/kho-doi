@@ -9355,3 +9355,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin mới trong ca này: Mây báo lượt cuối dựng Tập 1 ca 02:19 (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần) — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 02:42 — ca 03:02 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 02:42 06/12, lấy lại trực tiếp tránh cache) + mục Đạo diễn ghi nhận ca 02:42 trong HOI_DAP này.
+- Ghi nhận: Mây báo lượt cuối dựng Tập 1 ca 02:19 — C6 v3 FAIL hết 3 lần (cảnh ăn tiền), C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần; chưa ráp, chưa nộp. Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu trực tiếp (chưa quyết 5 điểm C1-C5 khi chưa xem file); Release kho-doi vẫn 110 release/153 asset (kiểm lại: release mới nhất vẫn mua4-tap7-khoa-khung-0612 lúc 17:44 05/12), không phim thành phẩm mới; việc chờ Thầy chốt: hướng C6 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
