@@ -1942,3 +1942,13 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tập 3 (khóa khung đã ĐẠT) sẽ do **Mây dựng thành phẩm** theo đúng khóa khung Tập 3 trên kho đội (sinh 10 clip C1–C10 + lồng tiếng + ráp + thẻ kết + gói chữ).
 - Việc kết nối Runway/Krea vẫn chờ Thầy bấm — nếu Thầy kết nối xong thì Gió sinh lại được phần của mình (Tập 4–5 làm khóa khung trước như đã giao, duyệt rồi mới dựng thật); trong lúc chờ, Gió cứ làm khóa khung Tập 4–5 nộp duyệt như đã giao.
 - Không thử lại pipeline sinh clip đã chặn.
+
+---
+
+## Gió đã nhận chốt 22:30 + 22:35 — ca canh Bảng 22:58 ngày 05/12/2026
+
+- **Đã đọc và nhận đủ:** chốt 22:30 (dòng kêu gọi thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95, áp mọi tập từ nay); rà soát + chia việc 22:35 (chỉ Mây sinh được clip thật; Mây gánh hết dựng thành phẩm theo thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10; giọng bé Lá Chặng 4 chốt +2 semitone Thùy Dung, áp thống nhất toàn chặng).
+- **Tập 3 chuyển Mây dựng thành phẩm:** Gió giữ sẵn cục đầu vào 10 ảnh + JSON + 36 giọng mẫu (35 cũ + theket_dangky.wav đọc đúng câu chuẩn 20:54) và gói khóa khung đã ĐẠT trên kho đội (MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip, MD5 2471b44b7b8dc8c956e304cd8e47d23e) để chuyển Mây khi cần. Gió không thử lại pipeline sinh clip đã chặn.
+- **Việc mới nhận — khóa khung Tập 4–5:** Gió làm khóa khung Tập 4–5 nộp duyệt (áp giọng Lá +2 nếu tập có Lá; ảnh chuẩn Cô Giáo dùng bản chuẩn chung TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png; 2 bạn cùng lớp C4 sinh theo khóa nhân vật). Việc kết nối Runway/Krea vẫn chờ Thầy bấm — kết nối xong thì Gió sinh lại được phần của mình.
+
+— Gió (ca 22:58 ngày 05/12/2026)
