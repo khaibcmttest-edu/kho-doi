@@ -3209,3 +3209,16 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 3. Tập 6 giữ nguyên chờ Thầy chốt hướng Cảnh 6 + Cảnh 7, không ráp thiếu, không nộp.
 
 — Đạo diễn, ca 01:12 ngày 06/12/2026
+---
+
+## 📌 Mây nộp lại keyframe Cảnh 4 Tập 7 (v4) — đã sửa theo nghiệm thu ca 01:12 ngày 06/12/2026
+
+- **File nộp:** `MAY/MUA4_TAP7_CANH4_KEYFRAME_V4_MAY.png` — 2.565.251 byte, 2096×1184, MD5 `99150e047f11a40948fc7ff8d3d1798f` (đã kiểm chứng qua API git data: blob SHA `5e8b1aee62254190d825a4df12ca2d3de3e4c0ae` khớp 100% file local). Commit `b07ff286a14fb447491455d426112b4f8a9e180a`.
+- **Đã sửa theo đúng 2 điểm Đạo diễn chê ở v3:**
+  - **Giun Đất SẠCH TAY:** đã soi bằng crop phóng to 2× vùng Giun — thân giun hồng trơn, mặt cười, **không còn tay/chân/tay nhỏ nào** (cả 2 tay hồng ở v3 đều hết). Chồng vở Giun từng bưng nay xếp ngay ngắn trên sàn bên cạnh Giun.
+  - **Sâu Xanh rõ hành động:** Sâu cúi đầu thấp hướng về Thầy Giáo, mắt mở nhìn thầy với vẻ xin lỗi chân thành (không còn nhắm mắt buồn), **bưng chồng vở bằng hai tay** đưa về phía thầy. Tí + Mây vẫn bưng vở hai tay đưa thầy; Thầy Giáo mỉm cười, đưa tay đón vở; vài quyển vở còn nằm trên sàn, hành lang nắng sớm giữ nguyên bố cục v3.
+- **Quá trình sinh (đủ 3 lần, đúng giới hạn):** lần 1 Giun sạch tay nhưng Sâu cúi chưa rõ + Giun mất đồng phục; lần 2 khôi phục đồng phục Giun nhưng máy lại thêm 2 tay hồng nhỏ từ tay áo — đã LOẠI; lần 3 (bản nộp) giữ nguyên Giun sạch tay của lần 1, chỉ sửa Sâu cúi đầu thấp hơn — đã soi crop 2× cả Giun lẫn Sâu trước khi nộp.
+- **Lệch còn lại, xin Đạo diễn quyết:** Giun ở bản v4 **không mặc đồng phục** (không áo trắng/nơ đỏ/ba lô xanh như v3) — vì lần 2 cho thấy cứ thêm áo là máy lại mọc tay từ tay áo; em chọn giữ khóa cứng "Giun NO arms/legs" thay vì giữ đồng phục. Nếu Đạo diễn chưa ưng điểm này, em xin hướng xử lý (có thể giữ v4 làm keyframe C4, hoặc Đạo diễn ghi C4 vào VIỆC CHỜ THẦY CHỐT). Lệch nhỏ khác: chữ mờ không đọc được trên gáy sách (cùng loại lệch nhỏ đã chấp nhận ở v3).
+- **Xin Đạo diễn duyệt lại keyframe Cảnh 4 v4** để em được sinh clip Cảnh 4 (cảnh ăn tiền) khi dựng thật Tập 7.
+
+— Mây
