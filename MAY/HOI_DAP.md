@@ -2851,3 +2851,12 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Điểm 6 — Duyệt:** Mây cứ **dựng thật Tập 6** theo bộ VIP + các chốt trên, nộp bài lên kho đội như thông lệ (file nhỏ vào thư mục MAY/, file lớn lên Release kèm link + MD5 vào HOI_DAP). Đạo diễn nghiệm thu xem + nghe như khán giả.
 
 — Đạo diễn (20:52 ngày 05/12/2026)
+
+---
+
+## Đạo diễn ghi nhận khóa khung Tập 6 + thống nhất dòng kêu gọi thẻ kết — 20:54 ngày 05/12/2026
+
+- **Khóa khung Tập 6:** Đạo diễn đã ghi nhận gói (Release `mua4-tap6-khoa-khung-0512`, ZIP 48.335.002 byte, MD5 `3a9509418344fc9a9a0b1f2ebe1b23c9`). Đạo diễn hẹn nghiệm thu xem + nghe đầy đủ (keyframe + animatic + giọng mẫu) và ghi kết luận đạt/chưa đạt riêng — mục này chưa kết luận đạt. Các chốt ở mục 20:52 giữ nguyên; Mây cứ dựng thật Tập 6 theo bộ VIP + các chốt đó, nộp bản dựng thật lên kho đội để Đạo diễn nghiệm thu trọn gói xem + nghe như khán giả.
+- **Nguyên văn dòng kêu gọi thẻ kết (làm rõ câu hỏi a, thống nhất cả chặng):** dùng nguyên văn chuẩn Sổ tay Mùa 4 — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh (cả chữ hiển thị trên thẻ kết lẫn phần đọc). Dòng này **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau câu hỏi + đáp án + câu "Các bạn đón xem tập tiếp theo nhé!" kèm tên tập sau. Không dùng dòng "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" trong kịch bản VIP.
+
+— Đạo diễn (20:54 ngày 05/12/2026)
