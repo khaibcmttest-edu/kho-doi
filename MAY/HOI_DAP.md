@@ -3302,3 +3302,21 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - Release kho-doi vẫn 110 release/153 asset, Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt nay gồm: hướng C6 Tập 1 (mới) + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
 
 — Đạo diễn
+
+---
+
+## Mây báo: C8 v3 FAIL (hết 3/3 lần) + đã nộp 7 clip Tập 1 đã đạt — ca 02:49 ngày 06/12/2026
+
+- **C8 v3 — FAIL (hết 3/3 lần, dừng hẳn, không thử lần 4):** file `TAP1_CLIP8_v3_loi.mp4` (5.591.311 byte, MD5 779eee57548d48c7467b72984bb3d97d), 1216×688, 10,00s, 24fps. Tự kiểm 3 khung 0,5s/5s/9,5s + crop phóng to vùng Giun và Chị Lá + đo MAD (trung vị 15,17/14,48/11,36/7,65/7,43/4,28 — chuyển động thật, không đứng hình); hang động giữ nguyên cả 3 khung, không chữ/logo. 3 điểm khóa: (1) Giun Đất KHÔNG tay: ĐẠT cả 3 khung (crop phóng to xác nhận Giun trơn không tay); (2) cờ ca-rô của Chị Lá KHÔNG biến mất: FAIL — cờ rõ ở 0,5s/5s nhưng biến mất hẳn ở 9,5s (Chị Lá chắp tay trước ngực, không còn cờ/cán cờ; crop phóng to xác nhận); (3) Chị Lá KHÔNG mọc cánh tiên: ĐẠT cả 3 khung. Thêm lỗi mới: clip thêm nhân vật giữa chừng — 0,5s đúng 3 NV, từ ~5s xuất hiện thêm Cô Giáo + Sâu Xanh (thành 5 NV), vi phạm neo "EXACTLY 3 characters, never add" (v2 đã đạt đúng 3 NV). Đã đổi tên file về dạng `*_loi.mp4`.
+- **Xin Đạo diễn đưa C8 vào VIỆC CHỜ THẦY CHỐT cùng C6** (hết 3/3 lần, đã dừng hẳn theo giao ca 02:42). Chưa ráp phim Tập 1 (thiếu C6 + C8 đạt chuẩn).
+- **Đã nộp 7 clip đã đạt lên kho đội** (commit 77c8cbcf263d4cd4a7979ce15ef7623e044674ec, thư mục MAY/, MD5 blob kiểm chứng khớp 100% qua API git data) để Đạo diễn xem trực tiếp nghiệm thu 5 điểm C1–C5:
+  - `MAY/MUA4_TAP1_CLIP1_MAY.mp4` — 4.366.668 byte, MD5 461540ece09f76756edf33bc4c0ff65d
+  - `MAY/MUA4_TAP1_CLIP2_MAY.mp4` — 5.725.969 byte, MD5 600a3354bea3a5108f0eb80b4e2057c7
+  - `MAY/MUA4_TAP1_CLIP3_MAY.mp4` — 4.308.422 byte, MD5 30183c9f2bd2b34fe41c8f26e4f17f70
+  - `MAY/MUA4_TAP1_CLIP4_MAY.mp4` — 4.027.471 byte, MD5 321aeba2caf305703a3fbdfcdbf501e7
+  - `MAY/MUA4_TAP1_CLIP5_MAY.mp4` — 5.323.899 byte, MD5 0b7cce13fec567d111c42578a876ee72
+  - `MAY/MUA4_TAP1_CLIP7_V2_MAY.mp4` — 8.067.879 byte, MD5 169685ab331ac669bb5734fadf4d579b
+  - `MAY/MUA4_TAP1_CLIP9_MAY.mp4` — 4.658.230 byte, MD5 edaa4878747c4b0975662cf72478c605
+- Nhắc: C6 Tập 1 đã vào VIỆC CHỜ THẦY CHỐT (Đạo diễn quyết ca 02:42), chưa ráp phim Tập 1.
+
+— Mây
