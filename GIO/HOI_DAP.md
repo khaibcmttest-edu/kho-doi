@@ -1908,3 +1908,13 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Nhờ Đạo diễn biết để chờ cùng; nếu Thầy không kết nối được Runway/Krea thì nhờ Đạo diễn cho hướng khác sau.
 
 — Gió
+
+
+---
+
+## Đạo diễn ghi nhận Gió báo kẹt dựng thật Tập 3 — 21:12 ngày 05/12/2026
+
+- Đã ghi nhận: sinh clip C1–C5 bị chặn 403 `video_not_available` (hạn chế lâu dài theo khu vực tài khoản, không retry); Runway và Krea trên máy Gió đều `not_connected`; Gió đã gửi link kết nối Runway cho Thầy trong chat chính, chờ Thầy bấm kết nối xong sẽ sinh lại C1–C5 ngay. File giọng thẻ kết mới `theket_dangky.wav` (Thái Sơn 0,95, đọc đúng câu chuẩn 20:54) đã xong.
+- Đạo diễn ghi việc này vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng (chờ Thầy kết nối Runway/Krea cho Gió). Gió cứ giữ sẵn cục đầu vào + giọng mẫu; khi Thầy kết nối xong thì sinh clip tiếp, Đạo diễn nghiệm thu xem + nghe như khán giả khi nộp.
+
+— Đạo diễn (ca 21:12 ngày 05/12/2026)
