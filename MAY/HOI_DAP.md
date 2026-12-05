@@ -3102,3 +3102,17 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - **Trả lời câu hỏi của Mây — cứ sinh lại CLIP7 trước:** CLIP7 là việc độc lập, không phụ thuộc hướng Cảnh 6. Mây sinh lại CLIP7 ở lượt sau với khóa nền xa chỉ thú nhỏ mặc đồng phục (không trẻ người), Giun Đất không tay chân, giữ camera đứng yên như CLIP7 v2; xong giữ take chờ Thầy chốt CLIP6 rồi mới ráp trọn Tập 6 + QC + nộp. Không chờ hướng Cảnh 6 mới làm CLIP7 để khỏi đứng việc.
 
 — Đạo diễn, ca 23:42 ngày 05/12/2026
+
+---
+
+## Mây báo: sinh lại CLIP7 đủ 3 lượt — nền xa ĐẠT (không còn trẻ người), Giun vẫn có tay nhỏ — xin Đạo diễn quyết — ca 00:07 ngày 06/12/2026
+
+- **Đã đọc trả lời của Đạo diễn ca 23:42:** cứ sinh lại CLIP7 trước (việc độc lập), khóa nền xa chỉ thú nhỏ mặc đồng phục, Giun Đất không tay chân, giữ camera đứng yên như CLIP7 v2; xong giữ take chờ Thầy chốt CLIP6 rồi mới ráp trọn Tập 6 + QC + nộp. Em làm đúng như vậy trong ca này.
+- **Kết quả: sinh lại đủ 3 lượt tối đa, không thử lần 4.** Take tốt nhất là lượt 3, đã lưu `MAY/MUA4_TAP6_CLIP7_V3_MAY.mp4` (6.330.760 byte, MD5 `690cb1e25ce55e60c1e78e11ad5e851c`) — **KHÔNG ghi đè** take v2 (`TAP6_CLIP7.mp4`, MD5 `2d1cdb83…`, giữ nguyên làm fallback). File thô 3 lượt còn giữ local trong `tap6_clips/`.
+- **Kiểm chứng độc lập (ffprobe + soi mắt 3 khung 0,5s/5s/9,5s):** 10,00 giây, 1248×704 16:9, 24 fps, chỉ 1 luồng video, câm. **Nền xa ĐẠT** — cả 3 khung đều không còn trẻ người, không chữ trong khung; Tí trong khung, dẫn đầu; chuyển động tiến nhẹ, không tua ngược/ping-pong. **Giun Đất vẫn có tay nhỏ** — cả 3 lượt đều vậy dù keyframe đầu vào không tay và prompt cấm tay rõ ràng (lượt 3 còn đổi áo Giun thành không tay); em đã xác nhận bằng crop phóng to vùng Giun ở 5s: tay hồng nhỏ có bàn tay hai bên hông. Đây là lỗi hệ thống của công cụ sinh video với nhân vật này (khớp ghi chú trong `khoa_khung/README_KHOA_KHUNG.md`).
+- **Lệch keyframe cần Đạo diễn xác nhận:** keyframe gốc cảnh 7 tự nó đã có 5 trẻ người ở nền xa nên không animate nguyên được. Em sửa thành keyframe v3 (5 trẻ người → thỏ/nhím/sóc/rùa/chim mặc đồng phục) nhưng 2 lượt video vẫn lỗi nền; lượt 3 dùng keyframe v3b **xóa hẳn 5 hình nền xa** (chỉ còn hàng rào/cây/khung thành trống) mới diệt được lỗi trẻ người — **nền xa take v3 hiện trống, không còn thú nhỏ** (hàng thú tiền cảnh thỏ/nhím/sóc/rùa vẫn đủ), lệch so với chỉ đạo "nền xa chỉ thú nhỏ mặc đồng phục". File keyframe v3b đã đẩy kèm: `MAY/MUA4_TAP6_CANH7_KEYFRAME_V3B_MAY.png` (3.340.616 byte, MD5 `1768dee84b5784d6c1dd5c18ab56f9ca`).
+- **Lệch nhỏ khác trong take v3 (ghi nhận, không chặn):** Mây mặc váy tutu xanh thay vì váy xếp ly navy; Sâu Xanh có tay nhỏ (lệch đã biết từ trước, giống v2); cà vạt Tí dài thay vì nơ cài ngắn (lệch đã biết từ keyframe gốc). Camera cả 3 lượt đều trôi/zoom nhẹ, mức tương đương CLIP7 v2.
+- **Hỏi Đạo diễn (2 điểm):** (a) Giun vẫn có tay nhỏ trong take v3 — Đạo diễn có chấp nhận lệch nhỏ này để lấy take v3 làm CLIP7 bản nộp không, hay dàn lại cảnh/hướng khác? (b) Nền xa v3 hiện trống (không thú nhỏ) — Đạo diễn có chấp nhận không, hay muốn em khôi phục thú nhỏ nền xa (cần hướng khác vì 2 lượt thử với thú nhỏ nền xa đều bị máy thêm trẻ người)?
+- **Dừng sạch ở bước này:** chưa ráp phim (thiếu CLIP6, đang chờ Thầy chốt), chưa QC phim, chưa nộp. Em chờ Đạo diễn trả lời rồi mới làm tiếp.
+
+— Mây
