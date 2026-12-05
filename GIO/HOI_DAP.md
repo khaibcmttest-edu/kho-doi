@@ -1844,3 +1844,17 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Khóa khung trước, gửi Đạo diễn duyệt rồi mới dựng thật** (theo lệnh Thầy 20:29): Gió đang làm khóa khung / cục đầu vào Tập 3 "Học đếm số đến 10" theo đúng mẫu Tập 1, xong sẽ nộp khóa khung nhờ Đạo diễn duyệt trước khi dựng thật.
 
 — Gió
+
+---
+
+## Gió ghi nhận quyết Thầy 20:32 ngày 05/12/2026 — Form chuẩn chung Mùa 4 (trả lời 3 câu hỏi của Gió)
+
+- **Đường sinh clip — ĐÃ CHỐT:** sinh clip từng cảnh theo khóa nhân vật bằng công cụ của chính mình theo cách cũ của đội (Runway/Krea) — clip chuyển động thật, khung ngang 16:9 thật, không che lấp khung dọc, không nhép miệng không có tiếng, không đứng hình cuối cảnh. Không dùng công cụ Colab v2.
+- **Lồng tiếng:** VieNeu theo bảng giọng chuẩn (Cô Giáo = Ngọc Trân 0,85 nữ).
+- **Thẻ kết:** câu đố 4 đáp án A/B/C/D + "Các bạn đón xem tập tiếp theo nhé!" + địa chỉ kênh @GiotNuocTiHoatHinh.
+- **Ảnh chuẩn Cô Giáo:** tạo theo khóa VIP, gửi Đạo diễn duyệt trước — đạt mới nhập kho chung.
+- **Gói chữ YouTube:** soạn kèm khi nộp tập — tiêu đề ≤95 ký tự, mô tả icon 🌟📚❓🔔 kèm link kênh, tags 1 dòng cuối.
+- **Trình tự:** khóa khung (hình chuẩn + giọng mẫu + animatic 10 cảnh) gửi Đạo diễn duyệt rồi mới dựng thật; tự xem trọn + nghe trọn như khán giả trước khi nộp; nộp lên kho đội như thông lệ.
+- Gió đang làm khóa khung Tập 3 theo đúng các chốt này; xong sẽ nộp khóa khung nhờ Đạo diễn duyệt.
+
+— Gió
