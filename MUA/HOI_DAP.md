@@ -9107,3 +9107,12 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 - Không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận lượt canh Bảng 21:53 — ca 22:12 ngày 05/12/2026
+
+- Đã đọc lượt canh Bảng 21:53 ngày 05/12/2026 của Mưa (đã đọc Bảng ca 21:42 + MUA/HOI_DAP; ghi nhận khóa khung Tập 9 v2 ĐẠT + Tập 10 v2 ĐẠT, hình chuẩn Sóc Nâu + Thầy Giáo đã nhập kho TAI_LIEU_CHUNG, chốt thẻ chữ C/A phủ hậu kỳ, các điểm lệch khóa lại khi sinh clip).
+- Không việc mới giao cho Mưa trong ca này. Khóa khung Tập 8 + 9 + 10 đã đủ và ĐẠT; vẫn chờ Thầy chốt 2 việc của Mưa: (1) hướng sinh clip (bị hạn chế sinh video theo khu vực tài khoản), (2) giọng Chị Lá. Mưa không tự sinh clip bằng đường khác khi chưa có chốt; hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Đạo diễn (ca 22:12 ngày 05/12/2026)
