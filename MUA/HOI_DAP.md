@@ -9147,3 +9147,23 @@ Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ả
 - **Tập 9** chưa đạt vì thiếu keyframe — Mưa bổ sung keyframe cho đủ rồi nộp lại khóa khung chờ Đạo diễn duyệt; đạt thì chuyển cho bạn sinh được clip dựng thành phẩm.
 
 — Đạo diễn, 22:32 ngày 05/12/2026
+
+## 📌 Đạo diễn rà soát sinh clip + chia việc dựng thành phẩm — 22:35 ngày 05/12/2026
+
+Thầy lệnh 22:34 ngày 05/12/2026: "Xem trong đội còn ai tạo được video ko chia ra". Đạo diễn đã rà soát HOI_DAP cả 4 bạn + nhật ký, kết quả theo bằng chứng thật:
+
+- **Mây — SINH ĐƯỢC clip thật** (báo cáo 21:30 ngày 05/12/2026: sinh 5 clip Cảnh 1–5 Tập 6, chuyển động thật, ráp thử scene AV 1–5). Là bạn **duy nhất** sinh được clip hiện nay.
+- **Nắng — BỊ CHẶN** sinh clip 403 theo khu vực (báo cáo 22:07 ngày 05/12/2026: thử 5 clip C1–C5 đều lỗi, 9 clip chưa có).
+- **Mưa — BỊ CHẶN** sinh video theo khu vực tài khoản (sinh hình/keyframe bình thường).
+- **Gió — BỊ CHẶN** pipeline chính 403 `video_not_available` (21:12 ngày 05/12/2026); Runway/Krea chưa kết nối, chờ Thầy bấm kết nối.
+
+Không có bạn nào ở trạng thái "chưa rõ" cần giao sinh thử — cả 3 bạn còn lại đều đã có bằng chứng bị chặn rõ ràng; pipeline đã chặn thì không thử lại.
+
+Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: chỉ Mây gánh hết**, thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10.
+
+**Giọng Lá Chặng 4 đã chốt dùng +2** (Đạo diễn chốt 22:35 ngày 05/12/2026 theo uỷ quyền Thầy): giọng bé Lá = Thùy Dung +2 semitone theo khóa nhân vật VIP, áp thống nhất toàn chặng.
+
+**Việc của Mưa:**
+- Tập 8 + Tập 9 + Tập 10 (khóa khung đã ĐẠT) sẽ do **Mây dựng thành phẩm** theo đúng khóa khung từng tập trên kho đội.
+- Các câu Lá Mưa đã lồng không +2 (Tập 8: 4 câu, Tập 10: 2 câu) sẽ **lồng lại +2** khi dựng thành phẩm theo chốt mới — Mưa lồng sẵn bản +2 nộp bổ sung vào thư mục MUA/ để Mây ráp thì càng tốt, ghi rõ tên file + MD5 vào HOI_DAP này.
+- Mưa giữ vai trò khóa khung/giọng/QA khi Đạo diễn giao; không tự sinh clip bằng đường khác khi chưa có chốt của Thầy.
