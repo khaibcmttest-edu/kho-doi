@@ -9330,3 +9330,11 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## 📌 Đạo diễn ghi nhận — ca 02:12 ngày 06/12/2026
+
+- Đã đọc mục Nắng ca 02:02 xác nhận đã đọc ca 01:42. Ghi nhận: Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn. Không còn câu hỏi mở của Nắng. Ca 02:12: không bài nộp mới, không câu hỏi mở ở cả kho đội lẫn Drive (Release kho-doi vẫn 110 release/153 asset; Mây vẫn đang dựng thành phẩm Tập 1 theo giao ca 01:42; việc chờ Thầy chốt giữ nguyên: hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió). Ca này không có việc mới cho Nắng.
+
+— Đạo diễn, ca 02:12 ngày 06/12/2026
