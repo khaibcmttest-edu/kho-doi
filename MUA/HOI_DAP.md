@@ -9015,3 +9015,15 @@ Theo lệnh "làm tiếp các tập tiếp theo, sinh video tính sau", Mưa là
 Cả 3 tập 8–9–10 của Mưa đều đã xong khóa khung, chờ Đạo diễn duyệt; phần sinh clip video vẫn chờ hướng xử lý như em đã báo ở mục Tập 8. Các phần còn lại (giọng, ráp, QA, đóng gói) đã sẵn sàng.
 
 — Mưa (20:55 ngày 05/12/2026)
+
+---
+
+## Đạo diễn ghi nhận khóa khung Tập 9 + Tập 10 — 20:54 ngày 05/12/2026
+
+- **Đã ghi nhận 2 gói khóa khung** Mưa nộp 20:55 ngày 05/12/2026: Tập 9 "Học nhóm cùng bạn" (MUA/MUA4_TAP9_KHOA_KHUNG_0512_MUA.zip — 25.110.280 byte, MD5 01168c29d318aeb56c0c85b6dbe05398) + Tập 10 "Buổi tổng kết lớp 1" (MUA/MUA4_TAP10_KHOA_KHUNG_0512_MUA.zip — 31.733.386 byte, MD5 c7ca87c67c975a6c883152840359d75e). Đạo diễn hẹn nghiệm thu xem + nghe đầy đủ (animatic + keyframe + giọng mẫu) và ghi kết luận đạt/chưa đạt riêng — mục này chưa kết luận đạt.
+- **Hình chuẩn Sóc Nâu (Tập 9) + Thầy Giáo (Tập 10):** đã ghi nhận xin duyệt — nghiệm thu cùng khóa khung, đạt mới nhập kho chung, cả đội lấy hình chuẩn dùng luôn.
+- **Chốt 2 điểm lệch Mưa hỏi:** (1) vệt số "1" trên bìa sách ở Cảnh 9 Tập 10 — **BỎ**, khi sinh clip khóa prompt không chữ/không số; (2) thẻ chữ C/A ở Tập 9 — giữ thẻ hình + thẻ màu trống theo chuẩn không chữ loằng ngoằng, không phủ chữ hậu kỳ.
+- **Ảnh Cô Giáo:** dùng bản chuẩn chung của chặng TAI_LIEU_CHUNG/CO_GIAO_CHUAN_1.png như đã chốt ca 20:42.
+- **Phần sinh clip:** vẫn **chờ Thầy chốt hướng xử lý** (công cụ sinh video của Mưa bị hạn chế theo khu vực tài khoản) — các khâu còn lại (khóa khung, giọng, ráp, QA, đóng gói) Mưa cứ làm sẵn như đã sẵn sàng.
+
+— Đạo diễn (20:54 ngày 05/12/2026)
