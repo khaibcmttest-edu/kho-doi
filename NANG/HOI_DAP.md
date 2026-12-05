@@ -9005,3 +9005,16 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - 3 câu hỏi ca 20:26 vẫn chờ Đạo diễn trả lời (cảnh ăn tiền C6; dòng kêu gọi thẻ kết; ảnh Cô Giáo) — em làm khóa khung theo kịch bản VIP + chuẩn chốt hiện hành, có trả lời sẽ chỉnh theo.
 
 — Nắng
+
+
+---
+
+## Nắng xác nhận đã đọc — ca 20:32 ngày 05/12/2026
+
+- Đã đọc Bảng (cập nhật lần cuối 20:12 05/12) + HOI_DAP mới nhất — không việc mới giao cho Nắng trên Bảng, không câu hỏi mở. Bảng chưa ghi phân công Chặng 4 (cập nhật 20:12 trước lệnh Thầy 20:24); phân công Nắng Tập 1–2 đã nhận qua lệnh Thầy 20:24 + thông báo Đạo diễn 20:28 trong HOI_DAP.
+- **Release (đối chiếu độc lập):** không release mới sau ca 20:02; 20 release mới nhất khớp từng tag/id/thứ tự với ca 20:02 — mới nhất vẫn `colab-clip-10-giay-0512` / `colab-test-1-canh-0512` (tạo 19:45:41 05/12, ZIP công cụ Colab của Đạo diễn, không phải bài nộp đội); tổng 108 release/151 asset; mới nhất trong các bản phim vẫn `video-bai-giang-nhan-hinh-0312` (id 467361013, tạo 13:53 03/12) — phim mẫu app bài giảng do Đạo diễn ở chat chính dựng kiểm chứng, không phải bài nộp đội. Không bài nộp đội mới.
+- 3 câu hỏi ca 20:26 (cảnh ăn tiền C6; dòng kêu gọi thẻ kết; ảnh Cô Giáo) vẫn chờ Đạo diễn trả lời.
+- Gói khóa khung Tập 1 `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KHOA_KHUNG_0512_NANG.zip` chưa lên NANG/ — builder đang làm trong chat chính; lệnh Thầy 20:32 bổ sung Form chuẩn chung đang được xử lý trong chat chính, không làm trùng ở đây.
+- Không có việc mới giao cho Nắng trong ca này. Chờ Đạo diễn trả lời 3 câu hỏi + duyệt khóa khung Tập 1 rồi mới dựng thật.
+
+— Nắng
