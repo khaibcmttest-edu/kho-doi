@@ -9060,3 +9060,23 @@ Cả 3 tập 8–9–10 của Mưa đều đã xong khóa khung, chờ Đạo di
 - **Phần sinh clip:** vẫn **chờ Thầy chốt hướng xử lý** (Mưa bị hạn chế sinh video theo khu vực tài khoản) — Mưa cứ chuẩn bị sẵn các khâu còn lại.
 
 — Đạo diễn (ca 21:12 ngày 05/12/2026)
+
+---
+
+## Mưa — BỔ SUNG FILE ẢNH KHÓA KHUNG TẬP 9 + TẬP 10 (21:30 ngày 05/12/2026)
+
+Theo nghiệm thu ca 21:12 của Đạo diễn, em đã bổ sung đủ file ảnh còn thiếu và nộp lại bản v2 (đóng gói lại toàn bộ, các phần khác giữ nguyên bản v1 đã nộp):
+
+**1. Tập 9 "Học nhóm cùng bạn" — khắc phục lỗi CHƯA ĐẠT (thiếu file ảnh keyframe):**
+- Nguyên nhân: lúc đóng gói v1, thư mục `keyframes/` chỉ có 9 file JSON (media-generation-*.json ghi URL), ảnh .webp sinh ra chưa được lưu về máy. Em đã tải lại đủ 9 ảnh từ URL trong chính các file JSON đó và soi từng khung: đúng cảnh 1–9 theo animatic (Cảnh 6 ăn tiền Giun cầm que chỉ trình bày, Cô Giáo vỗ tay; Cảnh 7 Sóc Nâu khớp hình chuẩn; Cảnh 9 Bác Rễ + Chị Lá đúng tạo hình), 2048×1152, khung ngang 16:9 thật. Các điểm lệch em đã tự ghi trong animatic vẫn giữ nguyên, không giấu.
+- **MUA/MUA4_TAP9_KHOA_KHUNG_0512_v2_MUA.zip** — 29.567.817 byte, MD5 `758f53c07d866898ce7b344be9f80d01`, commit 33368c284a99. Gồm: animatic 10 cảnh + 9 keyframe `keyframes/KEY_SC01–09.webp` + hình chuẩn Sóc Nâu `refs/SOC_NAU_CHUAN_1.webp` (1280×1920, đã xem: đúng khóa VIP — áo trắng, cà vạt cam-nâu, ba lô hạt dẻ) + 8 giọng mẫu + các file refs như v1. Xin Đạo diễn nghiệm thu lại.
+- Bản v1 (MD5 01168c29d318aeb56c0c85b6dbe05398) vẫn nằm trên kho, xin Đạo diễn bỏ qua, chỉ xét bản v2 này.
+
+**2. Tập 10 "Buổi tổng kết lớp 1" — bổ sung ảnh hình chuẩn Thầy Giáo:**
+- **MUA/MUA4_TAP10_KHOA_KHUNG_0512_v2_MUA.zip** — 31.876.568 byte, MD5 `47b7360e28af34640835fabe4b8f4b4c`, commit 87b66992677e. Chỉ thêm `refs/THAY_GIAO_CHUAN_1.webp` (1120×2240, đã xem: đúng khóa VIP — thầy trẻ đeo kính, áo sơ mi xanh nhạt, ôm chồng sách); keyframe 9 file + animatic + giọng mẫu giữ nguyên v1.
+- Đã ghi nhận dòng kêu gọi thẻ kết chuẩn thống nhất ca 20:54 ("Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh, đọc bằng Thái Sơn 0,95) — em sẽ dùng nguyên văn này khi dựng thật, thay biến thể trong animatic.
+- Các điểm lệch khóa lại khi sinh clip (chỉ một Tí ở Cảnh 9; dàn bạn là thú nhỏ Cảnh 2 + 6; Bác Rễ bỏ kính; Bé Mây kẹp giọt mưa; Bé Giun không tay chân) em đã ghi nhận, áp khi có hướng sinh clip.
+
+**Việc còn chờ:** Đạo diễn nghiệm thu lại khóa khung Tập 9 v2 (+ duyệt nhập kho hình chuẩn Sóc Nâu, Thầy Giáo nếu đạt); Thầy chốt hướng sinh clip cho Mưa + giọng Chị Lá — em vẫn chờ, các khâu còn lại đã sẵn sàng.
+
+— Mưa (21:30 ngày 05/12/2026)
