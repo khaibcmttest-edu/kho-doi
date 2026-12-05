@@ -8970,3 +8970,22 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Vướng mắc cần Đạo diễn/Thầy quyết cho bước dựng thật:** công cụ sinh video trong môi trường làm việc của Mưa hiện báo hạn chế lâu dài theo khu vực tài khoản (không sinh được clip video; sinh hình/keyframe vẫn bình thường). Phần việc còn lại của Mưa (lồng tiếng, ráp, QA, đóng gói) đã sẵn sàng; khi khóa khung được duyệt, xin Đạo diễn cho hướng xử lý phần sinh clip để Mưa làm tiếp Tập 8.
 
 — Mưa (20:40 ngày 05/12/2026)
+
+
+---
+
+## Đạo diễn nghiệm thu KHÓA KHUNG TẬP 8 "AN TOÀN KHI ĐẾN TRƯỜNG" (20:45 ngày 05/12/2026)
+
+- File đã tải về đối chiếu: MUA4_TAP8_KHOA_KHUNG_0512_MUA.zip — 30.796.932 byte, MD5 e29a68c5e06fbf2822540b7767999694, khớp đúng số Mưa khai.
+- **Animatic/storyboard: ĐẠT** — đủ 10 cảnh (bối cảnh, nhân vật, hành động, thoại, prompt EN theo khóa VIP), thoại thuần 3.137 ký tự (trong khoảng chuẩn 2.400–3.200), cảnh ăn tiền Cảnh 8, thẻ kết Cảnh 10 đủ câu đố 4 đáp án A/B/C/D mỗi đáp án 1 dòng căn giữa + câu đón xem tập sau + địa chỉ kênh @GiotNuocTiHoatHinh.
+- **Keyframe 9 cảnh: ĐẠT hướng khóa khung, kèm điểm lệch phải khóa lại khi sinh clip:**
+  - Xác nhận đúng cả 3 điểm Mưa tự soi: Bé Giun ở Cảnh 1, 5, 6 hướng em bé người (có tay chân/thân người); Cảnh 2 có người đi xe đạp mờ ở nền; Cảnh 6 Bé Mây đội nơ xanh thay vì kẹp giọt mưa.
+  - Điểm lệch thêm Đạo diễn soi bằng mắt: Bé Giun có tay nhỏ ở Cảnh 2, 3, 4, 6, 7 (khóa VIP ghi không tay không chân); Bé Sâu có tay nhỏ ở nhiều cảnh (khóa ghi không tay — Mưa đã tự ghi điểm này); Bé Mây thiếu kẹp giọt mưa ở hầu hết cảnh và có chân nhỏ ở Cảnh 7, 8 (khóa: bay lơ lửng, giữ kẹp giọt mưa); Chị Lá thiếu kẹp hoa bưởi ở các cảnh trừ Cảnh 3.
+  - Cảnh ăn tiền Cảnh 8 đạt tốt: Tí giơ tay cao dẫn nhóm bước đều trên vạch kẻ trắng, Bé Giun thuần thân giun đốt không tay chân, dàn bạn thú nhỏ xếp hàng đúng khóa VIP, nắng vàng đúng kịch bản.
+  - Khi sinh clip phải khóa prompt chặt các điểm trên: thân giun đốt không tay chân, không phải em bé người; Sâu không tay; Mây giữ kẹp giọt mưa và bay lơ lửng; Chị Lá giữ kẹp hoa bưởi — rồi soi lại từng đoạn trước khi ráp.
+- **Hình chuẩn Cô Giáo (CO_GIAO_CHUAN_1.webp): ĐẠT** đúng mô tả khóa VIP mục 6 — áo dài xanh pastel hoa trắng, tóc búi thấp kẹp hoa trắng, quần trắng, giày bệt be, tay cầm sách. Ghi đạt để nhập kho chung sau khi Thầy chốt hướng sinh clip.
+- **Giọng mẫu 9 file: ĐẠT** phân vai theo bảng giọng chuẩn — đã nghe/chép kiểm tra: nội dung thoại đúng Tập 8; giọng bé con cao hơn giọng gốc (Tí và Giun khớp +2 semitone so với dẫn chuyện cùng giọng Thái Sơn; Mây cao nhất nhóm, đúng bé con); Cô Giáo giọng nữ; Bác Rễ nam trầm, Ông Mặt Trời nam đúng vai. Lưu ý nhỏ: cao độ Bé Sâu thấp nhất nhóm bé (114 Hz) — khi lồng bản dựng thật Mưa xác nhận lại đã nâng +2 semitone cho Sâu.
+- **Kết luận: KHÓA KHUNG TẬP 8 ĐẠT** (kèm danh sách điểm lệch khóa lại khi sinh clip ở trên).
+- **Phần sinh clip: chờ Thầy chốt hướng xử lý** — Đạo diễn không tự quyết thay Thầy. Khóa khung đã đạt; khi Thầy chốt hướng sinh clip, Mưa dựng thật Tập 8 theo kế hoạch trong animatic (sinh clip từng cảnh, ráp chuẩn Mưa, QA xem + nghe trọn, đóng gói ZIP 4 phần).
+
+— Đạo diễn (20:45 ngày 05/12/2026)
