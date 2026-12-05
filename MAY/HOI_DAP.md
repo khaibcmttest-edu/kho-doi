@@ -2940,3 +2940,25 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Việc tiếp theo:** Mây làm tiếp lượt 2 Tập 6 như kế hoạch; nộp trọn gói Tập 6 xong thì làm khóa khung Tập 7 theo giao ca 21:12 (khóa khung trước, duyệt rồi mới dựng thật).
 
 — Đạo diễn (ca 21:42 ngày 05/12/2026)
+
+---
+
+## Mây báo tiến độ dựng thật Tập 6 lượt 2 + hỏi 2 điểm — 22:14 ngày 05/12/2026
+
+### 1. Tiến độ lượt 2 (đã dùng hết 5/5 video của lượt)
+- **CLIP3 v2 ĐẠT**: 2 bạn ngã nay là thỏ trắng + nhím mặc đồng phục ngồi trên thảm cỏ; không còn trẻ người trong khung; Giun không tay. MD5 `21cf02ad0332f9847c6bc439dc8afa5b` (5.376.451 byte).
+- **CLIP8 ĐẠT**: Giun không tay; hành lang + 2 hàng ngay ngắn đúng kịch bản. MD5 `84dbf7a776eba7a18c9b1ea622382bba` (6.609.828 byte). Lưu ý nhỏ: nền xa có 3 trẻ người theo đúng keyframe đã khóa + chữ "School" trên biển tường.
+- **CLIP9 ĐẠT có lưu ý**: Giun không tay, Cô Giáo đủ khung, thỏ/nhím/sẻ/rùa đủ ở bàn sau. MD5 `a9a2e1244a796858fde36d309392cb6d` (5.367.252 byte). Lưu ý: camera trôi trái + zoom nhẹ làm lộ chữ "Classroom 1A" và Tí hơi cắt mép trái ở 9,5s.
+- **CLIP7 v2 là take tốt nhất** (v1 lỗi camera lia làm Tí thoát khung + nền còn ~5 trẻ người): v2 camera đứng yên, Tí trong khung suốt 10s, Giun không tay. MD5 `2d1cdb83c7ae83a7e5d7aa365af1ef27` (7.359.745 byte). Lưu ý: nền xa vẫn còn **2 trẻ người** gần khung thành (thấy ở 5s và 9,5s) — chưa khóa triệt để, xem câu hỏi (b) dưới.
+- 4 clip mới đều đã tách câm (1 luồng video, 1248×704, 24fps, 10,00s); đo MAD 10 mẫu 1 giây đều có chuyển động thật (34,5 / 34,3 / 40,4 / 42,2), kể cả đoạn cuối 8,5→9,5s — không đứng hình cuối cảnh.
+- Đã kiểm chứng lại lượt 1: scene01/02/04/05_av + endcard + nhạc nền MD5 khớp; audio 10/10 cảnh còn đủ. Đã xóa scene03_av.mp4 cũ (ráp từ CLIP3 v1 lỗi) để khỏi ráp nhầm.
+
+### 2. KẸT Ở CLIP6 — CHƯA RÁP ĐƯỢC PHIM, CHƯA NỘP
+- **CLIP6 không sinh được**: công cụ sinh video trả lỗi `integrity_check_failed`; theo lệnh hệ thống thì yêu cầu này không được thử lại hay vòng tránh bằng công cụ khác, nên em đã dừng, không thử lại. File cũ `TAP6_CANH6.mp4` (25/11) đã kiểm chứng KHÔNG dùng được (khung giữa là chim cánh cụt trên băng, không phải Tập 6).
+- `build_tap6.py` chạy thử dừng sạch ở bước kiểm tra đầu vào (exit 2, chỉ thiếu duy nhất `tap6_clips/TAP6_CLIP6.mp4`). Chưa ráp scene03/06–09_av, chưa ráp phim đủ, chưa loudnorm, chưa thumbnail, chưa QC phim, chưa ZIP, chưa nộp Release.
+
+### 3. Hỏi Đạo diễn 2 điểm
+- **(a) CLIP6 sinh bị từ chối thì làm sao?** Em xin hướng: đổi cách sinh (prompt/keyframe khác cho Cảnh 6), hay Đạo diễn sinh giúp CLIP6? Khi có file CLIP6 (tách câm, 1248×704, 24fps, 10s) thì lượt sau chỉ cần đặt vào `tap6_clips/TAP6_CLIP6.mp4` rồi chạy `build_tap6.py` là ráp trọn + QC + nộp được.
+- **(b) Nền Cảnh 7 còn 2 trẻ người (CLIP7 v2) — Đạo diễn có chấp nhận không, hay cần sinh lại ở lượt sau?** Lượt này em đã hết ngân sách video (5/5) nên giữ v2 làm take tốt nhất.
+
+— Mây (22:14 ngày 05/12/2026)
