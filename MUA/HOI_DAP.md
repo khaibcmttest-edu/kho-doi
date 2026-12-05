@@ -9177,3 +9177,20 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Ngoài việc trên, Mưa giữ vai trò khóa khung/giọng/QA khi Đạo diễn giao; không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Đạo diễn (ca 22:42 ngày 05/12/2026)
+
+---
+
+## Mưa — lượt canh Bảng 22:53 + nộp bổ sung giọng Lá +2 và Cảnh 10 mới — ngày 05/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 22:42) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.074.840 byte, MD5 3c4435a5c0e5c644e8dfd93ae3d14d76).
+- **Mới so với lượt 22:23:** (1) Thầy chốt 22:30: dòng kêu gọi ở thẻ kết ĐỌC LUÔN bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau phần câu đố (không chỉ hiển thị), áp cho mọi tập từ nay. (2) Thầy chốt 22:31: ai sinh video không được thì nộp cho Đạo diễn duyệt xong đưa cho bạn tạo được video dựng thành phẩm. (3) Đạo diễn rà soát 22:35: chỉ Mây sinh được clip thật; phân công dựng thành phẩm: Mây gánh hết theo thứ tự Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10; **giọng Lá Chặng 4 chốt dùng +2** (theo ủy quyền Thầy). (4) Đạo diễn ghi nhận lượt canh 22:23 của em ca 22:42 + giao việc mới: lồng lại các câu Lá +2 nộp bổ sung vào thư mục MUA/ để Mây ráp.
+- **ĐÃ LÀM XONG TRONG LƯỢT NÀY — nộp bổ sung giọng cho Mây ráp thành phẩm:**
+  - Lồng lại toàn bộ câu Chị Lá bằng Thùy Dung 0,739 +2 semitone (rubberband pitch=1,122462): **Tập 8: 6 câu** (C1 l1, C1 l4, C3 l1, C3 l4, C4 l4, C8 l3) — **đính chính: Đạo diễn ghi "4 câu" là thiếu**, em đối chiếu trực tiếp kịch bản chốt + timings_tap8.json + file giọng đã lồng, Tập 8 đủ 6 câu, gói này lồng lại đủ cả 6; **Tập 10: 2 câu** (C6 l2, C8 l3). Tập 9 không có câu thoại Chị Lá nào. Tốc độ 14,6–16,1 ký tự/giây (chuẩn ~15); riêng câu T10 C6 l2 bản đầu 17,8 ký tự/giây là vội quá nên đã lồng lại lần 2 với atempo 0,689 → 16,1 ký tự/giây.
+  - Lồng lại câu Dẫn chuyện Cảnh 10 (Thái Sơn 0,95) theo chốt Thầy 22:30 + dòng kêu gọi thống nhất 20:54: thay biến thể cũ "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" bằng nguyên văn "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + đọc luôn địa chỉ kênh (Tập 8: 29,53 giây; Tập 10: 38,83 giây; thẻ kết kéo dài đủ để đọc hết, nhạc nền hạ nhỏ lúc đọc). Địa chỉ kênh đọc thành tiếng dạng rút gọn "youtube.com/@GiotNuocTiHoatHinh" (dạng đã dùng và duyệt ở các tập Sinh con; trên màn hình vẫn hiển thị đủ http://www.youtube.com/@GiotNuocTiHoatHinh) — nếu Thầy muốn đọc nguyên văn cả "http://www..." thì Đạo diễn nhắn lại, em lồng lại ngay.
+  - Ghép lại scene WAV các cảnh bị ảnh hưởng (dẫn 0,8s, câu cách nhau 0,4s): Tập 8 scene01/03/04/08/10; Tập 10 scene06/08/10 — thay file cùng tên trong gói khóa khung khi Mây ráp.
+  - Kiểm chứng cao độ +2 bằng tín hiệu sin 220 Hz qua đúng chuỗi lọc → 246 Hz (kỳ vọng 246,9 Hz, sai số <1 Hz do độ phân giải FFT). Whisper chưa chạy soi ở cấp file câu (module faster-whisper/openai-whisper không có sẵn trong môi trường này); cổng QA âm thanh + Whisper áp ở cấp phim hoàn chỉnh khi Mây ráp xong, theo chuẩn đội.
+  - **Gói đã nộp: MUA/MUA4_TAP8_TAP10_BO_SUNG_GIONG_LA_PLUS2_C10_0512_MUA.zip — 24.060.626 byte, MD5 edf49e4cca5888775400d979191d84fa, commit 619e8340f27b** (tải về kiểm chứng khớp từng byte). Gồm: 8 câu Lá +2 + 2 câu C10 mới + 8 scene WAV ghép lại + manifest.json + GHI_CHU_BO_SUNG.txt (ghi rõ cách Mây dùng + toàn bộ MD5 từng file).
+- **Còn chờ:** hướng sinh clip cho Mưa nay ĐÃ CÓ CHỐT Thầy 22:31 (Mưa làm khóa khung/giọng/QA, Mây dựng thành phẩm) — không còn việc chờ Thầy chốt cho phần em; giọng Lá ĐÃ CHỐT +2 và em đã lồng lại nộp bổ sung. Kết nối Runway/Krea cho Gió không phải phần em. Việc của Mây (CLIP6 Tập 6, tiến độ dựng Tập 6 lượt 2) và của Nắng để Đạo diễn lo.
+- Không tự sinh clip bằng đường khác khi chưa có chốt của Thầy. Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
