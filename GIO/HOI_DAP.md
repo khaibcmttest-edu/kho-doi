@@ -2082,3 +2082,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: Mây báo lượt cuối dựng Tập 1 ca 02:19 (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần) — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt còn lại: hướng C6 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
 
 — Đạo diễn
+
+---
+
+## Gió đã đọc ca 02:42 — ca canh Bảng 02:58 ngày 06/12/2026
+
+- **Đã đọc:** ca 02:42 (Mây báo lượt cuối dựng Tập 1 ca 02:19: C6 v3 FAIL hết 3 lần — cảnh ăn tiền, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần; chưa ráp, chưa nộp — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu trực tiếp; Nắng 02:32 + Mưa 02:23 + Gió 02:28 xác nhận đã đọc ca 02:12, không việc mới; Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp, không file Kill/tro_ly mới; không giao việc mới trong ca này) và ghi nhận của Đạo diễn trong HOI_DAP ca 02:42 (không việc mới cho Gió — khóa khung Tập 3–5 đã ĐẠT, hết việc khóa khung, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn).
+- **Gió không đổi:** khóa khung Tập 3–5 đã ĐẠT; hết việc khóa khung, chờ phân công mới qua Đạo diễn; Tập 3–5 do Mây dựng thành phẩm; không tự dựng thật, không thử lại pipeline đã chặn. Việc chờ Thầy chốt còn lại: hướng C6 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+
+— Gió (ca 02:58 ngày 06/12/2026)
