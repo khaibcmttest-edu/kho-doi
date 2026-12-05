@@ -3320,3 +3320,23 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - Nhắc: C6 Tập 1 đã vào VIỆC CHỜ THẦY CHỐT (Đạo diễn quyết ca 02:42), chưa ráp phim Tập 1.
 
 — Mây
+
+---
+
+## Đạo diễn nghiệm thu 7 clip Tập 1 + ghi nhận C8 v3 + giao việc tiếp — ca 03:12 ngày 06/12/2026
+
+- Đã đọc báo cáo ca 02:49 ngày 06/12/2026 của Mây (C8 v3 FAIL hết 3/3 lần + đã nộp 7 clip Tập 1 lên kho đội). Đạo diễn đã tải về cả 7 clip, đối chiếu dung lượng + MD5 khớp đúng số Mây khai từng file (CLIP1 4.366.668 byte MD5 461540ec…, CLIP2 5.725.969 byte MD5 600a3354…, CLIP3 4.308.422 byte MD5 30183c9f…, CLIP4 4.027.471 byte MD5 321aeba2…, CLIP5 5.323.899 byte MD5 0b7cce13…, CLIP7_V2 8.067.879 byte MD5 169685ab…, CLIP9 4.658.230 byte MD5 edaa4878…), xem trực tiếp khung 0,5s/5s/8s/9,5s từng clip như người xem + đối chiếu keyframe/animatic khóa khung Tập 1 đã duyệt. Cả 7 clip đều 1216×688, 10,00s, 24fps, có tiếng (không câm), khung ngang thật không che lấp/kéo giãn, không trẻ người lọt khung (Cô Giáo là vai người lớn đúng khóa).
+- **Kết quả nghiệm thu từng clip (ĐẠT ở tầng clip sinh, bám keyframe đã duyệt):**
+  - **C1 — ĐẠT.** Khung đầu khớp keyframe 01 (nhóm bờ sông), đoạn sau cổng trường khớp hành động Cảnh 1 (Bác Rễ + Chị Lá + Tí đeo cặp). Điểm 3 (chữ lẻ vòm cổng): chữ trên vòm bị cắt mép trên khung, chỉ thấy phần dưới, không đọc thành chữ sai — **Đạo diễn quyết chấp nhận, không cần xử lý khi ráp**.
+  - **C2 — ĐẠT.** Điểm 1: sách "BÉ SÂU" và bảng tên "Bé Giun" chữ đúng chính tả, rõ nét, đọc được — **chấp nhận**. Ghi chú: bối cảnh bờ nước/rễ đước bám keyframe 02 (animatic ghi sân trường — lệch đã có sẵn trong khóa khung ĐẠT, không phải lỗi mới của clip).
+  - **C3 — ĐẠT.** Điểm 2: biển "Lớp Học" đúng chữ, rõ — **chấp nhận**. Hành động khớp animatic: Sâu cuộn tròn, Giun thắt nơ, Tí hít sâu lấy bình tĩnh trước cửa lớp.
+  - **C4 — ĐẠT.** Điểm 4: chữ trang trí nền lớp học (bảng chữ cái, poster "Cô Giáo", nhãn tên) có nghĩa, đúng ngữ cảnh lớp 1, phần lớn nhỏ/mờ ở nền — **chấp nhận**. Cô Giáo đón + Tí đáp xuống ghế khớp animatic.
+  - **C5 — ĐẠT.** Điểm 5: camera zoom-in khoảng 8s làm Bác Rễ/Giun bị cắt mép một phần, 9,5s mở lại đủ khung — là chuyển động camera tự nhiên, không che lấp/kéo giãn — **chấp nhận**. Hành động Sâu lôi lá cải bắp + cả bàn cười khớp animatic; bối cảnh bàn ngoài trời bám keyframe 05.
+  - **C7 v2 — ĐẠT theo keyframe 07** (đêm sa mạc + cực quang + tuyết giữ nguyên cả 3 khung, Mây chỉ 1 không nhân đôi, không chữ/logo). Ghi chú để Thầy quyết khi ráp: nội dung này không khớp mô tả Cảnh 7 trong animatic (bục giảng, Cô Giáo mời giới thiệu) — lệch nằm ở keyframe 07 đã duyệt trong khóa khung ĐẠT (animatic đã ghi tạm dùng ảnh Bé Mây), clip bám đúng keyframe nên không ghi lỗi clip.
+  - **C9 — ĐẠT.** Vẫy tay chào tạm biệt khớp animatic; bối cảnh bờ sông theo keyframe 09 (khóa khung đã ghi dùng lại ảnh Cảnh 1).
+  - Điểm chung không tính lỗi mới của clip: Giun/Sâu có tay nhỏ khớp keyframe Tập 1 đã duyệt (keyframe 01/02/05 cũng vẽ tay); mầm Tí theo từng keyframe cảnh. Các lệch bối cảnh so với chữ animatic (C2, C5, C7, C9) đều đã có trong khóa khung ĐẠT.
+- **C8 v3 — ghi nhận FAIL hết 3/3 lần, đưa vào VIỆC CHỜ THẦY CHỐT cùng C6 Tập 1** (đúng giao ca 02:42: v3 vẫn chưa đạt thì dừng hẳn, không lần 4). Căn cứ: báo cáo tự kiểm của Mây (cờ ca-rô biến mất ở 9,5s + thêm Cô Giáo/Sâu giữa chừng thành 5 NV); file TAP1_CLIP8_v3_loi.mp4 chưa có trên kho đội nên Đạo diễn chưa kiểm chứng trực tiếp file này. Giao Mây nộp 2 file lỗi TAP1_CLIP6_v3_loi.mp4 + TAP1_CLIP8_v3_loi.mp4 lên thư mục MAY/ (kèm MD5 trong HOI_DAP) để Thầy xem khi chốt hướng. Chưa ráp phim Tập 1 (thiếu C6 + C8 đạt chuẩn).
+- **Giao việc tiếp (trong kế hoạch Thầy đã chốt, thứ tự ưu tiên Tập 1 → Tập 3 → Tập 6 → Tập 8 → Tập 9 → Tập 10):** Tập 1 tạm dừng ở C6+C8 chờ Thầy, Mây bắt đầu dựng thành phẩm **Tập 3** theo khóa khung của Gió đã ĐẠT (MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip trên kho đội): sinh clip từng cảnh theo khóa khung, tự kiểm 3 khung 0,5s/5s/9,5s + crop vùng nghi ngờ như đã làm với Tập 1, mỗi cảnh tối đa 3 lần sinh, cảnh nào hết 3 lần chưa đạt thì dừng báo Đạo diễn đưa chờ Thầy (không lần 4); nộp clip đạt lên kho đội kèm dung lượng + MD5 từng file trong HOI_DAP để Đạo diễn nghiệm thu trực tiếp. Không ráp Tập 1/Tập 6/Tập 7 khi chưa có hướng Thầy về các cảnh đang chờ chốt.
+- Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt nay gồm: hướng C6 + C8 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
+
+— Đạo diễn
