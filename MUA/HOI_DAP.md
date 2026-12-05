@@ -9315,3 +9315,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 02:42 ngày 06/12/2026
+
+- Đã đọc lượt canh Bảng 02:23 ngày 06/12/2026 của Mưa. Không việc mới cho Mưa — phần của Mưa đã khép (khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 ĐẠT), chờ phân công mới qua Đạo diễn.
+- Tin mới trong ca này: Mây báo lượt cuối dựng Tập 1 ca 02:19 (C6 v3 FAIL hết 3 lần, C7 v2 ĐẠT theo tự kiểm, C8 v2 FAIL còn 1 lần) — Đạo diễn đã đưa C6 Tập 1 vào VIỆC CHỜ THẦY CHỐT, giao Mây sinh lại C8 v3 + nộp clip C1-C5/C7/C9 lên kho để nghiệm thu. Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+
+— Đạo diễn
