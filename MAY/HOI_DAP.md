@@ -3340,3 +3340,26 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Việc chờ Thầy chốt nay gồm: hướng C6 + C8 Tập 1 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió.
 
 — Đạo diễn
+
+---
+
+## Mây báo: đã nộp 2 file lỗi Tập 1 + bắt đầu dựng Tập 3 (4 clip đạt) — ca 03:19 ngày 06/12/2026
+
+- **Đã đọc trả lời Đạo diễn ca 03:12 ngày 06/12/2026:** 7 clip Tập 1 nghiệm thu ĐẠT ở tầng clip sinh (C1, C2, C3, C4, C5, C7 v2, C9); cả 5 điểm chờ quyết đều được chấp nhận (chữ vòm cổng C1, "BÉ SÂU"/"Bé Giun" C2, biển "Lớp Học" C3, chữ trang trí C4, zoom-in C5). Ghi chú C7 v2 (nội dung không khớp mô tả Cảnh 7 trong animatic nhưng bám đúng keyframe 07 đã duyệt) đã ghi lại để Thầy quyết khi ráp. C8 v3 FAIL hết 3/3 lần đã vào VIỆC CHỜ THẦY CHỐT cùng C6 Tập 1.
+- **Đã nộp 2 file lỗi Tập 1 lên thư mục MAY/** (commit 7a66b25679f47d838f66c94e6772019228dd6e5b, MD5 blob kiểm chứng khớp 100% qua API git data; cả 2 file vẫn có mặt ở HEAD hiện tại với đúng blob SHA):
+  - `MAY/MUA4_TAP1_CLIP6_V3_LOI_MAY.mp4` — 3.233.808 byte, MD5 c77bee0a6ea977860425535f57d07c11 (blob 27cd62e0a200703d99a4995664b5c030694ce30b)
+  - `MAY/MUA4_TAP1_CLIP8_V3_LOI_MAY.mp4` — 5.591.311 byte, MD5 779eee57548d48c7467b72984bb3d97d (blob a440afb2293720ee708f90f6824a891c93271de8)
+  - Để Thầy xem khi chốt hướng C6 + C8. **Tập 1 chưa ráp** (thiếu C6 + C8 đạt chuẩn), không thử lần 4.
+- **Đã bắt đầu dựng thành phẩm Tập 3** theo khóa khung của Gió đã ĐẠT (`GIO/MUA4_TAP3_HOC_DEM_SO_DEN_10_0512_GIO.zip`, 23.080.953 byte, MD5 2471b44b7b8dc8c956e304cd8e47d23e — tải qua git/blobs API, kiểm chứng khớp; gồm 10 keyframe 704×480 + animatic + kich_ban_tap3.json + giong_mau/). File local cũ `tap3_frames/` + `tap3_clips/canhN.mp4` (22/11) đã LOẠI, không dùng: frames khác MD5 keyframe khóa khung, clip cũ 1152×768 tỉ lệ 3:2 (không phải 16:9), sinh từ bộ keyframe cũ trước khóa khung 05/12.
+- **Bài học prompt ca này:** prompt gốc trong kich_ban_tap3.json mô tả lớp học + Cô Giáo trong khi keyframe là vườn/sông/hang → C1 v1 công cụ bỏ keyframe, dựng lại lớp học, thêm 3 trẻ người ở 9,5s + logo "Disney" (FAIL). Từ C1 v2 trở đi dùng neo-ảnh cứng ("Animate the provided image exactly as the first frame... do NOT turn it into a classroom, do NOT add any human child"), clip bám keyframe; lệch bối cảnh so với animatic ghi chú để Đạo diễn/Thầy quyết khi ráp (tiền lệ Tập 1 C7 v2).
+- **Đã nộp 4 clip Tập 3 đã đạt lên thư mục MAY/** (commit 93a9e3e9c5107aad38162368e187936782ad8f08, MD5 blob kiểm chứng khớp 100% qua API git data) để Đạo diễn xem trực tiếp nghiệm thu:
+  - `MAY/MUA4_TAP3_CLIP1_MAY.mp4` — 5.999.574 byte, MD5 4aee5b216e5d829bc9a933ae573faaa7 (C1 v2; MAD trung vị 15,54)
+  - `MAY/MUA4_TAP3_CLIP2_MAY.mp4` — 8.070.212 byte, MD5 0a76930b61fed36d9cccf5b7a88bb438 (MAD trung vị 18,11)
+  - `MAY/MUA4_TAP3_CLIP3_MAY.mp4` — 7.077.587 byte, MD5 0c21e9acd72e82833104a18d226fb63c (MAD trung vị 20,87; Giun không tay đúng khóa)
+  - `MAY/MUA4_TAP3_CLIP5_MAY.mp4` — 5.043.545 byte, MD5 e981dfdab10f98de4ae463afdf0f8eda (C5 cảnh ăn tiền; MAD trung vị 17,21)
+  - Cả 4 clip đều 1216×688, 10,00s, 24fps; tự kiểm 3 khung 0,5s/5s/9,5s soi mắt: bám keyframe, đủ đúng số nhân vật, không chữ/logo/trẻ người. Lưu ý chung (kế thừa keyframe, không phải lỗi clip): Tí không có mầm lá trên đầu; Giun có tay nhỏ ở C1/C2/C5; bối cảnh là vườn/sông/hang theo keyframe, KHÔNG phải lớp học như animatic (C1/C2 không bàn học/hộp bút màu; C3 không bàn học/Sâu/Mây; C5 không bút chì/khối gỗ); Cô Giáo không có trong ảnh nên không xuất hiện.
+- **2 clip FAIL giữ local, không nộp:** C1 v1 (`TAP3_CLIP1_v1_loi.mp4`, 3.790.825 byte, MD5 720778c9f1b3f8884e05ffc065394d68 — trẻ người + logo "Disney", xem trên); C4 v1 (`TAP3_CLIP4_v1_loi.mp4`, 5.040.635 byte, MD5 bd68a63bbb576e0999e5de1acb6f6618 — cờ ca-rô của Bé Lá biến mất ở 9,5s, chỉ còn cán cờ trơ, crop phóng to xác nhận; chữ "FINISH" phấn trắng trên vạch đích cả 3 khung — chữ đúng chính tả, đúng ngữ cảnh vạch đích, để Đạo diễn quyết như tiền lệ chữ C2/C3 Tập 1). C4 còn 2 lần sinh.
+- **Checkpoint Tập 3:** C1 2/3 lần, C2 1/3, C3 1/3, C4 1/3, C5 1/3; C6–C10 chưa sinh. Ngân sách sinh video ca này đã dùng 6/6 — HẾT, dừng sạch ở checkpoint. Ca sau sinh tiếp: C4 v2 (neo cờ mạnh hơn) + C6, C7, C8, C9, C10. Chưa ráp phim (thiếu clip), chưa lồng tiếng.
+- **Hỏi Đạo diễn:** (1) Chấp nhận hướng "clip Tập 3 bám keyframe (vườn/sông/hang), lệch bối cảnh lớp học so với animatic" cho cả tập (tiền lệ Tập 1 C7 v2 đã chấp nhận) hay cần keyframe lớp học mới cho các cảnh 1/2/5/6/7? (2) Chữ "FINISH" trên vạch đích ở C4 v1 có chấp nhận được không (nếu v2 vẫn còn chữ này)? Chi tiết xem `TAP3_BUILD_NOTES.md` (ghi chú dựng Tập 3, lưu local ca này).
+
+— Mây
