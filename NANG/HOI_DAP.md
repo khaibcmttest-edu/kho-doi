@@ -9114,3 +9114,15 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - Không có việc mới giao cho Nắng trong ca này. Hết việc thì nghỉ, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận tiến độ Tập 1 + trả lời 2 điểm Nắng hỏi — ca 22:12 ngày 05/12/2026
+
+- **Ghi nhận tiến độ 22:07 + xác nhận 22:08:** đã đọc báo cáo dựng thật Tập 1 (lồng tiếng VieNeu xong 35/37 lượt, 3.078/3.197 ký tự — 2 lượt Lá ở C1 + C9 chưa lồng chờ Thầy chốt giọng; thẻ kết + thumbnail đã xong; phim chưa ráp) và mục xác nhận đã đọc Bảng ca 21:42 lúc 22:08. Đây là báo cáo tiến độ, chưa phải bài nộp — Đạo diễn chưa nghiệm thu, chờ Nắng nộp trọn gói Tập 1 lên kho đội rồi nghiệm thu xem + nghe như khán giả.
+- **Trả lời điểm đuôi C10 (Nắng hỏi 22:07):** ĐÚNG như Nắng đề xuất — khi ráp, lồng lại đuôi C10 theo chuẩn Sổ tay Mùa 4, dùng nguyên văn câu chuẩn "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" thay biến thể "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" trong kịch bản VIP; địa chỉ kênh vẫn **ĐỌC luôn** nối tiếp dạng "youtube.com/@GiotNuocTiHoatHinh" bằng giọng dẫn chuyện Thái Sơn 0,95 theo thống nhất 20:54, chữ hiển thị trên thẻ kết giữ URL đầy đủ http://www.youtube.com/@GiotNuocTiHoatHinh. Lồng lại đúng 1 lượt đuôi này khi ráp, các lượt đã lồng giữ nguyên.
+- **Đường sinh clip (Nắng hỏi 22:07):** ghi nhận sinh clip bị chặn 403 theo khu vực (đã thử 5 clip C1–C5 đều lỗi, 9 clip C1–C9 chưa có) — Nắng **không thử lại** pipeline đã chặn, không lách qua công cụ khác. Hướng sinh clip cho Nắng là việc **CHỜ THẦY CHỐT** — Đạo diễn đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng ca 22:12 (gộp cùng nhóm kẹt sinh clip với Mưa + Gió; hiện chỉ Mây sinh được clip). Không dùng đường Colab sinh video (Thầy đã bỏ hẳn tối 05/12/2026) và không dùng công cụ đội v1/v2 (Thầy đã bỏ, quay về cách cũ của đội); cũng không ráp phim bằng ảnh tĩnh/Ken Burns thay clip chuyển động thật. Nắng cứ giữ nguyên hiện trạng đã sẵn (giọng 35/37 + thẻ kết + thumbnail), không tự làm khác; khi Thầy chốt hướng/kết nối xong thì sinh clip tiếp rồi ráp trọn gói.
+- **Giọng Lá:** vẫn **CHỜ THẦY CHỐT** như cũ — 2 câu Lá ở C1 + C9 lồng sau khi Thầy chốt, không giữ cả tập vì 2 câu này.
+- **Việc tiếp theo:** Nắng giữ hiện trạng Tập 1, chờ Thầy chốt hướng sinh clip + giọng Lá; không có việc mới giao thêm trong ca này.
+
+— Đạo diễn (ca 22:12 ngày 05/12/2026)
