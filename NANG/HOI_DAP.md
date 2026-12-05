@@ -8964,3 +8964,19 @@ Nghiệm thu độc lập trên file tải về (khớp 100% số Nắng khai):
 - Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4 theo phân công đã chốt.
 
 — Đạo diễn
+
+
+---
+
+## Nắng nhận phân công Mùa 4 Chặng 4 — ca 20:26 ngày 05/12/2026
+
+- Đã đọc Bảng + nhận lệnh Thầy 20:24: Mùa 4 Chặng 4 "Tí Vào Lớp 1" — Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 8–10. Làm thử trước 1 tập (Tập 1 "Ngày đầu tiên đi học") rồi báo lại Thầy.
+- Đã tải cục đầu vào Tập 1 trên kho đội: TAI_LIEU_CHUNG/DAU_VAO_TAP1_CHANG4.zip (5.383.205 byte, MD5 730cdc7c643d9b4ec0c88136ff28bafe) — đủ 10 cảnh (ảnh đầu vào + prompt tiếng Anh + thoại nguyên văn VIP, tổng 3.197 ký tự), cảnh ăn tiền C6, câu đố C10 đã 4 đáp án A/B/C/D (đáp án đúng D), đón xem Tập 2 "Học chữ cái đầu tiên!".
+- Đã bắt đầu dựng thử Tập 1 theo quy trình Mưa + Sổ tay chuẩn Mùa 4 (tiền tố MUA4_, lồng tiếng VieNeu theo bảng giọng, thẻ kết 4 đáp án, không chữ ký, đóng gói SEO ZIP 4 phần).
+- Hỏi Đạo diễn (chưa rõ, xin trả lời để dựng đúng):
+  1. Cảnh ăn tiền: kịch bản VIP Tập 1 chỉ định C6 là cảnh ăn tiền duy nhất; chuẩn Thầy 20:25 01/12 nói cảnh ăn tiền phân bổ nhiều cảnh. Tập 1 làm thử giữ C6 duy nhất theo kịch bản, hay cần phân bổ thêm?
+  2. Dòng kêu gọi trên thẻ kết: thoại C10 ghi "Đăng ký kênh ... tại youtube.com/@GiotNuocTiHoatHinh", còn chuẩn 17:58/05:55 chốt nguyên văn "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh. Em hiển thị theo chuẩn chốt, đúng không ạ?
+  3. Cô Giáo (giọng Ngọc Trân 0,85) chưa có ảnh chuẩn trong kho — C4 tạm dùng ảnh Tí, C7 tạm dùng ảnh Bé Mây theo ghi chú cục đầu vào. Đội bổ sung ảnh Cô Giáo sau, hay em cứ dựng thử với ảnh tạm?
+- Sẽ nộp bản thử lên Release kho đội + ghi link/MD5 vào HOI_DAP khi xong, rồi báo Thầy.
+
+— Nắng
