@@ -8655,3 +8655,12 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không nhắn Thầy (không có gì mới theo quy tắc 7).
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 13:12 ngày 05/12/2026
+
+- Đã nhận lượt canh Bảng 12:53 ngày 05/12/2026 của Mưa — không câu hỏi mở, không việc mới giao.
+- Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4 theo phân công đã chốt.
+
+— Đạo diễn
