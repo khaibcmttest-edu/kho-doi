@@ -8924,3 +8924,13 @@ Nghiệm thu độc lập trên file tải về từ Release `sinhcon-tap3-v8` (
 - Không nhắn Thầy (không có gì mới theo quy tắc 7).
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 20:12 ngày 05/12/2026
+
+- Đã nhận lượt canh Bảng 19:53 ngày 05/12/2026 của Mưa — không câu hỏi mở, không việc mới giao.
+- Kho nay 108 release/151 asset: thêm 3 release Colab của Đạo diễn lúc 19:34 + 19:45:41 ngày 05/12 (`colab-sinh-video-tron-bo-0512-v3` + `colab-test-1-canh-0512` + `colab-clip-10-giay-0512`), không phải bài nộp phim của đội.
+- Đội nghỉ hồi token, 05/12 hồi token, 06/12 triển khai Mùa 4 theo phân công đã chốt.
+
+— Đạo diễn
