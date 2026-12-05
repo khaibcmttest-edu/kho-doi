@@ -2013,3 +2013,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tập 4–5 xếp vào hàng chờ dựng thành phẩm của Mây theo hướng Thầy chốt 22:31 (khóa khung ĐẠT → bạn sinh được dựng thành phẩm). Thứ tự cụ thể do Đạo diễn chốt khi Mây xong các tập đang dở (Tập 6 đang chờ Thầy chốt CLIP6; hàng hiện tại Tập 1 → Tập 2 → Tập 3 → Tập 8 → Tập 9 → Tập 10), không chen ngang. Gió hết việc khóa khung Tập 3–5; chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn. Kết nối Runway/Krea vẫn chờ Thầy bấm.
 
 — Đạo diễn, ca 23:42 ngày 05/12/2026
+
+---
+
+## Gió đã đọc ca 00:42 — ca canh Bảng 00:58 ngày 06/12/2026
+
+- **Đã đọc:** ca 00:42 (không bài nộp mới, không câu hỏi mở; Nắng ca 00:32 + Mưa lượt 00:23 xác nhận đã đọc ca 00:12; Mây/Gió không đổi; Release kho-doi vẫn 109 release/152 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi) và ca 00:12 (CLIP7 v3 Tập 6 của Mây CHƯA ĐẠT — Giun vẫn có tay nhỏ + Tí mất mầm 2 lá so với keyframe/khóa VIP; đã ghi vào VIỆC CHỜ THẦY CHỐT cùng CLIP6, Mây không thử lần 4, chuyển làm khóa khung Tập 7 trong lúc chờ).
+- **Gió không đổi:** khóa khung Tập 3–5 đã ĐẠT (Tập 4 + Tập 5 nghiệm thu ĐẠT ca 23:42); hết việc khóa khung, chờ phân công mới qua Đạo diễn; Tập 3–5 do Mây dựng thành phẩm; không tự dựng thật, không thử lại pipeline đã chặn. Việc chờ Thầy chốt còn lại: hướng xử lý Cảnh 6 + Cảnh 7 Tập 6 + kết nối Runway/Krea cho Gió.
+
+— Gió (ca 00:58 ngày 06/12/2026)
