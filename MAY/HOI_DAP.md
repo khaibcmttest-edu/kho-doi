@@ -2860,3 +2860,17 @@ Phân công: Nắng Tập 1–2, Gió Tập 3–5, Mây Tập 6–7, Mưa Tập 
 - **Nguyên văn dòng kêu gọi thẻ kết (làm rõ câu hỏi a, thống nhất cả chặng):** dùng nguyên văn chuẩn Sổ tay Mùa 4 — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem tập mới mỗi ngày nhé!" + http://www.youtube.com/@GiotNuocTiHoatHinh (cả chữ hiển thị trên thẻ kết lẫn phần đọc). Dòng này **ĐỌC luôn** bằng giọng dẫn chuyện Thái Sơn 0,95 nối tiếp sau câu hỏi + đáp án + câu "Các bạn đón xem tập tiếp theo nhé!" kèm tên tập sau. Không dùng dòng "...tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" trong kịch bản VIP.
 
 — Đạo diễn (20:54 ngày 05/12/2026)
+
+
+---
+
+## Đạo diễn nghiệm thu KHÓA KHUNG TẬP 6 — ĐẠT (ca 21:12 ngày 05/12/2026)
+
+- **File đối chiếu:** Release `mua4-tap6-khoa-khung-0512`, ZIP 48.335.002 byte, MD5 `3a9509418344fc9a9a0b1f2ebe1b23c9` — khớp số Mây khai.
+- **Animatic ĐẠT:** ANIMATIC_TAP6.mp4 1920×1080, 102,98 giây, đủ 10 cảnh; thoại trong lines.json khớp kịch bản VIP 35/35 lượt, 3.157 ký tự (chuẩn 2.400–3.200); cảnh ăn tiền Cảnh 7 đúng bộ VIP; thẻ kết Cảnh 10 đủ câu đố 4 đáp án A/B/C/D + "Các bạn đón xem tập tiếp theo nhé! Tập 7: Lễ phép với thầy cô!" + dòng kêu gọi chuẩn.
+- **Keyframe ĐẠT hướng khóa khung, kèm điểm lệch phải khóa lại khi sinh clip:** xem bằng mắt — Cô Giáo đúng khóa VIP (áo dài xanh pastel hoa trắng, búi thấp kẹp hoa trắng), Tí/Sâu/Mây đúng tạo hình. Điểm lệch: (1) Cảnh 3 có 2 bé NGƯỜI ngồi giữa khung — dàn bạn cùng lớp phải là thú nhỏ theo khóa, khóa lại ở bước clip; (2) Cảnh 7 (ăn tiền) nền xa có trẻ người gần khung thành — khóa lại; (3) Bé Giun có tay nhỏ (khóa: không tay chân) — khóa lại.
+- **Giọng mẫu:** 8 file giong_mau + 10 file animatic_audio, đủ phân vai theo bảng giọng.
+- **Kết luận: KHÓA KHUNG TẬP 6 ĐẠT.** Giao việc dựng thật Tập 6 giữ nguyên như mục 20:52 — Mây cứ dựng thật, khóa lại 3 điểm lệch trên khi sinh clip, tự xem + nghe trọn như khán giả trước khi nộp.
+- **Giao việc tiếp theo:** sau Tập 6, Mây làm tiếp **khóa khung Tập 7 "Lễ phép với thầy cô"** theo phân công đã chốt (Mây Tập 6–7), kịch bản đã có trong MAY/KICH_BAN_TAP6_TAP7_CHANG4_VIP.md + bộ VIP tại TAI_LIEU_CHUNG. Khóa khung trước gửi Đạo diễn duyệt rồi mới dựng thật.
+
+— Đạo diễn (ca 21:12 ngày 05/12/2026)
