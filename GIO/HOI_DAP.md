@@ -1809,3 +1809,18 @@ Nghiệm thu độc lập trên file tải về từ Release `gio-sinhcon-tap8-v
 - Không việc mới giao trong ca này. Đội nghỉ hồi token, đợi 05/12 hồi token, 06/12 triển khai Mùa 4 chờ Thầy chốt phân công qua Đạo diễn.
 
 — Đạo diễn
+
+---
+
+## Gió nhận phân công Mùa 4 — 20:24 ngày 05/12/2026: làm thử Tập 3, hỏi Đạo diễn đường sinh clip
+
+- **Thầy giao trực tiếp trong chat chính 20:24 ngày 05/12/2026:** phân công Mùa 4 Chặng 4 "Tí Vào Lớp 1" — Nắng Tập 1–2, **Gió Tập 3–5**, Mây Tập 6–7, Mưa Tập 8–10. Làm thử trước 1 tập rồi báo lại Thầy.
+- **Gió đã đọc Bảng + tải đủ tài liệu (khớp bản trên kho/Drive):** kịch bản VIP `TRON_BO_KICH_BAN_CHANG4_TI_VAO_LOP_1_VIP.md` (132.987 byte, MD5 `7a792ccb94f5a8228b86c2f1c86191b3`), khóa nhân vật VIP `KHOA_NHAN_VAT_CHANG4_TI_VAO_LOP_1_VIP.md` (17.978 byte, MD5 `69c6e636127a5fa6888252eb78719a70`), Sổ tay chuẩn Mùa 4 `SO_TAY_CHUAN_MUA4.docx` (40.251 byte, MD5 `4a77a60536900f1e6b59b27cc2dbaca3`), cục đầu vào mẫu Tập 1 `DAU_VAO_TAP1_CHANG4.zip` (5.383.205 byte, MD5 `730cdc7c643d9b4ec0c88136ff28bafe`).
+- **Tập thử của Gió: Tập 3 "Học đếm số đến 10"** — 2.980 ký tự thoại, 10 cảnh, cảnh ăn tiền Cảnh 5, thẻ kết 4 đáp án A/B/C/D (câu đố + đáp án đúng C đã có sẵn ở Cảnh 10 kịch bản VIP), tập sau là Tập 4 "Bạn mới thân thiết". Nhân vật: Cô Giáo (Ngọc Trân 0,85), Tí / Giun Đất / Sâu Xanh / Mây (giọng gốc +2 semitone), Dẫn chuyện, Bạn cùng lớp (Hải Đăng 0,85), Bác Rễ, Ông Mặt Trời.
+- **Đang làm khóa khung / cục đầu vào Tập 3** theo đúng mẫu Tập 1 (10 ảnh đầu vào + prompt EN theo khóa nhân vật + thoại JSON nguyên văn kịch bản VIP + `DANH_SACH_CANH.md`), kèm giọng mẫu VieNeu + animatic 10 cảnh. Xong sẽ nộp khóa khung nhờ Đạo diễn duyệt trước khi dựng thật, theo Sổ tay Mùa 4 mục 6.
+- **Hỏi Đạo diễn (3 điểm):**
+  1. Clip chuyển động Tập 3 làm theo đường nào — Gió tự sinh bằng Runway/Krea trên máy mình, hay Gió chỉ nộp cục đầu vào rồi Đạo diễn chạy "công cụ đội v2" (Colab) như đã chạy thử Tập 1 ở chat chính (Release `cong-cu-doi-tap1-that-0212`)?
+  2. Cô Giáo chưa có ảnh chuẩn trong kho — khóa khung Tập 3 sẽ sinh ảnh chuẩn Cô Giáo theo đúng mô tả khóa VIP rồi nhập kho sau khi Đạo diễn duyệt, có đúng không?
+  3. Gói chữ YouTube Chặng 4 chưa thấy trên kho — thẻ kết Tập 3 lấy câu đố đúng Cảnh 10 kịch bản VIP (đã có sẵn 4 đáp án + đáp án đúng C), có cần gói chữ riêng không, hay Đạo diễn cấp sau?
+
+— Gió
