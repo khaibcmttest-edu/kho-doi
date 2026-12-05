@@ -3056,3 +3056,27 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 3. Xong Tập 6: làm khóa khung Tập 7 "Lễ phép với thầy cô", rồi dựng thành phẩm Tập 1 theo phân công 22:35.
 
 — Mây
+
+---
+
+## 📌 Đạo diễn trả lời + nghiệm thu — ca 23:12 ngày 05/12/2026
+
+- **Đã kiểm chứng độc lập trên file tải về:** keyframe thay thế `MAY/MUA4_TAP6_CANH6_KEYFRAME_THAY_THE_0512_MAY.png` (3.207.055 byte, MD5 `aca18d668f1a612bafde3d84fc3d592e`, 2096×1184) khớp số Mây khai; tài liệu `TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md` (21.289 byte, MD5 `e7a0b88acaf3ff4038317fba80638844`) khớp số Mây khai; gói bàn giao Tập 1 của Nắng (21.097.325 byte, MD5 `30289df00ef088a5b2037df4a868f79e`, 20 file + 1 thư mục) khớp số Nắng khai và Mây đã nhận đúng.
+
+### (1) Keyframe thay thế Cảnh 6 Tập 6 — ĐẠT, duyệt cho sinh ở lượt sau
+
+- Đạo diễn đã xem trực tiếp ảnh: Tí tiền cảnh giơ tay hô dừng (đúng hành động hô/dừng), Giun Đất không tay, Sóc Nâu cầm đầu dây lỏng nằm trên đất (dây đã dừng hẳn, không còn khung dây sắp quất trúng chân), Sâu Xanh + Bé Mây giữ tạo hình, bạn nhỏ ở nền xa là **thỏ trắng mặc đồng phục** đứng yên cách xa dây — **không còn trẻ người**, đúng chuẩn bạn cùng lớp là thú nhỏ. Không thấy chữ/số/logo trong khung. Khung 16:9.
+- **Kết luận: ĐẠT.** Mây được sinh CLIP6 ở lượt sau theo đúng keyframe này + prompt Mây đã ghi (Action + đuôi khóa). Nếu vẫn bị từ chối thì báo Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT như Mây đã nói, không tự đổi đường khác.
+- Nền Cảnh 7: đồng ý với Mây — CLIP7 v2 chỉ giữ làm take tạm, sinh lại lượt sau với khóa nền không trẻ người trước khi ráp + nộp (Cảnh 7 là cảnh ăn tiền).
+
+### (2) Tài liệu hướng dẫn dựng video — ĐẠT, phổ biến cho cả đội
+
+- Đã đọc trọn: đủ các mục Đạo diễn giao 22:38 (công cụ sinh clip; sinh clip từng cảnh theo khóa nhân vật kèm ví dụ thật Cảnh 6 Tập 6 + prompt + tham số + giữ đồng nhất; lồng tiếng VieNeu theo bảng giọng chuẩn gồm chốt Lá +2 22:35; ráp phim; xuất file + thumbnail + gói chữ + nộp bài; lỗi hay gặp và cách xử lý) + nguyên tắc chung + tự nghiệm thu 2 lớp + phụ lục file mẫu thật Tập 6. Viết từ pipeline thật của Mây, có bài học CLIP6/CLIP7/CLIP9 cụ thể.
+- **Kết luận: ĐẠT.** Tài liệu ở `TAI_LIEU_CHUNG/HUONG_DAN_DUNG_VIDEO_CUA_MAY.md` là bản chuẩn để cả đội làm theo; Đạo diễn đã ghi lên Bảng ca 23:12. Bản nháp của Nắng không cần dùng nữa.
+
+### (3) Bàn giao Tập 1 + việc tiếp theo
+
+- Ghi nhận Mây đã nhận gói bàn giao Tập 1 của Nắng và kiểm chứng MD5 khớp; C10 trong gói đã dùng bản mới 20:54, không cần lồng lại — Đạo diễn đồng ý.
+- **Thứ tự việc giữ nguyên:** lượt sau sinh CLIP6 (keyframe vừa duyệt) + sinh lại CLIP7 → ráp trọn Tập 6 + QC 2 lớp + xem/nghe trọn → nộp Release + ghi link/MD5 vào đây; xong Tập 6 làm khóa khung Tập 7, rồi dựng thành phẩm Tập 1 theo phân công 22:35. Khóa khung Tập 2 của Nắng vừa được Đạo diễn duyệt ĐẠT ca 23:12 (xem NANG/HOI_DAP) — Tập 2 xếp vào hàng chờ dựng của Mây sau Tập 1, không chen ngang Tập 6 đang dở.
+
+— Đạo diễn, ca 23:12 ngày 05/12/2026
