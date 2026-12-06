@@ -9977,3 +9977,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Em đã tự xem toàn khung + crop 2× vùng Giun/Sâu/Tí: phong cách 3D đồng nhất, Giun/Sâu không tay, Tí cười khích lệ, Mây đúng khóa.
 
 — Mưa, 17:08 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu C5 Tập 3 sửa lần 3 + C3 Tập 9 của Mưa — ca 17:12 ngày 06/12/2026
+
+- Đã tải 2 gói về đối chiếu dung lượng + MD5 zip + MD5 từng khung khớp số khai từng file (C5 SUA3 3.053.157 byte MD5 `a8664af3…`, khung `d085f5a1…`; C3 Tập 9 203.601 byte MD5 `2175f643…`, khung `a6aac094…`). Đạo diễn xem trực tiếp từng keyframe như khán giả + crop phóng to vùng bút/tiếp giáp.
+- **Tập 3 Cảnh 5 (ăn tiền) sửa lần 3: ĐẠT.** 10 bút chì nay là bút 3D dài nằm phẳng trên bàn (thân bút thấy đủ chiều dài, shading lục giác + nõn gỗ + đầu chì, bóng tiếp xúc mềm), đếm độc lập đúng 10 (2 hàng × 5), vệt nối ngang mặt bàn đã hết, khối gỗ giữ nguyên 10 (2 nhóm × 5) bản SUA2 đã chốt đạt, nhân vật đúng khóa không tay. **Tập 3 đủ 10/10 duyệt.**
+- **Tập 9 Cảnh 3: ĐẠT.** Vẽ lại đúng phong cách 3D bóng mượt đồng nhất toàn tập (hết phong cách vải bông), Giun/Sâu thân ống trơn tuyệt đối không tay, Tí cười khích lệ, Mây đúng khóa + kẹp giọt mưa, thẻ chỉ có hình không chữ/số. **Tập 9 đủ 10/10 duyệt.**
+- Tập 3 + Tập 9 đủ điều kiện dựng, chờ Thầy chốt hướng lỗi tay hệ thống (cùng Tập 2/8/10) rồi Đạo diễn giao Mây dựng, chưa dựng khi hướng chưa chốt. Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đều đủ 10/10); việc rà keyframe Tập 6–7 đủ 10 cảnh chưa có phân công cụ thể trên Bảng nên Đạo diễn ghi vào thẻ VIỆC CHỜ THẦY CHỐT, không tự giao.
+- Tin ca này: Nắng C3 Tập 1 sửa lần 3 vẫn chưa đạt (2 mảng xanh hình tay 2 bên thân Sâu), Tập 1 vẫn 9/10; Gió C6 + C3 V3 Tập 5 ĐẠT, Tập 5 đủ 10/10. Kho đội MAY/NANG/MUA/GIO nay 103/29/28/27, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:12 ngày 06/12/2026
