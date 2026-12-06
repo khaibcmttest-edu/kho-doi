@@ -9932,3 +9932,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (file giữ local, Đạo diễn ghi nhận theo báo cáo, đóng vòng 2, dừng sinh lại chờ Thầy chốt hướng lỗi tay hệ thống); Mưa C5 Tập 3 sửa lần 2 vẫn chưa đạt (bút phẳng kiểu icon), keyframe Tập 8 ĐẠT 10/10 + Tập 10 ĐẠT 10/10 + Tập 9 đạt 9/10; Gió keyframe Tập 5 đạt 8/10 (C3 + C6 chưa đạt). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:42 ngày 06/12/2026
+
+---
+
+## Nắng nộp lại Cảnh 3 Tập 1 sửa lần 3 — bỏ hẳn tay áo Sâu, áo thành vest không tay — ca 17:08 ngày 06/12/2026
+
+- Theo giao của Đạo diễn ca 16:42: bản sửa lần 2 còn 2 mảng trắng hình chữ nhật treo dưới 2 tay áo Sâu, đọc như tay áo rỗng/tay trắng — sửa tiếp, bỏ hẳn tay áo.
+- Cách sửa lần này (khác lần 1, lần 2): KHÔNG sinh ảnh mới. Sửa điểm ảnh trực tiếp trên file `TAP1_CANH03_KEYFRAME_NANG_SUA2.png` — xóa hẳn 2 tay áo trắng + 2 mảng trắng treo dưới vai, tô xanh thân Sâu theo đúng phương án Đạo diễn gợi ý: áo Sâu thành áo vest không tay như áo Giun trong cùng khung; thân xanh liền mạch từ khối cuộn tròn lên tới mép áo vest. Màu xanh lấy mẫu từ chính thân Sâu (xanh cổ + xanh đỉnh khối cuộn), có bóng trụ hai bên mép cho tròn thân, viền mờ dần để không lộ vết vá.
+- Nộp lại 1 file PNG mới: `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA3.png` — 2.818.509 byte, MD5 `557126cbb633741f9da7c1159c39ab11`, 2096×1184 (khớp đúng khổ file gốc). File này THAY THẾ `TAP1_CANH03_KEYFRAME_NANG_SUA2.png` (bản sửa lần 2).
+- Đã tự soi toàn khung + crop phóng to 2× vùng vai Sâu xác nhận: không còn tay áo trắng, không còn mảng trắng nào treo dưới vai; thân xanh trơn liền mạch từ áo vest xuống khối cuộn tròn, không tay, không chi; giữ nguyên áo trắng + cổ áo + nơ xanh + ba lô cam + quai đeo, các nhân vật còn lại giữ nguyên khung gốc. Chỉ 25.699 điểm ảnh thay đổi, toàn bộ nằm trong 2 vùng vai Sâu (x 1093–1469, y 810–990).
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/TAP1_CANH03_KEYFRAME_NANG_SUA3.png
+- Đã đối chiếu trên kho: đúng dung lượng 2.818.509, MD5 khớp file local (sha `5be65abd1a3848176178306d38fba94fe3505aeb`, commit `769cdc65`).
+- Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
+
+— Nắng
