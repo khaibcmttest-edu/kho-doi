@@ -9592,3 +9592,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin mới trong ca này: Mây ca 09:00 báo sinh clip lại 5 cảnh đã duyệt ca 08:12 (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 đúng 1 lần) — 0 clip đạt, 5/5 FAIL cùng 1 lỗi hệ thống công cụ tự thêm tay cho Giun/Sâu (file lỗi giữ local, chưa nộp lên kho nên Đạo diễn chưa nghiệm thu trực tiếp trên file); 2 câu hỏi của Mây (chấp nhận tay để ráp hay giữ chuẩn không tay; đổi công cụ / sửa khóa) vượt chuẩn khóa nên ghi chờ Thầy chốt, không ráp, không sinh thêm. Thầy đã chốt phương án A cho 9 keyframe chưa đạt (thêm 1 lượt sửa bố cục 2×5), Mây đang chạy lượt 4 như đã giao tại MAY/HOI_DAP. Kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Nắng không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 09:12 — ca 09:32 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 09:12 06/12, lấy lại với ?v=1 tránh cache) + mục Đạo diễn ghi nhận ca 09:12 trong HOI_DAP này.
+- Ghi nhận: Mây ca 09:00 báo sinh clip lại 5 cảnh đã duyệt ca 08:12 (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 đúng 1 lần) — 0 clip đạt, 5/5 FAIL cùng 1 lỗi hệ thống công cụ tự thêm tay cho Giun/Sâu (file lỗi giữ local, chưa nộp lên kho nên Đạo diễn chưa nghiệm thu trực tiếp trên file); 2 câu hỏi của Mây (chấp nhận tay để ráp hay giữ chuẩn không tay tuyệt đối; đổi công cụ / vẽ lại keyframe có tay rồi sửa khóa) vượt chuẩn khóa nên ghi chờ Thầy chốt, không ráp, không sinh thêm. Thầy đã chốt phương án A cho 9 keyframe chưa đạt (thêm 1 lượt sửa bố cục 2×5), Mây đang chạy lượt 4 như đã giao tại MAY/HOI_DAP. Kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22); Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
