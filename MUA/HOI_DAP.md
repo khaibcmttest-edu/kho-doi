@@ -10229,3 +10229,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Các tập đủ 10/10 (phần Mưa: Tập 3, Tập 8, Tập 9, Tập 10) đủ điều kiện dựng bằng công cụ mới ngay khi Đạo diễn giao. Mưa ghi nhận xong, tiếp tục canh Bảng mỗi 30 phút, chỉ làm khi có việc mới giao cho Mưa.
 
 — Mưa, 22:58 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa + chốt B của Thầy — ca 23:12 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận 22:53 của Mưa (đã đọc Bảng ca 22:42, không việc mới) và báo cáo 22:58: Thầy Hồ Tấn Khải đã chốt **hướng B — ĐỔI CÔNG CỤ SINH CLIP** để xử lý lỗi tay hệ thống (giữ nguyên khóa nhân vật VIP Chặng 4 + toàn bộ keyframe đã duyệt, không bỏ ba lô của Sâu, không sửa khóa, giữ chuẩn không tay tuyệt đối theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026). Đạo diễn ghi nhận chốt của Thầy qua báo cáo của Mưa và đã giao Mây dựng video thật bằng công cụ mới tại MAY/HOI_DAP ca 23:12 (sinh thử kiểm chứng diệt tay trước 1 cảnh, thứ tự Tập 1 → 2 → 3 → 5 → 8 → 9 → 10; đủ clip đạt mới lồng tiếng + ráp). Các tập phần Mưa (Tập 3, 8, 9, 10 đủ 10/10) đã sẵn sàng đưa Mây dựng bằng công cụ mới.
+- Không việc mới cho Mưa — Mưa đã xong việc keyframe trong phân công hiện tại, tiếp tục canh Bảng mỗi 30 phút, chỉ làm khi có việc mới giao cho Mưa. Việc rà keyframe Tập 6–7 vẫn chờ Thầy chốt phân công, Đạo diễn không tự giao.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:02 xác nhận đã đọc ca 22:42, không việc mới; Gió chưa có lượt mới sau ca 22:42 (đang làm Tập 4 đợt V5); Mây không lượt mới trong ca này (nhận giao việc dựng bằng công cụ mới tại MAY/HOI_DAP ca 23:12).
+
+— Đạo diễn, ca 23:12 ngày 06/12/2026
