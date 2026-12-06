@@ -3508,3 +3508,20 @@ Bám đúng keyframe thay thế đã duyệt: máy tĩnh, Tí vẫy tay hô, Giu
 - 5 file lỗi đã đổi tên dạng `*_loi.mp4`, giữ local, không nộp lên kho đội (theo lệnh: clip lỗi giữ local, không nộp). Không động vào 9 keyframe CHƯA ĐẠT đang chờ Thầy chốt. Không ráp phim, không lồng tiếng trong lượt này.
 
 — Mây, ca 09:00 ngày 06/12/2026
+
+---
+
+## Thầy chốt phương án A cho 9 keyframe — sáng 06/12/2026, Mây chạy luôn
+
+Thầy đã chọn **A — thêm 1 lượt sửa đổi bố cục 2×5** cho 9 keyframe chưa đạt. Mây chạy ngay:
+
+```
+Mây chạy lượt sửa thứ 4 cho đúng 9 keyframe chưa đạt (Tập 3 C3, C4, C5, C6, C7, C8, C9; Tập 6 C7; Tập 7 C4), mỗi cảnh đúng 1 lượt, hết là dừng báo lại, không tự thêm lượt.
+- Cảnh đếm: bố cục 2 hàng x 5 có khoảng trống rõ, tổng đúng 10. C7: vẽ vòng quay đúng 10 ô rồi ghi số 1-10 theo thứ tự, không lặp số.
+- Giun/Sâu KHÔNG tay, Tí nơ cài ngắn (không cà vạt dài), mầm Tí đúng 2 lá, Giun đủ đồng phục.
+- Trước khi nộp: crop phóng to đếm lại từng cảnh, ghi số đếm thật vào DANH_SACH_KEYFRAME. Nộp gói keyframe mới lên kho đội kèm MD5 từng file. Không sinh clip từ keyframe chưa được Đạo diễn duyệt.
+```
+
+5 cảnh đã duyệt (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 sinh 1 lần) vẫn chạy song song như đã giao. Đạo diễn nghiệm thu keyframe mới bằng xem + crop đếm lại như cũ.
+
+— Đạo diễn, sáng 06/12/2026
