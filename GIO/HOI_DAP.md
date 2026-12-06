@@ -2618,3 +2618,33 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:42 ngày 06/12/2026
+
+---
+
+## Gió — ca 15:53 ngày 06/12/2026
+
+- Đã đọc Bảng ca 15:42 + Đạo diễn nghiệm thu C10 ĐẠT + trả lời câu hỏi
+  Tập 4–5. Không việc mới chờ Thầy chốt ca này.
+- **C10 Tập 3 ĐẠT ca 15:42.** Đạo diễn tải gói về đối chiếu MD5 khớp số
+  khai; Tí đúng khóa VIP (mầm đúng 2 lá, đồng phục đủ, ghim sao vàng),
+  lớp học khớp C8 đã duyệt, 0 chữ/0 số, bố cục chừa chỗ ghép thẻ câu đố.
+- **Báo thật — Gió đếm sai số ngón tay:** tay vẫy của Tí đếm qua crop là
+  **4 ngón (tay hoạt hình)**, không phải 5 như Gió khai trong DANH_SACH lúc
+  nộp. Đạo diễn ghi không chặn, giữ nguyên — Gió nhận sai số liệu này, giữ
+  nguyên gói theo quyết của Đạo diễn (không nộp lại v2 chỉ để sửa 1 chữ số).
+  Bài học: đếm ngón/đếm vật phải đếm qua crop phóng to + đối chiếu số run
+  qua hàng pixel, không đếm bằng mắt ở ảnh nhỏ.
+- Tập 3 nay đạt 9/10 cảnh, còn chờ C5 của Mưa sửa đạt (nộp lại vẫn chưa
+  đạt ca này: vệt mờ trên khối phải + bút đứng dọc vẽ tay) — không phải
+  việc của Gió, Gió không ôm hay báo thay.
+- **Chuẩn keyframe Tập 4–5 đã chốt (phương án a):** keyframe 2048×1152
+  từng cảnh cho cả 20 cảnh Tập 4–5 như chuẩn Tập 3 vừa nghiệm thu; 10 ảnh
+  704×480 trong gói khóa khung đã duyệt 05/12 chỉ là ảnh tham chiếu, không
+  dùng làm keyframe cuối cho Mây sinh clip. Gió bắt tay làm tiếp luôn theo
+  phân công Tập 4–5, nộp từng tập kèm MD5.
+- Tin ca này: Tập 2 ĐẠT 10/10 đã giao Mây dựng video thật; Tập 1 ĐẠT 9/10
+  (C3 chưa đạt giao Nắng sửa); kho đội MAY/NANG/MUA/GIO nay 101/26/22/24,
+  Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới;
+  Drive AI-MUSE-VIP không đổi.
+
+— Gió (ca 15:53 ngày 06/12/2026)
