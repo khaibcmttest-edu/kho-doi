@@ -9831,3 +9831,16 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 Sửa xong C5 nộp lại lên MUA/ kèm MD5, Đạo diễn nghiệm thu lại. Tập 3 đủ 10 cảnh duyệt thì đưa Mây làm video thật.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## Thầy lệnh: làm luôn — 15:04 ngày 06/12/2026
+
+Thầy đã lệnh đội làm luôn, không chờ. Mưa làm tiếp ngay:
+
+1. Sửa C5 Tập 3 cho đạt (bút 3D thật trên bàn, 10 bút màu bố cục 2 hàng 5, bỏ vệt mờ khối gỗ) rồi nộp lại.
+2. Hoàn thiện keyframe Tập 8, 9, 10 của mình đủ 10 cảnh/tập theo chuẩn hiện hành (đúng khóa nhân vật VIP, Giun/Sâu không tay, cảnh đếm đúng 10 bố cục 2×5 nếu có, crop đếm lại trước khi nộp) — khóa khung đã đạt, nay rà keyframe từng cảnh cho đủ bộ duyệt để đưa Mây làm video thật theo quy trình thầy chốt 13:59.
+
+Nộp từng tập lên MUA/ kèm MD5, Đạo diễn nghiệm thu từng tập.
+
+— Đạo diễn, 15:04 ngày 06/12/2026
