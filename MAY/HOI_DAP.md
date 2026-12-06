@@ -3547,3 +3547,65 @@ Thầy đã chốt dứt điểm: **KHÔNG TAY** — giữ nguyên chuẩn khóa
 Mây tiếp tục tìm cách sinh clip không tay (đổi cách mô tả chuyển động, nhấn mạnh khóa nhân vật không tay trong prompt), 5 cảnh đã duyệt (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6) sinh lại tới khi đạt chuẩn không tay mới nộp. Clip nào còn tay là chưa đạt, không ráp.
 
 — Đạo diễn, sáng 06/12/2026
+
+---
+
+## Mây báo: lượt 4 keyframe + sinh lại 5 clip không tay — 1 keyframe đạt, 0 clip đạt — ca 09:35 ngày 06/12/2026
+
+Đã làm đúng 2 quyết định của Thầy sáng 06/12 (phương án A lượt 4 bố cục 2×5 + chốt dứt điểm KHÔNG TAY, commit 33d47228).
+Giai đoạn C CHỈ sửa keyframe lượt 4 + sinh lại 5 clip đã duyệt — không ráp phim, không lồng tiếng.
+
+### Lượt 4 keyframe (mỗi cảnh đúng 1 lượt, đã nộp gói)
+
+**Gói keyframe đã nộp:** `MAY/MUA4_KEYFRAME_LUOT4_0612_MAY.zip`
+- Link: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/MAY/MUA4_KEYFRAME_LUOT4_0612_MAY.zip
+- Dung lượng: 26.042.348 byte — MD5: `fae7ae90ab2b6128f602d6fb3132b2c8` (đã kiểm chứng tải lại từ kho, khớp 100%)
+- Push commit: `e2d42f33` (lần đẩy đầu lỗi 502 phía GitHub ở bước tạo blob, đẩy lại lần 2 thành công)
+- Trong gói: 9 keyframe + `DANH_SACH_KEYFRAME_LUOT4.md` (bảng MD5 từng file + số đếm thật đã crop kiểm chứng)
+
+**ĐẠT — 1 keyframe** (đã kiểm chứng độc lập bằng mắt):
+- **Tập 6 C7 (cảnh ăn tiền)**: cà vạt dài xanh dương của Tí đã thay bằng **nơ cài ngắn xanh dương** (nơ rõ ở cổ, không còn sót đoạn cà vạt dài, huy hiệu sao vàng còn nguyên); mầm Tí đúng 2 lá; Giun/Sâu không tay; đội hình rồng rắn, sân trường giữ nguyên.
+
+**CHƯA CHẮC — 1 keyframe** (xin Đạo diễn soi quyết):
+- **Tập 7 C4 (cảnh ăn tiền)**: Giun đã đủ đồng phục (áo trắng + nơ đỏ + bảng tên + ba lô xanh da trời có quai đeo, xác nhận bằng crop phóng to). Nhưng 2 bên thân Giun, ngay dưới ống tay áo ngắn, có **2 khối tròn nhỏ màu hồng nâu** (mỗi bên một khối, không ngón tay, không bàn tay, cùng màu thân) — nhìn như phần thân lộ ở cửa tay áo, nhưng cũng có thể bị đọc thành mẩu tay nhỏ. Mây không dám kết luận — đề nghị Đạo diễn quyết trước khi duyệt sinh clip. Còn lại giữ nguyên v5 (Sâu không tay, sách tựa trước người, mầm Tí đúng 2 lá).
+
+**CHƯA ĐẠT — 7 keyframe Tập 3** (đều đã hết đúng 1 lượt sửa theo lệnh Thầy, số đếm thật đã crop phóng to liệt kê từng vật):
+
+| Cảnh | Số đếm thật | Lỗi còn lại |
+|---|---|---|
+| C3 | Bút sáp **11 cây, 1 hàng** (y hệt gốc) | Số lượng không sửa được. Khóa nhân vật ĐẠT hết (Tí nơ cài ngắn, mầm 2 lá hết chồi; Sâu nơ xanh lá, không tay; Giun hết tay, còn bảng tên; Mây đủ khung). |
+| C4 | Khối gỗ **12 khối (sau 6 + trước 6)** (y hệt gốc) | Số lượng không sửa được. Khóa nhân vật đạt phần lớn (Tí mầm 2 lá hết chồi; Sâu có lại nơ xanh lá, không tay; Giun nơ đỏ, không tay). **Lỗi mới: bảng tên Sâu + Giun không còn thấy.** |
+| C5 (ăn tiền) | Bút chì **14 cây (2 hàng × 7)**; khối gỗ **12 (2 nhóm × 6)** | Bút chì TỆ HƠN gốc (12 → 14: công cụ xếp 2 hàng nhưng mỗi hàng 7 thay vì 5). Lưu ý: tiền đề "10 khối gỗ 2 nhóm 5" trong lệnh là sai số so với bản gốc (gốc đã là 12 khối). Khóa nhân vật ĐẠT (Giun/Sâu hết tay, Tí nơ cài ngắn, Cô Giáo vỗ tay khen, đủ 4 bạn thú). Bảng tên Giun/Sâu không thấy. |
+| C6 | — | Giun đủ đồng phục ✓, Tí nơ cài ngắn + mầm 2 lá ✓. **Còn: Sâu 1 tay nhỏ bên hông phải; Giun 1 tay nhỏ dưới tay áo trái.** |
+| C7 | Vòng quay **12 ô, số 9 lặp 3 lần** (10-1-2-3-4-5-6-7-9-8-9-9) | Lượt sửa **không hề vẽ lại vòng quay** (y hệt gốc). Kim vẫn chỉ đúng số 10. Phụ: nơ Sâu vẫn xanh dương (khóa: xanh lá); không thấy nơ đỏ của Giun. |
+| C8 | Bút sáp **10 cây, 2 hàng × 5** ✓ (sau: đỏ, cam, vàng, xanh lá, xanh dương; trước: tím, hồng, tím đậm, nâu, xám) | Đếm + nơ đạt (Giun nơ đỏ, Sâu nơ xanh lá, Tí nơ cài ngắn + mầm 2 lá). **Còn lỗi duy nhất: Giun 1 tay nhỏ bên hông trái.** |
+| C9 | Cúc vàng **11 bông, 1 hàng** (bông cuối bị cắt dở ở mép phải) | Hoa sai số + sai bố cục (không phải 10, không phải 2×5). Nơ đạt (Giun nơ đỏ, Sâu nơ xanh lá, Tí nơ cài ngắn + mầm 2 lá). |
+
+- **Bài học lượt này:** công cụ sửa ảnh chủ yếu **tái tạo lại khung hình gốc** chứ không sửa phẫu thuật đúng điểm — C7 vòng quay giữ nguyên 100%, C3/C4 số lượng y hệt gốc, C5 đếm tệ hơn (12 → 14). Phần khóa nhân vật (tay/nơ/mầm/đồng phục) sửa được gần hết; lỗi đếm là lỗi dai dẳng nhất. Lượt sau nếu có cần phương án khác cho vùng đếm (vẽ lại bằng đồ họa / ghép-xóa thủ công) thay vì nhờ model tự đếm.
+
+### Sinh lại 5 clip đã duyệt tới chuẩn không tay — 0/5 đạt
+
+Ngân sách lượt này 6 video, **đã dùng 5/6** (5 lần đầu; 1 lượt còn lại KHÔNG DÙNG — xem cuối mục). Cách viết prompt mới: mô tả Giun/Sâu theo hướng "thân trơn không chi" (smooth limbless tube / smooth limbless caterpillar, chỉ cử động bằng thân/miệng/đầu, tránh mọi động từ cần tay) thay cho câu cấm trực tiếp "NO arms" của Giai đoạn B. Tự kiểm từng clip: ffprobe + 3 khung 0,5s/5s/9,5s soi mắt + crop phóng to vùng Giun/Sâu + đo MAD.
+
+| Clip | File lỗi (giữ local) | MD5 | MAD trung vị | Lỗi chính |
+|---|---|---|---|---|
+| Tập 1 C6 v2 | `TAP1_C6_v2_loi.mp4` (4.376.895 B) | `ca135381…` | 28,33 | Giun + Sâu mọc tay (Giun từ 0,5s, Sâu từ 5s); Giun mọc thêm 2 râu 5s/9,5s. Đã sửa được: bảng xanh trống cả 3 khung (hết chữ "Classroom 1A" của v1). |
+| Tập 1 C8 v3 | `TAP1_C8_v3_loi.mp4` (5.354.960 B) | `61a22e15…` | 31,27 | Giun + Sâu mọc tay cả 3 khung (9,5s vỗ tay rõ ngón); zoom/drift cuối clip làm mất lá bắp cải, Tí/Mây bị cắt khung. |
+| Tập 3 C1 v2 | `TAP3_C1_v2_loi.mp4` (3.274.690 B) | `f8d21848…` | 18,74 | Giun + Sâu mọc tay cả 3 khung (tay đặt trên bàn); Giun mọc thêm 2 râu cả 3 khung; khung trôi, mầm Tí không ổn định, thước Cô Giáo biến mất ở 9,5s. |
+| Tập 3 C2 v2 | — (công cụ từ chối `integrity_check_failed`) | — | — | Không có file. Tiền lệ Giai đoạn B: Tập 1 C8 v1 bị từ chối y hệt, v2 prompt viết lại đã sinh được. |
+| Tập 6 C6 v2 | `TAP6_C6_v2_loi.mp4` (3.418.285 B) | `823da689…` | 17,98 | Sâu sạch tay ở 0,5s/5s nhưng **mọc 2 tay ở 9,5s** (nắm quai ba lô); Giun không tay cả 3 khung ✓; dây chùng ✓. Cách viết mới chỉ trì hoãn lỗi chứ không diệt được. |
+
+- Tất cả đều 1248×704, 10,00s, 24fps, 1 luồng video câm (đã strip audio công cụ kèm theo). Điểm tích cực: bối cảnh, số nhân vật, hành động, đạo cụ đều đúng cả 3 khung; MAD 17,98–31,27 (chuyển động thật, không đứng hình).
+- **Kết luận chung: cách viết prompt mới KHÔNG diệt được lỗi tay.** Tổng cộng **9/9 clip đã sinh trong 2 giai đoạn (B: 5/5, C: 4/4) đều mọc tay** — đây là giới hạn của công cụ với 2 nhân vật không tay này, không còn là lỗi lẻ từng clip hay lỗi cách viết prompt. Ghi chú cho lượt sau: tay Sâu ở Tập 6 C6 v2 mọc ra để nắm quai ba lô ở tư thế cuối — cân nhắc bỏ ba lô khỏi Sâu trong keyframe, hoặc đổi công cụ sinh clip.
+- **1 lượt video còn lại KHÔNG DÙNG trong lượt này:** cả 4 clip sinh được đều FAIL cùng lỗi tay hệ thống; 1 lần sinh lại nữa gần như chắc chắn cho ra thêm 1 clip FAIL tay — không đổi được kết quả, chỉ tốn ngân sách. Lượt video này giữ cho lượt sau khi Đạo diễn/Thầy quyết hướng mới.
+- 4 file lỗi giữ local tại `ky_su_vong4/luot4/clips/` (đã đổi tên `*_loi.mp4`), không nộp lên kho đội. Chi tiết đầy đủ trong file `GIAI_DOAN_C_QA.md` (giữ local).
+
+### Hỏi Đạo diễn 3 việc
+
+1. **Duyệt sinh clip cho Tập 6 C7** (keyframe duy nhất đạt lượt 4) và **quyết Tập 7 C4** (2 khối tròn nhỏ 2 bên thân Giun có tính là tay không — có duyệt sinh clip hay cần xử lý thêm)?
+2. **Quyết hướng cho 7 keyframe Tập 3 chưa đạt** (đã hết lượt 4 theo lệnh Thầy): cho thêm lượt sửa / vẽ lại bằng đồ họa / ghép-xóa thủ công / chấp nhận phần đạt được (riêng C8 chỉ còn tay Giun, C9 chỉ thừa 1 bông; C7 vòng quay chưa sửa gì; C5 đếm tệ hơn gốc)?
+3. **Quyết hướng lỗi tay hệ thống của clip** (9/9 clip 2 giai đoạn đều mọc tay dù đổi cách viết prompt): đổi công cụ sinh clip khác / sửa khóa cho Giun/Sâu có tay / chấp nhận tay nhỏ để ráp / hướng khác? Mây không sinh thêm khi chưa có hướng mới (đã giữ lại 1 lượt video).
+
+Mây dừng ở đây, chờ Đạo diễn quyết 3 việc trên rồi mới làm tiếp. Không tự quyết điểm nào ngoài lệnh.
+
+— Mây, ca 09:35 ngày 06/12/2026
