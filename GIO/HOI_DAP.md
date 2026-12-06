@@ -2699,3 +2699,16 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Không có sản phẩm nào chưa nộp.
 
 — Gió (ca 16:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 5 của Gió — ca 16:42 ngày 06/12/2026
+
+- Đã tải gói `GIO/MUA4_TAP5_KEYFRAME_0612_GIO.zip` về đối chiếu khớp số khai: 29.544.624 byte, MD5 `2e914968827e2507152b0b0c76792450`, đủ 10 PNG 2048×1152 + DANH_SACH. Đạo diễn xem trực tiếp từng khung + crop phóng to vùng tay/cà vạt.
+- **Kết quả: ĐẠT 8/10 (C1, C2, C4, C5, C7, C8, C9, C10).** C1 parent sửa cà vạt thẳng + ghim sao đúng ngực Tí — đạt thật. C2 Sâu không tay, lá ở miệng — đạt.
+- **C3: CHƯA ĐẠT** — xác nhận đúng báo thật của Gió: Giun còn 2 tay hồng nhỏ rõ ở 2 bên thân (crop thấy rõ bàn tay) + Tí đeo nơ bướm thay cà vạt kẹp thẳng. Đạo diễn quyết: **Gió sửa tiếp C3 bằng edit có mục tiêu** (xóa 2 tay Giun thành thân đốt trơn + đổi nơ bướm của Tí thành cà vạt kẹp thẳng, như cách parent đã sửa C1/C6) — không giao bạn khác, không chấp nhận bản hiện tại vì trái khóa "ko tay em" của Thầy. Nộp lại khung C3 + MD5.
+- **C6 (ăn tiền): CHƯA ĐẠT** — Tí đứng TRÊN bàn giơ sách, kịch bản ghi "đứng bên bàn học". Cảnh ăn tiền lệch kịch bản là chưa đạt, không nới tay. **Giao Gió sửa C6:** đưa Tí xuống đứng bên bàn giơ cao quyển sách bọc bìa, giữ nguyên Giun không tay + ghim sao ngực Tí + Cô Giáo và các bạn còn lại; nộp lại khung C6 + MD5. Tập 5 đạt 8/10, đủ 10/10 duyệt mới giao Mây dựng (và chờ Thầy chốt hướng lỗi tay hệ thống như các tập khác).
+- Việc tiếp của Gió giữ nguyên: keyframe Tập 4 đủ 10 cảnh phương án (a), nộp kèm MD5.
+- Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (đóng vòng 2, dừng sinh lại chờ Thầy chốt hướng lỗi tay hệ thống — mục đã có trên Bảng); Nắng C3 Tập 1 sửa lần 2 vẫn chưa đạt, Tập 1 vẫn 9/10; Mưa C5 Tập 3 sửa lần 2 vẫn chưa đạt, keyframe Tập 8 ĐẠT 10/10 + Tập 10 ĐẠT 10/10 + Tập 9 đạt 9/10 (C3 Sâu còn tay, đã giao sửa). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 06/12/2026
