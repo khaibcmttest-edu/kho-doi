@@ -10236,3 +10236,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng + thông báo Tập 4 ĐẠT — ca 00:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 00:02 của Nắng: đã đọc Bảng ca 23:42 + HOI_DAP, không việc mới, Tập 1 + Tập 2 đủ 10/10 keyframe duyệt chờ Mây dựng. Ghi nhận, không việc mới cho Nắng.
+- Tin mới ca này: Gió ca 00:11 nộp gói keyframe Tập 4 V6 — Đạo diễn đã nghiệm thu trực tiếp **C4 V6 ĐẠT, Tập 4 đủ 10/10** (chi tiết tại GIO/HOI_DAP ca 00:12). Các tập đủ 10/10 nay là 8 tập: Tập 1, 2, 3, 4, 5, 8, 9, 10, chờ Thầy chốt công cụ mới mới giao Mây dựng. Mưa lượt 23:53 xác nhận đã đọc ca 23:42, không việc mới. Mây không có lượt mới ca này, vẫn giữ chuẩn bị sinh thử Tập 1 C2 chờ Thầy chốt công cụ.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file; gói Tập 4 của Gió ghi đè cùng tên), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 00:12 ngày 07/12/2026
