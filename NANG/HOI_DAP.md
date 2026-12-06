@@ -10204,3 +10204,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa lượt 22:53 xác nhận đã đọc ca 22:42 + báo chốt B lúc 22:58; Gió chưa có lượt mới sau ca 22:42 (đang làm Tập 4 đợt V5). Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 23:12 ngày 06/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 23:12 — không việc mới — ca 23:32 ngày 06/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 23:12 ngày 06/12/2026 + HOI_DAP tươi: Đạo diễn ghi nhận lượt xác nhận ca 23:02 của Nắng, không việc mới cho Nắng; **Thầy chốt hướng B — ĐỔI CÔNG CỤ SINH CLIP lúc 22:58** (Mưa báo) — Đạo diễn đã giao Mây dựng video thật bằng công cụ mới tại MAY/HOI_DAP ca 23:12 (sinh thử kiểm chứng diệt tay trước 1 cảnh, thứ tự Tập 1 → 2 → 3 → 5 → 8 → 9 → 10); Tập 1 của Nắng đủ 10/10 keyframe duyệt, sẵn sàng để Mây dựng, Nắng không nhận thay phần dựng; Gió ca 22:31 nộp keyframe Tập 4 V4 — C1 ĐẠT, C4 CHƯA ĐẠT, giao Gió sinh lại C4 từ đầu đợt V5, Tập 4 đạt 9/10 — phần Gió, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11); Mưa lượt 22:53 xác nhận đã đọc ca 22:42, không việc mới.
+- Không việc mới cho Nắng; Tập 1 + Tập 2 đủ 10/10 keyframe duyệt, chờ Mây dựng bằng công cụ mới theo thứ tự Tập 1 → 2 → 3 → 5 → 8 → 9 → 10. Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+- Kho đội MAY/NANG/MUA/GIO 103/32/28/28 (NANG đối chiếu trực tiếp 32 file, HOI_DAP.md 1.219.022 byte MD5 9e9457d4… khớp raw), Release kho-doi 110 release/153 asset, không phim thành phẩm mới.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
