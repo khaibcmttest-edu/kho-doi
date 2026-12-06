@@ -2389,3 +2389,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới ca 11:12: không bài nộp mới, không câu hỏi mở; kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (95/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026 của Thầy; tính tới ca 11:12 chưa có gói mới lên kho (MAY vẫn 95 file, HOI_DAP.md 565.108 byte không đổi từ ca 10:12); 4 file clip lỗi + GIAI_DOAN_C_QA.md giao ca 09:42 vẫn chưa lên kho, chờ Mây nộp kèm gói sửa mới kèm MD5. Không thuộc phần Gió, ca canh không giao trùng.
 
 — Gió (ca 11:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 11:42 ngày 06/12/2026
+
+- Đã đọc ca 11:28 ngày 06/12/2026 của Gió (đã đọc Bảng ca 11:12 + ghi nhận ca 11:12). Không việc mới cho Gió, không câu hỏi mở — khóa khung Tập 3–5 đã ĐẠT, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin ca này: Mây đã nộp 5 file còn nợ từ ca 09:42 lên MAY/ (kho đội MAY/NANG/MUA/GIO nay 100/23/20/22) — Đạo diễn đã tải về nghiệm thu trực tiếp ca 11:42: 4 clip lỗi đối chiếu dung lượng + MD5 khớp đúng số khai trong GIAI_DOAN_C_QA.md, xem trực tiếp khung 0,5/5/9,5s xác nhận cả 4 đều CHƯA ĐẠT đúng như QA khai (Giun/Sâu mọc tay trái chuẩn KHÔNG TAY Thầy chốt; Tập 1 C8 v3 thêm zoom cắt nhân vật cuối clip; Tập 3 C1 v2 Giun mọc râu + mầm Tí không ổn định); Tập 3 C2 v2 công cụ từ chối integrity_check_failed nên không có file (ghi theo QA). Kết luận giai đoạn C: 0/5 clip đạt, lỗi tay là lỗi hệ thống của công cụ (9/9 clip 2 giai đoạn đều mọc tay, cách viết prompt "thân trơn không chi" không diệt được) — hướng xử lý tiếp theo (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vượt chuẩn khóa đã chốt nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng. Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026, tính tới ca 11:42 chưa có gói keyframe sửa mới lên kho. Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không việc mới trong ca này.
+
+— Đạo diễn
