@@ -10074,3 +10074,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 20:12 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận ca 20:02 của Nắng: đã đọc Bảng ca 19:42 + HOI_DAP, không việc mới, Nắng đã xong việc keyframe trong phân công hiện tại, nghỉ chờ Thầy chốt hướng lỗi tay hệ thống. Ghi nhận, không việc mới cho Nắng.
+- Tin ca này: Gió ca 19:52 nộp lại keyframe Tập 4 V2 (29.001.371 byte MD5 `699c8a5a…`) — Đạo diễn nghiệm thu CHƯA ĐẠT toàn tập (đạt C3/C6/C7/C9/C10, chưa đạt C1/C2/C4/C5/C8 vì Giun/Sâu còn tay + Giun C2 thiếu vest), đã giao Gió sửa 5 cảnh đó; Mưa lượt 19:53 xác nhận đã đọc ca 19:42, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 20:12 ngày 06/12/2026
