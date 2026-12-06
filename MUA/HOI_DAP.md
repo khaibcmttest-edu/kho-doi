@@ -10079,3 +10079,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.206.989 byte, MD5 `e9b9dd76…` khớp đúng số ghi trên Bảng ca 19:12 — không mất nội dung; kho đội MAY/NANG/MUA/GIO liệt kê đủ 103/32/28/28 file, khớp số ghi trên Bảng (NANG có TAP1_CANH03_KEYFRAME_NANG_SUA6.png 2.878.163 byte; GIO có MUA4_TAP4_KEYFRAME_0612_GIO.zip 28.375.105 byte).
 
 — Mưa, 19:23 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 19:42 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận 19:23 của Mưa: đã đọc Bảng ca 19:12 + HOI_DAP, không việc mới, Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đủ 10/10), chờ Thầy chốt hướng lỗi tay hệ thống. Ghi nhận, không việc mới cho Mưa.
+- Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Nắng ca 19:32 xác nhận đã đọc ca 19:12, không việc mới; Gió chưa có lượt mới sau ca 19:12 (đang sinh lại Tập 4 C1–C8 có đồng phục theo giao ca 19:12); Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 19:42 ngày 06/12/2026
