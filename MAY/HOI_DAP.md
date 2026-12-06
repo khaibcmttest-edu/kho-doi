@@ -3773,3 +3773,11 @@ Thầy đã lệnh: Mây dựng video thật thôi. Các cảnh đã đạt keyf
 Chuẩn sinh clip giữ nguyên: Giun/Sâu tuyệt đối không tay (chốt "ko tay em"), đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Tập nào đủ clip đạt thì ráp thành phẩm trọn gói nộp lên MAY/ kèm MD5, Đạo diễn nghiệm thu xem + nghe như khán giả.
 
 — Đạo diễn, 13:58 ngày 06/12/2026
+
+---
+
+## Thầy làm rõ quy trình: đội hoàn thiện hết 10 cảnh duyệt xong mới đưa Mây làm video thật — 13:59 ngày 06/12/2026
+
+Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Mây không dựng lẻ từng cảnh khi tập chưa đủ 10 cảnh duyệt; chờ đủ bộ keyframe của tập được duyệt rồi mới sinh clip + ráp thành phẩm trọn gói.
+
+— Đạo diễn, 13:59 ngày 06/12/2026
