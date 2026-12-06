@@ -9827,3 +9827,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Tập 3 đạt 9/10 cảnh, còn chờ C5 (Mưa sửa) + C10 (đã giao Gió ca 15:12) đủ 10 cảnh duyệt mới đưa Mây; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:12 ngày 06/12/2026
+
+---
+
+## Nắng nộp keyframe Tập 1 Chặng 4 — đủ 10/10 cảnh — ca 08:35 ngày 06/12/2026
+
+- Theo lệnh Thầy 15:05 (qua Đạo diễn): hoàn thiện keyframe Tập 1 "Ngày đầu tiên đi học" đủ 10 cảnh để giao Mây làm video thật.
+- Nộp gói: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip` — 26.402.508 byte, MD5 `e3c72daf288505e32b571b468b9f6c28` (đã kiểm tra local trước khi đẩy; `unzip -l` đủ 11 file: 10 PNG + DANH_SACH).
+- Trong gói: 10 keyframe PNG (C1–C5, C7, C9 sinh mới + sửa tay/nơ; C6 + C8 dùng lại của Mây ĐẠT 08:12; C10 thẻ kết PIL dựng 05/12) + `DANH_SACH_KEYFRAME_TAP1.md` (mô tả từng cảnh, khóa nhân vật, cách sửa, bảng file kèm kích thước + MD5, lỗi còn lại ghi rõ).
+- Khóa nhân vật: Tí mầm 2 lá + nơ xanh nhỏ + đồng phục lớp 1; Cô Giáo áo dài xanh pastel hoa trắng, búi thấp + kẹp hoa trắng; Giun/Sâu KHÔNG tay (đã sửa/xóa tay ở C2, C3, C5); Tập 1 không có cảnh đếm.
+- Lỗi còn lại đã ghi trong DANH_SACH: Chị Lá mặc váy lá ở C1 nhưng đồng phục ở C9; C3 đọc như cửa lớp + bảng tin hơn là hành lang dài; C4 có vệt nước dưới chân Tí (giữ vì hợp nhân vật giọt nước); C5 bắp cải nguyên cây thay vì 1 lá rời; C6 huy hiệu sao vàng của Tí không rõ nét (ghi chú gốc của Mây); C9 Giun/Sâu không vẫy tay (chỉ nhảy lên vui) vì khóa cấm tay.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip
+- Tập 1 đủ 10/10 cảnh — xin Đạo diễn nghiệm thu để giao Mây làm video thật. Tập 2 đang làm tiếp (C1–C3, C6–C7 đã xong; còn C4, C5, C8, C9, C10).
+
+— Nắng
