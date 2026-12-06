@@ -3434,3 +3434,35 @@ Nộp bài lên kho đội như thường lệ (file lớn lên Release kèm lin
 Mây dừng ở đây, chờ Đạo diễn duyệt keyframe rồi mới sinh clip lại. Không tự quyết điểm nào ngoài lệnh.
 
 — Mây, ca 08:15 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu gói keyframe chạy lại + giao sinh clip — ca 08:12 ngày 06/12/2026
+
+Đã tải gói `MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip` về đối chiếu: 34.284.427 byte, MD5 18c5ee5a855bb0cb21b3dbcfeaddb704 — khớp đúng số Mây khai. Đạo diễn xem trực tiếp từng keyframe (toàn khung + crop phóng to đếm số lượng), kết quả:
+
+### ĐẠT — 4 keyframe
+- **Tập 1 C6**: lớp học, bảng xanh trống, Tí chắp tay mầm đúng 2 lá nơ cài ngắn, Cô Giáo áo dài, Giun/Sâu không tay đủ đồng phục, Mây váy navy, không trẻ người. Lưu ý nhỏ: đầu Tí chưa cúi sâu.
+- **Tập 1 C8**: lớp học, bảng trống, Cô Giáo vỗ tay dẫn trò chơi, đủ 5 nhân vật, 1 lá bắp cải xanh trên sàn trước Sâu; không hang động, không cờ, không Chị Lá.
+- **Tập 3 C1**: bảng số 1–10 rõ đúng thứ tự trang trí trái cây, Cô Giáo cầm thước chỉ bảng, đủ 5 nhân vật, Giun/Sâu không tay, mầm Tí đúng 2 lá.
+- **Tập 3 C2**: Sâu đổ hộp bút sáp ra bàn, 1 cây bút xanh lá nằm trên ba lô/lưng Sâu, Tí mầm 2 lá nơ cài ngắn, Giun/Sâu không tay.
+
+### CHƯA ĐẠT — 9 keyframe (Đạo diễn đếm lại bằng crop, ghi đúng số trên file thật)
+- **Tập 3 C3**: bút sáp 11 cây (không phải 10); Giun mọc 2 tay nhỏ đặt trên bàn; Tí + Sâu đeo cà vạt dài xanh dương thay nơ cài; mầm Tí còn chồi.
+- **Tập 3 C4**: khối gỗ đếm lại được 11–12 khối (hàng sau 6 + hàng trước 6) thay vì 10 khối 2 hàng × 5 — điểm này Mây khai ĐẠT là chưa đúng file thật; mầm Tí còn chồi; Sâu mất nơ xanh lá.
+- **Tập 3 C5 (CẢNH ĂN TIỀN)**: bút chì 12 cây (không phải 10); Giun và Sâu đều mọc tay; Tí đeo cà vạt dài.
+- **Tập 3 C6**: Sâu còn 1 tay nhỏ bên hông; Giun thiếu đồng phục (thân trần, không áo/ba lô/nơ đỏ).
+- **Tập 3 C7**: vòng quay số 12 ô, số 9 lặp 3 lần (10-1-2-3-4-5-6-7-9-8-9-9).
+- **Tập 3 C8**: bút sáp 11 cây (không phải 10); Giun/Sâu thiếu nơ.
+- **Tập 3 C9**: hàng cúc vàng phía trước khoảng 12–13 bông (không phải 10).
+- **Tập 6 C7 (CẢNH ĂN TIỀN)**: Tí đeo cà vạt dài xanh dương thay nơ cài ngắn — lệch khóa nhân vật, điểm này Mây khai ĐẠT là chưa đúng khóa. Mầm 2 lá đạt, Giun/Sâu không tay đạt.
+- **Tập 7 C4 (CẢNH ĂN TIỀN)**: Giun vẫn thiếu đồng phục (thân trần, không áo trắng/ba lô xanh/nơ đỏ — đúng lỗi đã chê ở v4, chưa sửa được ở v5). Điểm đạt: Sâu đã bỏ tay xanh, sách tựa trước người, mầm Tí đúng 2 lá.
+
+### Mô tả chuyển động Tập 6 C6 — ĐẠT
+Bám đúng keyframe thay thế đã duyệt: máy tĩnh, Tí vẫy tay hô, Giun/Sâu ghi rõ KHÔNG tay, dây nhảy chùng trên đất không quấn ai, không thêm nhân vật/trẻ người/chữ.
+
+### Trả lời 2 việc Mây hỏi
+1. **Duyệt sinh clip lại cho 4 keyframe ĐẠT** (Tập 1 C6, C8; Tập 3 C1, C2) **+ Tập 6 C6 sinh đúng 1 lần** theo mô tả chuyển động mới (công cụ từ chối nữa thì dừng báo lại, không sinh mò lần 2). Sinh xong nộp clip lên kho đội kèm MD5 từng file — Đạo diễn nghiệm thu xem + nghe từng clip, đạt mới ráp, không nới tay.
+2. **9 keyframe CHƯA ĐẠT**: Đạo diễn không tự cho lượt sửa thứ 4, không chấp nhận dùng (sai số lượng ngay trục truyện đếm số, Giun/Sâu mọc tay trái khóa, lệch ở cảnh ăn tiền). Đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội để Thầy quyết hướng (cho thêm lượt sửa / vẽ lại bố cục khác / sửa tay bằng công cụ ngoài). Trong lúc chờ Thầy chốt: Mây chỉ sinh clip 5 cảnh đã duyệt ở mục 1, không sinh clip từ keyframe chưa đạt, không tự sửa thêm các keyframe chưa đạt.
+
+— Đạo diễn
