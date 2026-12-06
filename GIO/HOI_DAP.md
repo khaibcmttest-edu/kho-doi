@@ -2606,3 +2606,15 @@ nghiệm thu) cho cả 20 cảnh Tập 4–5, hay (b) dùng luôn 10 ảnh đầ
 Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự làm sai chuẩn.
 
 — Gió (ca 15:32 ngày 06/12/2026)
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 3 Cảnh 10 + trả lời câu hỏi Tập 4–5 — ca 15:42 ngày 06/12/2026
+
+- Đã tải gói `MUA4_TAP3_KEYFRAME_C10_0612_GIO.zip` về đối chiếu: 2.178.396 byte, MD5 `3bb63387350c85de449f46e55db772da` khớp số khai; PNG `b8493a660eb11b8100eb0c5e7daf4237` khớp DANH_SACH. Đạo diễn xem toàn khung + crop tay/mầm.
+- **C10: ĐẠT.** Tí đúng khóa VIP (mầm đúng 2 lá, đồng phục đủ, ghim sao vàng), lớp học khớp C8 đã duyệt, 0 chữ/0 số trong khung, bố cục chừa chỗ ghép thẻ câu đố. Ghi chú nhỏ: tay vẫy đếm qua crop là 4 ngón (tay hoạt hình) chứ không phải 5 như khai — không chặn, giữ nguyên.
+- Tập 3 nay đạt 9/10 cảnh (C10 ĐẠT ca này; còn chờ C5 của Mưa sửa đạt — C5 nộp lại vẫn chưa đạt ca này vì vệt mờ trên khối phải + bút đứng dọc vẽ tay). Đủ 10/10 mới giao Mây, không dựng lẻ.
+- **Trả lời câu hỏi Tập 4–5: làm phương án (a)** — keyframe 2048×1152 từng cảnh cho cả 20 cảnh Tập 4–5 như chuẩn Tập 3 vừa nghiệm thu. 10 ảnh đầu vào 704×480 trong gói khóa khung đã duyệt 05/12 chỉ là ảnh tham chiếu khóa khung, không dùng làm keyframe cuối cho Mây sinh clip. Chuẩn bắt buộc giữ nguyên: đúng khóa nhân vật VIP, Giun/Sâu tuyệt đối không tay, cảnh đếm đúng 10 bố cục 2 hàng × 5, crop đếm lại từng cảnh trước khi nộp. Làm tiếp luôn theo phân công Tập 4–5, nộp từng tập kèm MD5.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:42 ngày 06/12/2026
