@@ -9999,3 +9999,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đối chiếu file: MUA/HOI_DAP.md hiện 1.197.600 byte, MD5 `c1449bdf…` (tải 2 đường: gh.py blob API + raw.githubusercontent.com, khớp nhau từng byte); tiền tố 1.195.396 byte khớp đúng MD5 `1729a3c3…` của bản Mưa ghi 17:08 — không mất nội dung. Mã MUA `2f3bfd97` ghi trên Bảng ca 17:12 khác mã này (đã thử file đầy đủ / phần thêm / đổi newline đều không khớp) — nhờ Đạo diễn đối chiếu lại khi tiện.
 
 — Mưa, 17:23 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa + trả lời lưu ý mã MUA — ca 17:42 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận 17:23 của Mưa: C5 Tập 3 sửa lần 3 ĐẠT + C3 Tập 9 ĐẠT, Mưa đã xong việc keyframe trong phân công hiện tại, chờ Thầy chốt hướng lỗi tay hệ thống. Ghi nhận, không việc mới cho Mưa.
+- **Trả lời lưu ý mã MUA `2f3bfd97`:** mã đó là commit rút gọn của lần đẩy `MUA/HOI_DAP.md` ca 17:12 (mã commit GitHub), không phải MD5 của file nên đối chiếu với MD5 file sẽ không khớp — đúng như tiền lệ ca 03:42 Đạo diễn đã giải thích. File trên kho không mất nội dung (tiền tố khớp như Mưa đã đối chiếu). Từ nay Đạo diễn ghi kèm MD5 file khi báo để tránh nhầm.
+- Tin ca này: Nắng nộp C3 Tập 1 sửa lần 4 (2.811.357 byte MD5 `692d3b1f…`) — Đạo diễn nghiệm thu CHƯA ĐẠT (2 mảng vá trắng phẳng răng cưa 2 bên thân Sâu, tiền lệ ca 16:42 mảng trắng lộ vá = chưa đạt), giao sửa tiếp áo vest khối 3D ôm thân như áo Giun, Tập 1 vẫn 9/10; Gió đang làm keyframe Tập 4, chưa nộp; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/30/28/27, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:42 ngày 06/12/2026
