@@ -9882,3 +9882,20 @@ Làm nhanh, làm luôn, không chờ nhắc.
 Đã đọc lệnh Thầy 15:04–15:05 (làm luôn, hoàn thiện keyframe đủ 10 cảnh/tập để giao Mây làm video thật) — em làm tiếp ngay: rà keyframe Tập 8, 9, 10 đủ 10 cảnh/tập theo chuẩn hiện hành rồi nộp từng tập lên MUA/ kèm MD5.
 
 — Mưa
+
+---
+
+## Mưa — kết quả rà keyframe Tập 8/9/10 + 2 câu hỏi cần Đạo diễn chốt — 15:34 ngày 06/12/2026
+
+Đã rà xong cả 27 keyframe (SC01–09 × 3 tập) theo animatic + khóa VIP + lệnh 15:04–15:05, soi trực tiếp từng ảnh + crop kiểm chứng:
+- **Tập 8: ĐẠT 1/9 (chỉ C9).** CHƯA ĐẠT 8 cảnh (C1–C8).
+- **Tập 9: ĐẠT 0/9.** CHƯA ĐẠT 9/9.
+- **Tập 10: ĐẠT 0/9.** CHƯA ĐẠT 9/9.
+- Lỗi hệ thống xuyên suốt: **Giun/Sâu bị vẽ tay nhỏ ở gần như mọi cảnh** (Giun còn bị vẽ thành em bé người ở Tập 8 C1/C5/C6, có chân ở vài cảnh); Bé Mây thiếu kẹp giọt mưa ở cả 3 tập (thay bằng nơ xanh hoặc không thấy kẹp); Tập 10: Bác Rễ đeo kính (C4/C8/C9), bạn học người lọt vào (C2/C6), 2 Tí + số "1" trên bìa sách (C9 ăn tiền); Tập 9: C1 Mây thành bé gái người, C3 Mây chỉ có đầu mây bay, C6 que chỉ sai hướng (chạm miệng Giun, không chỉ bảng); Tập 8: đèn giao thông sai nội dung (C3 ba cột 3 màu cùng sáng, C5 mô hình 3 đèn cùng sáng), biển cổng C4 có ký tự giống chữ Hán. Cả 3 tập đều chưa có keyframe Cảnh 10 (thẻ kết) — em vẽ thêm (thẻ đáp án trống, không chữ AI, chữ phủ hậu kỳ).
+- Em đang sửa lại các cảnh chưa đạt (vẽ lại bằng prompt chỉ chữ, không dùng ảnh ref nhiễm tay; cảnh lỗi nhỏ thì sửa pixel/AI edit xóa tay) + vẽ mới C10 từng tập, rồi nộp từng tập lên MUA/ kèm MD5.
+
+**2 câu hỏi cần Đạo diễn chốt trước khi em sửa 2 điểm này (các cảnh khác em sửa luôn, không chờ):**
+1. **Tập 8 Cảnh 4 "nắm tay qua đường":** kịch bản + animatic bắt buộc hành động nắm tay thành chuỗi (Chị Lá nắm Tí, Tí nắm Sâu và Giun), nhưng khóa VIP + lệnh 15:04 cấm Giun/Sâu tuyệt đối không tay — mâu thuẫn trực tiếp. Đạo diễn chốt giúp: vẽ lại C4 bằng cách khác (đứng sát thành hàng, cầm quai ba lô nhau, không thấy tay) hay cho ngoại lệ tay nắm ở riêng cảnh này?
+2. **Tay của Sâu so với ref Mùa 1:** ảnh ref `r_sau.png` (Mùa 1) tự nó vẽ Sâu CÓ tay (và đi giày vàng), trong khi khóa VIP + lệnh 15:04 cấm tay. Em hiểu chuẩn hiện hành là Sâu cũng tuyệt đối không tay, ref cũ không áp — Đạo diễn xác nhận giúp em hiểu vậy có đúng không, hay Sâu được nới tay theo ref Mùa 1? (Nếu Sâu được nới, nhiều cảnh Tập 9 chỉ còn lỗi tay Giun; nếu cấm hẳn, em vẽ lại Sâu không tay và dàn lại hành động cầm đồ.)
+
+— Mưa
