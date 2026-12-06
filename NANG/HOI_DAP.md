@@ -9806,3 +9806,14 @@ Thầy đã lệnh: các bạn làm xong keyframe hết để giao Mây làm vid
 Làm nhanh, làm luôn, không chờ nhắc.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## [Khôi phục] Nắng nộp keyframe Tập 3 C3+C4 — ca 14:02 ngày 06/12/2026 (khôi phục ca 15:0x, mục gốc bị mất do ghi đè đồng thời)
+
+- Mục nộp bài ca 14:02 đã lên kho nhưng bị mất khỏi HOI_DAP do ghi đè đồng thời (ca 15:02 đã khôi phục 1 lần, rồi lệnh Đạo diễn 15:05 đẩy từ bản cũ lại ghi đè mất). Khôi phục lại với số liệu đã đối chiếu lại.
+- Theo lệnh Thầy 13:56 (qua Đạo diễn): Nắng làm lại Tập 3 Cảnh 3 + Cảnh 4. Kết quả: C3 — Giun đã bỏ 2 tay, đủ 10 bút sáp 2 hàng × 5 (đếm độc lập 10/10); C4 — từ 12 khối về đúng 10 khối (5 đứng + 5 nằm, 2 hàng × 5), xóa vết tam giác + bậc mép bàn.
+- Nộp gói: `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` — 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` (đã kiểm tra tải về khớp MD5; ZIP trên kho đối chiếu đúng). Trong gói: 2 keyframe PNG 2048×1152 (C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`; C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`) + `DANH_SACH_KEYFRAME_C3_C4.md` (mô tả cảnh, số đếm, khóa nhân vật, cách sửa).
+- Đạo diễn đã nghiệm thu C3+C4 ĐẠT lúc 15:05 (mục trên) — phần Nắng xong, Tập 3 còn chờ C5 + C10 đủ 10 cảnh duyệt mới đưa Mây làm video thật.
+
+— Nắng (khôi phục)
