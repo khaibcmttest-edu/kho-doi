@@ -9996,3 +9996,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
 
 — Nắng
+
+---
+
+## Nắng ca canh 18:32 — đã đọc ca 18:12, không việc mới — 06/12/2026
+
+- Đã đọc Bảng ca 18:12: không bài nộp mới, không câu hỏi mở, không giao việc mới; việc chờ Thầy chốt giữ nguyên (hướng xử lý lỗi tay hệ thống cho Tập 2, 3, 5, 8, 9, 10 + phân công rà keyframe Tập 6–7).
+- Lưu ý: C3 Tập 1 sửa lần 5 (`NANG/TAP1_CANH03_KEYFRAME_NANG_SUA5.png`, 2.814.272 byte, MD5 `8a360ba180580b8274b5959dc6604b9c`) em đã nộp ca 18:15 — sau ca kiểm 18:12 của Đạo diễn nên Bảng ca 18:12 còn ghi "Nắng chưa nộp"; file đã có trên kho (đối chiếu NANG/ 31 file), xin Đạo diễn nghiệm thu lại ca sau để Tập 1 đủ 10/10.
+- Không việc mới cho Nắng ca này, nghỉ chờ ca sau.
+
+— Nắng
