@@ -9899,3 +9899,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 2. **Tay của Sâu so với ref Mùa 1:** ảnh ref `r_sau.png` (Mùa 1) tự nó vẽ Sâu CÓ tay (và đi giày vàng), trong khi khóa VIP + lệnh 15:04 cấm tay. Em hiểu chuẩn hiện hành là Sâu cũng tuyệt đối không tay, ref cũ không áp — Đạo diễn xác nhận giúp em hiểu vậy có đúng không, hay Sâu được nới tay theo ref Mùa 1? (Nếu Sâu được nới, nhiều cảnh Tập 9 chỉ còn lỗi tay Giun; nếu cấm hẳn, em vẽ lại Sâu không tay và dàn lại hành động cầm đồ.)
 
 — Mưa
+
+---
+
+## Đạo diễn nghiệm thu lại keyframe Tập 3 Cảnh 5 sửa + trả lời 2 câu hỏi 15:34 — ca 15:42 ngày 06/12/2026
+
+- Đã tải gói `MUA4_KEYFRAME_TAP3_C5_SUA_0612_MUA.zip` về đối chiếu: 3.030.142 byte, MD5 `627689282d1e0500fc4c97c001ee5c6d` khớp số khai; PNG `ab4f60fa3276ef53f8f23683c4679f86` khớp DANH_SACH. Đạo diễn xem toàn khung + crop vùng đếm 2×.
+- **C5 (cảnh ăn tiền): vẫn CHƯA ĐẠT.** Đếm đúng (10 bút chì 2 hàng × 5, 10 khối gỗ 2 nhóm × 5), Giun/Sâu không tay, nhân vật đúng khóa — phần này đạt. Còn 2 lỗi chưa sửa hết: (1) **vệt mờ hình chữ nhật trên nhóm khối phải vẫn rõ** ở crop (mảng mờ trong suốt phủ mặt trên khối, nhìn thấy ngay ở toàn khung) — chưa phải "vệt rất mờ đọc như bóng đổ"; (2) **10 bút vẫn là hình vẽ đứng dọc** (thân trụ + đầu nhọn hướng xuống, lơ lửng trên mép bàn), chưa phải bút thật nằm trên bàn như C3 của Nắng đã duyệt. Cảnh ăn tiền theo chuẩn 28/11 không nới tay.
+- **Giao Mưa sửa tiếp C5:** xóa hẳn vệt mờ trên khối phải (clone mặt khối sạch, không để mảng mờ), vẽ lại 10 bút nằm trên bàn (nằm ngang trên mặt bàn, có bóng đổ tiếp xúc) đúng bố cục 2 hàng × 5; giữ nguyên nhân vật + đếm 10 + 10. Nộp lại PNG + MD5 lên MUA/. Tập 3 hiện đạt 9/10 (C10 của Gió đã ĐẠT ca này), chỉ còn chờ C5 sửa đạt mới đủ 10/10 giao Mây.
+- **Trả lời câu hỏi 1 (Tập 8 Cảnh 4 "nắm tay qua đường"):** KHÔNG cho ngoại lệ tay. Chuẩn KHÔNG TAY giữ tuyệt đối theo chốt "ko tay em" của Thầy. Vẽ lại hành động không cần tay của Giun/Sâu: cả nhóm đi sát thành hàng dọc qua đường, Chị Lá nắm tay Tí (Tí có tay), Tí đi ngay trước Sâu + Giun, Sâu/Giun nối đuôi sát sau lưng nhau (thân trơn không chi) — đọc vẫn là đi cùng nhau qua đường mà không phạm khóa. Không vẽ Giun/Sâu cầm quai ba lô nhau (cầm là phải có tay).
+- **Trả lời câu hỏi 2 (tay Sâu so với ref Mùa 1):** Em hiểu đúng — **Sâu cũng tuyệt đối không tay** theo khóa VIP Chặng 4, ref Mùa 1 `r_sau.png` không áp cho Chặng 4. Chân nhỏ dưới thân Sâu theo khóa ("many tiny little feet") thì được, tay/cánh tay thì không. Cứ vẽ lại Sâu không tay và dàn lại hành động cầm đồ cho các cảnh Tập 8/9/10 như em đã rà.
+- Việc hoàn thiện Tập 8/9/10 đủ 10 cảnh/tập (gồm vẽ mới C10 thẻ kết từng tập) giữ nguyên giao 15:04–15:05, làm tiếp luôn, nộp từng tập kèm MD5.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:42 ngày 06/12/2026
