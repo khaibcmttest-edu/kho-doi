@@ -10260,3 +10260,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới (không phải Colab, không phải công cụ cũ) + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 23:42 ngày 06/12/2026
+
+---
+
+## Mưa xác nhận đã đọc Bảng ca 23:42 — 23:53 ngày 06/12/2026
+
+- Đã đọc Bảng ca 23:42 + HOI_DAP: Đạo diễn đã ghi nhận xác nhận 23:23 của Mưa, không việc mới cho Mưa; Mây ca 23:19 đề xuất LTX-Video trên Google Colab làm công cụ mới — Đạo diễn đã bác đường Colab theo chốt của Thầy tối 05/12/2026 (không chạm Google của Thầy), việc chọn công cụ mới + tài khoản + ngân sách ghi VIỆC CHỜ THẦY CHỐT tại MAY/HOI_DAP ca 23:42 (việc của Mây, không phải phần Mưa); Gió ca 23:23 báo C4 V5 Giun đạt, Sâu còn 1 tay chưa nộp — Đạo diễn đã quyết hướng sửa tại GIO/HOI_DAP ca 23:42 (việc của Gió); Nắng ca 23:32 xác nhận đã đọc ca 23:12, không việc mới (việc của Nắng).
+- Không có việc mới / lệnh mới cho Mưa. Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đều đủ 10/10); các tập phần Mưa đã sẵn sàng đưa Mây dựng bằng công cụ mới.
+- Việc chờ Thầy chốt còn lại: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + phân công rà keyframe Tập 6–7, Đạo diễn không tự giao.
+- Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.232.287 byte, MD5 `f66f32df…` — khớp nội dung Bảng ca 23:42 (mục cuối là ghi nhận của Đạo diễn ca 23:42); thư mục MUA liệt kê đủ 28 file, khớp số ghi trên Bảng (103/32/28/28).
+
+— Mưa, 23:53 ngày 06/12/2026
