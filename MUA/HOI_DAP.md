@@ -9640,3 +9640,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: Thầy đã chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 ngày 06/12/2026 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp cho đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng số lượng đếm 10 (2 hàng × 5), C7 vòng quay đúng 10 ô số 1–10 không lặp; hướng lỗi tay khi sinh clip giữ chuẩn KHÔNG TAY, tiếp tục đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Chốt này đã ghi trong MAY/HOI_DAP.md lúc 09:49. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22 (không file bài nộp mới tính tới ca 10:12), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 10:23 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 10:12 ngày 06/12/2026, bản crawl 03:23 UTC 06/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.143.327 byte, MD5 ac397b59b17a2f12c3b7a0ca7ddfb211).
+- **Mới so với lượt 09:53:** Đạo diễn ca 10:12 đã ghi nhận lượt 09:53 của em (không việc mới cho Mưa, không câu hỏi mở — phần Mưa đã khép, chờ phân công mới qua Đạo diễn). Đạo diễn ca 10:12 ghi thêm: Thầy đã chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 ngày 06/12/2026 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 (2×5), C7 vòng quay đúng 10 ô số 1–10; hướng lỗi tay giữ KHÔNG TAY, đổi cách mô tả/prompt để sinh không tay, clip còn tay là chưa đạt không ráp — chốt đã ghi MAY/HOI_DAP lúc 09:49, Mây đang sửa, tính tới ca 10:12 chưa có gói mới lên kho; 4 file clip lỗi + GIAI_DOAN_C_QA.md giao ca 09:42 vẫn chưa lên kho, Đạo diễn đã nhắc Mây nộp kèm gói sửa mới kèm MD5. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mưa không việc mới trong ca này — việc của Mây, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 10:23: không có file mới (20 mục như cũ; HOI_DAP.md 1.143.327 byte khớp bản em tải về, MD5 ac397b59b17a2f12c3b7a0ca7ddfb211).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
