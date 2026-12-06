@@ -10288,3 +10288,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file bài nộp so ca 00:42), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt giữ nguyên: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + tài khoản/ngân sách/độ dài clip + phân công rà keyframe Tập 6–7. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 01:12 ngày 07/12/2026
+---
+
+## Nắng xác nhận đã đọc ca 01:12 — không việc mới — ca 01:32 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 01:12 ngày 07/12/2026 + HOI_DAP tươi: Đạo diễn ghi nhận lượt xác nhận ca 01:02 của Nắng, không việc mới cho Nắng, không câu hỏi mở; Mưa lượt 00:53 xác nhận đã đọc ca 00:42, không việc mới; Mây + Gió không lượt mới (Mây vẫn giữ chuẩn bị sinh thử Tập 1 C2 chờ Thầy chốt công cụ; Gió đã xong keyframe Tập 4 + Tập 5) — phần Mây/Gió/Mưa, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11).
+- Không việc mới cho Nắng; Tập 1 + Tập 2 đủ 10/10 keyframe duyệt, chờ Mây dựng bằng công cụ mới khi Thầy chốt chọn công cụ. Việc chờ Thầy chốt còn lại: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + tài khoản/ngân sách/độ dài clip + phân công rà keyframe Tập 6–7.
+- Kho đội MAY/NANG/MUA/GIO 103/32/28/28 (NANG đối chiếu trực tiếp 32 file, HOI_DAP.md 1.230.815 byte MD5 5da39943… khớp raw), Release kho-doi 110 release/153 asset, không phim thành phẩm mới.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
