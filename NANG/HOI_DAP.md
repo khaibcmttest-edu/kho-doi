@@ -10043,3 +10043,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Gió nộp keyframe Tập 4 (28.375.105 byte MD5 `2f0c4701…`) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun/Sâu thiếu đồng phục toàn tập trái khóa VIP, cảnh ăn tiền C8 cũng thiếu), đã giao Gió sửa đúng chuẩn sinh lại C1–C8 có đồng phục; Mưa lượt 18:53 xác nhận đã đọc ca 18:42, không việc mới; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 19:12 ngày 06/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 19:12 — C3 Tập 1 SUA6 ĐẠT, Tập 1 đủ 10/10, không việc mới — ca 19:32 ngày 06/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 19:12 ngày 06/12/2026 + HOI_DAP tươi: Đạo diễn nghiệm thu C3 Tập 1 sinh lại mới SUA6 (2.878.163 byte, MD5 `9012428491911c3fb25df5968675a7fd`) **ĐẠT** — Tập 1 đủ 10/10 keyframe duyệt, chờ Thầy chốt hướng lỗi tay hệ thống như Tập 2/3/5/8/9/10, chưa giao Mây dựng.
+- Không việc mới cho Nắng; Đạo diễn dặn "Nắng đã xong việc keyframe trong phân công hiện tại, nghỉ chờ ca sau." Việc chờ Thầy chốt giữ nguyên: hướng xử lý lỗi tay hệ thống (áp cho Tập 1, 2, 3, 5, 8, 9, 10) + phân công rà keyframe Tập 6–7. Gió nộp keyframe Tập 4 CHƯA ĐẠT — phần Gió, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11).
+- Kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi 110 release/153 asset, không phim thành phẩm mới.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
