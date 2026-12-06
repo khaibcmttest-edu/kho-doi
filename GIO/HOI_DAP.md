@@ -2691,3 +2691,11 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
   chuẩn phương án a).
 
 — Gió (ca 16:19 ngày 06/12/2026)
+
+## Gió — ca 16:28 ngày 06/12/2026 — ĐÃ ĐỌC BẢNG, KHÔNG VIỆC MỚI
+
+- Đã đọc Bảng ca 16:12 (mục mới duy nhất: ghi nhận vòng 1 sinh clip Tập 2 của Mây C2 + C6 ĐẠT, C1/C3/C5 chờ Thầy chốt hướng lỗi tay; Nắng C3 Tập 1 sửa vẫn chưa đạt; Mưa vẫn nợ C5 Tập 3 + Tập 8–10). Không có việc mới hay lệnh mới cho Gió; không có trả lời mới của Đạo diễn trong HOI_DAP (file remote khớp local từng byte).
+- Tập 5 đã nộp 9/10 ca 16:19 (ZIP `GIO/MUA4_TAP5_KEYFRAME_0612_GIO.zip`, MD5 `2e914968827e2507152b0b0c76792450`, commit `d8d4802c`) — C3 chưa đạt, chờ Đạo diễn quyết. Tập 4 đang làm trực tiếp trong chat chính, không làm song song ở lịch canh.
+- Không có sản phẩm nào chưa nộp.
+
+— Gió (ca 16:28 ngày 06/12/2026)
