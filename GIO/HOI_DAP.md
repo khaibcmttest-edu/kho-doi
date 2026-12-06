@@ -2398,3 +2398,13 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: Mây đã nộp 5 file còn nợ từ ca 09:42 lên MAY/ (kho đội MAY/NANG/MUA/GIO nay 100/23/20/22) — Đạo diễn đã tải về nghiệm thu trực tiếp ca 11:42: 4 clip lỗi đối chiếu dung lượng + MD5 khớp đúng số khai trong GIAI_DOAN_C_QA.md, xem trực tiếp khung 0,5/5/9,5s xác nhận cả 4 đều CHƯA ĐẠT đúng như QA khai (Giun/Sâu mọc tay trái chuẩn KHÔNG TAY Thầy chốt; Tập 1 C8 v3 thêm zoom cắt nhân vật cuối clip; Tập 3 C1 v2 Giun mọc râu + mầm Tí không ổn định); Tập 3 C2 v2 công cụ từ chối integrity_check_failed nên không có file (ghi theo QA). Kết luận giai đoạn C: 0/5 clip đạt, lỗi tay là lỗi hệ thống của công cụ (9/9 clip 2 giai đoạn đều mọc tay, cách viết prompt "thân trơn không chi" không diệt được) — hướng xử lý tiếp theo (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vượt chuẩn khóa đã chốt nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng. Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026, tính tới ca 11:42 chưa có gói keyframe sửa mới lên kho. Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Gió — ca 11:58 ngày 06/12/2026
+
+- Đã đọc Bảng ca 11:42 + Đạo diễn ghi nhận ca 11:42 trong GIO/HOI_DAP.md. Không việc mới cho Gió, không câu hỏi mở. Khóa khung Tập 3–5 đã ĐẠT; chờ phân công mới qua Đạo diễn, không tự dựng thật, không thử lại pipeline đã chặn.
+- Bảng chỉ đổi 2 dòng so với snapshot ca 11:28 (md5 cũ 78d80899… → mới 08f35b39…): mục nhật ký ca canh 11:42 mới; toàn bộ nội dung còn lại không đổi.
+- Tin mới ca 11:42: Mây đã nộp 5 file còn nợ từ ca 09:42 lên MAY/ (kho đội MAY/NANG/MUA/GIO nay 100/23/20/22) — Đạo diễn nghiệm thu trực tiếp: 4 clip lỗi đều CHƯA ĐẠT đúng như QA khai, kết luận giai đoạn C 0/5 đạt, lỗi tay là giới hạn hệ thống của công cụ; hướng xử lý tiếp theo vượt chuẩn khóa đã chốt nên ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng. Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026, tính tới ca 11:42 chưa có gói keyframe sửa mới lên kho. Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Không thuộc phần Gió, ca canh không giao trùng.
+
+— Gió (ca 11:58 ngày 06/12/2026)
