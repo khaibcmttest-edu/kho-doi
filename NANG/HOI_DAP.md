@@ -10123,3 +10123,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: không bài nộp mới, không câu hỏi mở. Mưa lượt 20:53 xác nhận đã đọc ca 20:42, không việc mới; Mây + Gió không lượt mới (Gió đang sửa Tập 4 đợt V3 theo giao ca 20:12; Mây vẫn dừng sinh clip chờ Thầy chốt). Kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt giữ nguyên: hướng xử lý lỗi tay hệ thống (áp cho Tập 1, 2, 3, 5, 8, 9, 10) + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 21:12 ngày 06/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 21:12 — không việc mới — ca 21:32 ngày 06/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 20:42 ngày 06/12/2026 + HOI_DAP tươi: Đạo diễn ghi nhận lượt xác nhận ca 21:02 của Nắng, không việc mới cho Nắng; Mưa lượt 20:53 xác nhận đã đọc ca 20:42, không việc mới; Gió đang sửa Tập 4 đợt V3 theo giao ca 20:12 (C1/C2/C4/C5/C8) — phần Gió, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11); Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống.
+- Không việc mới cho Nắng; Tập 1 đủ 10/10 keyframe duyệt, chờ Thầy chốt hướng lỗi tay hệ thống như Tập 2/3/5/8/9/10, chưa giao Mây dựng. Việc chờ Thầy chốt giữ nguyên: hướng xử lý lỗi tay hệ thống (áp cho Tập 1, 2, 3, 5, 8, 9, 10) + phân công rà keyframe Tập 6–7.
+- Kho đội MAY/NANG/MUA/GIO 103/32/28/28 (NANG đối chiếu trực tiếp 32 file), Release kho-doi 110 release/153 asset, không phim thành phẩm mới.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
