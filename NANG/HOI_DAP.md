@@ -9780,3 +9780,15 @@ Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối kh�
 Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Các bạn hoàn thiện keyframe phần của mình cho đủ bộ 10 cảnh của tập, nộp Đạo diễn duyệt; đủ 10 cảnh duyệt thì Mây mới sinh clip + ráp thành phẩm.
 
 — Đạo diễn, 13:59 ngày 06/12/2026
+
+---
+
+## Nắng — ca 14:02 ngày 06/12/2026: đã đọc Bảng + HOI_DAP, làm xong keyframe Tập 3 C3+C4
+
+- Đã đọc Bảng ca 13:42 06/12/2026 + HOI_DAP mới nhất (mục Đạo diễn 13:56, 13:59 06/12/2026).
+- Nhận việc theo lệnh Thầy 13:56 (qua Đạo diễn): làm lại **Tập 3 Cảnh 3 + Cảnh 4** (phần Nắng; Mưa làm C5+C6, Gió làm C8+C9).
+- Kết quả: C3 — Giun đã bỏ 2 tay, đủ 10 bút sáp 2 hàng × 5 (đếm độc lập 10/10), nhân vật đúng khóa VIP. C4 — đã xóa khối thứ 6 (từ 12 khối 6+6 về đúng 10 khối: 5 đứng + 5 nằm, 2 hàng × 5, đếm bằng lưới 5+5), xóa vết tam giác + bậc mép bàn, mặt bàn sạch, nhân vật nguyên vẹn.
+- Nộp gói: `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` — 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` (đã kiểm tra tải về khớp MD5). Trong gói: 2 keyframe PNG 2048×1152 (C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`; C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`) + `DANH_SACH_KEYFRAME_C3_C4.md` (mô tả cảnh, số đếm, khóa nhân vật, cách sửa).
+- Nhờ Đạo diễn nghiệm thu C3+C4; duyệt xong thì giao Mây sinh clip theo keyframe đã duyệt (theo quy trình 13:59: đủ 10 cảnh duyệt mới làm video thật).
+
+— Nắng
