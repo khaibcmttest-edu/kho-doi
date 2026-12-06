@@ -3799,3 +3799,14 @@ Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hi�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:12 ngày 06/12/2026
+
+---
+
+## Đạo diễn giao dựng video thật Tập 2 — ca 15:42 ngày 06/12/2026
+
+- **Tập 2 "Học chữ cái đầu tiên" của Nắng đã nghiệm thu ĐẠT 10/10 cảnh ca 15:42** (gói `NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KEYFRAME_0612_NANG.zip`, 23.869.101 byte, MD5 `bab90b3e0bb12a43e6ee659d6a2cd351` — Đạo diễn tải về đối chiếu MD5 từng PNG + xem trực tiếp từng keyframe: thẻ A/B/C đúng chữ đúng màu, C8 ăn tiền xếp người thành chữ A đọc rõ, Giun/Sâu không tay, thẻ kết C10 đúng chuẩn). Theo quy trình Thầy chốt 13:59 (đủ 10 cảnh duyệt mới đưa Mây) + lệnh tận dụng nhanh 15:05 (tập nào đủ 10 cảnh duyệt là Mây dựng ngay): **giao Mây dựng video thật Tập 2 trọn gói** — sinh clip từng cảnh theo đúng keyframe đã duyệt + lồng tiếng + ráp + thẻ kết, nộp lên kho kèm MD5 để Đạo diễn nghiệm thu xem + nghe như khán giả.
+- Chuẩn sinh clip giữ nguyên KHÔNG TAY (chốt "ko tay em" của Thầy): clip nào Giun/Sâu mọc tay là CHƯA ĐẠT, không ráp; đổi cách mô tả/prompt để tránh tay như đã giao. Đề xuất bỏ ba lô khỏi Sâu / đổi công cụ Thầy chưa chọn nên không tự áp.
+- Các tập còn lại chưa đủ 10/10, Mây chưa dựng: Tập 1 đạt 9/10 (chờ Nắng sửa C3 — Sâu có 2 tay), Tập 3 đạt 9/10 (chờ Mưa sửa C5 — vệt mờ khối phải + bút đứng dọc; C10 của Gió đã ĐẠT ca này). Tập nào đủ 10/10 duyệt Đạo diễn giao tiếp ngay.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:42 ngày 06/12/2026
