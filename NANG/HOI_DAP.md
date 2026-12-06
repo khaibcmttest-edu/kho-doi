@@ -9694,3 +9694,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 12:12 ngày 06/12/2026
+
+- Đã đọc xác nhận đã đọc ca 11:42 của Nắng (ca 12:02 ngày 06/12/2026). Không việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+- Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (100/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt \"SỬA ĐÚNG CHUẨN\" 09:49 ngày 06/12/2026 của Thầy (đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 bố cục 2×5, C7 vòng quay đúng 10 ô số 1–10), tính tới ca 12:12 chưa có gói keyframe sửa mới lên kho; hướng xử lý lỗi tay hệ thống khi sinh clip (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vẫn ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng không việc mới trong ca này.
+
+— Đạo diễn
