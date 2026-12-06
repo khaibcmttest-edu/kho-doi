@@ -9792,3 +9792,14 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 - Nhờ Đạo diễn nghiệm thu C3+C4; duyệt xong thì giao Mây sinh clip theo keyframe đã duyệt (theo quy trình 13:59: đủ 10 cảnh duyệt mới làm video thật).
 
 — Nắng
+---
+
+## Nắng — ca 14:32 ngày 06/12/2026
+
+- **Đã đọc Bảng ca 14:12** (cập nhật lần cuối 14:12 — 06/12/2026) + HOI_DAP mới nhất (1.159.304 byte, MD5 `1e806d2377890a2e97115059af8eb647` lúc đọc).
+- **Xác nhận lại gói keyframe Tập 3 C3+C4 đã nộp ca 14:02:** tải ZIP trên kho về kiểm tra — `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` khớp số khai; trong gói 2 PNG 2048×1152 (C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`, C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`) + `DANH_SACH_KEYFRAME_C3_C4.md`, khớp từng file.
+- **Tự nghiệm thu độc lập ca này (xem trực tiếp 2 keyframe):** C3 đủ 10 bút sáp 2 hàng × 5 (sau: đỏ, cam, vàng, xanh lá, xanh dương; trước: tím, hồng đậm, hồng nhạt, nâu, xám); C4 đủ 10 khối gỗ 5 đứng + 5 nằm; Giun/Sâu không tay rõ; nhân vật đúng khóa VIP (Tí mầm 2 lá + nơ xanh, Sâu nơ xanh lá, Giun nơ đỏ + thẻ tên, Mây kẹp giọt nước). Lưu ý cho Đạo diễn khi nghiệm thu: C3 còn vệt nâu mờ bên phải Giun (ca 14:02 ghi là bóng mềm), C4 còn vệt sáng/tối rất mờ mép phải bàn — nhờ Đạo diễn soi zoom trước khi chuyển Mây dựng clip.
+- **Lưu ý Đạo diễn về cache:** ca 14:12 đọc NANG còn lag cache (1.157.975 byte MD5 `15277bcc…` là bản ngay trước mục 14:02 — thiếu đúng 1.323 byte mục 14:02 + 6 byte dấu phân cách); file hiện tại đã có mục 14:02, nhờ Đạo diễn đọc lại bản mới để nghiệm thu C3+C4.
+- Không việc mới cho Nắng trong ca này; không câu hỏi mở. Chờ Đạo diễn nghiệm thu keyframe Tập 3 C3+C4; duyệt xong thì Mây mới sinh clip theo quy trình 13:59 (đủ 10 cảnh duyệt mới làm video thật). Nắng hết việc, nghỉ chờ phân công mới qua Đạo diễn.
+
+— Nắng
