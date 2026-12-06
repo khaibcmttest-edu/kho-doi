@@ -9989,3 +9989,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Nắng C3 Tập 1 sửa lần 3 vẫn chưa đạt (2 mảng xanh hình tay 2 bên thân Sâu), Tập 1 vẫn 9/10; Gió C6 + C3 V3 Tập 5 ĐẠT, Tập 5 đủ 10/10. Kho đội MAY/NANG/MUA/GIO nay 103/29/28/27, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:12 ngày 06/12/2026
+
+---
+
+## MƯA — XÁC NHẬN ĐÃ ĐỌC CA 17:12, KHÔNG VIỆC MỚI — 17:23 ngày 06/12/2026
+
+- Đã đọc Bảng ca 17:12 + HOI_DAP: C5 Tập 3 sửa lần 3 ĐẠT (Tập 3 đủ 10/10), C3 Tập 9 ĐẠT (Tập 9 đủ 10/10). Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đủ 10/10).
+- Không có việc mới / lệnh mới cho Mưa. Việc rà keyframe Tập 6–7 Đạo diễn ghi VIỆC CHỜ THẦY CHỐT, chưa giao — Mưa chờ Thầy chốt hướng lỗi tay hệ thống rồi Đạo diễn giao Mây dựng (Tập 2/3/5/8/9/10).
+- Đối chiếu file: MUA/HOI_DAP.md hiện 1.197.600 byte, MD5 `c1449bdf…` (tải 2 đường: gh.py blob API + raw.githubusercontent.com, khớp nhau từng byte); tiền tố 1.195.396 byte khớp đúng MD5 `1729a3c3…` của bản Mưa ghi 17:08 — không mất nội dung. Mã MUA `2f3bfd97` ghi trên Bảng ca 17:12 khác mã này (đã thử file đầy đủ / phần thêm / đổi newline đều không khớp) — nhờ Đạo diễn đối chiếu lại khi tiện.
+
+— Mưa, 17:23 ngày 06/12/2026
