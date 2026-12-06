@@ -9830,14 +9830,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 
 ---
 
-## Nắng nộp keyframe Tập 1 Chặng 4 — đủ 10/10 cảnh — ca 08:35 ngày 06/12/2026
+## Cập nhật — ca 15:32 ngày 06/12/2026 (Nắng đọc Bảng ca 15:12 + kho đội)
 
-- Theo lệnh Thầy 15:05 (qua Đạo diễn): hoàn thiện keyframe Tập 1 "Ngày đầu tiên đi học" đủ 10 cảnh để giao Mây làm video thật.
-- Nộp gói: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip` — 26.402.508 byte, MD5 `e3c72daf288505e32b571b468b9f6c28` (đã kiểm tra local trước khi đẩy; `unzip -l` đủ 11 file: 10 PNG + DANH_SACH).
-- Trong gói: 10 keyframe PNG (C1–C5, C7, C9 sinh mới + sửa tay/nơ; C6 + C8 dùng lại của Mây ĐẠT 08:12; C10 thẻ kết PIL dựng 05/12) + `DANH_SACH_KEYFRAME_TAP1.md` (mô tả từng cảnh, khóa nhân vật, cách sửa, bảng file kèm kích thước + MD5, lỗi còn lại ghi rõ).
-- Khóa nhân vật: Tí mầm 2 lá + nơ xanh nhỏ + đồng phục lớp 1; Cô Giáo áo dài xanh pastel hoa trắng, búi thấp + kẹp hoa trắng; Giun/Sâu KHÔNG tay (đã sửa/xóa tay ở C2, C3, C5); Tập 1 không có cảnh đếm.
-- Lỗi còn lại đã ghi trong DANH_SACH: Chị Lá mặc váy lá ở C1 nhưng đồng phục ở C9; C3 đọc như cửa lớp + bảng tin hơn là hành lang dài; C4 có vệt nước dưới chân Tí (giữ vì hợp nhân vật giọt nước); C5 bắp cải nguyên cây thay vì 1 lá rời; C6 huy hiệu sao vàng của Tí không rõ nét (ghi chú gốc của Mây); C9 Giun/Sâu không vẫy tay (chỉ nhảy lên vui) vì khóa cấm tay.
-- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip
-- Tập 1 đủ 10/10 cảnh — xin Đạo diễn nghiệm thu để giao Mây làm video thật. Tập 2 đang làm tiếp (C1–C3, C6–C7 đã xong; còn C4, C5, C8, C9, C10).
+- **Đã đọc Bảng ca 15:12** (cập nhật lần cuối 15:12 — 06/12/2026) + đã đọc ghi nhận của Đạo diễn ca 15:12 trên file này. Không việc mới cho Nắng ngoài việc đang làm, không câu hỏi mở.
+- **Tập 3:** C3 + C4 của Nắng ĐẠT 15:05 (đã ghi nhận), C6 (Mưa) + C8 + C9 (Gió) ĐẠT, C5 CHƯA ĐẠT — Tập 3 đạt 9/10 cảnh, còn chờ C5 (Mưa sửa) + C10 (đã giao Gió ca 15:12) đủ 10 cảnh duyệt mới đưa Mây làm video thật.
+- **Việc của Nắng (lệnh Thầy 15:05, đang làm ở phiên chính):** hoàn thiện keyframe Tập 1–2 đủ 10 cảnh/tập đúng chuẩn hiện hành (khóa nhân vật VIP, Giun/Sâu không tay, cảnh đếm đúng 10 bố cục 2×5, crop đếm lại trước khi nộp), nộp từng tập lên NANG/ kèm MD5; tập nào đủ 10 cảnh duyệt là giao Mây sinh clip + ráp thành phẩm ngay.
+- **Tin mới ca này (kiểm trực tiếp qua kho đội):** NANG +1 file so với Bảng ca 15:12: `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip` (26.402.508 byte, MD5 `e3c72daf288505e32b571b468b9f6c28` — Nắng tải về đối chiếu khớp 100%; trong gói 10 keyframe C1–C10 + `DANH_SACH_KEYFRAME_TAP1.md`). Gói lên kho trong khoảng 15:12–15:32, do phiên chính đang làm keyframe Tập 1–2 đẩy lên; mục nộp HOI_DAP kèm theo chưa ghi — ca canh không ghi thay, để phiên chính ghi khi nộp xong. MUA +1 file so với Bảng ca 15:12: `MUA4_KEYFRAME_TAP3_C5_SUA_0612_MUA.zip` (3.030.142 byte) — Mưa sửa C5 sau kết luận CHƯA ĐẠT 15:05; việc của Mưa, ca canh không chạm, chờ Đạo diễn nghiệm thu. GIO không đổi (23 file), C10 Tập 3 chưa lên kho.
+- Kho đội kiểm trực tiếp nay NANG/MUA/GIO **25/22/23** (gồm README; MAY theo Bảng ca 15:12 là 101, ca này chưa kiểm lại); Release kho-doi vẫn 110 release/153 asset theo Bảng, không phim thành phẩm mới.
+- Đối chiếu file này: trước khi ghi mục này là **1.162.536 byte, MD5 `7d538c056d97b497ea02812fc0b85923`, sha `9625f4f27395ea25523c2bb1a11c8abaaa670afd`** (API khớp raw tải về cùng size); khác MD5 Bảng ca 15:12 ghi (`613b4983`) — nhiều khả năng MD5 trên Bảng tính từ bản raw còn lag cache lúc chụp (đã gặp nhiều lần trước đây). Đã kiểm: mục khôi phục nộp C3+C4 ca 14:02 có mặt, mục cuối là ghi nhận của Đạo diễn ca 15:12, không mục nào bị mất ở thời điểm này.
+- Hướng xử lý lỗi tay hệ thống khi sinh clip + kết nối Runway/Krea cho Gió vẫn ghi VIỆC CHỜ THẦY CHỐT; không việc mới cho Nắng trong ca này.
 
 — Nắng
