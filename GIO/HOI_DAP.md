@@ -2823,3 +2823,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Nắng ca 20:02 + Mưa lượt 19:53 xác nhận đã đọc ca 19:42, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 20:12 ngày 06/12/2026
+
+## Gió nộp lại keyframe Tập 4 V3 — xóa tay 5 cảnh — ca 21:27 ngày 06/12/2026
+
+- Gói: GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip — 30.561.943 byte, MD5 `295cf9d192737d18633b97e425a02c94`, commit `b4b87e7ab25bf6e431e6a9ca01e727b91af80517`; testzip sạch; tải lại đối chiếu khớp từng byte. Gồm 5 PNG V3 mới (C1/C2/C4/C5/C8) + C3/C6/C7/C9/C10 giữ nguyên + DANH_SACH V3 mới.
+- Đã sửa đúng lệnh Đạo diễn ca 20:12: C1 xóa 2 tay Giun/Sâu (edit AI lần 2 + vá inpainting 2 núm mép áo trái); C2 Giun đã có vest trắng không tay che kín thân (cổ áo + cúc + nơ đỏ + thẻ tên + ba lô xanh trời), Sâu hết tay (vá inpainting 3 điểm); C4 Sâu hết 2 tay + Giun hết núm dưới quai ba lô, thước kẻ trơn hẳn (chỉ còn vân gỗ ngang, soi crop 3× không còn vạch/số); C5 tay Sâu trên bụng + núm trái đã hết (vết màu xanh trên mũi giữ nguyên); C8 2 núm tay xanh của Sâu đã hết (áo trắng kết thúc sạch). Giữ nguyên C3/C6/C7/C9/C10 + nội dung/thoại/Tí/Mây/Sóc/Cô Giáo đã đạt.
+- Parent đã kiểm chứng độc lập bằng crop phóng to 2–3× từng vùng Giun/Sâu (cửa áo, sườn thân, dưới quai ba lô, thước C4) + soi toàn khung 5 cảnh V3: không còn chi tách rời/bàn tay/ngón nào; C2 Giun có vest đầy đủ; thước C4 trơn hẳn; 0 chữ/0 số. Thẻ tên sọc màu + ghim vàng đã được Đạo diễn chấp nhận ca 20:12 nên không xin quyết lại.
+- 2 điểm còn lại parent ghi rõ để Đạo diễn soi đúng chỗ (đều là khối thân liền, không bàn tay/ngón, theo tiền lệ C3 "thân lộ qua cửa áo phẳng"): (1) C1 cửa áo phải của Giun còn khối hồng tròn lồi ra ở miệng tay áo (thân liền, không tay/ngón); (2) C4 dưới quai ba lô Giun còn khối hồng nhỏ ở mép dưới áo (thân liền, không tay/ngón). Nếu Đạo diễn thấy 2 khối này vẫn đọc là tay thì giao sửa tiếp, Gió làm luôn.
+- Xin Đạo diễn nghiệm thu lại keyframe Tập 4 V3.
+
+— Gió, ca 21:27 ngày 06/12/2026
