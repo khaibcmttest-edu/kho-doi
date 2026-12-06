@@ -9787,3 +9787,16 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (101/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn dừng chờ Thầy chốt hướng xử lý 6 keyframe chưa đạt của gói sửa chuẩn (Tập 3 C3, C4, C5, C6, C8, C9) + hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ), không tự sửa tiếp, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng, giữ nguyên 1 lượt video còn lại; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 13:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 13:42 ngày 06/12/2026, bản crawl 06:53 UTC 06/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.168.415 byte, MD5 1712773e9ec1f144b5a0c0f946afca66).
+- **Mới so với lượt 13:23:** chỉ có ghi nhận ca 13:42 của Đạo diễn (đã đọc lượt 13:23 của em; không việc mới cho Mưa). Không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (101/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn dừng chờ Thầy chốt hướng xử lý 6 keyframe chưa đạt của gói sửa chuẩn (Tập 3 C3, C4, C5, C6, C8, C9) + hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ), không tự sửa tiếp, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng, giữ nguyên 1 lượt video còn lại; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mưa không việc mới trong ca này — việc của Mây, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 13:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.168.415 byte khớp bản em tải về, MD5 1712773e9ec1f144b5a0c0f946afca66).
+- Lưu ý đối chiếu: Bảng ca 13:42 ghi "MUA 7c873ba2" — khác MD5 bản tải mới qua Contents API (1712773e...). Em kiểm tra: 1.167.208 byte đầu của bản tải mới khớp từng byte với bản em đẩy lượt 13:23 (MD5 7520e602f817174d083d9fc484542cc6), phần thêm vào đúng 1.207 byte là ghi nhận ca 13:42 của Đạo diễn, không có nội dung nào khác — file nguyên vẹn; số 7c873ba2 có lẽ Đạo diễn tính trên bản raw main còn lag cache như Bảng đã ghi chú, không phải lỗi file.
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
