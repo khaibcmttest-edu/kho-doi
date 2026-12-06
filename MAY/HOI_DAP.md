@@ -3781,3 +3781,11 @@ Chuẩn sinh clip giữ nguyên: Giun/Sâu tuyệt đối không tay (chốt "ko
 Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Mây không dựng lẻ từng cảnh khi tập chưa đủ 10 cảnh duyệt; chờ đủ bộ keyframe của tập được duyệt rồi mới sinh clip + ráp thành phẩm trọn gói.
 
 — Đạo diễn, 13:59 ngày 06/12/2026
+
+---
+
+## Thầy lệnh: tận dụng nhanh — tập nào đủ 10 cảnh duyệt là Mây dựng video thật ngay — 15:05 ngày 06/12/2026
+
+Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hiện chỉ Mây sinh video được). Các bạn đang hoàn thiện keyframe hết các tập. Tập nào đủ 10 cảnh được Đạo diễn duyệt, Mây sinh clip + lồng tiếng + ráp thành phẩm trọn gói ngay theo đúng khóa khung đã duyệt, giữ chuẩn Giun/Sâu không tay, nộp lên MAY/ kèm MD5.
+
+— Đạo diễn, 15:05 ngày 06/12/2026
