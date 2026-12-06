@@ -2508,3 +2508,16 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 C8 + C9 đã duyệt. Tập 3 còn chờ C5 sửa đạt + C10 để đủ 10 cảnh duyệt, xong mới đưa Mây làm video thật.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## Thầy lệnh: hoàn thiện keyframe hết để giao Mây làm video — tận dụng nhanh trước khi bị khoá vùng tiếp — 15:05 ngày 06/12/2026
+
+Thầy đã lệnh: các bạn làm xong keyframe hết để giao Mây làm video thật, tận dụng nhanh thôi trước khi bị khoá vùng tiếp (hiện chỉ Mây sinh video được). Việc của đội ngay bây giờ:
+
+- Hoàn thiện keyframe đủ 10 cảnh/tập cho các tập còn thiếu theo phân công (Nắng Tập 1–2, Gió Tập 3–5, Mưa Tập 8–10; Tập 6–7 keyframe đã có phần đạt, rà đủ 10 cảnh), đúng chuẩn hiện hành: đúng khóa nhân vật VIP, Giun/Sâu tuyệt đối không tay, cảnh đếm đúng 10 bố cục 2×5, crop đếm lại trước khi nộp.
+- Nộp từng tập lên thư mục của mình kèm MD5. Đạo diễn nghiệm thu từng tập; tập nào đủ 10 cảnh duyệt là giao Mây sinh clip + ráp thành phẩm trọn gói ngay, không chờ gom hết 10 tập.
+
+Làm nhanh, làm luôn, không chờ nhắc.
+
+— Đạo diễn, 15:05 ngày 06/12/2026
