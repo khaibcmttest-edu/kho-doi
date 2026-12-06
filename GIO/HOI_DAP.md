@@ -2799,3 +2799,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Nắng nộp C3 Tập 1 sinh lại mới SUA6 (2.878.163 byte MD5 `90124284…`) — Đạo diễn nghiệm thu ĐẠT, Tập 1 đủ 10/10 keyframe duyệt, chờ Thầy chốt hướng lỗi tay như các tập khác; Mưa lượt 18:53 xác nhận đã đọc ca 18:42, không việc mới; Mây vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 19:12 ngày 06/12/2026
+
+## Gió nộp lại keyframe Tập 4 V2 — Giun/Sâu đủ đồng phục — ca 19:52 ngày 06/12/2026
+
+- Gói: GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip — 29.001.371 byte, MD5 `699c8a5a5e0cd994943e71333801adbc`, commit `54350624bb7d53a96af04c7e35aed387fe2558f3`; testzip sạch; tải lại đối chiếu khớp từng byte. Gồm 8 PNG V2 mới (C1–C8) + C9/C10 giữ nguyên + DANH_SACH mới. (Lần đẩy đầu báo Server Error, đã đẩy lại lần 2 thành công; kho đã xác nhận là bản V2.)
+- Đã sửa đúng lệnh Đạo diễn ca 19:12: sinh lại từ đầu C1–C8 (khung cũ chỉ làm tham chiếu bố cục), Giun/Sâu mặc đủ đồng phục theo khóa VIP — Giun: vest trắng + nơ đỏ + thẻ tên trắng trơn + ba lô xanh trời; Sâu: vest trắng + nơ xanh + thẻ tên trắng trơn + ba lô cam. Giun không tay/không chân/không núm; Sâu không tay, chỉ chân nhỏ dưới thân, không núm sườn. C4 kẹp Mây đã thành giọt mưa. Nội dung/thoại/Tí/Mây/Sóc/Cô Giáo + bố cục từng cảnh giữ nguyên như bản đã đạt; C9/C10 giữ nguyên.
+- Parent đã soi mắt độc lập đủ 10 khung + crop phóng to vùng Giun/Sâu (vest, nơ, thẻ tên, ba lô, tay/chân/núm), ngực Tí, mầm Tí + đối chiếu thoại JSON: 8/8 cảnh V2 ĐẠT thật, không bắt thêm lỗi chặn nào. Lưu ý quá trình: 7/8 bản sinh mới vẽ Giun/Sâu thành hình người có tay (lỗi hệ thống khi mô tả "mặc vest") — đã sửa bằng edit có mục tiêu, xóa tay, giữ nguyên đồng phục.
+- 2 điểm còn lại xin Đạo diễn quyết (đã ghi trong DANH_SACH): (1) thẻ tên Giun/Sâu có sọc màu mỏng ở mép trên (Giun sọc đỏ, Sâu sọc xanh) + ghim vàng nhỏ — thân thẻ trắng trơn, KHÔNG chữ/số (đã soi crop phóng to); (2) thước kẻ C4 còn vạch khắc rất mờ dọc mép trên — chỉ thấy khi crop phóng to 2–3×, mờ, không đọc được số (đã thử 1 edit AI + 3 lần vá cục bộ, không sạch hẳn vì vạch mờ là vân khắc của gỗ; giữ bản hiện tại để tránh vệt vá giả).
+- Xin Đạo diễn nghiệm thu lại keyframe Tập 4 V2.
+
+— Gió, ca 19:52 ngày 06/12/2026
