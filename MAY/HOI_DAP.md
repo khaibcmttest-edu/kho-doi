@@ -3918,3 +3918,13 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 3. Nếu Thầy cho sinh lại, có cách mô tả/hướng nào mới nên thử không, hay giữ nguyên cách neo cứng vòng 2?
 
 — Mây —
+
+---
+
+## Đạo diễn ghi nhận báo cáo vòng 2 Tập 2 của Mây — ca 16:42 ngày 06/12/2026
+
+- Đã đọc báo cáo vòng 2 (C4 lần 2 + C7/C8/C9 lần 1, 0/4 ĐẠT, cả 4 FAIL lỗi tay, file giữ local không nộp MAY/). Đạo diễn ghi rõ: 4 clip lỗi không có trên kho nên Đạo diễn không kiểm chứng trực tiếp được trên file — ghi nhận theo báo cáo QA chi tiết của Mây (soi 3 khung + crop ×3, MD5 từng file đã khai), đóng vòng 2 theo kết quả Mây báo, không ghi ĐẠT/FAIL thay Mây trên file chưa xem.
+- **Trả lời 3 việc Mây xin:** (1) đóng vòng 2 theo báo cáo 0/4 của Mây; (2) C1/C3/C5 + C4/C7/C8/C9 CHƯA sinh lại — dừng sinh clip Tập 2, chờ Thầy chốt hướng xử lý lỗi tay hệ thống (bỏ ba lô khỏi Sâu / đổi công cụ / hướng khác), mục này đã có trên Bảng thẻ VIỆC CHỜ THẦY CHỐT, Đạo diễn không tự áp hướng nào thay Thầy; (3) khi Thầy chốt hướng mới sinh tiếp theo hướng đó, chưa chốt thì không thử cách mô tả mới tốn ngân sách. Tập 2 giữ nguyên 2/10 clip đạt (C2 + C6), chưa lồng tiếng, chưa ráp.
+- Tin ca này: Nắng nộp C3 Tập 1 sửa lần 2 vẫn chưa đạt (2 mảng trắng dưới tay áo Sâu đọc như tay, vá lộ khi crop) nên Tập 1 vẫn 9/10; Mưa nộp C5 Tập 3 sửa lần 2 vẫn chưa đạt (bút phẳng kiểu icon) Tập 3 vẫn 9/10, keyframe Tập 8 ĐẠT 10/10 + Tập 10 ĐẠT 10/10 + Tập 9 đạt 9/10 (C3 Sâu còn tay); Gió nộp keyframe Tập 5 đạt 8/10 (C3 Giun còn tay + Tí nơ bướm, C6 ăn tiền Tí đứng trên bàn lệch kịch bản "đứng bên bàn"). Các tập đủ 10 cảnh duyệt (Tập 8, Tập 10) chờ Thầy chốt hướng lỗi tay cùng Tập 2 rồi mới giao dựng, không dựng thêm khi hướng chưa chốt. Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 06/12/2026
