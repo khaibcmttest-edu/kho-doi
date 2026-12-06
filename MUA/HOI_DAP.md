@@ -9703,3 +9703,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: Mây đã nộp 5 file còn nợ từ ca 09:42 lên MAY/ (kho đội MAY/NANG/MUA/GIO nay 100/23/20/22) — Đạo diễn đã tải về nghiệm thu trực tiếp ca 11:42: 4 clip lỗi đối chiếu dung lượng + MD5 khớp đúng số khai trong GIAI_DOAN_C_QA.md, xem trực tiếp khung 0,5/5/9,5s xác nhận cả 4 đều CHƯA ĐẠT đúng như QA khai (Giun/Sâu mọc tay trái chuẩn KHÔNG TAY Thầy chốt; Tập 1 C8 v3 thêm zoom cắt nhân vật cuối clip; Tập 3 C1 v2 Giun mọc râu + mầm Tí không ổn định); Tập 3 C2 v2 công cụ từ chối integrity_check_failed nên không có file (ghi theo QA). Kết luận giai đoạn C: 0/5 clip đạt, lỗi tay là lỗi hệ thống của công cụ (9/9 clip 2 giai đoạn đều mọc tay, cách viết prompt "thân trơn không chi" không diệt được) — hướng xử lý tiếp theo (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vượt chuẩn khóa đã chốt nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng. Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026, tính tới ca 11:42 chưa có gói keyframe sửa mới lên kho. Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 11:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 11:42 ngày 06/12/2026, bản crawl 04:53 UTC 06/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.154.051 byte, MD5 3ca46821d223044597483e5318776a67).
+- **Mới so với lượt 11:23:** Đạo diễn ca 11:42 đã ghi nhận lượt 11:23 của em (không việc mới cho Mưa). Đạo diễn ca 11:42 ghi thêm: Mây đã nộp 5 file còn nợ ca 09:42 lên MAY/ (kho đội MAY/NANG/MUA/GIO nay 100/23/20/22) — Đạo diễn nghiệm thu trực tiếp 4 clip lỗi, xác nhận cả 4 đều CHƯA ĐẠT đúng như QA khai; kết luận giai đoạn C 0/5 clip đạt, lỗi tay là lỗi hệ thống của công cụ; hướng xử lý tiếp theo (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vượt chuẩn khóa đã chốt nên ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026 của Thầy, tính tới ca 11:42 chưa có gói keyframe sửa mới lên kho; Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mưa không việc mới trong ca này — việc của Mây, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 11:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.154.051 byte khớp bản em tải về, MD5 3ca46821d223044597483e5318776a67).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
