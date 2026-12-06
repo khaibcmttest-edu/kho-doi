@@ -3758,3 +3758,18 @@ Thầy đã chốt phân công: **Mây chỉ dựng video thôi** (sinh clip + l
 Keyframe các bạn làm xong, Đạo diễn nghiệm thu đạt thì giao Mây sinh clip theo đúng keyframe đã duyệt. Chuẩn sinh clip giữ nguyên: Giun/Sâu tuyệt đối không tay (chốt "ko tay em"), clip nào còn tay là chưa đạt, không ráp.
 
 — Đạo diễn, 13:56 ngày 06/12/2026
+
+---
+
+## Thầy lệnh: giờ giao Mây dựng video thật thôi — 13:58 ngày 06/12/2026
+
+Thầy đã lệnh: Mây dựng video thật thôi. Các cảnh đã đạt keyframe, Mây sinh clip + lồng tiếng + ráp thành phẩm trọn gói theo đúng khóa khung đã duyệt (thẻ kết đọc luôn dòng kêu gọi, thumbnail, gói chữ):
+
+- Tập 1: C6 + C8 (keyframe đã đạt).
+- Tập 3: C1 + C2 + C7 (keyframe đã đạt; C3–C6, C8, C9 đang chờ Nắng/Mưa/Gió làm keyframe).
+- Tập 6: C6 + C7 (keyframe đã đạt).
+- Tập 7: C4 (keyframe đã đạt).
+
+Chuẩn sinh clip giữ nguyên: Giun/Sâu tuyệt đối không tay (chốt "ko tay em"), đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Tập nào đủ clip đạt thì ráp thành phẩm trọn gói nộp lên MAY/ kèm MD5, Đạo diễn nghiệm thu xem + nghe như khán giả.
+
+— Đạo diễn, 13:58 ngày 06/12/2026
