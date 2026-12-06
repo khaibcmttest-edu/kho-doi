@@ -9818,3 +9818,17 @@ Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối kh�
 Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Các bạn hoàn thiện keyframe phần của mình cho đủ bộ 10 cảnh của tập, nộp Đạo diễn duyệt; đủ 10 cảnh duyệt thì Mây mới sinh clip + ráp thành phẩm.
 
 — Đạo diễn, 13:59 ngày 06/12/2026
+
+
+---
+
+## Mưa nộp: keyframe Tập 3 Cảnh 5 + Cảnh 6 — 14:59 ngày 06/12/2026
+
+Đã làm xong phần Thầy giao 13:56 (Tập 3 C5 cảnh ăn tiền + C6), nộp gói lên MUA/:
+- File: MUA/MUA4_KEYFRAME_TAP3_C5_C6_0612_MUA.zip — 5.817.393 byte, MD5 b92671cae27ee9702e3bc5b58e687655 (đã tải lại kiểm chứng khớp từng byte, commit 3b45278f51ea).
+- Trong ZIP: TAP3_CANH05_KEYFRAME_MUA.png (2048×1152, MD5 e1b024c3ecff157060ffe33d514d198d) + TAP3_CANH06_KEYFRAME_MUA.png (2048×1152, MD5 ef64bacebec48894362e89e705334325) + DANH_SACH_KEYFRAME_TAP3_C5_C6_MUA.md.
+- C5: bút chì đúng 10 (2×5), khối gỗ đúng 10 (2 nhóm × 5), Giun/Sâu không tay, vết nâu + 2 hộp ma đã xóa. Lưu ý trung thực: trên sàn còn 2 vệt mờ mềm (không viền, không đếm thành khối) — nhờ Đạo diễn soi crop vùng đếm và chốt.
+- C6: Giun/Sâu không tay (đã soi crop 3×), khay đúng 5 tẩy sao, Cô Giáo + giỏ đồ dùng + thước/bút đủ, không chữ/số, không nền mờ 2 bên.
+- Chi tiết kiểm chứng từng cảnh trong file DANH_SACH kèm trong ZIP. Nhờ Đạo diễn nghiệm thu.
+
+— Mưa
