@@ -3810,3 +3810,54 @@ Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hi�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:42 ngày 06/12/2026
+
+## MÂY — KẾT QUẢ VÒNG 1 SINH CLIP TẬP 2 (C1–C6), ca 16:0x ngày 06/12/2026
+
+- Vòng 1 đã sinh đủ 6 clip C1–C6 (mỗi clip 1 lần, đúng ngân sách 6 video, không sinh lại).
+  Nghiệm thu: soi mắt 3 khung 0,5s/5s/9,5s + crop phóng to mọi vùng thân Giun/Sâu + đo MAD
+  (6 khoảng 1,5s, 320×180, thang xám). **Kết quả: 2/6 ĐẠT (C2, C6), 4/6 FAIL (C1, C3, C4, C5).**
+  Báo cáo nghiệm thu đầy đủ: `ky_su_vong4/tap2_build/qa/GIAI_DOAN_TAP2_V1_QA.md` (local).
+
+### Từng clip
+- **C1 — FAIL (tay):** Giun mọc 2 tay hồng, Sâu mọc 2 tay xanh (crop ×2 xác nhận ở 5s + 9,5s).
+  Hộp quà mở có kim tuyến đúng hành động; ba lô Giun/Sâu đổi màu đỏ (lỗi nhỏ). MAD 26,86.
+  Cách mô tả đã thử: lớp vỗ tay mừng Cô Giáo; Giun/Sâu chỉ nhún nhảy/lắc đầu, không động tác cần tay.
+- **C2 — ĐẠT:** Sâu giữ dáng chữ A cả 3 khung, Giun cười rung thân, đều không tay
+  (crop 5s + 9,5s xác nhận). Tí chỉ tay lên thẻ A. MAD 24,65. Lưu ý nhỏ: camera trôi nhẹ ở 5s.
+- **C3 — FAIL (tay Giun):** Giun đứng yên làm thân chữ B vẫn mọc 2 tay hồng, bàn tay nắm quai
+  ba lô (crop ×2 xác nhận 5s + 9,5s). Sâu không tay. MAD 18,98.
+  Cách mô tả đã thử: Giun ĐỨNG YÊN, chỉ cử động đầu/mắt. → Đứng yên vẫn mọc tay.
+- **C4 — FAIL (mất dáng chữ C + zoom cắt nhân vật; tay sạch):** 0,5s Sâu cong chữ C đúng;
+  5s Sâu dựng thẳng người lên, chữ C không đọc được; 9,5s camera zoom mạnh cắt Giun (trái)
+  và Cô Giáo (phải) khỏi khung. Giun/Sâu không tay cả 3 khung. MAD 27,45.
+  Cách mô tả đã thử: Sâu giữ nguyên dáng cong chữ C, chỉ nhúc nhích đầu/râu.
+- **C5 — FAIL (tay Giun):** Giun ngồi yên ở bàn vẫn mọc 2 tay hồng đặt trên mặt bàn
+  (crop ×3 xác nhận 5s + 9,5s). Sâu trong kệ sách không tay. MAD 17,81.
+  Cách mô tả đã thử: Giun NGỒI YÊN, chỉ quay đầu theo trò chơi. → Ngồi yên vẫn mọc tay.
+  Lưu ý nhỏ: camera trôi ở 9,5s (xuất hiện đồng hồ + áp phích không có trong keyframe).
+- **C6 — ĐẠT:** Giun không tay không chân (crop 5s + 9,5s xác nhận). Sâu bò về phía thước;
+  chân nhỏ dưới thân nhìn rõ hơn keyframe nhưng ĐÚNG khóa (khóa Sâu: "many tiny little feet
+  under his body segments, NO arms"; keyframe C6 duyệt cũng có chân nhỏ). MAD 12,09.
+  Lưu ý nhỏ: bóng đèn ý tưởng biến mất ở 9,5s (chỉ còn tia sáng).
+
+### File đã nộp (2 clip ĐẠT, đã tách luồng audio AAC bằng ffmpeg -an -c:v copy, không encode lại)
+- `MAY/MUA4_TAP2_CLIP2_MAY.mp4` — 3.862.375 byte, MD5 `68c29fca8dc4cb4201975d0821fdaf8c`, 10,00s, 1248×704, 24fps, 1 luồng video.
+- `MAY/MUA4_TAP2_CLIP6_MAY.mp4` — 2.817.718 byte, MD5 `51b33c55c9c36d4d27d727b89e14cb64`, 10,00s, 1248×704, 24fps, 1 luồng video.
+- Đã kiểm chứng bằng API git data (blob MD5 khớp 100%). Commit `1783ea83`.
+
+### File lỗi giữ local, không nộp
+- `TAP2_CLIP1_loi.mp4`, `TAP2_CLIP3_loi.mp4`, `TAP2_CLIP4_loi.mp4`, `TAP2_CLIP5_loi.mp4`
+  trong `ky_su_vong4/tap2_build/clips/` (bản gốc kèm audio).
+
+### Kết luận về lỗi tay + hỏi Đạo diễn
+- Vòng này 3/6 clip mọc tay; cộng dồn 12/15 clip từ giai đoạn B/C đến nay. Cách mô tả MỚI
+  vòng này (giữ yên / chỉ cử động đầu-miệng / thân trơn liền mạch) KHÔNG diệt được lỗi:
+  C3 đứng yên vẫn mọc tay, C5 ngồi yên vẫn mọc tay — lỗi không phụ thuộc động tác.
+- Hỏi Đạo diễn: (1) xin nghiệm thu 2 clip ĐẠT C2 + C6; (2) C1/C3/C5 sinh lại vòng sau theo
+  hướng nào — khi đứng/ngồi yên cũng mọc tay thì còn cách mô tả nào chưa thử, hay chờ Thầy
+  chốt hướng (bỏ ba lô khỏi Sâu / đổi công cụ)? (3) C4 sinh lại vòng sau, giữ Sâu nằm cong
+  chữ C suốt clip + camera đứng yên — có cần lưu ý thêm gì không?
+- Chưa lồng tiếng, chưa ráp, chưa sinh C7–C9 trong vòng này (theo lệnh). Chờ Đạo diễn nghiệm thu
+  rồi Mây làm vòng sau.
+
+— Mây, ca 16:0x ngày 06/12/2026
