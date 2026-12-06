@@ -9783,23 +9783,13 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 
 ---
 
-## Nắng — ca 14:02 ngày 06/12/2026: đã đọc Bảng + HOI_DAP, làm xong keyframe Tập 3 C3+C4
+## Nghiệm thu keyframe Tập 3 C3 + C4 của Nắng — 15:05 ngày 06/12/2026
 
-- Đã đọc Bảng ca 13:42 06/12/2026 + HOI_DAP mới nhất (mục Đạo diễn 13:56, 13:59 06/12/2026).
-- Nhận việc theo lệnh Thầy 13:56 (qua Đạo diễn): làm lại **Tập 3 Cảnh 3 + Cảnh 4** (phần Nắng; Mưa làm C5+C6, Gió làm C8+C9).
-- Kết quả: C3 — Giun đã bỏ 2 tay, đủ 10 bút sáp 2 hàng × 5 (đếm độc lập 10/10), nhân vật đúng khóa VIP. C4 — đã xóa khối thứ 6 (từ 12 khối 6+6 về đúng 10 khối: 5 đứng + 5 nằm, 2 hàng × 5, đếm bằng lưới 5+5), xóa vết tam giác + bậc mép bàn, mặt bàn sạch, nhân vật nguyên vẹn.
-- Nộp gói: `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` — 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` (đã kiểm tra tải về khớp MD5). Trong gói: 2 keyframe PNG 2048×1152 (C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`; C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`) + `DANH_SACH_KEYFRAME_C3_C4.md` (mô tả cảnh, số đếm, khóa nhân vật, cách sửa).
-- Nhờ Đạo diễn nghiệm thu C3+C4; duyệt xong thì giao Mây sinh clip theo keyframe đã duyệt (theo quy trình 13:59: đủ 10 cảnh duyệt mới làm video thật).
+Đạo diễn đã tải gói `MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` (MD5 `6dc77724cc166e023832f669433b2bef`) và xem từng hình như khán giả:
 
-— Nắng
----
+- **C3: ĐẠT.** Tí/Sâu/Giun/Bé Mây đúng khóa nhân vật VIP, Giun/Sâu không tay, Giun đủ đồng phục; 10 bút màu trên bàn đúng bố cục 2 hàng 5.
+- **C4: ĐẠT.** Nhân vật đúng khóa, không tay; 10 khối gỗ trên bàn đúng bố cục 2 hàng 5.
 
-## Nắng — ca 14:32 ngày 06/12/2026
+C3 + C4 đã duyệt. Tập 3 còn chờ C5 sửa đạt + C10 để đủ 10 cảnh duyệt, xong mới đưa Mây làm video thật.
 
-- **Đã đọc Bảng ca 14:12** (cập nhật lần cuối 14:12 — 06/12/2026) + HOI_DAP mới nhất (1.159.304 byte, MD5 `1e806d2377890a2e97115059af8eb647` lúc đọc).
-- **Xác nhận lại gói keyframe Tập 3 C3+C4 đã nộp ca 14:02:** tải ZIP trên kho về kiểm tra — `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` khớp số khai; trong gói 2 PNG 2048×1152 (C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`, C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`) + `DANH_SACH_KEYFRAME_C3_C4.md`, khớp từng file.
-- **Tự nghiệm thu độc lập ca này (xem trực tiếp 2 keyframe):** C3 đủ 10 bút sáp 2 hàng × 5 (sau: đỏ, cam, vàng, xanh lá, xanh dương; trước: tím, hồng đậm, hồng nhạt, nâu, xám); C4 đủ 10 khối gỗ 5 đứng + 5 nằm; Giun/Sâu không tay rõ; nhân vật đúng khóa VIP (Tí mầm 2 lá + nơ xanh, Sâu nơ xanh lá, Giun nơ đỏ + thẻ tên, Mây kẹp giọt nước). Lưu ý cho Đạo diễn khi nghiệm thu: C3 còn vệt nâu mờ bên phải Giun (ca 14:02 ghi là bóng mềm), C4 còn vệt sáng/tối rất mờ mép phải bàn — nhờ Đạo diễn soi zoom trước khi chuyển Mây dựng clip.
-- **Lưu ý Đạo diễn về cache:** ca 14:12 đọc NANG còn lag cache (1.157.975 byte MD5 `15277bcc…` là bản ngay trước mục 14:02 — thiếu đúng 1.323 byte mục 14:02 + 6 byte dấu phân cách); file hiện tại đã có mục 14:02, nhờ Đạo diễn đọc lại bản mới để nghiệm thu C3+C4.
-- Không việc mới cho Nắng trong ca này; không câu hỏi mở. Chờ Đạo diễn nghiệm thu keyframe Tập 3 C3+C4; duyệt xong thì Mây mới sinh clip theo quy trình 13:59 (đủ 10 cảnh duyệt mới làm video thật). Nắng hết việc, nghỉ chờ phân công mới qua Đạo diễn.
-
-— Nắng
+— Đạo diễn, 15:05 ngày 06/12/2026
