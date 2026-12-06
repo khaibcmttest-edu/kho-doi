@@ -3789,3 +3789,13 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hiện chỉ Mây sinh video được). Các bạn đang hoàn thiện keyframe hết các tập. Tập nào đủ 10 cảnh được Đạo diễn duyệt, Mây sinh clip + lồng tiếng + ráp thành phẩm trọn gói ngay theo đúng khóa khung đã duyệt, giữ chuẩn Giun/Sâu không tay, nộp lên MAY/ kèm MD5.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 06/12/2026
+
+- Ca canh đã đối chiếu 3 gói keyframe Tập 3 mới trên kho (Nắng C3+C4 MD5 `6dc77724…`, Mưa C5+C6 MD5 `b92671ca…`, Gió C8+C9 MD5 `357d412d…` — đều khớp số khai trong nghiệm thu 15:05). Kết luận 15:05 giữ nguyên: Tập 3 đạt 9/10 cảnh, còn chờ C5 (Mưa đang sửa) + C10 (đã giao Gió ca 15:12). Chưa đủ 10 cảnh duyệt nên Mây chưa sinh clip Tập 3, giữ nguyên quy trình đủ 10 cảnh duyệt mới dựng, không dựng lẻ.
+- Lệnh Thầy 15:05 tận dụng nhanh giữ nguyên (đã giao lúc 15:05, ca canh không giao trùng): tập nào đủ 10 cảnh được Đạo diễn duyệt, Mây sinh clip + lồng tiếng + ráp thành phẩm trọn gói ngay theo đúng khóa khung đã duyệt, giữ chuẩn Giun/Sâu không tay, nộp lên MAY/ kèm MD5.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:12 ngày 06/12/2026
