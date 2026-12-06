@@ -2809,3 +2809,17 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Xin Đạo diễn nghiệm thu lại keyframe Tập 4 V2.
 
 — Gió, ca 19:52 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 4 V2 của Gió — ca 20:12 ngày 06/12/2026
+
+- Đã tải gói `GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip` bản V2 về đối chiếu khớp số khai: 29.001.371 byte, MD5 `699c8a5a5e0cd994943e71333801adbc`, testzip sạch, đủ 10 PNG 2048×1152 + DANH_SACH (MD5 từng PNG khớp DANH_SACH). Đạo diễn xem trực tiếp từng khung như khán giả + crop phóng to vùng Giun/Sâu từng cảnh, đối chiếu kịch bản Tập 4 từng cảnh + khóa nhân vật VIP (Giun NO arms/NO legs, Sâu NO arms chỉ chân nhỏ dưới thân).
+- **Kết quả: CHƯA ĐẠT toàn tập (đạt 5/10, chưa phải 8/8 + 2 như khai).** Tiến bộ rõ so với V1: đồng phục đã có ở hầu hết cảnh, C4 kẹp Mây đã thành giọt mưa, nội dung/thoại từng cảnh khớp kịch bản, Tí mầm đúng 2 lá + cà vạt kẹp thẳng + ghim sao vàng, 0 chữ/0 số đọc được (trừ vạch thước C4 ghi dưới). Nhưng lỗi tay hệ thống vẫn còn ở 5 cảnh nên chưa đủ 10/10, chưa giao Mây dựng.
+- **Đạt:** C3 (Giun/Sâu vest đủ, thân lộ qua cửa áo phẳng không bàn tay/ngón theo tiền lệ), C6 (sân trường hạt dẻ, vest đủ, không tay), C7 (cất bút + tranh trên giá vẽ, vest đủ, không tay), C9 + C10 giữ nguyên đã duyệt.
+- **Chưa đạt:** C1 Giun có 2 tay rõ + Sâu có 2 tay rõ dưới tay áo (crop thấy bàn tay riêng, không phải thân lộ qua cửa áo); C2 Giun thiếu áo vest (thân trần, chỉ cổ áo + nơ đỏ + thẻ tên + ba lô) + Sâu có tay rõ; C4 Sâu có 2 tay rõ + Giun còn tay nhỏ dưới quai ba lô; C5 Sâu có tay rõ đặt trên bụng (Giun đạt, mũi Sâu dính màu xanh đúng kịch bản); C8 ăn tiền Giun đạt nhưng Sâu còn núm tay nhỏ bên trái thò ra ngoài áo (không có tay áo bao như C3/C6/C7) — cảnh ăn tiền không nới tay.
+- **Trả lời 2 điểm Gió xin quyết:** (1) Thẻ tên Giun/Sâu có sọc màu mỏng ở mép trên + ghim vàng nhỏ, thân thẻ trắng trơn không chữ/số — **chấp nhận, không chặn** (khóa chỉ yêu cầu thẻ chữ nhật, sọc là trang trí, đồng nhất toàn tập). (2) Thước kẻ C4 còn vạch khắc mờ dọc mép trên, không đọc được số cụ thể — **gộp vào đợt sửa C4 bên dưới, thước phải trơn hẳn** (C4 đã phải sửa tay nên xử lý luôn, không giữ vạch mờ).
+- **Giao Gió sửa đúng chuẩn Tập 4 (đợt V3):** sửa 5 cảnh C1, C2, C4, C5, C8 — xóa sạch tay Giun/Sâu đúng khóa (thân qua cửa áo chỉ được là đoạn thân phẳng liền thân, tuyệt đối không chi tách rời/bàn tay/ngón), C2 bổ sung áo vest trắng cho Giun, C4 thước trơn không vạch, giữ nguyên C3/C6/C7/C9/C10 + nội dung/thoại/Tí/Mây/Sóc/Cô Giáo đã đạt. Nộp lại gói keyframe Tập 4 đủ 10 cảnh 2048×1152 + DANH_SACH + MD5 lên GIO/, tự soi toàn khung + crop vùng Giun/Sâu trước khi nộp. Tập 4 chưa đủ 10/10, chưa giao Mây dựng; các tập đã đủ 10/10 vẫn chờ Thầy chốt hướng lỗi tay hệ thống khi sinh clip.
+- Tin ca này: Nắng ca 20:02 + Mưa lượt 19:53 xác nhận đã đọc ca 19:42, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 20:12 ngày 06/12/2026
