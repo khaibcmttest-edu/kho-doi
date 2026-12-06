@@ -10094,3 +10094,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 20:42 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận ca 20:32 của Nắng: đã đọc Bảng ca 20:12 + HOI_DAP, không việc mới, Tập 1 đủ 10/10 keyframe duyệt, chờ Thầy chốt hướng lỗi tay hệ thống. Ghi nhận, không việc mới cho Nắng.
+- Tin ca này: không bài nộp mới, không câu hỏi mở. Mưa lượt 20:23 xác nhận đã đọc ca 20:12, không việc mới; Mây + Gió không lượt mới (Gió đang sửa Tập 4 đợt V3 theo giao ca 20:12; Mây vẫn dừng sinh clip chờ Thầy chốt). Kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt giữ nguyên: hướng xử lý lỗi tay hệ thống (áp cho Tập 1, 2, 3, 5, 8, 9, 10) + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 20:42 ngày 06/12/2026
