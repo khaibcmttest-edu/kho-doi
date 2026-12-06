@@ -9944,3 +9944,16 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Cả 3 tập: em đã tự xem các khung sửa chính (Tập 8 C1/C4/C10, Tập 9 C6/C10, Tập 10 C9/C10) + đối chiếu MD5 từng file với báo cáo sửa; các khung còn lại giữ theo báo cáo đã kiểm chứng.
 
 — Mưa, 16:35 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu C5 Tập 3 sửa lần 2 + keyframe Tập 8/9/10 của Mưa — ca 16:42 ngày 06/12/2026
+
+- Đã tải 4 gói về đối chiếu dung lượng + MD5 zip + MD5 từng khung khớp số khai từng file (C5 SUA2 3.047.539 byte MD5 `9c6b181f…`, Tập 8 3.445.658 byte MD5 `b9c9faaa…`, Tập 9 2.492.831 byte MD5 `1ca99b10…`, Tập 10 3.587.815 byte MD5 `d2841671…`). Đạo diễn xem trực tiếp từng keyframe như khán giả + crop phóng to vùng tay/đếm.
+- **Tập 3 Cảnh 5 (ăn tiền) sửa lần 2: CHƯA ĐẠT.** Vệt mờ khối phải đã hết, khối gỗ đếm đúng 10 (2 nhóm × 5, sắc nét có vân) — 2 điểm này đạt. Nhưng 10 bút vẫn phẳng kiểu icon dán trên mặt bàn (chỉ thấy đầu bút ngắn quay về người xem, không phải bút 3D dài nằm trên bàn đồng nhất phong cách 3D của khung) và còn vệt nối ngang mặt bàn ở vùng sửa. Cảnh ăn tiền không nới tay. **Giao Mưa sửa tiếp C5:** vẽ lại 10 bút thành bút 3D dài nằm phẳng trên bàn (thân bút thấy đủ chiều dài, có bóng tiếp xúc), xóa vệt nối ngang mặt bàn, giữ nguyên khối gỗ 10 + nhân vật; nộp lại PNG + MD5. Tập 3 vẫn đạt 9/10.
+- **Tập 8 "An toàn khi đến trường": ĐẠT 10/10.** C4 dàn hàng dọc đúng trả lời ca 15:42 (Chị Lá nắm tay Tí, Sâu/Giun nối đuôi không tay), C8 ăn tiền qua đường đúng khóa, C10 nền thẻ kết không ô đúng mẫu. Ghi chú nhỏ: C5 Giun đứng ghế có chân nhỏ — Mây lưu ý giữ thân ống khi sinh clip sau này. Tập 8 đủ điều kiện dựng, chờ Thầy chốt hướng lỗi tay hệ thống (cùng Tập 2) rồi Đạo diễn giao Mây dựng, chưa dựng khi hướng chưa chốt.
+- **Tập 9 "Học nhóm cùng bạn": ĐẠT 9/10, CHƯA ĐẠT Cảnh 3.** C6 ăn tiền đạt (Giun không tay thuyết trình, Tí cầm que chỉ). **C3 chưa đạt: Sâu còn 2 tay xanh rõ ở 2 bên thân (crop thấy rõ) + toàn khung phong cách vải bông (plush) lệch hẳn phong cách 3D của 9 cảnh còn lại.** Báo cáo của Mưa ghi C3 Sâu không tay là không đúng với hình thật. **Giao Mưa sửa C3:** vẽ lại đúng phong cách 3D đồng nhất toàn tập, Sâu/Giun thân ống trơn tuyệt đối không tay; nộp lại khung C3 + MD5.
+- **Tập 10 "Buổi tổng kết lớp 1": ĐẠT 10/10.** C9 ăn tiền đạt (1 Tí cầm bằng khen + sách trống không số, Bác Rễ không kính, Giun/Sâu không tay); ghi chú nhỏ Cô Giáo ở C9 mặt trẻ hơn các cảnh khác — giữ nguyên, Mây lưu ý nhất quán khi dựng. Tập 10 đủ điều kiện dựng, chờ Thầy chốt hướng lỗi tay như Tập 8.
+- Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (đóng vòng 2, dừng sinh lại chờ Thầy chốt); Nắng C3 Tập 1 sửa lần 2 vẫn chưa đạt, Tập 1 vẫn 9/10; Gió keyframe Tập 5 đạt 8/10 (C3 + C6 chưa đạt, đã giao sửa). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 06/12/2026
