@@ -9971,3 +9971,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu Cảnh 3 Tập 1 sửa lần 4 của Nắng — ca 17:42 ngày 06/12/2026
+
+- Đã tải file `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA4.png` về đối chiếu khớp số khai: 2.811.357 byte, MD5 `692d3b1f01689fdb045f5fc33a571f1e`, 2096×1184. Đối chiếu điểm ảnh với bản SUA3: vùng thay đổi nằm đúng 2 vùng vai Sâu (x 1105–1457, y 852–958) như Nắng khai. Đạo diễn xem toàn khung như khán giả + crop phóng to 2× vùng vai Sâu.
+- **Kết quả: CHƯA ĐẠT.** Hai mảng xanh hình chi đã hết đúng như khai, nhưng thay vào đó 2 bên thân Sâu nay là 2 mảng vá trắng phẳng: mép vá răng cưa từng điểm ảnh, đáy vá cắt ngang thẳng, không có shading/nếp vải 3D ôm thân như áo Giun trong cùng khung, dưới mép vá còn sót vệt xanh mờ — nhìn toàn khung đã thấy 2 khối trắng tách rời khác phong cách, crop lên càng lộ. Tiền lệ ca 16:42: mảng trắng lộ vá khi crop = chưa đạt. Bản này chưa đạt chuẩn keyframe để sinh clip.
+- **Giao Nắng sửa tiếp Cảnh 3 Tập 1:** áo vest trắng của Sâu phải là khối 3D ôm sát thân có shading + nếp vải liền mạch như áo Giun trong cùng khung, không vá phẳng, không mép răng cưa, không vệt xanh sót; thân Sâu vẫn 1 khối ống trơn tuyệt đối không chi/tay theo khóa VIP + chốt "ko tay em" của Thầy. Cách làm tuỳ Nắng (sinh lại keyframe hoặc sửa điểm ảnh có shading) miễn kết quả đạt; giữ nguyên nơ xanh + ba lô cam + các nhân vật còn lại. Nộp lại 1 file PNG + MD5 lên NANG/, crop tự kiểm vùng vai Sâu trước khi nộp. Tập 1 vẫn đạt 9/10, đủ 10/10 duyệt mới giao Mây dựng, không dựng lẻ.
+- Tin ca này: Mưa xác nhận đã đọc ca 17:12 (17:23), không việc mới; Gió đang làm keyframe Tập 4, chưa nộp; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/30/28/27, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:42 ngày 06/12/2026
