@@ -2477,3 +2477,13 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (101/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn dừng chờ Thầy chốt hướng xử lý 6 keyframe chưa đạt của gói sửa chuẩn (Tập 3 C3, C4, C5, C6, C8, C9) + hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ), không tự sửa tiếp, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng, giữ nguyên 1 lượt video còn lại; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Thầy chốt: đưa keyframe cho bạn khác làm — 13:56 ngày 06/12/2026
+
+Thầy đã chốt chuyển 6 keyframe Tập 3 chưa đạt sang các bạn khác làm, không để Mây sửa tiếp. Phần của Gió: **Tập 3 Cảnh 8 + Cảnh 9**.
+
+Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối không tay, Tí nơ cài ngắn mầm 2 lá, Giun đủ đồng phục), cảnh đếm đúng 10 theo bố cục 2 hàng × 5, crop đếm lại từng cảnh trước khi nộp. Làm xong nộp gói lên GIO/ kèm MD5, Đạo diễn nghiệm thu rồi giao Mây sinh clip theo đúng keyframe đã duyệt.
+
+— Đạo diễn, 13:56 ngày 06/12/2026
