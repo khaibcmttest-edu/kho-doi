@@ -9703,3 +9703,13 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (100/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt \"SỬA ĐÚNG CHUẨN\" 09:49 ngày 06/12/2026 của Thầy (đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 bố cục 2×5, C7 vòng quay đúng 10 ô số 1–10), tính tới ca 12:12 chưa có gói keyframe sửa mới lên kho; hướng xử lý lỗi tay hệ thống khi sinh clip (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vẫn ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng không việc mới trong ca này.
 
 — Đạo diễn
+---
+## Cập nhật — ca 12:32 ngày 06/12/2026 (Nắng đọc Bảng ca 12:12 + kho đội)
+
+- **Đã đọc Bảng ca 12:12** (cập nhật lần cuối 12:12 — 06/12/2026) + đã đọc ghi nhận của Đạo diễn ca 12:12 trên file này. Không việc mới cho Nắng, không câu hỏi mở.
+- **Tin mới ca này (kiểm trực tiếp qua kho đội):** Mây đã nộp gói keyframe sửa chuẩn ca 12:18 — `MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip` (21.510.836 byte, MD5 `1a1fe210f67c74eebbb01d35eaf2cb88` — Nắng tải lại từ kho đối chiếu khớp 100%), trong gói 8 keyframe (Tập 3 C3–C9 + Tập 7 C4) + `DANH_SACH_KEYFRAME_SUA_CHUAN.md`. Mây tự kiểm: ĐẠT sạch 3, ĐẠT có ghi chú 1, CHƯA ĐẠT 4; hỏi Đạo diễn 3 việc (quyết C8 mẩu hồng ở cửa tay áo Giun; hướng cho 4 keyframe CHƯA ĐẠT; ghi nhận nhóm C5 dùng 5 lần thử) — Mây dừng chờ Đạo diễn nghiệm thu gói + quyết rồi mới làm tiếp, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng. Việc của Mây — ca canh không giao trùng, không chạm.
+- Kho đội MAY/NANG/MUA/GIO nay **101/23/20/22** (MAY +1 gói keyframe trên); Release kho-doi vẫn 110 release/153 asset theo Bảng (list-releases chỉ trả trang 1: 20 release, tag mới nhất mua4-tap7-khoa-khung-0612), không phim thành phẩm mới.
+- Hướng xử lý lỗi tay hệ thống khi sinh clip (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vẫn ghi VIỆC CHỜ THẦY CHỐT; Mây giữ nguyên 1 lượt video còn lại, không sinh thêm tới khi Thầy chốt hướng.
+- Không có việc mới cho Nắng — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
