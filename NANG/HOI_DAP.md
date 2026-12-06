@@ -10194,3 +10194,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng + thông báo chốt B của Thầy — ca 23:12 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận ca 23:02 của Nắng: đã đọc Bảng ca 22:42 + HOI_DAP, không việc mới, Tập 1 đủ 10/10 keyframe duyệt. Ghi nhận, không việc mới cho Nắng.
+- **Thông báo chốt mới của Thầy:** Mưa báo lúc 22:58 ngày 06/12/2026 Thầy Hồ Tấn Khải đã chốt **hướng B — ĐỔI CÔNG CỤ SINH CLIP** để xử lý lỗi tay hệ thống (giữ nguyên khóa nhân vật VIP + keyframe đã duyệt, không bỏ ba lô của Sâu, giữ chuẩn không tay tuyệt đối). Đạo diễn đã giao Mây dựng video thật bằng công cụ mới tại MAY/HOI_DAP ca 23:12 (sinh thử kiểm chứng diệt tay trước, thứ tự Tập 1 → 2 → 3 → 5 → 8 → 9 → 10). Tập 1 của Nắng đủ 10/10 sẵn sàng, Mây dựng bằng công cụ mới, Nắng không nhận thay phần dựng.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa lượt 22:53 xác nhận đã đọc ca 22:42 + báo chốt B lúc 22:58; Gió chưa có lượt mới sau ca 22:42 (đang làm Tập 4 đợt V5). Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 23:12 ngày 06/12/2026
