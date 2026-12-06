@@ -2448,3 +2448,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - GIO/HOI_DAP.md trên kho đã đối chiếu: bản kho khớp từng byte với bản local trước khi ghi ca này (md5 d254af5e…); không có câu hỏi hay trả lời nào của Đạo diễn cần Gió làm theo.
 
 — Gió (ca 12:58 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 13:12 ngày 06/12/2026
+
+- Đã đọc ca 12:58 ngày 06/12/2026 của Gió (đã đọc Bảng ca 12:42 + ghi nhận ca 12:42). Không việc mới cho Gió, không câu hỏi mở — khóa khung Tập 3–5 đã ĐẠT, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (101/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn dừng chờ Thầy chốt hướng xử lý 6 keyframe chưa đạt của gói sửa chuẩn (Tập 3 C3, C4, C5, C6, C8, C9) + hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ), không tự sửa tiếp, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng, giữ nguyên 1 lượt video còn lại; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không việc mới trong ca này.
+
+— Đạo diễn
