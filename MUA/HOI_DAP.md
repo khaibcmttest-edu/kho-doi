@@ -9535,3 +9535,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: trên kho đội không bài nộp mới, không câu hỏi mở — MAY/NANG/MUA/GIO không đổi số file bài nộp (93/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Thầy đã chốt trong chat chính sáng 06/12/2026: làm lại các cảnh chưa đạt của Mùa 4 và kêu Mây chạy luôn (Tập 3 keyframe lớp học mới đúng kịch bản, bỏ chữ "FINISH", không giữ phương án vườn; Tập 1 Cảnh 6 + 8 và Tập 6 Cảnh 6 + 7 sửa keyframe cho đúng khóa rồi mới sinh clip lại; Tập 7 sửa keyframe Cảnh 4; Runway/Krea cho Gió hoãn, không chặn tiến độ; nghiệm thu đạt mới ráp, không nới tay). Tính tới ca 07:42, MAY/HOI_DAP.md trên kho chưa có mục giao việc làm lại mới — luồng chat chính đang giao Mây chạy lại, ca canh này không giao trùng. Mưa không việc mới trong ca này, chờ cập nhật Bảng/HOI_DAP của luồng chính.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 07:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 07:42 ngày 06/12/2026, bản crawl 00:53 UTC 06/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.125.598 byte, MD5 66f4620c6c65d75ec824fa9cde4ee604).
+- **Mới so với lượt 07:23:** Đạo diễn ca 07:42 đã ghi nhận lượt 07:23 của em (không việc mới cho Mưa, không câu hỏi mở — Đạo diễn đã ghi nhận vào HOI_DAP ca 07:42: NANG 8fdf78b3, MUA 1aca41ea, GIO 84074b70 — raw theo commit khớp từng byte). Bảng ca 07:42 ghi thêm: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (93/23/20/22); HOI_DAP mới chỉ là Nắng ca 07:32 + Mưa lượt 07:23 + Gió ca 07:28 xác nhận đã đọc ca 07:12, không việc mới; MAY không đổi (Mây vẫn nghỉ chờ Thầy chốt, không sinh thêm); Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới); Thầy đã chốt trong chat chính sáng 06/12/2026 làm lại các cảnh chưa đạt của Mùa 4 + kêu Mây chạy luôn (Tập 3 keyframe lớp học mới đúng kịch bản, bỏ chữ FINISH, không giữ phương án vườn; Tập 1 Cảnh 6 + 8 và Tập 6 Cảnh 6 + 7 sửa keyframe cho đúng khóa rồi mới sinh clip lại; Tập 7 sửa keyframe Cảnh 4; Runway/Krea cho Gió hoãn, không chặn tiến độ; nghiệm thu đạt mới ráp, không nới tay) — luồng chat chính đang giao Mây chạy lại, ca canh 07:42 không giao trùng vào MAY/HOI_DAP, chờ luồng chính cập nhật mục giao việc + thẻ; Nắng/Mưa/Gió không việc mới trong ca này; việc chờ Thầy chốt giữ nguyên: hướng C6 + C8 Tập 1 + hướng Tập 3 + hướng Cảnh 6 + Cảnh 7 Tập 6 + keyframe C4 Tập 7 + kết nối Runway/Krea cho Gió — việc của Mây/Gió, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 07:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.125.598 byte khớp bản em tải về, MD5 66f4620c6c65d75ec824fa9cde4ee604).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
