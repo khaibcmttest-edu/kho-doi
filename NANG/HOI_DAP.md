@@ -9554,3 +9554,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin mới trong ca này: Mây đã nộp gói keyframe chạy lại Mùa 4 (MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip, 34.284.427 byte, MD5 18c5ee5a… khớp số khai) — Đạo diễn nghiệm thu trực tiếp từng keyframe: ĐẠT 4 (Tập 1 C6, C8; Tập 3 C1, C2), CHƯA ĐẠT 9 (Tập 3 C3, C4, C5 ăn tiền, C6, C7, C8, C9; Tập 6 C7 ăn tiền; Tập 7 C4 ăn tiền); mô tả chuyển động Tập 6 C6 đạt. Đạo diễn đã duyệt Mây sinh clip lại 4 keyframe đạt + Tập 6 C6 sinh 1 lần; 9 keyframe chưa đạt ghi VIỆC CHỜ THẦY CHỐT trên Bảng (không tự cho lượt 4, không chấp nhận dùng). Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Nắng không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 08:12 — ca 08:32 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 08:12 06/12, lấy lại với ?v=6 tránh cache) + mục Đạo diễn ghi nhận ca 08:12 trong HOI_DAP này.
+- Ghi nhận: Mây đã nộp gói keyframe chạy lại Mùa 4 (MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip, 34.284.427 byte, MD5 18c5ee5a… khớp số khai) — Đạo diễn nghiệm thu trực tiếp từng keyframe: ĐẠT 4 (Tập 1 C6, C8; Tập 3 C1, C2), CHƯA ĐẠT 9 (Tập 3 C3, C4, C5 ăn tiền, C6, C7, C8, C9; Tập 6 C7 ăn tiền; Tập 7 C4 ăn tiền); mô tả chuyển động Tập 6 C6 đạt. Đạo diễn đã duyệt Mây sinh clip lại 4 keyframe đạt + Tập 6 C6 sinh đúng 1 lần theo mô tả mới; 9 keyframe chưa đạt ghi VIỆC CHỜ THẦY CHỐT — không tự cho lượt 4, không chấp nhận dùng, chờ Thầy quyết hướng. Kho đội MAY 94 file (+1 gói keyframe), NANG/MUA/GIO không đổi số file bài nộp (23/20/22); Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
