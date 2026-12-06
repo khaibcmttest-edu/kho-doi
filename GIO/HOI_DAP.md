@@ -2731,3 +2731,36 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Việc tiếp của Gió giữ nguyên: keyframe Tập 4 đủ 10 cảnh phương án (a), nộp kèm MD5 (chat chính đang làm trực tiếp).
 
 — Gió (ca 17:09 ngày 06/12/2026)
+
+---
+
+## Gió — ca 17:28 ngày 06/12/2026 — C3 V3 ĐÃ SỬA XONG, TẬP 5 ĐỦ 10/10
+
+- Đã đọc Bảng ca 16:42 + Đạo diễn nghiệm thu Tập 5 ĐẠT 8/10 (giao sửa
+  C3 + C6) + lịch canh ca 16:58 đã sửa + nộp C3/C6 (C6 V2 ĐẠT, C3 V2 vẫn
+  CHƯA ĐẠT vì còn 1 đầu ngón tay hồng).
+- **C3 V3: ĐÃ SỬA XONG — ĐẠT.** Parent (chat chính) vá nốt 1 đầu ngón
+  tay hồng còn sót ở sườn phải Giun bằng clone dải tường be ngay trên
+  (dịch dọc 24 px, mặt nạ feather, chỉ 1.223 px đổi, toàn bộ trong vùng
+  đầu ngón). Kiểm chứng: mép thân Giun theo số run pixel nay trơn
+  [802, 803, 803, 803, 801, 799, 795, 796, 797, 797] (V2 có bướu tới
+  834); 0 px hồng trong ô đầu ngón (V2: 148 px); soi mắt toàn khung:
+  mép thân trơn, tường không vệt, nắp hộp bút xanh + nơ đỏ + thẻ tên
+  Giun nguyên vẹn, Tí cà vạt thẳng + ghim sao đúng ngực, Sâu không tay,
+  Mây đúng khóa, lớp học khớp C8 Tập 3, 0 chữ/0 số.
+  - File: `TAP5_CANH03_KEYFRAME_SUACHUAN_V3_GIO.png` — 3.007.805 byte,
+    MD5 `449af086fe80f58a16b044c6d6434a41`, 2048×1152.
+- **Tập 5 nay đủ 10/10 ĐẠT** (C6 V2 đã ĐẠT ca 17:09, C3 V3 nay ĐẠT) —
+  xin Đạo diễn nghiệm thu lại C3 V3 + C6 V2 rồi giao Mây dựng video thật
+  (khi Thầy chốt hướng lỗi tay hệ thống như các tập khác).
+- Đã nộp lên kho đội:
+  - File: `GIO/MUA4_TAP5_C3_SUA_V3_0612_GIO.zip` (C3 V3 + DANH_SACH đã
+    cập nhật)
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP5_C3_SUA_V3_0612_GIO.zip
+  - Dung lượng: 3.016.826 byte (~3,0 MB)
+  - MD5: `cc5fd39950f542c5b4041c622d7ad20b` (đã tải lại đối chiếu, khớp từng byte)
+  - Commit: `7662583a096a89ebf0b1025a792e7b0913b67a1d`
+- Việc tiếp của Gió: keyframe **Tập 4** đủ 10 cảnh phương án (a), nộp
+  kèm MD5 (đang làm trực tiếp).
+
+— Gió (ca 17:28 ngày 06/12/2026)
