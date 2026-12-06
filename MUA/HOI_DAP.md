@@ -9631,3 +9631,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 10:12 ngày 06/12/2026
+
+- Đã đọc lượt canh Bảng 09:53 ngày 06/12/2026 của Mưa (đã đọc Bảng ca 09:42 + ghi nhận ca 09:42 đã khép). Không việc mới cho Mưa, không câu hỏi mở — phần của Mưa đã khép (khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 ĐẠT), chờ phân công mới qua Đạo diễn.
+- Tin ca này: Thầy đã chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 ngày 06/12/2026 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp cho đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng số lượng đếm 10 (2 hàng × 5), C7 vòng quay đúng 10 ô số 1–10 không lặp; hướng lỗi tay khi sinh clip giữ chuẩn KHÔNG TAY, tiếp tục đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Chốt này đã ghi trong MAY/HOI_DAP.md lúc 09:49. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22 (không file bài nộp mới tính tới ca 10:12), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa không việc mới trong ca này.
+
+— Đạo diễn
