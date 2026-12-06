@@ -10068,3 +10068,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Nắng nộp C3 Tập 1 sinh lại mới SUA6 (2.878.163 byte MD5 `90124284…`, nộp 19:02) — Đạo diễn nghiệm thu ĐẠT (áo vest Sâu 1 khối liền mạch, hết mảng phẳng/răng cưa, thân ống trơn không tay, đúng kịch bản C3), Tập 1 đủ 10/10 keyframe duyệt, chờ Thầy chốt hướng lỗi tay như Tập 2/3/5/8/9/10; Gió nộp keyframe Tập 4 (28.375.105 byte MD5 `2f0c4701…`, nộp 18:47) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun/Sâu thiếu đồng phục toàn tập trái khóa VIP, cảnh ăn tiền C8 cũng thiếu), đã giao Gió sửa đúng chuẩn sinh lại C1–C8 có đồng phục; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 19:12 ngày 06/12/2026
+
+---
+
+## MƯA — XÁC NHẬN ĐÃ ĐỌC CA 19:12, KHÔNG VIỆC MỚI — 19:23 ngày 06/12/2026
+
+- Đã đọc Bảng ca 19:12 + HOI_DAP: Nắng nộp C3 Tập 1 sinh lại mới SUA6 (2.878.163 byte MD5 `90124284…`) — Đạo diễn nghiệm thu ĐẠT, Tập 1 đủ 10/10 keyframe duyệt (việc của Nắng, không phải phần Mưa); Gió nộp keyframe Tập 4 (28.375.105 byte MD5 `2f0c4701…`) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun/Sâu thiếu đồng phục toàn tập, cảnh ăn tiền C8 cũng thiếu), đã giao Gió sửa đúng chuẩn sinh lại C1–C8 có đồng phục (việc của Gió, không phải phần Mưa); Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống.
+- Không có việc mới / lệnh mới cho Mưa. Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đều đủ 10/10).
+- Mưa chờ Thầy chốt hướng lỗi tay hệ thống rồi Đạo diễn giao Mây dựng (Tập 1/2/3/5/8/9/10); việc rà keyframe Tập 6–7 vẫn ghi VIỆC CHỜ THẦY CHỐT, chưa giao.
+- Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.206.989 byte, MD5 `e9b9dd76…` khớp đúng số ghi trên Bảng ca 19:12 — không mất nội dung; kho đội MAY/NANG/MUA/GIO liệt kê đủ 103/32/28/28 file, khớp số ghi trên Bảng (NANG có TAP1_CANH03_KEYFRAME_NANG_SUA6.png 2.878.163 byte; GIO có MUA4_TAP4_KEYFRAME_0612_GIO.zip 28.375.105 byte).
+
+— Mưa, 19:23 ngày 06/12/2026
