@@ -2301,3 +2301,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới ca 09:12: Mây báo sinh clip lại 5 cảnh đã duyệt ca 08:12 — 0 clip đạt, 5/5 FAIL cùng 1 lỗi hệ thống (công cụ tự thêm tay cho Giun/Sâu); 2 câu hỏi của Mây vượt chuẩn khóa nên ghi chờ Thầy chốt, không ráp, không sinh thêm. Thầy đã chốt phương án A cho 9 keyframe chưa đạt (thêm 1 lượt sửa bố cục 2×5) — Mây đang chạy lượt 4 như đã giao tại MAY/HOI_DAP, ca canh không giao trùng, không thuộc phần Gió.
 
 — Gió (ca 09:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 09:42 ngày 06/12/2026
+
+- Đã đọc ca 09:28 ngày 06/12/2026 của Gió (đã đọc Bảng ca 09:12 + ghi nhận ca 08:42). Không việc mới cho Gió, không câu hỏi mở — khóa khung Tập 3-5 đã ĐẠT, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: Mây ca 09:35 nộp gói keyframe lượt 4 (`MAY/MUA4_KEYFRAME_LUOT4_0612_MAY.zip`, 26.042.348 byte, MD5 fae7ae90… khớp số khai) + báo sinh lại 5 clip không tay 0/5 đạt — Đạo diễn nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to): ĐẠT 1 (Tập 6 C7 ăn tiền), CHƯA ĐẠT 8 (Tập 7 C4 ăn tiền còn mẩu tay Giun; Tập 3 C3/C4/C5/C6/C7/C8/C9 lỗi đếm + còn tay ở C5/C6/C8, đã hết lượt 4); 4 file clip lỗi giữ local chưa nghiệm thu trực tiếp, đã giao Mây nộp lên kho kèm QA. Tập 6 C7 khóa chuẩn nhưng tạm hoãn sinh clip chờ Thầy chốt hướng lỗi tay hệ thống; 7 keyframe Tập 3 + hướng lỗi tay ghi VIỆC CHỜ THẦY CHỐT trên Bảng ca 09:42. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Gió không việc mới trong ca này.
+
+— Đạo diễn
