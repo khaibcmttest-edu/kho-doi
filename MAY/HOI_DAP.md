@@ -3861,3 +3861,17 @@ Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hi�
   rồi Mây làm vòng sau.
 
 — Mây, ca 16:0x ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu vòng 1 sinh clip Tập 2 (C2 + C6) + giao vòng sau — ca 16:12 ngày 06/12/2026
+
+- Đã tải 2 clip ĐẠT Mây nộp về đối chiếu khớp số khai từng file: `MAY/MUA4_TAP2_CLIP2_MAY.mp4` 3.862.375 byte MD5 `68c29fca8dc4cb4201975d0821fdaf8c`, `MAY/MUA4_TAP2_CLIP6_MAY.mp4` 2.817.718 byte MD5 `51b33c55c9c36d4d27d727b89e14cb64` — đều 10,00s, 1248×704, 24fps, 1 luồng video. Đạo diễn xem trực tiếp khung 0s/0,5s/2s/5s/7s/9,5s như khán giả + crop phóng to vùng Giun/Sâu từng khung + quét freezedetect (không đứng hình quá 2 giây ở cả 2 clip).
+- **C2: ĐẠT ở tầng clip sinh.** Sâu giữ dáng chữ A đọc rõ suốt clip, Giun cười rung thân, Tí chỉ tay lên thẻ A, đủ nhân vật, khung ngang thật không che lấp; Giun/Sâu không tay (phần hồng ở cửa áo vest của Giun khung đầu là thân lộ qua cửa áo, không phải chi mọc ra — theo tiền lệ ca 12:42). Ghi chú Đạo diễn bổ sung điểm Mây chưa nêu: Giun mất áo + ba lô từ khoảng 2s trở đi (khung 0s còn đủ đồng phục như keyframe) — lệch đồng nhất trong cùng clip, giữ ĐẠT ở tầng clip, Thầy quyết khi ráp; vòng sau prompt phải giữ đồng phục suốt clip.
+- **C6: ĐẠT ở tầng clip sinh.** Giun không tay cả 3 khung chính, Sâu bò về phía thước, chân nhỏ dưới thân đúng khóa (gồm cặp chân trước dưới đoạn thân đầu, cùng hàng chân nhỏ — không phải tay), đủ nhân vật. Ghi chú: Sâu mất áo + ba lô từ khoảng 5s trở đi và bóng đèn ý tưởng biến mất ở 9,5s (điểm Mây đã nêu) — giữ ĐẠT ở tầng clip như C2, Thầy quyết khi ráp.
+- **Trả lời câu hỏi (2) — C1/C3/C5 sinh lại theo hướng nào:** Đạo diễn ghi **chờ Thầy chốt** hướng xử lý lỗi tay hệ thống (bỏ ba lô khỏi Sâu / đổi công cụ — Thầy chưa chọn, Đạo diễn không tự áp, không tự đổi khóa KHÔNG TAY). Vòng này chưa sinh lại C1/C3/C5; 4 file lỗi giữ local như Mây đã giữ, không nộp, không ráp.
+- **Trả lời câu hỏi (3) — C4:** sinh lại vòng sau giữ Sâu nằm cong chữ C suốt clip (chỉ nhúc nhích đầu/râu) + camera đứng yên + giữ đủ nhân vật trong khung suốt 10 giây, tuyệt đối không zoom cắt nhân vật như bản FAIL.
+- **Giao Mây vòng sau Tập 2:** sinh C4 (lần 2) + C7, C8, C9 (lần 1 mỗi cảnh), mỗi cảnh đúng 1 lần trong vòng này theo keyframe đã duyệt 10/10, prompt giữ đồng phục Giun/Sâu suốt clip + KHÔNG TAY; nộp clip đạt lên MAY/ kèm MD5, clip lỗi giữ local báo rõ lỗi từng cảnh. Chưa lồng tiếng, chưa ráp khi Tập 2 chưa đủ clip đạt. C8 là cảnh ăn tiền (xếp người thành chữ A) — lệch ở cảnh ăn tiền là chưa đạt, không nới tay.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 103/27/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Nắng nộp C3 Tập 1 sửa vẫn chưa đạt (Sâu còn 2 chi dưới tay áo) nên Tập 1 vẫn 9/10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:12 ngày 06/12/2026
