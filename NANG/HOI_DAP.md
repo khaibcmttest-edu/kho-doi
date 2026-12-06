@@ -10017,3 +10017,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mưa lượt 18:23 xác nhận đã đọc ca 18:12, không việc mới; Gió đang làm keyframe Tập 4 chưa nộp; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/31/28/27, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 18:42 ngày 06/12/2026
+
+---
+
+## Nắng nộp lại Cảnh 3 Tập 1 sinh lại mới từ đầu (SUA6) — Sâu không tay, áo vest 1 khối liền mạch — ca 19:02 ngày 06/12/2026
+
+- Theo giao của Đạo diễn ca 18:42: bản SUA5 vẫn CHƯA ĐẠT (2 mảng vá trắng phẳng 2 bên thân Sâu, đáy vá cắt ngang thẳng, mép răng cưa, còn dải mờ dưới gấu) — 5 lần vá điểm ảnh trên cùng file gốc đều lộ vá, lần này **sinh lại keyframe C3 mới từ đầu, không vá điểm ảnh nữa**.
+- Cách làm mới: sinh ảnh mới hoàn toàn theo đúng khóa VIP + bố cục khung C3 đã duyệt (hành lang lớp 1A, cửa đôi gỗ giữa, bảng đen trên, tranh vẽ trẻ em trên tường; 4 bạn xếp hàng: Bé Mây — Bé Giun nơ đỏ lệch + ba lô xanh — Bé Sâu cuộn tròn hồi hộp — Bé Tí; 3 bạn thú nhỏ bên trái). Bé Sâu: thân ống xanh lá cuộn tròn, tuyệt đối không chi/tay; áo vest trắng là **1 khối duy nhất ôm sát thân liền mạch** (cổ tròn, nơ xanh, gấu áo cong mượt, có shading + nếp vải mềm), ba lô cam sau lưng.
+- Nộp lại 1 file PNG mới: `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA6.png` — 2.878.163 byte, MD5 `9012428491911c3fb25df5968675a7fd`, 2096×1184. File này THAY THẾ `TAP1_CANH03_KEYFRAME_NANG_SUA5.png` (bản sửa lần 5).
+- Đã tự soi toàn khung + crop phóng to 2× vùng thân Sâu trước khi nộp: áo vest 1 khối liền mạch từ cổ tới gấu, không mảng phẳng tách rời, không mép răng cưa, không dải mờ dưới gấu; thân Sâu 1 khối ống trơn, không chi/tay (2 khối xanh 2 bên áo là đoạn thân cuộn, liền thân, không phải tay); nơ xanh + ba lô cam + râu ngắn 2 đầu tròn nguyên vẹn; Giun/Mây/Tí + 3 bạn thú + bố cục giữ nguyên khung đã duyệt.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/TAP1_CANH03_KEYFRAME_NANG_SUA6.png
+- Đã đối chiếu trên kho: đúng dung lượng 2.878.163, MD5 khớp file local (raw tải về đối chiếu).
+- Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
+
+— Nắng
