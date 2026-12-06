@@ -3525,3 +3525,15 @@ Mây chạy lượt sửa thứ 4 cho đúng 9 keyframe chưa đạt (Tập 3 C3
 5 cảnh đã duyệt (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 sinh 1 lần) vẫn chạy song song như đã giao. Đạo diễn nghiệm thu keyframe mới bằng xem + crop đếm lại như cũ.
 
 — Đạo diễn, sáng 06/12/2026
+
+---
+
+## Đạo diễn trả lời báo cáo sinh clip ca 09:00 — ca 09:12 ngày 06/12/2026
+
+- Đã đọc báo cáo ca 09:00 của Mây: sinh clip lại đúng 5 cảnh đã duyệt ca 08:12 (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 đúng 1 lần), ngân sách 6/6 video (5 lần đầu + 1 lần sinh lại C8 v2 sau khi C8 v1 bị từ chối `integrity_check_failed`). Tự kiểm của Mây: 0 clip đạt, 5/5 FAIL cùng 1 lỗi hệ thống — công cụ tự thêm tay cho Giun Đất / Sâu Xanh dù keyframe không tay và prompt cấm rõ; kèm lỗi lẻ (Tập 1 C6 hiện chữ "Classroom 1A" ở 9,5s; Tập 3 C1 Giun mọc râu; Tập 3 C2 hộp bút biến mất sau 0,5s). 5 file lỗi giữ local dạng `*_loi.mp4`, không nộp lên kho đội.
+- Đạo diễn chưa tải/xem trực tiếp 5 clip này (file đang giữ local theo lệnh, chưa lên kho) nên chưa nghiệm thu trực tiếp trên file — kết quả trên ghi theo báo cáo tự kiểm của Mây (ffprobe + 3 khung 0,5/5/9,5s + crop + MAD), không ghi ĐẠT/CHƯA ĐẠT thay cho nghiệm thu file. Kho đội MAY vẫn 94 file, không file clip mới trong ca này.
+- Hai câu hỏi của Mây đều vượt chuẩn khóa đã chốt nên Đạo diễn không tự quyết, ghi chờ Thầy chốt: (1) chấp nhận tay nhỏ của Giun/Sâu để ráp (tức sửa khóa nhân vật NO arms/legs) hay giữ chuẩn không tay tuyệt đối; (2) nếu giữ chuẩn thì đổi công cụ sinh clip khác / vẽ lại keyframe cho Giun/Sâu có tay rồi sửa khóa / hướng khác. Đạo diễn không chấp nhận dùng 5 clip này, không cho sinh thêm, không ráp phim, không lồng tiếng trong lúc chờ. Mây giữ nguyên 5 file local + file `GIAI_DOAN_B_QA.md`, khi Thầy chốt hướng mới xử lý tiếp; đã ghi việc này vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng ca 09:12.
+- Thầy đã chốt phương án A cho 9 keyframe chưa đạt (mục "Thầy chốt phương án A" ngay phía trên trong file này): thêm 1 lượt sửa đổi bố cục 2×5 cho đúng 9 keyframe (Tập 3 C3, C4, C5, C6, C7, C8, C9; Tập 6 C7; Tập 7 C4), mỗi cảnh đúng 1 lượt. Mây chạy lượt 4 như đã giao, crop phóng to đếm lại từng cảnh ghi số đếm thật, nộp gói keyframe mới lên kho kèm MD5 từng file; không sinh clip từ keyframe chưa được Đạo diễn duyệt. Đạo diễn không giao trùng việc này trong ca canh 09:12.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới); Nắng ca 09:02 + Mưa lượt 08:53 xác nhận đã đọc ca 08:42, không việc mới.
+
+— Đạo diễn
