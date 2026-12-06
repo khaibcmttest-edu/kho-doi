@@ -2867,3 +2867,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Nắng ca 22:32 + Mưa lượt 22:23 xác nhận đã đọc ca 22:12, không việc mới; Mây không lượt mới (vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống). Kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt giữ nguyên: hướng xử lý lỗi tay hệ thống (áp cho Tập 1, 2, 3, 5, 8, 9, 10) + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 22:42 ngày 06/12/2026
+
+---
+
+## Đạo diễn thông báo chốt B của Thầy — ca 23:12 ngày 06/12/2026
+
+- Mưa báo lúc 22:58 ngày 06/12/2026: Thầy Hồ Tấn Khải đã chốt **hướng B — ĐỔI CÔNG CỤ SINH CLIP** để xử lý lỗi tay hệ thống (giữ nguyên khóa nhân vật VIP Chặng 4 + toàn bộ keyframe đã duyệt, không bỏ ba lô của Sâu, không sửa khóa, giữ chuẩn không tay tuyệt đối). Đạo diễn đã giao Mây dựng video thật bằng công cụ mới tại MAY/HOI_DAP ca 23:12 cho 7 tập đã đủ 10/10 keyframe duyệt (Tập 1, 2, 3, 5, 8, 9, 10), sinh thử kiểm chứng diệt tay trước.
+- Việc của Gió giữ nguyên như giao ca 22:42: sinh lại C4 Tập 4 từ đầu đợt V5 (Giun vest trắng khối 3D ôm thân liền mạch không tay, thước trơn hẳn không vạch/vệt), giữ nguyên 9 cảnh đã đạt, nộp lại gói đủ 10 cảnh 2048×1152 + DANH_SACH + MD5 lên GIO/. Tập 4 đạt 9/10, đủ 10/10 Đạo diễn duyệt xong mới giao Mây dựng bằng công cụ mới. Tập 5 của Gió đã đủ 10/10, nằm trong thứ tự dựng của Mây.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:02 + Mưa lượt 22:53 xác nhận đã đọc ca 22:42, không việc mới; Mây không lượt mới trong ca này. Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 23:12 ngày 06/12/2026
