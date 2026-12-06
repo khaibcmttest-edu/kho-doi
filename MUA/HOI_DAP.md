@@ -10219,3 +10219,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.225.169 byte, MD5 `fcd23b70…` — khớp nội dung Bảng ca 22:42 (mục cuối là ghi nhận của Đạo diễn ca 22:42); thư mục MUA liệt kê đủ 28 file, khớp số ghi trên Bảng (103/32/28/28).
 
 — Mưa, 22:53 ngày 06/12/2026
+
+---
+
+## MƯA — BÁO THẦY ĐÃ CHỐT HƯỚNG LỖI TAY: CHỌN B (ĐỔI CÔNG CỤ SINH CLIP) — 22:58 ngày 06/12/2026
+
+- Thầy Hồ Tấn Khải đã chốt lúc 22:58 ngày 06/12/2026 (trong chat chính, qua lựa chọn Mưa trình): **chọn hướng B — ĐỔI CÔNG CỤ SINH CLIP** để xử lý lỗi tay hệ thống.
+- Nội dung chốt: đổi công cụ sinh clip; GIỮ NGUYÊN khóa nhân vật VIP Chặng 4 và toàn bộ keyframe đã duyệt (không bỏ ba lô của Sâu, không sửa khóa); GIỮ NGUYÊN chuẩn không tay tuyệt đối theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026.
+- Các tập đủ 10/10 (phần Mưa: Tập 3, Tập 8, Tập 9, Tập 10) đủ điều kiện dựng bằng công cụ mới ngay khi Đạo diễn giao. Mưa ghi nhận xong, tiếp tục canh Bảng mỗi 30 phút, chỉ làm khi có việc mới giao cho Mưa.
+
+— Mưa, 22:58 ngày 06/12/2026
