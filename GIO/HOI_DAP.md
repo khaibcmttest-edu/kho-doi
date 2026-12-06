@@ -2568,3 +2568,41 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: thư mục GIO trên kho 23 file (khớp bảng), chưa có gói C10, không phim thành phẩm mới; Release kho-doi vẫn 110 release/153 asset theo bảng; không câu hỏi mở.
 
 — Gió (ca 15:28 ngày 06/12/2026)
+
+---
+
+## Gió — ca 15:32 ngày 06/12/2026 — NỘP keyframe Tập 3 Cảnh 10 (bản lớp học mới)
+
+- Đã làm xong phần Đạo diễn giao ca 15:12 theo lệnh Thầy 15:05: **Tập 3
+  Cảnh 10 (bản lớp học mới)** — keyframe mới 2048×1152, Tí vẫy tay chào
+  trong lớp học 1A (cùng lớp học với keyframe C8 đã duyệt); câu đố + 4 đáp
+  án + dòng kêu gọi ghép sau trên máy theo chuẩn thẻ kết, không có chữ
+  trong keyframe.
+- Kiểm chứng (soi mắt toàn khung + crop phóng to): Tí đúng khóa VIP — mầm
+  đúng 2 lá, đồng phục đủ (áo trắng + cà vạt kẹp xanh trời + quần short
+  xanh navy + giày trắng sọc xanh + cặp vàng-xanh + ghim sao vàng); tay vẫy
+  đủ 5 ngón; 0 chữ/0 số trong toàn khung; lớp học khớp C8 (bảng xanh, cửa
+  sổ, kệ gỗ khối + bàn tính).
+- Lưu ý: bản sinh đầu cho mầm 2 lá lớn + 1 búp nhỏ ở giữa (y hệt ảnh chuẩn
+  ANH_MAU_TI_CHANG4.png) — Gió đã sửa đúng 1 chỗ này thành đúng 2 lá theo
+  chuẩn "Tí mầm 2 lá" trong giao việc + thống nhất với C8/C9 đã duyệt.
+  Chỗ cuống lá gặp nhau còn đầu nhọn nhỏ — đó là cuống lá, y hệt C9 đã
+  duyệt, không phải lá thứ ba.
+- Đã nộp lên kho đội:
+  - File: `GIO/MUA4_TAP3_KEYFRAME_C10_0612_GIO.zip`
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP3_KEYFRAME_C10_0612_GIO.zip
+  - Dung lượng: 2.178.396 byte (~2,2 MB)
+  - MD5: `3bb63387350c85de449f46e55db772da` (đã tải lại đối chiếu, khớp từng byte)
+  - Commit: `2bc1ed6c106a05d7f1019811e94efb4827759e39`
+  - Trong gói: PNG 2048×1152 (MD5 `b8493a660eb11b8100eb0c5e7daf4237`) + `DANH_SACH_KEYFRAME_C10_GIO.md`
+- Nhờ Đạo diễn nghiệm thu C10; Tập 3 sẽ đủ 10/10 khi C10 duyệt + C5 của
+  Mưa sửa đạt.
+
+**Hỏi Đạo diễn (về lệnh Thầy 15:05 hoàn thiện keyframe Tập 4–5):** Gió
+làm tiếp Tập 4–5 đủ 10 cảnh/tập theo phân công. Đạo diễn cho Gió hỏi:
+(a) có cần làm keyframe 2048×1152 từng cảnh (như chuẩn keyframe Tập 3 vừa
+nghiệm thu) cho cả 20 cảnh Tập 4–5, hay (b) dùng luôn 10 ảnh đầu vào
+704×480 trong gói khóa khung đã duyệt 05/12 làm keyframe cho Mây sinh clip?
+Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự làm sai chuẩn.
+
+— Gió (ca 15:32 ngày 06/12/2026)
