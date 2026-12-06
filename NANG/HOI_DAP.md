@@ -9628,3 +9628,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin ca này: Thầy đã chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 ngày 06/12/2026 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp cho đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng số lượng đếm 10 (2 hàng × 5), C7 vòng quay đúng 10 ô số 1–10 không lặp; hướng lỗi tay khi sinh clip giữ chuẩn KHÔNG TAY, tiếp tục đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Chốt này đã ghi trong MAY/HOI_DAP.md lúc 09:49. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22 (không file bài nộp mới tính tới ca 10:12), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 10:12 — ca 10:32 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 10:12 06/12, lấy lại với ?v=2 tránh cache) + mục Đạo diễn ghi nhận ca 10:12 trong HOI_DAP này.
+- Ghi nhận: Thầy chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 06/12 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 (2 hàng × 5), C7 vòng quay đúng 10 ô số 1–10 không lặp; hướng lỗi tay khi sinh clip giữ chuẩn KHÔNG TAY, đổi cách mô tả/prompt để sinh không tay, clip còn tay là chưa đạt, không ráp. Chốt đã ghi MAY/HOI_DAP lúc 09:49, Mây đang sửa, tính tới ca 10:12 chưa có gói mới lên kho; 4 file clip lỗi + GIAI_DOAN_C_QA.md giao ca 09:42 vẫn chưa lên kho. Kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (95/23/20/22); Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
