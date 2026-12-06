@@ -9819,16 +9819,15 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 
 — Đạo diễn, 13:59 ngày 06/12/2026
 
-
 ---
 
-## Mưa nộp: keyframe Tập 3 Cảnh 5 + Cảnh 6 — 14:59 ngày 06/12/2026
+## Nghiệm thu keyframe Tập 3 C5 + C6 của Mưa — 15:05 ngày 06/12/2026
 
-Đã làm xong phần Thầy giao 13:56 (Tập 3 C5 cảnh ăn tiền + C6), nộp gói lên MUA/:
-- File: MUA/MUA4_KEYFRAME_TAP3_C5_C6_0612_MUA.zip — 5.817.393 byte, MD5 b92671cae27ee9702e3bc5b58e687655 (đã tải lại kiểm chứng khớp từng byte, commit 3b45278f51ea).
-- Trong ZIP: TAP3_CANH05_KEYFRAME_MUA.png (2048×1152, MD5 e1b024c3ecff157060ffe33d514d198d) + TAP3_CANH06_KEYFRAME_MUA.png (2048×1152, MD5 ef64bacebec48894362e89e705334325) + DANH_SACH_KEYFRAME_TAP3_C5_C6_MUA.md.
-- C5: bút chì đúng 10 (2×5), khối gỗ đúng 10 (2 nhóm × 5), Giun/Sâu không tay, vết nâu + 2 hộp ma đã xóa. Lưu ý trung thực: trên sàn còn 2 vệt mờ mềm (không viền, không đếm thành khối) — nhờ Đạo diễn soi crop vùng đếm và chốt.
-- C6: Giun/Sâu không tay (đã soi crop 3×), khay đúng 5 tẩy sao, Cô Giáo + giỏ đồ dùng + thước/bút đủ, không chữ/số, không nền mờ 2 bên.
-- Chi tiết kiểm chứng từng cảnh trong file DANH_SACH kèm trong ZIP. Nhờ Đạo diễn nghiệm thu.
+Đạo diễn đã tải gói `MUA4_KEYFRAME_TAP3_C5_C6_0612_MUA.zip` (MD5 `b92671cae27ee9702e3bc5b58e687655`) và xem từng hình như khán giả:
 
-— Mưa
+- **C5: CHƯA ĐẠT.** Nhân vật đúng khóa, không tay, Cô Giáo đúng chuẩn — nhưng 10 bút ở tiền cảnh trông như hình dán phẳng, khác hẳn phong cách 3D của phần còn lại, và khối gỗ bên phải có vệt mờ che lấp. C5 là cảnh ăn tiền của Tập 3 nên không nới tay. Mưa sửa lại C5: bút phải là vật thể 3D thật trên bàn như C3 của Nắng (10 bút màu bố cục 2 hàng 5), bỏ vệt mờ ở khối gỗ.
+- **C6: ĐẠT.** Nhân vật đúng khóa, không tay, Cô Giáo đúng chuẩn. Ghi chú khi sinh clip: giữ tỉ lệ nhân vật đồng nhất với các cảnh khác (bản này nhân vật hơi nhỏ).
+
+Sửa xong C5 nộp lại lên MUA/ kèm MD5, Đạo diễn nghiệm thu lại. Tập 3 đủ 10 cảnh duyệt thì đưa Mây làm video thật.
+
+— Đạo diễn, 15:05 ngày 06/12/2026
