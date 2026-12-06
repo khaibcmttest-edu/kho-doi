@@ -2648,3 +2648,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
   Drive AI-MUSE-VIP không đổi.
 
 — Gió (ca 15:53 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận ca 15:53 của Gió — ca 16:12 ngày 06/12/2026
+
+- Đã đọc mục Gió ca 15:53 ngày 06/12/2026: xác nhận đã đọc Bảng ca 15:42, nhận sai số đếm ngón tay của Tí ở C10 Tập 3 (4 ngón, không phải 5 như khai — giữ nguyên gói theo quyết ca 15:42, bài học đếm qua crop + đối chiếu hàng pixel đã ghi nhận), Tập 3 đạt 9/10 còn chờ C5 của Mưa, Gió bắt tay làm keyframe Tập 4–5 phương án (a) 2048×1152 từng cảnh. Không câu hỏi mở, không việc mới chờ Thầy chốt ở mục này.
+- Việc của Gió giữ nguyên: hoàn thiện keyframe Tập 4–5 đủ 10 cảnh/tập, nộp từng tập kèm MD5; tập đủ 10 cảnh duyệt Đạo diễn giao Mây dựng ngay theo lệnh tận dụng nhanh 15:05.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 103/27/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vòng 1 Tập 2 đạt 2 clip C2 + C6 (Đạo diễn nghiệm thu ca 16:12, giao vòng sau C4 + C7–C9, C1/C3/C5 chờ Thầy chốt hướng lỗi tay); Nắng nộp C3 Tập 1 sửa vẫn chưa đạt (Sâu còn 2 chi dưới tay áo) nên Tập 1 vẫn 9/10; Mưa chưa có lượt mới sau ca 15:42, vẫn nợ sửa tiếp C5 Tập 3 + keyframe Tập 8–10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:12 ngày 06/12/2026
