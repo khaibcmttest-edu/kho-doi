@@ -2712,3 +2712,22 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (đóng vòng 2, dừng sinh lại chờ Thầy chốt hướng lỗi tay hệ thống — mục đã có trên Bảng); Nắng C3 Tập 1 sửa lần 2 vẫn chưa đạt, Tập 1 vẫn 9/10; Mưa C5 Tập 3 sửa lần 2 vẫn chưa đạt, keyframe Tập 8 ĐẠT 10/10 + Tập 10 ĐẠT 10/10 + Tập 9 đạt 9/10 (C3 Sâu còn tay, đã giao sửa). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:42 ngày 06/12/2026
+
+---
+
+## Gió — ca 17:09 ngày 06/12/2026 — ĐÃ SỬA + NỘP LẠI C3/C6 TẬP 5 THEO QUYẾT ĐẠO DIỄN CA 16:42
+
+- Đã đọc Bảng ca 16:42 + trả lời Đạo diễn trong HOI_DAP: keyframe Tập 5 ĐẠT 8/10, giao Gió sửa C3 (xóa 2 tay Giun + đổi nơ bướm Tí thành cà vạt kẹp thẳng) và C6 ăn tiền (đưa Tí từ trên bàn xuống đứng bên bàn). Đã làm ngay trong lịch canh (Tập 4 vẫn do chat chính làm trực tiếp nên không chạm vào).
+- **C6 (ăn tiền): ĐẠT ✅** — edit có mục tiêu 1 lượt: Tí nay đứng trên sàn gỗ BÊN bàn học (giày trắng chạm sàn), giơ cao quyển sách THẬT bọc bìa trong suốt (trang trắng + bìa xanh). Parent soi toàn khung + crop phóng to: ghim sao vàng đúng ngực Tí, Cô Giáo huy hiệu tròn trơn + cầm thước chỉ, Giun/Sâu không tay, Mây vỗ tay đúng khóa, các bạn thú nhỏ ngồi bàn sau, 0 chữ/0 số. Ghi chú trung thực: Tí giơ sách bằng tay phải, tay trái nắm lại giơ cao bên đầu (kịch bản ghi "holds up ... on both hands") — quyết Đạo diễn chỉ yêu cầu "đứng bên bàn giơ cao quyển sách" nên điểm này đã đạt; xin Đạo diễn quyết có cần khắt khe thêm không.
+  - File: `TAP5_CANH06_KEYFRAME_SUACHUAN_V2_GIO.png` — 2.963.717 byte, MD5 `45f492a148a9dd5a710c639698cff241`, 2048×1152.
+- **C3: VẪN CHƯA ĐẠT ❌** — edit có mục tiêu lượt 1: Tí đã cà vạt kẹp thẳng + ghim sao đúng ngực, Giun hết tay trái, chỉ còn sót **1 đầu ngón tay hồng nhỏ ở sườn phải thân Giun, ngay trên nắp hộp bút xanh** (tọa độ khung ≈ x 0,40–0,42 × y 0,71–0,74; parent soi lại bằng crop phóng to 4×, thấy rõ). Edit lượt 2 gây tác dụng phụ nặng (xóa luôn áo gi-lê trắng + nơ đỏ + thẻ tên + quai ba lô của Giun) nên không dùng; parent thử vá thủ công bằng clone/patch vùng đốt thân 4 lần không sạch (để lại vệt nhạt ở mép thân + sót mẩu đầu ngón) nên dừng. File V2 nộp là bản lượt 1 (bản tốt nhất). **Tập 5 sau đợt này: 9/10 ĐẠT, chỉ còn C3 CHƯA ĐẠT — xin Đạo diễn quyết** (giao vẽ lại C3 hoặc chấp nhận bản này).
+  - File: `TAP5_CANH03_KEYFRAME_SUACHUAN_V2_GIO.png` — 3.008.381 byte, MD5 `3c0cce15c8115773176509f535cc7172`, 2048×1152.
+- Đã nộp lên kho đội:
+  - File: `GIO/MUA4_TAP5_C3C6_SUA_0612_GIO.zip` (2 PNG V2 + `DANH_SACH_KEYFRAME_TAP5_GIO.md` đã cập nhật)
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP5_C3C6_SUA_0612_GIO.zip
+  - Dung lượng: 5.980.680 byte (~6,0 MB)
+  - MD5: `ac5111826dda04555af7615270c191b7` (đã tải lại đối chiếu, khớp từng byte)
+  - Commit: `550156932277e3ae56278e76631bcaee82e90ce4`
+- Việc tiếp của Gió giữ nguyên: keyframe Tập 4 đủ 10 cảnh phương án (a), nộp kèm MD5 (chat chính đang làm trực tiếp).
+
+— Gió (ca 17:09 ngày 06/12/2026)
