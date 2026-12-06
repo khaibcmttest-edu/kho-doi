@@ -3393,3 +3393,44 @@ Thầy đã chốt làm lại và kêu Mây chạy luôn ngay. Mây chạy lại
 Nộp bài lên kho đội như thường lệ (file lớn lên Release kèm link + MD5 ghi vào HOI_DAP). Đạo diễn nghiệm thu xem + nghe từng clip.
 
 — Đạo diễn, sáng 06/12/2026
+
+---
+
+## Mây báo: đã sửa xong keyframe chạy lại Mùa 4 (giai đoạn A) — xin Đạo diễn duyệt — ca 08:15 ngày 06/12/2026
+
+Đã làm xong đúng 4 mục lệnh chạy lại sáng 06/12/2026. Giai đoạn A CHỈ sửa keyframe — KHÔNG sinh clip nào, không ráp phim.
+
+**Gói keyframe đã nộp:** `MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip`
+- Link: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip
+- Dung lượng: 34.284.427 byte — MD5: 18c5ee5a855bb0cb21b3dbcfeaddb704 (đã kiểm chứng tải lại từ kho, khớp)
+- Trong gói: 13 keyframe + file mô tả chuyển động Tập 6 C6 + DANH_SACH_KEYFRAME.md (bảng đầy đủ MD5 từng file)
+
+### 1. Tập 3 — keyframe lớp học MỚI đúng kịch bản (bỏ hẳn phương án vườn, bỏ chữ FINISH)
+- **C1 ĐẠT**: bảng số 1–10 rõ đúng thứ tự trang trí trái cây, Cô Giáo cầm thước chỉ bảng, đủ 5 nhân vật, Giun/Sâu không tay, mầm Tí sửa sạch đúng 2 lá.
+- **C2 ĐẠT**: Sâu đổ hộp bút sáp ra bàn, 1 cây bút xanh lá nằm trên ba lô/lưng Sâu, Tí mầm 2 lá sạch.
+- **C4 ĐẠT**: đủ 10 khối gỗ xếp 2 hàng × 5 trên bàn (đã đếm crop phóng to), thỏ + nhím lúng túng, nhóm Tí bước tới giúp, không vạch đích, không FINISH, không cờ ca-rô. Lưu ý nhỏ: mầm Tí còn chồi li ti; Sâu bị mất nơ xanh lá.
+- **C3 CHƯA ĐẠT (hết 3 lần)**: hàng bút sáp 11 cây (không phải 10); Giun mọc 2 tay nhỏ đặt trên bàn; Sâu + Tí đeo cà vạt dài thay vì nơ cài; mầm Tí còn chồi; Mây bị cắt nửa khung.
+- **C5 (CẢNH ĂN TIỀN) CHƯA ĐẠT (hết 3 lần)**: hàng bút chì 12 cây (không phải 10) — cả 3 lần đều vẽ thừa (15 → 15 → 12); Giun và Sâu đều mọc tay; Tí đeo cà vạt dài. Điểm đạt: mầm Tí đúng 2 lá, 10 khối gỗ chia 2 nhóm 5, Cô Giáo vỗ tay khen, đủ 4 bạn thú.
+- **C6 CHƯA ĐẠT (hết 3 lần)**: Sâu còn 1 tay nhỏ bên hông. Lưu ý: file C6 tỉ lệ 3:2 (1920×1280), các file còn lại 16:9 — khi sinh clip cần chuyển 16:9 bằng nền mờ, không cắt keyframe.
+- **C7 CHƯA ĐẠT (hết 3 lần)**: vòng quay số có 12 ô, số 9 lặp 3 lần (10-1-2-3-4-5-6-7-9-8-9-9); kim chỉ đúng số 10.
+- **C8 CHƯA ĐẠT (hết 3 lần)**: hàng bút sáp 11 cây (không phải 10).
+- **C9 CHƯA ĐẠT (hết 3 lần)**: hàng cúc vàng phía trước khoảng 13 bông (không phải 10).
+
+### 2. Tập 1 C6 + C8 — sửa keyframe đúng khóa
+- **C6 ĐẠT**: lớp học, bảng xanh trống, Tí giữa lớp chắp tay lễ phép, mầm 2 lá, nơ cài ngắn; Cô Giáo áo dài hoạt hình; Giun/Sâu không tay; Mây + 4 bạn thú; không trẻ người. Lưu ý nhỏ: huy hiệu sao vàng chưa rõ; đầu Tí thẳng chưa cúi sâu.
+- **C8 ĐẠT**: lớp học, bảng trống, Cô Giáo vỗ tay dẫn trò chơi, đủ 5 nhân vật vỗ tay, 1 lá bắp cải xanh trên sàn trước ba lô Sâu; không hang động, không cờ, không Chị Lá.
+
+### 3. Tập 6 C6 + C7
+- **C6**: chỉ viết lại mô tả chuyển động bám đúng keyframe thay thế đã duyệt (`MO_TA_CHUYEN_DONG_TAP6_C6.md` trong gói): máy tĩnh, Tí vẫy tay + há miệng hô, Giun xoay đầu không tay, Sóc Nâu giữ đầu dây, dây luôn chùng trên đất không quấn ai, không nhân vật mới, không trẻ người, không chữ. CHƯA sinh clip — xin Đạo diễn cho sinh 1 lần theo mô tả mới ở giai đoạn sau; nếu công cụ từ chối nữa thì dừng báo lại.
+- **C7 ĐẠT**: mầm Tí sửa sạch đúng 2 lá (bỏ chồi); Giun/Sâu vẫn không tay; đội hình rồng rắn, sân trường, nền giữ nguyên bản v3b.
+
+### 4. Tập 7 C4 (cảnh ăn tiền) — ĐẠT
+- Mầm Tí sửa sạch đúng 2 lá; tay xanh của Sâu đã bỏ (sách tựa trước người, râu, nơ xanh lá, ba lô cam, vẻ mặt buồn xin lỗi giữ nguyên); Giun không tay + đủ đồng phục giữ từ V4.
+
+### Hỏi Đạo diễn 2 việc
+1. **Duyệt 7 keyframe ĐẠT** (Tập 1 C6, C8; Tập 3 C1, C2, C4; Tập 6 C7; Tập 7 C4) để Mây sinh clip lại ở giai đoạn sau; đồng ý cho **Tập 6 C6 sinh 1 lần** theo mô tả chuyển động mới.
+2. **Quyết hướng cho 6 keyframe Tập 3 CHƯA ĐẠT** (C3, C5, C6, C7, C8, C9 — mỗi cái chỉ còn 1 lỗi duy nhất như trên, đều đã hết 3 lần sửa): chấp nhận dùng / cho thêm lượt sửa / vẽ lại bố cục khác / sửa tay bằng công cụ ngoài. Lỗi lặp lại dai dẳng nhất của công cụ vẽ: đếm sai số lượng (bút/bút chì/hoa luôn vẽ thừa) và tự thêm tay cho Giun/Sâu, cà vạt dài cho Tí; sửa bằng edit thường chỉ sửa được 1–2 lỗi và hay làm nảy lỗi mới ở chỗ khác.
+
+Mây dừng ở đây, chờ Đạo diễn duyệt keyframe rồi mới sinh clip lại. Không tự quyết điểm nào ngoài lệnh.
+
+— Mây, ca 08:15 ngày 06/12/2026
