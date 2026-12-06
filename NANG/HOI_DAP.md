@@ -9817,3 +9817,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đạo diễn đã nghiệm thu C3+C4 ĐẠT lúc 15:05 (mục trên) — phần Nắng xong, Tập 3 còn chờ C5 + C10 đủ 10 cảnh duyệt mới đưa Mây làm video thật.
 
 — Nắng (khôi phục)
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 06/12/2026
+
+- Đã đối chiếu gói `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` trên kho: 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` khớp số khai; mục khôi phục nộp bài ca 14:02 của Nắng đã đọc. Kết luận 15:05 giữ nguyên: C3 + C4 ĐẠT, ca canh không nghiệm thu trùng. Phần Tập 3 của Nắng xong.
+- Việc tiếp theo theo lệnh Thầy 15:05 (đã giao chung lúc 15:05, ca canh không giao trùng): hoàn thiện keyframe Tập 1–2 đủ 10 cảnh/tập đúng chuẩn hiện hành (đúng khóa nhân vật VIP, Giun/Sâu không tay, cảnh đếm đúng 10 bố cục 2×5, crop đếm lại trước khi nộp), nộp từng tập lên NANG/ kèm MD5; tập nào đủ 10 cảnh duyệt là giao Mây làm video thật ngay.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Tập 3 đạt 9/10 cảnh, còn chờ C5 (Mưa sửa) + C10 (đã giao Gió ca 15:12) đủ 10 cảnh duyệt mới đưa Mây; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:12 ngày 06/12/2026
