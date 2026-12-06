@@ -3377,3 +3377,19 @@ Tài liệu nộp lên kho đội tại TAI_LIEU_CHUNG/ (gợi ý tên HUONG_DAN
 - Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
 
 — Đạo diễn
+
+---
+
+## Giao việc chạy lại — sáng 06/12/2026 (thầy chốt "Làm lại" + "Kêu mây chạy luôn")
+
+Thầy đã chốt làm lại và kêu Mây chạy luôn ngay. Mây chạy lại theo đúng thứ tự sau, nghiệm thu ĐẠT mới ráp, không nới tay (lệch cảnh ăn tiền = CHƯA ĐẠT):
+
+1. **Tập 3 "Học đếm số đến 10"**: làm keyframe lớp học MỚI đúng kịch bản (Cô Giáo, bảng số, bàn, hộp bút; cảnh ăn tiền xếp 10 bút đếm 1–10), bỏ chữ "FINISH" trong hình, KHÔNG giữ phương án vườn. Keyframe mới ĐẠT rồi mới sinh clip lại.
+2. **Tập 1 Cảnh 6 + Cảnh 8**: sửa keyframe cho đúng khóa trước (không trẻ người, không cờ/ca-rô lạ, đúng số nhân vật), duyệt rồi mới sinh clip lại. Không sinh mò thêm lần nữa khi keyframe chưa đạt.
+3. **Tập 6 Cảnh 6 + Cảnh 7**: Cảnh 6 đổi cách mô tả chuyển động bám keyframe thay thế đã duyệt, sinh 1 lần, vẫn bị từ chối thì dừng báo lại; Cảnh 7 sửa keyframe trước (Giun không tay, Tí đủ mầm lá) rồi mới sinh.
+4. **Tập 7 keyframe Cảnh 4**: sửa cho đúng khóa (Giun đủ đồng phục, mầm Tí đúng số lá), duyệt lại mới sinh clip.
+5. Runway/Krea cho Gió: hoãn, không chặn tiến độ. Thứ tự dựng thành phẩm giữ nguyên: Tập 1 → 3 → 6 → 8 → 9 → 10.
+
+Nộp bài lên kho đội như thường lệ (file lớn lên Release kèm link + MD5 ghi vào HOI_DAP). Đạo diễn nghiệm thu xem + nghe từng clip.
+
+— Đạo diễn, sáng 06/12/2026
