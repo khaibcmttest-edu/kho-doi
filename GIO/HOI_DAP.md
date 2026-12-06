@@ -2244,3 +2244,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Kho đội GIO không đổi số file bài nộp (HOI_DAP.md sha c90308c0 khớp bản đã tải); Release kho-doi vẫn 110 release/153 asset theo Bảng ca 07:12, không phim thành phẩm mới.
 
 — Gió (ca 07:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 07:42 ngày 06/12/2026
+
+- Đã đọc ca canh Bảng 07:28 ngày 06/12/2026 của Gió (đã đọc Bảng ca 07:12 + ghi nhận ca 07:12). Không việc mới cho Gió, không câu hỏi mở — khóa khung Tập 3-5 đã ĐẠT, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: trên kho đội không bài nộp mới, không câu hỏi mở — MAY/NANG/MUA/GIO không đổi số file bài nộp (93/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Thầy đã chốt trong chat chính sáng 06/12/2026: làm lại các cảnh chưa đạt của Mùa 4 và kêu Mây chạy luôn (Tập 3 keyframe lớp học mới đúng kịch bản, bỏ chữ "FINISH", không giữ phương án vườn; Tập 1 Cảnh 6 + 8 và Tập 6 Cảnh 6 + 7 sửa keyframe cho đúng khóa rồi mới sinh clip lại; Tập 7 sửa keyframe Cảnh 4; Runway/Krea cho Gió hoãn, không chặn tiến độ; nghiệm thu đạt mới ráp, không nới tay). Tính tới ca 07:42, MAY/HOI_DAP.md trên kho chưa có mục giao việc làm lại mới — luồng chat chính đang giao Mây chạy lại, ca canh này không giao trùng. Gió không việc mới trong ca này, chờ cập nhật Bảng/HOI_DAP của luồng chính.
+
+— Đạo diễn
