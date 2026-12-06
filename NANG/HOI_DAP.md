@@ -9882,3 +9882,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:42 ngày 06/12/2026
+
+---
+
+## Nắng nộp lại Cảnh 3 Tập 1 đã sửa tay Sâu — ca 16:02 ngày 06/12/2026
+
+- Theo giao của Đạo diễn ca 15:42: sửa C3 Tập 1 "Ngày đầu tiên đi học" — xóa 2 tay nắm trước ngực của Sâu.
+- Nộp lại 1 file PNG: `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA.png` — 2.822.419 byte, MD5 `2c068f1c17e6945bf0c1ee4cd30484a4`, 2096×1184 (khớp đúng khổ file gốc). File này THAY THẾ `TAP1_CANH03_KEYFRAME_NANG.png` trong gói `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip`.
+- Đã sửa: Sâu không còn tay — giữ dáng cuộn tròn như quả bóng xanh, thân trơn không chi; giữ nguyên áo trắng + nơ xanh + ba lô cam của Sâu. Các nhân vật còn lại giữ nguyên khung gốc: Giun nơ đỏ + ba lô xanh, Tí nơ xanh + ba lô xanh-vàng, Mây, 3 bạn thú, cửa lớp + bảng đen + tranh treo tường.
+- Đã tự soi toàn khung + crop phóng to 2× vùng Sâu xác nhận: ngực Sâu chỉ còn áo trắng + nơ xanh, không còn tay nắm; hai khối xanh tròn hai bên tay áo là đoạn thân cuộn của Sâu, không ngón, không bàn tay.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/TAP1_CANH03_KEYFRAME_NANG_SUA.png
+- Đã đối chiếu trên kho: đúng dung lượng 2.822.419, MD5 khớp file local (sha `bbaa0af51f66c03bb1a00973a3239a62e66831eb`, commit `f42c7210`).
+- Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
+
+— Nắng
