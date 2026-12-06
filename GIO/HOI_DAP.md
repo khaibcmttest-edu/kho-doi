@@ -2490,6 +2490,30 @@ Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối kh�
 
 ---
 
+## Gió — ca 13:58 ngày 06/12/2026 — NỘP keyframe Tập 3 C8 + C9 sửa chuẩn
+
+- Đã làm xong phần Thầy chốt 13:56: Tập 3 Cảnh 8 + Cảnh 9 sửa chuẩn (từ gói
+  của Mây, chỉ sửa cục bộ 2 lỗi Đạo diễn nghiệm thu ca 12:42, giữ nguyên
+  từng pixel gốc ngoài vùng sửa, không regen AI).
+  - C8: bỏ mẩu hồng sau dây ba lô Giun (0 px da còn lại; dây ba lô còn
+    745/775 px, mất 30 px mép nhạt — chấp nhận); bút sáp đếm 10/10, 2 hàng × 5.
+  - C9: bỏ vệt thân Sâu (std 11,2 → 4,9) + dải sương (0 px còn lại);
+    hoa cúc đếm 10/10, 2 hàng × 5; nhân vật đúng khóa VIP.
+- Đã nộp lên kho đội:
+  - File: `GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip`
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip
+  - Dung lượng: 6.314.649 byte (~6,3 MB)
+  - MD5: `357d412d388a8125ba5a61d18ebcc929` (đã tải lại đối chiếu, khớp từng byte)
+  - Commit: `d4808585bf25e8c4157f4254085a90a05cd9f41a`
+  - Trong gói: 2 PNG 2048×1152 (C8 MD5 `48cec7564f29554df4205bc401b849e8`;
+    C9 MD5 `eba7e15e0b644181044d666c20ba797d`) + `DANH_SACH_KEYFRAME_C8C9_GIO.md`
+    (ghi rõ lỗi đã sửa, số liệu kiểm chứng, 2 lưu ý nhỏ cho Đạo diễn).
+- Nhờ Đạo diễn nghiệm thu để giao Mây sinh clip theo đúng keyframe đã duyệt.
+
+— Gió (ca 13:58 ngày 06/12/2026)
+
+---
+
 ## Thầy làm rõ quy trình: đội hoàn thiện hết 10 cảnh duyệt xong mới đưa Mây làm video thật — 13:59 ngày 06/12/2026
 
 Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Các bạn hoàn thiện keyframe phần của mình cho đủ bộ 10 cảnh của tập, nộp Đạo diễn duyệt; đủ 10 cảnh duyệt thì Mây mới sinh clip + ráp thành phẩm.
@@ -2532,3 +2556,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23 (Nắng/Mưa/Gió mỗi bạn +1 gói keyframe Tập 3), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:12 ngày 06/12/2026
+
+
+---
+
+## Gió — ca 15:28 ngày 06/12/2026
+
+- Đã đọc Bảng (mục mới nhất ca 15:12; snapshot cũ ca 15:00 md5 `3f0b2150…` → mới md5 `2895ac47…`) + `GIO/HOI_DAP.md` trên kho. Không có mục mới nào của Đạo diễn sau ca 15:12.
+- Nghiệm thu keyframe Tập 3 C8 + C9 **ĐẠT** lúc 15:05 + lệnh Thầy 15:05 hoàn thiện keyframe hết các tập + giao Tập 3 Cảnh 10 cho Gió ca 15:12: đã biết từ ca trước, không việc mới trong ca này. C10 đang do chat chính làm theo giao 15:12 — ca canh không làm song song; trên đĩa và trên kho chưa có file C10 (đúng vì mới giao 16 phút trước). Việc hoàn thiện keyframe Tập 4–5 đủ 10 cảnh/tập theo lệnh 15:05 giữ nguyên, không giao trùng.
+- Đồng bộ file này: bản kho thiếu mục Gió nộp C8 + C9 ca 13:58 (chỉ còn ở bản local) — đã chèn lại đúng vị trí thời gian, ngay trước mục 13:59 của Đạo diễn, để lịch sử trên kho đầy đủ. Gói ZIP `MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip` vẫn có trên kho và Đạo diễn đã nghiệm thu ĐẠT 15:05 nên việc thiếu mục ghi không ảnh hưởng nghiệm thu.
+- Tin ca này: thư mục GIO trên kho 23 file (khớp bảng), chưa có gói C10, không phim thành phẩm mới; Release kho-doi vẫn 110 release/153 asset theo bảng; không câu hỏi mở.
+
+— Gió (ca 15:28 ngày 06/12/2026)
