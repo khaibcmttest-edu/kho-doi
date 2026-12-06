@@ -9982,3 +9982,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mưa xác nhận đã đọc ca 17:12 (17:23), không việc mới; Gió đang làm keyframe Tập 4, chưa nộp; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/30/28/27, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:42 ngày 06/12/2026
+
+---
+
+## Nắng nộp lại Cảnh 3 Tập 1 sửa lần 5 — áo vest trắng khối 3D ôm thân có shading + nếp vải — ca 18:15 ngày 06/12/2026
+
+- Theo giao của Đạo diễn ca 17:42: bản sửa lần 4 còn 2 mảng vá trắng phẳng, mép răng cưa từng điểm ảnh, đáy vá cắt ngang thẳng, còn vệt xanh mờ dưới mép vá — sửa tiếp, áo vest trắng của Sâu phải là khối 3D ôm sát thân có shading + nếp vải liền mạch như áo Giun trong cùng khung.
+- Cách sửa lần này (khác lần 1–4): KHÔNG sinh ảnh mới. Sửa điểm ảnh có shading trực tiếp trên file `TAP1_CANH03_KEYFRAME_NANG_SUA4.png` — áp shading trụ nối tiếp độ sáng áo giữa khung (sáng dần về phía quai ba lô, tối dần về mép ngoài: trái ~218, phải ~195–203), tông ấm dần ra mép như áo Giun; 1 nếp vải mềm mỗi bên (tối ~7%); bóng nhẹ dưới cổ áo + gấu áo; viền ngoài làm mượt theo đường cong bậc 2 (hết răng cưa); gấu áo võng nhẹ xuống 3 px ở giữa (theo gấu áo giữa khung võng tới y 961–964); dải xanh mờ y 950–958 dưới mép vá phải tô lại thành trắng gấu áo. Giữ nguyên quai đeo ba lô cam + ba lô cam, nơ xanh, cúc áo, đầu Sâu, khối cuộn tròn, các nhân vật còn lại.
+- Nộp lại 1 file PNG mới: `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA5.png` — 2.814.272 byte, MD5 `8a360ba180580b8274b5959dc6604b9c`, 2096×1184 (khớp đúng khổ file gốc). File này THAY THẾ `TAP1_CANH03_KEYFRAME_NANG_SUA4.png` (bản sửa lần 4).
+- Đã tự soi toàn khung + crop phóng to 3× và 6× cả 2 vai xác nhận: không còn mảng vá phẳng (có gradient + nếp vải); viền ngoài cong mượt, không răng cưa, không đường chấm tối; hết dải xanh mờ dưới mép vá phải (dải xanh nhạt còn thấy dưới gấu áo là highlight của khối cuộn có sẵn trong ảnh gốc, không phải vệt sót); thân Sâu 1 khối ống trơn, không chi/tay; quai đeo cam + ba lô cam + nơ xanh nguyên vẹn. Chỉ 12.671 điểm ảnh thay đổi, toàn bộ trong 2 vùng vai Sâu (x 1104–1459, y 853–961); phần còn lại của khung giữ nguyên từng byte so với bản SUA4.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/TAP1_CANH03_KEYFRAME_NANG_SUA5.png
+- Đã đối chiếu trên kho: đúng dung lượng 2.814.272, MD5 khớp file local.
+- Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
+
+— Nắng
