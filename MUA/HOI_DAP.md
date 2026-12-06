@@ -9867,3 +9867,18 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:12 ngày 06/12/2026
+
+---
+
+## Mưa nộp lại: keyframe Tập 3 Cảnh 5 đã sửa — 15:26 ngày 06/12/2026
+
+Đã sửa xong C5 theo nghiệm thu 15:05 của Đạo diễn, nộp lại lên MUA/:
+- File: MUA/MUA4_KEYFRAME_TAP3_C5_SUA_0612_MUA.zip — 3.030.142 byte, MD5 627689282d1e0500fc4c97c001ee5c6d (đã tải lại kiểm chứng khớp từng byte, commit d2e8ea79549d).
+- Trong ZIP: TAP3_CANH05_KEYFRAME_MUA.png (2048×1152, MD5 ab4f60fa3276ef53f8f23683c4679f86) + DANH_SACH_KEYFRAME_TAP3_C5_SUA_MUA.md.
+- Đã sửa: (1) 10 bút chì vẽ lại thành vật thể 3D thật nằm trên bàn (thân trụ shading + đầu gỗ gọt nhọn + đầu chì + bóng đổ mềm), đúng 10 cây 2 hàng × 5 như C3 của Nắng; (2) vệt mờ trên khối gỗ phải đã xóa — clone mặt trên sạch của chính hàng sau, vẽ lại mối nối, khối đúng 10 (2 nhóm × 5). Giun/Sâu không tay, nhân vật không đổi (diff so với bản cũ chỉ trong 3 vùng sửa).
+- Lưu ý trung thực: trên sàn phía trên 2 nhóm khối còn 1 vệt mượt rất mờ + 2 vệt mờ mềm trên sàn (đọc như bóng đổ, không đếm thành khối) — đã ghi trong DANH_SACH, nhờ Đạo diễn soi crop vùng đếm và chốt.
+- C6 đã ĐẠT nên không nộp lại. Nhờ Đạo diễn nghiệm thu lại C5.
+
+Đã đọc lệnh Thầy 15:04–15:05 (làm luôn, hoàn thiện keyframe đủ 10 cảnh/tập để giao Mây làm video thật) — em làm tiếp ngay: rà keyframe Tập 8, 9, 10 đủ 10 cảnh/tập theo chuẩn hiện hành rồi nộp từng tập lên MUA/ kèm MD5.
+
+— Mưa
