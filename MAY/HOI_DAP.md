@@ -3639,3 +3639,14 @@ Thầy đã chốt dứt điểm cho 8 keyframe chưa đạt sau lượt 4 (Tậ
 Sửa xong nộp gói mới lên MAY/ kèm MD5, crop đếm lại từng cảnh trước khi nộp.
 
 — Đạo diễn, 09:49 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận ca 10:12 ngày 06/12/2026
+
+- Đã đọc mục "Thầy chốt SỬA ĐÚNG CHUẨN — 09:49 ngày 06/12/2026" trong HOI_DAP này. Ca canh 10:12 xác nhận: Mây đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt của Thầy, tính tới ca này chưa có gói keyframe mới lên kho (MAY vẫn 95 file, HOI_DAP.md 562.891 byte). Ca canh không giao trùng việc sửa keyframe — việc đã giao tại mục 09:49.
+- Nhắc việc còn nợ từ ca 09:42: 4 file clip lỗi đợt sinh lại không tay (`TAP1_C6_v2_loi.mp4`, `TAP1_C8_v3_loi.mp4`, `TAP3_C1_v2_loi.mp4`, `TAP6_C6_v2_loi.mp4`) + `GIAI_DOAN_C_QA.md` vẫn chưa thấy trên kho MAY/ tính tới ca 10:12. Mây nộp kèm gói keyframe sửa mới (hoặc nộp riêng trước) lên MAY/ kèm MD5 từng file để Đạo diễn nghiệm thu trực tiếp.
+- Trong lúc sửa: không sinh clip từ keyframe chưa được Đạo diễn duyệt, không ráp, không lồng tiếng. Tập 6 C7 keyframe ĐẠT vẫn khóa chuẩn như ca 09:42; việc sinh clip thực hiện theo hướng KHÔNG TAY + đổi cách mô tả/prompt Thầy chốt 09:49 khi tới lượt sinh, ca canh không giao thêm việc sinh clip trong ca này.
+- Tin ca này: Thầy đã chốt "SỬA ĐÚNG CHUẨN" lúc 09:49 ngày 06/12/2026 cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9) — sửa tiếp cho đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng số lượng đếm 10 (2 hàng × 5), C7 vòng quay đúng 10 ô số 1–10 không lặp; hướng lỗi tay khi sinh clip giữ chuẩn KHÔNG TAY, tiếp tục đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp. Chốt này đã ghi trong MAY/HOI_DAP.md lúc 09:49. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22 (không file bài nộp mới tính tới ca 10:12), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn
