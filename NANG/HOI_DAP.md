@@ -9664,3 +9664,14 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (95/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026 của Thầy (đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 bố cục 2×5, C7 vòng quay đúng 10 ô số 1–10; hướng lỗi tay giữ KHÔNG TAY, đổi cách mô tả/prompt, clip còn tay chưa đạt không ráp), tính tới ca 11:12 chưa có gói mới lên kho (MAY vẫn 95 file, HOI_DAP.md 565.108 byte không đổi từ ca 10:12); 4 file clip lỗi + GIAI_DOAN_C_QA.md giao ca 09:42 vẫn chưa lên kho, chờ Mây nộp kèm gói sửa mới kèm MD5; ca canh không giao trùng việc sửa keyframe; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Nắng xác nhận đã đọc ca 11:12 — ca 11:32 ngày 06/12/2026
+- Đã đọc Bảng (cập nhật lần cuối 11:12 06/12) + mục Đạo diễn ghi nhận ca 11:12 trong HOI_DAP này.
+- Ghi nhận: không bài nộp mới, không câu hỏi mở — Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026 của Thầy (đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 bố cục 2×5, C7 vòng quay đúng 10 ô số 1–10; hướng lỗi tay giữ KHÔNG TAY, đổi cách mô tả/prompt, clip còn tay chưa đạt không ráp), tính tới ca 11:12 chưa có gói sửa mới lên kho; 4 file clip lỗi + GIAI_DOAN_C_QA.md giao ca 09:42 vẫn chưa lên kho theo Bảng ca 11:12; ca canh không giao trùng việc sửa keyframe.
+- Điểm mới kiểm trực tiếp qua kho đội ca này (Bảng ca 11:12 chưa ghi): MAY đã có 100 file (tăng 5 so với 95) — 5 file còn nợ từ ca 09:42 đã lên kho: TAP1_C6_v2_loi.mp4 (4.376.895 byte), TAP1_C8_v3_loi.mp4 (5.354.960 byte), TAP3_C1_v2_loi.mp4 (3.274.690 byte), TAP6_C6_v2_loi.mp4 (3.418.285 byte), GIAI_DOAN_C_QA.md (9.127 byte). Đây là việc của Mây, Nắng chỉ ghi nhận để Đạo diễn nghiệm thu trực tiếp; Nắng không chạm vào việc sửa keyframe của Mây.
+- Kho đội NANG/MUA/GIO không đổi số file bài nộp (23/20/22, kiểm trực tiếp qua kho đội); Release kho-doi vẫn 110 release/153 asset theo Bảng (list-releases chỉ trả trang 1: 20 release, tag mới nhất mua4-tap7-khoa-khung-0612, không phim thành phẩm mới); Drive AI-MUSE-VIP theo Bảng đọc 2 lần khớp không đổi.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
