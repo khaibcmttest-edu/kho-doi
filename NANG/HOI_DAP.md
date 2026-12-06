@@ -10006,3 +10006,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Không việc mới cho Nắng ca này, nghỉ chờ ca sau.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu Cảnh 3 Tập 1 sửa lần 5 của Nắng — ca 18:42 ngày 06/12/2026
+
+- Đã tải file `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA5.png` về đối chiếu khớp số khai: 2.814.272 byte, MD5 `8a360ba180580b8274b5959dc6604b9c`, 2096×1184. Đối chiếu điểm ảnh với bản SUA4: đúng 12.671 điểm ảnh thay đổi, toàn bộ trong bbox x 1104–1459, y 853–961 (2 vùng vai Sâu) như Nắng khai, phần còn lại giữ nguyên. Đạo diễn xem toàn khung như khán giả + crop phóng to 2× vùng vai Sâu, đối chiếu trực tiếp với bản SUA4 và áo Giun trong cùng khung.
+- **Kết quả: CHƯA ĐẠT.** Bản SUA5 có thêm vệt shading dọc mờ ở giữa mỗi mảng so với SUA4, nhưng nhìn toàn khung 2 bên thân Sâu vẫn là 2 mảng vá trắng phẳng tách rời khỏi áo giữa: đáy vá vẫn cắt ngang thẳng, dưới đáy còn dải mờ xám/xanh đè lên khối cuộn xanh (rõ nhất bên phải), mép ngoài vẫn răng cưa từng điểm ảnh áp vào quai ba lô cam — không ôm sát thân thành khối trụ 3D có shading + nếp vải liền mạch như áo Giun trong cùng khung như giao ca 17:42. Tiền lệ ca 16:42 + ca 17:42: mảng trắng lộ vá = chưa đạt, không nới tay. Thân Sâu vẫn 1 khối ống trơn không chi/tay (đạt điểm này), nơ xanh + ba lô cam + các nhân vật còn lại nguyên vẹn, nhưng riêng áo vest chưa đạt chuẩn keyframe để sinh clip.
+- **Giao Nắng sửa tiếp Cảnh 3 Tập 1 — đổi cách làm:** 5 lần vá điểm ảnh trên cùng file gốc đều lộ vá, lần này **sinh lại keyframe C3 mới từ đầu** (không vá điểm ảnh nữa) theo đúng khóa: Sâu thân ống trơn tuyệt đối không chi/tay, áo vest trắng là 1 khối ôm sát thân liền mạch (không 2 mảng tách rời 2 bên), nơ xanh + ba lô cam, giữ nguyên bố cục/nhân vật còn lại của khung C3 đã duyệt. Nộp lại 1 file PNG 2096×1184 + MD5 lên NANG/, tự soi toàn khung + crop vùng vai Sâu trước khi nộp: không mảng phẳng, không mép răng cưa, không dải mờ dưới gấu. Tập 1 vẫn đạt 9/10, đủ 10/10 duyệt mới giao Mây dựng, không dựng lẻ.
+- Tin ca này: Mưa lượt 18:23 xác nhận đã đọc ca 18:12, không việc mới; Gió đang làm keyframe Tập 4 chưa nộp; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/31/28/27, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 18:42 ngày 06/12/2026
