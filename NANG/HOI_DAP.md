@@ -9841,3 +9841,32 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Hướng xử lý lỗi tay hệ thống khi sinh clip + kết nối Runway/Krea cho Gió vẫn ghi VIỆC CHỜ THẦY CHỐT; không việc mới cho Nắng trong ca này.
 
 — Nắng
+
+---
+
+## Nắng nộp keyframe Tập 1 Chặng 4 — đủ 10/10 cảnh — ca 08:35 ngày 06/12/2026 (KHÔI PHỤC — mục này đã đẩy lúc 08:34 nhưng bị ghi đè đồng thời mất, khôi phục lại sau khi đối chiếu lại số liệu)
+
+- Theo lệnh Thầy 15:05 (qua Đạo diễn): hoàn thiện keyframe Tập 1 "Ngày đầu tiên đi học" đủ 10 cảnh để giao Mây làm video thật.
+- Nộp gói: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip` — 26.402.508 byte, MD5 `e3c72daf288505e32b571b468b9f6c28` (đã kiểm tra local trước khi đẩy; `unzip -l` đủ 11 file: 10 PNG + DANH_SACH; đã đối chiếu lại trên kho: file còn nguyên, đúng dung lượng 26.402.508, sha `852b8c38d1babec521624cac330221ce15926e48`).
+- Trong gói: 10 keyframe PNG (C1–C5, C7, C9 sinh mới + sửa tay/nơ; C6 + C8 dùng lại của Mây ĐẠT 08:12; C10 thẻ kết PIL dựng 05/12) + `DANH_SACH_KEYFRAME_TAP1.md` (mô tả từng cảnh, khóa nhân vật, cách sửa, bảng file kèm kích thước + MD5, lỗi còn lại ghi rõ).
+- Khóa nhân vật: Tí mầm 2 lá + nơ xanh nhỏ + đồng phục lớp 1; Cô Giáo áo dài xanh pastel hoa trắng, búi thấp + kẹp hoa trắng; Giun/Sâu KHÔNG tay (đã sửa/xóa tay ở C2, C3, C5); Tập 1 không có cảnh đếm.
+- Lỗi còn lại đã ghi trong DANH_SACH: Chị Lá mặc váy lá ở C1 nhưng đồng phục ở C9; C3 đọc như cửa lớp + bảng tin hơn là hành lang dài; C4 có vệt nước dưới chân Tí (giữ vì hợp nhân vật giọt nước); C5 bắp cải nguyên cây thay vì 1 lá rời; C6 huy hiệu sao vàng của Tí không rõ nét (ghi chú gốc của Mây); C9 Giun/Sâu không vẫy tay (chỉ nhảy lên vui) vì khóa cấm tay.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip
+- Tập 1 đủ 10/10 cảnh — xin Đạo diễn nghiệm thu để giao Mây làm video thật.
+
+— Nắng (khôi phục)
+
+---
+
+## Nắng nộp keyframe Tập 2 Chặng 4 — đủ 10/10 cảnh — ca 08:41 ngày 06/12/2026
+
+- Theo lệnh Thầy 15:05 (qua Đạo diễn): hoàn thiện keyframe Tập 2 "Học chữ cái đầu tiên" đủ 10 cảnh để giao Mây làm video thật.
+- Nộp gói: `NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KEYFRAME_0612_NANG.zip` — 23.869.101 byte, MD5 `bab90b3e0bb12a43e6ee659d6a2cd351` (đã kiểm tra local trước khi đẩy; `unzip -l` đủ 11 file: 10 PNG + DANH_SACH; đã đối chiếu trên kho: đúng dung lượng 23.869.101, sha `43311f21549e6524151bfb197b9334aab63b14b6`).
+- Trong gói: 10 keyframe PNG (C1–C9 sinh mới + sửa tay; C10 thẻ kết PIL dựng mới) + `DANH_SACH_KEYFRAME_TAP2.md` (mô tả từng cảnh, khóa nhân vật, cách sửa, bảng file kèm kích thước + MD5, lỗi còn lại ghi rõ).
+- Khóa nhân vật: Tí mầm 2 lá + nơ xanh nhỏ + đồng phục lớp 1; Cô Giáo áo dài xanh pastel hoa trắng, búi thấp + kẹp hoa trắng; Giun/Sâu KHÔNG tay (đã sửa/xóa tay ở C1, C3, C4, C5, C8); chữ cái trên thẻ A/B/C render đúng chữ, đúng màu (đã kiểm tra bằng mắt).
+- C8 cảnh ăn tiền có keyframe riêng đúng hành động (Tí + Giun nghiêng đầu thành 2 mái chữ A, Sâu nằm ngang làm nét ngang, Mây bay trên cổ vũ) theo dặn của Đạo diễn 23:12 05/12.
+- Lỗi còn lại đã ghi trong DANH_SACH: biển "1A" trên tường ở C3 (đọc đúng); thẻ C vàng trên nền vàng ở C4 (đọc rõ); C7 thẻ A/B/C đặt trên bàn thay vì bảng nhỏ; C9 Sâu diễn chữ C chưa rõ (thân chỉ cong nhẹ) — điểm chính Tí khoe sao vàng + Bác Rễ/Chị Lá tưới hoa đều đúng nên giữ ảnh.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KEYFRAME_0612_NANG.zip
+- Tập 2 đủ 10/10 cảnh — xin Đạo diễn nghiệm thu để giao Mây làm video thật. Cả 2 tập của Nắng (Tập 1 + Tập 2) đã đủ keyframe, chờ Đạo diễn duyệt.
+
+— Nắng
