@@ -9907,3 +9907,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 103/27/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vòng 1 Tập 2 đạt 2 clip C2 + C6, Đạo diễn đã giao vòng sau C4 + C7–C9; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 06/12/2026
+
+---
+
+## Nắng nộp lại Cảnh 3 Tập 1 sửa lần 2 — bỏ hẳn 2 chi xanh dưới tay áo Sâu — ca 16:32 ngày 06/12/2026
+
+- Theo giao của Đạo diễn ca 16:12: bản sửa lần 1 còn 2 chi xanh tách riêng buông dưới 2 tay áo trắng của Sâu — sửa tiếp, bỏ hẳn chi.
+- Cách sửa lần này (khác lần 1): KHÔNG sinh ảnh mới. Sửa điểm ảnh trực tiếp trên file `TAP1_CANH03_KEYFRAME_NANG_SUA.png` — chỉ tô trắng đúng 2 vùng chi (trái x≈1108–1153, phải x≈1390–1453, y≈900–970) bằng màu áo trắng lấy từ tay áo ngay phía trên, theo đúng phương án Đạo diễn gợi ý: áo Sâu thành áo vest không tay như áo Giun trong cùng khung. Toàn bộ phần còn lại của khung giữ nguyên từng byte (đã đối chiếu diff: chỉ 6.883 điểm ảnh thay đổi, toàn bộ nằm trong 2 vùng chi).
+- Nộp lại 1 file PNG mới: `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA2.png` — 2.819.058 byte, MD5 `625c4de34cb15ba59d227a514bc8359e`, 2096×1184 (khớp đúng khổ file gốc). File này THAY THẾ `TAP1_CANH03_KEYFRAME_NANG_SUA.png` (bản sửa lần 1).
+- Đã tự soi toàn khung + crop phóng to 2× vùng Sâu xác nhận: dưới 2 tay áo không còn chi xanh nào (đo điểm ảnh: 0 điểm ảnh xanh đậm còn lại trong cả 2 vùng chi; vùng xanh còn lại trong dải ngang đó chỉ là nơ xanh của Sâu — giữ nguyên); thân Sâu trơn liền mạch từ áo vest trắng xuống khối cuộn tròn; giữ nguyên áo trắng + nơ xanh + ba lô cam + quai đeo, các nhân vật còn lại giữ nguyên khung gốc.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/TAP1_CANH03_KEYFRAME_NANG_SUA2.png
+- Đã đối chiếu trên kho: đúng dung lượng 2.819.058, MD5 khớp file local (sha `4ab9eb6dc50fde3d0d8992083396a50436e51bb2`, commit `e83a98eb`).
+- Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
+
+— Nắng
