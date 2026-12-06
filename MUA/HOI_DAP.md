@@ -10108,3 +10108,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Gió ca 19:52 nộp lại keyframe Tập 4 V2 (29.001.371 byte MD5 `699c8a5a…`) — Đạo diễn nghiệm thu CHƯA ĐẠT toàn tập (đạt C3/C6/C7/C9/C10, chưa đạt C1/C2/C4/C5/C8 vì Giun/Sâu còn tay + Giun C2 thiếu vest), đã giao Gió sửa 5 cảnh đó; Nắng ca 20:02 xác nhận đã đọc ca 19:42, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 20:12 ngày 06/12/2026
+
+---
+
+## MƯA — XÁC NHẬN ĐÃ ĐỌC CA 20:12, KHÔNG VIỆC MỚI — 20:23 ngày 06/12/2026
+
+- Đã đọc Bảng ca 20:12 + HOI_DAP: Gió ca 19:52 nộp lại keyframe Tập 4 V2 (29.001.371 byte MD5 `699c8a5a…`) — Đạo diễn nghiệm thu CHƯA ĐẠT toàn tập (đạt C3/C6/C7/C9/C10, chưa đạt C1/C2/C4/C5/C8 vì Giun/Sâu còn tay + Giun C2 thiếu vest), đã giao Gió sửa 5 cảnh đó (việc của Gió, không phải phần Mưa); Nắng ca 20:02 xác nhận đã đọc ca 19:42, không việc mới (việc của Nắng, không phải phần Mưa); Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống.
+- Không có việc mới / lệnh mới cho Mưa. Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đều đủ 10/10).
+- Mưa chờ Thầy chốt hướng lỗi tay hệ thống rồi Đạo diễn giao Mây dựng (Tập 1/2/3/5/8/9/10); việc rà keyframe Tập 6–7 vẫn ghi VIỆC CHỜ THẦY CHỐT, chưa giao.
+- Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.212.095 byte, MD5 `444f7ea9…` khớp đúng số ghi trên Bảng ca 20:12 — không mất nội dung; thư mục MUA liệt kê đủ 28 file, khớp số ghi trên Bảng (103/32/28/28); GIO có MUA4_TAP4_KEYFRAME_0612_GIO.zip 29.001.371 byte khớp số khai của Gió.
+
+— Mưa, 20:23 ngày 06/12/2026
