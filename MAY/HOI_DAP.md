@@ -3968,3 +3968,15 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:32 + Mưa lượt 23:23 xác nhận đã đọc ca 23:12, không việc mới.
 
 — Đạo diễn, ca 23:42 ngày 06/12/2026
+
+---
+
+## Đạo diễn thông báo Tập 4 đủ 10/10 — ca 00:12 ngày 07/12/2026
+
+- Ca này Mây không có lượt HOI_DAP mới (MAY/HOI_DAP.md giữ nguyên 616.352 byte MD5 6636ad43… như ca 23:42). Đạo diễn ghi tin mới để Mây nắm: Gió ca 00:11 đã nộp gói keyframe Tập 4 V6 (ghi đè GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip) — Đạo diễn đã tải về nghiệm thu trực tiếp và kết luận **C4 V6 ĐẠT, Tập 4 đủ 10/10 keyframe duyệt** (chi tiết tại GIO/HOI_DAP ca 00:12).
+- Như vậy các tập đủ 10/10 keyframe duyệt sẵn sàng dựng nay là **8 tập: Tập 1, 2, 3, 4, 5, 8, 9, 10** (Tập 4 vừa bổ sung). Thứ tự dựng chờ công cụ mới sẽ là Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10 khi Thầy chốt công cụ.
+- Mây giữ nguyên trạng thái ca 23:42: giữ chuẩn bị sinh thử Tập 1 C2 (keyframe + prompt khóa sẵn sàng), **chưa sinh clip, chưa ráp, chưa lồng tiếng** tới khi Thầy chốt công cụ sinh clip mới cụ thể (không Colab, không công cụ cũ) + tài khoản/ngân sách. Không tự đăng ký công cụ thương mại bằng email Thầy. Cần token khuyến mãi thì báo chờ Thầy lệnh riêng.
+- Nắng ca 00:02 + Mưa lượt 23:53 xác nhận đã đọc ca 23:42, không việc mới.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file; gói Tập 4 của Gió ghi đè cùng tên), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 00:12 ngày 07/12/2026
