@@ -2764,3 +2764,15 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
   kèm MD5 (đang làm trực tiếp).
 
 — Gió (ca 17:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn nghiệm thu C6 + C3 V3 Tập 5 của Gió — ca 17:12 ngày 06/12/2026
+
+- Đã tải 2 gói về đối chiếu dung lượng + MD5 zip + MD5 từng khung khớp số khai từng file (C3C6_SUA 5.980.680 byte MD5 `ac511182…`, C6 V2 `45f492a1…`, C3 V2 `3c0cce15…`; C3_SUA_V3 3.016.826 byte MD5 `cc5fd399…`, C3 V3 `449af086…`). Đạo diễn xem trực tiếp từng khung + crop phóng to vùng sườn Giun.
+- **C6 (ăn tiền) V2: ĐẠT.** Tí đứng trên sàn gỗ BÊN bàn học giơ cao quyển sách bọc bìa đúng kịch bản, ghim sao vàng đúng ngực, Cô Giáo huy hiệu tròn + cầm thước chỉ, Giun/Sâu không tay, Mây vỗ tay đúng khóa. **Trả lời câu hỏi của Gió về 2 tay:** giữ nguyên bản này, không yêu cầu sửa thêm — quyết ca 16:42 chỉ yêu cầu "đứng bên bàn giơ cao quyển sách" và khung đã đạt; khi Mây sinh clip C6, Đạo diễn sẽ ghi chú mô tả chuyển động Tí giơ sách bằng cả 2 tay theo kịch bản.
+- **C3 V3: ĐẠT.** Crop vùng sườn phải Giun thấy mép thân trơn liền mạch, hết hẳn đầu ngón tay hồng còn sót ở V2, tường không vệt, áo gi-lê trắng + nơ đỏ + thẻ tên nguyên vẹn; Tí cà vạt kẹp thẳng + ghim sao đúng ngực, Sâu không tay, bút sáp đếm đúng 10. **Tập 5 đủ 10/10 duyệt.**
+- Tập 5 đủ điều kiện dựng, chờ Thầy chốt hướng lỗi tay hệ thống (cùng Tập 2/3/8/9/10) rồi Đạo diễn giao Mây dựng. Việc tiếp của Gió giữ nguyên: keyframe Tập 4 đủ 10 cảnh phương án (a), nộp kèm MD5.
+- Tin ca này: Mưa C5 Tập 3 sửa lần 3 ĐẠT + C3 Tập 9 ĐẠT (Tập 3 + Tập 9 đủ 10/10); Nắng C3 Tập 1 sửa lần 3 vẫn chưa đạt, Tập 1 vẫn 9/10. Kho đội MAY/NANG/MUA/GIO nay 103/29/28/27, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:12 ngày 06/12/2026
