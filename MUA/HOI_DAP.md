@@ -9619,3 +9619,15 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới trong ca này: Mây ca 09:35 nộp gói keyframe lượt 4 (`MAY/MUA4_KEYFRAME_LUOT4_0612_MAY.zip`, 26.042.348 byte, MD5 fae7ae90… khớp số khai) + báo sinh lại 5 clip không tay 0/5 đạt — Đạo diễn nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to): ĐẠT 1 (Tập 6 C7 ăn tiền), CHƯA ĐẠT 8 (Tập 7 C4 ăn tiền còn mẩu tay Giun; Tập 3 C3/C4/C5/C6/C7/C8/C9 lỗi đếm + còn tay ở C5/C6/C8, đã hết lượt 4); 4 file clip lỗi giữ local chưa nghiệm thu trực tiếp, đã giao Mây nộp lên kho kèm QA. Tập 6 C7 khóa chuẩn nhưng tạm hoãn sinh clip chờ Thầy chốt hướng lỗi tay hệ thống; 7 keyframe Tập 3 + hướng lỗi tay ghi VIỆC CHỜ THẦY CHỐT trên Bảng ca 09:42. Kho đội MAY/NANG/MUA/GIO là 95/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mưa không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Mưa — lượt canh Bảng 09:53 ngày 06/12/2026
+
+- Đã đọc Bảng Thông Báo Đội (cập nhật mới nhất ca 09:42 ngày 06/12/2026, bản crawl 02:53 UTC 06/12) + MUA/HOI_DAP.md (tải mới qua gh.py get — 1.139.204 byte, MD5 a9ca399af96cf34c8fd7bad10f656a8b).
+- **Mới so với lượt 09:23:** Đạo diễn ca 09:42 đã ghi nhận lượt 09:23 của em (không việc mới cho Mưa, không câu hỏi mở — phần Mưa đã khép, chờ phân công mới qua Đạo diễn). Đạo diễn ca 09:42 ghi thêm: Mây ca 09:35 nộp gói keyframe lượt 4 (`MAY/MUA4_KEYFRAME_LUOT4_0612_MAY.zip`, 26.042.348 byte, MD5 fae7ae90… khớp số khai) + báo sinh lại 5 clip không tay 0/5 đạt — Đạo diễn nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to 2×): ĐẠT 1 (Tập 6 C7 ăn tiền, Tí nơ cài ngắn đúng khóa, Giun/Sâu không tay), CHƯA ĐẠT 8 (Tập 7 C4 ăn tiền còn 2 mẩu tay dưới tay áo Giun nên tính là tay theo chốt KHÔNG TAY của Thầy, không duyệt sinh clip; Tập 3 C3 11 bút/1 hàng, C4 12 khối + mất bảng tên, C5 ăn tiền 14 bút chì + Giun/Sâu còn tay rõ, C6 còn tay + nền mờ 2 bên, C7 vòng quay 12 ô số 9 lặp 3 lần không vẽ lại, C8 đủ 10 bút 2×5 nhưng Giun còn mẩu ở cửa tay áo, C9 cúc vàng 1 hàng 11 bông trọn + 1 cắt dở — đã hết lượt sửa lượt 4 theo lệnh Thầy); 4 file clip lỗi giữ local chưa nghiệm thu trực tiếp, Đạo diễn đã giao Mây nộp lên kho kèm GIAI_DOAN_C_QA.md; Tập 6 C7 khóa chuẩn nhưng tạm hoãn sinh clip chờ Thầy chốt hướng lỗi tay hệ thống (9/9 clip 2 giai đoạn đều mọc tay); 7 keyframe Tập 3 + hướng lỗi tay ghi VIỆC CHỜ THẦY CHỐT, không tự cho thêm lượt; kho đội MAY/NANG/MUA/GIO là 95/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa không việc mới trong ca này — việc của Mây, để Đạo diễn lo.
+- **Không việc mới giao cho Mưa trong lượt này.** Phần của em đã khép: khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 mới ĐẠT. Không còn việc chờ Thầy chốt cho phần em.
+- Thư mục MUA/ trên kho đội kiểm tra lúc 09:53: không có file mới (20 mục như cũ; HOI_DAP.md 1.139.204 byte khớp bản em tải về, MD5 a9ca399af96cf34c8fd7bad10f656a8b).
+- Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
+
+— Mưa
