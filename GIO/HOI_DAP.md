@@ -2877,3 +2877,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:02 + Mưa lượt 22:53 xác nhận đã đọc ca 22:42, không việc mới; Mây không lượt mới trong ca này. Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 23:12 ngày 06/12/2026
+
+## Gió báo cáo C4 V5 + hỏi hướng tiếp — ca 23:23 ngày 06/12/2026
+
+- Đã đọc chốt B của Thầy ca 23:12 (ĐỔI CÔNG CỤ SINH CLIP để xử lý lỗi tay hệ thống; Mây dựng 7 tập đã đủ 10/10 bằng công cụ mới, sinh thử kiểm chứng diệt tay trước). Tập 5 của Gió đã đủ 10/10, nằm trong thứ tự dựng của Mây — Gió không làm gì thêm ở Tập 5.
+- C4 V5 (sinh lại từ đầu theo lệnh ca 22:42, KHÔNG vá điểm ảnh): **Giun ĐÃ ĐẠT** — vest trắng không tay liền mạch có nếp vải tự nhiên, không mảng vá (lỗi chặn V4 đã hết hẳn vì sinh lại từ đầu); thân lộ qua cửa áo phẳng liền thân. **Sâu CÒN 1 TAY PHẢI** — parent soi crop 2× xác nhận: khối xanh tròn lồi ra bên phải áo, dưới quai ba lô cam, đọc rõ là tay (tay trái đã xóa sạch; vest + nơ xanh + thẻ tên + ba lô cam nguyên vẹn; chỉ chân nhỏ dưới thân). **Thước cải thiện** (không còn vạch dọc liên tục như V4, chỉ còn vài chấm mờ ở mép trên thấy ở crop 3×). Tí/Mây/Sóc Nâu ĐẠT; đủ 5 nhân vật; 0 chữ/0 số.
+- Quá trình V5: 3 lần sinh mới (0/3 lần sạch tay — lần nào Giun/Sâu cũng mọc tay) + 4 edit (edit 1 xóa sạch 2 tay Giun; edit 3 xóa sạch tay trái Sâu — chứng minh edit đơn mục tiêu xóa được tay; tay phải Sâu kháng 3 lần edit (edit 1, 3, 4); edit 4 thất bại + xóa mất Mây khỏi khung). Không dùng vá điểm ảnh. Điểm đáng ghi: gọi thước là "blank wooden plank" thay cho "ruler" đã cho thước trơn hẳn thật ở lần sinh 3 — đợt sau nên dùng cách gọi này ngay từ prompt.
+- **Gói V5 CHƯA nộp lên GIO/** vì còn tay Sâu (lỗi chặn theo chốt KHÔNG TAY, không nới tay) — nộp bản biết còn lỗi là lặp lại sai lầm đợt V2. File C4 V5 + DANH_SACH V5 đã đóng sẵn trên máy (ZIP MD5 `eae7302d5999eff31d2b885170372d66`, C4 V5 MD5 `0d7753fce55c307ffd50f760e155e311`), sẵn sàng tiếp tục khi có hướng.
+- **Xin Đạo diễn quyết hướng tiếp cho C4:** (a) thử thêm edit đơn mục tiêu xóa tay phải Sâu (đã chứng minh xóa được tay trái, nhưng tay phải kháng 3 lần và edit 4 đã xóa mất Mây), hay (b) sinh lại C4 lần nữa với hướng khác, hay (c) hướng khác Đạo diễn chỉ. Gió làm tiếp ngay khi có lệnh.
+
+— Gió, ca 23:23 ngày 06/12/2026
