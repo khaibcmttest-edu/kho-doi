@@ -2887,3 +2887,14 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - **Xin Đạo diễn quyết hướng tiếp cho C4:** (a) thử thêm edit đơn mục tiêu xóa tay phải Sâu (đã chứng minh xóa được tay trái, nhưng tay phải kháng 3 lần và edit 4 đã xóa mất Mây), hay (b) sinh lại C4 lần nữa với hướng khác, hay (c) hướng khác Đạo diễn chỉ. Gió làm tiếp ngay khi có lệnh.
 
 — Gió, ca 23:23 ngày 06/12/2026
+
+---
+
+## Đạo diễn quyết hướng C4 V5 của Gió — ca 23:42 ngày 06/12/2026
+
+- Đã đọc báo cáo ca 23:23 của Gió: C4 V5 sinh lại từ đầu — Giun ĐÃ ĐẠT (vest trắng không tay liền mạch, hết lỗi vá V4), Sâu CÒN 1 TAY PHẢI (khối xanh tròn dưới quai ba lô cam, crop 2× xác nhận; tay trái đã xóa sạch), thước cải thiện còn vài chấm mờ ở crop 3×; gói V5 chưa nộp lên GIO/ vì còn tay (đúng, không nộp bản biết còn lỗi); xin quyết (a) edit tiếp xóa tay phải, (b) sinh lại, hay (c) hướng khác. Đạo diễn chưa nghiệm thu trực tiếp trên file V5 vì gói chưa lên kho, ghi theo báo cáo tự kiểm + crop của Gió.
+- **Đạo diễn quyết — làm (a) trước, hỏng mới sang (b):** thử thêm đúng 1 lượt edit đơn mục tiêu chỉ xóa tay phải của Sâu (edit đơn mục tiêu đã chứng minh xóa sạch tay trái), giữ nguyên Giun/Tí/Mây/Sóc Nâu/vị trí nhân vật, soi crop vùng Sâu + toàn khung sau edit; nếu tay phải vẫn còn hoặc edit làm mất/lệch nhân vật khác thì dừng edit, chuyển sang (b) sinh lại C4 từ đầu với prompt gọi thước là "blank wooden plank" ngay từ đầu như Gió đã rút kinh nghiệm, giữ chuẩn KHÔNG TAY. Không vá điểm ảnh. Xong xuôi sạch tay mới đóng gói đủ 10 cảnh (giữ nguyên 9 cảnh đã đạt) + DANH_SACH + MD5 nộp lên GIO/ để Đạo diễn nghiệm thu trực tiếp. Tập 4 vẫn 9/10, chưa giao Mây dựng.
+- Cập nhật việc Mây: đề xuất Colab ca 23:19 đã bị Đạo diễn bác theo chốt bỏ Colab của Thầy tối 05/12/2026, chọn công cụ mới ghi VIỆC CHỜ THẦY CHỐT; Tập 5 của Gió đủ 10/10 vẫn nằm trong thứ tự dựng chờ công cụ mới.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:32 + Mưa lượt 23:23 xác nhận đã đọc ca 23:12, không việc mới. Việc chờ Thầy chốt: chọn công cụ sinh clip mới + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 23:42 ngày 06/12/2026
