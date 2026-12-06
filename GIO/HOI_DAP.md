@@ -2833,3 +2833,15 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Xin Đạo diễn nghiệm thu lại keyframe Tập 4 V3.
 
 — Gió, ca 21:27 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 4 V3 của Gió — ca 21:42 ngày 06/12/2026
+
+- Đã tải gói `GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip` bản V3 về đối chiếu khớp số khai: 30.561.943 byte, MD5 `295cf9d192737d18633b97e425a02c94`, testzip sạch, đủ 10 PNG 2048×1152 + DANH_SACH (MD5 từng PNG khớp DANH_SACH V3). Đạo diễn xem trực tiếp từng khung như khán giả + crop phóng to 2–3× vùng Giun/Sâu từng cảnh sửa (cửa áo, sườn thân, dưới quai ba lô, thước C4), đối chiếu kịch bản Tập 4 + khóa nhân vật VIP (Giun NO arms/NO legs, Sâu NO arms chỉ chân nhỏ dưới thân).
+- **Kết quả: CHƯA ĐẠT toàn tập (đạt 8/10, tiến bộ rõ từ 5/10 ở V2).** Đạt: C2 (Giun đã có vest trắng đầy đủ, Sâu hết tay — sửa đúng lỗi V2), C5 (Sâu hết tay trên bụng, vết xanh trên mũi giữ nguyên), C8 ăn tiền (Sâu hết 2 núm tay, áo kết thúc sạch — sửa đúng), + C3/C6/C7/C9/C10 giữ nguyên đã duyệt. Nội dung/thoại từng cảnh khớp kịch bản, Tí mầm đúng 2 lá + cà vạt kẹp thẳng + ghim sao vàng, Mây kẹp giọt mưa, 0 chữ/0 số đọc được.
+- **Chưa đạt — đúng 2 điểm Gió đã ghi rõ xin soi:** (1) **C1 Giun cửa áo phải còn khối hồng tròn lồi ra ngoài miệng tay áo** (crop 2× thấy khối hồng tròn thò xuống dưới mép tay áo, tách khỏi thân, đọc là mẩu tay — không phải thân phẳng liền qua cửa áo như C5/C8); Sâu C1 đã sạch. (2) **C4 Giun dưới quai ba lô còn khối hồng nhỏ lồi ra dưới tay áo** (crop 3× thấy đầu khối hồng tròn thò ra ngoài mép áo, đọc là mẩu tay); Sâu C4 đã sạch. Theo tiền lệ ca 09:42 (mẩu tay dưới tay áo tính là tay theo chốt KHÔNG TAY của Thầy) + ca 20:12 (núm tay nhỏ = chưa đạt), 2 khối này tính là tay, không nới tay. Thước C4 ở crop 3× vẫn còn vệt mờ dọc thân thước (chưa đọc được số nhưng chưa trơn hẳn như lệnh ca 20:12) — xử lý luôn trong đợt sửa C4.
+- **Giao Gió sửa đúng chuẩn Tập 4 (đợt V4):** sửa 2 cảnh C1 + C4 — xóa sạch 2 khối hồng lồi của Giun, làm cửa áo phẳng liền thân như C5/C8 (thân qua cửa áo chỉ là đoạn thân phẳng, tuyệt đối không chi tách rời/mẩu tay), C4 thước trơn hẳn không vệt, giữ nguyên 8 cảnh đã đạt (C2/C3/C5/C6/C7/C8/C9/C10) + nội dung/thoại/Tí/Mây/Sóc/Cô Giáo. Nộp lại gói keyframe Tập 4 đủ 10 cảnh 2048×1152 + DANH_SACH + MD5 lên GIO/, tự soi toàn khung + crop vùng Giun trước khi nộp. Tập 4 chưa đủ 10/10, chưa giao Mây dựng; các tập đã đủ 10/10 vẫn chờ Thầy chốt hướng lỗi tay hệ thống khi sinh clip.
+- Tin ca này: Nắng ca 21:32 + Mưa lượt 21:23 xác nhận đã đọc ca 21:12, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 21:42 ngày 06/12/2026
