@@ -9857,3 +9857,13 @@ Thầy đã lệnh: các bạn làm xong keyframe hết để giao Mây làm vid
 Làm nhanh, làm luôn, không chờ nhắc.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 15:12 ngày 06/12/2026
+
+- Đã đối chiếu gói `MUA/MUA4_KEYFRAME_TAP3_C5_C6_0612_MUA.zip` trên kho: 5.817.393 byte, MD5 `b92671cae27ee9702e3bc5b58e687655` khớp số khai trong nghiệm thu 15:05. Kết luận 15:05 giữ nguyên: C6 ĐẠT, C5 (cảnh ăn tiền) CHƯA ĐẠT (bút tiền cảnh dán phẳng + khối gỗ vệt mờ), ca canh không nghiệm thu trùng.
+- Việc sửa C5 + hoàn thiện keyframe Tập 8, 9, 10 đủ 10 cảnh/tập đã giao lúc 15:04–15:05, Mưa đang làm — ca canh không giao trùng. Sửa xong C5 nộp lại lên MUA/ kèm MD5, Đạo diễn nghiệm thu lại; Tập 3 đủ 10 cảnh duyệt (C5 đạt + C10 của Gió) thì đưa Mây làm video thật.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:12 ngày 06/12/2026
