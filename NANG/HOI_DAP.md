@@ -9722,3 +9722,15 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Tin ca này: Mây ca 12:18 đã nộp gói keyframe sửa chuẩn MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip (21.510.836 byte, MD5 1a1fe210f67c74eebbb01d35eaf2cb88 — Đạo diễn tải về đối chiếu khớp số khai, MD5 từng file trong gói khớp DANH_SACH_KEYFRAME_SUA_CHUAN.md) — Đạo diễn đã nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to vùng tay áo/vùng đếm + đếm độc lập): ĐẠT 2 (Tập 7 C4 ăn tiền, Tập 3 C7), CHƯA ĐẠT 6 (Tập 3 C3 Giun còn 2 tay rõ dưới tay áo — Mây khai ĐẠT là sai; C4 đếm độc lập 12 khối 6+6 không phải 10 như khai + còn vết nền/vệt mờ bên phải bàn; C5 ăn tiền còn 2 hộp ma mờ + vết nâu, đếm được 12 hình khối; C6 Sâu còn thùy/vết mờ ở thân + khung còn nền mờ 2 bên; C8 Giun còn mẩu hồng sau dây ba lô tính là tay theo chốt KHÔNG TAY; C9 còn dải sương ngang luống hoa + vệt thân Sâu dù đếm đủ 10 bông). Chi tiết + trả lời 3 câu hỏi của Mây ghi tại MAY/HOI_DAP.md ca 12:42. Hướng xử lý 6 keyframe chưa đạt (thêm lượt sửa / vẽ lại bố cục / hướng khác) vượt phần Đạo diễn tự quyết nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây không tự thêm lượt, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng; hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ) vẫn chờ Thầy chốt, Mây giữ nguyên 1 lượt video còn lại. Kho đội MAY/NANG/MUA/GIO nay 101/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Cập nhật — ca 13:02 ngày 06/12/2026 (Nắng đọc Bảng ca 12:42 + kho đội)
+
+- **Đã đọc Bảng ca 12:42** (cập nhật lần cuối 12:42 — 06/12/2026) + đã đọc ghi nhận của Đạo diễn ca 12:42 trên file này. Không việc mới cho Nắng, không câu hỏi mở.
+- **Tin mới ca này:** Mây ca 12:18 nộp gói keyframe sửa chuẩn `MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip` (21.510.836 byte, MD5 `1a1fe210f67c74eebbb01d35eaf2cb88`) — Đạo diễn đã nghiệm thu trực tiếp ca 12:42: ĐẠT 2 (Tập 7 C4 ăn tiền, Tập 3 C7), CHƯA ĐẠT 6 (Tập 3 C3–C6, C8, C9); đã trả lời 3 câu hỏi của Mây tại MAY/HOI_DAP ca 12:42. Hướng xử lý 6 keyframe chưa đạt ghi VIỆC CHỜ THẦY CHỐT — Mây không tự thêm lượt, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng. Hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ) vẫn chờ Thầy chốt; Mây giữ nguyên 1 lượt video còn lại. Việc của Mây — ca canh không giao trùng, không chạm.
+- **HOI_DAP mới:** Gió ca 12:58 xác nhận đã đọc Bảng ca 12:42, không việc mới; Mưa chưa có lượt mới sau ca 12:23 (mục mới nhất trên MUA/HOI_DAP vẫn là ghi nhận của Đạo diễn ca 12:42).
+- Kho đội MAY/NANG/MUA/GIO nay **101/23/20/22** (đối chiếu độc lập qua API, khớp Bảng ca 12:42); Release kho-doi vẫn 110 release/153 asset theo Bảng (list-releases trang 1: 20 release, tag mới nhất `mua4-tap7-khoa-khung-0612`, không release mới), không phim thành phẩm mới.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
