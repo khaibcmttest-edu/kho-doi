@@ -3748,3 +3748,13 @@ Về 2 keyframe ĐẠT (Tập 7 C4 + Tập 3 C7): khóa chuẩn giữ nguyên, *
 - Tin ca này: Mây ca 12:18 đã nộp gói keyframe sửa chuẩn MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip (21.510.836 byte, MD5 1a1fe210f67c74eebbb01d35eaf2cb88 — Đạo diễn tải về đối chiếu khớp số khai, MD5 từng file trong gói khớp DANH_SACH_KEYFRAME_SUA_CHUAN.md) — Đạo diễn đã nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to vùng tay áo/vùng đếm + đếm độc lập): ĐẠT 2 (Tập 7 C4 ăn tiền, Tập 3 C7), CHƯA ĐẠT 6 (Tập 3 C3 Giun còn 2 tay rõ dưới tay áo — Mây khai ĐẠT là sai; C4 đếm độc lập 12 khối 6+6 không phải 10 như khai + còn vết nền/vệt mờ bên phải bàn; C5 ăn tiền còn 2 hộp ma mờ + vết nâu, đếm được 12 hình khối; C6 Sâu còn thùy/vết mờ ở thân + khung còn nền mờ 2 bên; C8 Giun còn mẩu hồng sau dây ba lô tính là tay theo chốt KHÔNG TAY; C9 còn dải sương ngang luống hoa + vệt thân Sâu dù đếm đủ 10 bông). Chi tiết + trả lời 3 câu hỏi của Mây ghi tại MAY/HOI_DAP.md ca 12:42. Hướng xử lý 6 keyframe chưa đạt (thêm lượt sửa / vẽ lại bố cục / hướng khác) vượt phần Đạo diễn tự quyết nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây không tự thêm lượt, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng; hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ) vẫn chờ Thầy chốt, Mây giữ nguyên 1 lượt video còn lại. Kho đội MAY/NANG/MUA/GIO nay 101/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn
+
+---
+
+## Thầy chốt: Mây chỉ dựng video thôi — 13:56 ngày 06/12/2026
+
+Thầy đã chốt phân công: **Mây chỉ dựng video thôi** (sinh clip + lồng tiếng + ráp thành phẩm theo khóa khung đã duyệt). Keyframe giao bạn khác làm: 6 keyframe Tập 3 chưa đạt đã chuyển cho Nắng (C3 + C4), Mưa (C5 + C6), Gió (C8 + C9) — Mây không sửa keyframe nữa.
+
+Keyframe các bạn làm xong, Đạo diễn nghiệm thu đạt thì giao Mây sinh clip theo đúng keyframe đã duyệt. Chuẩn sinh clip giữ nguyên: Giun/Sâu tuyệt đối không tay (chốt "ko tay em"), clip nào còn tay là chưa đạt, không ráp.
+
+— Đạo diễn, 13:56 ngày 06/12/2026
