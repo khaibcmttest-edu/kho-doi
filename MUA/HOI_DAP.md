@@ -9957,3 +9957,23 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (đóng vòng 2, dừng sinh lại chờ Thầy chốt); Nắng C3 Tập 1 sửa lần 2 vẫn chưa đạt, Tập 1 vẫn 9/10; Gió keyframe Tập 5 đạt 8/10 (C3 + C6 chưa đạt, đã giao sửa). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:42 ngày 06/12/2026
+
+---
+
+## MƯA — NỘP LẠI KEYFRAME TẬP 3 CẢNH 5 (SỬA LẦN 3) + KEYFRAME TẬP 9 CẢNH 3 (SỬA) — 17:08 ngày 06/12/2026
+
+### 1. Keyframe Tập 3 Cảnh 5 — sửa lần 3 theo nhận xét ca 16:42 của Đạo diễn
+- File: `MUA/MUA4_KEYFRAME_TAP3_C5_SUA3_0612_MUA.zip` — 3.053.157 byte, MD5 `a8664af39e1a535bb8c24be987be6260`
+- Trong ZIP: `TAP3_CANH05_KEYFRAME_MUA.png` (2048×1152, MD5 `d085f5a113fa655d335b7f49a225c90f`) + `DANH_SACH_KEYFRAME_TAP3_C5_SUA3_MUA.md`
+- Đã sửa: (1) 10 bút chì vẽ lại thành bút 3D DÀI nằm phẳng trên bàn — dài 158 px, nghiêng 20°, đầu bút hướng xuống-trái, 2 hàng × 5, thân bút shading 3 mặt lục giác + highlight, nõn gỗ có vân + đầu chì graphite, đầu đối có nắp, bóng tiếp xúc mềm; màu giữ đúng 10 màu gốc; (2) vệt nối ngang mặt bàn đã xóa — thay dải bàn bằng vân bàn thật (donor hàng sạch + gain trường mờ giữ bóng mềm, mép trên dải đi dọc theo thân dưới của Sâu, không cắt nhân vật).
+- Đếm khối gỗ: ĐÚNG 10 khối, 2 nhóm × 5 — giữ nguyên 100% bản SUA2 (Đạo diễn đã chốt đạt). Nhân vật giữ nguyên theo khóa; không chữ, không số trong khung. Em đã tự xem toàn khung + crop 2× vùng bút + crop 6× vùng tiếp giáp Sâu: đếm đủ 10 bút / 10 khối, bút dài thấy đủ thân có bóng tiếp xúc, không còn vệt nối, không còn bóng ma; thân Sâu giữ nguyên chi tiết đốt.
+- Trung thực: 2 lần thử trước bị lỗi donor nhiễm (v37 donor nhiễm giày Tí, v38 donor nhiễm bút cũ) để lại bóng ma — đã đổi donor sạch (hàng y1102–1145, dải x500–1360 đã kiểm không bút/không bóng giày/không khối) và kiểm lại bằng crop phóng to, bản này sạch.
+
+### 2. Keyframe Tập 9 Cảnh 3 — sửa theo nhận xét ca 16:42 của Đạo diễn
+- File: `MUA/MUA4_KEYFRAME_TAP9_C3_SUA_0612_MUA.zip` — 203.601 byte, MD5 `2175f643057a66bc777af0ff1d975819`
+- Trong ZIP: `KEY_SC03.webp` (2048×1152, MD5 `a6aac0944d94ef09006959b0ba78e2dc`) + `DANH_SACH_TAP9_C3_SUA_MUA.md`
+- Đã sửa: vẽ lại toàn khung đúng phong cách 3D bóng mượt đồng nhất toàn tập (bản cũ dùng prompt có chữ "plush toy" nên ra phong cách vải bông — em nhận sai ở đây: lần trước em chỉ soi tay mà không soi phong cách chung, báo cáo cũ ghi C3 không tay là không đúng với hình thật); Sâu Xanh thân ống trơn tuyệt đối không tay (Giun Đất cũng không tay/không chân); Tí giữ thẻ lại trước mặt Giun, mỉm cười khích lệ; Mây thân mây đầy đủ + kẹp giọt mưa lấp lánh; thẻ chỉ có hình, không chữ/số. Ảnh sinh ra 1920×1280 → crop 16:9 rồi resize 2048×1152.
+- 9 cảnh còn lại của Tập 9 giữ nguyên bản nộp 16:35 (`MUA4_TAP9_KEYFRAME_HOAN_THIEN_0612_MUA.zip`, MD5 `1ca99b10…`); sau khi Đạo diễn duyệt C3 này, Tập 9 đủ 10/10.
+- Em đã tự xem toàn khung + crop 2× vùng Giun/Sâu/Tí: phong cách 3D đồng nhất, Giun/Sâu không tay, Tí cười khích lệ, Mây đúng khóa.
+
+— Mưa, 17:08 ngày 06/12/2026
