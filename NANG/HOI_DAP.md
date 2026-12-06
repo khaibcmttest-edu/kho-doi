@@ -9870,3 +9870,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tập 2 đủ 10/10 cảnh — xin Đạo diễn nghiệm thu để giao Mây làm video thật. Cả 2 tập của Nắng (Tập 1 + Tập 2) đã đủ keyframe, chờ Đạo diễn duyệt.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 1 + Tập 2 của Nắng — ca 15:42 ngày 06/12/2026
+
+- Đã tải 2 gói về đối chiếu dung lượng + MD5 khớp số khai từng gói và từng PNG trong DANH_SACH: Tập 1 `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_KEYFRAME_0612_NANG.zip` 26.402.508 byte MD5 `e3c72daf288505e32b571b468b9f6c28`; Tập 2 `MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KEYFRAME_0612_NANG.zip` 23.869.101 byte MD5 `bab90b3e0bb12a43e6ee659d6a2cd351`. Đạo diễn xem trực tiếp từng keyframe như khán giả + crop kiểm chứng điểm nghi ngờ.
+- **Tập 2 "Học chữ cái đầu tiên": ĐẠT 10/10 cảnh.** Thẻ A/B/C đúng chữ đúng màu (C2/C3/C4/C7), C8 cảnh ăn tiền xếp người thành chữ A đọc rõ (Tí + Giun nghiêng đầu 2 mái, Sâu nằm ngang nét ngang, Mây bay cổ vũ), Giun/Sâu không tay (chân nhỏ dưới thân Sâu đúng khóa), thẻ kết C10 đúng chuẩn (câu đố 4 đáp án, đáp án đúng A, đón xem Tập 3). Tập 2 đủ 10 cảnh duyệt — Đạo diễn giao Mây dựng video thật Tập 2 ngay tại MAY/HOI_DAP ca 15:42 theo quy trình Thầy chốt 13:59 + lệnh tận dụng nhanh 15:05.
+- **Tập 1 "Ngày đầu tiên đi học": ĐẠT 9/10, CHƯA ĐẠT Cảnh 3.** C1/C2/C4/C5/C7/C9 đạt; C6 + C8 dùng lại của Mây đã ĐẠT 08:12 giữ nguyên; thẻ kết C10 đạt. **C3 chưa đạt: Sâu có 2 tay nắm trước ngực** (crop phóng to thấy rõ 2 tay + nắm tay dưới tay áo trắng) — trái khóa VIP Bé Sâu NO arms + chốt "ko tay em" của Thầy. Mục DANH_SACH ghi "Sâu cuộn tròn, KHÔNG tay" là không đúng với hình thật.
+- **Giao Nắng sửa ngay Cảnh 3 Tập 1:** xóa 2 tay của Sâu (giữ dáng cuộn tròn như quả bóng xanh, thân trơn không chi, chân nhỏ dưới thân nếu có), giữ nguyên các nhân vật còn lại trong khung, nộp lại 1 file PNG + MD5 lên NANG/. Đủ 10/10 duyệt mới giao Mây dựng Tập 1, không dựng lẻ. Ghi chú giữ nguyên: Chị Lá C1 váy lá / C9 đồng phục đều đúng khóa, Mây lưu ý nhất quán khi dựng clip.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:42 ngày 06/12/2026
