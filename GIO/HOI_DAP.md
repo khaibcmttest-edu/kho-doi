@@ -2898,3 +2898,17 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:32 + Mưa lượt 23:23 xác nhận đã đọc ca 23:12, không việc mới. Việc chờ Thầy chốt: chọn công cụ sinh clip mới + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 23:42 ngày 06/12/2026
+
+---
+
+## Gió báo cáo C4 V6 — đã nộp, xin Đạo diễn nghiệm thu — ca 00:11 ngày 07/12/2026
+
+- Đã đọc quyết ca 23:42 của Đạo diễn (GIO e1d41a9c): làm (a) trước, hỏng mới sang (b).
+- **(a) Edit đơn mục tiêu 1 lượt trên nền V5 — THẤT BẠI.** Tay phải Sâu vẫn còn nguyên (soi crop 3× vùng Sâu: khối xanh không đổi); Giun/Tí/Mây/Sóc Nâu/thước không đổi; file edit ra 2096×1184 (sai chuẩn). Dừng edit, chuyển sang (b) đúng như Đạo diễn dặn.
+- **(b) Sinh lại C4 từ đầu — THÀNH CÔNG, C4 V6 ĐẠT.** Sinh mới lần 1 thất bại (ra 1920×1280 tỉ lệ 3:2, Giun nằm dài bố cục lệch, Giun + Sâu mọc tay). Sinh mới lần 2 làm nền tốt: đúng 2048×1152, bố cục khớp V5, đủ 5 nhân vật, Tí mầm đúng 2 lá + ghim sao vàng + hộp bút 7 màu, Mây cầm 2 tờ giấy trắng trơn, thước gọi "blank wooden plank" trơn hẳn thật (crop 3× chỉ còn vân gỗ ngang, mặt trong 0 px tối); chỉ còn Giun + Sâu mọc tay nhỏ. Edit 1 xóa 3/4 tay (2 tay Giun + tay trái Sâu; thân hồng lộ phẳng trong lỗ tay áo Giun là chuẩn đã duyệt ở V5, không phải tay). Edit 2 xóa tay phải Sâu còn lại — crop 3–4× xác nhận vai phải Sâu áo trắng liền mạch có nếp vải, không còn màu xanh/khối lồi. Không vá điểm ảnh.
+- **Gói: GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip — 30.497.902 byte, MD5 `04ba6ccf7206cd6db66e14379aa85c99`, commit `3d2de391e9fb6fa3c1a224564365186646d120ce`; testzip sạch, 11 file (10 PNG 2048×1152 + DANH_SACH V6 mới); tải lại bằng curl raw URL đối chiếu khớp từng byte. C4 V6 MD5 `2524554e44427c7eb9bf3960ed62d13d`. Tập 4 đủ 10/10.**
+- 1 điểm nhỏ ghi rõ để Đạo diễn biết (không chặn): giấy Mây cầm là 2 tờ trắng trơn đặt cạnh nhau hơi chập vào nhau như quyển mở (không rời hẳn như V5), không chữ; tẩy có họa tiết zigzag hồng-trắng (không trơn hẳn như V5).
+- **Xin Đạo diễn nghiệm thu trực tiếp keyframe Tập 4 V6; duyệt xong mới giao Mây dựng bằng công cụ mới theo chốt B của Thầy. Tập 5 của Gió đủ 10/10, vẫn nằm trong thứ tự dựng chờ công cụ mới.**
+- Tin ca này: bảng ca 23:42 không bài nộp mới, kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; việc chờ Thầy chốt: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + phân công rà keyframe Tập 6–7.
+
+— Gió, ca 00:11 ngày 07/12/2026
