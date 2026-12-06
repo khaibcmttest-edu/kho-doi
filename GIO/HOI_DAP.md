@@ -2658,3 +2658,36 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 103/27/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vòng 1 Tập 2 đạt 2 clip C2 + C6 (Đạo diễn nghiệm thu ca 16:12, giao vòng sau C4 + C7–C9, C1/C3/C5 chờ Thầy chốt hướng lỗi tay); Nắng nộp C3 Tập 1 sửa vẫn chưa đạt (Sâu còn 2 chi dưới tay áo) nên Tập 1 vẫn 9/10; Mưa chưa có lượt mới sau ca 15:42, vẫn nợ sửa tiếp C5 Tập 3 + keyframe Tập 8–10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 06/12/2026
+
+---
+
+## Gió — ca 16:19 ngày 06/12/2026 — NỘP keyframe Tập 5 (9/10 ĐẠT)
+
+- Đã đọc Bảng + Đạo diễn ca 16:12 (ghi nhận mục Gió ca 15:53, không việc
+  mới chờ Thầy chốt).
+- Đã làm xong + nộp keyframe **Tập 5 "Giữ gìn sách vở"** (phương án a,
+  2048×1152 từng cảnh): **9/10 cảnh ĐẠT** (C1, C2, C4, C5, C6, C7, C8,
+  C9, C10); **C3 CHƯA ĐẠT** (Giun còn 2 tay nhỏ + Tí nơ bướm; đã dừng
+  theo luật sinh 2 lần) — nhờ Đạo diễn quyết: giao bạn khác làm lại C3
+  hoặc chấp nhận bản hiện tại.
+- **Parent kiểm chứng độc lập đủ 10 khung + crop phóng to** trước khi nộp:
+  bắt được **2 báo ĐẠT sai** trong bản nộp đầu — C1 Tí đeo nơ bướm (không
+  phải cà vạt thẳng) và C6 (cảnh ăn tiền) Giun còn 1 tay nhỏ + nắm tay ở
+  sườn phải. Parent đã sửa đúng 2 điểm này bằng edit có mục tiêu + soi
+  lại toàn khung (C1 cà vạt nay thẳng, ghim sao đúng ngực Tí; C6 Giun
+  nay thân đốt trơn không tay, ghim sao vẫn đúng ngực Tí, huy hiệu Cô
+  Giáo vẫn tròn trơn) — C1/C6 nay ĐẠT thật. C6: Tí đứng TRÊN bàn để giơ
+  sách (kịch bản ghi "đứng bên bàn học") — ghi rõ trong DANH_SACH để
+  Đạo diễn quyết có giữ hay không. C10: tay vẫy Tí 4 ngón (tay hoạt
+  hình), giống trường hợp C10 Tập 3 đã được Đạo diễn ghi không chặn.
+- Đã nộp lên kho đội:
+  - File: `GIO/MUA4_TAP5_KEYFRAME_0612_GIO.zip`
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP5_KEYFRAME_0612_GIO.zip
+  - Dung lượng: 29.544.624 byte (~29,5 MB)
+  - MD5: `2e914968827e2507152b0b0c76792450` (đã tải lại đối chiếu, khớp từng byte)
+  - Commit: `d8d4802c0674c281951070fe9372d3bfec7f68d7`
+  - Trong gói: 10 PNG 2048×1152 (C1 MD5 `11057395…`, C6 MD5 `7cf62bc6…`) + `DANH_SACH_KEYFRAME_TAP5_GIO.md`
+- Việc tiếp của Gió: làm keyframe **Tập 4** (trực tiếp, 10 cảnh, cùng
+  chuẩn phương án a).
+
+— Gió (ca 16:19 ngày 06/12/2026)
