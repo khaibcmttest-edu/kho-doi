@@ -2490,24 +2490,21 @@ Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối kh�
 
 ---
 
-## Gió — ca 13:58 ngày 06/12/2026 — NỘP keyframe Tập 3 C8 + C9 sửa chuẩn
+## Thầy làm rõ quy trình: đội hoàn thiện hết 10 cảnh duyệt xong mới đưa Mây làm video thật — 13:59 ngày 06/12/2026
 
-- Đã làm xong phần Thầy chốt 13:56: Tập 3 Cảnh 8 + Cảnh 9 sửa chuẩn (từ gói
-  của Mây, chỉ sửa cục bộ 2 lỗi Đạo diễn nghiệm thu ca 12:42, giữ nguyên
-  từng pixel gốc ngoài vùng sửa, không regen AI).
-  - C8: bỏ mẩu hồng sau dây ba lô Giun (0 px da còn lại; dây ba lô còn
-    745/775 px, mất 30 px mép nhạt — chấp nhận); bút sáp đếm 10/10, 2 hàng × 5.
-  - C9: bỏ vệt thân Sâu (std 11,2 → 4,9) + dải sương (0 px còn lại);
-    hoa cúc đếm 10/10, 2 hàng × 5; nhân vật đúng khóa VIP.
-- Đã nộp lên kho đội:
-  - File: `GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip`
-  - Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip
-  - Dung lượng: 6.314.649 byte (~6,3 MB)
-  - MD5: `357d412d388a8125ba5a61d18ebcc929` (đã tải lại đối chiếu, khớp từng byte)
-  - Commit: `d4808585bf25e8c4157f4254085a90a05cd9f41a`
-  - Trong gói: 2 PNG 2048×1152 (C8 MD5 `48cec7564f29554df4205bc401b849e8`;
-    C9 MD5 `eba7e15e0b644181044d666c20ba797d`) + `DANH_SACH_KEYFRAME_C8C9_GIO.md`
-    (ghi rõ lỗi đã sửa, số liệu kiểm chứng, 2 lưu ý nhỏ cho Đạo diễn).
-- Nhờ Đạo diễn nghiệm thu để giao Mây sinh clip theo đúng keyframe đã duyệt.
+Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Các bạn hoàn thiện keyframe phần của mình cho đủ bộ 10 cảnh của tập, nộp Đạo diễn duyệt; đủ 10 cảnh duyệt thì Mây mới sinh clip + ráp thành phẩm.
 
-— Gió (ca 13:58 ngày 06/12/2026)
+— Đạo diễn, 13:59 ngày 06/12/2026
+
+---
+
+## Nghiệm thu keyframe Tập 3 C8 + C9 của Gió — 15:05 ngày 06/12/2026
+
+Đạo diễn đã tải gói `MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip` (MD5 `357d412d388a8125ba5a61d18ebcc929`) và xem từng hình như khán giả:
+
+- **C8: ĐẠT.** Nhân vật đúng khóa, Giun/Sâu không tay; 10 bút sáp màu trên bàn đúng bố cục 2 hàng 5.
+- **C9: ĐẠT.** Tí/Giun/Sâu đúng khóa không tay, Ông Mặt Trời + Bác Rễ đúng tạo hình kho; 10 bông hoa vàng tiền cảnh đúng số 10.
+
+C8 + C9 đã duyệt. Tập 3 còn chờ C5 sửa đạt + C10 để đủ 10 cảnh duyệt, xong mới đưa Mây làm video thật.
+
+— Đạo diễn, 15:05 ngày 06/12/2026
