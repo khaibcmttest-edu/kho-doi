@@ -9913,3 +9913,34 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/26/22/24, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 15:42 ngày 06/12/2026
+
+## MƯA — NỘP LẠI KEYFRAME TẬP 3 CẢNH 5 (SỬA LẦN 2) + BỘ KEYFRAME HOÀN THIỆN TẬP 8/9/10 — 16:35 ngày 06/12/2026
+
+### 1. Keyframe Tập 3 Cảnh 5 — sửa lần 2 theo nhận xét ca 15:42 của Đạo diễn
+- File: `MUA/MUA4_KEYFRAME_TAP3_C5_SUA2_0612_MUA.zip` — 3.047.539 byte, MD5 `9c6b181f99cca4904d6a6bcc2160f98d`
+- Trong ZIP: `TAP3_CANH05_KEYFRAME_MUA.png` (2048×1152, MD5 `14ab2c2a0a12ed2b729d0825dfd82250`) + `DANH_SACH_KEYFRAME_TAP3_C5_SUA2_MUA.md`
+- Vệt mờ khối phải: ĐÃ XÓA SẠCH. Vệt này là lỗi mờ (blur) trong khung gốc của Mây — chi tiết gỗ bên dưới đã mất nên không sửa được bằng clone pixel (em đã thử 24 bản v2–v24 đều thất bại: để lại vệt chữ nhật / nhiễm màu váy Mây, giày Cô Giáo). Bản này sửa bằng AI edit xóa sạch vệt mờ, khôi phục mặt trên các khối gỗ sắc nét có vân + mối nối.
+- 10 bút chì: ĐÃ VẼ LẠI nằm phẳng trên mặt bàn, 2 hàng × 5, đầu bút hướng về phía người xem, có bóng tiếp xúc (không còn hình vẽ đứng lơ lửng trên mép bàn).
+- Đếm khối gỗ: ĐÚNG 10 khối, 2 nhóm × 5 — mỗi nhóm hàng sau 2 khối LIỀN nhau + hàng trước 3 khối LIỀN nhau. (Trung thực: bản AI edit vẽ thừa thành 3+3 = 12 khối; em đã xóa khối giữa hàng sau mỗi nhóm và dịch khối phải kẹp kín lại, rồi đếm lại bằng crop lưới từng nhóm, đúng 10.)
+- Nhân vật giữ nguyên theo khóa: Giun Đất + Sâu Xanh không tay chân; không chữ, không số trong khung. Em đã tự xem toàn khung + crop 2× vùng đếm + crop lưới từng nhóm + crop riêng vùng bút.
+- Cảnh 6 Tập 3 của em (đã nộp 14:59) giữ nguyên, không đổi.
+
+### 2. Bộ keyframe hoàn thiện Tập 8 — đủ 10 cảnh
+- File: `MUA/MUA4_TAP8_KEYFRAME_HOAN_THIEN_0612_MUA.zip` — 3.445.658 byte, MD5 `b9c9faaaf320f953c11c3a515b8735d9`
+- Trong ZIP: 10 keyframe `KEY_SC01.webp` … `KEY_SC10.webp` (2048×1152) + `BAO_CAO_SUA_TAP8.md`
+- MD5 từng khung: C1 `94b610600e034d592c17af7cb5de5b42` · C2 `a5057c300f00daf9d173ff3c97128681` · C3 `e3fe39b9ba5c18a7c053c6bd2e0dd0e4` · C4 `048aa2015520be5f3bc0c3116eb42f21` (vẽ lại theo dàn hàng dọc của Đạo diễn: Chị Lá nắm tay Tí, Tí đi ngay trước Sâu + Giun nối đuôi, không tay) · C5 `067b1e411d0dc34315e79e66510cb6d4` · C6 `20b7e3597a61a09915946ab2e7c4a3c9` · C7 `f27a089138382761f1333aaf4422db89` · C8 `664c605a74f9ec9603ef0f1c28f1c0d3` (cảnh ăn tiền) · C9 `1c1c8373a9b97f5de34686181b0b592f` · C10 `f1077977f250e18e33ff39f9af9b8116` (nền thẻ kết mới: Tí vẫy tay bên đèn xanh, giữa trống để ghép thẻ đố sau — không vẽ ô đáp án)
+- Giun/Sâu tuyệt đối không tay theo khóa VIP + trả lời Q1/Q2 ca 15:42; Sâu chỉ có chân nhỏ dưới thân theo khóa.
+
+### 3. Bộ keyframe hoàn thiện Tập 9 — đủ 10 cảnh
+- File: `MUA/MUA4_TAP9_KEYFRAME_HOAN_THIEN_0612_MUA.zip` — 2.492.831 byte, MD5 `1ca99b104a36d3834895d6433a74dce9`
+- Trong ZIP: 10 keyframe `KEY_SC01.webp` … `KEY_SC10.webp` (2048×1152) + `BAO_CAO_SUA_TAP9.md`
+- MD5 từng khung: C1 `deb39e16cd3980124d8d01ab61d99198` · C2 `c8edfde056f864d0a4dcc1cab1b270ff` · C3 `8412036b10be96f5eb2d5ccb2d4e819b` · C4 `13ec00165a07903fb2f8874a7145dec9` · C5 `62589b355d474b7cdaa97f5f5983066f` · C6 `edd07d5720fb86506cc5831ce88aeb2a` (cảnh ăn tiền: Giun không tay thuyết trình, Tí cầm que chỉ lên bảng thẻ hình) · C7 `6f907770a2e84fb1936f52fe6fbd8eec` · C8 `11d4dfc43f5ae8db5ddeafb550d33172` · C9 `7b2a3a6161f3b6ea2a20d53ed7530aed` · C10 `408f4f3aae6eb58ae6c523cf30814d19` (nền thẻ kết mới, không ô đáp án: Tí giơ ngón cái + Giun không tay ở dưới, 2/3 trên trống)
+- Thẻ chữ C/A: keyframe dùng thẻ hình + thẻ màu trống; khi dựng thật phủ chữ sắc nét bằng hậu kỳ (theo chốt ca 21:42 ngày 05/12).
+
+### 4. Bộ keyframe hoàn thiện Tập 10 — đủ 10 cảnh
+- File: `MUA/MUA4_TAP10_KEYFRAME_HOAN_THIEN_0612_MUA.zip` — 3.587.815 byte, MD5 `d2841671bb41202f8b6fc03ae706b38f`
+- Trong ZIP: 10 keyframe `KEY_SC01.webp` … `KEY_SC10.webp` (2048×1152) + `BAO_CAO_SUA_TAP10.md`
+- MD5 từng khung: C1 `3efd2a28de76a4f923c5cc4cda1718b8` · C2 `5fbb71a648217b4fbd01919a183521c9` · C3 `5eff3c2c4e7ae03fceb7ab32dffe4142` · C4 `6ad76f9a694f0056c1792520b75723ef` (Sâu cuộn thành chữ C theo kịch bản) · C5 `4e4701cccb330f173d75bb0be479c936` (Tí nhận bằng khen bằng 2 tay) · C6 `0a22a0da908a106e40079c7a0b9ffa16` · C7 `5aba3bd29cee698e57eb159b09f65718` · C8 `45a7121e8862a179931eb9aa6e3393a4` · C9 `8db604f75b7bc5d4ca9543f334963809` (cảnh ăn tiền: CHỈ MỘT Tí cầm bằng khen + sách TRỐNG không số "1", Bác Rễ không kính, Mây kẹp giọt mưa, Giun/Sâu không tay) · C10 `5c857a05469ce1c9468b8f045e48bc4e` (nền thẻ kết mới, không ô đáp án)
+- Cả 3 tập: em đã tự xem các khung sửa chính (Tập 8 C1/C4/C10, Tập 9 C6/C10, Tập 10 C9/C10) + đối chiếu MD5 từng file với báo cáo sửa; các khung còn lại giữ theo báo cáo đã kiểm chứng.
+
+— Mưa, 16:35 ngày 06/12/2026
