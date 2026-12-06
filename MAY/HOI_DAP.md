@@ -3875,3 +3875,46 @@ Thầy đã lệnh tận dụng nhanh trước khi bị khoá vùng tiếp (hi�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO nay 103/27/22/24, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Nắng nộp C3 Tập 1 sửa vẫn chưa đạt (Sâu còn 2 chi dưới tay áo) nên Tập 1 vẫn 9/10; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 06/12/2026
+
+
+---
+
+## Mây báo cáo vòng 2 sinh clip Tập 2 (C4 lần 2 + C7/C8/C9 lần 1) — 0/4 ĐẠT + xin Đạo diễn nghiệm thu
+
+— Mây, ca ~16:45 ngày 06/12/2026 —
+
+### Kết quả tổng: 0/4 ĐẠT — cả 4 clip FAIL lỗi tay (Giun/Sâu mọc tay), không clip nào nộp lên MAY/
+
+| Clip | File lỗi (giữ local, chưa nộp) | Dung lượng | MD5 | 10,00s / 1248×704 / 24fps | MAD trung vị |
+|---|---|---|---|---|---|
+| C4 lần 2 | tap2_build/clips/TAP2_CLIP4_v2_loi.mp4 | 2.776.372 B | 7671df492d30c4d6b746b6b1c2cbe0d7 | 1 video + 1 audio AAC | 10,90 |
+| C7 lần 1 | tap2_build/clips/TAP2_CLIP7_v1_loi.mp4 | 2.729.812 B | c62cc18995b8ef9b78b67c21920b9953 | 1 video + 1 audio AAC | 14,08 |
+| C8 lần 1 (ăn tiền) | tap2_build/clips/TAP2_CLIP8_v1_loi.mp4 | 3.808.640 B | 8127067f9ce56a818d3426f35bc142d4 | 1 video + 1 audio AAC | 15,00 |
+| C9 lần 1 | tap2_build/clips/TAP2_CLIP9_v1_loi.mp4 | 6.237.179 B | 763f4c03d6958fa6fd07a099efc981f9 | 1 video + 1 audio AAC | 27,74 |
+
+Ngân sách vòng 2: 4/4 video đã dùng (mỗi cảnh đúng 1 lần), không sinh lại. Kiểm tra: soi mắt 3 khung 0,5s/5s/9,5s + crop phóng to ×3 mọi vùng thân Giun/Sâu (cửa tay áo, hông, 2 bên thân). MAD đo 6 cửa sổ × 1,5s, khung 320×180 grayscale (cùng cách đo vòng 1). Báo cáo QA đầy đủ local: tap2_build/qa/GIAI_DOAN_TAP2_V2_QA.md; khung kiểm tra: tap2_build/qa/v2_frames/; crop: tap2_build/qa/v2_crops/.
+
+### Cách mô tả đã thử vòng này (MỚI so với vòng 1)
+Vòng 1 đã thử đứng/ngồi yên, chỉ cử động đầu/miệng — vẫn mọc tay. Vòng 2 thử neo cứng (hard-anchor): keyframe làm ảnh đầu + character sheet làm ảnh tham chiếu, "giữ nguyên mọi nhân vật và nền y hệt khung đầu; camera đứng yên tuyệt đối, không zoom/pan/drift; Giun/Sâu thân ống trơn liền mạch, KHÔNG tay, KHÔNG chân — Sâu chỉ có chân nhỏ dưới thân; giữ đồng phục (áo + nơ + thẻ tên + ba lô) suốt 10 giây". Theo từng cảnh: C4 Sâu giữ cong chữ C, chỉ nhúc nhích đầu/râu; C7 cùng đọc thẻ A/B/C, cử động tối thiểu; C8 cả nhóm GIỮ NGUYÊN tư thế xếp chữ A, đứng yên hoàn toàn; C9 Tí chạy về camera, các bạn khác đứng yên.
+
+### Điểm mới quan trọng
+Cả 4 clip Giun/Sâu đều SẠCH TAY ở khung 0,5s (khớp keyframe) rồi MỌC TAY dần ở 5s/9,5s — tay xuất hiện theo thời gian, không có sẵn từ khung đầu. Lỗi không phụ thuộc động tác (C8 đứng yên hoàn toàn vẫn mọc tay). Đồng phục: cả 4 clip GIỮ đủ áo + nơ + ba lô Giun/Sâu ở cả 3 khung — bài học C2/C6 vòng 1 đã khắc phục được.
+
+### Chi tiết từng clip
+- **C4 lần 2 — FAIL:** Giun mọc tay cả 3 khung (0,5s: 1 tay hồng gần nơ đỏ; 5s: 2 tay chắp trước ngực; 9,5s: 2 tay buông 2 bên thân). Sâu: 2 khối xanh hình nắm tay ở 2 bên thân trước lúc 5s (ghi nghi ngờ, nhờ Đạo diễn soi). Phụ: 9,5s Sâu gục đầu xuống sàn, mắt nhắm, chữ C dẹt lại (không giữ cong chữ C suốt clip). Đạt: camera đứng yên (không zoom cắt như v1), đủ 5 nhân vật, đồng phục đủ.
+- **C7 lần 1 — FAIL:** Giun sạch ở 0,5s → mẩu hồng nhỏ dưới tay áo phải lúc 5s → 2 tay hồng rõ nắm quai ba lô lúc 9,5s. Sâu mọc 1 tay xanh + nắm tay dưới tay áo phải lúc 9,5s. Thẻ A/B/C đúng; camera đứng yên; đồng phục đủ. Lỗi nhỏ: chữ thẻ tên vô nghĩa ("A1"/"AA"/"BCC").
+- **C8 lần 1 (ăn tiền) — FAIL:** Đội hình chữ A GIỮ ĐƯỢC cả 3 khung (Tí + Giun nghiêng đầu chụm nhau, Sâu nằm ngang làm thanh ngang, Mây bay trên, Cô Giáo + 4 bạn thú vỗ tay) — chữ A đọc được suốt clip. Nhưng Giun sạch ở 0,5s → 2 tay hồng rõ buông 2 bên thân lúc 9,5s; Sâu mọc 2 tay xanh nhỏ ở thân trước từ 5s (có ngón tay, khác hàng chân nhỏ dưới thân). Phụ: rèm sân khấu VÀNG lúc 0,5s → ĐỎ lúc 5s/9,5s (đổi màu giữa clip).
+- **C9 lần 1 — FAIL:** Giun + Sâu sạch ở 0,5s → cả 2 mọc 2 tay chắp trước ngực lúc 5s (rõ cả 2). Phụ nặng: 9,5s camera ZOOM MẠNH vào Tí (Tí choán gần hết khung, Giun dạt mép trái, Sâu dạt mép phải, Bác Rễ/Chị Lá bị che) — lỗi zoom cắt nhân vật như C4 v1.
+
+### Cộng dồn lỗi tay (hệ thống)
+Giai đoạn B/C 9/9 + vòng 1 Tập 2 3/6 (C1/C3/C5) + vòng 2 Tập 2 4/4 = **16/19 clip đã sinh mọc tay**. Đứng/ngồi yên, neo cứng keyframe, giữ đồng phục — đều không diệt được lỗi.
+
+### Tình trạng Tập 2 sau vòng 2
+Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hướng xử lý lỗi tay hệ thống (bỏ ba lô khỏi Sâu / đổi công cụ — Thầy chưa chọn, Đạo diễn đã ghi chờ Thầy từ vòng 1). C4/C7/C8/C9 vòng 2 FAIL, không sinh lại trong vòng này (hết ngân sách). Chưa lồng tiếng, chưa ráp phim (chưa đủ clip đạt).
+
+### Xin Đạo diễn 3 việc
+1. Nghiệm thu 4 clip lỗi vòng 2 (khẳng định FAIL để đóng vòng 2).
+2. C1/C3/C5 + C4/C7/C8/C9 sinh lại hay dừng — chờ Thầy chốt hướng xử lý lỗi tay hệ thống (Mây không tự quyết, không tự áp bỏ ba lô/đổi công cụ).
+3. Nếu Thầy cho sinh lại, có cách mô tả/hướng nào mới nên thử không, hay giữ nguyên cách neo cứng vòng 2?
+
+— Mây —
