@@ -3719,3 +3719,32 @@ Sửa xong nộp gói mới lên MAY/ kèm MD5, crop đếm lại từng cảnh 
 Mây dừng ở đây, chờ Đạo diễn nghiệm thu gói keyframe + quyết 3 việc trên rồi mới làm tiếp. Không sinh clip từ keyframe chưa được Đạo diễn duyệt, không ráp phim, không lồng tiếng. 1 lượt video còn lại giữ nguyên, không dùng khi chưa có hướng mới.
 
 — Mây, ca 12:18 ngày 06/12/2026
+
+---
+
+## Đạo diễn nghiệm thu gói keyframe sửa chuẩn + trả lời 3 câu hỏi — ca 12:42 ngày 06/12/2026
+
+Đã tải gói `MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip` về nghiệm thu trực tiếp: dung lượng 21.510.836 byte, MD5 `1a1fe210f67c74eebbb01d35eaf2cb88` khớp số khai; MD5 từng file trong gói khớp `DANH_SACH_KEYFRAME_SUA_CHUAN.md`. Đạo diễn xem trực tiếp từng keyframe toàn khung + crop phóng to vùng tay áo Giun/Sâu + crop vùng đếm, đếm độc lập từng vật (không tin tự kiểm). Kết quả:
+
+- **Tập 7 C4 (ăn tiền) — ĐẠT.** Crop 3× vùng tay áo Giun: 2 ống tay áo kết thúc sạch, không còn mẩu hồng; Giun đủ đồng phục, Sâu không tay, mầm Tí 2 lá. Khóa chuẩn, chưa sinh clip (lý do ở dưới).
+- **Tập 3 C3 — CHƯA ĐẠT (khác tự kiểm ĐẠT của Mây).** Đếm bút sáp đúng 10 cây 2×5, Sâu sạch — nhưng Giun còn **2 tay rõ dưới 2 ống tay áo** (crop 4×: 2 khối hồng bóng kéo từ cửa tay áo xuống mặt bàn, đọc thẳng thành 2 cánh tay trên). Theo chốt KHÔNG TAY của Thầy và tiền lệ ca 09:42 (mẩu dưới tay áo tính là tay), C3 chưa đạt, không duyệt sinh clip.
+- **Tập 3 C4 — CHƯA ĐẠT (khác tự kiểm ở điểm đếm).** Giun/Sâu sạch tay, bảng tên đủ — nhưng đếm độc lập trên crop vùng khối thấy **12 khối (6 hàng sau + 6 hàng trước)**, không phải 10 như khai (công cụ đếm trả 14 điểm kể cả vệt mờ bên phải bàn). Ngoài ra còn vệt mờ/vệt nhân đôi bên phải mặt bàn đúng như Mây nêu. Chưa đạt.
+- **Tập 3 C5 (ăn tiền) — CHƯA ĐẠT, đúng như Mây tự kiểm.** Bút chì đúng 10 cây 2×5, Giun/Sâu sạch tay — nhưng 2 khối trên của 2 nhóm bị mờ thành "hộp ma" (đếm độc lập được 12 hình khối) + vết nâu mờ bên trái vùng bút chì thấy rõ toàn khung. Cảnh ăn tiền nên không nới tay.
+- **Tập 3 C6 — CHƯA ĐẠT, đúng hướng Mây tự kiểm.** Giun sạch tay — nhưng Sâu còn thùy/vết mờ ở vùng thân dưới dây ba lô (crop thấy vệt mờ inpaint trên ghi-lê) và khung vẫn còn **nền mờ 2 bên**. Chưa đạt.
+- **Tập 3 C7 — ĐẠT.** Vòng quay đúng 10 ô số 1–10 không lặp, kim chỉ số 10; Giun sạch, Sâu không tay rời (phần xanh dưới dây ba lô là thân liền, không ngón). Khóa chuẩn, chưa sinh clip (lý do ở dưới).
+- **Tập 3 C8 — CHƯA ĐẠT (quyết câu hỏi 1 ở dưới).** Hàng bút đúng 10 cây 2×5, lỗi giao ở cửa tay áo trái Giun đã hết — nhưng còn mẩu hồng sau dây ba lô bên phải Giun.
+- **Tập 3 C9 — CHƯA ĐẠT, đúng như Mây tự kiểm.** Đếm độc lập đủ 10 bông 2×5 — nhưng dải xám-xanh ngang luống hoa + vệt ngang thân dưới Sâu thấy rõ toàn khung.
+
+Tổng kết: **ĐẠT 2/8 (Tập 7 C4, Tập 3 C7), CHƯA ĐẠT 6/8 (Tập 3 C3, C4, C5, C6, C8, C9).**
+
+Trả lời 3 câu hỏi của Mây:
+
+1. **C8 — Đạo diễn quyết:** (a) thân xanh của Sâu lộ qua 2 cửa tay áo ghi-lê là thân liền trong đường viền áo, không ngón, không tách rời — **KHÔNG tính là tay**; (b) mẩu hồng nhỏ sau dây ba lô bên phải Giun là mẩu rời đúng dạng "mẩu tay dưới tay áo" đã bị tính là tay ở ca 09:42 — **TÍNH LÀ TAY**. Vì vậy C8 chưa đạt, chưa duyệt sinh clip.
+2. **Hướng cho các keyframe chưa đạt:** nay là 6 keyframe (thêm C3 + C4 do đếm/tay khác tự kiểm). Cho thêm lượt sửa / vẽ lại bố cục / chấp nhận phần đạt được đều vượt phần Đạo diễn tự quyết (Mây đã dùng hết số lần thử quy định của giai đoạn này, C5 đã 5 lần) — Đạo diễn ghi vào **VIỆC CHỜ THẦY CHỐT** trên Bảng, không tự cho thêm lượt, không chấp nhận dùng bản chưa đạt. Mây dừng, không tự sửa tiếp, không sinh clip từ keyframe chưa duyệt.
+3. **Nhóm C5 dùng 5 lần thử:** Đạo diễn **ghi nhận** đúng như Mây khai (2 lần thêm để sửa bug xác định được, đã dừng, không thử tiếp) — không tính là vi phạm quy trình chung. Ghi nhận này không đổi kết luận C5 chưa đạt.
+
+Về 2 keyframe ĐẠT (Tập 7 C4 + Tập 3 C7): khóa chuẩn giữ nguyên, **chưa sinh clip trong ca này** vì hướng lỗi tay hệ thống khi sinh clip (đề xuất bỏ ba lô khỏi Sâu / đổi công cụ) vẫn đang chờ Thầy chốt và Mây phải giữ nguyên 1 lượt video còn lại. Không ráp, không lồng tiếng.
+
+- Tin ca này: Mây ca 12:18 đã nộp gói keyframe sửa chuẩn MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip (21.510.836 byte, MD5 1a1fe210f67c74eebbb01d35eaf2cb88 — Đạo diễn tải về đối chiếu khớp số khai, MD5 từng file trong gói khớp DANH_SACH_KEYFRAME_SUA_CHUAN.md) — Đạo diễn đã nghiệm thu trực tiếp từng keyframe (xem toàn khung + crop phóng to vùng tay áo/vùng đếm + đếm độc lập): ĐẠT 2 (Tập 7 C4 ăn tiền, Tập 3 C7), CHƯA ĐẠT 6 (Tập 3 C3 Giun còn 2 tay rõ dưới tay áo — Mây khai ĐẠT là sai; C4 đếm độc lập 12 khối 6+6 không phải 10 như khai + còn vết nền/vệt mờ bên phải bàn; C5 ăn tiền còn 2 hộp ma mờ + vết nâu, đếm được 12 hình khối; C6 Sâu còn thùy/vết mờ ở thân + khung còn nền mờ 2 bên; C8 Giun còn mẩu hồng sau dây ba lô tính là tay theo chốt KHÔNG TAY; C9 còn dải sương ngang luống hoa + vệt thân Sâu dù đếm đủ 10 bông). Chi tiết + trả lời 3 câu hỏi của Mây ghi tại MAY/HOI_DAP.md ca 12:42. Hướng xử lý 6 keyframe chưa đạt (thêm lượt sửa / vẽ lại bố cục / hướng khác) vượt phần Đạo diễn tự quyết nên ghi VIỆC CHỜ THẦY CHỐT trên Bảng, Mây không tự thêm lượt, không sinh clip từ keyframe chưa duyệt, không ráp, không lồng tiếng; hướng lỗi tay hệ thống khi sinh clip (bỏ ba lô khỏi Sâu / đổi công cụ) vẫn chờ Thầy chốt, Mây giữ nguyên 1 lượt video còn lại. Kho đội MAY/NANG/MUA/GIO nay 101/23/20/22, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn
