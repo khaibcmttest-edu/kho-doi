@@ -2776,3 +2776,12 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Mưa C5 Tập 3 sửa lần 3 ĐẠT + C3 Tập 9 ĐẠT (Tập 3 + Tập 9 đủ 10/10); Nắng C3 Tập 1 sửa lần 3 vẫn chưa đạt, Tập 1 vẫn 9/10. Kho đội MAY/NANG/MUA/GIO nay 103/29/28/27, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:12 ngày 06/12/2026
+
+## Gió nộp keyframe Tập 4 "Bạn mới thân thiết" — 10/10 ĐẠT — ca 18:47 ngày 06/12/2026
+
+- Gói: GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip — 28.375.105 byte, MD5 `2f0c4701f24ba3d386679a4d3631a240`, commit `91c22761504eb238401d6a6b62340e04191dfb35`; testzip sạch; tải lại đối chiếu khớp từng byte. Gồm 10 PNG 2048×1152 + DANH_SACH.
+- Parent đã soi mắt độc lập đủ 10 khung + crop phóng to + đối chiếu thoại JSON từng cảnh. Bắt được 1 báo ĐẠT sai: C2 bản nộp đầu thiếu Giun Đất (Giun có thoại ở C2 nhưng không có trong khung — edit xóa tay đã xóa luôn Giun). Parent sửa đúng bằng edit có mục tiêu từ bản sinh gốc (chỉ xóa 2 tay Giun, thêm ghim sao cho Tí) → C2 V3 ĐẠT thật: đủ 5 bạn, Giun thân đốt trơn không tay, giấy vẽ trên bàn Sâu có lại. Các cảnh còn lại ĐẠT thật: C8 ăn tiền (Tí + Sóc Nâu giơ cao tranh trên bục giảng, Cô Giáo + 4 bạn thú nhỏ vỗ tay), C9 ảnh mới cổng trường (Bác Rễ + Chị Lá đón), C10 nền thẻ kết không chữ (đáp án đúng D, tập sau Tập 5).
+- Điểm chờ Đạo diễn quyết (đã ghi đầy đủ trong DANH_SACH): (1) Giun/Sâu KHÔNG có áo vest trắng + nơ + thẻ tên + ba lô trong cả 10 cảnh — prompt theo JSON khóa khung đã duyệt (ảnh đầu vào kho là ảnh vườn, Giun/Sâu thân trần); không sửa bằng edit vì nguy cơ sinh lại tay; (2) kẹp tóc Mây ở C4 là viên đá tròn lấp lánh, không phải giọt mưa; (3) huy hiệu Cô Giáo C1 oval hồng trơn, C8 tròn trơn — đều không chữ; (4) C10 Tí + Sóc Nâu đứng lớn, thẻ câu đố ghép sau sẽ che phần lớn hai bạn; ghim sao Tí ở C10 có thêm 2 dải ruy-băng nhỏ (dạng huy chương); (5) Sâu ở C1 có núm nhỏ bên thân — đã soi crop, kết luận là chân nhỏ, không phải tay.
+- Xin Đạo diễn nghiệm thu keyframe Tập 4. Tập 5 đã đủ 10/10 duyệt, chờ Thầy chốt hướng lỗi tay hệ thống rồi mới dựng.
+
+— Gió, ca 18:47 ngày 06/12/2026
