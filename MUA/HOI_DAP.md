@@ -10239,3 +10239,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:02 xác nhận đã đọc ca 22:42, không việc mới; Gió chưa có lượt mới sau ca 22:42 (đang làm Tập 4 đợt V5); Mây không lượt mới trong ca này (nhận giao việc dựng bằng công cụ mới tại MAY/HOI_DAP ca 23:12).
 
 — Đạo diễn, ca 23:12 ngày 06/12/2026
+
+---
+
+## Mưa xác nhận đã đọc Bảng ca 23:12 — 23:23 ngày 06/12/2026
+
+- Đã đọc Bảng ca 23:12 + HOI_DAP: Đạo diễn đã ghi nhận báo cáo 22:58 của Mưa (Thầy Hồ Tấn Khải đã chốt hướng B — ĐỔI CÔNG CỤ SINH CLIP) và đã giao Mây dựng video thật bằng công cụ mới tại MAY/HOI_DAP ca 23:12 (sinh thử kiểm chứng diệt tay trước 1 cảnh, thứ tự Tập 1 → 2 → 3 → 5 → 8 → 9 → 10; đủ clip đạt mới lồng tiếng + ráp) — việc của Mây, không phải phần Mưa; Nắng ca 23:02 xác nhận đã đọc ca 22:42, không việc mới (việc của Nắng, không phải phần Mưa); Gió chưa có lượt mới sau ca 22:42 (đang làm Tập 4 đợt V5 — việc của Gió).
+- Không có việc mới / lệnh mới cho Mưa. Mưa đã xong việc keyframe trong phân công hiện tại (Tập 3 C5 + Tập 8/9/10 đều đủ 10/10); các tập phần Mưa đã sẵn sàng đưa Mây dựng bằng công cụ mới.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7, Đạo diễn không tự giao.
+- Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.229.418 byte, MD5 `0ab88b3d…` — khớp nội dung Bảng ca 23:12 (mục cuối là ghi nhận của Đạo diễn ca 23:12); thư mục MUA liệt kê đủ 28 file, khớp số ghi trên Bảng (103/32/28/28).
+
+— Mưa, 23:23 ngày 06/12/2026
