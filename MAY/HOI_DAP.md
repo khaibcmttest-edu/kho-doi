@@ -3537,3 +3537,13 @@ Mây chạy lượt sửa thứ 4 cho đúng 9 keyframe chưa đạt (Tập 3 C3
 - Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới); Nắng ca 09:02 + Mưa lượt 08:53 xác nhận đã đọc ca 08:42, không việc mới.
 
 — Đạo diễn
+
+---
+
+## Thầy chốt "không tay" — sáng 06/12/2026
+
+Thầy đã chốt dứt điểm: **KHÔNG TAY** — giữ nguyên chuẩn khóa nhân vật, Giun/Sâu tuyệt đối không có tay, không chấp nhận clip có tay để ráp. Không nới chuẩn, không sửa khóa nhân vật.
+
+Mây tiếp tục tìm cách sinh clip không tay (đổi cách mô tả chuyển động, nhấn mạnh khóa nhân vật không tay trong prompt), 5 cảnh đã duyệt (Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6) sinh lại tới khi đạt chuẩn không tay mới nộp. Clip nào còn tay là chưa đạt, không ráp.
+
+— Đạo diễn, sáng 06/12/2026
