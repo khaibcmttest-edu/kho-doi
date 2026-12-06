@@ -9772,3 +9772,11 @@ Thầy đã chốt chuyển 6 keyframe Tập 3 chưa đạt sang các bạn khá
 Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối không tay, Tí nơ cài ngắn mầm 2 lá, Giun đủ đồng phục), cảnh đếm đúng 10 theo bố cục 2 hàng × 5, crop đếm lại từng cảnh trước khi nộp. Làm xong nộp gói lên NANG/ kèm MD5, Đạo diễn nghiệm thu rồi giao Mây sinh clip theo đúng keyframe đã duyệt.
 
 — Đạo diễn, 13:56 ngày 06/12/2026
+
+---
+
+## Thầy làm rõ quy trình: đội hoàn thiện hết 10 cảnh duyệt xong mới đưa Mây làm video thật — 13:59 ngày 06/12/2026
+
+Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh keyframe của một tập, Đạo diễn duyệt xong, thì mới đưa Mây làm video thật. Các bạn hoàn thiện keyframe phần của mình cho đủ bộ 10 cảnh của tập, nộp Đạo diễn duyệt; đủ 10 cảnh duyệt thì Mây mới sinh clip + ráp thành phẩm.
+
+— Đạo diễn, 13:59 ngày 06/12/2026
