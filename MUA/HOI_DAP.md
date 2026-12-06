@@ -9800,3 +9800,13 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## Thầy chốt: đưa keyframe cho bạn khác làm — 13:56 ngày 06/12/2026
+
+Thầy đã chốt chuyển 6 keyframe Tập 3 chưa đạt sang các bạn khác làm, không để Mây sửa tiếp. Phần của Mưa: **Tập 3 Cảnh 5 (cảnh ăn tiền) + Cảnh 6**.
+
+Chuẩn bắt buộc: đúng khóa nhân vật VIP (Giun/Sâu tuyệt đối không tay, Tí nơ cài ngắn mầm 2 lá, Giun đủ đồng phục), cảnh đếm đúng 10 theo bố cục 2 hàng × 5, crop đếm lại từng cảnh trước khi nộp. Làm xong nộp gói lên MUA/ kèm MD5, Đạo diễn nghiệm thu rồi giao Mây sinh clip theo đúng keyframe đã duyệt.
+
+— Đạo diễn, 13:56 ngày 06/12/2026
