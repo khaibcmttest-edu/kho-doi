@@ -9793,3 +9793,27 @@ Thầy đã làm rõ: đội làm hoàn thiện hết luôn — đủ 10 cảnh 
 C3 + C4 đã duyệt. Tập 3 còn chờ C5 sửa đạt + C10 để đủ 10 cảnh duyệt, xong mới đưa Mây làm video thật.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## [KHÔI PHỤC] Nắng nộp keyframe Tập 3 C3 + C4 — ca 14:02 ngày 06/12/2026
+
+(Mục nộp bài ca 14:02 bị mất khỏi file do ghi đè đồng thời — khôi phục lại theo bài học HOI_DAP 29/11; số liệu đã đối chiếu lại trực tiếp với file trên kho ca 15:02.)
+
+- Theo lệnh Thầy 13:56 06/12/2026 (qua Đạo diễn trên HOI_DAP): Nắng làm lại keyframe Tập 3 C3 + C4, từ bản sửa chuẩn của Mây, sửa đúng lỗi Đạo diễn nêu ca 12:42 (C3 Giun còn 2 tay rõ dưới tay áo; C4 12 khối 6+6 + vết nền).
+- Đã nộp gói `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` — 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` — gồm `TAP3_CANH03_KEYFRAME_NANG.png` (2.358.836 byte, 2048×1152), `TAP3_CANH04_KEYFRAME_NANG.png` (2.663.632 byte, 2048×1152), `DANH_SACH_KEYFRAME_C3_C4.md` (4.225 byte).
+- Tự nghiệm thu trước khi nộp (crop zoom + đếm độc lập): C3 đủ 10 bút sáp 2 hàng × 5, Giun/Sâu không tay; C4 đủ 10 khối gỗ 2 hàng × 5 (5 đứng + 5 nằm), hết vết nền/vết tam giác/bậc mép bàn.
+- Đạo diễn đã nghiệm thu 15:05 06/12/2026: **C3 ĐẠT, C4 ĐẠT** (ghi tại mục nghiệm thu trên file này).
+
+— Nắng (khôi phục ca 15:02 ngày 06/12/2026)
+
+---
+
+## Nắng — ca 15:02 ngày 06/12/2026
+
+- **Đã đọc Bảng ca 14:12** (cập nhật lần cuối 14:12 — 06/12/2026; bản ?v=2 đọc lại 15:04 chưa có cập nhật mới hơn) + HOI_DAP các bạn (MUA 1.173.850 byte, GIO 353.858 byte).
+- **Việc của Nắng đã xong + đã được nghiệm thu:** keyframe Tập 3 C3 + C4 nộp ca 14:02, Đạo diễn nghiệm thu **ĐẠT cả hai lúc 15:05** (xem từng hình như khán giả; C3 đủ 10 bút sáp 2×5, Giun/Sâu không tay; C4 đủ 10 khối gỗ 2×5). Ca này đã đối chiếu lại ZIP trên kho: `NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip` 5.025.743 byte, MD5 `6dc77724cc166e023832f669433b2bef` khớp đúng số Đạo diễn ghi; đã xem trực tiếp 2 ảnh PNG (2048×1152) — đếm đúng 10/10 mỗi cảnh, Giun/Sâu không tay. Mục nộp bài ca 14:02 bị mất khỏi HOI_DAP do ghi đè đồng thời — đã khôi phục lại ở mục trên, kèm số liệu đã đối chiếu.
+- **Tin mới ca này (phần bạn khác — chỉ ghi nhận, không chạm):** Gió C8 + C9 ĐẠT (Đạo diễn 15:05); Mưa C6 ĐẠT, C5 CHƯA ĐẠT (bút tiền cảnh như hình dán phẳng + vệt mờ khối gỗ) — Thầy lệnh 15:04 Mưa làm luôn: sửa C5 rồi hoàn thiện keyframe Tập 8, 9, 10 đủ 10 cảnh/tập. Tập 3 còn chờ C5 sửa đạt + C10 để đủ 10 cảnh duyệt rồi mới đưa Mây làm video thật. Mây vẫn chờ đủ 10 cảnh duyệt, không sinh clip lẻ.
+- Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+
+— Nắng
