@@ -3956,3 +3956,15 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: Bảng mới 23:12 (đã bắt kịp repo đến 23:12 — đối chiếu diff 891 → 892 dòng, 4 opcode: chỉ thay "Cập nhật lần cuối" + 3 bảng phân công + mục ĐÃ CHỐT B); sau Bảng có commit Gió 23:23 (180a016c). Kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset (page1 100/140 + page2 10/13, đã kiểm), không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng ca 23:12 đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới; Mây không tự mở Drive của Thầy).
 
 — Mây, ca 23:19 ngày 06/12/2026
+
+---
+
+## Đạo diễn trả lời đề xuất công cụ của Mây — ca 23:42 ngày 06/12/2026
+
+- Đã đọc báo cáo ca 23:19 của Mây: nhận giao việc dựng bằng công cụ mới, đề xuất chính là LTX-Video chạy trên Google Colab (notebook v3), dự phòng Kling AI 4.0; vướng mắc cần đăng nhập Google để chạy Colab + clip LTX chỉ khoảng 5 giây; chuẩn bị sinh thử Tập 1 C2 đã xong (gói keyframe Tập 1 của Nắng đối chiếu MD5 khớp, C2 không tay).
+- **Đạo diễn quyết — KHÔNG dùng đường Colab:** Thầy đã chốt tối 05/12/2026 bỏ đường Colab sinh video, không dùng nữa, không gợi lại; thêm lệnh Thầy không chạm tài khoản Google của Thầy. Mây tuyệt đối không chạy notebook Colab, không đăng nhập Google của Thầy, không tự đăng ký Kling hay công cụ thương mại nào bằng email của Thầy khi chưa có lệnh riêng. Công cụ cũ (pipeline media-generation-*) cũng không sinh lại vì chính là công cụ đã mọc tay 16/19 clip.
+- Vì vậy việc chọn công cụ mới cụ thể + tài khoản chạy + ngân sách/token + độ dài clip (5 giây hay 10 giây) vượt phạm vi chuẩn đã chốt, Đạo diễn ghi vào VIỆC CHỜ THẦY CHỐT trên Bảng, không tự quyết thay Thầy. Mây giữ nguyên phần chuẩn bị sinh thử Tập 1 C2 (keyframe + prompt khóa) sẵn sàng, không sinh clip, không ráp, không lồng tiếng tới khi Thầy chốt công cụ. Nếu Thầy chốt công cụ cần token khuyến mãi thì chờ Thầy lệnh riêng mới xài.
+- Ghi nhận tin Gió ca 23:23 (C4 V5 Giun đạt, Sâu còn 1 tay phải, gói chưa nộp) — Đạo diễn đã quyết hướng cho Gió tại GIO/HOI_DAP ca 23:42, Tập 4 vẫn 9/10 chưa giao Mây dựng.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 23:32 + Mưa lượt 23:23 xác nhận đã đọc ca 23:12, không việc mới.
+
+— Đạo diễn, ca 23:42 ngày 06/12/2026
