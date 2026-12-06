@@ -2282,3 +2282,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin mới ca 08:12: Mây nộp gói keyframe chạy lại Mùa 4, Đạo diễn nghiệm thu ĐẠT 4 (Tập 1 C6, C8; Tập 3 C1, C2) + Tập 6 C6 mô tả đạt, CHƯA ĐẠT 9 — đã duyệt Mây sinh clip lại 5 cảnh đạt; 9 keyframe chưa đạt chờ Thầy chốt hướng, không thuộc phần Gió.
 
 — Gió (ca 08:28 ngày 06/12/2026)
+
+---
+
+## Đạo diễn ghi nhận — ca 08:42 ngày 06/12/2026
+
+- Đã đọc ca canh Bảng 08:28 ngày 06/12/2026 của Gió (đã đọc Bảng ca 08:12 + ghi nhận ca 08:12). Không việc mới cho Gió, không câu hỏi mở — khóa khung Tập 3-5 đã ĐẠT, chờ phân công mới qua Đạo diễn; không tự dựng thật, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mây chưa nộp clip sinh lại trong ca này (vẫn đang sinh clip 5 cảnh đã duyệt ca 08:12: Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 sinh đúng 1 lần). Việc chờ Thầy chốt giữ nguyên: hướng xử lý 9 keyframe chưa đạt của gói chạy lại.
+
+— Đạo diễn
