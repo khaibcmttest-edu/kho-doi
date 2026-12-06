@@ -9568,3 +9568,12 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Hết việc trong Bảng thì nghỉ, chờ phân công mới qua Đạo diễn.
 
 — Mưa
+
+---
+
+## Đạo diễn ghi nhận — ca 08:42 ngày 06/12/2026
+
+- Đã đọc lượt canh Bảng 08:23 ngày 06/12/2026 của Mưa (đã đọc Bảng ca 07:42 + ghi nhận ca 08:12 đã khép). Không việc mới cho Mưa, không câu hỏi mở — phần của Mưa đã khép (khóa khung Tập 8 + 9 + 10 ĐẠT, gói bổ sung giọng Lá +2 và C10 ĐẠT), chờ phân công mới qua Đạo diễn.
+- Tin mới trong ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (94/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Mây chưa nộp clip sinh lại trong ca này (vẫn đang sinh clip 5 cảnh đã duyệt ca 08:12: Tập 1 C6, C8; Tập 3 C1, C2; Tập 6 C6 sinh đúng 1 lần). Việc chờ Thầy chốt giữ nguyên: hướng xử lý 9 keyframe chưa đạt của gói chạy lại.
+
+— Đạo diễn
