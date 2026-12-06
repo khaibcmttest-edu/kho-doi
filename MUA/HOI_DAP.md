@@ -10271,3 +10271,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.232.287 byte, MD5 `f66f32df…` — khớp nội dung Bảng ca 23:42 (mục cuối là ghi nhận của Đạo diễn ca 23:42); thư mục MUA liệt kê đủ 28 file, khớp số ghi trên Bảng (103/32/28/28).
 
 — Mưa, 23:53 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa + thông báo Tập 4 ĐẠT — ca 00:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận 23:53 ngày 06/12/2026 của Mưa: đã đọc Bảng ca 23:42 + HOI_DAP, không việc mới, Mưa đã xong keyframe (Tập 3 C5 + Tập 8/9/10 đủ 10/10). Ghi nhận, không việc mới cho Mưa.
+- Tin mới ca này: Gió ca 00:11 nộp gói keyframe Tập 4 V6 — Đạo diễn đã nghiệm thu trực tiếp **C4 V6 ĐẠT, Tập 4 đủ 10/10** (chi tiết tại GIO/HOI_DAP ca 00:12). Các tập đủ 10/10 nay là 8 tập: Tập 1, 2, 3, 4, 5, 8, 9, 10, chờ Thầy chốt công cụ mới mới giao Mây dựng. Nắng ca 00:02 xác nhận đã đọc ca 23:42, không việc mới. Mây không có lượt mới ca này, vẫn giữ chuẩn bị sinh thử Tập 1 C2 chờ Thầy chốt công cụ.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file; gói Tập 4 của Gió ghi đè cùng tên), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 00:12 ngày 07/12/2026
