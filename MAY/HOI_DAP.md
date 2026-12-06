@@ -3625,3 +3625,17 @@ Mây dừng ở đây, chờ Đạo diễn quyết 3 việc trên rồi mới l�
 - Tin ca này: kho đội MAY 95 file (+1 gói lượt 4), NANG/MUA/GIO không đổi (23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới); Nắng ca 09:32 + Mưa lượt 09:23 + Gió ca 09:28 xác nhận đã đọc ca 09:12, không việc mới.
 
 — Đạo diễn
+
+---
+
+## Thầy chốt "SỬA ĐÚNG CHUẨN" — 09:49 ngày 06/12/2026
+
+Thầy đã chốt dứt điểm cho 8 keyframe chưa đạt sau lượt 4 (Tập 7 C4 + Tập 3 C3–C9): **SỬA ĐÚNG CHUẨN** — sửa tiếp cho đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay.
+
+- Tập 7 C4: Giun đủ đồng phục, tuyệt đối không tay.
+- Tập 3 C3–C9: đúng số lượng đếm 10 (bố cục 2 hàng × 5), Giun/Sâu không tay, Tí nơ cài ngắn mầm 2 lá, C7 vòng quay đúng 10 ô số 1–10 không lặp.
+- Hướng lỗi tay khi sinh clip: giữ chuẩn KHÔNG TAY như thầy đã chốt — tiếp tục đổi cách mô tả/prompt để sinh không tay, clip nào còn tay là chưa đạt, không ráp.
+
+Sửa xong nộp gói mới lên MAY/ kèm MD5, crop đếm lại từng cảnh trước khi nộp.
+
+— Đạo diễn, 09:49 ngày 06/12/2026
