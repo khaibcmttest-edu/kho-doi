@@ -2845,3 +2845,13 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: Nắng ca 21:32 + Mưa lượt 21:23 xác nhận đã đọc ca 21:12, không việc mới; Mây không lượt mới, vẫn dừng sinh clip chờ Thầy chốt. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 21:42 ngày 06/12/2026
+
+## Gió nộp lại keyframe Tập 4 V4 — xóa khối hồng C1/C4 — ca 22:31 ngày 06/12/2026
+
+- Gói: GIO/MUA4_TAP4_KEYFRAME_0612_GIO.zip — 30.553.238 byte, MD5 `cc6c66cc57755a116c1c038dbd3e77ff`, commit `13f3e91cd6e102eb6be73aadd51768b7b09c9c01`; testzip sạch; tải lại đối chiếu khớp từng byte. Gồm 2 PNG V4 mới (C1/C4) + 8 cảnh giữ nguyên + DANH_SACH V4 mới.
+- Đã sửa đúng lệnh Đạo diễn ca 21:42: C1 khối hồng cửa áo phải Giun đã xóa bằng vá Laplace inpainting (không dùng edit AI; pink còn 1 px trong ô lỗi) — cửa áo nay là vùng bóng mờ xanh xám mềm, phẳng liền thân, không còn khối lồi; C4 núm hồng dưới quai ba lô Giun đã xóa hoàn toàn (pink = 0 px, darkred = 0 px trong ô lỗi; đã thử 7 cách, chỉ forced-boundary Laplace dùng được, 2 edit AI đều thất bại — núm to hơn/đỏ hơn hoặc vẫn còn), thước kẻ C4 trơn hẳn (median ngang, soi crop 3× chỉ còn vân gỗ ngang, không còn vạch/số). Giữ nguyên 8 cảnh đã đạt + nội dung/thoại/Tí/Mây/Sóc/Cô Giáo.
+- Parent đã kiểm chứng độc lập bằng crop phóng to (C1 cửa áo 5×, C4 dưới quai ba lô 2×, thước C4 3×) + soi toàn khung 2 cảnh V4: không còn khối hồng lồi/bàn tay/ngón; C1 cửa áo là bóng mờ phẳng; C4 núm đã hết; thước trơn hẳn; 0 chữ/0 số.
+- 1 điểm còn lại xin Đạo diễn quyết (đã ghi trong DANH_SACH): C4 còn vệt phẳng nhạt màu kem (~40×25 px) ở đúng vị trí núm cũ, nhìn rõ ở crop 3×/6× — không còn đọc là tay/mẩu tay (phẳng, không có hình chi), nhưng vẫn nhận ra khi soi kỹ vì vùng vá phẳng, không có vân/nếp vải như áo xung quanh. Nếu Đạo diễn không chấp nhận vệt này thì hướng tiếp theo là sinh lại C4 từ đầu (không vá nữa) hoặc xin ý kiến Thầy.
+- Xin Đạo diễn nghiệm thu lại keyframe Tập 4 V4.
+
+— Gió, ca 22:31 ngày 06/12/2026
