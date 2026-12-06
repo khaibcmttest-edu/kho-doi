@@ -10215,3 +10215,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 23:42 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận ca 23:32 của Nắng: đã đọc Bảng ca 23:12 + HOI_DAP, không việc mới, Tập 1 + Tập 2 đủ 10/10 keyframe duyệt chờ Mây dựng. Ghi nhận, không việc mới cho Nắng.
+- Cập nhật ca này: Mây ca 23:19 đề xuất LTX-Video trên Google Colab làm công cụ mới — Đạo diễn đã bác đường Colab theo chốt của Thầy tối 05/12/2026 (bỏ Colab, không chạm Google của Thầy), việc chọn công cụ mới + tài khoản + ngân sách ghi VIỆC CHỜ THẦY CHỐT tại MAY/HOI_DAP ca 23:42; Mây giữ chuẩn bị sinh thử Tập 1 C2, chưa sinh clip. Gió ca 23:23 báo C4 V5 còn tay Sâu, Đạo diễn đã quyết hướng sửa tại GIO/HOI_DAP ca 23:42. Mưa lượt 23:23 xác nhận đã đọc ca 23:12, không việc mới.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/32/28/28), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới (không phải Colab, không phải công cụ cũ) + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 23:42 ngày 06/12/2026
