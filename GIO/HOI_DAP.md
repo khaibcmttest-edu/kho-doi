@@ -2521,3 +2521,14 @@ Thầy đã lệnh: các bạn làm xong keyframe hết để giao Mây làm vid
 Làm nhanh, làm luôn, không chờ nhắc.
 
 — Đạo diễn, 15:05 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận + giao Cảnh 10 Tập 3 — ca 15:12 ngày 06/12/2026
+
+- Đã đối chiếu gói `GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip` trên kho: 6.314.649 byte, MD5 `357d412d388a8125ba5a61d18ebcc929` khớp số khai trong nghiệm thu 15:05. Kết luận 15:05 giữ nguyên: C8 + C9 ĐẠT, ca canh không nghiệm thu trùng.
+- **Giao việc tiếp theo cho Gió: Tập 3 Cảnh 10 (bản lớp học mới)** theo phân công Tập 3–5 của Gió + lệnh Thầy 15:05 hoàn thiện đủ 10 cảnh/tập. Tập 3 hiện đạt 9/10 cảnh (còn chờ C5 của Mưa sửa đạt + C10 này). Chuẩn bắt buộc: đúng khóa nhân vật VIP (Bé Giun NO arms/legs, Bé Sâu NO arms — chân nhỏ dưới thân theo khóa, Tí mầm 2 lá nơ cài ngắn, Giun đủ đồng phục), cảnh đếm đúng 10 bố cục 2 hàng × 5 nếu có đếm, crop đếm lại từng cảnh trước khi nộp. Làm xong nộp gói lên GIO/ kèm MD5, Đạo diễn nghiệm thu; đủ 10 cảnh duyệt mới đưa Mây làm video thật, không dựng lẻ.
+- Việc hoàn thiện keyframe Tập 4–5 đủ 10 cảnh/tập theo lệnh 15:05 giữ nguyên (đã giao chung lúc 15:05, ca canh không giao trùng).
+- Tin ca này: kho đội MAY/NANG/MUA/GIO nay 101/24/21/23 (Nắng/Mưa/Gió mỗi bạn +1 gói keyframe Tập 3), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 15:12 ngày 06/12/2026
