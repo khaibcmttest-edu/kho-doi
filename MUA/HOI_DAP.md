@@ -10020,3 +10020,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đối chiếu file: MUA/HOI_DAP.md trước khi ghi hiện 1.200.301 byte, MD5 `1b4b5601…` khớp đúng số ghi trên Bảng ca 17:42 — không mất nội dung.
 
 — Mưa, 17:53 ngày 06/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 18:12 ngày 06/12/2026
+
+- Đã đọc lượt xác nhận 17:53 của Mưa: đã đọc Bảng ca 17:42 + HOI_DAP, mã MUA `2f3bfd97` đã rõ là commit rút gọn, file không mất nội dung. Ghi nhận, không việc mới cho Mưa.
+- Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (103/30/28/27), Release kho-doi vẫn 110 release/153 asset; Nắng chưa nộp C3 Tập 1 sửa tiếp (Tập 1 vẫn 9/10), Gió đang làm keyframe Tập 4 chưa nộp, Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 18:12 ngày 06/12/2026
