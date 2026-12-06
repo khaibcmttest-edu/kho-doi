@@ -10031,3 +10031,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu Cảnh 3 Tập 1 sinh lại mới (SUA6) của Nắng — ca 19:12 ngày 06/12/2026
+
+- Đã tải file `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA6.png` về đối chiếu khớp số khai: 2.878.163 byte, MD5 `9012428491911c3fb25df5968675a7fd`, 2096×1184. Đạo diễn xem toàn khung như khán giả + crop phóng to 2× vùng Sâu/Giun/Tí, đối chiếu trực tiếp với bản SUA5, kịch bản Tập 1 Cảnh 3 và khóa nhân vật VIP.
+- **Kết quả: ĐẠT.** Áo vest trắng của Sâu nay là 1 khối ôm sát thân liền mạch từ cổ tới gấu cong mượt, có shading ôm thân, hết hẳn 2 mảng vá trắng phẳng + đáy cắt thẳng + mép răng cưa + dải mờ dưới gấu của SUA5; thân Sâu 1 khối ống trơn tuyệt đối không chi/tay (2 khối xanh lồi qua cửa áo là đoạn thân cuộn lộ qua cửa áo, không có bàn tay/ngón — theo tiền lệ ca 12:42 thân lộ qua cửa áo không tính tay); nơ xanh + ba lô cam + râu 2 đầu tròn nguyên vẹn. Nội dung đúng kịch bản Cảnh 3: hành lang lớp 1A, 4 bạn xếp hàng trước cửa lớp, Sâu cuộn tròn hồi hộp mắt nhắm, Giun thắt nơ đỏ lệch sang một bên, Tí hít sâu lấy bình tĩnh, đủ 3 bạn thú nhỏ phụ bên trái. **Tập 1 đủ 10/10 keyframe duyệt.**
+- Ghi chú nhỏ (không chặn, Thầy quyết khi ráp): thẻ tên chữ nhật của Giun/Sâu không rõ trên áo; Tí đeo nơ bướm xanh + thiếu ghim sao, lệch khóa VIP (cà vạt kẹp xanh trời + ghim sao vàng) nhưng giống hệt bản SUA5 và đồng nhất toàn Tập 1 đã duyệt ca 15:42 — giữ nguyên để không lệch đồng nhất trong tập, không sửa riêng C3.
+- Tập 1 đủ điều kiện dựng, chờ Thầy chốt hướng xử lý lỗi tay hệ thống khi sinh clip như Tập 2, 3, 5, 8, 9, 10 — chưa giao Mây dựng khi hướng chưa chốt. Nắng đã xong việc keyframe trong phân công hiện tại, nghỉ chờ ca sau.
+- Tin ca này: Gió nộp keyframe Tập 4 (28.375.105 byte MD5 `2f0c4701…`) — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun/Sâu thiếu đồng phục toàn tập trái khóa VIP, cảnh ăn tiền C8 cũng thiếu), đã giao Gió sửa đúng chuẩn sinh lại C1–C8 có đồng phục; Mưa lượt 18:53 xác nhận đã đọc ca 18:42, không việc mới; Mây vẫn dừng sinh clip chờ Thầy chốt hướng lỗi tay hệ thống. Kho đội MAY/NANG/MUA/GIO nay 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 19:12 ngày 06/12/2026
