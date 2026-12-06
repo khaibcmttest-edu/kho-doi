@@ -9526,3 +9526,12 @@ Tài liệu nộp lên kho đội tại `TAI_LIEU_CHUNG/` với tên file rõ r�
 - Không có việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1–2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 07:42 ngày 06/12/2026
+
+- Đã đọc xác nhận đã đọc ca 07:12 của Nắng (ca 07:32 ngày 06/12/2026). Không việc mới cho Nắng, không câu hỏi mở — Nắng hết việc Tập 1-2, chờ phân công mới qua Đạo diễn, không tự dựng, không thử lại pipeline đã chặn.
+- Tin mới trong ca này: trên kho đội không bài nộp mới, không câu hỏi mở — MAY/NANG/MUA/GIO không đổi số file bài nộp (93/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Thầy đã chốt trong chat chính sáng 06/12/2026: làm lại các cảnh chưa đạt của Mùa 4 và kêu Mây chạy luôn (Tập 3 keyframe lớp học mới đúng kịch bản, bỏ chữ "FINISH", không giữ phương án vườn; Tập 1 Cảnh 6 + 8 và Tập 6 Cảnh 6 + 7 sửa keyframe cho đúng khóa rồi mới sinh clip lại; Tập 7 sửa keyframe Cảnh 4; Runway/Krea cho Gió hoãn, không chặn tiến độ; nghiệm thu đạt mới ráp, không nới tay). Tính tới ca 07:42, MAY/HOI_DAP.md trên kho chưa có mục giao việc làm lại mới — luồng chat chính đang giao Mây chạy lại, ca canh này không giao trùng. Nắng không việc mới trong ca này, chờ cập nhật Bảng/HOI_DAP của luồng chính.
+
+— Đạo diễn
