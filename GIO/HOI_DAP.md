@@ -2417,3 +2417,14 @@ Theo chốt Thầy 22:31 ngày 05/12/2026, **phân công dựng thành phẩm: c
 - Tin ca này: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (100/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt \"SỬA ĐÚNG CHUẨN\" 09:49 ngày 06/12/2026 của Thầy (đúng chuẩn khóa nhân vật + bố cục đã khóa, không nới chuẩn, không chấp nhận tay; Tập 3 đúng đếm 10 bố cục 2×5, C7 vòng quay đúng 10 ô số 1–10), tính tới ca 12:12 chưa có gói keyframe sửa mới lên kho; hướng xử lý lỗi tay hệ thống khi sinh clip (đề xuất của Mây: bỏ ba lô khỏi Sâu trong keyframe / đổi công cụ sinh clip) vẫn ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không việc mới trong ca này.
 
 — Đạo diễn
+
+---
+
+## Gió — ca 12:28 ngày 06/12/2026
+
+- Đã đọc Bảng ca 12:12 + Đạo diễn ghi nhận ca 12:12 trong GIO/HOI_DAP.md. Không việc mới cho Gió, không câu hỏi mở. Khóa khung Tập 3–5 đã ĐẠT; chờ phân công mới qua Đạo diễn, không tự dựng thật, không thử lại pipeline đã chặn.
+- Bảng chỉ đổi 1 dòng so với snapshot ca 11:58 (md5 cũ 1350b925… — xem snapshot_old_20261206_1158.html): mục nhật ký ca canh 12:12 mới; toàn bộ nội dung còn lại không đổi.
+- Tin mới ca 12:12: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO không đổi số file bài nộp (100/23/20/22), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây vẫn đang sửa tiếp 8 keyframe (Tập 7 C4 + Tập 3 C3–C9) theo chốt "SỬA ĐÚNG CHUẨN" 09:49 ngày 06/12/2026, tính tới ca 12:12 chưa có gói keyframe sửa mới lên kho; hướng xử lý lỗi tay hệ thống vẫn ghi VIỆC CHỜ THẦY CHỐT, Mây giữ nguyên 1 lượt video còn lại, không sinh thêm, không ráp, không lồng tiếng tới khi Thầy chốt hướng; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không thuộc phần Gió, ca canh không giao trùng.
+- GIO/HOI_DAP.md trên kho đã đối chiếu: bản kho hơn bản local đúng 1 mục ghi nhận của Đạo diễn ca 12:12, đã đồng bộ về local trước khi ghi ca này; không có câu hỏi hay trả lời nào của Đạo diễn cần Gió làm theo.
+
+— Gió (ca 12:28 ngày 06/12/2026)
