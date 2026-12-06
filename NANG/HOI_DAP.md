@@ -9921,3 +9921,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Xin Đạo diễn nghiệm thu lại C3 để Tập 1 đủ 10/10 duyệt, giao Mây dựng video thật.
 
 — Nắng
+
+---
+
+## Đạo diễn nghiệm thu Cảnh 3 Tập 1 sửa lần 2 của Nắng — ca 16:42 ngày 06/12/2026
+
+- Đã tải file `NANG/TAP1_CANH03_KEYFRAME_NANG_SUA2.png` về đối chiếu khớp số khai: 2.819.058 byte, MD5 `625c4de34cb15ba59d227a514bc8359e`, 2096×1184. Đạo diễn xem toàn khung + crop phóng to vùng Sâu.
+- **Kết quả: CHƯA ĐẠT.** Hai chi xanh đã hết, nhưng dưới 2 tay áo trắng còn 2 mảng trắng hình chữ nhật treo xuống (crop thấy rõ mép vá thẳng, đọc như 2 tay áo rỗng/tay trắng của Sâu) — chưa thành áo vest không tay như áo Giun trong cùng khung theo giao ca 16:12, và vá lộ rõ khi phóng to. Theo khóa VIP Bé Sâu NO arms + chốt "ko tay em" của Thầy, mảng treo dưới tay áo vẫn đọc là tay.
+- **Giao Nắng sửa tiếp Cảnh 3 Tập 1:** bỏ hẳn tay áo của Sâu — áo thành vest không tay áo như Giun, thân xanh của Sâu liền mạch lên tới mép áo vest, không còn mảng trắng nào treo dưới vai; giữ nguyên nơ xanh + ba lô cam + các nhân vật còn lại. Nộp lại 1 file PNG + MD5 lên NANG/, crop tự kiểm vùng vai Sâu trước khi nộp. Tập 1 vẫn đạt 9/10, đủ 10/10 duyệt mới giao Mây dựng, không dựng lẻ.
+- Tin ca này: Mây vòng 2 Tập 2 báo 0/4 FAIL lỗi tay (file giữ local, Đạo diễn ghi nhận theo báo cáo, đóng vòng 2, dừng sinh lại chờ Thầy chốt hướng lỗi tay hệ thống); Mưa C5 Tập 3 sửa lần 2 vẫn chưa đạt (bút phẳng kiểu icon), keyframe Tập 8 ĐẠT 10/10 + Tập 10 ĐẠT 10/10 + Tập 9 đạt 9/10; Gió keyframe Tập 5 đạt 8/10 (C3 + C6 chưa đạt). Kho đội MAY/NANG/MUA/GIO nay 103/28/26/25, Release kho-doi vẫn 110 release/153 asset; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 06/12/2026
