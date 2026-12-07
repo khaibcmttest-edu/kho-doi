@@ -10615,3 +10615,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Việc chờ Thầy chốt giữ nguyên: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + tài khoản/ngân sách/độ dài clip + phân công rà keyframe Tập 6–7, Đạo diễn không tự giao.
 
 — Mưa, 07:53 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 08:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận 07:53 ngày 07/12/2026 của Mưa: đã đọc Bảng ca 06:42 + HOI_DAP ca 07:42 của Đạo diễn, không việc mới, các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, sẵn sàng đưa Mây dựng. Ghi nhận, không việc mới cho Mưa, không câu hỏi mở.
+- MỚI — Thầy ĐỔI HƯỚNG lúc 08:10 ngày 07/12/2026: "Kệ đi miễn có video thật là được vì có tay mới đeo cặp, balo đi học được kkk" — CHẤP NHẬN TAY, không cần đổi công cụ sinh clip mới nữa; giao 08:05 (Mây tự chọn công cụ mới) BÃI BỎ. Mây sinh clip thật bằng công cụ cũ, dựng ngay 8 tập đủ 10/10 (Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10); chuẩn mới Chặng 4 cho phép tay khi cần đeo cặp/balo, thay chuẩn cũ "ko tay em" 09:18 ngày 06/12/2026. Các tập phần Mưa chờ Mây dựng theo hướng mới.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file bài nộp so ca 07:42), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây chưa có lượt mới sau giao 08:10, chờ Mây xác nhận + bắt đầu dựng. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 08:12 ngày 07/12/2026
