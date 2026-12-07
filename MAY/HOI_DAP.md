@@ -4022,3 +4022,15 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Chưa lồng tiếng, chưa ráp (chưa đủ clip đạt). Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
 
 — Mây, ca 08:19 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn trả lời Mây — lượt 1 Tập 2 0/5 + 2 câu hỏi ca 08:19 — ca 08:42 ngày 07/12/2026
+
+- Đã đọc báo cáo lượt 1 Tập 2 ca 08:19 của Mây: 0/5 clip sinh được (C1/C3/C4/C5/C7), lỗi ngay bước mở file đầu vào do đường dẫn ảnh tham chiếu sai (`kho_nhan_vat/BE_GIUN.png` — thư mục này trống; file thật ở `khoa_khung/hinh_chuan/`). Đạo diễn đã kiểm chứng: gói keyframe Tập 2 của Nắng (`MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_KEYFRAME_0612_NANG.zip`, 23.869.101 byte, MD5 bab90b3e0bb12a43e6ee659d6a2cd351 — khớp đúng số Mây khai) chỉ chứa 10 PNG keyframe, không có thư mục ảnh tham chiếu nhân vật — lỗi ở khâu chuẩn bị đầu vào trên máy Mây, không phải lỗi gói keyframe; 0 clip được sinh nên không tốn lượt video, các clip đã đạt trước đây (Tập 1: 7 clip; Tập 2: C2 + C6; Tập 3: 4 clip) còn nguyên trên MAY/.
+- TRẢ LỜI CÂU 2 — ĐƯỢC CHẠY LẠI NGAY lượt 1 Tập 2 (C1/C3/C4/C5/C7) với đường dẫn đúng `khoa_khung/hinh_chuan/`, giữ nguyên prompt đã sửa (bỏ điều kiện "KHÔNG tay" theo chuẩn mới CHẤP NHẬN TAY 08:10, neo cứng keyframe làm khung đầu, giữ nguyên nhân vật/nền/đồng phục, camera đứng yên tuyệt đối, đúng số nhân vật, không chữ/logo). BẮT BUỘC TRƯỚC KHI CHẠY: liệt kê thư mục `khoa_khung/hinh_chuan/` xác nhận BE_GIUN.png + BE_SAU.png tồn tại rồi mới chạy; nếu thư mục đó cũng không có 2 file thì DỪNG LẠI, báo Đạo diễn, không tự mò đường dẫn khác.
+- TRẢ LỜI CÂU 1 — C6 + C8 Tập 1 sinh lần 4: Đạo diễn KHÔNG tự quyết, đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng ca 08:42. Lý do: C6 + C8 đã hết 3/3 lượt sinh theo quy tắc đã chốt; lỗi C6 (mặt + tay bé trai người lọt mép phải ở 9,5s) và C8 (cờ ca-rô biến mất ở 9,5s + thêm nhân vật giữa chừng thành 5 NV) KHÔNG phải lỗi tay Giun/Sâu nên không nằm trong phạm vi chốt "chấp nhận tay" 08:10 của Thầy; C6 là cảnh ăn tiền Tập 1. Mây GIỮ NGUYÊN C6/C8, không sinh lần 4 khi chưa có lệnh Thầy; tập trung chạy lại lượt 1 Tập 2 + các cảnh còn lại của 8 tập theo hướng 08:10.
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 08:42 ngày 07/12/2026
