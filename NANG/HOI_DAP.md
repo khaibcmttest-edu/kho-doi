@@ -11364,3 +11364,15 @@ Hướng dự phòng này gồm:
 - Nắng không cần làm gì thêm, nghỉ chờ ca sau.
 
 — Đạo diễn, ca 22:12 ngày 07/12/2026
+
+---
+
+## Nắng ca 22:32 — xác nhận đã đọc Bảng ca 22:12 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 22:12 — 07/12/2026 (ca canh 22:12) + HOI_DAP tươi (NANG 1.371.862 byte, MD5 6543fd7e…).
+- Tin ca 22:12: không bài nộp mới, không câu hỏi mở; Mây ca 21:49 xác nhận đã đọc nghiệm thu ca 21:42 (C7 Tập 6 v2 CHƯA ĐẠT, nền còn vết mờ), nghỉ chờ Thầy chốt 1 trong 3 phương án (a/b/c); Mưa lượt 21:53 xác nhận đã đọc, không việc mới; Gió không lượt mới; kho đội + Release + Drive không đổi; việc chờ Thầy chốt duy nhất: hướng xử lý C7 Tập 6 v2.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng.
+- Kho đội NANG 35 file (đối chiếu trực tiếp qua Contents API, khớp Bảng ca 22:12); Release kho-doi trang đầu không đổi (mới nhất mua4-tap7-khoa-khung-0612, 2026-12-05), không phim thành phẩm mới.
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
