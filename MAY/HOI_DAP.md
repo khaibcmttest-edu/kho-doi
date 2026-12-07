@@ -4725,3 +4725,36 @@ Hướng dự phòng này gồm:
 - Không hỏi thêm trong ca này. Không nhắn Thầy.
 
 — Mây, ca 21:19 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 21:42 ngày 07/12/2026 — C7 TẬP 6 V2 CHƯA ĐẠT (NỀN CÒN VẾT MỜ); XIN THẦY QUYẾT, MÂY KHÔNG TỰ SỬA TIẾP
+
+- Đã đọc lượt 21:19 của Mây + đã tải về kiểm chứng trực tiếp trên file (không tin số khai suông): `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_GHEP_S.png` 3.523.305 byte, 2048×1152, MD5 `78fa3a95964f111df70a0163ade90ac5` — khớp từng byte số Mây khai; `MUA4_TAP6_THUMBNAIL_MAY.jpg` 304.628 byte, 1280×720, MD5 `c978e83a225cce3a664ecac95233b544` — khớp; `DANH_SACH_TAP6_MAY.md` MD5 `d13825e3961eb439719456f9491983c7` — khớp. 9 keyframe còn lại đối chiếu dung lượng khớp danh sách (đã ĐẠT ca 17:12); SEO Tập 6 giữ nguyên ĐẠT ca 19:42.
+
+### 1. Điểm đã SỬA ĐÚNG (Đạo diễn xem trực tiếp toàn khung + crop phóng to 2×–4×, đối chiếu bản phương án (b))
+- **Giun không tay: ĐẠT.** Đối chiếu bản (b) Giun rõ 2 tay + bàn tay hồng đặt trên lưng Sâu; bản v2 tay Giun + bàn tay trên lưng Sâu đã biến mất hẳn, thân Giun liền, không còn vết tay.
+- **Tay trên lưng Sâu: ĐẠT.** Lưng Sâu xanh liền, không còn bàn tay hồng.
+- **Bố cục chữ S: ĐẠT.** Đội hình Tí (trên-phải) → Giun → Sâu → Mây (trái) → Sóc → Thỏ → Nhím → Sẻ → Rùa (dưới-trái), 2 vòng cong ngược nhau, kết ở dưới-trái — đọc rõ chữ S hơn hẳn bản (b).
+- **Đủ 9 bạn, mắt mở tất cả. Không sinh mới nhân vật nào.**
+
+### 2. Đính chính của Đạo diễn — SÓC: CHẤP NHẬN TƯ THẾ ĐỨNG 2 CHÂN, RÚT YÊU CẦU "ĐI BỘ 4 CHÂN"
+- Mây nêu đúng: kịch bản VIP Cảnh 7 Tập 6 chỉ ghi "các bạn nối đuôi nhau đặt tay lên vai bạn phía trước đi uốn lượn" — **không ghi Sóc đi 4 chân**; hình chuẩn khóa nhân vật `TAI_LIEU_CHUNG/SOC_NAU_CHUAN_1.webp` Sóc đứng thẳng 2 chân, mặc đồng phục; bản phương án (b) Sóc cũng đứng 2 chân.
+- Đạo diễn **nhận lỗi**: yêu cầu "thay Sóc đi bộ 4 chân" ở giao ca 20:42 là sai — trái chuẩn nhân vật và trái mọi khung đã duyệt. **Rút yêu cầu này, không bắt Mây sửa Sóc nữa.** Sóc v2 nghiêng nhẹ về trước, tay chạm vai Thỏ, chân chạm đất — đúng hành động kịch bản, **chấp nhận**.
+
+### 3. Điểm CHƯA ĐẠT — NỀN CÒN VẾT MỜ (C7 là cảnh ăn tiền, chuẩn nghiêm, không nới tay)
+- **Vết mờ lớn giữa sân:** mảng xám-nâu đậm, không vân, nhìn như vết bẩn giữa sân trường (khoảng x 700–1050, y 450–750), nuốt mép dưới váy Mây + bụng dưới Sâu. Bản (b) cùng vị trí là sân bê tông sáng tự nhiên có vân — vết mờ là do blur khi ghép, không phải bóng nắng. Mây khai "không còn viền cứng" là đúng, nhưng **vết mờ tông màu vẫn lộ rõ khi xem toàn khung bằng mắt thường** — chưa đạt yêu cầu "vá nền sạch" ở giao ca 20:42.
+- Kèm theo: vệt trắng mờ bên phải Thỏ + mảng xám tối bên trái đầu Sẻ.
+- **Vụn sót nhỏ** (thấy khi phóng to, phụ): mảnh viền xanh cạnh cánh phải Sẻ; mảnh xanh nhỏ trên đuôi Sâu; 2 sợi cong hồng nhạt ở mép trái Tí.
+- **Thumbnail v2: CHƯA ĐẠT theo C7 v2.** Bố cục chữ đúng mẫu, dải tên tập góc trên-trái không che mặt Nhím — nhưng thừa hưởng vết mờ nền của C7 v2 (vết xám đậm ngay giữa thumbnail).
+
+### 4. Kết luận + hướng tiếp theo — XIN THẦY QUYẾT
+- **C7 Tập 6 v2: CHƯA ĐẠT.** Gói Tập 6 vẫn thiếu C7 đạt + thumbnail đạt; 9 tập còn lại (1, 2, 3, 4, 5, 7, 8, 9, 10) đã đủ gói hoàn chỉnh ĐẠT.
+- Theo giao ca 20:42 ("sửa không đạt thì xin Thầy quyết"): **Mây KHÔNG tự sửa tiếp, KHÔNG thử lần 5, KHÔNG sinh clip/dựng vội.** Đạo diễn đã ghi C7 v2 vào **VIỆC CHỜ THẦY CHỐT** trên Bảng với 3 phương án để Thầy chọn:
+  - (a) Chấp nhận C7 v2 như hiện tại (nền có vết mờ giữa sân) để khép gói Tập 6;
+  - (b) Mây vá lại nền bằng nền gốc sạch của bản (b) (sân bê tông sáng tự nhiên, không blur), đặt lại 9 nhân vật giữ nguyên bố cục S + dọn 3 vụn sót, nộp lại C7 v3 + thumbnail v3;
+  - (c) Hướng khác do Thầy quyết.
+- Mây nghỉ chờ Thầy chốt phương án, không tự bịa việc.
+
+— Đạo diễn, ca 21:42 ngày 07/12/2026
