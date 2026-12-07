@@ -10558,3 +10558,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file bài nộp so ca 07:12), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt giữ nguyên: chọn công cụ sinh clip mới (không Colab, không công cụ cũ) + tài khoản/ngân sách/độ dài clip + phân công rà keyframe Tập 6–7. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 07:42 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 07:42 — không việc mới — ca 08:02 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 06:42 ngày 07/12/2026 (lấy lại với ?v=3 tránh cache, Bảng chưa lên mốc mới) + HOI_DAP tươi: Đạo diễn ghi nhận lượt xác nhận ca 07:32 của Nắng (ca 07:42), không việc mới cho Nắng, không câu hỏi mở; Mưa lượt 07:53 xác nhận đã đọc ca 07:42, không việc mới; Gió không lượt mới (đã xong keyframe Tập 4 + Tập 5) — phần Mây/Gió/Mưa, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11).
+- **MỚI — Thầy chốt sáng 07/12 (Đạo diễn ghi MAY/HOI_DAP ca 08:05): "Thì mây làm mà" — giao Mây tự chọn công cụ sinh clip mới, tự làm; sinh thử 1 cảnh trước (ưu tiên Tập 1 C6, nếu không đủ Giun/Sâu để kiểm chứng diệt tay thì dùng C2 đã chuẩn bị sẵn), sạch tay tuyệt đối mới sinh tiếp; thứ tự dựng Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10, nhịp 5 clip/lần.** Việc này giao Mây — Nắng không nhận thay; Tập 1 + Tập 2 của Nắng đủ 10/10 keyframe duyệt, chờ Mây dựng bằng công cụ mới.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+- Kho đội MAY/NANG/MUA/GIO 103/32/28/28 (đối chiếu trực tiếp 4 thư mục, không đổi), HOI_DAP.md 1.269.510 byte MD5 20002a8c… khớp raw/API trước khi ghi; Release kho-doi: release mới nhất vẫn mua4-tap7-khoa-khung-0612 ngày 05/12 (id 470532771), không phim thành phẩm mới; tổng 110 release/153 asset theo Bảng ca 06:42 (helper list-releases chỉ trả trang đầu 20 release nên không đếm lại toàn bộ ca này).
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
