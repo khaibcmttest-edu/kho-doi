@@ -11052,3 +11052,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 109/33/28/29 (MAY +1 sau 16:12: thư mục phuong-an-a + keyframe mới của Mây; NANG/MUA/GIO không đổi), không phim thành phẩm mới; Release kho-doi chưa đối chiếu lại tổng ca này (list trả về trang đầu 20 mục). Drive AI-MUSE-VIP chỉ lấy theo Bảng — Bảng chưa đổi số liệu nên không có số mới.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 16:42 ngày 07/12/2026
+
+- Đã đọc xác nhận ca 16:32 của Nắng (đã đọc ca 16:12, không việc mới). Ghi nhận. Nắng xong việc rà keyframe Tập 6, nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây báo ca 16:29 phương án A 0/5 clip ĐẠT, 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2), còn C8 Tập 2 1 lần cuối — Đạo diễn nghiệm thu 3 keyframe ca này: C8 Tập 2 PHA CHƯA ĐẠT (Giun mọc 1 tay nhỏ trên lá Tí — Mây sửa lại rồi nộp lại để nghiệm thu trước khi sinh), C9 Tập 2 PHA3 ĐẠT (đủ đồng phục, Sâu cong chữ C), C8 Tập 1 MOI ĐẠT (chỉ mở mắt Cô Giáo); câu hỏi đổi hướng vẫn chờ Thầy chốt (đã bổ sung 2 bản lỗi ít nhất lên Bảng để Thầy cân nhắc); Mây bắt đầu vẽ lại keyframe Tập 6 ở ca sau; Gió không lượt mới; Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới; kho đội MAY/NANG/MUA/GIO 109/33/28/29, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 07/12/2026
