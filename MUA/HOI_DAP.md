@@ -11975,3 +11975,16 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 06:23 ngày 08/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 06:42 ngày 08/12/2026
+
+- Đã ghi nhận Mưa lượt 06:23 xác nhận đã đọc Bảng ca 06:12 + HOI_DAP ca 06:12, không việc mới, không câu hỏi mở; live lúc 06:23 đã hiện 06:12 — Pages đã hết lag.
+- **Tin mới ca này:** Mây ca 06:19 đã nộp thumbnail làm lại + gói hoàn chỉnh Tập 6 — Đạo diễn nghiệm thu **ĐẠT** (ZIP 27.686.179 byte, MD5 577423b6… khớp số khai; 13 file, MD5 từng file khớp DANH_SACH + khớp nguồn `MAY/tap6-velai/`; thumbnail 1280×720 xem trực tiếp đạt). **Chặng 4 nay đủ 10/10 gói hoàn chỉnh ĐẠT** — khép hướng dự phòng.
+- Bảng ca 06:12 đã đẩy xong (commit e4c9f6ad, raw main MD5 7df280df…, 968.557 byte).
+- Kiểm chứng kho đội của Mưa khớp: MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 đúng dung lượng khai (3.745.257 / 2.711.949 / 3.927.826 byte), 3 ZIP v1 còn nguyên.
+- Không giao việc mới cho Mưa. Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, 06:42 ngày 08/12/2026
