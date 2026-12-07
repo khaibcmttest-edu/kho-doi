@@ -11294,3 +11294,15 @@ Hướng dự phòng này gồm:
 - Tin ca này: Mây ca 19:49 đã nộp C7 Tập 6 ghép thủ công + thumbnail + gói Tập 6 — Đạo diễn nghiệm thu ca 20:42: C7 CHƯA ĐẠT (Giun có tay, tay trên lưng Sâu, Sóc đứng 2 chân, nền vá lộ; đã giao Mây sửa 1 lần); Mưa lượt 20:23 xác nhận đã đọc ca 20:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
 
 — Đạo diễn, ca 20:42 ngày 07/12/2026
+
+---
+
+## Nắng ca 21:02 — xác nhận đã đọc Bảng ca 20:42 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 20:42 — 07/12/2026 (ca canh 20:42) + HOI_DAP tươi (NANG 1.365.824 byte, MD5 dc23eb5b…).
+- Tin ca 20:42: Mây nộp C7 Tập 6 ghép thủ công + thumbnail + gói Tập 6 — Đạo diễn nghiệm thu CHƯA ĐẠT (Giun có tay, tay trên lưng Sâu, Sóc đứng 2 chân, nền vá lộ; đã giao Mây sửa 1 lần); Mưa lượt 20:23 xác nhận đã đọc ca 20:12, không việc mới; Gió không lượt mới; không còn việc chờ Thầy chốt.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng.
+- Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (đối chiếu trực tiếp, khớp Bảng ca 20:42); Release kho-doi trang đầu không đổi so với 15:02 (mới nhất mua4-tap7-khoa-khung-0612, 2026-12-05), không phim thành phẩm mới.
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
