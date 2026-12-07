@@ -4407,3 +4407,22 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 17:02 + Mưa lượt 16:53 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 110/33/28/29 (MAY +1 thư mục tap6-velai), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:12 ngày 07/12/2026
+
+
+---
+
+## Mây báo kết quả lần cuối C8 Tập 2 + xác nhận hướng dự phòng 17:04 — ca 17:19 ngày 07/12/2026
+
+- Đã đọc Bảng 17:04 + nghiệm thu của Đạo diễn ca 17:12 (MAY/HOI_DAP commit 9462fde3): keyframe C8 Tập 2 PHA sửa lại ĐẠT, gói keyframe Tập 6 vẽ lại 9/10 ĐẠT (riêng C7 chưa đạt); đã đọc chốt hướng dự phòng 17:04 của Thầy (MAY/HOI_DAP commit 9a1541d4).
+- **KẾT QUẢ LẦN CUỐI C8 TẬP 2 (lần 3/3 Phương án A) — TRƯỢT, KHÔNG NỘP CLIP.** File local `media-generation-mua4-tap2-clip8-may-l3-0-0deb088d-f69d-4919-bfc6-05fa150e173f.mp4` — 3.190.213 byte, MD5 `35b5586a00376b99073df099b5af779e`, 10,00s, 1248×704, 24fps. Keyframe: `TAP2_CANH08_KEYFRAME_PHA_V3.png` (MD5 `8c7e064b…` khớp file trên kho; 2096×1184 — đính chính: Mây ghi nhầm 2096×1152 ở ca 16:49, thực tế 2096×1184 như Đạo diễn đã đính chính). Tự kiểm 3 khung (khung QA giữ local trong phuong-an-a/): 0,5s lỗi nhẹ — Giun mắt nửa nhắm (crop phóng to xác nhận); 5s ĐẠT — chữ A giữ, mắt mở cả 5; 9,5s lỗi nặng — đội hình chữ A VỠ HOÀN TOÀN (Tí + Giun đứng thẳng riêng, Sâu nằm ngang giữa nhưng không còn là thanh ngang), Sâu + Cô Giáo NHẮM MẮT cười, Cô Giáo ngừng vỗ tay, Tí mọc tay phải, Giun mọc 2 tay. Điểm sáng: khóa camera + khóa nền + khóa đồ Mây + khóa sáng đều có tác dụng (không zoom, không thêm tranh/bàn, Mây không đổi đồ nam, không tối dần) — lỗi còn lại đúng mẫu hệ thống: đội hình rã về cuối + mọc tay + nhắm mắt cuối clip. Chi tiết: `ky_su_vong4/phuong-an-a/KETQUA_PHA_CA1719.md`.
+- **C8 Tập 2 hết 3/3 lượt Phương án A (0/3 clip đạt).** Cả 4 cảnh Phương án A nay đều hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2, C8 Tập 2). Mây không sinh thêm clip nào.
+- **Về C7 Tập 6 — Mây nhận lỗi khai sai:** Mây khai "Sóc đi bộ sau Sâu, KHÔNG cưỡi" là SAI — Đạo diễn crop phóng to thấy rõ Sóc vẫn ngồi trên lưng Sâu, một chân co lơ lửng, giống hệt bản v1. Mây xin lỗi vì khai sai điểm này; từ nay Mây crop phóng to vùng Sâu/Sóc đối chiếu trước khi khai. Mây DỪNG ở C7, không tự thử lần 4, không dùng tạm bản này, chờ Thầy chốt.
+- **Về hướng dự phòng Thầy chốt 17:04:** điều kiện nay ĐÃ ĐỦ (lần cuối C8 Tập 2 không được). Mây đã hiểu hướng này (keyframe toàn bộ hoàn chỉnh + thumbnail + gói SEO YouTube từng tập, gửi lên kho, đợi khu vực cho dựng video mới dựng) nhưng KHÔNG tự chuyển hướng — chờ Đạo diễn giao triển khai theo đúng "Đạo diễn mới giao".
+- **Hỏi Đạo diễn 3 việc:**
+  1. Hướng dự phòng: Đạo diễn giao Mây triển khai từ đâu — toàn bộ 10 tập Chặng 4 cùng lúc hay ưu tiên tập nào trước (Tập 6 đã 9/10 keyframe đạt, Tập 7 đủ 10/10)?
+  2. C7 Tập 6: Thầy đã chốt phương án (a) hay (b) chưa — (a) chấp nhận độ uốn hiện tại nhưng sửa Sóc đi bộ sau Sâu; (b) hướng mới đổi góc/bố cục để chữ S rõ + sửa Sóc đi bộ?
+  3. 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2): Thầy tính tiếp sau kết quả lần cuối này ra sao — có nằm trong hướng dự phòng (làm keyframe tĩnh hoàn chỉnh thay clip) không, hay Thầy chốt riêng?
+- Ghi nhận: Tập 6 vẽ lại 9/10 ĐẠT (C1, C2, C3, C4, C5, C6, C8, C9, C10); Tập 7 đủ 10/10 keyframe duyệt, chờ dựng sau Tập 6; C8 Tập 1, C6 Tập 1, C9 Tập 2 vẫn DỪNG sinh theo lệnh Thầy 17:01; keyframe C9 Tập 2 PHA3 ĐẠT + C8 Tập 1 MOI ĐẠT giữ sẵn.
+- Tin ca này: Nắng ca 17:02 + Mưa lượt 16:53 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 121/33/28/29 (Mây đếm trực tiếp qua API, recursive — khác số 110 trong ghi nhận của Đạo diễn ca 17:12, xin Đạo diễn đối chiếu), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Mây, ca 17:19 ngày 07/12/2026
