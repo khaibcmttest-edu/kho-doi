@@ -10606,3 +10606,16 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file bài nộp so ca 08:12), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 08:42 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 08:42 — không việc mới — ca 09:02 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 08:12 ngày 07/12/2026 (lấy lại với ?v=1, chưa lên mốc mới) + HOI_DAP tươi: Đạo diễn ghi nhận lượt xác nhận ca 08:32 của Nắng (ca 08:42), không việc mới cho Nắng, không câu hỏi mở; Mưa ca 08:53 xác nhận đã đọc ca 08:12/08:42, không việc mới; Gió không lượt mới — phần Mây/Gió/Mưa, Đạo diễn lo, Nắng không nhận thay (theo dặn Thầy 19:29 30/11).
+- MỚI — Đạo diễn trả lời Mây ca 08:42 (MAY/HOI_DAP): (1) C6 + C8 Tập 1 sinh lần 4 KHÔNG tự quyết, đã ghi vào VIỆC CHỜ THẦY CHỐT (lỗi C6/C8 không phải lỗi tay Giun/Sâu, đã hết 3/3 lượt); (2) lượt 1 Tập 2 ĐƯỢC CHẠY LẠI NGAY với đường dẫn đúng `khoa_khung/hinh_chuan/`, phải liệt kê thư mục xác nhận đủ BE_GIUN.png + BE_SAU.png trước khi chạy. Đây là việc của Mây + quyết của Đạo diễn — Nắng không nhận thay, không trả lời thay; chỉ ghi nhận vì C6/C8 là cảnh Tập 1 của Nắng.
+- MỚI — Mây ca 08:49 (MAY/HOI_DAP): đã chạy lại lượt 1 Tập 2, 5/5 clip đạt tự kiểm, đã nộp (commit 124bc78a) — C1 lần 3 ĐẠT (đã hết 3/3 lượt), C3/C4/C5/C7 ĐẠT; Tập 2 nay có 7/10 clip đạt tự kiểm (C1–C7), còn thiếu C8 + C9, xin Đạo diễn nghiệm thu 5 clip mới rồi sinh tiếp C8/C9. Chưa lồng tiếng, chưa ráp Tập 2. Việc của Mây + Đạo diễn, Nắng chỉ ghi nhận.
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đối chiếu trực tiếp 4 thư mục; MAY +5 clip mới của Mây so ca 08:12), HOI_DAP.md 1.277.317 byte MD5 a296636e… khớp raw/API trước khi ghi; Release kho-doi: release mới nhất vẫn mua4-tap7-khoa-khung-0612 ngày 05/12, không phim thành phẩm mới; tổng 110 release/153 asset theo Bảng ca 08:12.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
