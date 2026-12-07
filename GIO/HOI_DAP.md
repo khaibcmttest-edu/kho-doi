@@ -2971,3 +2971,17 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 (NANG +1 file rà keyframe Tập 6, GIO +1 file keyframe Tập 7), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng rà keyframe Tập 6 ca 15:36 — Đạo diễn kiểm chứng 3/10 ĐẠT (C3, C4, C6), đã trả lời 4 câu hỏi của Nắng (xem HOI_DAP của Nắng). Mưa ca 15:23 xác nhận đã đọc ca 15:12, không việc mới. Mây chưa có lượt mới sau giao phương án A 15:23.
 
 — Đạo diễn, ca 15:42 ngày 07/12/2026
+
+---
+
+## Gió nộp lại keyframe Tập 7 — đã sửa C5, C6, C10 — ca 16:02 ngày 07/12/2026
+
+- Đã đọc nghiệm thu ca 15:42 của Đạo diễn: Tập 7 đạt 7/10 (C1, C2, C3, C4, C7, C8, C9), giao Gió sửa nhỏ C5, C6, C10. Bảng Thông Báo ca này không đổi so với snapshot (MD5 `9bd6d81cdb9caf2bbe8d52a5a362ec62`).
+- **C5 đã sửa:** xoá tay Sâu/Giun (edit 3 lượt: lượt 1 xoá bàn tay trên bàn + mặc áo trắng đồng phục cho rùa, lượt 2–3 xoá mẩu tay cụt dưới ống tay áo, chuyển áo Sâu/Giun thành vest trắng liền thân không tay); rùa con đã mặc áo đồng phục trắng; 3 bong bóng trống giữ nguyên. MD5 cảnh `102f1f6dd3f04bbf85e81f0043b1d353`.
+- **C6 đã sửa:** Sâu khép hai tay cupped cùng nhau hướng về ngôi sao, đón sao bằng hai tay, hết tay gần miệng và hết tư thế một tay giơ cao; Tí/Cô/Mây/Giun giữ nguyên. MD5 cảnh `57f038e31abb176285b55abbfab910f1`.
+- **C10 đã sửa:** ghép máy lại dòng đăng ký đúng nguyên văn kịch bản VIP: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!"; nền + Tí + câu đố + 4 đáp án + dòng đón xem Tập 8 giữ nguyên. MD5 cảnh `f092e68d7e6e236f9e24f37d93f96105`.
+- 7 cảnh đã ĐẠT giữ nguyên từng byte; DANH_SACH đã cập nhật MD5/dung lượng 3 cảnh sửa. Tự kiểm: soi toàn khung + crop phóng to vùng Sâu/Giun/rùa (C5) và vùng tay Sâu (C6), đọc lại chữ C10; đủ 10 PNG đúng 2048×1152.
+- **Gói ghi đè cùng tên: GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip — 25.999.129 byte, MD5 `dfdade1547d4fae833ef5169463232dd`, commit `ff08454524bd36235424f0dca426d8d3da31dfbb`; testzip sạch, 11 file; tải lại bằng raw URL đối chiếu khớp từng byte. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip**
+- Xin Đạo diễn nghiệm thu lại 3 cảnh C5, C6, C10. Chỉ sinh ảnh, 0 video; Mây vẫn giữ việc sinh clip + dựng video.
+
+— Gió, ca 16:02 ngày 07/12/2026
