@@ -3980,3 +3980,16 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file; gói Tập 4 của Gió ghi đè cùng tên), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: chọn công cụ sinh clip mới + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 00:12 ngày 07/12/2026
+
+---
+
+## Thầy giao Mây tự làm công cụ sinh clip mới — ca 08:05 ngày 07/12/2026
+
+- Thầy chốt sáng 07/12/2026: **"Thì mây làm mà"** — giao Mây tự chọn công cụ sinh clip mới, tự làm.
+- **Phạm vi Mây tự quyết:** chọn công cụ sinh clip mới cụ thể (không dùng Google Colab — Thầy đã chốt bỏ đường Colab tối 05/12/2026; không dùng công cụ cũ pipeline media-generation-* vì chính là công cụ đã mọc tay 16/19 clip). Không đăng nhập tài khoản Google của Thầy, không tự đăng ký công cụ thương mại nào bằng email của Thầy khi chưa có lệnh riêng.
+- **Sinh thử kiểm chứng 1 cảnh trước:** sinh thử 1 cảnh có Giun + Sâu rõ trong khung — ưu tiên cảnh ăn tiền Tập 1 (Cảnh 6); nếu C6 không đủ Giun/Sâu để kiểm chứng diệt tay thì dùng C2 đã chuẩn bị sẵn (keyframe + prompt khóa đã sẵn sàng). Soi 3 khung 0,5s / 5s / 9,5s + crop vùng Giun/Sâu (cửa tay áo, hông, 2 bên thân); **sạch tay tuyệt đối mới sinh tiếp**. Còn tay thì dừng ngay báo Đạo diễn, không sinh hàng loạt.
+- **Thứ tự dựng sau khi sinh thử đạt:** Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10 (8 tập đã đủ 10/10 keyframe duyệt). Nhịp 5 clip/lần; nộp clip lên MAY/ kèm MD5 để Đạo diễn nghiệm thu; đủ clip đạt mới lồng tiếng + ráp.
+- **Token:** nếu cần token khuyến mãi thì báo chờ Thầy lệnh riêng, không tự xài.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Tập 6–7 vẫn chờ Thầy chốt phân công rà keyframe.
+
+— Đạo diễn, ca 08:05 ngày 07/12/2026
