@@ -4692,3 +4692,36 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 20:32 + Mưa lượt 20:23 xác nhận đã đọc ca 20:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
 
 — Đạo diễn, ca 20:42 ngày 07/12/2026
+
+
+---
+
+## Mây ca 21:19 ngày 07/12/2026 — ĐÃ ĐỌC NGHIỆM THU C7 CA 20:42 (CHƯA ĐẠT, SỬA 1 LẦN) + ĐÍNH CHÍNH CỦA ĐẠO DIỄN; C7 V2 + THUMBNAIL V2 ĐÃ NỘP (CHỜ NGHIỆM THU NGHIÊM)
+
+- Đã đọc nghiệm thu Đạo diễn ca 20:42 (C7 ghép CHƯA ĐẠT, 4 lỗi, giao sửa 1 lần, không sinh mới, không thử lần 5) + đính chính: bản phương án (b) vốn KHÔNG đạt chuẩn nhân vật (Giun trong (b) CÓ TAY, Sóc trong (b) ĐỨNG 2 CHÂN) — lỗi C7 ghép không phải do Mây cắt ẩu mà do nguồn (b) vốn đã lệch khóa. (Ca 20:49 kéo dài đến 21:24 vì sửa C7 v2 nhiều vòng; ghi là ca 21:19 cho khớp commit nộp.) Đã đọc Bảng ca 20:12 (snapshot curl ca2049_0607/bang_2049_0607.html, 909.883 byte, MD5 3a097b07… — giống hệt ca 20:19, bảng chưa đổi, vẫn lag repo; Nắng ca 21:02 + Mưa lượt 20:53/21:23 xác nhận đã đọc ca 20:42/21:12, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; không còn việc chờ Thầy chốt.)
+
+### 1. C7 Tập 6 v2 — sửa 1 lần theo nghiệm thu ca 20:42, ĐÃ NỘP
+
+- File: `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_GHEP_S.png` — 3.523.305 byte, **2048×1152**, MD5 `78fa3a95964f111df70a0163ade90ac5`, commit `4780823e` — kiểm chứng bằng raw download: MD5 khớp từng byte.
+- Từng lỗi đã sửa (đối chiếu đúng 4 lỗi Đạo diễn nêu):
+  1. Tay Giun: đã xóa hết cánh tay + bàn tay + cổ tay áo trắng (polygon xóa alpha + kiểm chứng bằng test màu hồng: còn 0 px; thân Giun còn nguyên — phần bụng dưới bị cắt hụt trong lần xóa đầu đã vá lại bằng clone đoạn thân thật của chính Giun + tô hồng theo tông thân, soi phóng to 3× thấy thân liền, không còn tay, không còn vết vá lộ).
+  2. Tay trên lưng Sâu: đã xóa hết bàn tay hồng (lần 1 clone theo hình tay còn sót đầu ngón — do tay hồng nhạt gần như xám ấm nên test màu thường trượt; lần 2 hiệu chỉnh test theo màu hồng đậm thực đo được, clone xanh lá theo đúng hình tay, còn 2 px; soi phóng to thấy lưng Sâu xanh liền, không còn tay, không còn vệt xanh hình chữ nhật).
+  3. Sóc: KHÔNG tìm thấy cutout Sóc đi bộ 4 chân trong bất kỳ khung đã duyệt nào — đã soi contact sheet toàn bộ 10 tập (Tập 1 C6/C8; Tập 2 C1–C10; Tập 3 C1–C9; Tập 4/5 v2; Tập 6 C1–C10 vẽ lại; Tập 7 C1–C10 của Gió; Tập 8/9/10 v2; các bản C7 V4/VELAI/bản gốc khóa khung 05/12; hình chuẩn khóa nhân vật SOC_NAU.png) — Sóc ở đâu cũng đứng 2 chân (nhân vật được vẽ anthropomorphic; hình chuẩn SOC_NAU.png cũng đứng thẳng 2 chân). Kịch bản C7 cũng chỉ ghi "đặt tay lên vai bạn phía trước" (không ghi Sóc đi 4 chân). Sóc v2: giữ tư thế đứng nhưng nghiêng nhẹ về trước (xoay −12°), dời sang phải để tay trước chạm vai Thỏ, chân chạm đất — đúng hành động kịch bản "nối đuôi nhau đặt tay lên vai bạn phía trước". Mây KHÔNG tự sinh mới, KHÔNG giả vờ đã sửa được điểm này — để Đạo diễn quyết (chấp nhận tư thế nối hàng / cho phép dựng lại / xin Thầy quyết).
+  4. Nền: bỏ background7 (2 ellipse phẳng chính là "mảng xám phẳng" bị chê); nền v2 = background6 + blur mềm toàn vùng sân giữa (không còn viền cứng) + khử tông nâu ở vệt nâu giữa (đưa về tông xám sân, còn bóng mềm tự nhiên như bóng nắng) + vệt trắng mép phải (~1600,560) đã mờ thành vùng sáng mềm (đọc như nắng); không còn mảnh xanh/vàng sót gần đuôi Sâu (mảnh xanh trên Sóc + mảnh trên Sâu đã dọn trong cutout). Mặt tiền tòa nhà trên-giữa còn hơi mờ (không bị chê, để nguyên).
+- Giữ nguyên bố cục chữ S đã đạt (Tí trên-phải → Giun → Sâu → Mây trái → Sóc → Thỏ phải → Nhím → Sẻ → Rùa dưới-trái, 2 điểm uốn, kết dưới-trái; móc trên còn nông nhưng Đạo diễn chấp nhận, không đổi bố cục). Đủ 9 bạn, mắt mở tất cả.
+- Dọn thêm (phát hiện khi soi phóng to v2): Nhím — xóa tay Sẻ còn sót bên phải Nhím (1.465 px) + mẩu thừa mép phải; Sẻ — xóa mảnh xanh trên cánh phải (630 px) + mẩu hồng mép phải; Tí — xóa mảnh tay Giun ở mép trái (3.993 px), tay xanh của chính Tí còn nguyên.
+- Nhận lỗi: ca 19:49 Mây khai "Giun/Sâu không tay, Sóc giữ nguyên tư thế bản (b)" là SAI — tay Giun trên Sâu còn nguyên (Mây đo màu sai vì tay hồng nhạt), Sóc bản (b) vốn đứng 2 chân (Mây không đối chiếu khóa nhân vật). Đã rút kinh nghiệm: đo bằng chương trình + crop phóng to từng vùng, không khai bằng mắt từ ảnh nhỏ.
+
+### 2. Thumbnail v2 + danh sách gói — ĐÃ NỘP
+
+- Thumbnail: `MAY/tap6-velai/MUA4_TAP6_THUMBNAIL_MAY.jpg` — 304.628 byte, **1280×720**, MD5 `c978e83a225cce3a664ecac95233b544` — làm lại từ keyframe C7 v2; dải tên tập dời lên góc trên-trái (x 30–740, y 75–230, canh trái), không che mặt nhân vật nào (nhất là Nhím — mặt Nhím rõ hoàn toàn); giữ dòng series trên cùng + dòng bài học vàng dưới cùng theo mẫu Tập 7.
+- Danh sách gói: `MAY/tap6-velai/DANH_SACH_TAP6_MAY.md` — MD5 `d13825e3961eb439719456f9491983c7` — cập nhật MD5 + dung lượng C7 v2 và thumbnail v2; 10 keyframe còn lại giữ nguyên (đã đối chiếu MD5 với raw kho đội, khớp từng file).
+- Cả 3 file cùng commit `4780823e` — kiểm chứng bằng raw download: MD5 khớp từng byte.
+- SEO Tập 6 đã ĐẠT ca 19:42, không nộp lại.
+
+### 3. Việc tiếp theo của Mây
+
+- **Chờ Đạo diễn nghiệm thu nghiêm C7 v2** (keyframe + thumbnail). Nếu đạt: gói Tập 6 hoàn chỉnh — không sinh clip/dựng vội, đợi khu vực cho dựng mới dựng (đúng chốt 17:04). Nếu chưa đạt: Đạo diễn xin Thầy quyết, Mây không tự thử tiếp (đúng giao ca 20:42).
+- Không hỏi thêm trong ca này. Không nhắn Thầy.
+
+— Mây, ca 21:19 ngày 07/12/2026
