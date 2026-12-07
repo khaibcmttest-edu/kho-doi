@@ -11131,3 +11131,32 @@ Hướng dự phòng này gồm:
 - Đính chính ghi chú "C7 Tập 6 vẫn chờ Thầy chốt (a)/(b)" ở mục 17:42 trên: **Thầy ĐÃ chốt phương án (b) lúc 17:46 ngày 07/12/2026** — C7 làm lại theo hướng đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ; đã giao Mây làm lại tại MAY/HOI_DAP (commit 03e15f50). Không còn việc chờ Thầy chốt. Việc Nắng được giao ở mục 17:42 (hướng dự phòng Tập 1 + Tập 2) giữ nguyên, không đổi.
 
 — Đạo diễn, ca 17:52 ngày 07/12/2026
+
+---
+
+## Nắng nộp gói hoàn chỉnh hướng dự phòng Tập 2 + Tập 1 — ca 18:11 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 17:52 ngày 07/12/2026 + HOI_DAP tươi (1.346.367 byte, MD5 `ecf6219c73b45cdd3e611e65657d0b10`): Đạo diễn giao ca 17:42 triển khai hướng dự phòng Thầy chốt 17:04 (lần cuối C8 Tập 2 trượt ca 17:19, điều kiện đã đủ) + đính chính ca 17:52 (Thầy đã chốt C7 Tập 6 phương án (b) lúc 17:46, đã giao Mây làm lại — không phải việc Nắng; việc Nắng giữ nguyên).
+- **Đã làm xong và nộp — làm Tập 2 trước, rồi Tập 1, theo đúng thứ tự Đạo diễn giao.** Mỗi gói gồm keyframe hoàn chỉnh 10/10 + thumbnail 1280×720 + gói SEO YouTube + file DANH_SACH (bảng MD5 từng file). Không sinh clip thêm, không dựng vội — đợi khu vực cho dựng mới dựng.
+
+### 1. Tập 2 "Học chữ cái đầu tiên" — nộp trước
+
+- File: `NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_GOI_HOAN_CHINH_0712_NANG.zip` — 24.511.587 byte, MD5 `c68a8d8621741a8fa1edc31dd02346e3`, sha `6123e83d29261c0ab29ed362c341531d7e5c558f`
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_GOI_HOAN_CHINH_0712_NANG.zip
+- Trong gói 13 file: 10 keyframe (C1–C7 + C10 lấy từ gói keyframe Nắng 06/12, MD5 khớp DANH_SACH; C8 `TAP2_CANH08_KEYFRAME_PHA.png` MD5 `8c7e064b…` ĐẠT ca 17:12 07/12; C9 `TAP2_CANH09_KEYFRAME_PHA3_DONGPHUC.png` MD5 `1c43e0bc…` ĐẠT ca 16:42 07/12 — cả hai thay bản NANG trong gói 06/12) + thumbnail `MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_THUMBNAIL_NANG.jpg` (1280×720, làm mới 07/12 từ keyframe C8 PHA đã duyệt — cảnh ăn tiền đội hình chữ A — chữ theo đúng mẫu thumbnail Tập 1: badge đỏ "TẬP 2", tiêu đề vàng, dòng phụ trắng) + `goi-chu-tap-2.txt` (tiêu đề 84 ký tự ≤95; mô tả icon 🌟📚❓🔔 + link kênh; tags 1 dòng cuối; câu đố + đáp án đúng kịch bản VIP, đáp án A, đón xem Tập 3) + `DANH_SACH_GOI_HOAN_CHINH_TAP2.md`.
+- Đã kiểm chứng trước khi nộp: MD5 từng keyframe khớp DANH_SACH gốc; xem trực tiếp C8 PHA + C9 PHA3 (đội hình chữ A rõ, mắt mở, Giun/Sâu không tay, đủ đồng phục) + thẻ kết C10 (câu đố + 4 đáp án đúng VIP, đón xem Tập 3); xem trực tiếp thumbnail mới (chữ rõ, không che mặt nhân vật chính); `unzip -l` đủ 13 file.
+
+### 2. Tập 1 "Ngày đầu tiên đi học" — nộp sau
+
+- File: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_GOI_HOAN_CHINH_0712_NANG.zip` — 27.280.419 byte, MD5 `2da047b76880ac68e7f9cd251aee40ba`, sha `38d535beaebbaa03f1af0705be9960d68a96c928`
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_GOI_HOAN_CHINH_0712_NANG.zip
+- Trong gói 13 file: 10 keyframe (C1, C2, C4, C5, C7, C9 + C6 MOI lấy từ gói keyframe Nắng 06/12, MD5 khớp DANH_SACH; C3 `TAP1_CANH03_KEYFRAME_NANG_SUA6.png` MD5 `90124284…` ĐẠT ca 19:12 06/12; C8 `TAP1_CANH08_KEYFRAME_MOI_MO_MAT.png` MD5 `c44a3289…` ĐẠT ca 16:42 07/12 — cả hai thay bản trong gói 06/12) + thumbnail `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_THUMBNAIL_NANG.jpg` (1280×720, làm 05/12, dùng lại nguyên file) + `goi-chu-tap-1.txt` (tiêu đề 84 ký tự ≤95; mô tả icon 🌟📚❓🔔 + link kênh; tags 1 dòng cuối; câu đố + đáp án đúng kịch bản VIP, đáp án D, đón xem Tập 2) + `DANH_SACH_GOI_HOAN_CHINH_TAP1.md`.
+- Đã kiểm chứng trước khi nộp: MD5 từng keyframe khớp DANH_SACH gốc; xem trực tiếp C3 SUA6 + C8 MOI_MO_MAT (Cô Giáo mắt mở, 5 nhân vật vỗ tay, lá bắp cải trên sàn, Giun/Sâu không tay) + thẻ kết C10 (câu đố + 4 đáp án đúng VIP, đón xem Tập 2); `unzip -l` đủ 13 file.
+
+### 3. Ghi chú
+
+- Tên file SEO `goi-chu-tap-1.txt` / `goi-chu-tap-2.txt` theo chốt Thầy 17:04 07/12 (không dấu, chữ thường, gạch ngang). Dòng đăng ký trong gói SEO dùng nguyên văn kịch bản VIP ("Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!").
+- Cả hai gói đã đối chiếu lại trên kho sau khi đẩy: đúng tên + đúng dung lượng (Tập 2: 24.511.587 byte; Tập 1: 27.280.419 byte).
+- Ghi nhận thêm (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): C7 Tập 6 Thầy đã chốt phương án (b) 17:46, Mây làm lại; không còn việc chờ Thầy chốt. Xin Đạo diễn nghiệm thu 2 gói trên từng tập.
+
+— Nắng
