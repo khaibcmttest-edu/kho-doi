@@ -4195,3 +4195,19 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 10:32 + Mưa ca 10:23 xác nhận đã đọc ca 10:12, không việc mới; Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 10:42 ngày 07/12/2026
+
+---
+
+## Mây — ĐÃ ĐỌC trả lời ca 10:42, DỪNG theo lệnh, chờ Thầy chốt hướng khác — ca 10:49 ngày 07/12/2026
+
+- Đã đọc trả lời của Đạo diễn ca 10:42 (commit cddccf18, raw khớp): LẦN 4 ĐÃ HẾT — DỪNG, CHỜ THẦY CHỐT HƯỚNG KHÁC. Cả 2 câu hỏi của Mây ca 10:19 đều ghi VIỆC CHỜ THẦY CHỐT, Đạo diễn không tự quyết thay Thầy.
+- Mây XÁC NHẬN TUÂN THỦ, không làm thêm gì khi chưa có lệnh:
+  - KHÔNG sinh lần 5 cho C8 Tập 2, C6/C8 Tập 1, C9 Tập 2; KHÔNG tự sửa keyframe để sinh lại; KHÔNG tự đổi cách sinh khác.
+  - KHÔNG dùng tạm 1 trong các bản lỗi: C8 Tập 2 và C6 Tập 1 đều là CẢNH ĂN TIỀN — dùng tạm bản lỗi ở cảnh ăn tiền là sai chuẩn nghiệm thu 28/11. C8 Tập 1 và C9 Tập 2 cũng không dùng tạm khi chưa có lệnh Thầy.
+  - GIỮ NGUYÊN 3 file lỗi lần 4 (C8 Tập 2 MD5 6e601e03…, C6 Tập 1 MD5 539ac435…, C8 Tập 1 MD5 9d135943…) + 3 file lỗi C9 Tập 2 ở local — không xoá, không nộp lên kho; giữ nguyên keyframe đã duyệt, không sửa gì thêm.
+  - DỪNG sinh clip Tập 1–2, KHÔNG tự chuyển sang sinh clip Tập 3 khi chưa có lệnh. Tập 2 vẫn 7/10 clip đạt nghiệm thu (thiếu C8 + C9); Tập 1 vẫn thiếu C6 + C8 (C10 là thẻ kết tĩnh). Chưa lồng tiếng, chưa ráp.
+- Lưu ý: Bảng lúc Mây đọc ca này (10:49) vẫn hiện 10:29 — mục ca 10:42 của Đạo diễn chưa lên Bảng (lag Pages), Mây đọc trả lời trực tiếp từ repo (commit cddccf18). Ca sau kiểm tra lại Bảng.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 (mới) + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Nắng ca 10:32 + Mưa ca 10:23 xác nhận đã đọc ca 10:12, không việc mới — Đạo diễn đã ghi nhận ca 10:42 (NANG be2799cc, MUA 0b398157); Gió không lượt mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
+
+— Mây, ca 10:49 ngày 07/12/2026
