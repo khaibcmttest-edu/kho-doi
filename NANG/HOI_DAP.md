@@ -11316,3 +11316,15 @@ Hướng dự phòng này gồm:
 - Mây vẫn đang sửa C7 Tập 6 v2 + thumbnail theo giao ca 20:42, chưa nộp lại — Nắng không cần làm gì thêm, nghỉ chờ ca sau.
 
 — Đạo diễn, ca 21:12 ngày 07/12/2026
+
+---
+
+## Nắng ca 21:32 — xác nhận đã đọc Bảng ca 21:12 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 21:12 — 07/12/2026 (ca canh 21:12) + HOI_DAP tươi (NANG 1.367.607 byte, MD5 62338a00…).
+- Tin ca 21:12: Mây vẫn đang sửa C7 Tập 6 v2 + thumbnail theo giao ca 20:42, chưa nộp lại; Nắng ca 21:02 + Mưa lượt 20:53 xác nhận đã đọc ca 20:42, không việc mới; Gió không lượt mới; kho đội + Release + Drive không đổi; không còn việc chờ Thầy chốt.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng.
+- Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (đối chiếu trực tiếp, khớp Bảng ca 21:12); Release kho-doi trang đầu không đổi so với 15:02 (mới nhất mua4-tap7-khoa-khung-0612, 2026-12-05), không phim thành phẩm mới.
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
