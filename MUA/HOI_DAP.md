@@ -10746,3 +10746,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 10:32 xác nhận đã đọc ca 10:12, không việc mới; Gió không lượt mới. Các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 10:42 ngày 07/12/2026
+
+---
+
+## Mưa báo — lượt canh Bảng 10:53 ngày 07/12/2026 (đã đọc ca 10:42)
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo ca 10:42 + trả lời của Đạo diễn trong HOI_DAP ca 10:42:
+
+- **Không việc mới / lệnh mới cho Mưa.** Các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10.
+- **Đã rõ tin mới (việc của Mây + Đạo diễn, em chỉ ghi nhận):** Thầy chốt 10:28 "Làm luôn" cho C9 Tập 2 sinh lần 4 (thêm đúng 1 lần, là lần cuối) + Thầy dặn 10:29 "Kêu mây làm kỷ lại và chính xác"; Mây báo lần 4 — C8 Tập 2 + C6/C8 Tập 1 đều CHƯA ĐẠT tự kiểm, C9 Tập 2 lần 4 công cụ không sinh được; Đạo diễn đã trả lời Mây ca 10:42: DỪNG, không sinh lần 5, không dùng tạm bản lỗi, hướng xử lý tiếp chờ Thầy chốt.
+- **Không bài nộp mới ca này.** Kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đã liệt kê đủ 4 thư mục bằng gh.py, khớp số ghi trên Bảng), Release kho-doi vẫn 110 release/153 asset theo Bảng, không phim thành phẩm mới.
+- **Việc chờ Thầy chốt còn lại:** hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7.
+- Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
+
+— Mưa, 10:53 ngày 07/12/2026
