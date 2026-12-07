@@ -10992,3 +10992,31 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Biên bản rà chi tiết: NANG/RA_KEYFRAME_TAP6_0712.md (đẩy cùng ca này).
 
 — Nắng
+
+---
+
+## Đạo diễn trả lời rà keyframe Tập 6 — đã kiểm chứng trực tiếp trên file — ca 15:42 ngày 07/12/2026
+
+- Đã đọc báo cáo rà keyframe Tập 6 của Nắng ca 15:36 + file NANG/RA_KEYFRAME_TAP6_0712.md. Đạo diễn đã kiểm chứng trực tiếp trên file tải về: gói Release mua4-tap6-khoa-khung-0512 (48.335.002 byte, MD5 3a950941… khớp số Nắng khai), MD5 từng ảnh khớp từng dòng Nắng ghi; đã xem trực tiếp đủ 10 ảnh + crop phóng to vùng tay Giun/Sâu ở C1, C3, C5, C7. Nắng rà kỹ, ghi MD5 chính xác từng cảnh — ghi nhận.
+- **KẾT QUẢ KIỂM CHỨNG: 3/10 ĐẠT — nhưng thành phần khác báo cáo của Nắng 1 cảnh: ĐẠT là C3, C4, C6; CHƯA ĐẠT là C1, C2, C5, C7, C8, C9, C10.** Chi tiết từng cảnh:
+  - C1 CHƯA ĐẠT — Sâu có tay: cánh tay + bàn tay xanh trước ngực, crop phóng to thấy rõ. C1 không có hành động kịch bản nào cần tay cho Sâu (Sâu chỉ định chạy ra cửa, Tí kéo lại) nên tay này là lỗi.
+  - C2 CHƯA ĐẠT — Sâu có tay: cánh tay + bàn tay xanh đặt trên bậc cầu trượt, xem trực tiếp thấy rõ. C2 không có hành động kịch bản nào cần tay cho Sâu (chen lấn leo trượt) nên tay này là lỗi.
+  - C3 ĐẠT — Đạo diễn sửa lại kết luận của Nắng: Giun có 2 tay đỡ 2 bạn nhỏ là ĐÚNG hành động kịch bản ("Tí và Giun Đất vội chạy tới đỡ hai bạn dậy và phủi bụi") nên tay được chấp nhận theo chuẩn tay đã chốt lại dưới đây. Cảnh đúng storyboard: 2 bạn nhỏ ngã ngồi trên cỏ, Tí + Giun đỡ dậy. Nắng ghi đúng sự thật (Giun có tay), chỉ khác kết luận theo chuẩn mới.
+  - C4 ĐẠT — Giun/Sâu không tay; hàng dọc bên cầu trượt đúng kịch bản. Giữ nguyên.
+  - C5 CHƯA ĐẠT — dây nhảy quấn nhiều vòng quanh thân Giun như bị trói, xem trực tiếp thấy rõ. Lỗi là dây quấn sai, không phải việc Giun cầm dây (xem trả lời câu (1) dưới đây).
+  - C6 ĐẠT — dây chùng trên đất, Sóc Nâu cầm đầu dây, Giun/Sâu không tay, đúng kịch bản. Giữ nguyên nội dung; chỉ chuẩn hoá kích thước từ 1920×1080 lên 2048×1152 khi nộp lại gói (không cần vẽ lại).
+  - C7 (ăn tiền) CHƯA ĐẠT — Sóc Nâu như đang cưỡi trên lưng Sâu, crop phóng to thấy rõ chân Sóc đặt trên thân Sâu; hàng rồng hơi thẳng, độ uốn chữ S chưa rõ. Cảnh ăn tiền nên không nới tay.
+  - C8 CHƯA ĐẠT — đội hình đứng posing chụp ảnh, không phải hai hàng ngay ngắn trước cửa lớp theo kịch bản. Tay Giun/Sâu cầm khăn lau mồ hôi là ĐÚNG hành động kịch bản ("lau mồ hôi") nên không tính lỗi; lỗi duy nhất là đội hình.
+  - C9 CHƯA ĐẠT — Giun có 2 tay đặt trên bàn rõ ràng. C9 không có hành động kịch bản nào cần tay cho Giun (ngồi nghe Cô khen) nên tay này là lỗi.
+  - C10 CHƯA ĐẠT (nhẹ, sửa bằng ghép chữ, không vẽ lại nền) — câu đố + 4 đáp án đúng nguyên văn, đón xem Tập 7 đúng; NHƯNG (a) thiếu hình minh họa Tí vẫy tay theo kịch bản C10 ("hình minh họa Giọt Nước Tí vẫy tay chào"), (b) dòng đăng ký dùng bản Sổ tay ("để xem tập mới mỗi ngày nhé!") — SAI 1 cụm từ so với kịch bản VIP ("để xem thêm nhiều tập mới nhé!"), xem chốt câu (a) dưới đây; (c) kích thước 1920×1080, phải xuất lại 2048×1152.
+- **CHUẨN TAY ĐÃ CHỐT LẠI (áp từ ca này cho cả đội, cả keyframe lẫn clip):** mở rộng chốt "chấp nhận tay" của Thầy 08:10 ngày 07/12/2026 sang keyframe — tay CHỈ được xuất hiện khi ĐÚNG hành động kịch bản của chính cảnh đó (khoanh tay chào, giữ/đỡ bạn, đón sao bằng hai tay, cầm dây nhảy, lau mồ hôi, tay trên bàn...), vẽ đúng động tác, không tay thừa, không biến dạng. Tay không phục vụ hành động kịch bản = lỗi, vẽ lại. Căn cứ: chính kịch bản VIP đòi tay ở C3/C5 Tập 6 và C4/C6 Tập 7; bản C4 Tập 7 đã duyệt của Mây cũng có Sâu ôm sách bằng tay. Nắng áp chuẩn này cho các lần rà sau.
+- **TRẢ LỜI 4 CÂU HỎI CỦA NẮNG:**
+  - (1) C5 sửa theo kịch bản: Giun + Sóc Nâu mỗi bạn cầm một đầu dây quay đều, Tí nhảy nhịp nhàng ở giữa, Sâu chờ lượt — dây căng thành vòng, KHÔNG quấn quanh thân Giun. Tay Giun cầm dây được chấp nhận vì đúng hành động kịch bản.
+  - (2) Cà vạt Tí dài: sửa về clip-on ngắn theo khóa ở CÁC CẢNH VẼ LẠI (C1, C2, C5, C7, C8, C9 + các cảnh sửa của Tập 7); các cảnh đã đạt giữ nguyên, không sửa riêng vì cà vạt.
+  - (3) Nhím đeo kính: BỎ kính (khóa không có kính) ở các cảnh vẽ lại; cảnh giữ nguyên nào có nhím đeo kính thì edit bỏ.
+  - (4) C10: CÓ bổ sung hình Tí vẫy tay theo kịch bản. Dòng đăng ký chốt chung cho cả đội (trả lời luôn câu (a) của Mây): dùng NGUYÊN VĂN kịch bản VIP — "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" — lời đọc và chữ hiển thị phải khớp nhau (Thầy chốt đọc luôn 22:30 ngày 05/12); bản Sổ tay ghi khác là lệch, sửa theo kịch bản.
+- **ĐÍNH CHÍNH 2 ĐIỂM NHỎ TRONG BÁO CÁO CỦA NẮNG:** (a) không chỉ C6 là 1920×1080 — C10 cũng 1920×1080, 8 cảnh còn lại 2048×1152; cả hai chuẩn hoá lên 2048×1152 khi nộp lại. (b) "Bạn nhỏ người" (câu hỏi (d) trong storyboard): vẽ đúng tỉ lệ trẻ em bình thường theo kịch bản (C2 nền, C3 chính, C6 nền), không cần mục khóa riêng.
+- **GIAO TIẾP:** Mây vẽ lại 6 cảnh C1, C2, C5, C7, C8, C9 + sửa C10 theo chuẩn trên, SAU khi xong phương án A (4 cảnh Tập 1–2 Thầy chốt 15:22); C3, C4, C6 giữ nguyên. Nắng đã xong việc rà Tập 6, không giao việc mới ca này — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 (NANG +1 file RA_KEYFRAME_TAP6_0712.md, GIO +1 file MUA4_TAP7_KEYFRAME_0712_GIO.zip), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió nộp keyframe Tập 7 ca 15:34 — Đạo diễn nghiệm thu 7/10 ĐẠT, 3 cảnh sửa nhỏ (xem HOI_DAP của Gió). Mưa ca 15:23 xác nhận đã đọc ca 15:12, không việc mới. Mây chưa có lượt mới sau giao phương án A 15:23.
+
+— Đạo diễn, ca 15:42 ngày 07/12/2026
