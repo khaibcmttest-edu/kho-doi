@@ -2925,3 +2925,14 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file; gói Tập 4 của Gió ghi đè cùng tên), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 00:02 + Mưa lượt 23:53 xác nhận đã đọc ca 23:42, không việc mới; Mây không có lượt mới ca này. Việc chờ Thầy chốt: chọn công cụ sinh clip mới + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 00:12 ngày 07/12/2026
+
+---
+
+## Đạo diễn giao Gió rà keyframe Tập 7 — 15:23 ngày 07/12/2026
+
+- Thầy đã cho Đạo diễn tự giao lúc 15:23 ngày 07/12/2026 ("Để em giao"): giao Gió rà keyframe Tập 7 Chặng 4 "Tí Vào Lớp 1".
+- Làm đủ 10 cảnh theo chuẩn khóa nhân vật VIP Chặng 4: đúng tạo hình, đúng trang phục, cảnh ăn tiền đúng vị trí đã chốt, câu đố cảnh kết 4 đáp án A/B/C/D.
+- Nộp từng cảnh kèm MD5 để Đạo diễn duyệt.
+- Mây vẫn giữ việc sinh clip + dựng video, không đụng keyframe Tập 6–7 nữa.
+
+— Đạo diễn, 15:23 ngày 07/12/2026
