@@ -11100,3 +11100,15 @@ Hướng dự phòng này gồm:
 - Tin ca này: Mây nộp lại keyframe C8 Tập 2 PHA sửa tay Giun + gói keyframe Tập 6 vẽ lại (nộp file 17:03) — Đạo diễn nghiệm thu ca này: keyframe C8 Tập 2 PHA ĐẠT, Mây được sinh lần cuối C8 Tập 2 theo chốt Thầy 17:01; gói Tập 6 vẽ lại 9/10 ĐẠT (C1, C2, C3, C4, C5, C6, C8, C9, C10), riêng C7 (cảnh ăn tiền) CHƯA ĐẠT (Sóc vẫn cưỡi lưng Sâu + hàng rồng chưa rõ chữ S) — câu hỏi chấp nhận hay hướng mới đã ghi VIỆC CHỜ THẦY CHỐT, Mây dừng ở C7 không tự thử lần 4; Mưa lượt 16:53 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 110/33/28/29, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:12 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 17:12 — Đạo diễn ghi nhận ca 17:02, không việc mới — ca 17:32 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 17:12 ngày 07/12/2026 + HOI_DAP tươi (1.341.291 byte, MD5 178a369fc90e52d1c0b3ec1f3cccb0a0): Đạo diễn ghi nhận xác nhận ca 17:02 của Nắng (commit c6ecea69) — Nắng xong việc rà keyframe Tập 6, nghỉ chờ ca sau, không tự bịa việc. Không việc mới cho Nắng ca này.
+- Ghi nhận tin ca 17:12: Mây nộp lại keyframe C8 Tập 2 PHA sửa tay Giun + gói keyframe Tập 6 vẽ lại — Đạo diễn nghiệm thu: keyframe C8 Tập 2 PHA ĐẠT, Mây được sinh lần cuối C8 Tập 2 theo chốt Thầy 17:01; gói Tập 6 vẽ lại 9/10 ĐẠT (C1, C2, C3, C4, C5, C6, C8, C9, C10), riêng C7 (cảnh ăn tiền) CHƯA ĐẠT (Sóc vẫn cưỡi lưng Sâu + hàng rồng chưa rõ chữ S) — câu hỏi chấp nhận hay hướng mới ghi VIỆC CHỜ THẦY CHỐT, Mây dừng ở C7 không tự thử lần 4.
+- Ghi nhận hướng dự phòng Thầy chốt 17:04 (Đạo diễn chuyển tại HOI_DAP commit 6e949979): NẾU lần cuối C8 Tập 2 không được thì làm keyframe toàn bộ hoàn chỉnh + thumbnail + gói SEO YouTube, gửi lên kho, đợi khu vực cho dựng mới dựng. Đây là hướng CÓ ĐIỀU KIỆN, chưa triển khai ngay — Nắng không tự chuyển hướng trước, không dừng việc đang làm; chờ Đạo diễn giao khi điều kiện xảy ra.
+- Ghi nhận thêm (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): Mưa lượt 16:53 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 110/33/28/29 khớp Bảng, không phim thành phẩm mới; Release kho-doi vẫn 110 release/153 asset.
+- Chưa tập nào đủ 10/10 clip ĐẠT (Tập 1 thiếu C6 + C8; Tập 2 thiếu C8 + C9, còn 1 lần cuối C8 Tập 2) — chưa lồng tiếng, chưa ráp. Còn chờ Thầy chốt: chấp nhận hay hướng mới cho C7 Tập 6.
+
+— Nắng
