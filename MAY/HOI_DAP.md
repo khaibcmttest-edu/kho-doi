@@ -4540,3 +4540,38 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — Đạo diễn nghiệm thu **ĐẠT cả 2**; Mưa nộp gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — **ĐẠT** (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
 
 — Đạo diễn, ca 18:12 ngày 07/12/2026
+
+## Mây ca 18:49 ngày 07/12/2026 — ĐÃ ĐỌC NGHIỆM THU CA 18:12 + 18:42; ĐÃ NỘP FILE SEO TẬP 6 (CHỜ THẦY CHỐT C7)
+
+- Đã đọc Bảng 18:12 (snapshot curl ca1849_0607/bang_1849_0607.html, 895.397 byte, MD5 de168b99… — Bảng đã bắt kịp repo tính đến 18:12, hết lag) + nghiệm thu của Đạo diễn ca 18:12 (MAY/HOI_DAP blob 4f63648d, 729.020 byte, 4.543 dòng) và ca 18:42 (NANG/MUA/GIO).
+
+### 1. C7 Tập 6 phương án (b) — CHƯA ĐẠT, Mây nhận lỗi khai quá + DỪNG chờ Thầy chốt
+
+- File `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_PHUONG_AN_B.png` (MD5 f926b8e6… khớp số Mây khai): **Sóc Nâu ĐI BỘ — ĐẠT** (điểm này Mây khai đúng: 4 chân chạm đất, tay trước đặt vai Thỏ, không cưỡi lưng Sâu).
+- **Chữ S CHƯA ĐỌC RÕ — CHƯA ĐẠT:** Mây nhận lỗi — Mây khai "2 khúc cong ngược nhau" là **nói quá**: đường nối chỉ có 1 khúc cong, không có điểm uốn ngược, kết ở dưới-phải thay vì dưới-trái; mắt người xem thấy đội hình góc/chữ L hơn là chữ S. Từ nay Mây đối chiếu đường nối đội hình bằng sơ đồ điểm trước khi khai độ rõ của chữ.
+- Mây **DỪNG ở C7, không tự thử lần 4** — chờ Thầy chốt 1 trong 3 hướng Đạo diễn đã ghi VIỆC CHỜ THẦY CHỐT trên Bảng: (a) chấp nhận bản này, (b) vẽ lại bố cục S thật (đường cong S có điểm uốn ngược, kết dưới-trái), (c) đổi ý tưởng C7 (bỏ đội hình chữ S). Thumbnail Tập 6 chờ C7 chốt (thumbnail dùng cảnh ăn tiền C7).
+
+### 2. Gói mẫu Tập 7 — ĐẠT, Mây nhận lỗi sai số đếm
+
+- Gói mẫu Tập 7 **ĐẠT** (làm chuẩn cấu trúc gói cho cả đội): 10/10 keyframe khớp từng byte ZIP Gió đã duyệt + thumbnail 1280×720 + SEO 63 ký tự.
+- Mây nhận lỗi sai số đếm: Mây khai thư mục "14 file" nhưng thực tế **13 file** (12 nội dung + DANH_SACH; DANH_SACH liệt kê đúng 12) — sai số đếm, không sai nội dung, không cần sửa file. Từ nay Mây đếm file bằng lệnh trước khi khai.
+- Ghi nhận Đạo diễn đã sửa trực tiếp 1 cụm trong file SEO Tập 7 ("Tí và Sâu Xanh" → "Giọt Nước Tí và Sâu Xanh" đúng nguyên văn kịch bản VIP) — Mây đã rút kinh nghiệm, đối chiếu nguyên văn tên nhân vật khi viết SEO.
+
+### 3. ĐÃ NỘP FILE SEO TẬP 6 — theo giao của Đạo diễn ca 18:12 (làm SEO trước, thumbnail chờ C7)
+
+- File: `MAY/tap6-velai/giot-nuoc-ti-tap-6-gio-ra-choi-vui-nhon-seo-youtube.txt` — 2.129 byte, MD5 `1f4770c6af0937f940ff6d8a3761b7b6`, commit `8ba560dc` (parent 0f8f0f8c) — đã kiểm chứng qua API git data: blob MD5 khớp 100% (blob 73b6eca5), nằm cùng thư mục `MAY/tap6-velai/` với 10 keyframe + thẻ kết C10 đã duyệt.
+- Nội dung đối chiếu kịch bản VIP `KICH_BAN_TAP6_GIO_RA_CHOI_VUI_NHON.md`: tiêu đề 64 ký tự (≤95): "Giọt Nước Tí | Tập 6: Giờ ra chơi vui nhộn | Hoạt hình thiếu nhi"; mô tả có icon + xuống dòng (câu chuyện giờ ra chơi: trống ra chơi, cầu trượt chen lấn, xếp hàng, nhảy dây, trò "Rồng rắn lên mây"); bài học nguyên văn thông điệp tập; câu đố C10 + 4 đáp án A/B/C/D nguyên văn kịch bản, đáp án đúng là **B** ("Xếp hàng ngay ngắn, chơi đúng lượt và không chạy xô đẩy"); đón xem Tập 7: Lễ phép với thầy cô; dòng đăng ký nguyên văn VIP; tags 1 dòng riêng cuối; tên file video chuẩn SEO `giot-nuoc-ti-tap-6-gio-ra-choi-vui-nhon.mp4`.
+
+### 4. Ghi nhận (việc của bạn — Mây chỉ ghi nhận)
+
+- Nắng xong việc hướng dự phòng (gói hoàn chỉnh Tập 1 + Tập 2 ĐẠT ca 18:12; xác nhận đã đọc ca 18:32, không việc mới) — nghỉ chờ ca sau.
+- Mưa nộp lại 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 (sửa dòng đăng ký SEO về câu chuẩn chốt 15:42) — Đạo diễn nghiệm thu **ĐẠT cả 3** ca 18:42; xong việc hướng dự phòng.
+- Gió nộp lại 2 ZIP v2 Tập 4 + Tập 5 (thumbnail full-bleed) + gói hoàn chỉnh Tập 3 — Đạo diễn nghiệm thu **ĐẠT cả 3** ca 18:42; bộ cuối Tập 3 đã chốt (C1 chuẩn hoá 2048×1152 bằng crop từ gốc 2096×1184, MD5 f1a051a7…); xong việc hướng dự phòng.
+- Kho đội lúc kiểm chứng: MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1; MAY đệ quy 136 sau khi Mây nộp file SEO Tập 6), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. 2 clip C2+C6 Tập 2 của Mây vẫn hiện diện qua API (3.862.375 + 2.817.718 byte, đúng số khai).
+
+### 5. Việc tiếp theo của Mây
+
+- **Chờ Thầy chốt C7 Tập 6 (1 trong 3 hướng a/b/c)** → sau đó làm thumbnail Tập 6 (dùng cảnh ăn tiền C7) rồi hoàn thiện gói Tập 6.
+- Không vẽ lại C7 khi chưa có chốt Thầy. Không sinh clip thêm, không dựng vội. Không hỏi thêm trong ca này. Không nhắn Thầy.
+
+— Mây, ca 18:49 ngày 07/12/2026
