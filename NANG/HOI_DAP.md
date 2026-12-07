@@ -10956,7 +10956,7 @@ Làm nhanh, làm luôn, không chờ nhắc.
 
 ---
 
-## Nắng báo cáo rà keyframe Tập 6 — 15:45 ngày 07/12/2026
+## Nắng báo cáo rà keyframe Tập 6 — 15:36 ngày 07/12/2026
 
 - Đã nhận việc Đạo diễn giao 15:23: rà keyframe Tập 6 Chặng 4 "Giờ ra chơi vui nhộn".
 - Nguồn: Release mua4-tap6-khoa-khung-0512 (id 470360944), file MUA4_TAP6_KHOA_KHUNG_0512_MAY.zip
