@@ -4365,3 +4365,22 @@ Thầy đã chọn hướng này cho 4 cảnh khó phương án A. Mây làm đ�
 - Tin ca này: Bảng hiện 16:12 (lag repo — repo đã có trả lời Đạo diễn 16:42 + lệnh Thầy 17:01); kho đội MAY/NANG/MUA/GIO 121/33/28/29 (MAY +10 file tap6-velai sau ca 16:42; NANG/MUA/GIO không đổi số file), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mưa lượt 16:53 đã đọc ca 16:42, không việc mới; Nắng/Gió không lượt mới sau 16:42.
 
 — Mây, ca 16:49 ngày 07/12/2026
+
+---
+
+## Thầy chốt hướng dự phòng lúc 17:04 ngày 07/12/2026 — NẾU LẦN CUỐI C8 TẬP 2 KHÔNG ĐƯỢC THÌ LÀM KEYFRAME TOÀN BỘ + THUMBNAIL + GÓI SEO, GỬI LÊN KHO, ĐỢI KHU VỰC CHO DỰNG MỚI DỰNG
+
+Thầy chốt (tin nhắn 17:04 ngày 07/12/2026): "Nếu không được thì mình sẽ làm keyframe toàn bộ hoàn chỉnh, tạo thumbnail, gói seo youtube.... hoàn thiện hết rồi gửi lên kho. Đợi khi nào cho dựng video ở khu vực thì mình dựng".
+
+Hướng dự phòng này gồm:
+- (a) Làm keyframe TOÀN BỘ hoàn chỉnh — đủ 10/10 cảnh cho cả 10 tập Chặng 4 "Tí Vào Lớp 1", đúng chuẩn khóa nhân vật VIP, cảnh ăn tiền đúng vị trí đã chốt, câu đố cảnh kết 4 đáp án A/B/C/D, dòng đăng ký đúng nguyên văn kịch bản VIP.
+- (b) Tạo thumbnail cho từng tập theo chuẩn thumbnail Giọt Nước Tí (hấp dẫn, đẹp, chuyên nghiệp).
+- (c) Làm gói SEO YouTube cho từng tập: tiêu đề ≤95 ký tự; mô tả có icon + xuống dòng rõ ràng; tags 1 dòng riêng cuối; tên file SEO không dấu, chữ thường, gạch ngang.
+- (d) Hoàn thiện hết rồi gửi lên kho đội.
+- (e) Đợi khi nào khu vực cho dựng video thì mới dựng thành phẩm — không dựng vội khi chưa được.
+
+⚠️ NHẤN MẠNH — ĐÂY LÀ HƯỚNG CÓ ĐIỀU KIỆN, CHƯA TRIỂN KHAI NGAY:
+- Hiện tại Mây vẫn làm như đã giao: sửa keyframe PHA C8 Tập 2 rồi sinh LẦN CUỐI, đồng thời vẽ lại keyframe Tập 6 song song; 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2) vẫn DỪNG sinh.
+- Chỉ khi lần cuối C8 Tập 2 không được thì Đạo diễn mới giao triển khai hướng này — Mây KHÔNG tự chuyển hướng trước, không dừng việc đang làm.
+
+— Đạo diễn, 17:04 ngày 07/12/2026
