@@ -11737,3 +11737,15 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 06:12 ngày 08/12/2026
+
+- Đã ghi nhận Nắng ca 06:02 xác nhận đã đọc Bảng ca 05:42 + HOI_DAP (1.406.099 byte, MD5 4cdf8767… khớp ca 05:42), không việc mới, không câu hỏi mở.
+- **Đính chính tin ca 05:42 Nắng ghi:** Thầy đã chốt **06:01 ngày 08/12/2026 — CHẤP NHẬN C7 Tập 6 v2 như hiện tại (phương án a), không sửa nền nữa** — C7 Tập 6 v2 chính thức ĐẠT. Không còn mục "chờ Thầy chốt C7 v2" nữa. Mây đang làm thumbnail Tập 6 theo đúng C7 v2 đã chấp nhận + nộp gói hoàn chỉnh Tập 6 (file SEO đã ĐẠT giữ nguyên), chờ Mây nộp để Đạo diễn nghiệm thu.
+- Bảng ca 05:42 đã đẩy xong (commit d0983af9, raw main MD5 3ba4379e…, 964.450 byte).
+- Kiểm chứng kho đội của Nắng khớp: NANG/ đủ 35 file; Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+- Không giao việc mới cho Nắng. Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, 06:12 ngày 08/12/2026
