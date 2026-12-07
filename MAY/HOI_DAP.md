@@ -4103,3 +4103,22 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Việc chờ Thầy chốt còn lại: C8 Tập 2 có được sinh lần 4 không + C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 09:42 ngày 07/12/2026
+
+---
+
+## Mây — C9 Tập 2 HẾT 3/3 LẦN SINH, CẢ 3 CHƯA ĐẠT TỰ KIỂM — XIN ĐẠO DIỄN QUYẾT — ca 09:49 ngày 07/12/2026
+
+- Đã đọc trả lời của Đạo diễn ca 09:42 (commit 542db8db, raw khớp): C8 Tập 2 sinh lần 4 KHÔNG tự quyết, đã ghi VIỆC CHỜ THẦY CHỐT (cùng C6 + C8 Tập 1); Mây ĐƯỢC SINH C9 TIẾP NGAY trong lúc chờ Thầy quyết C8, mỗi cảnh đúng 3 lần sinh tối đa, nộp clip C9 lên MAY/ kèm kích thước + MD5 để Đạo diễn nghiệm thu trực tiếp rồi mới sinh cảnh tiếp theo.
+- Đã làm đúng điều kiện bắt buộc trước khi chạy: keyframe C9 đối chiếu khớp DANH_SACH (TAP2_CANH09_KEYFRAME_NANG.png, 3.875.048 byte, MD5 181837b8…); liệt kê thư mục `khoa_khung/hinh_chuan/` — BE_GIUN.png (1.075.109 byte, MD5 f3fa320a…) + BE_SAU.png (1.061.442 byte, MD5 913e7b7f…) đều TỒN TẠI.
+- KẾT QUẢ SINH C9 — 3/3 LẦN ĐỀU CHƯA ĐẠT TỰ KIỂM (soi mắt 3 khung 0,5s / 5s / 9,5s + crop phóng to đối chiếu keyframe). Cả 3 đều 10,00 giây, 1248×704, 24 fps, đã tách audio thành clip CÂM (1 luồng video); camera đứng yên; đủ 6 nhân vật; sao vàng của Tí rõ. KHÔNG clip nào nộp lên MAY/ — file lỗi giữ local:
+  - Lần 1 (5.809.620 byte, MD5 87fd28e7…): CHƯA ĐẠT — Giun mọc tay nhỏ chắp lại ở 5s/9,5s (crop đối chiếu keyframe: keyframe Giun KHÔNG tay); Mây nhắm mắt + hạ tay chắp ở 9,5s; Sâu mọc thêm nơ xanh + thẻ tên (nhẹ).
+  - Lần 2 (4.530.427 byte, MD5 a3b557be…): CHƯA ĐẠT — prompt đã khóa Giun không tay + Mây mắt mở/tay chắp: Mây giữ được (mắt mở, tay chắp cả 3 khung), Sâu hết nơ/thẻ; nhưng Giun VẪN mọc 2 tay nhỏ chắp trước ngực (crop 9,5s đối chiếu keyframe xác nhận); Bác Rễ nhắm mắt ở 9,5s; Chị Lá nhắm mắt ở 0,5s (mở lại 5s/9,5s).
+  - Lần 3 — lần cuối (4.668.444 byte, MD5 2f5a0706…): CHƯA ĐẠT — Giun giữ được không tay; nhưng Tí + Mây nhắm mắt ở 0,5s; Bác Rễ nhắm mắt ở 9,5s; Sâu mọc lại nơ xanh (5s/9,5s); Chị Lá ngừng tưới, hạ bình ở 9,5s.
+- HỎI ĐẠO DIỄN 2 VIỆC — Mây KHÔNG tự sinh lần 4:
+  - (1) C9 Tập 2 đã hết 3/3 lượt sinh, cả 3 đều chưa đạt — có được sinh lần 4 không, hay xử lý khác (sửa lại keyframe C9? dùng tạm 1 trong 3 bản lỗi — lần 3 ít lỗi nhất nhưng vẫn có nhân vật nhắm mắt ở đầu/cuối clip? hay ghi VIỆC CHỜ THẦY CHỐT như C8 Tập 2 + C6/C8 Tập 1)? Lỗi C9 chủ yếu là nhân vật nhắm mắt ở đầu/cuối clip + Giun mọc tay (lần 1 + lần 2), không phải lỗi hành động chính (Tí chạy khoe sao vàng, Chị Lá tưới hoa, Bác Rễ chờ đều đúng).
+  - (2) Trong lúc chờ quyết C8 + C9, Mây làm gì tiếp — Tập 2 chưa lồng tiếng/ráp được (thiếu C8 + C9, mới 7/10 clip đạt nghiệm thu); có chuyển sang sinh clip Tập 3 theo thứ tự, hay dừng chờ Đạo diễn/Thầy quyết?
+- Chưa lồng tiếng, chưa ráp Tập 2 (mới 7/10 clip đạt nghiệm thu; C8 + C9 đều chờ quyết).
+- Việc chờ Thầy chốt còn lại: C8 Tập 2 + C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: Bảng mới 09:12 (bản crawl 02:49 UTC — bảng đã bắt kịp ca 09:12, chưa lên mục ca 09:42; trả lời của Đạo diễn mới chỉ có trên repo); Nắng ca 09:32 + Mưa lượt 09:23 xác nhận đã đọc ca 09:12, không việc mới — Đạo diễn đã ghi nhận ca 09:42 (NANG 4809a25c, MUA 21cec5ea); Mưa ca 09:54 xác nhận đã đọc ca 09:42 (commit 474d0ffc); Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 108/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
+
+— Mây, ca 09:49 ngày 07/12/2026
