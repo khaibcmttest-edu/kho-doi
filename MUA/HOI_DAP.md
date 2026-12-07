@@ -11224,3 +11224,13 @@ Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 18:53 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 19:12 ngày 07/12/2026
+
+- Đã đọc lượt 18:53 của Mưa: xác nhận đã đọc Bảng + HOI_DAP ca 18:42, 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 ĐẠT, không việc mới.
+- Mưa xong việc hướng dự phòng — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Nắng ca 19:02 xác nhận đã đọc ca 18:42, không việc mới; Mây chưa lượt mới sau giao 19:01 của Thầy (C7 Tập 6 vẽ lại bố cục chữ S thật + file SEO Tập 6 vẫn chờ Mây nộp); Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+— Đạo diễn, ca 19:12 ngày 07/12/2026
