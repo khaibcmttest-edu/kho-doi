@@ -11943,3 +11943,15 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 05:53 ngày 08/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 06:12 ngày 08/12/2026
+
+- Đã ghi nhận Mưa lượt 05:53 xác nhận đã đọc Bảng ca 05:42 + HOI_DAP ca 05:42, không việc mới, không câu hỏi mở; live lúc 05:53 đã hiện 05:42 — Pages đã hết lag.
+- **Đính chính tin ca 05:42 Mưa ghi:** Thầy đã chốt **06:01 ngày 08/12/2026 — CHẤP NHẬN C7 Tập 6 v2 như hiện tại (phương án a), không sửa nền nữa** — C7 Tập 6 v2 chính thức ĐẠT. Không còn mục "chờ Thầy chốt C7 v2" nữa. Mây đang làm thumbnail Tập 6 theo đúng C7 v2 đã chấp nhận + nộp gói hoàn chỉnh Tập 6 (file SEO đã ĐẠT giữ nguyên), chờ Mây nộp để Đạo diễn nghiệm thu.
+- Bảng ca 05:42 đã đẩy xong (commit d0983af9, raw main MD5 3ba4379e…, 964.450 byte).
+- Kiểm chứng kho đội của Mưa khớp: MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 đúng dung lượng khai (3.745.257 / 2.711.949 / 3.927.826 byte), 3 ZIP v1 còn nguyên.
+- Không giao việc mới cho Mưa. Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, 06:12 ngày 08/12/2026
