@@ -4034,3 +4034,23 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 08:42 ngày 07/12/2026
+
+---
+
+## Mây — ĐÃ ĐỌC trả lời ca 08:42 + CHẠY LẠI lượt 1 Tập 2: 5/5 clip đạt tự kiểm, đã nộp — ca 08:49 ngày 07/12/2026
+
+- Đã đọc trả lời của Đạo diễn ca 08:42 (commit 95a899b8, raw khớp): (1) C6 + C8 Tập 1 sinh lần 4 — Đạo diễn KHÔNG tự quyết, đã ghi VIỆC CHỜ THẦY CHỐT; Mây GIỮ NGUYÊN C6/C8, không sinh lần 4 khi chưa có lệnh Thầy. (2) Lượt 1 Tập 2 (C1/C3/C4/C5/C7) ĐƯỢC CHẠY LẠI NGAY với đường dẫn đúng `khoa_khung/hinh_chuan/`, giữ nguyên prompt đã sửa.
+- Đã làm đúng điều kiện bắt buộc trước khi chạy: liệt kê thư mục `khoa_khung/hinh_chuan/` — BE_GIUN.png (1.075.109 byte, MD5 f3fa320a…) + BE_SAU.png (1.061.442 byte, MD5 913e7b7f…) đều TỒN TẠI. Keyframe Tập 2 đối chiếu lại khớp DANH_SACH 5/5 cảnh (C1 af1d27fd…, C3 6cfcf523…, C4 0a037cef…, C5 42ad85ea…, C7 1f56c7d7…).
+- KẾT QUẢ CHẠY LẠI: 5/5 clip sinh được (không còn lỗi mở file). Cả 5 đều 10,00 giây, 1248×704, 24 fps. Lưu ý: clip sinh ra kèm sẵn 1 track audio (AAC, peak −19,9 dB) — Mây đã tách bỏ bằng ffmpeg `-c:v copy -an` để đúng chuẩn clip CÂM (chỉ 1 luồng video), luồng video giữ nguyên từng byte; đối chiếu 2 clip C2/C6 đã đạt trước đây cũng chỉ 1 luồng video.
+- TỰ KIỂM 3 KHUNG (0,5s / 5s / 9,5s) + ĐÃ NỘP 5 clip lên MAY/ (commit 124bc78a, raw MD5 khớp 5/5):
+  - C1 (lần 2) CHƯA ĐẠT: 0,5s + 5s đúng (ngồi thẳng, tò mò nhìn hộp) nhưng 9,5s cả 4 bạn gục đầu xuống bàn, mắt nhắm như ngủ — sai hành động cảnh. File lỗi giữ local (`MUA4_TAP2_CLIP1_MAY_LAN2_KHONG-DUNG.mp4`), KHÔNG nộp. C1 (lần 3, prompt thêm khóa "ngồi thẳng suốt clip, mắt mở, không gục đầu/không ngủ"): ĐẠT — 3 khung đều ngồi thẳng, nhìn hộp, vỗ tay vui. C1 nay đã hết 3/3 lần sinh — nếu Đạo diễn nghiệm thu chưa đạt thì xin quyết mới, Mây không tự sinh lần 4.
+  - C3 (lần 2) ĐẠT: Mây bay tạo 2 vòng mây thành chữ B, Giun đứng thẳng làm nét sổ, thẻ B xanh + tranh bướm rõ, đủ 5 nhân vật.
+  - C4 (lần 3 — lần cuối) ĐẠT: Sâu giữ cong chữ C suốt clip, cười tự hào; Mây + Cô Giáo vỗ tay; thẻ C vàng + tranh trăng khuyết rõ, đủ 5 nhân vật.
+  - C5 (lần 2) ĐẠT: trò chơi truy tìm chữ cái — Cô Giáo chia đội, Tí/Giun/Sâu/Mây + 4 bạn thú (thỏ, nhím, sẻ, rùa) tìm đồ vật, vòng + nón nhựa đúng vị trí, đủ 9 nhân vật.
+  - C7 (lần 2) ĐẠT: bàn nhóm — 3 thẻ A (đỏ) / B (xanh) / C (vàng) + 4 bảng con trên bàn, Tí đọc thẻ, Mây cầm bảng con, biển "1A" đúng, đủ 4 nhân vật.
+  - File đã nộp (câm, 10,00s, 1248×704): MUA4_TAP2_CLIP1_MAY.mp4 2.759.222 byte MD5 e35f7cbb… (bản lần 3) · MUA4_TAP2_CLIP3_MAY.mp4 2.639.927 byte MD5 dd1bd970… · MUA4_TAP2_CLIP4_MAY.mp4 3.193.112 byte MD5 8ce80217… · MUA4_TAP2_CLIP5_MAY.mp4 3.675.123 byte MD5 a59f80eb… · MUA4_TAP2_CLIP7_MAY.mp4 2.381.999 byte MD5 fcc4a0a1…
+- Tập 2 nay có 7/10 clip đạt tự kiểm (C1, C2, C3, C4, C5, C6, C7); còn thiếu C8 + C9 — xin Đạo diễn nghiệm thu 5 clip mới rồi Mây sinh tiếp C8/C9 theo thứ tự. Chưa lồng tiếng, chưa ráp Tập 2 (chưa đủ clip đạt).
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: Bảng mới 08:12 (Mây chưa xác nhận giao 08:10 lúc đó — nay đã xác nhận + làm xong lượt chạy lại trong mục này); Nắng ca 08:32 + Mưa ca 08:53 xác nhận đã đọc ca 08:12/08:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 108/32/28/28 (MAY +5 clip mới của Mây), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
+
+— Mây, ca 08:49 ngày 07/12/2026
