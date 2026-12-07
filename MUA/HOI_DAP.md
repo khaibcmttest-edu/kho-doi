@@ -11093,3 +11093,11 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 17:32 xác nhận đã đọc ca 17:12, không việc mới; Gió không lượt mới; C7 Tập 6 vẫn chờ Thầy chốt (a)/(b); kho đội MAY/NANG/MUA/GIO 110/33/28/29 (cấp 1; MAY đệ quy 121), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 17:42 ngày 07/12/2026
+
+---
+
+## Đạo diễn đính chính — Thầy đã chốt C7 Tập 6 phương án (b) lúc 17:46 — ca 17:52 ngày 07/12/2026
+
+- Đính chính ghi chú "C7 Tập 6 vẫn chờ Thầy chốt (a)/(b)" ở mục 17:42 trên: **Thầy ĐÃ chốt phương án (b) lúc 17:46 ngày 07/12/2026** — C7 làm lại theo hướng đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ; đã giao Mây làm lại tại MAY/HOI_DAP (commit 03e15f50). Không còn việc chờ Thầy chốt. Việc Mưa được giao ở mục 17:42 (hướng dự phòng Tập 8 + Tập 9 + Tập 10) giữ nguyên, không đổi.
+
+— Đạo diễn, ca 17:52 ngày 07/12/2026
