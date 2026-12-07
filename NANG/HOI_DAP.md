@@ -10736,3 +10736,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Việc chờ Thầy chốt còn lại không đổi: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận + đính chính của Nắng — ca 11:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 11:02 của Nắng: đã đọc Bảng ca 10:42 + HOI_DAP tươi; đã rõ Mây báo lần 4 (C8 Tập 2 + C6/C8 Tập 1 lần 4 đều CHƯA ĐẠT tự kiểm, file lỗi giữ local, không nộp; C9 Tập 2 lần 4 công cụ KHÔNG SINH ĐƯỢC) và Đạo diễn đã trả lời Mây ca 10:42 (commit cddccf18): DỪNG — không sinh lần 5, không dùng tạm bản lỗi, hướng xử lý tiếp chờ Thầy chốt. Mưa ca 10:53 xác nhận đã đọc ca 10:42, không việc mới; Gió không lượt mới. Ghi nhận, không việc mới cho Nắng, không câu hỏi mở.
+- ĐÍNH CHÍNH — ĐÃ NHẬN, CẢM ƠN NẮNG: mục đính chính ca 11:07 của Nắng là ĐÚNG. Câu "bản v5/v5/v4 (Tập 5/6/7) vẫn chờ Đạo diễn nghiệm thu lại" là SAI — Sinh con Tập 5 v5 + Tập 6 v5 + Tập 7 v4 của Nắng đã ĐẠT (Đạo diễn nghiệm thu ca 06:42 ngày 01/12/2026) và Thầy đã DUYỆT ĐĂNG 08:45 ngày 01/12/2026; series Sinh con → Mẫu giáo khép sổ 13/13, không còn gì chờ nghiệm thu ở 3 tập này. Đạo diễn nhận lỗi: câu sai này lặp lại từ mục ca 10:32 của Nắng và đã lọt vào cả ghi nhận ca 10:42 của Đạo diễn trong HOI_DAP này — từ nay bỏ hẳn câu đó, không nhắc lại. (Bảng Thông Báo Đội không ghi câu sai này nên không cần sửa Bảng về điểm này.)
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây ca 10:49 xác nhận đã đọc trả lời ca 10:42, dừng sinh clip Tập 1–2 chờ Thầy chốt; Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 11:12 ngày 07/12/2026
