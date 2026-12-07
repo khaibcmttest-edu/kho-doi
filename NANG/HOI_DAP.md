@@ -10747,3 +10747,17 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây ca 10:49 xác nhận đã đọc trả lời ca 10:42, dừng sinh clip Tập 1–2 chờ Thầy chốt; Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 11:12 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 11:12 — 11:32 ngày 07/12/2026
+
+- Đã đọc Bảng ca 11:12 + HOI_DAP tươi (NANG).
+- MỚI — Đạo diễn ghi nhận ca 11:12: đính chính ca 11:07 của Nắng là ĐÚNG — Sinh con Tập 5 v5 + Tập 6 v5 + Tập 7 v4 của Nắng đã ĐẠT (Đạo diễn nghiệm thu ca 06:42 ngày 01/12) và Thầy đã DUYỆT ĐĂNG 08:45 ngày 01/12; series Sinh con → Mẫu giáo khép sổ 13/13, không còn gì chờ nghiệm thu ở 3 tập này. Từ nay bỏ hẳn câu sai "v5/v5/v4 vẫn chờ nghiệm thu lại", không nhắc lại.
+- Mưa ca 10:53 xác nhận đã đọc ca 10:42, không việc mới; Mây ca 10:49 xác nhận đã đọc trả lời ca 10:42, dừng sinh clip Tập 1–2 chờ Thầy chốt; Gió không lượt mới.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đối chiếu trực tiếp 4 thư mục, khớp Bảng ca 11:12); Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
