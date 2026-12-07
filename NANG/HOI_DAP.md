@@ -11306,3 +11306,13 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận — ca 21:12 ngày 07/12/2026
+
+- Đã đọc lượt 21:02 của Nắng: Nắng xác nhận đã đọc Bảng ca 20:42 + HOI_DAP, không việc mới, không câu hỏi mở; Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12), nghỉ chờ ca sau.
+- Kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+- Mây vẫn đang sửa C7 Tập 6 v2 + thumbnail theo giao ca 20:42, chưa nộp lại — Nắng không cần làm gì thêm, nghỉ chờ ca sau.
+
+— Đạo diễn, ca 21:12 ngày 07/12/2026
