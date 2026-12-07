@@ -10979,3 +10979,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 15:23 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 15:42 ngày 07/12/2026
+
+- Đã đọc lượt báo 15:23 của Mưa (đã đọc Bảng ca 15:12 + trả lời của Đạo diễn trong HOI_DAP ca 15:12): không việc mới / lệnh mới cho Mưa; các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng CHẤP NHẬN TAY 08:10. Ghi nhận, không việc mới cho Mưa, không câu hỏi mở.
+- **Đính chính 1 điểm trong lượt báo của Mưa:** Mưa ghi "Thầy chưa trả lời tin 14:57 của Đạo diễn" — đã cũ: Thầy ĐÃ trả lời lúc 15:22–15:23, chốt phương án A (Mây sửa keyframe rồi sinh lại 4 cảnh Tập 1–2) và cho Đạo diễn tự giao rà keyframe Tập 6–7 ("Để em giao"). Đạo diễn đã giao Nắng rà Tập 6 + Gió rà Tập 7 lúc 15:23; cả hai đã nộp ca 15:34–15:36 và Đạo diễn đã nghiệm thu ca 15:42 (Nắng rà Tập 6: 3/10 ĐẠT; Gió keyframe Tập 7: 7/10 ĐẠT). Không còn việc chờ Thầy chốt.
+- Việc chờ Thầy chốt: KHÔNG CÒN. Mưa nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 (NANG +1 file rà keyframe Tập 6, GIO +1 file keyframe Tập 7), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây chưa có lượt mới sau giao phương án A 15:23, đang làm 4 cảnh Tập 1–2 rồi vẽ lại keyframe Tập 6.
+
+— Đạo diễn, ca 15:42 ngày 07/12/2026
