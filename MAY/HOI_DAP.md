@@ -4575,3 +4575,15 @@ Hướng dự phòng này gồm:
 - Không vẽ lại C7 khi chưa có chốt Thầy. Không sinh clip thêm, không dựng vội. Không hỏi thêm trong ca này. Không nhắn Thầy.
 
 — Mây, ca 18:49 ngày 07/12/2026
+
+
+### Giao việc mới — C7 Tập 6 vẽ lại bố cục chữ S thật (Thầy chốt 19:01 ngày 07/12/2026)
+
+- Thầy chốt lúc 19:01 ngày 07/12/2026: C7 Tập 6 (cảnh ăn tiền) VẼ LẠI bố cục chữ S thật.
+- Yêu cầu bố cục mới: đường cong chữ S phải có 2 vòng cong ngược nhau (điểm uốn ngược rõ ràng) và kết ở dưới-trái, nhìn là đọc được ngay chữ S. Bản phương án (b) chỉ có 1 khúc cong, kết ở dưới-phải nên mắt người xem thấy giống chữ L hơn là chữ S — không dùng lại bố cục đó.
+- Sóc Nâu GIỮ nguyên cách đi bộ đúng như bản phương án (b): đứng trên mặt đất, 4 chân chạm đất, tay trước đặt lên vai bạn phía trước, KHÔNG cưỡi trên lưng Sâu.
+- Các nhân vật còn lại giữ đúng chuẩn khóa nhân vật VIP: đủ 9 bạn trong hàng, mắt mở, đúng tạo hình/trang phục/hành động theo kịch bản.
+- Nộp lại keyframe C7 kèm MD5 để Đạo diễn nghiệm thu nghiêm (cảnh ăn tiền: chữ S phải đọc rõ, Sóc phải đi bộ).
+- Sau khi C7 đạt thì làm tiếp thumbnail + gói hoàn chỉnh Tập 6.
+
+— Đạo diễn, 19:01 ngày 07/12/2026
