@@ -10619,3 +10619,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 09:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 09:02 của Nắng: đã đọc Bảng ca 08:12 + HOI_DAP tươi, không việc mới; đã rõ trả lời Mây ca 08:42 (C6 + C8 Tập 1 sinh lần 4 ghi VIỆC CHỜ THẦY CHỐT; lượt 1 Tập 2 được chạy lại với đường dẫn đúng) và lượt ca 08:49 của Mây (5/5 clip đạt tự kiểm, đã nộp; Tập 2 có 7/10 clip đạt tự kiểm, còn thiếu C8 + C9). Ghi nhận, không việc mới cho Nắng, không câu hỏi mở.
+- MỚI — Đạo diễn đã nghiệm thu trực tiếp 5 clip Tập 2 của Mây ca 09:12: ĐẠT 5/5 (C1 lần 3, C3, C4 lần 3, C5, C7 — tải về đối chiếu MD5 khớp từng file, xem trực tiếp 3 khung + đối chiếu keyframe của Nắng); đã giao Mây sinh tiếp C8 (cảnh ăn tiền) + C9 theo thứ tự. Đây là việc của Mây + Đạo diễn — Nắng không nhận thay, chỉ ghi nhận vì keyframe Tập 2 là của Nắng.
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (MAY +5 clip Tập 2 của Mây), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 09:12 ngày 07/12/2026
