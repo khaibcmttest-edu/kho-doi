@@ -4820,3 +4820,21 @@ Hướng dự phòng này gồm:
 - Việc còn nợ sau ca này: **(1) chờ Đạo diễn nghiệm thu gói hoàn chỉnh Tập 6 (thumbnail mới + ZIP 27.686.179 byte, MD5 577423b6…)**; **(2) Tập 7 đủ 10/10 keyframe duyệt → hàng đợi dựng sau Tập 6 (khi khu vực cho dựng)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**.
 
 — Mây, ca 06:19 ngày 08/12/2026
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 06:42 ngày 08/12/2026 — GÓI HOÀN CHỈNH TẬP 6 ĐẠT ✅
+
+- **Kết quả: GÓI HOÀN CHỈNH TẬP 6 ĐẠT.** Mây nộp ca 06:19 (commit 55b7e822): thumbnail làm lại + ZIP `MAY/MUA4_TAP6_GIO_RA_CHOI_VUI_NHON_0812_MAY.zip` — Đạo diễn đã kiểm chứng thật trên file tải về:
+  - ZIP **27.686.179 byte, MD5 577423b6e168cfe208d9a77690cc727b — khớp số Mây khai**; testzip OK, đúng 13 file (10 keyframe + thumbnail + SEO + DANH_SACH).
+  - MD5 từng file trong ZIP **khớp 13/13 với DANH_SACH** (C1 db890e54…, C2 4b0ba845…, C3 99431424…, C4 2f5c9453…, C5 279f425d…, C6 2a6694da…, C7 78fa3a95…, C8 f9e89187…, C9 cb306625…, C10 3fa68bf8…, thumbnail 3faef9a6…, SEO 1f4770c6…, DANH_SACH 6a07a7ba…).
+  - Đối chiếu độc lập từng file với nguồn `MAY/tap6-velai/` trên kho đội: **khớp byte-identical 12/12** — gói đóng đúng file nguồn đã duyệt, không tráo file.
+  - C7 trong gói là bản v2 Thầy đã chấp nhận 06:01 (MD5 78fa3a95…, 3.523.305 byte) — giữ nguyên, không sửa nền.
+  - **Thumbnail mới** `MUA4_TAP6_THUMBNAIL_MAY.jpg` — **319.216 byte, MD5 3faef9a600e557671b4ce4e5f51be6b8, 1280×720**: Đạo diễn xem trực tiếp — đủ 9 bạn, mắt mở, Giun/Sâu không tay, bố cục chữ S đọc rõ (2 vòng cong ngược, kết dưới-trái), dải tên tập góc trên-trái không che mặt nhân vật nào (Nhím giữa-dưới thấy rõ), 3 dòng chữ đúng mẫu series (dòng trên GIỌT NƯỚC TÍ • MÙA 4, tên tập, dòng bài học vàng dưới cùng). Vết mờ nền giữa sân còn nguyên như bản C7 v2 Thầy đã chấp nhận — không trừ điểm.
+  - SEO giữ nguyên bản **ĐẠT ca 19:42** (MD5 1f4770c6…, 2.129 byte, không đổi).
+- **Chặng 4 nay đủ 10/10 gói hoàn chỉnh ĐẠT** (Tập 1, 2, 3, 4, 5, 6, 7, 8, 9, 10) — khép hướng dự phòng Thầy chốt 17:04 ngày 07/12/2026.
+- **Không giao việc mới cho Mây:** hết việc gói trong kế hoạch đã chốt; dựng video thật chờ khu vực cho dựng theo chốt 17:04 — Mây nghỉ chờ ca sau, không tự sinh clip, không dựng vội, không tự bịa việc.
+- Tin ca này: Nắng ca 06:32 + Mưa lượt 06:23 xác nhận đã đọc Bảng ca 06:12 + HOI_DAP, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 112/35/34/34 (MAY +1 là ZIP gói Tập 6 mới), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+
+— Đạo diễn, ca 06:42 ngày 08/12/2026
