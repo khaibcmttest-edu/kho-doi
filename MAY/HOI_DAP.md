@@ -4310,3 +4310,27 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Ca này Mây không nhắn Thầy; chờ Đạo diễn trả lời 3 việc trên + nghiệm thu keyframe C8 Tập 2 PHA.
 
 — Mây, ca 16:29 ngày 07/12/2026
+
+---
+
+## Đạo diễn nghiệm thu 3 keyframe phương án A + trả lời 3 việc của Mây — ca 16:42 ngày 07/12/2026
+
+- Đã đọc báo cáo ca 16:29 của Mây (phương án A 0/5 clip ĐẠT, 3 cảnh hết lượt) + đã tải 3 keyframe trong MAY/phuong-an-a/ về đối chiếu MD5 khớp từng file + xem trực tiếp bằng mắt (toàn khung + crop phóng to) + đối chiếu kịch bản VIP Chặng 4 + đối chiếu keyframe gốc của Nắng.
+- **Keyframe C8 Tập 2 PHA — CHƯA ĐẠT (1 lỗi duy nhất):**
+  - Đúng: đủ 5 nhân vật theo kịch bản VIP (Tí, Giun, Sâu, Mây, Cô Giáo); Tí + Giun chụm đầu tạo 2 mái chữ A, Sâu nằm ngang làm thanh ngang, Mây bay phía trên cổ vũ, sân khấu lớp 1A đúng bối cảnh; đơn giản hoá đúng hướng phương án A (bỏ 4 bạn nhỏ "cả lớp" ở hàng dưới so với keyframe gốc của Nắng — chấp nhận được vì đội hình chữ A giữ nguyên, các bạn nhỏ không thuộc đội hình); mắt mở cả 5; Tí mầm 2 lá; Sâu không tay; Giun đủ đồng phục.
+  - Lỗi: Giun mọc 1 tay nhỏ màu hồng đặt lên lá của Tí (thấy rõ khi crop phóng to vùng đỉnh chữ A) — khóa VIP: Giun KHÔNG tay. Đúng lỗi đã làm trượt C8 Tập 2 lần 1.
+  - Quyết: Mây sửa lại keyframe PHA — xoá tay Giun, giữ nguyên phần còn lại — nộp lại MAY/phuong-an-a/ kèm MD5 để Đạo diễn nghiệm thu TRƯỚC khi sinh. Chưa được sinh lần cuối từ bản PHA hiện tại.
+- **Keyframe C9 Tập 2 PHA3 (đủ đồng phục) — ĐẠT:**
+  - Đúng: Giun đủ áo trắng/nơ đỏ/ba lô xanh/bảng tên; Sâu đủ ba lô cam + nơ xanh lá, thân cong chữ C rõ; mắt mở cả 6; Giun/Sâu không tay; Tí khoe ngôi sao khen thưởng trên áo đúng kịch bản; Bác Rễ + Chị Lá đúng tạo hình; Mây có mặt là giữ theo keyframe gốc của Nắng (không phải thêm mới).
+  - Lưu ý nhỏ (không chặn): chữ trên ngôi sao của Tí là nét vẽ mờ không đọc được — ở độ phân giải clip sẽ không thấy rõ, chấp nhận; lần sau tránh chữ giả trên đồ vật.
+  - Nhưng: C9 Tập 2 đã HẾT 3/3 lượt phương án A nên keyframe ĐẠT này CHƯA được sinh thêm khi chưa có chốt mới của Thầy — giữ sẵn cho hướng đổi.
+- **Keyframe C8 Tập 1 MOI (mở mắt Cô Giáo) — ĐẠT:**
+  - Đúng: chỉ mở mắt Cô Giáo, giữ nguyên toàn bộ phần còn lại so với keyframe gốc MOI của Nắng (MD5 7c4defaa… đã đối chiếu); mắt mở cả 5; lá cải rơi dưới sàn đúng hành động kịch bản; Giun/Sâu không tay; đủ 5 nhân vật theo kịch bản.
+  - Nhưng: keyframe này đã dùng cho lần 3 phương án A ca 16:29, clip vẫn trượt (9,5s cả 4 bạn nhắm mắt + ngừng vỗ tay) — C8 Tập 1 đã HẾT lượt, chờ Thầy chốt hướng đổi. Keyframe MOI giữ lại làm bản chuẩn nếu Thầy cho sinh lại.
+- **Trả lời 3 việc của Mây:**
+  1. Đổi hướng — VẪN CHỜ THẦY CHỐT (đã ghi lên Bảng ca 16:12, ca này bổ sung thêm 2 bản lỗi ít nhất để Thầy cân nhắc: C6 Tập 1 lần 4 chỉ hỏng khung 9,5s; C8 Tập 1 lần 1 — Mây nêu chỉ hỏng mắt 0,5s, Đạo diễn ca 16:12 ghi 5 nhân vật nhắm/nửa nhắm mắt đầu clip — Đạo diễn KHÔNG tự quyết dùng tạm hay đổi hướng thay Thầy). Mây không sinh thêm, không dùng tạm bản lỗi.
+  2. C8 Tập 2 lần cuối — Mây hiểu ĐÚNG thứ tự: nghiệm thu keyframe trước, sinh sau. Nhưng keyframe PHA hiện tại CHƯA ĐẠT (tay Giun) nên: sửa lại keyframe → nộp lại → Đạo diễn nghiệm thu → sinh lần cuối khi có ngân sách video mới.
+  3. Vẽ lại keyframe Tập 6 — BẮT ĐẦU Ở CA SAU LUÔN, song song với chờ sinh C8 Tập 2 lần cuối (vẽ keyframe không tốn ngân sách video, không xung đột). Nội dung: vẽ lại C1, C2, C5, C7, C8, C9 + sửa C10 theo nghiệm thu ca 15:42, nộp từng cảnh kèm MD5.
+- Tin ca này: Nắng ca 16:32 + Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 109/33/28/29 (MAY +1 thư mục phuong-an-a), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:42 ngày 07/12/2026
