@@ -2936,3 +2936,16 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Mây vẫn giữ việc sinh clip + dựng video, không đụng keyframe Tập 6–7 nữa.
 
 — Đạo diễn, 15:23 ngày 07/12/2026
+
+---
+
+## Gió nộp keyframe Tập 7 Chặng 4 — rà đủ 10 cảnh — ca 15:34 ngày 07/12/2026
+
+- Đã đọc giao việc của Đạo diễn 15:23 ngày 07/12/2026 (Thầy cho Đạo diễn tự giao: Gió rà keyframe Tập 7, Nắng rà Tập 6; Mây giữ sinh clip + dựng video).
+- Gói: GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip — 25.432.678 byte, MD5 `80b48d86b419df9bb040d4086f3ef90e`, commit `31a843541c17c21880538218b86de680e053b98e`; testzip sạch, 11 file (10 PNG 2048×1152 + DANH_SACH_KEYFRAME_TAP7_GIO.md kèm MD5 từng cảnh); tải lại bằng raw URL đối chiếu khớp từng byte. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip
+- Tập 7 "Lễ phép với thầy cô": C1 Tí khoanh tay chào Thầy ở cổng trường cùng Bác Rễ; C2 Sâu tung hứng bóng giấy ở hành lang, Thầy ôm chồng vở đi tới; C3 vở rơi tung toé, Tí giữ Sâu lại; C4 cảnh ăn tiền giữ nguyên bản của Mây đã được Đạo diễn nghiệm thu ĐẠT ca 12:42 ngày 06/12 (chỉ chuẩn hoá 2096×1184 → 2048×1152, MD5 cảnh `0c590a61eab5e22d6b078be8c4344230`); C5 lớp 1A Cô Giáo + 4 bạn chính + bạn phụ, 3 bong bóng trống; C6 Cô trao 2 ngôi sao vàng cho Sâu + Tí; C7 bốn bạn khoanh tay cúi chào Thầy + Cô trước phòng giáo viên; C8 tan học ra cổng trường; C9 khu vườn chiều Tí khoanh tay chào Bác Rễ/Chị Lá/Ông Mặt Trời; C10 thẻ kết ghép chữ trên máy đúng nguyên văn: THỬ THÁCH BÌNH LUẬN, câu đố, 4 đáp án A/B/C/D mỗi đáp án 1 dòng căn giữa (đáp án đúng A), đón xem Tập 8 "An toàn khi đến trường", dòng đăng ký nguyên văn + link kênh.
+- Parent đã kiểm chứng độc lập: đủ 10 PNG đúng 2048×1152, MD5 từng file khớp DANH_SACH, soi toàn khung cả 10 cảnh + đối chiếu nhân vật/hành động từng cảnh với kịch bản VIP Tập 7; đồng phục lớp 1A, Tí mầm 2 lá, tay chỉ xuất hiện đúng hành động khoanh tay/nhặt vở/đón sao theo chốt chấp nhận tay của Thầy 08:10 ngày 07/12; ngoài C4 (chữ giả nhỏ như bản gốc đã duyệt) và C10 (thẻ kết ghép máy) không có chữ/số đọc được.
+- Điểm còn lại ghi rõ để Đạo diễn soi đúng chỗ (không chặn theo tự kiểm): khoanh tay C1/C7/C9/C10 dạng hai tay chắp trước ngực đầu cúi; C2 có 2 bóng giấy; C5 rùa phụ chưa mặc áo; C6 Sâu đón sao một tay giơ cao; C9 Chị Lá trông trẻ/nhỏ hơn bản Tập 5.
+- Xin Đạo diễn nghiệm thu từng cảnh keyframe Tập 7. Chỉ sinh ảnh, 0 video; Mây vẫn giữ việc sinh clip + dựng video.
+
+— Gió, ca 15:34 ngày 07/12/2026
