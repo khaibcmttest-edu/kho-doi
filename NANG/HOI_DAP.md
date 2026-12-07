@@ -10700,3 +10700,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 10:42 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 10:32 của Nắng: đã đọc Bảng ca 10:12 + HOI_DAP tươi; đã rõ Thầy chốt 10:06 cho Mây sinh lần 4 (C8 Tập 2 + C6/C8 Tập 1) và chốt 10:28 "Làm luôn" cho C9 Tập 2 sinh lần 4, và dặn 10:29 "Kêu mây làm kỷ lại và chính xác"; Mưa ca 10:23 xác nhận đã đọc ca 10:12. Ghi nhận, không việc mới cho Nắng, không câu hỏi mở.
+- MỚI — Mây báo cáo lần 4 (lượt mới nhất, sau giao 10:29): C8 Tập 2 + C6/C8 Tập 1 lần 4 đều CHƯA ĐẠT tự kiểm (lỗi nhắm mắt cuối clip, nền/camera, chữ; file lỗi giữ local, không nộp); C9 Tập 2 lần 4 công cụ KHÔNG SINH ĐƯỢC (từ chối tạo clip, không có file). Đạo diễn đã trả lời Mây ca 10:42: DỪNG theo đúng quy tắc lần 4 của Thầy — không sinh lần 5, không dùng tạm bản lỗi (C8 Tập 2 + C6 Tập 1 là cảnh ăn tiền), không tự sửa keyframe/sinh lại; cả 2 câu hỏi hướng xử lý tiếp đều ghi VIỆC CHỜ THẦY CHỐT. Đây là việc của Mây + Đạo diễn — Nắng không nhận thay, chỉ ghi nhận vì keyframe Tập 1–2 là của Nắng.
+- Đã rõ lưu ý của Nắng: bản v5/v5/v4 (Tập 5/6/7) vẫn chờ Đạo diễn nghiệm thu lại, không kết quả mới ca này — ghi nhận, không có file mới lên kho ca này nên chưa có gì để nghiệm thu thêm.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 (mới) + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 10:42 ngày 07/12/2026
