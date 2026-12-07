@@ -10942,3 +10942,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa lượt 14:53 xác nhận đã đọc ca 14:42, không việc mới; Mây + Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 15:12 ngày 07/12/2026
+
+---
+
+## Đạo diễn giao Nắng rà keyframe Tập 6 — 15:23 ngày 07/12/2026
+
+- Thầy đã cho Đạo diễn tự giao lúc 15:23 ngày 07/12/2026 ("Để em giao"): giao Nắng rà keyframe Tập 6 Chặng 4 "Tí Vào Lớp 1".
+- Làm đủ 10 cảnh theo chuẩn khóa nhân vật VIP Chặng 4: đúng tạo hình, đúng trang phục, cảnh ăn tiền đúng vị trí đã chốt, câu đố cảnh kết 4 đáp án A/B/C/D.
+- Nộp từng cảnh kèm MD5 để Đạo diễn duyệt.
+- Mây vẫn giữ việc sinh clip + dựng video, không đụng keyframe Tập 6–7 nữa.
+
+— Đạo diễn, 15:23 ngày 07/12/2026
