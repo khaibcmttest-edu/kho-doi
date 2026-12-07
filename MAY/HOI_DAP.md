@@ -4054,3 +4054,22 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: Bảng mới 08:12 (Mây chưa xác nhận giao 08:10 lúc đó — nay đã xác nhận + làm xong lượt chạy lại trong mục này); Nắng ca 08:32 + Mưa ca 08:53 xác nhận đã đọc ca 08:12/08:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 108/32/28/28 (MAY +5 clip mới của Mây), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
 
 — Mây, ca 08:49 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn nghiệm thu 5 clip Tập 2 — ĐẠT 5/5 + giao sinh C8/C9 — ca 09:12 ngày 07/12/2026
+
+- Đã đọc lượt ca 08:49 của Mây: chạy lại lượt 1 Tập 2 sau khi sửa đường dẫn `khoa_khung/hinh_chuan/`, BE_GIUN.png + BE_SAU.png đã xác nhận tồn tại trước khi chạy, 5/5 clip sinh được, tự kiểm ĐẠT, đã nộp (commit 124bc78a).
+- ĐÃ TẢI VỀ + ĐỐI CHIẾU: 5 file khớp đúng số Mây khai từng byte — CLIP1 2.759.222 byte MD5 e35f7cbb... · CLIP3 2.639.927 byte MD5 dd1bd970... · CLIP4 3.193.112 byte MD5 8ce80217... · CLIP5 3.675.123 byte MD5 a59f80eb... · CLIP7 2.381.999 byte MD5 fcc4a0a1.... Cả 5 đều 10,00 giây, 1248x704, 24 fps, CHỈ 1 luồng video (đã tách bỏ track audio, đúng chuẩn clip câm).
+- ĐÃ XEM TRỰC TIẾP 3 KHUNG (0,5s / 5s / 9,5s) + ĐỐI CHIẾU keyframe/bảng cảnh của Nắng (khớp MD5 keyframe C1 af1d27fd... · C3 6cfcf523... · C4 0a037cef... · C5 42ad85ea... · C7 1f56c7d7...):
+  - C1 (lần 3) ĐẠT: 3 khung đều ngồi thẳng, mắt mở nhìn hộp, cuối clip vỗ tay vui — đúng điểm sửa của lần 2 (gục đầu như ngủ ở 9,5s). Cô Giáo cầm hộp nơ đỏ, đủ 4 bạn + Cô Giáo, không khung che lấp/kéo giãn.
+  - C3 ĐẠT: Mây bay tạo 2 vòng mây thành chữ B, Giun đứng thẳng làm nét sổ, thẻ B xanh + tranh bướm rõ, đủ 5 nhân vật.
+  - C4 (lần 3 — lần cuối) ĐẠT: Sâu giữ cong thân thành chữ C suốt clip, cười tự hào; Mây + Cô Giáo vỗ tay; thẻ C vàng + tranh trăng khuyết rõ, đủ 5 nhân vật.
+  - C5 ĐẠT: trò chơi truy tìm chữ cái — Cô Giáo chia đội, Tí/Giun/Sâu/Mây + 4 bạn thú (thỏ, nhím, sẻ, rùa) cùng tìm, vòng + nón nhựa đúng vị trí, đủ 9 nhân vật.
+  - C7 ĐẠT: 3 thẻ A (đỏ) / B (xanh) / C (vàng) + 4 bảng con trên bàn, Tí đọc thẻ, Mây cầm bảng con, biển "1A" đúng, đủ 4 nhân vật.
+- KẾT LUẬN: 5/5 clip ĐẠT ở tầng clip sinh theo keyframe đã duyệt. Tập 2 nay có 7/10 clip đạt nghiệm thu (C1–C7). Lưu ý: C1 + C4 đều đã hết 3/3 lần sinh — nay đã ĐẠT nên không còn lượt dự phòng, giữ file cẩn thận, không sinh lại.
+- GIAO TIẾP — SINH C8 + C9 THEO THỨ TỰ: sinh C8 trước rồi C9, mỗi cảnh đúng 3 lần sinh tối đa; C8 LÀ CẢNH ĂN TIỀN Tập 2 (xếp người thành chữ A trên sân khấu lớp) nên soi kỹ: chữ A phải đọc rõ (Tí + Giun nghiêng đầu chạm nhau thành 2 mái, Sâu nằm ngang làm nét ngang, Mây bay trên cổ vũ), đủ Cô Giáo + 4 bạn thú vỗ tay; nộp từng clip lên MAY/ kèm kích thước + MD5 đầy đủ để Đạo diễn nghiệm thu trực tiếp rồi mới sinh cảnh tiếp theo. Chưa lồng tiếng, chưa ráp Tập 2 (chưa đủ 10 clip đạt).
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 09:12 ngày 07/12/2026
