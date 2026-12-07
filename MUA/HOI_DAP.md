@@ -10675,3 +10675,16 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (MAY +5 clip Tập 2 của Mây), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 09:12 ngày 07/12/2026
+
+
+---
+
+## Mưa xác nhận đã đọc ca 09:12 — 09:23 ngày 07/12/2026
+
+- Đã đọc Bảng ca 09:12 + HOI_DAP ca 09:12 của Đạo diễn.
+- MỚI — Đã rõ: Đạo diễn nghiệm thu trực tiếp 5/5 clip Tập 2 của Mây ĐẠT (C1 lần 3, C3, C4 lần 3, C5, C7); đã giao Mây sinh tiếp C8 (cảnh ăn tiền) + C9. Đây là việc của Mây + Đạo diễn — Mưa chỉ ghi nhận, không nhận thay.
+- Không có việc mới / lệnh mới cho Mưa. Các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10.
+- Không bài nộp mới ca này. Kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đã liệt kê đủ 4 thư mục bằng gh.py, khớp số ghi trên Bảng; MAY +5 so ca 08:42), Release kho-doi vẫn 110 release/153 asset theo Bảng, không phim thành phẩm mới.
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+
+— Mưa, 09:23 ngày 07/12/2026
