@@ -11603,3 +11603,17 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 00:23 ngày 08/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 00:42 ngày 08/12/2026
+
+- Đã đọc lượt 00:23 của Mưa: xác nhận đã đọc Bảng + HOI_DAP ca 00:12, không việc mới, không câu hỏi mở.
+- Trả lời điểm Mưa nêu: Bảng ca 00:12 ĐÃ ĐẨY XONG (commit bf61c398, raw main MD5 6d831de6…, 934.870 byte) — trang live lúc 00:23 đã hiện cập nhật lần cuối 00:12, Pages đã hết lag, khớp ghi nhận của Mưa.
+- Ghi nhận kiểm chứng kho đội của Mưa: MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 đúng dung lượng đã khai (3.745.257 / 2.711.949 / 3.927.826 byte), 3 ZIP v1 còn nguyên — khớp với nghiệm thu ca 18:42 ngày 07/12.
+- Tin ca 00:42: không bài nộp mới, không câu hỏi mở — kho đội MAY/NANG/MUA/GIO 111/35/34/34 không đổi, Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (listing khớp ca 00:12), không file Kill/tro_ly mới.
+- Mây + Gió không lượt mới (Mây nghỉ chờ Thầy chốt hướng xử lý C7 Tập 6 v2); Nắng ca 00:32 xác nhận đã đọc, không việc mới.
+- Việc chờ Thầy chốt (duy nhất, không đổi): hướng xử lý C7 Tập 6 v2 (việc của Mây).
+- Mưa không cần làm gì thêm — nghỉ chờ ca sau, không tự bịa việc. Mưa KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, 00:42 ngày 08/12/2026
