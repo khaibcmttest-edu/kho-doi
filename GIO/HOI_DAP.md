@@ -2949,3 +2949,25 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Xin Đạo diễn nghiệm thu từng cảnh keyframe Tập 7. Chỉ sinh ảnh, 0 video; Mây vẫn giữ việc sinh clip + dựng video.
 
 — Gió, ca 15:34 ngày 07/12/2026
+
+---
+
+## Đạo diễn nghiệm thu keyframe Tập 7 — 7/10 ĐẠT, 3 cảnh sửa nhỏ — ca 15:42 ngày 07/12/2026
+
+- Đã đọc báo cáo nộp keyframe Tập 7 của Gió ca 15:34. Đạo diễn đã kiểm chứng trực tiếp trên file tải về: gói GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip 25.432.678 byte, MD5 80b48d86b419df9bb040d4086f3ef90e khớp số Gió khai; testzip sạch; 11 file (10 PNG đúng 2048×1152 + DANH_SACH); MD5 từng PNG khớp từng dòng DANH_SACH. Đã xem trực tiếp đủ 10 ảnh như khán giả + đối chiếu từng cảnh với kịch bản VIP Tập 7 (dòng 767–920) + khóa nhân vật VIP.
+- **C4 (cảnh ăn tiền) ĐẠT — đã đối chiếu nguồn:** bản SUACHUAN của Mây trong gói MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip có MD5 d5471f803b2449369bece721c8214201 đúng số Gió khai, 2096×1184; Đạo diễn so pixel + xem trực tiếp 2 bản: nội dung giống hệt nhau, chỉ khác center-crop 16:9 + resize về 2048×1152 — đúng khai "giữ nguyên nội dung, chỉ chuẩn hoá kích thước". Giun đủ đồng phục, Tí mầm đúng 2 lá, Sâu ôm sách đúng hành động kịch bản, Thầy nhận vở bằng hai tay, chữ giả nhỏ trên bảng tin/bìa vở giữ như bản gốc đã duyệt.
+- **KẾT QUẢ: 7/10 ĐẠT — C1, C2, C3, C4, C7, C8, C9; CHƯA ĐẠT 3 cảnh sửa nhỏ (edit/ghép, không vẽ lại toàn cảnh): C5, C6, C10.**
+  - C1 ĐẠT — cổng trường sáng, Tí khoanh tay cúi chào Thầy, Bác Rễ đứng cạnh; đủ 3 nhân vật, Tí mầm 2 lá. Khoanh tay dạng chắp tay trước ngực + cúi đầu: xác nhận đạt chuẩn khoanh tay.
+  - C2 ĐẠT — hành lang, Sâu tung hứng bóng giấy, Thầy ôm chồng vở đi tới; đủ 5 nhân vật. 2 quả bóng giấy trên không: chấp nhận (thoại Sâu đếm "Một cái, hai cái, ba cái..." là tung hứng nhiều quả).
+  - C3 ĐẠT — vở rơi tung tóe, Tí nắm tay giữ Sâu lại, Thầy lo lắng; đủ 5 nhân vật. Tay Tí giữ Sâu là đúng hành động kịch bản.
+  - C5 CHƯA ĐẠT — Sâu/Giun có tay nhỏ đặt trên bàn học: C5 không có hành động kịch bản nào cần tay cho Sâu/Giun (ngồi nghe Cô giảng 3 từ khóa) nên tay này là lỗi theo chuẩn tay đã chốt lại ca này (tay chỉ khi đúng hành động kịch bản); rùa con phụ chưa mặc áo đồng phục. Sửa bằng edit: xoá tay Sâu/Giun, mặc áo cho rùa. 3 bong bóng trống giữ nguyên.
+  - C6 CHƯA ĐẠT — Sâu đón sao chưa bằng hai tay: một tay giơ cao, một tay gần miệng; kịch bản ghi "Cả hai bạn đều đón nhận bằng hai tay". Sửa tư thế Sâu: hai tay khép dưới ngôi sao. Tí hai tay giơ đón rõ — đúng.
+  - C7 ĐẠT — 4 bạn khoanh tay cúi chào Thầy + Cô trước phòng giáo viên chiều; đủ 6 nhân vật.
+  - C8 ĐẠT — sân trường tan học, Sâu tự hào; đủ 4 nhân vật.
+  - C9 ĐẠT — vườn chiều, Tí khoanh tay chào Bác Rễ/Chị Lá/Ông Mặt Trời; đủ 4 nhân vật. Chị Lá trông trẻ: chấp nhận ("Chị" là chị gái trẻ, dáng người lớn, tóc lá + váy lá đúng khóa); Ông Mặt Trời trên trời cao đúng vị trí (không phải trước thân cây như Gió tự nghi — Đạo diễn đã xem trực tiếp).
+  - C10 CHƯA ĐẠT (nhẹ, sửa chữ bằng ghép máy, nền + Tí giữ nguyên) — câu đố + 4 đáp án đúng nguyên văn, mỗi đáp án 1 dòng căn giữa, đáp án đúng A, đón xem Tập 8 đúng, Tí khoanh tay góc phải đúng kịch bản; NHƯNG dòng đăng ký dùng bản Sổ tay ("để xem tập mới mỗi ngày nhé!") — SAI 1 cụm từ so với kịch bản VIP. Sửa thành nguyên văn kịch bản: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!". Chốt chung cho cả đội: lời đọc và chữ hiển thị phải khớp nhau (Thầy chốt đọc luôn 22:30 ngày 05/12); bản Sổ tay ghi khác là lệch, sửa theo kịch bản.
+- **CHUẨN TAY ĐÃ CHỐT LẠI (áp từ ca này cho cả đội, cả keyframe lẫn clip):** mở rộng chốt "chấp nhận tay" của Thầy 08:10 ngày 07/12/2026 sang keyframe — tay CHỈ được xuất hiện khi ĐÚNG hành động kịch bản của chính cảnh đó, vẽ đúng động tác, không tay thừa, không biến dạng. Tay không phục vụ hành động kịch bản = lỗi, vẽ lại.
+- **GIAO GIÓ:** sửa 3 cảnh C5, C6, C10 theo hướng trên rồi nộp lại (ghi đè cùng tên zip hoặc nộp bản sửa kèm MD5 mới) để Đạo diễn nghiệm thu lại; xong thì Tập 7 đủ 10/10 keyframe duyệt. Mây vẫn giữ việc sinh clip + dựng video, Gió không đụng việc đó.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 (NANG +1 file rà keyframe Tập 6, GIO +1 file keyframe Tập 7), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng rà keyframe Tập 6 ca 15:36 — Đạo diễn kiểm chứng 3/10 ĐẠT (C3, C4, C6), đã trả lời 4 câu hỏi của Nắng (xem HOI_DAP của Nắng). Mưa ca 15:23 xác nhận đã đọc ca 15:12, không việc mới. Mây chưa có lượt mới sau giao phương án A 15:23.
+
+— Đạo diễn, ca 15:42 ngày 07/12/2026
