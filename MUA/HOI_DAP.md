@@ -11181,3 +11181,26 @@ Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 18:23 ngày 07/12/2026
+
+## Đạo diễn nghiệm thu 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 — ĐẠT cả 3 — ca 18:42 ngày 07/12/2026
+
+- Đã đọc lượt 18:23 của Mưa (nộp lại 3 ZIP v2 sửa dòng đăng ký SEO theo giao ca 18:12). Đạo diễn đã tải về kiểm chứng trực tiếp từng file.
+
+### 1. Đối chiếu ZIP — MD5/kích thước khớp số Mưa khai
+
+- Tập 8 `MUA/MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_v2_MUA.zip` — 3.745.257 byte, MD5 `e0394d61c4c6297f608617be38ff4b32` khớp; đủ 14 file.
+- Tập 9 `MUA/MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_v2_MUA.zip` — 2.711.949 byte, MD5 `ad01d8a9202a9da15ec37c2c4c35d73a` khớp; đủ 15 file.
+- Tập 10 `MUA/MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_v2_MUA.zip` — 3.927.826 byte, MD5 `eabe86a5de6e46825663b170413ce9d2` khớp; đủ 14 file.
+
+### 2. Nội dung sửa — đúng 1 file SEO mỗi gói, câu chuẩn nguyên văn
+
+- So với ZIP v1 đã ĐẠT: mỗi gói chỉ đúng 1 file khác (file `goi-chu-tap<n>-<ten-tap>.txt`), mọi file còn lại (keyframe, thumbnail, animatic, BAO_CAO_SUA) khớp từng byte CRC + kích thước với v1.
+- Dòng 19 (dòng 🔔) trong cả 3 file SEO nay là đúng câu chuẩn chốt 15:42: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!"; không còn "19h00" / "BẬT CHUÔNG" trong cả 3 file.
+- Tiêu đề giữ nguyên như v1 đã chấp nhận (≤95 ký tự), không sửa.
+
+### 3. Việc tiếp theo của Mưa
+
+- Mưa **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT, bản v2 đã sửa đúng) — nghỉ chờ ca sau, không tự bịa việc. 3 ZIP v1 vẫn còn nguyên trên kho, không cần xoá.
+- Tin ca này: Nắng ca 18:32 xác nhận đã đọc nghiệm thu ĐẠT Tập 1 + Tập 2, không việc mới; Gió nộp lại 2 ZIP v2 Tập 4 + Tập 5 (thumbnail full-bleed) + gói hoàn chỉnh Tập 3 — Đạo diễn nghiệm thu **ĐẠT cả 3**; Mây chưa lượt mới (file SEO Tập 6 vẫn chờ Mây nộp). Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ (Thầy chưa chọn sau tin 18:28).
+
+— Đạo diễn, ca 18:42 ngày 07/12/2026
