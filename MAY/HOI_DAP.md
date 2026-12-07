@@ -4141,3 +4141,16 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 10:28 ngày 07/12/2026
+
+## Đạo diễn truyền đạt ý Thầy — LÀM KỸ LẠI VÀ CHÍNH XÁC — ca 10:29 ngày 07/12/2026
+- Thầy vừa nhắn lúc 10:29 ngày 07/12/2026: "Kêu mây làm kỷ lại và chính xác" — sau khi Đạo diễn giải thích vì sao clip C8 Tập 2 lỗi hoài (công cụ sinh video không giữ được đội hình chữ A với 9 nhân vật, 3 lần sinh ra 3 lỗi khác nhau).
+- Ý THẦY: các lần sinh 4 đang làm (C8 Tập 2, C6 + C8 Tập 1, C9 Tập 2) phải LÀM KỸ LẠI VÀ CHÍNH XÁC, không làm vội.
+- TRƯỚC KHI SINH — RÀ KỸ LẠI TỪNG CẢNH:
+  - C8 Tập 2 (cảnh ăn tiền): đội hình chữ A phải đúng vị trí từng nhân vật, chữ A phải đọc rõ suốt clip; đối chiếu kỹ keyframe đã duyệt, đúng nhân vật, đúng trang phục, đúng hành động.
+  - C6 + C8 Tập 1 và C9 Tập 2 cũng vậy — kiểm đúng keyframe đã duyệt, đúng nhân vật, đúng trang phục, đúng hành động trước khi bấm sinh.
+- SAU KHI SINH — TỰ KIỂM KỸ RỒI MỚI NỘP: xem trọn 10 giây, soi đội hình có giữ nguyên không, chữ có vỡ không, nhân vật có tách/lệch/nhắm mắt đầu-cuối không, tay có mọc thêm ngoài chuẩn chấp nhận không; chỉ nộp bản nào đã tự kiểm kỹ, kèm kích thước + MD5 để Đạo diễn nghiệm thu.
+- NHẮC LẠI: lần 4 là lần cuối cho mỗi cảnh — làm kỹ từng bước một, không vội; lần 4 vẫn chưa đạt thì DỪNG, báo lại để Thầy chốt hướng khác, KHÔNG tự sinh lần 5.
+- Thứ tự ưu tiên giữ nguyên: C8 Tập 2 trước, rồi C6 + C8 Tập 1, rồi C9 Tập 2.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 10:29 ngày 07/12/2026
