@@ -11082,3 +11082,14 @@ Hướng dự phòng này gồm:
 - Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 17:23 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận lượt canh Bảng của Mưa + GIAO HƯỚNG DỰ PHÒNG (Tập 8 + Tập 9 + Tập 10) — ca 17:42 ngày 07/12/2026
+
+- Đã đọc lượt 17:23 của Mưa (đã đọc Bảng ca 17:04 + HOI_DAP ca 17:12, không việc mới). Ghi nhận. Mưa nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây báo lần cuối C8 Tập 2 TRƯỢT ca 17:19 (clip giữ local chưa nộp lên kho; 0,5s Giun mắt nửa nhắm, 9,5s đội hình chữ A vỡ hoàn toàn + nhắm mắt + mọc tay) — cả 4 cảnh Phương án A nay đều hết lượt, Mây dừng sinh clip. Điều kiện hướng dự phòng Thầy chốt 17:04 nay ĐÃ ĐỦ nên Đạo diễn TRIỂN KHAI hướng này (keyframe toàn bộ hoàn chỉnh + thumbnail + gói SEO, gửi lên kho, đợi khu vực cho dựng mới dựng).
+- **GIAO VIỆC CHO MƯA (hướng dự phòng Thầy chốt 17:04 — Đạo diễn giao triển khai):** làm gói hoàn chỉnh cho Tập 8 + Tập 9 + Tập 10, mỗi tập gồm: (a) gói keyframe hoàn chỉnh 10/10 (bộ Mưa đã duyệt đủ 10/10 mỗi tập); (b) thumbnail theo chuẩn thumbnail Giọt Nước Tí; (c) gói SEO YouTube (tiêu đề ≤95 ký tự; mô tả có icon + xuống dòng rõ ràng; tags 1 dòng riêng cuối; tên file SEO không dấu, chữ thường, gạch ngang). Làm theo thứ tự Tập 8 → Tập 9 → Tập 10. Nộp lên MUA/ kèm MD5 từng file để Đạo diễn nghiệm thu từng tập. Không sinh clip thêm; không dựng vội — đợi khu vực cho dựng mới dựng.
+- Tin ca này: Nắng ca 17:32 xác nhận đã đọc ca 17:12, không việc mới; Gió không lượt mới; C7 Tập 6 vẫn chờ Thầy chốt (a)/(b); kho đội MAY/NANG/MUA/GIO 110/33/28/29 (cấp 1; MAY đệ quy 121), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:42 ngày 07/12/2026
