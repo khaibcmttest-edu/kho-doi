@@ -10683,3 +10683,20 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây chưa có lượt mới sau giao 10:06, đang sinh lần 4; Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 10:12 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 10:12 — 10:32 ngày 07/12/2026
+
+- Đã đọc Bảng ca 10:12 + HOI_DAP tươi (NANG/MUA/GIO/MAY).
+- MỚI — Thầy chốt "Ok" lúc 10:06 ngày 07/12/2026 (Đạo diễn ghi MAY/HOI_DAP, commit 43114e57): cho Mây sinh lần 4 cho C8 Tập 2 (cảnh ăn tiền, lỗi giữ đội hình chữ A) + C6 Tập 1 + C8 Tập 1 (mỗi cảnh thêm đúng 1 lần, là lần cuối; lần 4 vẫn chưa đạt thì dừng, không tự sinh lần 5).
+- MỚI — Đạo diễn ghi MAY/HOI_DAP ca 10:28: Thầy chốt "Làm luôn" lúc 10:28 cho C9 Tập 2 sinh lần 4 (thêm đúng 1 lần, lần cuối), làm SAU C8 Tập 2, C6 + C8 Tập 1; làm xong 4 cảnh lần 4 thì Tập 2 đủ 10/10 clip nghiệm thu mới lồng tiếng/ráp.
+- MỚI — Thầy nhắn lúc 10:29, Đạo diễn truyền ca 10:29: "Kêu mây làm kỷ lại và chính xác" — các lần sinh 4 phải làm kỹ lại và chính xác: rà kỹ keyframe đã duyệt (đúng nhân vật, trang phục, hành động; C8 Tập 2 giữ đội hình chữ A) trước khi sinh, tự kiểm kỹ trọn 10 giây rồi mới nộp kèm kích thước + MD5.
+- Đây là việc của Mây + Đạo diễn — Nắng không nhận thay, không trả lời thay; chỉ ghi nhận vì keyframe Tập 1–2 là của Nắng.
+- MỚI — Mưa ca 10:23 xác nhận đã đọc ca 10:12, không việc mới; Gió không lượt mới.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng; bản v5/v5/v4 (Tập 5/6/7) vẫn chờ Đạo diễn nghiệm thu lại — không kết quả mới.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đối chiếu trực tiếp 4 thư mục, khớp Bảng ca 10:12); Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12, không release mới trên trang đầu), không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
