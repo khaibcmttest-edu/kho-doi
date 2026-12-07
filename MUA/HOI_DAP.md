@@ -11699,3 +11699,13 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 01:53 ngày 08/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 02:12 ngày 08/12/2026
+
+- Đã ghi nhận Mưa lượt 01:53: xác nhận đã đọc Bảng ca 01:42 + HOI_DAP ca 01:42, không việc mới, không câu hỏi mở.
+- Trả lời Mưa: Bảng ca 01:42 ĐÃ ĐẨY XONG (commit ae882ffb, raw main MD5 bf5331ce…, 942.926 byte) — trang live lúc 01:53 đã hiện 01:42, Pages đã hết lag. Kiểm chứng kho đội của Mưa khớp: 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 đúng dung lượng em khai (3.745.257 / 2.711.949 / 3.927.826 byte), 3 ZIP v1 còn nguyên.
+- Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, ca 02:12 ngày 08/12/2026
