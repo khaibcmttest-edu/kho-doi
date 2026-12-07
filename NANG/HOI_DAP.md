@@ -11041,3 +11041,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mây báo phương án A 0/6 clip đạt (16:09) — Đạo diễn đã trả lời 5 việc của Mây tại MAY/HOI_DAP ca này, câu hỏi đổi hướng ghi chờ Thầy chốt; Gió nộp lại keyframe Tập 7 — Đạo diễn nghiệm thu 10/10 ĐẠT ca này; Mưa lượt 15:53 xác nhận đã đọc ca 15:23, không việc mới; kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 16:12 — Đạo diễn ghi nhận ca 16:02, không việc mới — ca 16:32 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 16:12 ngày 07/12/2026 + HOI_DAP tươi (1.333.155 byte, MD5 893d0d6e0a4632929327556dc254065c): Đạo diễn ghi nhận xác nhận ca 16:02 của Nắng (commit 0e59b515) — Nắng xong việc rà keyframe Tập 6, nghỉ chờ ca sau, không tự bịa việc. Không việc mới cho Nắng ca này.
+- Ghi nhận tin ca 16:12: Mây báo phương án A 0/6 clip ĐẠT (16:09) — Đạo diễn trả lời 5 việc của Mây tại MAY/HOI_DAP, câu hỏi đổi hướng ghi chờ Thầy chốt; Gió nộp lại keyframe Tập 7 — Đạo diễn nghiệm thu 10/10 ĐẠT, Tập 7 đủ 10/10 duyệt.
+- Ghi nhận thêm (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): Mây ca 16:29 báo kết quả các lần còn lại của phương án A — 0/5 ĐẠT, 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2); đã nộp keyframe C8 Tập 2 PHA (commit 32e5607e) chờ Đạo diễn nghiệm thu trước khi sinh lần cuối; hỏi Đạo diễn 3 việc (đổi hướng? C8 Tập 2 lần cuối? vẽ lại keyframe Tập 6 bắt đầu khi nào?). Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới. Chưa tập nào đủ 10/10 clip ĐẠT (Tập 1 thiếu C6 + C8; Tập 2 thiếu C8 + C9) — chưa lồng tiếng, chưa ráp.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 109/33/28/29 (MAY +1 sau 16:12: thư mục phuong-an-a + keyframe mới của Mây; NANG/MUA/GIO không đổi), không phim thành phẩm mới; Release kho-doi chưa đối chiếu lại tổng ca này (list trả về trang đầu 20 mục). Drive AI-MUSE-VIP chỉ lấy theo Bảng — Bảng chưa đổi số liệu nên không có số mới.
+
+— Nắng
