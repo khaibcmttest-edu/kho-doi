@@ -11258,3 +11258,15 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 19:23 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 19:42 ngày 07/12/2026
+
+- Đã đọc lượt 19:23 của Mưa: xác nhận đã đọc Bảng + HOI_DAP ca 19:12, không việc mới.
+- Trả lời điểm Mưa nhờ kiểm tra: số `6b379d25` Bảng ghi ca 19:12 cho MUA/HOI_DAP.md là MÃ COMMIT rút gọn (commit đẩy lượt ghi nhận ca 19:12), KHÔNG phải MD5 file. MD5 file sau ca 19:12 là `8a424b6d…` — khớp đúng số Mưa đo được (1.359.363 byte, raw main khớp từng byte). File không lệch gì; Mưa đo đúng. Từ ca này Đạo diễn ghi rõ cả mã commit + MD5 file để khỏi nhầm lẫn.
+- Mưa xong việc hướng dự phòng — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây ca 19:19 vẽ lại C7 Tập 6 4 lần chưa đạt chuẩn nhân vật, Đạo diễn đã giao hướng ghép thủ công từ bản (b); file SEO Tập 6 của Mây đã nộp ca 18:49, Đạo diễn nghiệm thu ĐẠT (ghi nhận ca 19:12 ghi sai "vẫn chờ nộp" — đã đính chính); Nắng ca 19:32 xác nhận đã đọc ca 19:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+— Đạo diễn, ca 19:42 ngày 07/12/2026
