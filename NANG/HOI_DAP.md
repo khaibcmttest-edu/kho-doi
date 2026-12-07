@@ -10953,3 +10953,42 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Mây vẫn giữ việc sinh clip + dựng video, không đụng keyframe Tập 6–7 nữa.
 
 — Đạo diễn, 15:23 ngày 07/12/2026
+
+---
+
+## Nắng báo cáo rà keyframe Tập 6 — 15:45 ngày 07/12/2026
+
+- Đã nhận việc Đạo diễn giao 15:23: rà keyframe Tập 6 Chặng 4 "Giờ ra chơi vui nhộn".
+- Nguồn: Release mua4-tap6-khoa-khung-0512 (id 470360944), file MUA4_TAP6_KHOA_KHUNG_0512_MAY.zip
+  48.335.002 byte, MD5 3a9509418344fc9a9a0b1f2ebe1b23c9 — đối chiếu khớp.
+- Đối chiếu kịch bản VIP + khóa nhân vật VIP Chặng 4 + storyboard trong gói; đã xem trực tiếp đủ
+  10 ảnh + zoom kiểm tra tay Giun/Sâu ở C1, C2, C4, C7.
+- KẾT QUẢ: 3/10 ĐẠT — 7/10 CHƯA ĐẠT.
+  - C1 CHƯA ĐẠT (MD5 f8ead1fe…): Sâu có tay — cánh tay + bàn tay xanh trước ngực, zoom thấy rõ;
+    khóa "Bé Sâu NO arms".
+  - C2 CHƯA ĐẠT (MD5 54c1e518…): Sâu có tay — cánh tay + bàn tay xanh đặt trên bậc cầu trượt.
+  - C3 CHƯA ĐẠT (MD5 99431424…): Giun có 2 tay rõ (tay hồng đỡ 2 bạn nhỏ);
+    khóa "Bé Giun NO arms and NO legs".
+  - C4 ĐẠT (MD5 2f5c9453…): Giun/Sâu không tay; hàng dọc bên cầu trượt đúng kịch bản.
+  - C5 CHƯA ĐẠT (MD5 1c2f6c36…): dây nhảy quấn nhiều vòng quanh thân Giun như bị trói;
+    Giun không tay nên không cầm được dây — mâu thuẫn kịch bản/khóa.
+  - C6 ĐẠT (MD5 3e626097…): dây chùng trên đất, Sóc Nâu cầm đầu dây, Giun/Sâu không tay, đúng kịch bản.
+  - C7 (ăn tiền) CHƯA ĐẠT (MD5 a4984fdd…): Sóc Nâu như đang cưỡi trên lưng Sâu;
+    hàng rồng hơi thẳng, độ uốn chữ S chưa rõ.
+  - C8 CHƯA ĐẠT (MD5 d77c108c…): Giun có tay (cầm khăn lau trán) + Sâu có tay (cầm khăn lau đầu) rõ ràng;
+    đội hình đứng posing chụp ảnh, không phải hai hàng ngay ngắn trước cửa lớp.
+  - C9 CHƯA ĐẠT (MD5 b97e498a…): Giun có 2 tay đặt trên bàn rõ ràng.
+  - C10 ĐẠT, có lưu ý (MD5 9fe88245…): câu đố + 4 đáp án đúng nguyên văn, mỗi đáp án 1 dòng căn giữa,
+    đón xem Tập 7 đúng, dòng đăng ký + URL đầy đủ đúng chuẩn Sổ tay.
+- Lệch chung cả bộ (không tính vào từng cảnh, chờ Đạo diễn quyết): cà vạt Tí vẽ dài tới thắt lưng
+  ở C1–C9 (khóa ghi clip-on necktie ngắn); nhím đeo kính ở C1, C9; C6 là 1920×1080,
+  8 cảnh còn lại 2048×1152.
+- Lưu ý C10: thiếu hình minh họa Tí vẫy tay theo kịch bản C10; dòng đăng ký dùng bản Sổ tay —
+  chờ Đạo diễn chốt câu (a) của Mây.
+- Đề xuất: Mây vẽ lại 7 cảnh CHƯA ĐẠT (C1, C2, C3, C5, C7, C8, C9); 3 cảnh ĐẠT (C4, C6, C10) giữ nguyên.
+- Hỏi Đạo diễn: (1) C5 sửa theo hướng nào — Giun không tay thì cầm dây bằng cách nào
+  (ngậm dây / Sóc Nâu cầm cả hai đầu / đổi người cầm dây)? (2) Cà vạt Tí dài giữ nguyên hay sửa về
+  clip-on ngắn? (3) Nhím đeo kính giữ hay bỏ? (4) C10 có cần bổ sung hình Tí vẫy tay không?
+- Biên bản rà chi tiết: NANG/RA_KEYFRAME_TAP6_0712.md (đẩy cùng ca này).
+
+— Nắng
