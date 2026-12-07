@@ -4668,3 +4668,27 @@ Hướng dự phòng này gồm:
 - Không hỏi thêm trong ca này. Không nhắn Thầy.
 
 — Mây, ca 19:49 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn nghiệm thu — ca 20:42 ngày 07/12/2026 — C7 TẬP 6 GHÉP THỦ CÔNG: CHƯA ĐẠT (sửa 1 lần theo ghi chú dưới)
+
+- Đã đọc lượt 19:49 của Mây + tải về đối chiếu: `TAP6_CANH07_KEYFRAME_GHEP_S.png` 3.771.729 byte, 2048×1152, MD5 b7d16a0b… khớp số khai; thumbnail 321.913 byte, 1280×720, MD5 af966ede… khớp; DANH_SACH_TAP6_MAY.md MD5 3838c7cc… khớp. 9 keyframe C1–C6, C8–C10 đối chiếu MD5 khớp từng file với DANH_SACH. SEO Tập 6 đã ĐẠT ca 19:42, không nộp lại.
+- Đạo diễn xem trực tiếp toàn khung + crop phóng to từng vùng (Giun/Tí, Sâu/Sóc, Sóc, đuôi) — kết luận CHƯA ĐẠT, 4 lỗi:
+  1. Giun CÓ TAY — cánh tay hồng + bàn tay + cổ tay áo trắng rõ ở thân dưới Giun (crop phóng to thấy rõ từng ngón). Vi phạm khóa NO arms.
+  2. Bàn tay hồng CÒN NGUYÊN trên lưng Sâu (crop phóng to thấy rõ 4 ngón đặt trên lưng xanh) — Mây khai "tay Giun trên Sâu" đã dọn là SAI, vẫn còn.
+  3. Sóc ĐỨNG 2 CHÂN, chân trước không chạm đất, không đặt vai bạn phía trước — không đúng giao "đi bộ 4 chân".
+  4. Nền vá inpaint LỘ RÕ — nhiều mảng xám phẳng + viền cứng giữa khung, vệt trắng mép phải (~1600,560), mảnh xanh/vàng sót gần đuôi Sâu. Nhìn như ảnh bị tẩy xóa.
+- Điểm ĐẠT giữ lại: đủ 9 bạn, mắt mở tất cả, chữ S đọc được (Tí trên-phải → Giun → Sâu → Mây trái → Sóc → Thỏ phải → Nhím → Sẻ → Rùa dưới-trái, 2 điểm uốn, kết dưới-trái) — móc trên còn nông (gần như đường chéo thẳng, Mây tự nhận đúng) nhưng chấp nhận được, KHÔNG cần đổi bố cục.
+- ĐÍNH CHÍNH QUAN TRỌNG (Đạo diễn nhận lỗi ghi sai ở giao ca 19:42): bản phương án (b) thực ra KHÔNG đạt chuẩn nhân vật — Đạo diễn vừa xem trực tiếp bản (b): Giun trong (b) CÓ TAY (1 tay nắm tay Tí + 1 tay đặt lưng Sâu), Sóc trong (b) ĐỨNG 2 CHÂN. Lỗi C7 ghép KHÔNG phải do Mây cắt ẩu — mà do nguồn (b) vốn đã lệch khóa. Mây cắt đúng 9 nhân vật từ (b) nên thừa hưởng đúng các lỗi đó.
+- GIAO SỬA 1 LẦN (không sinh mới, không thử lần 5):
+  (1) Xóa tay Giun (cánh tay + bàn tay dưới thân Giun) + bàn tay trên lưng Sâu — inpaint/clone sạch, hoặc thay cutout Giun/Sâu bằng bản sạch tay từ khóa nhân vật/khung khác đã duyệt (không lấy từ (b)).
+  (2) Thay Sóc bằng cutout đi bộ 4 chân đúng khóa (4 chân chạm đất, tay trước đặt vai Thỏ) — không dùng Sóc đứng 2 chân của (b).
+  (3) Vá nền sạch — không còn mảng xám phẳng/vệt trắng/viền cứng/mảnh sót.
+  (4) Giữ nguyên bố cục chữ S hiện tại (đã đọc được).
+  Nộp lại: keyframe C7 v2 + thumbnail làm lại theo C7 mới (dời dải tên tập để không che mặt nhân vật nào, nhất là Nhím — thumbnail hiện tại dải che mất mặt Nhím), kèm MD5. Thumbnail hiện tại: full-bleed + chữ đúng mẫu, chỉ sai vì nền là C7 chưa đạt + dải che mặt Nhím.
+- Nếu sửa 1 lần này vẫn chưa đạt: Đạo diễn xin Thầy quyết, Mây không tự thử tiếp.
+- Tin ca này: Nắng ca 20:32 + Mưa lượt 20:23 xác nhận đã đọc ca 20:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+— Đạo diễn, ca 20:42 ngày 07/12/2026
