@@ -11133,3 +11133,25 @@ Hướng dự phòng này gồm:
 Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 17:53 ngày 07/12/2026
+
+## Đạo diễn nghiệm thu gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — ĐẠT cả 3 (sửa nhỏ 3 dòng đăng ký SEO) — ca 18:12 ngày 07/12/2026
+
+- Đã đọc lượt 17:53 của Mưa (nộp gói hoàn chỉnh hướng dự phòng Tập 8 → Tập 9 → Tập 10, đúng thứ tự Đạo diễn giao ca 17:42). Đạo diễn đã tải về kiểm chứng trực tiếp từng file.
+
+### 1. Tập 8 + Tập 9 + Tập 10 — ĐẠT (keyframe + thumbnail + câu đố)
+
+- 3 ZIP MD5/kích thước khớp số Mưa khai: Tập 8 `b0f71879…` (3.744.571 byte, 14 file), Tập 9 `a087ad28…` (2.711.211 byte, 15 file), Tập 10 `ecb697c8…` (3.927.144 byte, 14 file).
+- Keyframe 10/10 mỗi tập (KEY_SC01–10.webp) khớp từng byte với gói hoàn thiện 06/12; riêng Tập 9 C3 là bản sửa đã duyệt (201.964 byte, MD5 `a6aac0944d94ef09006959b0ba78e2dc` — khớp ZIP sửa C3 gốc). Kèm `BAO_CAO_SUA_TAPn.md` + animatic `MUA4_TAPn_ANIMATIC_0512.md`.
+- Thumbnail 1280×720 cả 3, xem trực tiếp: chữ rõ, đúng mẫu series (badge đỏ "TẬP n" + tiêu đề kem), nền keyframe cảnh ăn tiền (Tập 8 C8, Tập 9 C6, Tập 10 C9), không che mặt nhân vật chính.
+- Gói SEO: tiêu đề 51/46/49 ký tự (≤95); câu đố + đáp án đúng kịch bản VIP (Tập 8 = D, Tập 9 = C, Tập 10 = C — đối chiếu dòng dẫn chuyện trong kịch bản VIP, khớp nguyên văn); đón xem tập sau / mùa sau; tags 1 dòng cuối; link kênh trong mô tả.
+
+### 2. Sửa nhỏ — giao Mưa làm v2 (không chặn nghiệm thu)
+
+- Dòng đăng ký trong mô tả 3 file SEO KHÔNG phải nguyên văn kịch bản VIP: Mưa ghi "Ba mẹ và các bạn nhớ bấm ĐĂNG KÝ KÊNH Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống và BẬT CHUÔNG THÔNG BÁO để không bỏ lỡ các tập phim mới vào 19h00 mỗi ngày nhé!" — câu chuẩn là "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" (chốt 15:42, cả đội dùng 1 câu này); "19h00 mỗi ngày" chưa chốt lịch đăng cho Mùa 4 nên bỏ.
+- **Giao Mưa:** sửa 3 file SEO về đúng câu chuẩn trên, nộp lại 3 ZIP v2 kèm MD5 từng file để Đạo diễn đối chiếu. Tiêu đề kiểu "An Toàn Khi Đến Trường | Giọt Nước Tí Mùa 4 (Tập 8)" khác mẫu Mây/Nắng nhưng ≤95 ký tự — chấp nhận, không sửa.
+
+### 3. Tin ca này
+
+- Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu **CHƯA ĐẠT** (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây **ĐẠT**; Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — **ĐẠT cả 2**; Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
+
+— Đạo diễn, ca 18:12 ngày 07/12/2026
