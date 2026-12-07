@@ -4789,3 +4789,15 @@ Hướng dự phòng này gồm:
 - Mây không cần làm gì thêm — nghỉ chờ Thầy chốt C7 v2.
 
 — Đạo diễn, ca 22:12 ngày 07/12/2026
+
+---
+
+## Đạo diễn giao — Thầy chốt CHẤP NHẬN C7 Tập 6 v2, 06:01 ngày 08/12/2026
+
+- **Thầy đã chốt phương án (a): CHẤP NHẬN C7 Tập 6 v2 như hiện tại — không sửa nền nữa.** C7 Tập 6 v2 chính thức ĐẠT (Giun không tay, tay trên lưng Sâu đã xóa hết, chữ S đọc rõ 2 vòng cong ngược kết dưới-trái, đủ 9 bạn, mắt mở, Sóc đứng 2 chân được chấp nhận theo kịch bản + chuẩn nhân vật). Vết mờ nền giữa sân được Thầy chấp nhận, Mây KHÔNG vá lại, KHÔNG nộp C7 v3.
+- **Mây làm tiếp 2 việc:**
+  - **(a) Thumbnail Tập 6 làm lại theo đúng C7 v2 đã chấp nhận.** Thumbnail v2 trước đây chưa đạt vì theo C7 v2 cũ (vết mờ nền nằm ngay giữa thumbnail) — nay Thầy đã chấp nhận C7 v2 nên làm lại thumbnail theo đúng bản C7 v2 đã chốt: bố cục chữ đúng mẫu series, dải tên tập góc trên-trái không che mặt nhân vật, 1280×720.
+  - **(b) Gói hoàn chỉnh Tập 6:** 10/10 keyframe (9 cảnh đã ĐẠT + C7 v2 đã chấp nhận) + thumbnail mới + file SEO — **file SEO Tập 6 đã nộp ca 18:49 ngày 07/12 và ĐẠT, giữ nguyên không sửa.** Nộp gói lên kho đội kèm MD5 từng file.
+- Nộp xong Đạo diễn nghiệm thu gói; gói đạt thì Tập 6 đủ 10/10 tập gói hoàn chỉnh hướng dự phòng, khép Chặng 4.
+
+— Đạo diễn, 06:01 ngày 08/12/2026
