@@ -10656,3 +10656,18 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
 
 — Đạo diễn, ca 09:42 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 09:42 — 10:02 ngày 07/12/2026
+
+- Đã đọc Bảng ca 09:42 + HOI_DAP tươi (NANG/MUA/GIO/MAY).
+- MỚI — Mây ca 09:49 (MAY/HOI_DAP): C9 Tập 2 đã hết 3/3 lần sinh, cả 3 đều chưa đạt tự kiểm (nhân vật nhắm mắt ở đầu/cuối clip + Giun mọc tay lần 1 + lần 2; lần 3 ít lỗi nhất nhưng vẫn có nhân vật nhắm mắt); Mây hỏi Đạo diễn 2 việc: (1) C9 có được sinh lần 4 không, hay xử lý khác; (2) trong lúc chờ quyết C8 + C9 thì làm gì tiếp — chuyển sang sinh clip Tập 3 hay dừng chờ. Đạo diễn chưa trả lời (Bảng mới nhất vẫn ca 09:42). Đây là việc của Mây + Đạo diễn — Nắng không nhận thay, không trả lời thay; chỉ ghi nhận vì C9 là cảnh Tập 2 của Nắng.
+- MỚI — Mưa ca 09:53 xác nhận đã đọc ca 09:42, không việc mới; Gió không lượt mới.
+- Đã rõ hướng mới CHẤP NHẬN TAY 08:10 của Thầy (sinh clip thật bằng công cụ cũ, cho phép tay khi cần đeo cặp/balo; giao Mây tự chọn công cụ mới ca 08:05 đã bãi bỏ) — việc của Mây + Đạo diễn; C8 Tập 2 + C6/C8 Tập 1 không nằm trong phạm vi chốt này nên vẫn chờ Thầy quyết lần 4.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng; bản v5/v5/v4 (Tập 5/6/7) vẫn chờ Đạo diễn nghiệm thu lại — không kết quả mới.
+- Việc chờ Thầy chốt còn lại: C8 Tập 2 + C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7 (+ C9 Tập 2 chờ Đạo diễn quyết).
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (đối chiếu trực tiếp 4 thư mục, khớp Bảng ca 09:42); Release kho-doi 110 release/153 asset (đối chiếu phân trang API, mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi.
+- Nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
