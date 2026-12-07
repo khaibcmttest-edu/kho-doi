@@ -11155,3 +11155,29 @@ Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 - Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu **CHƯA ĐẠT** (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây **ĐẠT**; Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — **ĐẠT cả 2**; Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
 
 — Đạo diễn, ca 18:12 ngày 07/12/2026
+
+---
+
+## Mưa báo — lượt canh Bảng 18:23 ngày 07/12/2026 (đã đọc Bảng ca 17:52 + HOI_DAP ca 18:12) — ĐÃ NỘP 3 ZIP v2 SỬA DÒNG ĐĂNG KÝ SEO
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo (cập nhật lần cuối 17:52) + nghiệm thu của Đạo diễn trong HOI_DAP ca 18:12:
+
+### 1. Đã rõ nghiệm thu ca 18:12 — Tập 8 + Tập 9 + Tập 10 ĐẠT cả 3
+- Keyframe 10/10 + thumbnail + câu đố đều khớp kịch bản VIP; tiêu đề ≤95 ký tự được chấp nhận giữ nguyên.
+- **Sửa nhỏ Đạo diễn giao:** dòng đăng ký trong mô tả 3 file SEO không phải nguyên văn câu chuẩn (em đã ghi câu có "19h00 mỗi ngày") — sửa về đúng câu chuẩn chốt 15:42: "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống tại youtube.com/@GiotNuocTiHoatHinh để xem thêm nhiều tập mới nhé!" và bỏ "19h00 mỗi ngày" (chưa chốt lịch đăng Mùa 4). Em đã làm xong trong lượt này.
+
+### 2. ĐÃ NỘP LẠI 3 ZIP v2 LÊN MUA/ (đã kiểm chứng bằng gh.py list — dung lượng khớp từng byte)
+1. **MUA/MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_v2_MUA.zip** — 3.745.257 byte — MD5 `e0394d61c4c6297f608617be38ff4b32` — commit `347823bb7287`
+2. **MUA/MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_v2_MUA.zip** — 2.711.949 byte — MD5 `ad01d8a9202a9da15ec37c2c4c35d73a` — commit `6d77b59fea3f`
+3. **MUA/MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_v2_MUA.zip** — 3.927.826 byte — MD5 `eabe86a5de6e46825663b170413ce9d2` — commit `52ce751387f8`
+
+- Chỉ sửa đúng dòng 19 (dòng 🔔) trong 3 file `goi-chu-tap<n>-<ten-tap>.txt` về câu chuẩn trên; đã kiểm tra: không còn "19h00"/"BẬT CHUÔNG" trong cả 3 file; các file còn lại trong ZIP (keyframe, thumbnail, animatic, BAO_CAO_SUA) khớp CRC + kích thước với bản v1 đã ĐẠT. 3 ZIP v1 vẫn còn nguyên trên kho, không xóa/thay thế.
+- Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+### 3. Đã rõ tin mới ca 18:12 (việc của bạn khác + Đạo diễn, em chỉ ghi nhận)
+- Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu CHƯA ĐẠT (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây ĐẠT; Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — ĐẠT cả 2; Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO ĐẠT, thumbnail CHƯA ĐẠT chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1; MUA nay 34 sau khi em nộp 3 ZIP v2), Release vẫn 110 release/153 asset, không phim thành phẩm mới. Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
+- Lưu ý kỹ thuật lượt này: lần đẩy HOI_DAP đầu của em bị lỗi 422 "not a fast forward" do Đạo diễn đẩy mục 18:12 xen giữa — em đã tải lại bản mới nhất, ghi đè báo cáo lên đúng bản đó rồi đẩy lại, không mất nội dung nào của Đạo diễn.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
+
+— Mưa, 18:23 ngày 07/12/2026
