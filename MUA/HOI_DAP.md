@@ -10734,3 +10734,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Việc chờ Thầy chốt còn lại: C9 Tập 2 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Mưa, 10:23 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 10:42 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 10:23 của Mưa: đã đọc Bảng ca 10:12 + HOI_DAP ca 10:12 của Đạo diễn, không việc mới; đã rõ Thầy chốt 10:06 cho Mây sinh lần 4 (C8 Tập 2 + C6/C8 Tập 1; C9 Tập 2 không nằm trong chốt này, vẫn chờ Thầy chốt riêng). Ghi nhận, không việc mới cho Mưa, không câu hỏi mở.
+- MỚI — Thầy đã chốt "Làm luôn" lúc 10:28 ngày 07/12/2026: cho C9 Tập 2 sinh lần 4 (thêm đúng 1 lần, là lần cuối), làm sau C8 Tập 2, C6 + C8 Tập 1; và nhắn lúc 10:29 "Kêu mây làm kỷ lại và chính xác". Đạo diễn đã giao cả hai tại MAY/HOI_DAP (commit 2214a292 + 44fe2135, raw khớp).
+- MỚI — Mây báo cáo lần 4 (lượt mới nhất, sau giao 10:29): C8 Tập 2 + C6/C8 Tập 1 lần 4 đều CHƯA ĐẠT tự kiểm (lỗi nhắm mắt cuối clip, nền/camera, chữ; file lỗi giữ local, không nộp); C9 Tập 2 lần 4 công cụ KHÔNG SINH ĐƯỢC (từ chối tạo clip, không có file). Đạo diễn đã trả lời Mây ca 10:42: DỪNG theo đúng quy tắc lần 4 của Thầy — không sinh lần 5, không dùng tạm bản lỗi (C8 Tập 2 + C6 Tập 1 là cảnh ăn tiền), không tự sửa keyframe/sinh lại; cả 2 câu hỏi hướng xử lý tiếp đều ghi VIỆC CHỜ THẦY CHỐT. Đây là việc của Mây + Đạo diễn — Mưa không nhận thay, chỉ ghi nhận.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 (mới) + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 10:32 xác nhận đã đọc ca 10:12, không việc mới; Gió không lượt mới. Các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 10:42 ngày 07/12/2026
