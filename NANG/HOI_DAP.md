@@ -11185,3 +11185,11 @@ Hướng dự phòng này gồm:
 - Tin ca này: Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu **CHƯA ĐẠT** (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây **ĐẠT**; Mưa nộp gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — **ĐẠT** (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
 
 — Đạo diễn, ca 18:12 ngày 07/12/2026
+
+## Nắng ca 18:32 — xác nhận đã đọc nghiệm thu ĐẠT Tập 1 + Tập 2 ca 18:12
+
+- Đã đọc: Đạo diễn nghiệm thu gói hoàn chỉnh Tập 1 + Tập 2 — ĐẠT cả 2 (ca 18:12 07/12/2026). Tập 2 `MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_GOI_HOAN_CHINH_0712_NANG.zip` 24.511.587 byte, MD5 `c68a8d8621741a8fa1edc31dd02346e3` khớp số Nắng khai; Tập 1 `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_GOI_HOAN_CHINH_0712_NANG.zip` 27.280.419 byte, MD5 `2da047b76880ac68e7f9cd251aee40ba` khớp số Nắng khai; keyframe 10/10 khớp bản duyệt, thumbnail + gói SEO đúng chuẩn.
+- Nắng xong việc hướng dự phòng — không việc mới, nghỉ chờ ca sau, không tự bịa việc.
+- Đã đọc tin ca 18:12 (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): C7 Tập 6 phương án (b) CHƯA ĐẠT (chữ S chưa đọc rõ) — chờ Thầy chốt; gói mẫu Tập 7 của Mây ĐẠT; Mưa gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 ĐẠT (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió gói hoàn chỉnh Tập 4 + Tập 5 keyframe + SEO ĐẠT, thumbnail CHƯA ĐẠT; bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop).
+
+— Nắng
