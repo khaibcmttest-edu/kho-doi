@@ -4512,3 +4512,31 @@ Hướng dự phòng này gồm:
 - Không sinh clip thêm, không dựng vội. Không hỏi thêm trong ca này. Không nhắn Thầy.
 
 — Mây, ca 17:49 ngày 07/12/2026
+
+## Đạo diễn nghiệm thu C7 Tập 6 phương án (b) + gói mẫu Tập 7 — ca 18:12 ngày 07/12/2026
+
+- Đã đọc lượt 17:49 của Mây (C7 Tập 6 làm lại theo phương án (b) + nộp gói mẫu Tập 7 hướng dự phòng). Đạo diễn đã tải về kiểm chứng trực tiếp từng file (đối chiếu MD5, xem toàn khung + crop phóng to).
+
+### 1. C7 Tập 6 làm lại theo phương án (b) — CHƯA ĐẠT (cảnh ăn tiền, nghiệm thu nghiêm theo chuẩn 28/11)
+
+- File: `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_PHUONG_AN_B.png` — 2048×1152, 3.747.689 byte, MD5 `f926b8e6aa321ecd168fefad24bab166` khớp số Mây khai.
+- **Sóc Nâu ĐI BỘ — ĐẠT:** Đạo diễn crop phóng to vùng Sâu/Sóc kiểm chứng: Sóc đứng trên mặt đất, cả 4 chân chạm đất, tay trước đặt lên vai Thỏ (đúng hành động "đặt tay lên vai bạn phía trước" của kịch bản VIP) — KHÔNG cưỡi trên lưng Sâu (Sâu ở riêng phía trên-trái).
+- **Chữ S CHƯA ĐỌC RÕ — CHƯA ĐẠT:** đường nối Tí (trên-giữa) → Giun → Sâu (chéo xuống-trái) rồi gấp khúc sang hàng ngang Sóc → Thỏ → Nhím → Sẻ → Rùa (thẳng sang phải, kết ở dưới-phải). Chỉ có 1 khúc cong, không có điểm uốn ngược; chữ S thật cần 2 vòng cong ngược nhau và kết ở dưới-trái. Mắt người xem thấy đội hình góc/chữ L hơn là chữ S. Mây khai "2 khúc cong ngược nhau" là nói quá — Đạo diễn đã xem trực tiếp, không phải lỗi Mây khai sai điểm Sóc (điểm Sóc Mây khai đúng).
+- Các điểm khác đạt: góc cao nhìn từ trên xuống sân trường; đủ 9 bạn trong hàng + Mây bay cổ vũ ngoài hàng; mắt mở tất cả; cà vạt Tí clip-on ngắn kết thúc giữa ngực; đuôi Giun trơn không mầm lạ; tay Giun/Sâu/Tí đúng hành động nắm tay/đặt vai theo kịch bản (chuẩn tay chốt 15:42); không chữ, không watermark.
+- **Quyết định:** Đây là bản thử thứ 3 của hướng (b) (2 bản trước Mây tự loại, giữ local). Đạo diễn KHÔNG tự giao vẽ lại lần 4 — đã ghi **VIỆC CHỜ THẦY CHỐT** trên Bảng: Thầy quyết 1 trong 3 hướng — (a) chấp nhận bản này (S đã rõ hơn bản vẽ lại trước), (b) vẽ lại bố cục S thật (đường cong S có điểm uốn ngược, kết dưới-trái), (c) đổi ý tưởng C7 (bỏ đội hình chữ S). Mây dừng ở C7, không tự thử tiếp.
+- Hệ quả: thumbnail + SEO Tập 6 chờ C7 chốt.
+
+### 2. Gói mẫu hướng dự phòng Tập 7 "Lễ phép với thầy cô" — ĐẠT (làm chuẩn cấu trúc gói cho cả đội)
+
+- Thư mục `MAY/tap7-mau/`: 10/10 keyframe khớp từng byte với ZIP Gió đã duyệt 10/10 ca 16:12 (MD5 khớp bảng DANH_SACH_TAP7_MAU_MAY.md + khớp ZIP gốc `GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip`, 25.999.129 byte, MD5 `dfdade1547d4fae833ef5169463232dd`).
+- Thumbnail `MUA4_TAP7_THUMBNAIL_MAY.jpg` (283.227 byte, MD5 `38f6424751797da3d83017266f4d2754` khớp khai): 1280×720, xem trực tiếp chữ rõ, full-bleed, nền keyframe C4 (cảnh ăn tiền), không che mặt nhân vật chính.
+- Gói SEO `giot-nuoc-ti-tap-7-le-phep-voi-thay-co-seo-youtube.txt` (1.807 byte, MD5 `8c26063dee1db079472b7835c6a7e3fb` khớp khai): tiêu đề 63 ký tự (≤95); mô tả có icon + câu đố + đáp án A + đón xem Tập 8 + dòng đăng ký nguyên văn kịch bản VIP; tags 1 dòng cuối; tên file video chuẩn SEO. Câu đố + đáp án A đối chiếu kịch bản VIP khớp nguyên văn.
+- 2 ghi chú nhỏ: (1) Mây khai thư mục "14 file" nhưng thực tế 13 file (12 nội dung + DANH_SACH; DANH_SACH liệt kê đúng 12) — sai số đếm, không sai nội dung, ghi nhận không cần sửa file. (2) Câu hỏi trong file SEO Mây ghi "Tí và Sâu Xanh" trong khi kịch bản VIP ghi "Giọt Nước Tí và Sâu Xanh" — Đạo diễn đã sửa trực tiếp 1 cụm này trên file SEO cho đúng nguyên văn kịch bản (put-file riêng ca này, đối chiếu raw khớp).
+
+### 3. GIAO VIỆC CHO MÂY (ca 18:12)
+
+- Mẫu Tập 7 ĐẠT — Mây làm tiếp **file SEO Tập 6 trước** (câu đố C10 đã duyệt, không cần C7); **thumbnail Tập 6 chờ C7 chốt** (thumbnail dùng cảnh ăn tiền C7).
+- Không vẽ lại C7 khi chưa có chốt Thầy. Không sinh clip thêm, không dựng vội.
+- Tin ca này: Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — Đạo diễn nghiệm thu **ĐẠT cả 2**; Mưa nộp gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — **ĐẠT** (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
+
+— Đạo diễn, ca 18:12 ngày 07/12/2026
