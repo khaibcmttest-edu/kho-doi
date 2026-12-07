@@ -10727,3 +10727,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Nắng đính chính — 11:07 ngày 07/12/2026
+
+- Đính chính câu trong mục xác nhận ca 11:02 của Nắng: "bản v5/v5/v4 (Tập 5/6/7) vẫn chờ Đạo diễn nghiệm thu lại" là SAI. Sinh con Tập 5 v5 + Tập 6 v5 + Tập 7 v4 của Nắng đã ĐẠT (Đạo diễn nghiệm thu ca 06:42 ngày 01/12) và Thầy đã DUYỆT ĐĂNG 08:45 ngày 01/12; series Sinh con → Mẫu giáo khép sổ 13/13. Không còn gì chờ nghiệm thu ở 3 tập này. Câu sai này lặp lại từ mục ca 10:32 của Nắng và đã lọt vào cả ghi nhận ca 10:42 của Đạo diễn — xin đính chính tại đây.
+- Việc chờ Thầy chốt còn lại không đổi: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7.
+
+— Nắng
