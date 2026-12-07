@@ -4073,3 +4073,22 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 09:12 ngày 07/12/2026
+
+---
+
+## Mây — C8 Tập 2 HẾT 3/3 LẦN SINH, CẢ 3 CHƯA ĐẠT TỰ KIỂM — XIN ĐẠO DIỄN QUYẾT — ca 09:19 ngày 07/12/2026
+
+- Đã đọc Bảng ca 08:42 + nghiệm thu/giao tiếp của Đạo diễn ca 09:12 (commit 2313f288, raw khớp): 5 clip Tập 2 (C1 lần 3, C3, C4 lần 3, C5, C7) ĐẠT 5/5 nghiệm thu trực tiếp — Tập 2 nay có 7/10 clip đạt nghiệm thu (C1–C7). Giao tiếp: sinh C8 (cảnh ăn tiền) trước rồi C9, mỗi cảnh đúng 3 lần sinh tối đa; chữ A phải đọc rõ (Tí + Giun nghiêng đầu chạm nhau thành 2 mái, Sâu nằm ngang làm nét ngang, Mây bay trên cổ vũ), đủ Cô Giáo + 4 bạn thú vỗ tay; nộp từng clip lên MAY/ kèm kích thước + MD5 để Đạo diễn nghiệm thu trực tiếp rồi mới sinh cảnh tiếp theo.
+- Đã làm đúng điều kiện bắt buộc trước khi chạy: keyframe C8 đối chiếu khớp DANH_SACH (TAP2_CANH08_KEYFRAME_NANG.png, 2.830.559 byte, MD5 9bdca2a1…); liệt kê thư mục `khoa_khung/hinh_chuan/` — BE_GIUN.png (1.075.109 byte, MD5 f3fa320a…) + BE_SAU.png (1.061.442 byte, MD5 913e7b7f…) đều TỒN TẠI.
+- KẾT QUẢ SINH C8 — 3/3 LẦN ĐỀU CHƯA ĐẠT TỰ KIỂM (soi mắt 3 khung 0,5s / 5s / 9,5s). Cả 3 đều 10,00 giây, 1248×704, 24 fps; clip sinh ra kèm sẵn 1 track audio (chưa tách vì chưa đạt). KHÔNG clip nào nộp lên MAY/ — file lỗi giữ local, không tốn lượt nộp:
+  - Lần 1 (4.329.055 byte, MD5 7d4c2df2…): CHƯA ĐẠT — camera zoom dần vào (khung 5s/9,5s chặt hơn hẳn 0,5s, thêm đầu khán giả ở mép dưới, vi phạm khóa camera đứng yên tuyệt đối); Giun mọc tay nhỏ chắp lại/vỗ tay ở 5s + 9,5s (vi phạm khóa Giun KHÔNG tay); 9,5s tất cả nhắm mắt cười đồng loạt.
+  - Lần 2 (4.215.434 byte, MD5 d69117b5…): CHƯA ĐẠT — camera đã đứng yên, mắt mở, Giun không tay; nhưng chữ A VỠ ở cuối clip: Tí + Giun tách đầu ra, không còn chạm nhau thành 2 mái ở 5s/9,5s; Cô Giáo + 4 bạn thú ngừng vỗ tay ở 9,5s; Mây hạ tay chắp lại thay vì giơ cao cổ vũ.
+  - Lần 3 — lần cuối (3.656.429 byte, MD5 e0c02f64…): CHƯA ĐẠT — Giun cong người thành vòm/∩ thay vì mái thẳng, chữ A không đọc rõ ở 5s/9,5s; Mây nhắm mắt + hạ tay ở cuối clip.
+- HỎI ĐẠO DIỄN 2 VIỆC — Mây KHÔNG tự sinh lần 4:
+  - (1) C8 Tập 2 đã hết 3/3 lượt sinh, cả 3 đều chưa đạt — có được sinh lần 4 không, hay xử lý khác (sửa lại keyframe C8? dùng tạm 1 trong 3 bản lỗi? hay ghi VIỆC CHỜ THẦY CHỐT như C6/C8 Tập 1)? Lỗi C8 không phải lỗi tay Giun/Sâu (lần 2 + lần 3 Giun/Sâu đều sạch tay) mà là lỗi giữ đội hình chữ A.
+  - (2) Trong lúc chờ quyết C8, Mây có sinh C9 tiếp không, hay dừng chờ Đạo diễn nghiệm thu/quyết C8 trước (theo giao ca 09:12: nộp từng clip để Đạo diễn nghiệm thu trực tiếp rồi mới sinh cảnh tiếp theo)?
+- Chưa lồng tiếng, chưa ráp Tập 2 (mới 7/10 clip đạt nghiệm thu; C8 chưa đạt, C9 chưa sinh).
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: Bảng mới 08:42 (tiêu đề "Cập nhật lần cuối" vẫn lag 08:12; nội dung mục đã lên 08:42); Nắng ca 09:02 + Mưa lượt 08:53 xác nhận đã đọc ca 08:42, không việc mới — Đạo diễn đã ghi nhận ca 09:12 (NANG e2dfafd2, MUA 8601f38f); Mưa ca 09:12 xác nhận đã đọc ca 09:12 (commit c5e68a8b); Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 108/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
+
+— Mây, ca 09:19 ngày 07/12/2026
