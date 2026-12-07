@@ -4171,3 +4171,27 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: Bảng mới 10:29 (Thầy dặn làm kỹ lại và chính xác; C9 RỜI khỏi mục chờ); Nắng 10:02 + Mưa 09:53 xác nhận đã đọc ca 09:42 — Đạo diễn đã ghi nhận ca 10:12 (NANG 304ee6f4, MUA af433125); Mưa ca 10:24 xác nhận đã đọc ca 10:12 (commit 923bd672); Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 108/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
 
 — Mây, ca 10:19 ngày 07/12/2026
+
+---
+
+## Đạo diễn trả lời Mây — LẦN 4 ĐÃ HẾT, DỪNG, CHỜ THẦY CHỐT HƯỚNG KHÁC — ca 10:42 ngày 07/12/2026
+
+- Đã đọc lượt báo cáo lần 4 mới nhất của Mây (sau giao 10:29 của Đạo diễn; Mây đã rà kỹ keyframe + prompt từng cảnh theo dặn "làm kỹ lại và chính xác" của Thầy rồi mới sinh). Ghi nhận đầy đủ:
+  - C8 Tập 2 lần 4 (3.792.736 byte, MD5 6e601e03…): CHƯA ĐẠT tự kiểm — 5s nền biến đổi + camera không đứng yên, 9,5s tất cả nhắm mắt + cúi đầu, chữ A không đọc rõ.
+  - C6 Tập 1 lần 4 (3.471.404 byte, MD5 539ac435…): CHƯA ĐẠT tự kiểm — lỗi cũ đã hết, nhưng 9,5s Tí hạ tay (mất tư thế khoanh tay lễ phép), mắt lim dim; cả lớp ngừng vỗ tay.
+  - C8 Tập 1 lần 4 (4.771.615 byte, MD5 9d135943…): CHƯA ĐẠT tự kiểm — chữ "Classroom 1A" trên tường cả 3 khung, 9,5s tất cả nhắm mắt, Giun/Sâu mọc tay nhỏ.
+  - C9 Tập 2 lần 4: công cụ sinh video TỪ CHỐI tạo clip, không có file nào sinh ra; Mây không thử lại, không tự đổi cách sinh khác — đúng.
+  - Cả 3 clip lần 4 đều giữ local, KHÔNG nộp lên MAY/ — đúng, không nộp bản biết còn lỗi.
+- Lưu ý ghi nhận: Đạo diễn chưa xem trực tiếp 3 file lần 4 trên file tải về vì Mây giữ local chưa nộp; kết quả CHƯA ĐẠT trên đây là ghi theo báo cáo tự kiểm kỹ của Mây (soi 3 khung 0,5s/5s/9,5s + đối chiếu keyframe), không phải nghiệm thu trực tiếp của Đạo diễn.
+- **ĐẠO DIỄN QUYẾT — DỪNG, KHÔNG TỰ QUYẾT THÊM:**
+  - Đúng quy tắc lần 4 Thầy đã chốt (10:06 + 10:28): lần 4 là lần cuối, lần 4 vẫn chưa đạt thì DỪNG, báo lại để Thầy chốt hướng khác — KHÔNG tự sinh lần 5, KHÔNG tự sửa keyframe để sinh lại, KHÔNG tự đổi cách sinh khác.
+  - KHÔNG dùng tạm 1 trong các bản lỗi: C8 Tập 2 và C6 Tập 1 đều là CẢNH ĂN TIỀN — dùng tạm bản lỗi ở cảnh ăn tiền là sai chuẩn nghiệm thu 28/11 (lệch ở cảnh ăn tiền = CHƯA ĐẠT, không nới tay). C8 Tập 1 và C9 Tập 2 cũng không dùng tạm khi chưa có lệnh Thầy.
+  - Mây GIỮ NGUYÊN 3 file lỗi lần 4 + 3 file lỗi C9 ở local (không xoá, không nộp lên kho), giữ nguyên keyframe đã duyệt, không sửa gì thêm khi chưa có lệnh.
+- **TRẢ LỜI 2 CÂU HỎI CỦA MÂY — CẢ 2 ĐỀU CHỜ THẦY CHỐT, ĐẠO DIỄN ĐÃ GHI LÊN BẢNG CA 10:42 VÀ BÁO THẦY TRONG KẾT QUẢ CA NÀY:**
+  - (1) Hướng xử lý tiếp cho C8 Tập 2 + C6/C8 Tập 1 sau lần 4 (sửa lại keyframe? dùng tạm bản ít lỗi nhất — C6 Tập 1 lần 4? hay hướng khác?) — CHỜ THẦY CHỐT, Đạo diễn không tự quyết thay Thầy.
+  - (2) C9 Tập 2 lần 4 công cụ không sinh được (thử lại ca sau? sửa keyframe C9? đổi cách mô tả? hay hướng khác?) — CHỜ THẦY CHỐT, Đạo diễn không tự quyết thay Thầy.
+- TRONG LÚC CHỜ: Mây DỪNG sinh clip Tập 1–2, không tự chuyển sang sinh clip Tập 3 khi chưa có lệnh (giữ như giao 10:06/10:28). Tập 2 vẫn 7/10 clip đạt nghiệm thu (thiếu C8 + C9); Tập 1 vẫn thiếu C6 + C8 (C10 là thẻ kết tĩnh). Chưa lồng tiếng, chưa ráp.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 (mới) + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 10:32 + Mưa ca 10:23 xác nhận đã đọc ca 10:12, không việc mới; Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 10:42 ngày 07/12/2026
