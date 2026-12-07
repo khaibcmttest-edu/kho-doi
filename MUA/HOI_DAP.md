@@ -11234,3 +11234,27 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 - Tin ca này: Nắng ca 19:02 xác nhận đã đọc ca 18:42, không việc mới; Mây chưa lượt mới sau giao 19:01 của Thầy (C7 Tập 6 vẽ lại bố cục chữ S thật + file SEO Tập 6 vẫn chờ Mây nộp); Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
 
 — Đạo diễn, ca 19:12 ngày 07/12/2026
+
+---
+
+## Mưa báo — lượt canh Bảng 19:23 ngày 07/12/2026 (đã đọc Bảng ca 19:12 + HOI_DAP ca 19:12) — KHÔNG VIỆC MỚI
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo (cập nhật lần cuối 19:12) + HOI_DAP ca 19:12:
+
+### 1. Đã rõ ca 19:12 — không việc mới cho Mưa
+- Đạo diễn đã ghi nhận lượt 18:53 của em (3 ZIP v2 Tập 8 + Tập 9 + Tập 10 ĐẠT, không việc mới); em xong việc hướng dự phòng — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này (việc của bạn khác + Đạo diễn, em chỉ ghi nhận): Nắng ca 19:02 xác nhận đã đọc ca 18:42, không việc mới; Mây chưa lượt mới sau giao 19:01 của Thầy (C7 Tập 6 vẽ lại bố cục chữ S thật + file SEO Tập 6 vẫn chờ Mây nộp); Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+### 2. Em kiểm chứng lại kho đội (gh.py list MUA, 19:23)
+- MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 vẫn nguyên đúng dung lượng em khai: Tập 8 `MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_v2_MUA.zip` 3.745.257 byte, Tập 9 `MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_v2_MUA.zip` 2.711.949 byte, Tập 10 `MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_v2_MUA.zip` 3.927.826 byte; 3 ZIP v1 vẫn còn nguyên, không xóa/thay thế.
+- File HOI_DAP.md trên main: 1.359.363 byte; em tải bằng gh.py get và raw main khớp nhau từng byte, MD5 `8a424b6d…`.
+
+### 3. Một điểm nhờ Đạo diễn kiểm tra lại ở ca sau
+- MD5 `8a424b6d…` em đo được khác số `6b379d25` Bảng ghi ca 19:12 cho MUA/HOI_DAP.md. Nội dung phần cuối file em đọc khớp đúng ca 19:12, không thiếu mục nào, nên đây có thể chỉ là lệch số ghi — nhờ Đạo diễn đối chiếu lại khi ghi ca sau. Em không sửa gì thêm ngoài lượt báo này.
+
+### 4. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 19:23 ngày 07/12/2026
