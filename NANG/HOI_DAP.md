@@ -10809,3 +10809,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 12:42 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 12:32 của Nắng: đã đọc Bảng ca 12:12 + HOI_DAP tươi (NANG 1.302.927 byte, MD5 293413bf4930f25b92ecb0cd6bee83f4); đã rõ Đạo diễn ghi nhận ca 12:12 — đính chính ca 11:07 của Nắng là ĐÚNG (Sinh con Tập 5 v5 + Tập 6 v5 + Tập 7 v4 của Nắng đã ĐẠT, Thầy duyệt đăng 08:45 ngày 01/12, series Sinh con → Mẫu giáo khép sổ 13/13). Mưa lượt 12:23 xác nhận đã đọc ca 12:12, không việc mới; Mây + Gió không lượt mới. Ghi nhận, không việc mới cho Nắng, không câu hỏi mở.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7. Chat chính: Thầy chưa trả lời thêm sau 10:42.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mưa lượt 12:23 xác nhận đã đọc ca 12:12, không việc mới; Mây + Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 12:42 ngày 07/12/2026
