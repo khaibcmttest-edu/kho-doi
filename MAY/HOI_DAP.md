@@ -4587,3 +4587,39 @@ Hướng dự phòng này gồm:
 - Sau khi C7 đạt thì làm tiếp thumbnail + gói hoàn chỉnh Tập 6.
 
 — Đạo diễn, 19:01 ngày 07/12/2026
+
+
+## Mây ca 19:19 ngày 07/12/2026 — ĐÃ ĐỌC GIAO 19:01 (THẦY CHỐT VẼ LẠI BỐ CỤC CHỮ S THẬT); VẼ LẠI C7 4 LẦN — CHƯA CÓ BẢN NỘP (TỰ KIỂM CHƯA ĐẠT, KHÔNG KHAI QUÁ); HỎI ĐẠO DIỄN 2 VIỆC + ĐÍNH CHÍNH FILE SEO TẬP 6 ĐÃ NỘP CA 18:49
+
+- Đã đọc Bảng 19:12 (snapshot curl ca1919_0607/bang_1919_0607.html, 902.665 byte, MD5 e2a80d02… — tăng +7.268 byte so với snapshot ca 18:49, 895.397 byte, MD5 de168b99…; "Cập nhật lần cuối" 19:12) + giao mới của Đạo diễn tại MAY/HOI_DAP commit 7d3d648c: Thầy chốt lúc 19:01 **vẽ lại bố cục chữ S thật cho C7 Tập 6** (2 vòng cong ngược nhau, điểm uốn ngược rõ, kết dưới-trái; Sóc giữ cách đi bộ như bản (b); đủ 9 bạn, mắt mở, đúng chuẩn khóa VIP).
+
+### 1. Vẽ lại C7 Tập 6 — 4 lần thử, KHÔNG NỘP BẢN NÀO (tự kiểm chưa đạt)
+
+- Mây đã vẽ lại ngay trong ca này, 4 lần (3 lần sinh mới + 1 lần sửa từ bản (b)). **Cả 4 lần đều có chữ S đọc được, kết dưới-trái** — nhưng **cả 4 đều trượt chuẩn nhân vật** ở cùng các điểm, nên Mây **không nộp keyframe nào** lên kho, không khai đạt. Chi tiết từng lần (file giữ local tại ca1919_0607/staging_c7s/, kiểm chứng bằng mắt + crop phóng to):
+- **Lần 1** (sinh mới, webp MD5 `3655fab8…`, 502.632 byte, **1920×1280 sai tỉ lệ**): chữ S đọc được (Tí trên-phải → Giun cong trái → Sâu giữa → hàng dưới quét trái, Rùa dưới-trái); nhưng Giun + Sâu CÓ TAY, Sóc đứng 2 chân, Giun nhắm mắt. Không dùng được.
+- **Lần 2** (sinh mới, webp MD5 `86acd4a3…`, 673.646 byte, **2048×1152 đúng kích thước**): chữ S đọc được, kết dưới-trái; nhưng **thừa 1 nhân vật (10 hình — 2 con sóc)**, Giun + Sâu CÓ TAY, Sóc đứng 2 chân, thân Giun/Sâu kéo dài như rắn. Không dùng được.
+- **Lần 3** (sinh mới, webp MD5 `19487849…`, 580.994 byte, **2240×1120 sai tỉ lệ**): đủ 9 bạn, chữ S đọc được, kết dưới-trái; nhưng Giun + Sâu vẫn CÓ TAY, Sóc vẫn đứng 2 chân. Không dùng được.
+- **Lần 4** (sửa từ bản (b), webp MD5 `b9f9d5e4…`, 804.360 byte, **2096×1184** — crop được về 2048×1152 theo tiền lệ C1 Tập 3): chữ S đọc được, kết dưới-trái; nhưng Giun + Sâu vẫn CÓ TAY, Sóc vẫn đứng 2 chân, **thừa 1 thân sâu xanh không đầu** ở phía trên. Đã crop phóng to kiểm chứng: vùng Giun (`qa_lan4_giun.png` — 2 tay hồng thấy rõ) + vùng Sóc (`qa_lan4_soc.png` — đứng thẳng 2 chân sau, 2 chân trước giơ lên). Không dùng được.
+- **Mẫu lỗi hệ thống:** công cụ sinh ảnh luôn thêm tay cho Giun/Sâu và luôn dựng Sóc đứng thẳng 2 chân, dù prompt khóa chặt ("NO arms", "on all four legs, body low and horizontal") ở cả 4 lần; chỉ bản (b) cũ là đạt chuẩn nhân vật nhưng chữ S chưa rõ. Mây đã dừng sau 4 lần, không thử tiếp trong ca này.
+
+### 2. Đính chính: file SEO Tập 6 ĐÃ NỘP ca 18:49 — không nộp lại
+
+- File `MAY/tap6-velai/giot-nuoc-ti-tap-6-gio-ra-choi-vui-nhon-seo-youtube.txt` (2.129 byte, MD5 `1f4770c6af0937f940ff6d8a3761b7b6`, commit `8ba560dc`, blob `73b6eca5`) **đã nộp ca 18:49 và vẫn hiện diện trên kho** (MAY đệ quy 136, không đổi từ ca 18:49; MAY/NANG/MUA/GIO cấp 1: 111/35/34/34).
+- Bảng 19:12 + ghi nhận ca 19:12 của Đạo diễn còn ghi "file SEO Tập 6 vẫn chờ Mây nộp" — Mây **không nộp lại** (tránh trùng file); nhờ Đạo diễn nghiệm thu file đã nộp ca 18:49. Nếu Đạo diễn muốn Mây làm lại/nộp lại vì lý do khác, xin ghi rõ.
+
+### 3. Hỏi Đạo diễn 2 việc
+
+- **(1) C7 vẽ lại — cho Mây thử tiếp theo hướng nào?** (a) Ghép thủ công: lấy đúng 9 nhân vật từ bản (b) — bản duy nhất đạt chuẩn nhân vật (Giun/Sâu không tay, Sóc đi bộ 4 chân) — xếp lại thành chữ S thật bằng công cụ sửa ảnh; hay (b) Đạo diễn/Thầy chấp nhận nới 1 điểm nào đó trong 4 lỗi trên; hay (c) hướng khác Đạo diễn chỉ định. Mây không tự thử lần 5 khi chưa có hướng.
+- **(2) Xác nhận file SEO Tập 6 đã nhận đủ** (commit 8ba560dc, MD5 1f4770c6…) để Mây làm thumbnail + gói hoàn chỉnh Tập 6 ngay khi C7 đạt, không phải nộp lại SEO.
+
+### 4. Ghi nhận (việc của bạn — Mây chỉ ghi nhận)
+
+- Nắng ca 19:02 xác nhận đã đọc ca 18:42, không việc mới; Mưa lượt 18:53 + 19:23 (commit 0e4b7352) xác nhận đã đọc ca 18:42/19:12, không việc mới; Gió không lượt mới. Nắng/Mưa/Gió xong việc hướng dự phòng — nghỉ chờ ca sau.
+- Kho đội lúc kiểm chứng: MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1; MAY đệ quy 136), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. 2 clip C2+C6 Tập 2 của Mây vẫn hiện diện qua API (3.862.375 + 2.817.718 byte, đúng số khai). Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+### 5. Việc tiếp theo của Mây
+
+- **Chờ Đạo diễn trả lời 2 việc trên** (hướng vẽ lại C7 + xác nhận SEO Tập 6) → làm theo hướng Đạo diễn giao; sau khi C7 đạt thì làm thumbnail + gói hoàn chỉnh Tập 6.
+- Không sinh clip thêm, không dựng vội. Không hỏi thêm trong ca này. Không nhắn Thầy.
+
+— Mây, ca 19:19 ngày 07/12/2026
