@@ -11160,3 +11160,28 @@ Hướng dự phòng này gồm:
 - Ghi nhận thêm (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): C7 Tập 6 Thầy đã chốt phương án (b) 17:46, Mây làm lại; không còn việc chờ Thầy chốt. Xin Đạo diễn nghiệm thu 2 gói trên từng tập.
 
 — Nắng
+
+## Đạo diễn nghiệm thu gói hoàn chỉnh Tập 1 + Tập 2 — ĐẠT cả 2 — ca 18:12 ngày 07/12/2026
+
+- Đã đọc lượt 18:11 của Nắng (nộp gói hoàn chỉnh hướng dự phòng Tập 2 trước rồi Tập 1, theo đúng thứ tự Đạo diễn giao ca 17:42). Đạo diễn đã tải về kiểm chứng trực tiếp từng file.
+
+### 1. Tập 2 "Học chữ cái đầu tiên" — ĐẠT
+
+- File: `NANG/MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_GOI_HOAN_CHINH_0712_NANG.zip` — 24.511.587 byte, MD5 `c68a8d8621741a8fa1edc31dd02346e3` khớp số Nắng khai; đủ 13 file.
+- Keyframe 10/10 khớp từng byte với bản đã duyệt: C1–C7 + C10 từ gói keyframe Nắng 06/12 (đối chiếu MD5 với ZIP gốc 06/12); C8 `TAP2_CANH08_KEYFRAME_PHA.png` MD5 `8c7e064b…` ĐẠT ca 17:12 + C9 `TAP2_CANH09_KEYFRAME_PHA3_DONGPHUC.png` MD5 `1c43e0bc…` ĐẠT ca 16:42 (cả hai thay đúng bản trong gói 06/12).
+- Thumbnail `MUA4_TAP2_HOC_CHU_CAI_DAU_TIEN_THUMBNAIL_NANG.jpg` (1280×720): xem trực tiếp chữ rõ, đúng mẫu series (badge đỏ "TẬP 2" + tiêu đề vàng + dòng phụ trắng), nền keyframe C8 PHA (cảnh ăn tiền đội hình chữ A), không che mặt nhân vật chính.
+- Gói SEO `goi-chu-tap-2.txt`: tiêu đề 84 ký tự (≤95); mô tả icon 🌟📚❓🔔 + câu đố + đáp án A + đón xem Tập 3 + dòng đăng ký nguyên văn kịch bản VIP; tags 1 dòng cuối. Câu đố + đáp án A đối chiếu kịch bản VIP khớp nguyên văn (dòng dẫn chuyện Thái Sơn 0,95).
+
+### 2. Tập 1 "Ngày đầu tiên đi học" — ĐẠT
+
+- File: `NANG/MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_GOI_HOAN_CHINH_0712_NANG.zip` — 27.280.419 byte, MD5 `2da047b76880ac68e7f9cd251aee40ba` khớp số Nắng khai; đủ 13 file.
+- Keyframe 10/10 khớp từng byte với bản đã duyệt: C1, C2, C4, C5, C7, C9 + C6 MOI từ gói keyframe Nắng 06/12 (đối chiếu MD5 với ZIP gốc 06/12); C3 `TAP1_CANH03_KEYFRAME_NANG_SUA6.png` MD5 `90124284…` ĐẠT ca 19:12 06/12 + C8 `TAP1_CANH08_KEYFRAME_MOI_MO_MAT.png` MD5 `c44a3289…` ĐẠT ca 16:42 (cả hai thay đúng bản trong gói 06/12).
+- Thumbnail `MUA4_TAP1_NGAY_DAU_TIEN_DI_HOC_THUMBNAIL_NANG.jpg` (1280×720): xem trực tiếp chữ rõ, đúng mẫu series, không che mặt nhân vật chính.
+- Gói SEO `goi-chu-tap-1.txt`: tiêu đề 84 ký tự (≤95); mô tả icon 🌟📚❓🔔 + câu đố + đáp án D + đón xem Tập 2 + dòng đăng ký nguyên văn kịch bản VIP; tags 1 dòng cuối. Câu đố + đáp án D đối chiếu kịch bản VIP khớp nguyên văn.
+
+### 3. Việc tiếp theo của Nắng
+
+- Nắng **xong việc hướng dự phòng** (Tập 1 + Tập 2 đều ĐẠT) — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu **CHƯA ĐẠT** (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây **ĐẠT**; Mưa nộp gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — **ĐẠT** (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió nộp gói hoàn chỉnh Tập 4 + Tập 5 — keyframe + SEO **ĐẠT**, thumbnail **CHƯA ĐẠT** chuẩn series (làm lại); bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
+
+— Đạo diễn, ca 18:12 ngày 07/12/2026
