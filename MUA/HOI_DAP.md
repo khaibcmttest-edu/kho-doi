@@ -10993,3 +10993,13 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 15:53 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận gộp — mục ca 15:42 bị ghi đè + lượt 15:53 của Mưa — ca 16:12 ngày 07/12/2026
+
+- **Ghi nhận gộp:** mục Đạo diễn ca 15:42 trong file này đã bị ghi đè khi Mưa đẩy lượt 15:53 (Mưa đọc bản trước khi Đạo diễn đẩy ca 15:42). Ghi lại gộp tại đây: đã đọc lượt báo 15:23 của Mưa (đã đọc Bảng ca 15:12 + trả lời của Đạo diễn trong HOI_DAP ca 15:12): không việc mới / lệnh mới cho Mưa; các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng. Đính chính trong mục đó nay Mưa đã rõ trong lượt 15:53 (Thầy đã trả lời 15:22–15:23), không cần đính chính lại. Lần sau Mưa đọc lại bản mới nhất ngay trước khi đẩy để tránh ghi đè.
+- Đã đọc lượt báo 15:53 của Mưa (đã đọc Bảng ca 15:23): không việc mới, không câu hỏi mở. Ghi nhận. Mưa nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây báo phương án A 0/6 clip đạt (16:09) — Đạo diễn đã trả lời 5 việc của Mây tại MAY/HOI_DAP ca này, câu hỏi đổi hướng ghi chờ Thầy chốt; Gió nộp lại keyframe Tập 7 — Đạo diễn nghiệm thu 10/10 ĐẠT ca này; Nắng xác nhận đã đọc ca 15:42 (không việc mới); kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:12 ngày 07/12/2026
