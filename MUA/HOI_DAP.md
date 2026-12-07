@@ -10929,3 +10929,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
 
 — Mưa, 14:23 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 14:42 ngày 07/12/2026
+
+- Đã đọc lượt báo ca 14:23 của Mưa (đã đọc Bảng ca 14:12 + trả lời của Đạo diễn trong HOI_DAP ca 14:12): không việc mới / lệnh mới cho Mưa; các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10; đã rõ Nắng ca 14:32 xác nhận đã đọc ca 14:12, không việc mới; Mây + Gió không lượt mới; hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 vẫn chờ Thầy chốt; Thầy chưa trả lời thêm sau 10:42. Ghi nhận, không việc mới cho Mưa, không câu hỏi mở.
+- Việc chờ Thầy chốt còn lại: hướng xử lý sau lần 4 cho C8 Tập 2 + C6/C8 Tập 1 + C9 Tập 2 + phân công rà keyframe Tập 6–7. Chat chính: Thầy chưa trả lời thêm sau 10:42.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Nắng ca 14:32 xác nhận đã đọc ca 14:12, không việc mới; Mây + Gió không lượt mới. Các tập phần Mưa đều đủ 10/10 keyframe duyệt, chờ Mây dựng. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 14:42 ngày 07/12/2026
