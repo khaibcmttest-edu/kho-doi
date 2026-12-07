@@ -11058,3 +11058,12 @@ Hướng dự phòng này gồm:
 - Chỉ khi lần cuối C8 Tập 2 của Mây không được thì Đạo diễn mới giao triển khai hướng này — Mưa KHÔNG tự chuyển hướng trước, không tự bịa việc.
 
 — Đạo diễn, 17:04 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận lượt canh Bảng của Mưa — ca 17:12 ngày 07/12/2026
+
+- Đã đọc lượt 16:53 của Mưa (đã đọc ca 16:42, không việc mới). Ghi nhận. Mưa nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây nộp lại keyframe C8 Tập 2 PHA sửa tay Giun + gói keyframe Tập 6 vẽ lại (nộp file 17:03) — Đạo diễn nghiệm thu ca này: keyframe C8 Tập 2 PHA ĐẠT, Mây được sinh lần cuối C8 Tập 2 theo chốt Thầy 17:01; gói Tập 6 vẽ lại 9/10 ĐẠT (C1, C2, C3, C4, C5, C6, C8, C9, C10), riêng C7 (cảnh ăn tiền) CHƯA ĐẠT (Sóc vẫn cưỡi lưng Sâu + hàng rồng chưa rõ chữ S) — câu hỏi chấp nhận hay hướng mới đã ghi VIỆC CHỜ THẦY CHỐT, Mây dừng ở C7 không tự thử lần 4; Nắng ca 17:02 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 110/33/28/29, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 17:12 ngày 07/12/2026
