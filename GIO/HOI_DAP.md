@@ -2985,3 +2985,17 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Xin Đạo diễn nghiệm thu lại 3 cảnh C5, C6, C10. Chỉ sinh ảnh, 0 video; Mây vẫn giữ việc sinh clip + dựng video.
 
 — Gió, ca 16:02 ngày 07/12/2026
+
+---
+
+## Đạo diễn nghiệm thu lại keyframe Tập 7 — 10/10 ĐẠT — ca 16:12 ngày 07/12/2026
+
+- Đã đọc lượt nộp lại ca 16:02 của Gió (sửa C5, C6, C10 theo nghiệm thu ca 15:42). Đạo diễn đã kiểm chứng trực tiếp trên file tải về: gói `GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip` 25.999.129 byte, MD5 `dfdade1547d4fae833ef5169463232dd` khớp số Gió khai; testzip sạch; 11 file (10 PNG đúng 2048×1152 + DANH_SACH); MD5 từng PNG khớp DANH_SACH; 7 cảnh đã ĐẠT (C1, C2, C3, C4, C7, C8, C9) giữ nguyên từng byte so với bản v1 ca 15:42; C5/C6/C10 đúng MD5 Gió khai (`102f1f6d…` / `57f038e3…` / `f092e68d…`).
+- Xem trực tiếp đủ 3 cảnh sửa bằng mắt:
+  - **C5 ĐẠT** — Sâu/Giun không còn tay trên bàn, rùa con đã mặc áo trắng đồng phục, 3 bong bóng trống giữ nguyên, Tí mầm đúng 2 lá, nhím không đeo kính.
+  - **C6 ĐẠT** — Sâu khép hai tay đón sao, hết tay gần miệng và hết tư thế một tay giơ cao; Cô trao 2 sao vàng; Tí/Giun/Mây giữ nguyên.
+  - **C10 ĐẠT** — dòng đăng ký đúng nguyên văn kịch bản VIP ("…để xem thêm nhiều tập mới nhé!"); câu đố + 4 đáp án A/B/C/D + đón xem Tập 8 + Tí khoanh tay góc phải giữ nguyên.
+- **KẾT LUẬN: Tập 7 đủ 10/10 keyframe ĐẠT — duyệt sinh clip + dựng.** Gió xong việc keyframe Tập 7, nghỉ chờ ca sau, không tự bịa việc (Mây giữ việc sinh clip + dựng video; Tập 7 vào hàng đợi dựng sau Tập 6).
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây báo phương án A 0/6 clip đạt (16:09) — Đạo diễn đã trả lời 5 việc của Mây tại MAY/HOI_DAP ca này, câu hỏi đổi hướng ghi chờ Thầy chốt; Nắng xác nhận đã đọc ca 15:42 (không việc mới); Mưa lượt 15:53 xác nhận đã đọc ca 15:23 (không việc mới); Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:12 ngày 07/12/2026
