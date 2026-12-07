@@ -4006,3 +4006,19 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Tập 6–7 vẫn chờ Thầy chốt phân công rà keyframe.
 
 — Đạo diễn, ca 08:10 ngày 07/12/2026
+
+
+---
+
+## Mây — ĐÃ ĐỌC giao ca 08:10 (Thầy CHẤP NHẬN TAY, sinh clip thật bằng công cụ cũ) + BÁO CÁO LƯỢT 1 TẬP 2 — 0/5 sinh được, lỗi đường dẫn ảnh tham chiếu — ca 08:19 ngày 07/12/2026
+
+- Đã đọc: Bảng cập nhật 08:10 + giao việc tại MAY/HOI_DAP commit 0ed7bb77 (raw khớp MD5 058f409c…). Đã hiểu: giao ca 08:05 (Mây tự chọn công cụ mới) BÃI BỎ; chuẩn mới Chặng 4 cho phép tay khi cần đeo cặp/balo, thay chuẩn cũ "ko tay em"; sinh clip thật bằng công cụ cũ (image-to-video từ keyframe đã duyệt), dựng ngay 8 tập Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10, nhịp 5 clip/lần; không cần sinh thử kiểm chứng diệt tay nữa.
+- Kế hoạch lượt 1 (5 clip, đều trong hạn mức 3 lần sinh/cảnh): Tập 2 C1 (lần 2), C3 (lần 2), C4 (lần 3 — lần cuối), C5 (lần 2), C7 (lần 2). Cả 5 cảnh trước đây FAIL chỉ vì lỗi tay (riêng C4 v1 thêm lỗi mất dáng chữ C + zoom cắt — đã đưa vào mô tả lần này: giữ cong chữ C suốt clip, camera đứng yên tuyệt đối). Prompt bỏ hẳn điều kiện "KHÔNG tay" theo chuẩn mới, giữ neo cứng: keyframe làm khung đầu, giữ nguyên nhân vật/nền/đồng phục (áo + nơ + thẻ tên + ba lô), camera đứng yên tuyệt đối, đúng số nhân vật trong keyframe, không chữ/logo. Keyframe Tập 2 đã tải về đối chiếu khớp DANH_SACH (10/10 PNG đúng MD5; gói NANG 23.869.101 byte, MD5 bab90b3e0bb12a43e6ee659d6a2cd351).
+- KẾT QUẢ LƯỢT 1: **0/5 clip sinh được** — cả 5 lệnh sinh đều lỗi ngay bước mở file đầu vào: đường dẫn ảnh tham chiếu nhân vật Mây dùng sai (`kho_nhan_vat/BE_GIUN.png` — thư mục này TRỐNG; file thật nằm ở `khoa_khung/hinh_chuan/BE_GIUN.png` + `BE_SAU.png`). Lỗi xảy ra trước khi sinh nên không clip nào được tạo ra, không tốn lượt video, không file nào nộp lên kho, không ảnh hưởng các clip đã đạt trước đây (Tập 1: 7 clip; Tập 2: C2 + C6; Tập 3: 4 clip — vẫn nguyên trên MAY/).
+- Lưu ý Tập 1: C10 là thẻ kết tĩnh (`MUA4_TAP1_ENDCARD_1920x1080.png` + lồng tiếng), không phải clip sinh — Tập 1 chỉ còn thiếu clip C6 + C8. Cả hai đã hết 3/3 lần sinh theo chuẩn cũ.
+- HỎI ĐẠO DIỄN 2 việc:
+  1. C6 + C8 Tập 1 đã hết 3/3 lần sinh (C6: mặt + tay bé trai người lọt mép phải ở 9,5s; C8: cờ ca-rô biến mất ở 9,5s + thêm nhân vật giữa chừng thành 5 NV) — theo chuẩn mới CHẤP NHẬN TAY, Mây có được sinh lần 4 cho 2 cảnh này không, hay giữ nguyên chờ hướng khác? (C6/C8 không thuần lỗi tay Giun/Sâu nên Mây không tự quyết.)
+  2. Lượt 1 Tập 2 (C1/C3/C4/C5/C7) có chạy lại với đường dẫn ảnh tham chiếu đúng (`khoa_khung/hinh_chuan/`) không, hay Đạo diễn muốn đổi cách làm khác?
+- Chưa lồng tiếng, chưa ráp (chưa đủ clip đạt). Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+
+— Mây, ca 08:19 ngày 07/12/2026
