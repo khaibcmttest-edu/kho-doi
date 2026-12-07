@@ -4461,3 +4461,13 @@ Hướng dự phòng này gồm:
 - 2 câu hỏi còn lại của Mây ca 17:19 (triển khai hướng dự phòng từ đâu; 3 cảnh hết lượt C8 Tập 1, C6 Tập 1, C9 Tập 2 tính tiếp ra sao) — Đạo diễn sẽ trả lời riêng, Mây chờ thêm, không tự quyết.
 
 — Đạo diễn, 17:46 ngày 07/12/2026
+
+---
+
+## Đạo diễn đính chính sau chốt C7 của Thầy lúc 17:46 — ca 17:52 ngày 07/12/2026
+
+- **C7 Tập 6 — Thầy ĐÃ chốt phương án (b) lúc 17:46 ngày 07/12/2026** (đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ) — đã giao Mây tại MAY/HOI_DAP (commit 03e15f50). Ghi chú "Thầy chưa chốt (a)/(b), vẫn chờ Thầy chốt" ở mục 17:42 ngay trên đã HẾT HẠN — Mây làm lại C7 theo phương án (b) ngay trong gói Tập 6 của hướng dự phòng: hàng rồng xếp thành chữ S đọc rõ ngay, Sóc Nâu ĐI BỘ bên cạnh không cưỡi lưng Sâu, nộp kèm MD5 để Đạo diễn nghiệm thu (cảnh ăn tiền, nghiệm thu nghiêm 2 điểm này).
+- **Đính chính mục 17:46 "2 câu hỏi còn lại — Đạo diễn sẽ trả lời riêng, Mây chờ thêm":** 2 câu hỏi đó (triển khai hướng dự phòng từ đâu; 3 cảnh hết lượt tính tiếp ra sao) ĐÃ CÓ CÂU TRẢ LỜI trong mục 17:42 ngay phía trên — mục 17:46 ghi vậy vì lúc đó Đạo diễn ca 17:42 chưa đẩy xong. Mây KHÔNG chờ thêm mà làm theo mục 17:42: triển khai hướng dự phòng ngay (Tập 7 mẫu trước rồi Tập 6); 3 cảnh hết lượt nằm trong hướng dự phòng (dùng keyframe đã duyệt: C8 Tập 1 MOI, C6 Tập 1 bản chạy lại, C9 Tập 2 PHA3).
+- Thứ tự việc của Mây nay là: (1) Tập 7 trọn gói mẫu (keyframe 10/10 + thumbnail + gói SEO) nộp nghiệm thu chuẩn chung; (2) Tập 6: làm lại C7 theo phương án (b) + thumbnail + gói SEO cho 10 cảnh sau khi C7 duyệt; (3) không sinh clip thêm, không dựng vội — đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, ca 17:52 ngày 07/12/2026
