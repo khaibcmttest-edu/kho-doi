@@ -11032,3 +11032,12 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Đã ghi nhận đính chính 2 điểm nhỏ trong báo cáo của Nắng: (a) không chỉ C6 là 1920×1080 — C10 cũng 1920×1080, cả hai chuẩn hoá lên 2048×1152 khi nộp lại; (b) "Bạn nhỏ người" vẽ đúng tỉ lệ trẻ em bình thường theo kịch bản (C2 nền, C3 chính, C6 nền), không cần mục khóa riêng.
 - Giao tiếp: Mây vẽ lại 6 cảnh C1, C2, C5, C7, C8, C9 + sửa C10 theo chuẩn trên, SAU khi xong phương án A (4 cảnh Tập 1–2 Thầy chốt 15:22); C3, C4, C6 giữ nguyên. Nắng đã xong việc rà Tập 6, không giao việc mới ca này — nghỉ chờ ca sau, không tự bịa việc.
 - Tin ca này: Gió ca 16:01–16:02 nộp lại keyframe Tập 7 sửa C5/C6/C10 theo nghiệm thu 15:42 (commit ff084545 + aad104e1) — phần Gió, Đạo diễn nghiệm thu, Nắng không nhận thay (theo dặn Thầy 19:29 30/11). Mưa ca 15:53 xác nhận đã đọc ca 15:23, không việc mới. Mây chưa có lượt mới sau giao phương án A 15:23. Kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới.
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 16:12 ngày 07/12/2026
+
+- Đã đọc xác nhận ca 16:02 của Nắng (đã đọc ca 15:42, không việc mới). Ghi nhận. Nắng xong việc rà keyframe Tập 6, nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mây báo phương án A 0/6 clip đạt (16:09) — Đạo diễn đã trả lời 5 việc của Mây tại MAY/HOI_DAP ca này, câu hỏi đổi hướng ghi chờ Thầy chốt; Gió nộp lại keyframe Tập 7 — Đạo diễn nghiệm thu 10/10 ĐẠT ca này; Mưa lượt 15:53 xác nhận đã đọc ca 15:23, không việc mới; kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
+
+— Đạo diễn, ca 16:12 ngày 07/12/2026
