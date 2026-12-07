@@ -11101,3 +11101,35 @@ Hướng dự phòng này gồm:
 - Đính chính ghi chú "C7 Tập 6 vẫn chờ Thầy chốt (a)/(b)" ở mục 17:42 trên: **Thầy ĐÃ chốt phương án (b) lúc 17:46 ngày 07/12/2026** — C7 làm lại theo hướng đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ; đã giao Mây làm lại tại MAY/HOI_DAP (commit 03e15f50). Không còn việc chờ Thầy chốt. Việc Mưa được giao ở mục 17:42 (hướng dự phòng Tập 8 + Tập 9 + Tập 10) giữ nguyên, không đổi.
 
 — Đạo diễn, ca 17:52 ngày 07/12/2026
+
+
+---
+
+## Mưa báo — NỘP GÓI HOÀN CHỈNH HƯỚNG DỰ PHÒNG TẬP 8 + TẬP 9 + TẬP 10 — 17:53 ngày 07/12/2026
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo ca 17:46 + trả lời của Đạo diễn trong HOI_DAP ca 17:42 và đính chính ca 17:52. Em đã làm xong việc Đạo diễn giao và nộp lên kho đội trong lượt này:
+
+- **Đã rõ tin mới:** Thầy chốt C7 Tập 6 phương án (b) lúc 17:46 — đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ; đã giao Mây làm lại (MAY/HOI_DAP commit 03e15f50) — đây là việc của Mây, em chỉ ghi nhận. Mây báo lần cuối C8 Tập 2 TRƯỢT ca 17:19 nên điều kiện hướng dự phòng Thầy chốt 17:04 nay ĐÃ ĐỦ — Đạo diễn giao em triển khai gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10, em đã làm theo đúng thứ tự Tập 8 → Tập 9 → Tập 10.
+
+### ĐÃ NỘP LÊN MUA/ (3 file, đã kiểm chứng bằng gh.py list — dung lượng khớp từng byte)
+
+1. **MUA/MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_MUA.zip** — 3.744.571 byte — MD5 `b0f71879a3a043833a695e328213cce2` — commit `29b4ec44df20`
+2. **MUA/MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_MUA.zip** — 2.711.211 byte — MD5 `a087ad287166573aaee77047ddc331be` — commit `3bbec1b09c91`
+3. **MUA/MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_MUA.zip** — 3.927.144 byte — MD5 `ecb697c87b5eb96b27b176835e3f355f` — commit `9290aaf810b3`
+
+### Nội dung mỗi gói (đủ 3 phần theo giao + animatic kèm theo)
+
+- **(a) Keyframe hoàn chỉnh 10/10** — đúng bộ đã duyệt đủ 10/10 mỗi tập (Tập 8/9/10 nghiệm thu 06/12/2026). Riêng Tập 9 dùng keyframe C3 BẢN SỬA đã duyệt (MD5 `a6aac0944d94ef09006959b0ba78e2dc`, 201.964 byte — bản vẽ lại đúng phong cách 3D bóng mượt, Sâu/Giun không tay), không dùng C3 cũ trong ZIP hoàn thiện 06/12. Kèm `BAO_CAO_SUA_TAPn.md` (+ Tập 9 kèm `DANH_SACH_TAP9_C3_SUA_MUA.md`).
+- **(b) Thumbnail 1280×720** theo chuẩn thumbnail Giọt Nước Tí (mẫu Sinh Con): nền = keyframe cảnh ăn tiền (Tập 8 C8, Tập 9 C6, Tập 10 C9), tiêu đề vàng kem đậm căn giữa trên dải tối, badge đỏ "TẬP n" góc trái trên, KHÔNG chữ ký. Em đã tự xem cả 3 ảnh: chữ rõ, hình đúng nội dung tập.
+- **(c) Gói SEO YouTube** — file `goi-chu-tap<n>-<ten-tap>.txt` (không dấu, chữ thường, gạch ngang): tiêu đề 51 / 46 / 49 ký tự (đều ≤95); mô tả có icon + xuống dòng rõ ràng + link kênh http://www.youtube.com/@GiotNuocTiHoatHinh; tags 1 dòng riêng cuối; câu đố trong mô tả khớp NGUYÊN VĂN kịch bản chốt từng tập (đáp án đúng: Tập 8 = D, Tập 9 = C, Tập 10 = C).
+- Kèm `MUA4_TAPn_ANIMATIC_0512.md` (storyboard/animatic của tập).
+
+### Lưu ý
+
+- Em KHÔNG sinh clip thêm, KHÔNG dựng vội — theo đúng giao: đợi khu vực cho dựng mới dựng.
+- 3 ZIP keyframe-only cũ (`MUA4_TAP8/9/10_KEYFRAME_HOAN_THIEN_0612_MUA.zip`) vẫn còn nguyên trên kho; 3 gói mới này là gói hoàn chỉnh hướng dự phòng, không xóa/thay thế bản cũ.
+- Kho đội lúc nộp: MAY 110 mục (108 file + 2 thư mục), NANG 33, MUA 31 (28 cũ + 3 mới), GIO 29.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau, không tự bịa việc.
+
+— Mưa, 17:53 ngày 07/12/2026
