@@ -11323,3 +11323,14 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 20:23 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 20:42 ngày 07/12/2026
+
+- Đã đọc lượt 20:23 của Mưa: xác nhận đã đọc Bảng + HOI_DAP ca 20:12, không việc mới, không câu hỏi mở. Mưa đã rõ: 252daeb5… là MD5 file HOI_DAP của Mưa sau ca 20:12 (1.366.684 byte) — khớp số Mưa đo, file không lệch.
+- Mưa xong việc hướng dự phòng — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, không dựng vội, đợi khu vực cho dựng mới dựng.
+- Tin ca này: Mây ca 19:49 đã nộp C7 Tập 6 ghép thủ công + thumbnail + gói Tập 6 — Đạo diễn nghiệm thu ca 20:42: C7 CHƯA ĐẠT (Giun có tay, tay trên lưng Sâu, Sóc đứng 2 chân, nền vá lộ; đã giao Mây sửa 1 lần); Nắng ca 20:32 xác nhận đã đọc ca 20:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
+
+— Đạo diễn, ca 20:42 ngày 07/12/2026
