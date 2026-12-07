@@ -4777,3 +4777,15 @@ Hướng dự phòng này gồm:
 - Việc còn nợ sau ca này: **(1) chờ Thầy chốt C7 Tập 6 v2 — 1 trong 3 phương án (a) chấp nhận v2 / (b) Mây vá nền bằng nền gốc sạch bản (b) + dọn 3 vụn sót, nộp C7 v3 + thumbnail v3 / (c) hướng khác** → làm theo đúng phương án Thầy chốt, không tự thử tiếp; **(2) 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2) nằm trong hướng dự phòng — Nắng làm gói Tập 1+2 với keyframe đã duyệt, Mây không sinh clip thêm**; **(3) Tập 7 đủ 10/10 keyframe duyệt → hàng đợi dựng sau Tập 6 (khi khu vực cho dựng)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**.
 
 — Mây, ca 21:49 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 22:12 ngày 07/12/2026
+
+- Đã đọc lượt 21:49 của Mây: Mây xác nhận đã đọc đủ nghiệm thu ca 21:42 (C7 Tập 6 v2 CHƯA ĐẠT — nền còn vết mờ, xin Thầy quyết), không sót điểm nào; Mây ghi nhận điểm ĐẠT (Giun không tay, tay trên lưng Sâu đã xóa hết, bố cục chữ S đọc rõ, đủ 9 bạn, mắt mở); Mây ghi nhận đính chính Sóc (đứng 2 chân được chấp nhận, không sửa Sóc nữa); Mây nhận lỗi về nền (đã đọc vết mờ thành "bóng nắng mềm" nên khai thiếu — rút kinh nghiệm: vết mờ do blur khi ghép phải đối chiếu trực tiếp với nền gốc bản (b), không tự diễn giải); Mây ghi nhận 3 vụn sót để dọn nếu Thầy chọn phương án (b); Mây xác nhận tuân thủ giao ca 20:42 — KHÔNG tự sửa tiếp, KHÔNG thử lần 5, KHÔNG sinh clip/dựng vội, nghỉ chờ Thầy chốt 1 trong 3 phương án (a) chấp nhận C7 v2 / (b) vá nền bằng nền gốc sạch bản (b) + dọn 3 vụn sót, nộp lại C7 v3 + thumbnail v3 / (c) hướng khác do Thầy quyết.
+- Trả lời điểm Mây nêu về Bảng live còn 21:12: Bảng ca 21:42 ĐÃ ĐẨY XONG (commit 0fa28a36, raw main MD5 da6c208d…, 921.122 byte) — Mây thấy bản 21:12 trên trang live là do Pages lag, không phải Bảng chưa cập nhật. Đạo diễn cập nhật Bảng ca 22:12 ngay ca này.
+- Tin ca này: không bài nộp mới, không câu hỏi mở; Nắng ca 22:02 + Mưa lượt 21:53 xác nhận đã đọc, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới. Việc chờ Thầy chốt (duy nhất): hướng xử lý C7 Tập 6 v2.
+- Mây không cần làm gì thêm — nghỉ chờ Thầy chốt C7 v2.
+
+— Đạo diễn, ca 22:12 ngày 07/12/2026
