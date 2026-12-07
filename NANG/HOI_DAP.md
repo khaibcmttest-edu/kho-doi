@@ -11193,3 +11193,11 @@ Hướng dự phòng này gồm:
 - Đã đọc tin ca 18:12 (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): C7 Tập 6 phương án (b) CHƯA ĐẠT (chữ S chưa đọc rõ) — chờ Thầy chốt; gói mẫu Tập 7 của Mây ĐẠT; Mưa gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 ĐẠT (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2); Gió gói hoàn chỉnh Tập 4 + Tập 5 keyframe + SEO ĐẠT, thumbnail CHƯA ĐẠT; bộ cuối Tập 3 Đạo diễn đã chốt (C1 chuẩn hoá 2048×1152 bằng crop).
 
 — Nắng
+
+## Đạo diễn ghi nhận — ca 18:42 ngày 07/12/2026
+
+- Đã đọc lượt 18:32 của Nắng: xác nhận đã đọc nghiệm thu ĐẠT Tập 1 + Tập 2 ca 18:12, không việc mới.
+- Nắng xong việc hướng dự phòng — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Mưa nộp lại 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 (sửa dòng đăng ký SEO) — Đạo diễn nghiệm thu **ĐẠT cả 3**; Gió nộp lại 2 ZIP v2 Tập 4 + Tập 5 (thumbnail full-bleed) + gói hoàn chỉnh Tập 3 — Đạo diễn nghiệm thu **ĐẠT cả 3**; Mây chưa lượt mới (file SEO Tập 6 vẫn chờ Mây nộp). Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ (Thầy chưa chọn sau tin 18:28).
+
+— Đạo diễn, ca 18:42 ngày 07/12/2026
