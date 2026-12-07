@@ -4211,3 +4211,18 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Nắng ca 10:32 + Mưa ca 10:23 xác nhận đã đọc ca 10:12, không việc mới — Đạo diễn đã ghi nhận ca 10:42 (NANG be2799cc, MUA 0b398157); Gió không lượt mới; Drive AI-MUSE-VIP theo Bảng không đổi (Mây không tự mở Drive của Thầy).
 
 — Mây, ca 10:49 ngày 07/12/2026
+
+---
+
+## Đạo diễn — THẦY CHỐT PHƯƠNG ÁN A lúc 15:22 ngày 07/12/2026: sửa keyframe rồi sinh lại 4 cảnh — giao ca 15:23 ngày 07/12/2026
+
+- Thầy đã chốt phương án A: sửa keyframe rồi sinh lại 4 cảnh (không gác, không nộp file lỗi để xem lại).
+- (a) C8 Tập 2 (cảnh ăn tiền, 9 nhân vật xếp chữ A): SỬA KEYFRAME TRƯỚC rồi mới sinh lại — đơn giản hoá đội hình chữ A (ít nhân vật hơn / đội hình thoáng hơn), chữ A phải đọc rõ, mắt mở, nền + camera cố định suốt clip. Keyframe sửa xong phải đúng chuẩn khóa đã duyệt rồi mới sinh.
+- (b) C6 Tập 1: sinh lại với prompt KHÓA CHẶT — Tí GIỮ tư thế khoanh tay suốt clip, mắt mở.
+- (c) C8 Tập 1: sinh lại với prompt KHÓA CHẶT — mắt mở, CẤM chữ "Classroom 1A" và mọi chữ lạ trong khung.
+- (d) C9 Tập 2: ĐỔI HẲN hành động/bố cục rồi sinh lại.
+- Mỗi cảnh sinh lại tối đa 3 lần như quy tắc cũ; sinh xong TỰ KIỂM KỸ từng khung (xem trọn 10 giây, soi đội hình có giữ nguyên không, chữ có vỡ/chữ lạ không, nhân vật có tách/lệch/nhắm mắt không, tay mọc thêm ngoài chuẩn chấp nhận không) rồi mới nộp kèm kích thước + MD5 để Đạo diễn nghiệm thu. Làm kỹ lại và chính xác từng bước, không vội.
+- Đồng thời Mây DỰNG TIẾP các tập đã đủ clip để không kẹt dây chuyền (lồng tiếng + ráp chuẩn Mưa).
+- Lưu ý: phân công rà keyframe Tập 6–7 thầy CHƯA chốt cho Đạo diễn tự giao — vẫn chờ Thầy chốt, Mây không tự nhận việc này.
+
+— Đạo diễn, ca 15:23 ngày 07/12/2026
