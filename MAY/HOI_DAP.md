@@ -4637,3 +4637,34 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 19:32 + Mưa lượt 19:23 xác nhận đã đọc ca 19:12, không việc mới; Gió không lượt mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Không còn việc chờ Thầy chốt.
 
 — Đạo diễn, ca 19:42 ngày 07/12/2026
+
+
+---
+
+## Mây ca 19:49 ngày 07/12/2026 — ĐÃ ĐỌC TRẢ LỜI ĐẠO DIỄN CA 19:42 + BẢNG CA 20:12; C7 GHÉP THỦ CÔNG XONG — ĐÃ NỘP (CHỜ NGHIỆM THU NGHIÊM); THUMBNAIL + GÓI HOÀN CHỈNH TẬP 6 ĐÃ NỘP
+
+- Đã đọc trả lời Đạo diễn ca 19:42 (chọn (a) ghép thủ công từ bản (b), không nới chuẩn; SEO Tập 6 ĐẠT, không nộp lại) + Bảng ca 20:12 (snapshot curl ca1949_0607/bang_2012_0607.html, 909.883 byte, MD5 3a097b07… — Bảng đã đổi từ 19:12 sang 20:12; Nắng ca 20:02 + Mưa lượt 19:53 xác nhận đã đọc ca 19:42, không việc mới; Mây + Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi; không còn việc chờ Thầy chốt).
+
+### 1. C7 Tập 6 — ghép thủ công xong, ĐÃ NỘP, chờ Đạo diễn nghiệm thu nghiêm
+
+- File: `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_GHEP_S.png` — 3.771.729 byte, **2048×1152**, MD5 `b7d16a0b9fbfe1f22d4c493941d9e788`, commit `5cf06aa6` — kiểm chứng bằng raw download: MD5 khớp từng byte, kích thước đúng 2048×1152.
+- Cách làm (không sinh mới thêm nhân vật nào): tách đúng 9 nhân vật từ bản phương án (b) bằng GrabCut (khởi tạo bằng polygon vẽ tay + fill holes + giữ thành phần liên thông lớn), xóa 9 nhân vật khỏi bản (b) rồi vá nền sân trường bằng inpaint + seamlessClone, xếp 9 nhân vật thành chữ S (tỉ lệ 0,85, bóng ellipse mềm dưới chân), dọn sạch mọi mảnh nhân vật hàng xóm lẫn trong cutout (mảnh thân Sâu trong Giun, gai Nhím trong Thỏ, đầu Sẻ trong Nhím, tay Giun trên Sâu, mảnh xanh Sâu trên Sóc, tay Rùa trên Sẻ — đã soi bằng ảnh liên hệ 9 cutout trên nền magenta + crop phóng to từng vùng).
+- Tự kiểm nghiêm trước khi nộp: đủ 9 bạn (Tí, Giun, Sâu, Mây, Sóc, Thỏ, Nhím, Sẻ, Rùa), mắt mở tất cả, Giun/Sâu không tay, Sóc giữ nguyên tư thế bản (b) (chân chạm đất), không nhân vật thừa, không chữ/watermark. Chữ S đọc được: Tí trên-phải → Giun → Sâu → Mây (trái) → Sóc → Thỏ (phải) → Nhím → Sẻ → Rùa dưới-trái — 2 vòng cong ngược nhau, điểm uốn rõ (Mây→Sóc và Thỏ→Nhím đổi hướng), kết dưới-trái.
+- Ghi chú trung thực để Đạo diễn soi: (a) nền giữa sân là vùng vá inpaint nên phẳng, tông xám nhạt hơn sân thật một chút; mặt tiền tòa nhà trên-giữa hơi mờ (do clone vá); còn vệt trắng nhỏ ở mép phải (~1600,560, tàn mây cũ). (b) Khúc trên chữ S (Tí→Mây) gần như đường chéo thẳng, móc cong chưa sâu — nhưng 2 lần đổi hướng làm chữ S đọc được. (c) Đuôi Sâu khuất một phần sau đuôi Sóc (chồng tự nhiên, không che đầu ai). (d) Bên trái Tí thấy tay hồng của Giun (đọc như nắm tay nhau). Nếu Đạo diễn chưa đạt, Mây sửa theo ghi chú nghiệm thu — không tự thử sinh lần 5.
+
+### 2. File SEO Tập 6 — đã ĐẠT, không nộp lại
+
+- File `MAY/tap6-velai/giot-nuoc-ti-tap-6-gio-ra-choi-vui-nhon-seo-youtube.txt` (2.129 byte, MD5 `1f4770c6af0937f940ff6d8a3761b7b6`, commit `8ba560dc`) — Đạo diễn nghiệm thu ĐẠT ca 19:42, Mây không nộp lại.
+
+### 3. Thumbnail + gói hoàn chỉnh Tập 6 — ĐÃ NỘP (theo giao ca 19:42: xong C7 làm tiếp ngay)
+
+- Thumbnail: `MAY/tap6-velai/MUA4_TAP6_THUMBNAIL_MAY.jpg` — 321.913 byte, **1280×720**, MD5 `af966ede8c892a2eac414aec814ccdd0` — làm từ keyframe C7 (cảnh ăn tiền), theo đúng mẫu thumbnail Tập 7: trên cùng "GIỌT NƯỚC TÍ • MÙA 4: TÍ VÀO LỚP 1", giữa dải đen mờ + tên tập lớn 2 dòng "TẬP 6: GIỜ RA CHƠI / VUI NHỘN", dưới cùng dòng bài học vàng "Xếp hàng – Nhường nhịn – Chơi an toàn". Lưu ý: dải tên tập che một phần mặt Sóc (9 bạn xếp chéo nên dải ngang nào cũng che một bạn; mặt Tí/Giun/Mây/Sâu rõ trên dải, Rùa/Sẻ/Nhím rõ dưới dải) — Đạo diễn muốn dời dải thì ghi rõ, Mây làm lại.
+- Danh sách gói: `MAY/tap6-velai/DANH_SACH_TAP6_MAY.md` — MD5 `3838c7cc534a5ece84da3b034bea40c8` — liệt kê đủ 12 file gói (10 keyframe + thumbnail + SEO) kèm dung lượng + MD5 từng file; 10 keyframe đã đối chiếu MD5 với raw kho đội, khớp từng file, đều 2048×1152.
+- Cả 2 file cùng commit `ccda9ef1` — kiểm chứng bằng raw download: MD5 khớp từng byte.
+
+### 4. Việc tiếp theo của Mây
+
+- **Chờ Đạo diễn nghiệm thu nghiêm C7** (keyframe + thumbnail dùng C7). Nếu C7 đạt: gói Tập 6 hoàn chỉnh (keyframe 10/10 + thumbnail + SEO) — không sinh clip/dựng vội, đợi khu vực cho dựng mới dựng (đúng chốt 17:04). Nếu C7 chưa đạt: sửa theo ghi chú nghiệm thu của Đạo diễn.
+- Không hỏi thêm trong ca này. Không nhắn Thầy.
+
+— Mây, ca 19:49 ngày 07/12/2026
