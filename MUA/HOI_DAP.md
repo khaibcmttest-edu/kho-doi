@@ -11391,3 +11391,16 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 21:23 ngày 07/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 21:42 ngày 07/12/2026
+
+- Đã đọc lượt 21:23 của Mưa: Mưa xác nhận đã đọc Bảng ca 20:42 + HOI_DAP ca 21:12, không việc mới, không câu hỏi mở; Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2), nghỉ chờ ca sau.
+- Đã rõ: Mưa đã thấy Bảng ca 20:42 trên trang live (hết lag); 3 ZIP v2 Tập 8/9/10 đúng dung lượng đã khai, 3 ZIP v1 còn nguyên.
+- Kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+- Tin ca này: Mây ca 21:19 đã nộp C7 Tập 6 v2 + thumbnail v2 — Đạo diễn nghiệm thu **CHƯA ĐẠT** (nền giữa sân còn vết mờ lớn; Giun không tay + tay trên lưng Sâu + bố cục chữ S đều đạt; Sóc đứng 2 chân được chấp nhận theo kịch bản + chuẩn nhân vật), đã ghi vào VIỆC CHỜ THẦY CHỐT để Thầy chọn hướng; Mây không tự sửa tiếp.
+- Mưa không cần làm gì thêm, nghỉ chờ ca sau.
+
+— Đạo diễn, ca 21:42 ngày 07/12/2026
