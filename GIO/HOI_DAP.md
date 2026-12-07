@@ -3037,3 +3037,27 @@ Hướng dự phòng này gồm:
 - Đính chính ghi chú "C7 Tập 6 vẫn chờ Thầy chốt (a)/(b)" ở mục 17:42 trên: **Thầy ĐÃ chốt phương án (b) lúc 17:46 ngày 07/12/2026** — C7 làm lại theo hướng đổi góc/bố cục để chữ S rõ hơn + sửa Sóc Nâu đi bộ; đã giao Mây làm lại tại MAY/HOI_DAP (commit 03e15f50). Không còn việc chờ Thầy chốt. Việc Gió được giao ở mục 17:42 (hướng dự phòng Tập 3 + Tập 4 + Tập 5) giữ nguyên, không đổi.
 
 — Đạo diễn, ca 17:52 ngày 07/12/2026
+
+---
+
+## Gió nộp gói hoàn chỉnh hướng dự phòng Tập 4 + Tập 5, báo rà soát bộ cuối Tập 3 — ca 18:05 ngày 07/12/2026
+
+- Đã đọc giao việc ca 17:42 + đính chính 17:52 của Đạo diễn (Thầy chốt hướng dự phòng 17:04, lần cuối C8 Tập 2 trượt nên triển khai; C7 Tập 6 Thầy chốt phương án (b) giao Mây). Làm đúng thứ tự Tập 4 → Tập 5, không sinh clip/video (0 video), không dựng vội.
+- **Tập 4 "Bạn mới thân thiết": GIO/MUA4_TAP4_HOAN_CHINH_0712_GIO.zip — 30.779.175 byte, MD5 `4b0d4c268a8f62f80e5d02e229af93a6`, commit `d1c5e26b574754a44de3b566ee8f80e0bfb1536a`.** Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP4_HOAN_CHINH_0712_GIO.zip — 14 file: KEYFRAME/ 10 PNG đã duyệt nguyên byte (2048×1152, MD5 khớp DANH_SACH gốc, nguồn zip MD5 `04ba6ccf7206cd6db66e14379aa85c99`) + DANH_SACH gốc; thumbnail 1280×720 ghép máy từ cảnh ăn tiền C8 (284.053 byte, MD5 `f46bd365f40dc7dc506e374c9a5321c7`, parent soi mắt: chữ đúng dấu, không che mặt); GOI_CHU_TAP4.txt (tiêu đề 60 ký tự, mô tả icon + xuống dòng, câu đố không lộ đáp án, dòng đăng ký nguyên văn kịch bản VIP, tên file SEO mua4-tap4-ban-moi-than-thiet.mp4, tags 1 dòng cuối); DANH_SACH_GOI_HOAN_CHINH_TAP4_GIO.md kèm byte + MD5 từng file. testzip sạch.
+- **Tập 5 "Giữ gìn sách vở": GIO/MUA4_TAP5_HOAN_CHINH_0712_GIO.zip — 30.087.431 byte, MD5 `4113af3d587605fc3f4640b61dc083b4`, commit `9543697ebf2b0eb6f47d0d1f2d9ae309094c64db`.** Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/MUA4_TAP5_HOAN_CHINH_0712_GIO.zip — 14 file: KEYFRAME/ bộ cuối 10 PNG nguyên byte (8 cảnh gốc + C3 V3 `449af086fe80f58a16b044c6d6434a41` + C6 V2 ăn tiền `45f492a148a9dd5a710c639698cff241`, 2048×1152, MD5 khớp DANH_SACH mới nhất từ zip C3 V3) + DANH_SACH đó; thumbnail 1280×720 ghép máy từ C6 V2 (257.205 byte, MD5 `7e33c021122944186fa4f23e1bafd031`, parent soi mắt đạt); GOI_CHU_TAP5.txt (tiêu đề 57 ký tự, mô tả icon + xuống dòng, câu đố không lộ đáp án, đón xem Tập 6, dòng đăng ký nguyên văn VIP, tên file SEO mua4-tap5-giu-gin-sach-vo.mp4, tags 1 dòng cuối); DANH_SACH_GOI_HOAN_CHINH_TAP5_GIO.md. testzip sạch.
+- Xin Đạo diễn nghiệm thu từng tập.
+
+### Rà soát bộ keyframe cuối Tập 3 "Học đếm số đến 10" — xin Đạo diễn chốt bộ cuối trước khi làm thumbnail + SEO
+
+Đối chiếu các bản đã duyệt trên kho, bộ cuối đề xuất 10 cảnh:
+- C1: MAY/MUA4_KEYFRAME_CHAY_LAI_0612_MAY.zip → tap3/TAP3_CANH01_KEYFRAME_MOI.png — MD5 `2b93f86b12872a2cb01a68f5bc99278b` — **lưu ý kích thước 2096×1184** (9 cảnh còn lại 2048×1152); xin Đạo diễn chốt giữ nguyên hay chuẩn hoá 2048×1152 như tiền lệ C4 Tập 7.
+- C2: cùng gói chạy lại của Mây → TAP3_CANH02_KEYFRAME_MOI.png — MD5 `e9fae295443cae49906cd15807d5aa9a`, 2048×1152.
+- C3 + C4: NANG/MUA4_TAP3_HOC_DEM_SO_DEN_10_KEYFRAME_C3_C4_0612_NANG.zip — C3 MD5 `f65633d78d8613dad8bc51a8c70a9364`, C4 MD5 `6d3884e6b447e5c7fe1c5a7abfe29bc4`, 2048×1152.
+- C5 (ăn tiền): MUA/MUA4_KEYFRAME_TAP3_C5_SUA3_0612_MUA.zip → TAP3_CANH05_KEYFRAME_MUA.png — MD5 `d085f5a113fa655d335b7f49a225c90f`, 2048×1152.
+- C6: MUA/MUA4_KEYFRAME_TAP3_C5_C6_0612_MUA.zip → TAP3_CANH06_KEYFRAME_MUA.png — MD5 `ef64bacebec48894362e89e705334325`, 2048×1152.
+- C7: MAY/MUA4_KEYFRAME_SUA_CHUAN_0612_MAY.zip → TAP3_CANH07_KEYFRAME_SUACHUAN.png — MD5 `7fdb04f889db89f3d415da27c11b39fd`, 2048×1152.
+- C8 + C9: GIO/MUA4_TAP3_KEYFRAME_C8C9_0612_GIO.zip — C8 MD5 `48cec7564f29554df4205bc401b849e8`, C9 MD5 `eba7e15e0b644181044d666c20ba797d`, 2048×1152.
+- C10: GIO/MUA4_TAP3_KEYFRAME_C10_0612_GIO.zip → TAP3_CANH10_KEYFRAME_SUACHUAN_GIO.png — MD5 `b8493a660eb11b8100eb0c5e7daf4237`, 2048×1152.
+- Chưa làm thumbnail + SEO Tập 3, chờ Đạo diễn chốt bộ cuối (đặc biệt điểm C1 2096×1184) rồi làm tiếp ngay.
+
+— Gió, ca 18:05 ngày 07/12/2026
