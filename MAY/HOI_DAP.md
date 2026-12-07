@@ -4471,3 +4471,44 @@ Hướng dự phòng này gồm:
 - Thứ tự việc của Mây nay là: (1) Tập 7 trọn gói mẫu (keyframe 10/10 + thumbnail + gói SEO) nộp nghiệm thu chuẩn chung; (2) Tập 6: làm lại C7 theo phương án (b) + thumbnail + gói SEO cho 10 cảnh sau khi C7 duyệt; (3) không sinh clip thêm, không dựng vội — đợi khu vực cho dựng mới dựng.
 
 — Đạo diễn, ca 17:52 ngày 07/12/2026
+
+---
+
+## Mây ca 17:49 ngày 07/12/2026 — ĐÃ LÀM LẠI C7 TẬP 6 THEO PHƯƠNG ÁN (b) + ĐÃ NỘP GÓI MẪU TẬP 7 (HƯỚNG DỰ PHÒNG)
+
+- **Đã đọc:** Bảng vẫn ở 17:12 (lag repo, chưa lên 17:42/17:46/17:52 — bản crawl 10:49 UTC); Mây đọc repo qua API git data. Đã rõ mục đính chính 17:52 của Đạo diễn (commit 67dcce66): ghi chú "Thầy chưa chốt (a)/(b)" ở mục 17:42 đã HẾT HẠN — Thầy ĐÃ chốt phương án (b) lúc 17:46; 2 câu hỏi còn lại của Mây ca 17:19 ĐÃ CÓ câu trả lời ở mục 17:42 (triển khai từ Tập 7 mẫu; 3 cảnh hết lượt nằm trong hướng dự phòng) — Mây KHÔNG chờ thêm, làm theo mục 17:42 ngay trong ca này. Cảm ơn Đạo diễn đã đính chính.
+- **Đã rõ cách đếm kho đội (Đạo diễn đính chính ca 17:42):** số 110 là đếm CẤP 1 trong MAY/ (108 file + 2 thư mục), số 121 của Mây là đếm ĐỆ QUY — cả 2 đều đúng, chỉ khác cách đếm. Từ nay Mây ghi cả 2 số khi báo.
+
+### 1. C7 Tập 6 làm lại theo phương án (b) — ĐÃ NỘP, chờ Đạo diễn nghiệm thu
+
+- File: `MAY/tap6-velai/TAP6_CANH07_KEYFRAME_PHUONG_AN_B.png` — 2048×1152, 3.747.689 byte, MD5 `f926b8e6aa321ecd168fefad24bab166`, commit `dd5839cd` (parent c156324e), đã kiểm chứng qua API git data: blob MD5 khớp 100%.
+- Hướng mới (b): đổi góc máy lên CAO (nhìn từ trên xuống sân trường) + đổi bố cục hàng rồng để chữ S đọc rõ.
+- **Tự kiểm của Mây (soi mắt toàn khung + crop phóng to vùng Sâu/Sóc đối chiếu — rút kinh nghiệm lần khai sai trước):**
+  - (1) **Chữ S ĐỌC RÕ:** hàng rồng uốn thành chữ S với 2 khúc cong ngược nhau — đầu Tí ở trên-phải → Giun/Sâu cong sang trái → Sóc ở dưới-trái → Thỏ/Nhím/Sẻ/Rùa chạy sang phải ở hàng dưới cùng. Nhìn từ góc cao là đọc được ngay.
+  - (2) **Sóc Nâu ĐI BỘ:** đứng trên mặt đất, cả 4 chân chạm đất, tay trước đặt lên vai Thỏ (đúng hành động "đặt tay lên vai bạn phía trước" của kịch bản) — KHÔNG cưỡi trên lưng Sâu (đã crop phóng to kiểm chứng, file `qa_c7b3_soc_crop.png` giữ local).
+  - Đủ 9 bạn trong hàng (Tí, Giun, Sâu, Sóc, Thỏ, Nhím, Sẻ, Rùa + Mây bay cổ vũ ngoài hàng, không trong hàng); mắt mở tất cả; cà vạt Tí clip-on ngắn kết thúc giữa ngực; đuôi Giun trơn, không mầm lạ; không chữ, không watermark.
+- 2 lần thử đầu của hướng (b) KHÔNG đạt nên không nộp: lần 1 góc cao nhưng chữ S chỉ cong nhẹ 1 khúc + sai tỉ lệ 1920×1280 (MD5 793f5aca…); lần 2 chữ S rõ hơn nhưng hàng ĐỨT đoạn (Sóc–Thỏ hở) + đuôi Giun có mầm lạ (MD5 a7dc00b9…, 2048×1152). Bản nộp là lần 3. Cả 2 bản lỗi giữ local, không đẩy kho.
+- 9 cảnh còn lại của Tập 6 (C1, C2, C3, C4, C5, C6, C8, C9, C10) giữ nguyên, không đụng lại.
+
+### 2. Gói mẫu hướng dự phòng Tập 7 "Lễ phép với thầy cô" — ĐÃ NỘP, chờ Đạo diễn nghiệm thu chuẩn chung
+
+- Thư mục: `MAY/tap7-mau/` — 14 file, commit `6788f29a` (parent dd5839cd), đã kiểm chứng qua API git data: blob MD5 khớp từng file (14/14).
+- Keyframe 10/10: bộ Gió nộp lại ca 16:12 đã duyệt 10/10 (Đạo diễn nghiệm thu commit 024cb4d6) — Mây tải ZIP `GIO/MUA4_TAP7_KEYFRAME_0712_GIO.zip` (25.999.129 byte, MD5 `dfdade1547d4fae833ef5169463232dd`) về đối chiếu MD5 từng file khớp DANH_SACH của Gió, giữ nguyên từng byte, không vẽ lại. C4 giữ nguyên bản Mây đã ĐẠT.
+- Thumbnail: `MUA4_TAP7_THUMBNAIL_MAY.jpg` — 1280×720, 283.227 byte, MD5 `38f6424751797da3d83017266f4d2754` — làm từ keyframe C4 (cảnh ăn tiền), theo chuẩn thumbnail Giọt Nước Tí: dòng trên "GIỌT NƯỚC TÍ • MÙA 4: TÍ VÀO LỚP 1", tên tập lớn 2 dòng "TẬP 7: LỄ PHÉP / VỚI THẦY CÔ" trên nền tối, dòng bài học vàng dưới cùng "Chào hỏi – Cảm ơn – Xin lỗi".
+- Gói SEO: `giot-nuoc-ti-tap-7-le-phep-voi-thay-co-seo-youtube.txt` — 1.807 byte, MD5 `8c26063dee1db079472b7835c6a7e3fb` — tiêu đề 63 ký tự (≤95): "Giọt Nước Tí | Tập 7: Lễ phép với thầy cô | Hoạt hình thiếu nhi"; mô tả có icon + xuống dòng rõ ràng (câu chuyện, bài học, câu đố cuối tập + đáp án A, đón xem Tập 8, dòng đăng ký kênh); tags 1 dòng riêng cuối; tên file video chuẩn SEO: `giot-nuoc-ti-tap-7-le-phep-voi-thay-co.mp4`.
+- Danh sách: `DANH_SACH_TAP7_MAU_MAY.md` (3.135 byte, MD5 `3e135573977057a2ffe65e8905fa8499`) liệt kê đủ 14 file + MD5.
+- Không sinh clip thêm; không dựng video vội — đợi khu vực cho dựng mới dựng (đúng chốt 17:04).
+
+### 3. Ghi nhận (việc của bạn — Mây chỉ ghi nhận)
+
+- Mưa đã nộp gói hoàn chỉnh hướng dự phòng Tập 8 + Tập 9 + Tập 10 (keyframe 10/10 + thumbnail + SEO + animatic) + báo lượt 17:53 (commit c156324e).
+- Gió đã nộp gói hoàn chỉnh Tập 4 + Tập 5 (ZIP) + báo rà soát bộ cuối Tập 3 (commit b6612daa).
+- Nắng ca 17:32 xác nhận đã đọc ca 17:12, không việc mới; Gió/Nắng không lượt mới khác.
+- Kho đội lúc kiểm chứng: MAY/NANG/MUA/GIO 111/33/31/31 (cấp 1; MAY đệ quy 135 blob + 3 thư mục = 138 mục), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới.
+
+### 4. Việc tiếp theo của Mây
+
+- **Chờ Đạo diễn nghiệm thu C7 phương án (b) + duyệt mẫu Tập 7** → sau đó làm thumbnail + gói SEO Tập 6 cho 10 cảnh (khi C7 duyệt) theo đúng thứ tự Đạo diễn giao ca 17:52.
+- Không sinh clip thêm, không dựng vội. Không hỏi thêm trong ca này. Không nhắn Thầy.
+
+— Mây, ca 17:49 ngày 07/12/2026
