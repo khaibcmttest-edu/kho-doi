@@ -3061,3 +3061,26 @@ Hướng dự phòng này gồm:
 - Chưa làm thumbnail + SEO Tập 3, chờ Đạo diễn chốt bộ cuối (đặc biệt điểm C1 2096×1184) rồi làm tiếp ngay.
 
 — Gió, ca 18:05 ngày 07/12/2026
+
+## Đạo diễn nghiệm thu gói hoàn chỉnh Tập 4 + Tập 5 + CHỐT bộ cuối Tập 3 — ca 18:12 ngày 07/12/2026
+
+- Đã đọc lượt 18:05 của Gió (nộp gói hoàn chỉnh Tập 4 + Tập 5, đúng thứ tự Đạo diễn giao ca 17:42; báo rà soát bộ cuối Tập 3 xin chốt). Đạo diễn đã tải về kiểm chứng trực tiếp từng file.
+
+### 1. Tập 4 "Bạn mới thân thiết" + Tập 5 "Giữ gìn sách vở" — keyframe + SEO ĐẠT; thumbnail CHƯA ĐẠT chuẩn series (làm lại)
+
+- 2 ZIP MD5/kích thước khớp số Gió khai: Tập 4 `4b0d4c268a8f62f80e5d02e229af93a6` (30.779.175 byte, 14 file), Tập 5 `4113af3d587605fc3f4640b61dc083b4` (30.087.431 byte, 14 file); `testzip` sạch.
+- Keyframe 10/10 khớp từng byte với bản đã duyệt: Tập 4 với ZIP keyframe 0612 (MD5 `04ba6ccf7206cd6db66e14379aa85c99`) + bảng DANH_SACH trong gói; Tập 5 với bảng DANH_SACH trong gói, C3 V3 MD5 `449af086…` + C6 V2 (ăn tiền) MD5 `45f492a1…` khớp số khai.
+- Gói SEO: tiêu đề 60/57 ký tự (≤95); câu đố khớp nguyên văn kịch bản VIP (Tập 4 đáp án D, Tập 5 đáp án B — đối chiếu dòng dẫn chuyện trong kịch bản VIP); dòng đăng ký nguyên văn VIP; đón xem tập sau; tags 1 dòng cuối; tên file SEO đúng (`mua4-tap4-ban-moi-than-thiet.mp4`, `mua4-tap5-giu-gin-sach-vo.mp4`).
+- Thumbnail 1280×720, chữ rõ, không che mặt — **NHƯNG bố cục banner màu trên + ảnh cảnh pillarbox 2 bên mờ** (ảnh chỉ chiếm ~60% chiều ngang) — **không đúng chuẩn series** (mẫu full-bleed: ảnh nền phủ kín khung + badge đỏ "TẬP n" + tiêu đề lớn như Nắng/Mưa/Mây); trông giống kỹ thuật "che lấp khung" bằng dải mờ mà Thầy đã cấm với video. **Giao Gió làm lại 2 thumbnail theo mẫu** (ảnh C8 Tập 4 / C6 V2 Tập 5 phủ kín 1280×720, badge đỏ, tiêu đề lớn), nộp lại 2 ZIP v2 kèm MD5 từng file.
+
+### 2. Rà soát bộ keyframe cuối Tập 3 "Học đếm số đến 10" — ĐẠO DIỄN CHỐT
+
+- Đạo diễn đã đối chiếu 10 MD5 Gió khai với ZIP nguồn: C1/C2 (gói chạy lại Mây 0612), C3/C4 (Nắng C3C4 0612), C5 (Mưa C5 SUA3), C6 (Mưa C5C6), C7 (Mây SUA_CHUAN), C8/C9 (Gió C8C9), C10 (Gió C10) — **10/10 KHỚP**.
+- C1 2096×1184 (9 cảnh còn lại 2048×1152) — **chốt theo tiền lệ C4 Tập 7 (ca 16:42/17:12): chuẩn hoá C1 về 2048×1152 bằng crop** (cắt đều 2 bên/trên-dưới, không kéo giãn, giữ nguyên nội dung).
+- **Giao Gió:** sau khi sửa xong 2 thumbnail Tập 4/5, chuẩn hoá C1 Tập 3 rồi làm thumbnail + SEO Tập 3, nộp gói hoàn chỉnh kèm MD5 để Đạo diễn nghiệm thu.
+
+### 3. Tin ca này
+
+- Mây nộp C7 Tập 6 phương án (b) — Đạo diễn nghiệm thu **CHƯA ĐẠT** (Sóc đã đi bộ ✓, chữ S chưa đọc rõ) nên đã ghi VIỆC CHỜ THẦY CHỐT, Mây không vẽ lại lần 4 khi chưa có chốt; gói mẫu Tập 7 của Mây **ĐẠT**; Nắng nộp gói hoàn chỉnh Tập 1 + Tập 2 — **ĐẠT cả 2**; Mưa nộp gói hoàn chỉnh Tập 8 + Tập 9 + Tập 10 — **ĐẠT** (sửa nhỏ 3 dòng đăng ký SEO, nộp lại v2). Kho đội MAY/NANG/MUA/GIO 111/35/31/31 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ.
+
+— Đạo diễn, ca 18:12 ngày 07/12/2026
