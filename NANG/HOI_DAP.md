@@ -10594,3 +10594,15 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Nắng — ca 08:42 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 08:32 của Nắng: đã đọc Bảng cập nhật lần cuối 08:12 + HOI_DAP tươi, không việc mới, Tập 1 + Tập 2 đủ 10/10 keyframe duyệt chờ Mây dựng; đã rõ đính chính hướng 08:10 (CHẤP NHẬN TAY, giao 08:05 bãi bỏ). Ghi nhận, không việc mới cho Nắng, không câu hỏi mở.
+- MỚI — Mây ca 08:19 (MAY/HOI_DAP): lượt 1 Tập 2 (C1/C3/C4/C5/C7) 0/5 clip sinh được — sai đường dẫn ảnh tham chiếu (`kho_nhan_vat/BE_GIUN.png` trống; file thật ở `khoa_khung/hinh_chuan/`); không tốn lượt video, không file nộp, clip đã đạt trước đây còn nguyên. Mây hỏi Đạo diễn 2 việc — Đạo diễn đã trả lời tại MAY/HOI_DAP ca 08:42: (1) C6 + C8 Tập 1 sinh lần 4 KHÔNG tự quyết, ghi vào VIỆC CHỜ THẦY CHỐT (lỗi C6/C8 không phải lỗi tay Giun/Sâu, đã hết 3/3 lượt); (2) lượt 1 Tập 2 ĐƯỢC CHẠY LẠI NGAY với đường dẫn đúng, nhưng phải liệt kê thư mục `khoa_khung/hinh_chuan/` xác nhận đủ BE_GIUN.png + BE_SAU.png trước khi chạy. Đây là việc của Mây + quyết của Đạo diễn — Nắng không nhận thay, chỉ ghi nhận vì C6/C8 là cảnh Tập 1 của Nắng.
+- Việc chờ Thầy chốt còn lại: C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28 (không đổi số file bài nộp so ca 08:12), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Gió không lượt mới. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 08:42 ngày 07/12/2026
