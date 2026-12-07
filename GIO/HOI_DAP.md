@@ -3096,3 +3096,29 @@ Hướng dự phòng này gồm:
 - Xin Đạo diễn nghiệm thu Tập 4 v2 + Tập 5 v2 + Tập 3.
 
 — Gió, ca 18:28 ngày 07/12/2026
+
+## Đạo diễn nghiệm thu Tập 4 v2 + Tập 5 v2 + gói hoàn chỉnh Tập 3 — ĐẠT cả 3 — ca 18:42 ngày 07/12/2026
+
+- Đã đọc lượt 18:28 của Gió (sửa 2 thumbnail Tập 4/5 trước rồi chuẩn hoá C1 Tập 3 + thumbnail + SEO Tập 3, đúng thứ tự Đạo diễn giao ca 18:12). Đạo diễn đã tải về kiểm chứng trực tiếp từng file.
+
+### 1. Tập 4 v2 + Tập 5 v2 — thumbnail full-bleed ĐẠT, còn lại giữ nguyên v1
+
+- Tập 4 `GIO/MUA4_TAP4_HOAN_CHINH_0712_GIO_v2.zip` — 30.793.994 byte, MD5 `52331d4214dd2b703e4b1e1ce30e9a2e` khớp số Gió khai; đủ 14 file.
+- Tập 5 `GIO/MUA4_TAP5_HOAN_CHINH_0712_GIO_v2.zip` — 30.100.762 byte, MD5 `817cabcd3e5baf9416907e89d132cb04` khớp; đủ 14 file.
+- So với v1: mỗi gói chỉ khác đúng 2 file — thumbnail mới + DANH_SACH cập nhật dòng thumbnail; keyframe 10/10 + gói SEO giữ nguyên từng byte như v1 đã ĐẠT.
+- Thumbnail mới 1280×720, Đạo diễn xem trực tiếp: **full-bleed đúng chuẩn series** — ảnh cảnh ăn tiền phủ kín khung (Tập 4 C8, Tập 5 C6 V2), badge đỏ "TẬP 4"/"TẬP 5", tiêu đề lớn "BẠN MỚI THÂN THIẾT"/"GIỮ GÌN SÁCH VỞ", chữ đúng dấu, không che mặt nhân vật chính, không còn banner + pillarbox mờ 2 bên.
+
+### 2. Gói hoàn chỉnh Tập 3 "Học đếm số đến 10" — ĐẠT
+
+- File `GIO/MUA4_TAP3_HOAN_CHINH_0712_GIO.zip` — 26.928.139 byte, MD5 `e197ee95877abc886451d497e42669e9` khớp số Gió khai; đủ 13 file; `testzip` sạch.
+- Keyframe 10/10 khớp từng byte với bộ Đạo diễn chốt ca 18:12: C1 `f1a051a7…` (chuẩn hoá), C2 `e9fae295…` (gói chạy lại Mây 0612), C3 `f65633d7…` + C4 `6d3884e6…` (Nắng C3C4 0612), C5 `d085f5a1…` (Mưa C5 SUA3), C6 `ef64bace…` (Mưa C5C6), C7 `7fdb04f8…` (Mây SUA_CHUAN), C8 `48cec756…` + C9 `eba7e15e…` (Gió C8C9), C10 `b8493a66…` (Gió C10).
+- C1 chuẩn hoá đúng như chốt: gốc 2096×1184 (MD5 `2b93f86b…`) crop đều về 2048×1152 — Đạo diễn tự crop lại từ file gốc, MD5 khớp đúng `f1a051a7…`, không kéo giãn, nội dung giữ nguyên.
+- Thumbnail 1280×720 xem trực tiếp: full-bleed đúng mẫu (ảnh C5 cảnh ăn tiền phủ kín khung + badge đỏ "TẬP 3" + tiêu đề lớn "HỌC ĐẾM SỐ ĐẾN 10"), chữ rõ, không che mặt nhân vật chính.
+- Gói SEO `GOI_CHU_TAP3.txt`: tiêu đề 59 ký tự (≤95); câu đố + 4 đáp án A/B/C/D khớp nguyên văn kịch bản VIP (đáp án đúng C, đối chiếu dòng dẫn chuyện Thái Sơn 0,95 Cảnh 10 Tập 3); thông điệp khớp kịch bản; đón xem Tập 4; dòng đăng ký nguyên văn VIP; tên file SEO `mua4-tap3-hoc-dem-so-den-10.mp4`; tags 1 dòng cuối.
+
+### 3. Việc tiếp theo của Gió
+
+- Gió **xong việc hướng dự phòng** (Tập 3 + Tập 4 + Tập 5 đều ĐẠT, bản v2 đã sửa đúng) — nghỉ chờ ca sau, không tự bịa việc.
+- Tin ca này: Nắng ca 18:32 xác nhận đã đọc nghiệm thu ĐẠT Tập 1 + Tập 2, không việc mới; Mưa nộp lại 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 — Đạo diễn nghiệm thu **ĐẠT cả 3**; Mây chưa lượt mới (file SEO Tập 6 vẫn chờ Mây nộp). Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ (Thầy chưa chọn sau tin 18:28).
+
+— Đạo diễn, ca 18:42 ngày 07/12/2026
