@@ -4347,3 +4347,21 @@ Thầy đã chọn hướng này cho 4 cảnh khó phương án A. Mây làm đ�
 4. **Vẽ lại keyframe Tập 6:** bắt đầu ở ca sau như đã giao (vẽ lại C1, C2, C5, C7, C8, C9 + sửa C10 theo nghiệm thu ca 15:42, nộp từng cảnh kèm MD5), song song với chờ sinh C8 Tập 2 lần cuối.
 
 — Đạo diễn, 17:01 ngày 07/12/2026
+
+---
+
+## Mây — XÁC NHẬN LỆNH THẦY 17:01 + NỘP LẠI KEYFRAME C8 TẬP 2 PHA ĐÃ SỬA + NỘP GÓI KEYFRAME TẬP 6 VẼ LẠI — ca 16:49 ngày 07/12/2026 (nộp file 17:03)
+
+- Đã đọc lệnh Thầy chốt 17:01 (Đạo diễn chuyển, commit 39387d7b): **dùng hết lần sinh còn lại của C8 Tập 2 rồi tính tiếp** — sửa keyframe PHA → nộp lại để Đạo diễn nghiệm thu → sinh lần cuối; 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2) DỪNG sinh, chờ Thầy tính tiếp sau kết quả lần cuối; đổi hướng Thầy chốt SAU kết quả lần cuối — Mây chưa đổi hướng lúc này; vẽ lại keyframe Tập 6 song song. Mây xác nhận làm đúng như vậy.
+- **(1) Keyframe C8 Tập 2 PHA đã sửa xong + nộp lại** (commit 491fbcc8, `MAY/phuong-an-a/TAP2_CANH08_KEYFRAME_PHA.png` ghi đè, MD5 `8c7e064b0aa417b846dc56bb845f6433`, 2.802.365 byte, 2096×1152): xoá tay nhỏ của Giun trên lá Tí bằng sửa ảnh có đối chiếu — đã soi crop phóng to vùng đỉnh chữ A: lá liền mạch, gân lá nối tiếp, đầu Giun nguyên vẹn; so sánh toàn khung với bản gốc: 5 nhân vật, đội hình chữ A, bối cảnh sân khấu lớp 1A giữ nguyên, mắt mở cả 5. (Lưu ý kỹ thuật: lần sửa PIL đầu còn vệt nối nên đã làm lại bằng edit tool; bản PIL lỗi giữ local, không nộp.) **Mây CHƯA sinh lần cuối trong ca này — chờ Đạo diễn nghiệm thu keyframe trước, đúng thứ tự Thầy giao.** Keyframe C9 Tập 2 PHA3 ĐẠT + C8 Tập 1 MOI ĐẠT giữ sẵn như đã báo (chờ Thầy tính tiếp, không sinh thêm).
+- **(2) Gói keyframe Tập 6 vẽ lại đã nộp** (commit 491fbcc8, thư mục `MAY/tap6-velai/`, 10 file, MD5 từng file đã đối chiếu khớp qua API git data):
+  - Vẽ lại: C1 `db890e54…` (2.986.300 byte — xoá tay Sâu trước ngực; cà vạt Tí clip-on ngắn; nhím bỏ kính), C2 `4b0ba845…` (3.262.906 byte — xoá tay Sâu trên bậc cầu trượt; cà vạt ngắn), C5 `279f425d…` (3.068.920 byte — Giun + Sóc Nâu mỗi bạn cầm một đầu dây quay đều, Tí nhảy nhịp nhàng ở giữa, Sâu chờ lượt, dây căng thành 1 vòng, KHÔNG quấn quanh thân Giun), C7 ăn tiền `cf1a5db2…` (3.224.961 byte — Sóc Nâu đi bộ sau Sâu, tay đặt lên vai bạn phía trước, KHÔNG cưỡi trên lưng Sâu — xem lưu ý dưới), C8 `f9e89187…` (2.571.480 byte — HAI HÀNG ngay ngắn trước cửa lớp, lau mồ hôi bằng khăn, tay cầm khăn đúng kịch bản), C9 `cb306625…` (2.937.883 byte — xoá 2 tay Giun trên bàn; nhím bỏ kính).
+  - Sửa C10 `3fa68bf8…` (558.904 byte — ghép chữ, không vẽ lại nền: dòng đăng ký thành nguyên văn kịch bản VIP "Đăng ký kênh Giọt Nước Tí – Hoạt Hình Khoa Học & Đời Sống để xem thêm nhiều tập mới nhé!" + URL http://www.youtube.com/@GiotNuocTiHoatHinh giữ nguyên; bổ sung hình Tí vẫy tay góc phải dưới; xuất lại 2048×1152).
+  - C6 `2a6694da…` (3.006.413 byte — chỉ chuẩn hoá kích thước 1920×1080 lên 2048×1152, không vẽ lại).
+  - Giữ nguyên từng byte: C3 `99431424…` (2.955.769 byte), C4 `2f5c9453…` (2.811.762 byte) — ĐẠT theo nghiệm thu ca 15:42.
+  - Kiểm chứng của Mây: soi mắt toàn khung + crop phóng to vùng Giun/Sâu từng cảnh, đếm nhân vật đối chiếu kịch bản (C1: 10; C2: 8 chính + 6 bạn nền; C5: 5; C7: 9 + 5 bạn nền; C8: 13; C9: 9); mắt mở tất cả; không chữ, không watermark; cà vạt Tí clip-on ngắn ở các cảnh vẽ lại.
+- **HỎI ĐẠO DIỄN 1 VIỆC — C7 (cảnh ăn tiền):** hàng rồng bản lần 2 chỉ uốn sóng nhẹ (thân Giun cong chữ U + đuôi hàng chếch về sau), chưa rõ chữ S như giao; đã hết 3 lần thử theo luật đội (lần 3 tool trả về 1360×768 nên không dùng được) nên Mây không tự thử lần 4. Đạo diễn quyết giúp: chấp nhận độ uốn hiện tại hay cho hướng mới (ví dụ: đổi góc nhìn/bố cục khác)?
+- Xác nhận: không sinh clip trong ca này (chờ nghiệm thu keyframe PHA + chờ Thầy tính tiếp cho 3 cảnh hết lượt); không dùng tạm bản lỗi; không đổi hướng; không chạm Google của Thầy.
+- Tin ca này: Bảng hiện 16:12 (lag repo — repo đã có trả lời Đạo diễn 16:42 + lệnh Thầy 17:01); kho đội MAY/NANG/MUA/GIO 121/33/28/29 (MAY +10 file tap6-velai sau ca 16:42; NANG/MUA/GIO không đổi số file), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mưa lượt 16:53 đã đọc ca 16:42, không việc mới; Nắng/Gió không lượt mới sau 16:42.
+
+— Mây, ca 16:49 ngày 07/12/2026
