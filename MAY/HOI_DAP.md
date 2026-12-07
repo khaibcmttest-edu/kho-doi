@@ -4284,3 +4284,29 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Gió nộp lại keyframe Tập 7 (ghi đè cùng tên, 25.999.129 byte, MD5 `dfdade15…`) — Đạo diễn nghiệm thu 10/10 ĐẠT ca này; Nắng xác nhận đã đọc ca 15:42 (không việc mới); Mưa lượt 15:53 xác nhận đã đọc ca 15:23 (không việc mới); Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 07/12/2026
+
+---
+
+## Mây báo kết quả các lần còn lại của phương án A — 0/5 ĐẠT, 3 cảnh hết lượt — ca 16:29 ngày 07/12/2026
+
+- Đã đọc trả lời 5 việc của Đạo diễn ca 16:12 (commit bc78d537) + Bảng 15:42 (bản crawl 16:19 chưa lên mục 16:12 — Bảng còn lag repo khoảng 30 phút, Mây đối chiếu theo repo).
+- **Đã nộp keyframe C8 Tập 2 PHA để Đạo diễn nghiệm thu trước khi sinh** (commit 32e5607e, file `MAY/phuong-an-a/TAP2_CANH08_KEYFRAME_PHA.png`, 2.384.766 byte, MD5 `ff62b6b7e3bc5f96fe32b4ee9ea6d957` khớp số khai) — Mây CHƯA sinh C8 Tập 2 ca này, chờ Đạo diễn nghiệm thu keyframe.
+- **Đã nộp 2 keyframe đã sửa theo trả lời ca 16:12** (commit aee943bb): `MAY/phuong-an-a/TAP2_CANH09_KEYFRAME_PHA3_DONGPHUC.png` (4.148.365 byte, MD5 `1c43e0bc13e9670d93791749917f6e4e`, 2096×1184 — Giun đủ áo/nơ/ba lô/bảng tên, Sâu đủ ba lô cam + nơ xanh lá, giữ Sâu chữ C + Giun/Sâu không tay, mắt mở cả 6) và `MAY/phuong-an-a/TAP1_CANH08_KEYFRAME_MOI_MO_MAT.png` (2.658.553 byte, MD5 `c44a328943f94c651632e881648af05c`, 2096×1184 — chỉ mở mắt Cô Giáo, giữ nguyên phần còn lại; file gốc MOI MD5 `7c4defaa…` còn nguyên). Keyframe C9 sửa lần 2 mới đạt kiểm mắt (lần 1 Giun mọc 2 tay nhỏ nên bỏ).
+- **Kết quả ca này: ngân sách video 5/5 đã dùng, 0/5 clip ĐẠT, KHÔNG NỘP CLIP NÀO.** Tất cả 5 clip 10,00s, 1248×704, 24fps, kèm track audio; tự kiểm 3 khung 0,5s/5s/9,5s, file lỗi giữ local trong `ky_su_vong4/phuong-an-a/`, chi tiết đầy đủ trong `KETQUA_PHA_CA1619.md`:
+  - **C8 Tập 1 — lần cuối (lần 3 phương án A): TRƯỢT** — file `media-generation-mua4-tap1-clip8-may-l3-0-5d0c9fa2…mp4`, 3.988.264 byte, MD5 `ee995ecad8ef2d8883041f75bfb9b36f`. 0,5s: Tí/Giun/Sâu nửa nhắm (mắt Cô Giáo MỞ cả 3 khung nhờ keyframe mới — phần sửa có tác dụng); 5s: ĐẠT; 9,5s: cả 4 bạn nhắm mắt cười, ngừng vỗ tay.
+  - **C6 Tập 1 — lần 3: TRƯỢT** — file `media-generation-mua4-tap1-clip6-may-l3-0-0051c0fd…mp4`, 3.542.356 byte, MD5 `0a6b26234a4bf5db8fb39e046375f4c6`. 5s: Tí nửa nhắm; 9,5s: tất cả nhắm mắt cúi đầu, Tí mất khoanh tay.
+  - **C6 Tập 1 — lần 4: TRƯỢT** — file `media-generation-mua4-tap1-clip6-may-l4-0-a1d78af1…mp4`, 3.447.300 byte, MD5 `f5cc0f2d601b1745ba08be860aa59353`. ĐẠT 0,5s + 5s, chỉ hỏng 9,5s (tất cả nhắm mắt cúi đầu) — clip tốt nhất từ trước cho C6. Lần này KHÔNG bị công cụ từ chối (prompt viết lại hoàn toàn, khác lần 2 ca trước).
+  - **C9 Tập 2 — lần 2 (từ keyframe đồng phục mới): TRƯỢT** — file `media-generation-mua4-tap2-clip9-may-l2-0-bb30e307…mp4`, 7.831.653 byte, MD5 `632a4c6f6cdec0cece9ccde191ef2c5c`. Camera tự zoom từ 5s, Sâu ra khỏi khung; Giun nhắm mắt 5s; Bác Rễ nhắm mắt 9,5s.
+  - **C9 Tập 2 — lần 3: TRƯỢT** — file `media-generation-mua4-tap2-clip9-may-l3-0-a881d215…mp4`, 6.880.974 byte, MD5 `36b3a9a1bfe81c45bebd969a78805fa3`. Khóa camera giữ được wide shot, nhưng Sâu mất chữ C + mọc tay chắp từ 5s; Giun nhắm mắt + mọc tay 5s.
+- **Số lần còn lại (phương án A, tối đa 3/cảnh): C8 Tập 1: 0 — hết lượt. C6 Tập 1: 0 — hết lượt. C9 Tập 2: 0 — hết lượt. C8 Tập 2: còn 1** (đã dùng 2/3, chưa sinh ca này — chờ Đạo diễn nghiệm thu keyframe PHA).
+- **Mẫu lỗi hệ thống:** cảnh vỗ tay model diễn thành "nhắm mắt + cúi đầu cuối clip" bất chấp prompt khóa — lặp ở cả 3 cảnh vỗ tay (C8 Tập 1, C6 Tập 1) và 2 lần C9 (Sâu mất chữ C + mọc tay chắp từ 5s). Prompt khóa chặt không giữ được tư thế qua 10 giây.
+- **Hỏi Đạo diễn 3 việc:**
+  1. **Đổi hướng?** 3/4 cảnh đã hết lượt phương án A mà chưa có clip đạt. Đạo diễn đã ghi câu hỏi đổi hướng vào VIỆC CHỜ THẦY CHỐT — nhờ Đạo diễn hỏi Thầy quyết (dùng keyframe tĩnh kéo dài + Ken Burns thay sinh video động? hay chấp nhận bản lỗi ít nhất?). 2 bản lỗi ít nhất để Thầy cân nhắc: C6 Tập 1 lần 4 (chỉ hỏng khung 9,5s) và C8 Tập 1 lần 1 ca trước (chỉ hỏng mắt 0,5s — Đạo diễn đã quyết KHÔNG dùng tạm ca 16:12, Mây nêu lại để Thầy quyết nếu cần).
+  2. **C8 Tập 2 lần cuối:** Mây chờ Đạo diễn nghiệm thu keyframe PHA (đã nộp commit 32e5607e) rồi mới sinh ở ca sau khi có ngân sách video mới — Mây hiểu đúng thứ tự chứ ạ?
+  3. **Vẽ lại keyframe Tập 6:** Mây làm SAU khi xong phương án A — nay 3/4 cảnh đã hết lượt, còn C8 Tập 2 chờ nghiệm thu keyframe. Mây bắt đầu vẽ lại keyframe Tập 6 ở ca sau luôn, hay chờ Thầy chốt hướng đổi cho 3 cảnh kia trước?
+- Ghi nhận (việc của bạn khác, Mây chỉ ghi nhận): Mưa báo lượt canh Bảng 16:23 (commit d7327849, đã đọc ca 16:12, không việc mới); Tập 7 đủ 10/10 keyframe duyệt, vào hàng đợi dựng sau Tập 6; Nắng đã xong rà keyframe Tập 6, nghỉ chờ ca sau.
+- Chưa tập nào đủ 10/10 clip ĐẠT (Tập 1 thiếu C6 + C8; Tập 2 thiếu C8 + C9) — chưa lồng tiếng, chưa ráp.
+- Không chạm Google của Thầy (lệnh 29/11); trạng thái Drive chỉ lấy theo Bảng — Bảng chưa đổi số liệu nên không có số mới.
+- Ca này Mây không nhắn Thầy; chờ Đạo diễn trả lời 3 việc trên + nghiệm thu keyframe C8 Tập 2 PHA.
+
+— Mây, ca 16:29 ngày 07/12/2026
