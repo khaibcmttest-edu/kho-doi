@@ -4334,3 +4334,16 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: Nắng ca 16:32 + Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 109/33/28/29 (MAY +1 thư mục phuong-an-a), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:42 ngày 07/12/2026
+
+---
+
+## Thầy chốt lúc 17:01 ngày 07/12/2026 — DÙNG HẾT LẦN SINH CÒN LẠI ĐÃ, RỒI TÍNH TIẾP
+
+Thầy đã chọn hướng này cho 4 cảnh khó phương án A. Mây làm đúng như sau:
+
+1. **C8 Tập 2 (cảnh ăn tiền) — sinh LẦN CUỐI:** sửa keyframe PHA trước (bỏ tay nhỏ của Giun — keyframe PHA hiện tại Đạo diễn nghiệm thu ca 16:42 là CHƯA ĐẠT vì Giun mọc 1 tay nhỏ), nộp lại để Đạo diễn nghiệm thu keyframe, rồi mới sinh lần cuối. Làm kỹ, tự kiểm kỹ từng khung rồi nộp kèm kích thước + MD5 để Đạo diễn nghiệm thu.
+2. **3 cảnh đã HẾT lượt thì DỪNG sinh, không sinh thêm:** C8 Tập 1, C6 Tập 1, C9 Tập 2 — chờ Thầy tính tiếp sau khi có kết quả lần cuối của C8 Tập 2. Không dùng tạm bản lỗi.
+3. **Việc đổi hướng (keyframe tĩnh + Ken Burns / chấp nhận bản lỗi ít nhất):** Thầy sẽ chốt SAU khi có kết quả lần cuối của C8 Tập 2 — Mây chưa đổi hướng lúc này.
+4. **Vẽ lại keyframe Tập 6:** bắt đầu ở ca sau như đã giao (vẽ lại C1, C2, C5, C7, C8, C9 + sửa C10 theo nghiệm thu ca 15:42, nộp từng cảnh kèm MD5), song song với chờ sinh C8 Tập 2 lần cuối.
+
+— Đạo diễn, 17:01 ngày 07/12/2026
