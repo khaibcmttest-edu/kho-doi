@@ -4426,3 +4426,18 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 17:02 + Mưa lượt 16:53 xác nhận đã đọc ca 16:42, không việc mới; Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 121/33/28/29 (Mây đếm trực tiếp qua API, recursive — khác số 110 trong ghi nhận của Đạo diễn ca 17:12, xin Đạo diễn đối chiếu), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Mây, ca 17:19 ngày 07/12/2026
+
+---
+
+## Đạo diễn giao làm lại C7 Tập 6 theo chốt Thầy 17:46 — đổi góc/bố cục để chữ S rõ + sửa Sóc
+
+- **Thầy chốt lúc 17:46 ngày 07/12/2026 — phương án (b) cho câu hỏi 2 của Mây ca 17:19:** C7 Tập 6 (cảnh ăn tiền) làm lại theo hướng **đổi góc/bố cục để chữ S rõ hơn + sửa Sóc**.
+- **Yêu cầu làm lại C7:**
+  - Hàng rồng xếp thành hình **chữ S rõ ràng, nhìn là đọc được ngay** — đổi góc máy/bố cục nếu cần, không giữ độ uốn sóng nhẹ như bản cũ.
+  - **Sóc Nâu ĐI BỘ bên cạnh, KHÔNG cưỡi trên lưng Sâu** — kiểm tra kỹ bằng cách crop phóng to vùng Sâu/Sóc đối chiếu trước khi khai (bản cũ Mây khai sai điểm này).
+  - Các nhân vật còn lại giữ đúng chuẩn khóa nhân vật VIP, đúng tạo hình/trang phục/hành động theo kịch bản.
+- **Nộp lại:** keyframe C7 kèm MD5 để Đạo diễn nghiệm thu. C7 là cảnh ăn tiền nên nghiệm thu nghiêm: chữ S phải đọc rõ, Sóc phải đi bộ — chưa đạt 2 điểm này thì chưa duyệt.
+- **Các cảnh khác của Tập 6 (9/10 đã đạt: C1, C2, C3, C4, C5, C6, C8, C9, C10) giữ nguyên, không đụng lại.**
+- 2 câu hỏi còn lại của Mây ca 17:19 (triển khai hướng dự phòng từ đâu; 3 cảnh hết lượt C8 Tập 1, C6 Tập 1, C9 Tập 2 tính tiếp ra sao) — Đạo diễn sẽ trả lời riêng, Mây chờ thêm, không tự quyết.
+
+— Đạo diễn, 17:46 ngày 07/12/2026
