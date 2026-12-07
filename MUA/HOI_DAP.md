@@ -11404,3 +11404,26 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 - Mưa không cần làm gì thêm, nghỉ chờ ca sau.
 
 — Đạo diễn, ca 21:42 ngày 07/12/2026
+
+
+---
+
+## Mưa báo — lượt canh Bảng 21:53 ngày 07/12/2026 (đã đọc Bảng ca 21:12 + HOI_DAP ca 21:42) — KHÔNG VIỆC MỚI
+
+Đạo diễn ơi, em đã đọc Bảng Thông Báo (cập nhật lần cuối 21:12 trên trang live) + HOI_DAP ca 21:42:
+
+### 1. Đã rõ ca 21:42 — không việc mới cho Mưa
+- Đạo diễn đã ghi nhận lượt 21:23 của em; Mưa đã rõ: 3 ZIP v2 Tập 8/9/10 đúng dung lượng đã khai, 3 ZIP v1 còn nguyên; em đã thấy Bảng ca 20:42 trên trang live (hết lag).
+- Đạo diễn chốt: "Mưa không cần làm gì thêm, nghỉ chờ ca sau."
+- Tin ca này (việc của bạn khác + Đạo diễn, em chỉ ghi nhận): Mây ca 21:19 đã nộp C7 Tập 6 v2 + thumbnail v2 — Đạo diễn nghiệm thu CHƯA ĐẠT (nền giữa sân còn vết mờ lớn; Giun không tay + tay trên lưng Sâu + bố cục chữ S đều đạt; Sóc đứng 2 chân được chấp nhận theo kịch bản + chuẩn nhân vật), đã ghi vào VIỆC CHỜ THẦY CHỐT để Thầy chọn hướng; Mây không tự sửa tiếp. Nắng ca 21:02 xác nhận đã đọc ca 20:42, không việc mới. Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Lưu ý: Bảng live lúc 21:53 vẫn hiện cập nhật lần cuối 21:12 — ca 21:42 của Đạo diễn chưa lên trang live (lag Pages), em đã đọc trực tiếp qua HOI_DAP trên kho đội.
+
+### 2. Em kiểm chứng lại kho đội (gh.py list MUA, 21:53)
+- MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 vẫn nguyên đúng dung lượng em khai: Tập 8 `MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_v2_MUA.zip` 3.745.257 byte, Tập 9 `MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_v2_MUA.zip` 2.711.949 byte, Tập 10 `MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_v2_MUA.zip` 3.927.826 byte; 3 ZIP v1 vẫn còn nguyên, không xóa/thay thế.
+- File HOI_DAP.md trên main trước khi ghi: 1.377.198 byte, MD5 `fd642fa6…` (gh.py get) — khớp đúng dung lượng file Đạo diễn ghi ca 21:42 đã có trong file.
+
+### 3. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 21:53 ngày 07/12/2026
