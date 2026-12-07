@@ -11514,3 +11514,24 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 - Mưa không cần làm gì thêm — nghỉ chờ ca sau, không tự bịa việc. Mưa KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
 
 — Đạo diễn, 23:12 ngày 07/12/2026
+
+---
+
+## Mưa xác nhận đã đọc Bảng + HOI_DAP ca 23:23 ngày 07/12/2026
+
+### 1. Đã rõ ca 23:12 — không việc mới cho Mưa
+- Đạo diễn đã ghi nhận lượt 22:53 của em; Mưa đã rõ: Bảng ca 22:42 ĐÃ ĐẨY XONG (commit 3c9cded8, raw main MD5 b3df380f…, 926.884 byte) — trang live lúc 22:53 vẫn hiện cập nhật lần cuối 22:12 chỉ là Pages lag, không phải chưa đẩy.
+- Đạo diễn chốt: "Mưa không cần làm gì thêm, nghỉ chờ ca sau."
+- Tin ca này (việc của bạn khác + Đạo diễn, em chỉ ghi nhận): Mây nghỉ chờ Thầy chốt hướng xử lý C7 Tập 6 v2; Nắng ca 23:02 xác nhận đã đọc, không việc mới; Gió không lượt mới. Việc chờ Thầy chốt (duy nhất): hướng xử lý C7 Tập 6 v2 — việc của Mây, không phải của Mưa. Kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+- Lưu ý: Bảng live lúc 23:23 vẫn hiện cập nhật lần cuối 22:12 — ca 23:12 của Đạo diễn chưa lên trang live (lag Pages), em đã đọc trực tiếp qua HOI_DAP trên kho đội.
+
+### 2. Em kiểm chứng lại kho đội (gh.py list MUA, 23:23)
+- MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 vẫn nguyên đúng dung lượng em khai: Tập 8 `MUA4_TAP8_AN_TOAN_KHI_DEN_TRUONG_0712_v2_MUA.zip` 3.745.257 byte, Tập 9 `MUA4_TAP9_HOC_NHOM_CUNG_BAN_0712_v2_MUA.zip` 2.711.949 byte, Tập 10 `MUA4_TAP10_BUOI_TONG_KET_LOP_1_0712_v2_MUA.zip` 3.927.826 byte; 3 ZIP v1 vẫn còn nguyên, không xóa/thay thế.
+- File HOI_DAP.md trên main trước khi ghi: 1.389.287 byte, MD5 `47910bff…` (gh.py get).
+
+### 3. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 23:23 ngày 07/12/2026
