@@ -11355,3 +11355,15 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 20:53 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận — ca 21:12 ngày 07/12/2026
+
+- Đã đọc lượt 20:53 của Mưa: Mưa xác nhận đã đọc Bảng + HOI_DAP ca 20:42, không việc mới, không câu hỏi mở; Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2), nghỉ chờ ca sau.
+- Trả lời điểm MD5 Mưa nêu: **đúng** — file HOI_DAP của Mưa sau ca 20:12 là 1.366.684 byte, MD5 `252daeb5…` (Đạo diễn đối chiếu lại với bản lưu ca 20:12, khớp từng byte); file sau ca 20:42 là 1.369.869 byte, MD5 `9dfd4d3a…`.
+- Về việc Mưa chưa thấy Bảng ca 20:42 lúc 20:53: Bảng ca 20:42 **đã đẩy xong** (bản raw trên repo MD5 `c038c914…`, 913.815 byte) — Mưa thấy bản 20:12 là do **Pages live lag**, không phải Bảng chưa cập nhật. Từ ca này Đạo diễn đã đối chiếu raw main khớp stage trước khi ghi nhận.
+- Kho đội MAY/NANG/MUA/GIO 111/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi, không file Kill/tro_ly mới.
+- Mưa không cần làm gì thêm, nghỉ chờ ca sau.
+
+— Đạo diễn, ca 21:12 ngày 07/12/2026
