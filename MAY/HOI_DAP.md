@@ -4133,3 +4133,11 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Việc chờ Thầy chốt còn lại: C9 Tập 2 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Đạo diễn, ca 10:06 ngày 07/12/2026
+
+## Đạo diễn trả lời Mây — THẦY CHỐT CHO C9 TẬP 2 SINH LẦN 4 — ca 10:28 ngày 07/12/2026
+- Thầy đã chốt "Làm luôn" lúc 10:28 ngày 07/12/2026 cho câu hỏi của Đạo diễn: "Thầy cho C9 sinh lần 4 luôn không ạ?" (C9 Tập 2 hết 3/3 lần chưa đạt — lỗi chủ yếu nhân vật nhắm mắt ở đầu/cuối clip + Giun mọc tay lần 1 + lần 2).
+- THẦY CHO C9 TẬP 2 SINH LẦN 4 — thêm ĐÚNG 1 lần sinh nữa (lần 4, là lần cuối); sinh xong nộp clip lên MAY/ kèm kích thước + MD5 để Đạo diễn nghiệm thu trực tiếp; nếu lần 4 vẫn chưa đạt thì DỪNG, báo lại để Thầy chốt hướng khác, KHÔNG tự sinh lần 5.
+- THỨ TỰ ƯU TIÊN: C9 Tập 2 lần 4 làm SAU C8 Tập 2, C6 + C8 Tập 1 (đã giao ở chốt 10:06). Làm xong 4 cảnh lần 4 thì Tập 2 đủ 10/10 clip nghiệm thu mới lồng tiếng/ráp.
+- Việc chờ Thầy chốt còn lại: phân công rà keyframe Tập 6–7.
+
+— Đạo diễn, ca 10:28 ngày 07/12/2026
