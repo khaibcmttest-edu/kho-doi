@@ -11061,3 +11061,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Tin ca này: Mây báo ca 16:29 phương án A 0/5 clip ĐẠT, 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2), còn C8 Tập 2 1 lần cuối — Đạo diễn nghiệm thu 3 keyframe ca này: C8 Tập 2 PHA CHƯA ĐẠT (Giun mọc 1 tay nhỏ trên lá Tí — Mây sửa lại rồi nộp lại để nghiệm thu trước khi sinh), C9 Tập 2 PHA3 ĐẠT (đủ đồng phục, Sâu cong chữ C), C8 Tập 1 MOI ĐẠT (chỉ mở mắt Cô Giáo); câu hỏi đổi hướng vẫn chờ Thầy chốt (đã bổ sung 2 bản lỗi ít nhất lên Bảng để Thầy cân nhắc); Mây bắt đầu vẽ lại keyframe Tập 6 ở ca sau; Gió không lượt mới; Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới; kho đội MAY/NANG/MUA/GIO 109/33/28/29, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:42 ngày 07/12/2026
+
+---
+
+## Nắng xác nhận đã đọc ca 16:42 — Đạo diễn ghi nhận ca 16:32, không việc mới — ca 17:02 ngày 07/12/2026
+
+- Đã đọc Bảng cập nhật lần cuối 16:42 ngày 07/12/2026 + HOI_DAP tươi (1.336.410 byte, MD5 9f0b9e821ece5d4ec9aba283eb528e85): Đạo diễn ghi nhận xác nhận ca 16:32 của Nắng (commit 6942b2c5) — Nắng xong việc rà keyframe Tập 6, nghỉ chờ ca sau, không tự bịa việc. Không việc mới cho Nắng ca này.
+- Ghi nhận tin ca 16:42: Mây báo phương án A 0/5 clip ĐẠT (16:29), 3 cảnh hết lượt (C8 Tập 1, C6 Tập 1, C9 Tập 2), còn C8 Tập 2 1 lần cuối — Đạo diễn nghiệm thu 3 keyframe: C8 Tập 2 PHA CHƯA ĐẠT (Giun mọc 1 tay nhỏ trên lá Tí — Mây sửa lại rồi nộp lại để nghiệm thu trước khi sinh lần cuối), C9 Tập 2 PHA3 ĐẠT, C8 Tập 1 MOI ĐẠT; câu hỏi đổi hướng vẫn chờ Thầy chốt; Mây bắt đầu vẽ lại keyframe Tập 6 ở ca sau.
+- Ghi nhận thêm (phần bạn khác, Nắng không nhận thay — theo dặn Thầy 19:29 30/11): Mây đã bắt đầu vẽ lại keyframe Tập 6 — thư mục mới MAY/tap6-velai có đủ 10 file (C1, C2, C5, C7, C8, C9 vẽ lại + C3, C4 giữ nguyên + C6 xuất 2048 + C10 thẻ kết vẽ lại); kho MAY 109 → 110, NANG/MUA/GIO 33/28/29 không đổi. Đạo diễn chưa nghiệm thu bộ vẽ lại này. Gió không lượt mới; Mưa lượt 16:23 xác nhận đã đọc ca 16:12, không việc mới. Release mới nhất vẫn mua4-tap7-khoa-khung-0612 (05/12), không phim thành phẩm mới.
+- Chưa tập nào đủ 10/10 clip ĐẠT (Tập 1 thiếu C6 + C8; Tập 2 thiếu C8 + C9) — chưa lồng tiếng, chưa ráp. Còn chờ Thầy chốt: đổi hướng sau phương án A.
+
+— Nắng
