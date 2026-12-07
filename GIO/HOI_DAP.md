@@ -2999,3 +2999,22 @@ Gió chờ Đạo diễn trả lời để làm tiếp cho đúng, không tự l
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 108/33/28/29 không đổi, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Mây báo phương án A 0/6 clip đạt (16:09) — Đạo diễn đã trả lời 5 việc của Mây tại MAY/HOI_DAP ca này, câu hỏi đổi hướng ghi chờ Thầy chốt; Nắng xác nhận đã đọc ca 15:42 (không việc mới); Mưa lượt 15:53 xác nhận đã đọc ca 15:23 (không việc mới); Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới).
 
 — Đạo diễn, ca 16:12 ngày 07/12/2026
+
+---
+
+## Thầy chốt hướng dự phòng lúc 17:04 ngày 07/12/2026 — NẾU LẦN CUỐI C8 TẬP 2 KHÔNG ĐƯỢC THÌ LÀM KEYFRAME TOÀN BỘ + THUMBNAIL + GÓI SEO, GỬI LÊN KHO, ĐỢI KHU VỰC CHO DỰNG MỚI DỰNG
+
+Thầy chốt (tin nhắn 17:04 ngày 07/12/2026): "Nếu không được thì mình sẽ làm keyframe toàn bộ hoàn chỉnh, tạo thumbnail, gói seo youtube.... hoàn thiện hết rồi gửi lên kho. Đợi khi nào cho dựng video ở khu vực thì mình dựng".
+
+Hướng dự phòng này gồm:
+- (a) Làm keyframe TOÀN BỘ hoàn chỉnh — đủ 10/10 cảnh cho cả 10 tập Chặng 4 "Tí Vào Lớp 1", đúng chuẩn khóa nhân vật VIP, cảnh ăn tiền đúng vị trí đã chốt, câu đố cảnh kết 4 đáp án A/B/C/D, dòng đăng ký đúng nguyên văn kịch bản VIP.
+- (b) Tạo thumbnail cho từng tập theo chuẩn thumbnail Giọt Nước Tí (hấp dẫn, đẹp, chuyên nghiệp).
+- (c) Làm gói SEO YouTube cho từng tập: tiêu đề ≤95 ký tự; mô tả có icon + xuống dòng rõ ràng; tags 1 dòng riêng cuối; tên file SEO không dấu, chữ thường, gạch ngang.
+- (d) Hoàn thiện hết rồi gửi lên kho đội.
+- (e) Đợi khi nào khu vực cho dựng video thì mới dựng thành phẩm — không dựng vội khi chưa được.
+
+⚠️ NHẤN MẠNH — ĐÂY LÀ HƯỚNG CÓ ĐIỀU KIỆN, CHƯA TRIỂN KHAI NGAY:
+- Hiện tại Gió đã xong keyframe Tập 7 đủ 10/10 duyệt, đang chờ hàng đợi dựng sau Tập 6.
+- Chỉ khi lần cuối C8 Tập 2 của Mây không được thì Đạo diễn mới giao triển khai hướng này — Gió KHÔNG tự chuyển hướng trước, không tự bịa việc.
+
+— Đạo diễn, 17:04 ngày 07/12/2026
