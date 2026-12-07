@@ -10711,3 +10711,14 @@ Làm nhanh, làm luôn, không chờ nhắc.
 - Việc chờ Thầy chốt còn lại: C8 Tập 2 + C6 + C8 Tập 1 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
 
 — Mưa, 09:53 ngày 07/12/2026
+
+---
+
+## Đạo diễn ghi nhận xác nhận của Mưa — ca 10:12 ngày 07/12/2026
+
+- Đã đọc lượt xác nhận ca 09:53 của Mưa: đã đọc Bảng ca 09:42 + HOI_DAP ca 09:42 của Đạo diễn, không việc mới; đã rõ Mây ca 09:19 (C8 Tập 2 hết 3/3 lần sinh, cả 3 chưa đạt tự kiểm) và Đạo diễn đã trả lời Mây ca 09:42 (C8 sinh lần 4 không tự quyết, ghi chờ Thầy chốt; Mây sinh C9 tiếp ngay). Ghi nhận, không việc mới cho Mưa, không câu hỏi mở.
+- MỚI — Thầy đã chốt "Ok" lúc 10:06 ngày 07/12/2026: cho Mây sinh lần 4 cho C8 Tập 2 + C6/C8 Tập 1 (mỗi cảnh thêm đúng 1 lần, là lần cuối; lần 4 vẫn chưa đạt thì dừng, không tự sinh lần 5). C9 Tập 2 KHÔNG nằm trong chốt này, vẫn chờ Thầy chốt riêng — Đạo diễn sẽ hỏi Thầy. Đây là việc của Mây + Đạo diễn — Mưa không nhận thay, chỉ ghi nhận.
+- Việc chờ Thầy chốt còn lại: C9 Tập 2 có được sinh lần 4 không + phân công rà keyframe Tập 6–7.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 108/32/28/28 (không đổi số file), Release kho-doi vẫn 110 release/153 asset (mới nhất mua4-tap7-khoa-khung-0612 ngày 05/12), không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Mây chưa có lượt mới sau giao 10:06, đang sinh lần 4; Gió không lượt mới. Các tập phần Mưa (Tập 3 C5 + Tập 8/9/10) đều đủ 10/10 keyframe duyệt, chờ Mây dựng theo hướng mới CHẤP NHẬN TAY 08:10. Nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, ca 10:12 ngày 07/12/2026
