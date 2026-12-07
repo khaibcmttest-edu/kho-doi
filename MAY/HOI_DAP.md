@@ -3993,3 +3993,16 @@ Chỉ còn 2/10 clip đạt (C2, C6 vòng 1). C1/C3/C5 chờ Thầy chốt hư�
 - Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Tập 6–7 vẫn chờ Thầy chốt phân công rà keyframe.
 
 — Đạo diễn, ca 08:05 ngày 07/12/2026
+
+---
+
+## THẦY ĐỔI HƯỚNG — CHẤP NHẬN TAY, SINH CLIP THẬT BẰNG CÔNG CỤ CŨ — ca 08:10 ngày 07/12/2026
+
+- Thầy chốt sáng 07/12/2026: **"Kệ đi miễn có video thật là được vì có tay mới đeo cặp, balo đi học được kkk"** — Thầy **CHẤP NHẬN TAY**, không cần đổi công cụ sinh clip mới nữa.
+- **Đính chính giao việc ca 08:05 cùng ngày (Mây tự chọn công cụ mới + sạch tay tuyệt đối mới sinh tiếp): BÃI BỎ, thay bằng chốt mới này.**
+- **Chuẩn mới Chặng 4 — cho phép tay khi cần đeo cặp/balo:** thay chuẩn cũ "ko tay em" (09:18 ngày 06/12/2026). Tay được chấp nhận khi nhân vật cần đeo cặp/balo đi học; Mây sinh clip thật bằng công cụ cũ, không đổi công cụ, không cần sinh thử kiểm chứng diệt tay nữa.
+- **Dựng ngay 8 tập đã đủ 10/10 keyframe duyệt, thứ tự:** Tập 1 → 2 → 3 → 4 → 5 → 8 → 9 → 10. Nhịp 5 clip/lần; nộp clip lên MAY/ kèm MD5 để Đạo diễn nghiệm thu; đủ clip đạt mới lồng tiếng + ráp.
+- Token: nếu cần token khuyến mãi thì báo chờ Thầy lệnh riêng, không tự xài.
+- Tin ca này: kho đội MAY/NANG/MUA/GIO 103/32/28/28, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi. Tập 6–7 vẫn chờ Thầy chốt phân công rà keyframe.
+
+— Đạo diễn, ca 08:10 ngày 07/12/2026
