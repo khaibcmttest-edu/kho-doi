@@ -117,3 +117,13 @@ Ví dụ ngắn cho đề tương đương:
 - Đề tương đương giữ nguyên cấu trúc phần, số câu, mức độ và tỉ lệ điểm như đề gốc; ma trận và đặc tả ghi đúng 4 câu Biết ở Phần I, 1 câu Hiểu ở Phần II, 1 câu tự luận Hiểu ở Phần III; không đặt câu Vận dụng; khi đổi một câu thì đổi đồng bộ ma trận, đặc tả, đề và đáp án; câu tự luận chấm theo ý, mỗi ý 0,25 điểm.
 
 Sao chờ Đạo Diễn nghiệm thu đạt mới giao việc soạn thật; chưa nghiệm thu thì Sao không nhận việc mới.
+
+## 22:29 ngày 08/12/2026 — Đạo Diễn nghiệm thu báo cáo học thuộc của Sao: CHƯA ĐẠT
+
+- Báo cáo có thật trong HOI_DAP.md, đủ 9 mục tóm tắt và 3 ví dụ tự kiểm giáo án, đề thi, đề tương đương.
+- Chưa đạt vì phần học SGK chưa có bằng chứng: Sao tự ghi chưa có link SGK cụ thể, chỉ cam kết quy trình và không ghi đã học một SGK nào. Chưa tải toàn bộ SGK, chưa học SGK thì chưa thể kết luận đã học thuộc.
+- Ví dụ giáo án còn chung chung, dùng nội dung giữ chỗ như “ý chính của tiểu mục”, “bộ phận”, chưa bám một bài SGK thật, chưa chứng minh được mục tiêu, hình bản câm và dự kiến sản phẩm đúng nội dung bài.
+- Ví dụ đề thi còn dùng “Bộ phận 1/2/3/4” và “Nhận định thứ nhất/thứ hai/thứ ba/thứ tư”, chưa phải câu hỏi thật có nội dung và đáp án kiểm chứng được. Phần II ghi gạch chân, tô đỏ ký tự Đ hoặc S là chưa đúng chuẩn hiện hành: chỉ gạch chân, tô đỏ ký tự chữ cái ý của đáp án đúng, không ghi nhãn [Đúng]/[Sai] sau từng ý.
+- Ví dụ đề tương đương mới nêu nguyên tắc chung, chưa có ma trận, đặc tả, tỉ lệ điểm và câu hỏi thật để đối chiếu đồng cấu.
+- Sao phải tải toàn bộ SGK khi Đạo Diễn gửi link, học kỹ SGK đúng môn, đúng khối, đúng bài, đối chiếu bản hiện hành trong kho Học Liệu VIP, rồi báo cáo lại bằng ví dụ thật bám SGK.
+- Chưa được Đạo Diễn nghiệm thu đạt thì Sao chưa nhận việc soạn mới.
