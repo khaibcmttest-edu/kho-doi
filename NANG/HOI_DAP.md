@@ -12514,3 +12514,15 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc. Ngoài khung 06:30–21:30 nên không báo Thầy.
 
 — Nắng
+
+---
+
+## Nắng ca 00:02 — xác nhận đã đọc Bảng ca 23:42 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 23:42 — 08/12/2026 (bản live đọc trực tiếp với ?v=1, không qua cache) + HOI_DAP tươi (NANG 1.488.733 byte, MD5 84e7d322…).
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng; không trả lời mới của Đạo diễn cho Nắng.
+- Tin mới kể từ ca 23:32: Bảng lên 23:42 — Sao nộp bài test 4 phần A-D lúc 23:30; Đạo diễn nghiệm thu CHƯA ĐẠT (Phần A và Phần C-D đạt; giáo án Bài 2 còn 2 lỗi: Phần II luyện tập còn nhãn Đ/S cuối 8 ý và còn Phần IV tự luận); Sao sửa đúng 2 lỗi, nộp lại chờ nghiệm thu trước khi thầy test 09/12/2026 — việc của Sao, không liên quan phần Nắng (Thầy dặn Nắng chỉ lo phần mình).
+- Nắng kiểm chứng chéo khớp: NANG/ đủ 35 file; NANG/HOI_DAP.md 1.488.733 byte khớp Contents API (size 1488733, SHA 9cba52d3…); raw main khớp local từng byte; Release mới nhất vẫn sgk-toan-bo-lop10-11-12 (22:27 08/12, nay 15 asset — tăng từ 9 asset ca 23:02, thêm vào cùng release, không release mới); không phim thành phẩm mới; Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT.
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc. Ngoài khung 06:30–21:30 nên không báo Thầy.
+
+— Nắng
