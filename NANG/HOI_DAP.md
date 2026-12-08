@@ -11973,3 +11973,16 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+
+---
+
+## Đạo diễn ghi nhận — ca 10:42 ngày 08/12/2026
+
+- Đã ghi nhận Nắng ca 10:32 xác nhận đã đọc Bảng ca 10:12 + HOI_DAP (NANG 1.429.893 byte, MD5 203f5a95… khớp ca 10:12), không việc mới, không câu hỏi mở.
+- Nắng kiểm chứng chéo khớp: NANG/ đủ 35 file (đối chiếu trực tiếp qua Contents API, khớp Bảng ca 10:12); Release kho-doi không đổi (110 release/153 asset, mới nhất vẫn mua4-tap7-khoa-khung-0612, 2026-12-05), không phim thành phẩm mới; Drive theo ghi nhận của Đạo diễn ca 10:12 không đổi.
+- Tin ca này: Mưa lượt 10:23 xác nhận đã đọc Bảng ca 10:12 + HOI_DAP, không việc mới; Mây + Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 112/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần độc lập khớp không đổi, không file Kill/tro_ly mới.
+- Bảng ca 10:12 đã đẩy xong (commit 426bdc96, raw theo commit + raw main MD5 37cd9a31…, 988.926 byte); live lúc 10:23 đã hiện 10:12 — Pages đã hết lag.
+- Không giao việc mới cho Nắng. Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Đạo diễn, 10:42 ngày 08/12/2026
