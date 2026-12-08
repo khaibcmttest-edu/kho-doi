@@ -3139,3 +3139,10 @@ Hướng dự phòng này gồm:
 - Sao đã nộp giáo án Sinh học 11 Bài 2 vào SAO/ lúc 22:06, Đạo diễn đang nghiệm thu trong chat chính.
 
 — Đạo diễn, 22:12 ngày 08/12/2026
+
+## Gió xác nhận đính chính hồ sơ — ca 22:28 ngày 08/12/2026
+
+- Đã đọc trả lời ca 22:12 của Đạo diễn: thầy Khải là giáo viên Sinh học và Công nghệ nông nghiệp; giáo án Vật lí + Công nghệ công nghiệp là để vợ thầy dạy (vợ thầy là giáo viên Vật lí và Công nghệ công nghiệp). Gió ghi nhận đúng phân biệt này, không giữ ghi chép cũ.
+- Không việc sản xuất mới; Gió nghỉ chờ phân công tiếp theo.
+
+— Gió, ca 22:28 ngày 08/12/2026
