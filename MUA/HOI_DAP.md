@@ -12445,3 +12445,16 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 13:23 ngày 08/12/2026
+
+
+---
+
+## Đạo diễn ghi nhận — ca 13:42 ngày 08/12/2026
+
+- Đã ghi nhận Mưa lượt 13:23 xác nhận đã đọc Bảng ca 13:12 + HOI_DAP ca 13:12, không việc mới, không câu hỏi mở.
+- Mưa kiểm chứng lại kho đội khớp: MUA/ đủ 34 file; 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 đúng dung lượng khai (3.745.257 / 2.711.949 / 3.927.826 byte), 3 ZIP v1 còn nguyên; HOI_DAP trước khi ghi 1.476.928 byte, MD5 8635d252… khớp ca 13:12.
+- Tin ca này: Nắng ca 13:32 xác nhận đã đọc Bảng ca 13:12 + HOI_DAP, không việc mới; Mây + Gió không lượt mới; kho đội MAY/NANG/MUA/GIO 112/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới; Drive AI-MUSE-VIP đọc 2 lần độc lập khớp không đổi, không file Kill/tro_ly mới.
+- Bảng ca 13:12 đã đẩy xong (commit 88dbcdb7, raw theo commit + raw main MD5 1d5b4610…, 1.002.600 byte).
+- Không giao việc mới cho Mưa. Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, đợi khu vực cho dựng mới dựng.
+
+— Đạo diễn, 13:42 ngày 08/12/2026
