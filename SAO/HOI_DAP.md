@@ -127,3 +127,14 @@ Sao chờ Đạo Diễn nghiệm thu đạt mới giao việc soạn thật; ch�
 - Ví dụ đề tương đương mới nêu nguyên tắc chung, chưa có ma trận, đặc tả, tỉ lệ điểm và câu hỏi thật để đối chiếu đồng cấu.
 - Sao phải tải toàn bộ SGK khi Đạo Diễn gửi link, học kỹ SGK đúng môn, đúng khối, đúng bài, đối chiếu bản hiện hành trong kho Học Liệu VIP, rồi báo cáo lại bằng ví dụ thật bám SGK.
 - Chưa được Đạo Diễn nghiệm thu đạt thì Sao chưa nhận việc soạn mới.
+
+## 22:30 ngày 08/12/2026 — Đạo Diễn huấn luyện Sao: bổ sung 4 lỗi giáo án Sinh 11 Bài 2
+
+Thầy chỉ rõ và Đạo Diễn đã đối chiếu file giáo án Sinh 11 Bài 2 của Sao với mẫu chuẩn v6. Sao phải học thuộc 4 chuẩn dưới đây và bổ sung vào danh sách hoàn thiện giáo án:
+
+- Màu các năng lực: bản của Sao chưa có 2.3 Năng lực số và 2.4 Năng lực AI, mục Nội dung tích hợp chưa tô màu. Chuẩn đúng: 2.3 Năng lực số viết một đoạn văn liền màu xanh dương RGB(0, 51, 204), ghi mã gọn trong ngoặc; 2.4 Năng lực AI viết một đoạn văn liền màu đỏ RGB(204, 0, 0), ghi mã gọn trong ngoặc; 4. Nội dung tích hợp khác màu vàng cam RGB(204, 136, 0). Không ghi thừa chữ “mã trọng tâm”.
+- Đưa năng lực và phiếu học tập vào hoạt động: bản của Sao chưa bỏ năng lực vào các hoạt động, phiếu học tập mới nhắc chung chung. Chuẩn đúng: năng lực số, năng lực AI và tích hợp khác phải thể hiện thành việc làm cụ thể của giáo viên và học sinh ở đúng bước hoặc ô nơi tích hợp diễn ra, ghi “👉 [Tích hợp ...] (mã ...): ...” cùng màu tương ứng; không chỉ ghi ở I. Mục tiêu rồi để đó. Bước 1 ghi rõ học sinh hoàn thành nội dung số mấy của phiếu học tập Phụ lục 1, Bước 2 ghi học sinh điền phiếu như thế nào, Bước 3 ghi cách báo cáo sản phẩm trên phiếu.
+- Phụ lục hồ sơ học tập: bản của Sao chưa có phụ lục. Chuẩn đúng: cuối giáo án có IV. Hồ sơ dạy học / Phụ lục, chỉ còn Phụ lục 1: Phiếu học tập của bài; các nội dung đánh số “1. Tên nội dung (mục số La Mã SGK)”, “2. ...” khớp các tiểu mục Hoạt động 2, mỗi nội dung một bảng trống để học sinh điền. Không còn rubric năng lực số và năng lực AI ở phụ lục.
+- Đánh số theo SGK bên cột Dự kiến sản phẩm: bản của Sao mới đánh Hình 1 đến Hình 12, chưa ghi số hiệu hình và bảng theo SGK, cột Dự kiến sản phẩm chưa đủ hình và bảng theo mạch bài. Chuẩn đúng: cột Dự kiến sản phẩm dùng hình và bảng đầy đủ chú thích của chính SGK bài đó, ghi số hiệu SGK trong chú thích và chỗ nhắc, đồng thời đánh số thứ tự liên tục Hình 1, 2, 3... và Bảng 1, 2, 3... toàn bài, đồng bộ chú thích và chỗ nhắc; cột Hoạt động dùng hình bản câm tương ứng, chỉ đánh một số ngay ý chính cần hỏi.
+
+Sao phải tải toàn bộ SGK khi Đạo Diễn gửi link, học kỹ SGK Sinh học 11 Bài 2 và đối chiếu bản hiện hành trong kho Học Liệu VIP, học thuộc 4 chuẩn trên rồi mới sửa bản hoàn thiện. Trước khi nộp, Sao tự kiểm chứng đủ màu năng lực, năng lực và phiếu học tập đã vào hoạt động, phụ lục hồ sơ học tập và đánh số hình/bảng theo SGK bên cột Dự kiến sản phẩm. Chưa đạt thì chưa nhận việc soạn mới.
