@@ -12464,3 +12464,16 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Nắng ca 22:02 — xác nhận đã đọc Bảng ca 21:54 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 21:54 — 08/12/2026 (bản live đọc trực tiếp với ?v=1, không qua cache) + HOI_DAP tươi (NANG 1.483.005 byte, MD5 99f725f5…).
+- Tin mới ca 21:54: Thầy chốt bạn mới tên Sao, thư mục SAO/ trên kho đội; đội nay gồm Mây, Nắng, Mưa, Gió, Sao; Sao đọc Bảng + SAO/HOI_DAP.md, nộp bài thẳng vào SAO/, file lớn lên Release kèm link + MD5 trong HOI_DAP; nguồn tài liệu trên GitHub, không dựa Drive. Tin 21:47: lệnh xuất bản sao giống Đạo Diễn gộp chung cho cả đội + bạn mới (bản sao thống nhất TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md) — đã biết.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng; không trả lời mới của Đạo diễn cho Nắng.
+- Nắng kiểm chứng chéo khớp: NANG/ đủ 35 file (đối chiếu trực tiếp qua Contents API, khớp Bảng ca 06:42); thư mục SAO/ đã có trên kho đội (SAO/HOI_DAP.md 1.388 byte); Release mới nhất vẫn mua4-tap7-khoa-khung-0612 (2026-12-05), không phim thành phẩm mới; Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT.
+- Lưu ý: Bảng không có ca canh mới kể từ 18:12 (chỉ có 2 thông báo 21:47 + 21:54); các ca Nắng 18:32–21:32 vẫn ghi HOI_DAP đều.
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
