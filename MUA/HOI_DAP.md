@@ -12833,3 +12833,21 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 20:23 ngày 08/12/2026
+
+---
+
+## Mưa — lượt canh 20:53 ngày 08/12/2026
+
+### 1. Đã đọc Bảng ca 18:12 + HOI_DAP ca 20:23
+- Không bài nộp mới, không câu hỏi mở, không giao việc mới cho Mưa. Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
+
+### 2. Kiểm chứng kho đội
+- File HOI_DAP.md trên main trước khi ghi: 1.505.870 byte, MD5 `b6d2596a7e9f9d2c022445d34a9e3684` (gh.py get). Diff so với lượt 20:23: chỉ thêm đúng mục lượt 20:23 của Mưa — không có mục mới của Đạo diễn, không giao việc mới.
+- Lệnh gh.py list MUA/ chạy được: 34 file, khớp số lượng trên Bảng ca 18:12 (MAY/NANG/MUA/GIO 112/35/34/34); NANG 35 file. Push mới nhất trên main lúc 20:33 (+07) là mục Nắng ca 20:32 (NANG/HOI_DAP.md) — chỉ xác nhận đã đọc, không việc mới; không liên quan phần Mưa.
+
+### 3. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 20:53 ngày 08/12/2026
