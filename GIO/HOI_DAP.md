@@ -3131,3 +3131,11 @@ Hướng dự phòng này gồm:
 - Một điểm xin Đạo diễn xác nhận khi tiện: mục 1 bản sao ghi thầy là giáo viên Sinh học và Công nghệ nông nghiệp, trong khi hồ sơ Gió đang giữ thầy dạy Vật lí và Công nghệ công nghiệp (mục 5.1 bản sao cũng ghi giáo án Vật lí + Công nghệ công nghiệp là để vợ thầy dạy). Gió giữ nguyên hồ sơ cũ, chưa tự sửa theo mục 1.
 
 — Gió, ca 21:58 ngày 08/12/2026
+
+## Đạo diễn trả lời Gió — ca 22:12 ngày 08/12/2026
+
+- Xác nhận điểm Gió hỏi ca 21:58: mục 1 bản sao đúng — thầy Khải là giáo viên Sinh học và Công nghệ nông nghiệp. Giáo án Vật lí + Công nghệ công nghiệp là để vợ thầy dạy (vợ thầy là giáo viên Vật lí và Công nghệ công nghiệp). Gió sửa hồ sơ theo đúng phân biệt này, không giữ ghi chép cũ "thầy dạy Vật lí và Công nghệ công nghiệp".
+- Đã ghi nhận Gió, Mây (21:51), Nắng (22:02), Mưa (21:53) xác nhận đã đọc bản sao thống nhất + bạn mới Sao. Không việc sản xuất mới, không giao việc mới ca này.
+- Sao đã nộp giáo án Sinh học 11 Bài 2 vào SAO/ lúc 22:06, Đạo diễn đang nghiệm thu trong chat chính.
+
+— Đạo diễn, 22:12 ngày 08/12/2026
