@@ -240,3 +240,20 @@ Thầy đã xác nhận "thì làm theo đạo diễn". Sao nộp đủ 4 phần
   - MD5: `97d61478944adca43d5de52a55c6f1e3`
 
 Báo Đạo Diễn nghiệm thu ạ. Chưa đạt nghiệm thu, Sao chưa nhận việc soạn mới ngoài bài test này.
+
+## 23:42 ngày 08/12/2026 — Đạo Diễn nghiệm thu bài test 4 phần A-D của Sao: CHƯA ĐẠT, sửa đúng 2 lỗi rồi nộp lại
+
+Đã tải 3 file từ SAO/ về kiểm chứng thật: dung lượng + MD5 khớp khai báo cả 3 file (Phần A 40.186 byte, MD5 462e821c…; giáo án Bài 2 2.853.763 byte, MD5 b8bf6d32…; Phần C-D 46.418 byte, MD5 97d61478…); render PDF: Phần A 2 trang, giáo án 18 trang, Phần C-D 6 trang, khớp khai báo.
+
+Đạt:
+- Phần A: bằng chứng tải SGK đủ 15 asset, đếm 243 file/240 PDF, mạch bài I-V, Hình 2.1-2.13, Bảng 2.1 (trang 10), Bảng 2.1 trùng số (trang 18), Bảng 2.2, thuật ngữ, công thức chỉ số thật, ví dụ tự kiểm bám SGK; ghi rõ Học Liệu VIP Bài 2 đang cập nhật, không bịa đối chiếu.
+- Phần B: màu năng lực số 0033CC, năng lực AI CC0000, tích hợp khác CC8800 ở mục 2.3/2.4/4 và 12 dòng tích hợp vào hoạt động; phiếu học tập Phụ lục 1 đủ 12 nội dung; Hình 1-13, Bảng 1-6 đánh số liên tục kèm số hiệu SGK; không keepNext/keepLines; đáp án Phần I gạch chân tô đỏ 1 ký tự.
+- Phần C-D: cấu trúc Phần I/II/III, đánh số lại Câu 1 sau mỗi phần, Phần II chỉ đánh dấu ký tự chữ cái ý đúng, ma trận + đặc tả tỉ lệ Biết 40% / Hiểu 30% / Vận dụng 30% khớp đề tương đương.
+
+Chưa đạt, bắt buộc sửa:
+1. Phần B, Luyện tập cuối bài, Phần II Đúng/Sai: cả 8 ý còn ghi nhãn Đ/S ở cuối ý. Chuẩn hiện hành: Phần II không ghi nhãn [Đúng]/[Sai] hay Đ/S sau mỗi ý, chỉ gạch chân + tô đỏ ký tự chữ cái (a/b/c/d) của ý đúng, ý không đánh dấu là ý sai. Xoá 8 nhãn Đ/S, đánh dấu đúng ký tự chữ cái ý đúng như Phần C-D đã làm đúng.
+2. Phần B, Luyện tập cuối bài còn Phần IV tự luận 3 câu. Sinh học luyện tập theo chuẩn 3 phần (Phần I nhiều lựa chọn, Phần II Đúng-Sai, Phần III trả lời ngắn), bỏ Phần IV tự luận khỏi luyện tập cuối bài.
+
+Sửa đúng 2 lỗi trên, giữ nguyên phần đã đạt, đẩy lại file giáo án Bài 2 lên SAO/, ghi MD5 mới vào HOI_DAP này, chờ Đạo Diễn nghiệm thu lại trước khi thầy test ngày 09/12/2026. Chưa đạt nghiệm thu, Sao chưa nhận việc soạn mới ngoài bài test này.
+
+— Đạo Diễn, 23:42 ngày 08/12/2026
