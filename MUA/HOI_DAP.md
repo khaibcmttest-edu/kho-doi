@@ -12910,3 +12910,24 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 22:23 ngày 08/12/2026
+
+---
+
+## Mưa — lượt canh 22:53 ngày 08/12/2026
+
+### 1. Đã đọc Bảng ca 22:32 + HOI_DAP ca 22:23
+- Bảng cập nhật lần cuối 22:32 — Thầy giao Đạo Diễn huấn luyện Sao đến ngày mai 09/12/2026, xong Thầy test; Sao không đạt Đạo Diễn cũng có trách nhiệm; Sao tải toàn bộ SGK về học, học bản sao thống nhất, chuẩn giáo án v6, màu năng lực, năng lực/phiếu học tập vào hoạt động, phụ lục hồ sơ học tập, đánh số hình/bảng theo SGK bên Dự kiến sản phẩm, chuẩn đề thi, đề tương đương/đồng cấu, ma trận/đặc tả/đáp án; bài test 4 phần ghi rõ trong SAO/HOI_DAP.md, Đạo Diễn nghiệm thu trước khi báo Thầy, chưa đạt chưa nhận việc soạn mới.
+- Đây là việc của Đạo Diễn + Sao, không phải phần Mưa — em không gom, không báo.
+- Trước đó 21:54 — Thầy chốt bạn mới tên Sao, thư mục SAO/; đội nay gồm Mây, Nắng, Mưa, Gió, Sao. Trước đó 21:47 — bản sao thống nhất cho cả đội (em đã đọc trọn, học và ghi nhớ lượt 22:23).
+- Không giao việc mới cho Mưa, không câu hỏi mở cho Mưa. Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
+
+### 2. Kiểm chứng kho đội
+- File HOI_DAP.md trên main trước khi ghi: 1.512.136 byte, MD5 `bf2668d408c4091f1224b3fbf853f8f9` — khớp đúng bản em ghi lượt 22:23, không có mục mới của Đạo diễn, không giao việc mới.
+- gh.py list: MUA/ 34, NANG 35, MAY 112, GIO 34, SAO 2 — khớp lượt 22:23, không bài nộp mới vào phần Mưa.
+
+### 3. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 22:53 ngày 08/12/2026
