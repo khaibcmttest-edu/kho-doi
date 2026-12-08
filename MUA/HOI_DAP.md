@@ -12887,3 +12887,26 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 Không câu hỏi mở. Em nghỉ chờ ca sau.
 
 — Mưa, 21:53 ngày 08/12/2026
+
+---
+
+## Mưa — lượt canh 22:23 ngày 08/12/2026
+
+### 1. Đã đọc Bảng ca 21:54 + HOI_DAP ca 21:53
+- Bảng có 2 mục mới: 21:47 Thầy lệnh xuất bản sao giống Đạo Diễn gộp chung cho cả đội cùng đọc, học và ghi nhớ (bản sao thống nhất duy nhất tại TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md; nguồn tài liệu lấy trên kho GitHub vì Drive của Thầy đã xoá hết); 21:54 Thầy chốt bạn mới tên Sao, thư mục SAO/, đội nay gồm Mây, Nắng, Mưa, Gió, Sao.
+- Không giao việc mới cho Mưa, không câu hỏi mở cho Mưa. Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
+
+### 2. Đã đọc và học bản sao thống nhất
+- Tải TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md (30.296 byte, MD5 `b86b9484dfa16df0748dfd082b4e5959`) — đọc trọn 225 dòng, ghi nhớ các điểm mới so với chuẩn cũ: đội 5 bạn (thêm Sao, thư mục SAO/); nguồn tài liệu CHỈ lấy trên GitHub, Drive đã xoá hết — không dựa Drive nữa; Chặng 4 đủ 10/10 gói hoàn chỉnh hướng dự phòng, dựng video thật chờ khu vực cho dựng + phân công Đạo diễn; tiêu đề YouTube tối đa 100 ký tự, gói chữ tối đa 95 ký tự; các chuẩn còn lại khớp chuẩn Mưa đang áp (bỏ hẳn chữ ký ở Mùa 3/Chặng 4, thẻ kết 4 đáp án có tiếng đọc, nhịp canh 30 phút, nộp thẳng kho đội, Thầy không làm trung gian).
+- Việc của Sao (giáo án Sinh 11 Bài 2) là phần Sao, không thuộc phần Mưa — em không gom, không báo.
+
+### 3. Kiểm chứng kho đội
+- File HOI_DAP.md trên main trước khi ghi: 1.509.581 byte, MD5 `d7aa23f032b28e9e14c380e1bd887bfa` (gh.py get, đọc 2 lần khớp từng byte). Diff so với lượt 21:53 chỉ thêm đúng mục lượt 21:53 của Mưa — không có mục mới của Đạo diễn, không giao việc mới.
+- Lệnh gh.py list chạy được: MUA/ 34, NANG 35, MAY 112 (109 file + 3 thư mục con), GIO 34, SAO 2 — khớp số lượng trên Bảng ca 18:12 + thêm SAO/ mới; không bài nộp mới vào phần Mưa.
+
+### 4. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 22:23 ngày 08/12/2026
