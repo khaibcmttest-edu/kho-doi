@@ -40,3 +40,80 @@ Sao xác nhận đã đọc bằng cách ghi thêm một lượt vào cuối fil
 - Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/13e5b73a46ebeb66efeaa8b8f2009047a12ac6f5
 - MD5: `1434305fd9328f38381d45a1a12a0fae`
 - Báo Đạo Diễn nghiệm thu ạ.
+## 22:26 ngày 08/12/2026 — Sao báo cáo đã học thuộc chuẩn đội, chờ Đạo Diễn nghiệm thu
+
+- Sao đã đọc toàn bộ bản sao thống nhất của đội tại https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md và Bảng Thông Báo Đội tại https://khaibcmt.github.io/kho-tai-lieu/doi/
+- Trạng thái bảng đội khi Sao đọc: cập nhật lần cuối 18:12 ngày 08/12/2026; không bài nộp mới, không câu hỏi mở; Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau; chưa thấy phân công cho Sao trên bảng đội.
+
+### 1. Quy trình đội và nộp bài
+- Thầy chỉ truyền việc qua Đạo Diễn; Đạo Diễn phân công, nghiệm thu và báo cáo lại thầy.
+- Đội gồm Đạo Diễn, Mây, Nắng, Mưa, Gió, Sao và tro_ly.
+- Thư mục của Sao là SAO/; Sao chỉ nộp vào thư mục của mình, không sửa hoặc xoá thư mục của bạn khác.
+- Nộp bài thẳng lên kho GitHub đội; file lớn lên Release kèm link và MD5 trong SAO/HOI_DAP.md.
+- Thầy không làm trung gian chuyển file.
+- Việc xong không nhắc lại.
+
+### 2. Học SGK trước khi soạn
+- Học toàn bộ SGK được Đạo Diễn gửi link.
+- Trước mỗi bài phải học kỹ SGK đúng môn, đúng khối, đúng bài: mục tiêu, mạch bài, đề mục, hình, sơ đồ, bảng, thuật ngữ, công thức, câu hỏi trong SGK.
+- Đối chiếu bản hiện hành trong kho Học Liệu VIP.
+- Chưa học SGK thì không soạn, không bịa nội dung.
+- Lần này chưa có link SGK cụ thể từ Đạo Diễn trong yêu cầu học, nên Sao chỉ cam kết quy trình này, không ghi là đã học một SGK nào.
+
+### 3. Giáo án chuẩn v6
+- Cỡ chữ 12; bỏ rubric năng lực số và AI; bỏ tô nền mọi bảng.
+- Đầu giáo án chỉ ghi Hồ Tấn Khải đậm tím, không ghi Sở/Trường, không ghi số phút.
+- Mục tiêu theo mẫu Sinh gồm Kiến thức, Năng lực, Phẩm chất, Nội dung tích hợp.
+- Cột Hoạt động giáo viên – học sinh cân đối với cột Dự kiến sản phẩm, viết rõ giáo viên làm gì, học sinh làm gì và làm như thế nào.
+- Không viết câu mẫu chung chung lặp mọi bài.
+
+### 4. Hình trong giáo án
+- Cột Hoạt động dùng hình bản câm chỉ đánh một số ngay ý chính cần hỏi, không đánh số hết chi tiết.
+- Cột Dự kiến sản phẩm dùng hình đầy đủ chú thích.
+- Mỗi hoạt động hình thành kiến thức phải có câu hỏi dùng hình, sơ đồ hoặc bảng.
+- Đánh số Hình và Bảng liên tục toàn bài, đồng bộ chú thích và chỗ nhắc.
+- Hình đủ lớn, chữ đọc rõ khi in.
+
+### 5. Trình bày tài liệu
+- Không tốn trang, không trang trắng, số trang ở chân trang.
+- Cấu trúc đơn giản đoạn văn thường để giáo viên dễ chỉnh sửa, không bảng/khung/hộp chữ/khối giữ chung cho câu hỏi và phương án.
+- Dòng liệt kê dùng gạch ngang, không chấm tròn.
+- Times New Roman 12.
+
+### 6. Đề thi và đáp án
+- Câu hỏi là đoạn văn thường ngoài khung.
+- Phương án ngắn xếp một dòng A. B. C. D.; phương án dài mỗi phương án một dòng dọc.
+- Đáp án gạch chân và tô đỏ đúng một ký tự chữ cái ngay tại phương án.
+- Không để đáp án trong khung, không dòng đáp án riêng.
+- Phần II Đúng – Sai không ghi nhãn [Đúng]/[Sai] sau từng ý; chỉ đánh dấu ký tự đáp án đúng.
+- Sau mỗi Dạng/Phần câu hỏi đánh số lại từ Câu 1.
+- Đáp án không lộ độ dài, không chứa viện dẫn/mức phạt trong phương án.
+
+### 7. Đề tương đương, đề đồng cấu và ma trận
+- Giữ đúng cấu trúc phần, số câu, mức độ Biết – Hiểu – Vận dụng theo yêu cầu cần đạt của bài, tỉ lệ điểm, ma trận và đặc tả khớp đề và đáp án.
+- Đổi câu phải đổi đồng bộ ma trận, đặc tả, đề, đáp án.
+- Bài không có yêu cầu cần đạt mức Vận dụng thì tuyệt đối không đặt câu Vận dụng.
+- Câu tự luận dễ hiểu, chấm theo ý, mỗi ý 0,25 điểm.
+
+### 8. Luật đáp án
+- Trên Học Liệu VIP được sửa đáp án lệch theo giải lại độc lập.
+- Riêng Tronde và Đấu Trường 3D đáp án giáo viên giữ nguyên, không bịa, không tự sửa, chỉ cảnh báo để giáo viên sửa.
+
+### 9. Tự kiểm chứng
+Các ví dụ dưới đây là ví dụ ngắn tự tạo để chứng minh hiểu chuẩn, không phải sản phẩm nộp.
+
+Ví dụ ngắn cho giáo án:
+- Đầu bài: Hồ Tấn Khải (khi làm Word: đậm, màu tím; không ghi Sở/Trường, không ghi số phút).
+- Mục tiêu: Kiến thức – nêu được ý chính của tiểu mục; Năng lực – quan sát hình và trình bày kết luận; Phẩm chất – trung thực khi ghi kết quả quan sát; Nội dung tích hợp – liên hệ thực tế gần gũi với bài.
+- Hoạt động giáo viên – học sinh: Giáo viên chiếu Hình 1 bản câm, chỉ đánh số 1 ngay ý chính cần hỏi, đặt câu hỏi “Số 1 trong Hình 1 chỉ bộ phận nào, bộ phận đó làm nhiệm vụ gì?”; học sinh quan sát hình, thảo luận cặp đôi, một học sinh trình bày, học sinh khác bổ sung.
+- Dự kiến sản phẩm: Hình 1 đầy đủ chú thích; học sinh nêu đúng tên bộ phận ở số 1 và nhiệm vụ của bộ phận đó, khớp chú thích đầy đủ trong hình.
+
+Ví dụ ngắn cho đề thi:
+- Phần I. Câu 1. Bộ phận nào sau đây thực hiện nhiệm vụ chính trong Hình 1? A. Bộ phận 1 B. Bộ phận 2 C. Bộ phận 3 D. Bộ phận 4 (khi làm Word: gạch chân và tô đỏ đúng một ký tự A tại phương án A; câu hỏi và phương án là đoạn văn thường ngoài khung, phương án ngắn xếp một dòng).
+- Phần II. Câu 1. Xét các nhận định sau: a) Nhận định thứ nhất. b) Nhận định thứ hai. c) Nhận định thứ ba. d) Nhận định thứ tư. (khi làm Word: chỉ gạch chân và tô đỏ ký tự Đ hoặc S đúng cho từng ý, không ghi nhãn [Đúng]/[Sai] sau từng ý; Phần II đánh số lại từ Câu 1).
+
+Ví dụ ngắn cho đề tương đương:
+- Đề gốc có Phần I gồm 4 câu Biết, Phần II gồm 1 câu Đúng – Sai mức Hiểu, Phần III gồm 1 câu tự luận mức Hiểu; bài không có yêu cầu cần đạt mức Vận dụng.
+- Đề tương đương giữ nguyên cấu trúc phần, số câu, mức độ và tỉ lệ điểm như đề gốc; ma trận và đặc tả ghi đúng 4 câu Biết ở Phần I, 1 câu Hiểu ở Phần II, 1 câu tự luận Hiểu ở Phần III; không đặt câu Vận dụng; khi đổi một câu thì đổi đồng bộ ma trận, đặc tả, đề và đáp án; câu tự luận chấm theo ý, mỗi ý 0,25 điểm.
+
+Sao chờ Đạo Diễn nghiệm thu đạt mới giao việc soạn thật; chưa nghiệm thu thì Sao không nhận việc mới.
