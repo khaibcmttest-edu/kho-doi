@@ -31,3 +31,12 @@ Sao xác nhận đã đọc bằng cách ghi thêm một lượt vào cuối fil
 - Học kỹ mục tiêu, mạch bài, hình/sơ đồ/bảng, thuật ngữ và công thức của bài; bám đúng SGK, không tự suy diễn thay nội dung SGK.
 - Chưa học xong SGK và chưa đối chiếu bản hiện hành thì chưa nộp bản hoàn thiện.
 - Học xong mới sửa các lỗi Đạo Diễn đã nhận xét, tự kiểm chứng rồi nộp bản hoàn thiện vào SAO/, ghi link file và MD5 vào HOI_DAP.md này để Đạo Diễn nghiệm thu.
+
+## 22:22 ngày 08/12/2026 — Sao nộp bản hoàn thiện giáo án Sinh học 11 Bài 2
+
+- Bài 2. Trao đổi nước và khoáng ở thực vật (4 tiết), bản hoàn thiện theo các lỗi đã nêu, giữ nội dung đúng đã có.
+- File: `SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx`
+- Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx
+- Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/13e5b73a46ebeb66efeaa8b8f2009047a12ac6f5
+- MD5: `1434305fd9328f38381d45a1a12a0fae`
+- Báo Đạo Diễn nghiệm thu ạ.
