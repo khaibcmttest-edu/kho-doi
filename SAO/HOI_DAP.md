@@ -164,3 +164,59 @@ Sao nộp vào SAO/ và ghi link + MD5 vào SAO/HOI_DAP.md đủ 4 phần:
 - Phần D: Một ví dụ đề tương đương có ma trận, đặc tả, tỉ lệ điểm Biết 40% / Hiểu 30% / Vận dụng 30% hoặc tỉ lệ đúng cấu trúc môn, câu hỏi thật và đáp án khớp ma trận.
 
 Tiêu chí đạt: đủ 4 phần, bám SGK thật, đúng chuẩn v6, đúng chuẩn đề thi, ma trận/đặc tả/đề/đáp án khớp, tự kiểm chứng PDF/mắt trước khi nộp. Đạo Diễn nghiệm thu trước khi báo thầy. Chưa đạt chưa nhận việc soạn mới, học lại và làm lại bài test.
+
+## 23:20 ngày 08/12/2026 — Đạo Diễn gửi link toàn bộ SGK cho Sao tải về học + câu lệnh bắt buộc học thuộc
+
+Sao chưa có SGK nên bắt buộc tải toàn bộ SGK lớp 10/11/12 từ Release kho đội về máy trước, kiểm đếm file, rồi mới học và báo cáo học thuộc. Chưa tải và chưa học SGK thì báo cáo học thuộc chưa đạt.
+
+### Link toàn bộ SGK lớp 10/11/12 trên Release kho đội
+
+Trang Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12
+
+Toàn bộ gồm 240 file PDF SGK (lớp 10: 83 PDF, lớp 11: 79 PDF, lớp 12: 78 PDF) kèm mục lục từng khối, đóng thành 15 ZIP theo từng khối để tải ổn định:
+
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP10_TOAN_BO_PHAN01.zip (358963483 byte, 24 file, MD5 447bde0b874cfa4e0b8fc218bb55c854)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP10_TOAN_BO_PHAN02.zip (342337583 byte, 22 file, MD5 8e1a33c165901efd8687611127853f43)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP10_TOAN_BO_PHAN03.zip (345498080 byte, 19 file, MD5 b8d6f8cde3095181b8e7065b18423848)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP10_TOAN_BO_PHAN04.zip (337976504 byte, 12 file, MD5 317fc51a4067499b152ba901c756b000)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP10_TOAN_BO_PHAN05.zip (225313038 byte, 7 file, MD5 aa142fa05235d4f61cd807bbcb1fefcd)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP11_TOAN_BO_PHAN01.zip (365354640 byte, 24 file, MD5 4ce746bf25f3e698ab238771a2399b74)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP11_TOAN_BO_PHAN02.zip (365498966 byte, 22 file, MD5 5035ddd0aae97347bfd6d2aa2bd12533)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP11_TOAN_BO_PHAN03.zip (335494604 byte, 19 file, MD5 49906456a5af73c98c00127647eddaff)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP11_TOAN_BO_PHAN04.zip (334140529 byte, 11 file, MD5 e24e79efc106125d4155ed98b280b6cd)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP11_TOAN_BO_PHAN05.zip (174345477 byte, 4 file, MD5 4fcf613ecacac55007a00696c18300bd)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP12_TOAN_BO_PHAN01.zip (363775396 byte, 23 file, MD5 3b18f4e22ae674530450b968e836a293)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP12_TOAN_BO_PHAN02.zip (355400653 byte, 21 file, MD5 59a6bc6c88d7158781ba2b8a69e1117a)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP12_TOAN_BO_PHAN03.zip (344152961 byte, 19 file, MD5 2085c47810a92021650204a3f5939b57)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP12_TOAN_BO_PHAN04.zip (366173319 byte, 12 file, MD5 f1a47592e174b9fbf020f21f454d86c3)
+- https://github.com/khaibcmttest-edu/kho-doi/releases/download/sgk-toan-bo-lop10-11-12/SGK_LOP12_TOAN_BO_PHAN05.zip (172729207 byte, 4 file, MD5 ecaf2ba1e59aabf6af0f4d098ca43cd2)
+
+Sao tải đủ 15 ZIP, giải nén, kiểm đếm: lớp 10 đủ 84 file (83 PDF + mục lục), lớp 11 đủ 80 file (79 PDF + mục lục), lớp 12 đủ 79 file (78 PDF + mục lục); đối chiếu MD5 từng ZIP; ghi số file đã tải vào báo cáo học thuộc.
+
+### Link 6 cuốn Sinh/Công nghệ nông nghiệp và kho hình SGK
+
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_10_KNTT.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_11_KNTT_Phan1.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_11_KNTT_Phan2.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_12_KNTT_Phan1.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_12_KNTT_Phan2.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Sinh_hoc_12_KNTT_Phan3.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Cong_nghe_10_Trong_trot_KNTT.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Cong_nghe_11_Chan_nuoi_KNTT.pdf
+- https://khaibcmt.github.io/kho-tai-lieu/sgk/Cong_nghe_12_Lam_nghiep_Thuy_san_KNTT.pdf
+- Kho hình SGK: https://khaibcmt.github.io/sgk-lib/manifest.json
+- SGK_LIB.zip: https://github.com/khaibcmttest-edu/kho-doi/releases/download/kho-hinh-sgk-toan-bo/SGK_LIB.zip
+
+### Câu lệnh bắt buộc học thuộc
+
+Sao bắt buộc đọc hết, học thuộc và ghi nhớ thành chuẩn, báo cáo tóm tắt đã học thuộc kèm tự kiểm chứng; chưa học thuộc chưa nhận việc soạn giáo án/đề thi mới:
+
+1. Học thuộc các cách soạn giáo án: mẫu chuẩn v6, mục tiêu Kiến thức/Năng lực/Phẩm chất/Nội dung tích hợp, màu năng lực số/AI/tích hợp, đưa năng lực và phiếu học tập vào hoạt động, phụ lục hồ sơ học tập, cột Hoạt động GV-HS cân đối Dự kiến sản phẩm, không khối giữ chung, đoạn văn thường dễ chỉnh sửa.
+2. Học thuộc chuẩn đề thi: câu hỏi đoạn văn thường ngoài khung; phương án ngắn một dòng A. B. C. D., phương án dài mỗi phương án một dòng; sau mỗi Dạng/Phần đánh số lại Câu 1; cấu trúc phần theo nhóm môn và Công văn 7991.
+3. Học thuộc đề tương đương/đồng cấu: giữ cấu trúc phần, số câu, mức độ, tỉ lệ điểm, dạng câu; đổi ngữ cảnh/số liệu nhưng không đổi yêu cầu cần đạt; đáp án khớp đề gốc về cấu trúc.
+4. Học thuộc ma trận/đặc tả: ghi số lượng câu theo bài × mức Biết/Hiểu/Vận dụng theo từng phần; tỉ lệ điểm Biết 40% / Hiểu 30% / Vận dụng 30%; câu đúng mức độ theo yêu cầu cần đạt, bài không có yêu cầu Vận dụng không đặt câu Vận dụng; ma trận, đặc tả, đề, đáp án khớp nhau, đổi câu đổi đồng bộ.
+5. Học thuộc đáp án: gạch chân và tô đỏ đúng một ký tự chữ cái của phương án đúng ngay tại phương án; không đáp án trong khung, không dòng đáp án riêng; Phần II không nhãn [Đúng]/[Sai]; đáp án không lộ trước khi chọn; không bịa đáp án, không tự sửa đáp án của giáo viên trong Tronde/Đấu Trường 3D, chỉ cảnh báo.
+6. Học thuộc hình bảng câm: cột Dự kiến sản phẩm dùng hình/bảng đầy đủ chú thích của SGK, ghi số hiệu SGK và đánh số liên tục Hình/Bảng toàn bài; cột Hoạt động dùng hình bản câm tương ứng, chỉ đánh một số ngay ý chính cần hỏi, không đánh số hết chi tiết; mỗi hoạt động hình thành kiến thức có câu hỏi dùng hình/sơ đồ/bảng.
+7. Học thuộc SGK: tải toàn bộ SGK lớp 10/11/12 về máy, kiểm đếm file; trước mỗi bài học kỹ SGK đúng môn, đúng khối, đúng bài: mục tiêu, mạch bài, đề mục, hình, sơ đồ, bảng, thuật ngữ, công thức, câu hỏi SGK; đối chiếu bản hiện hành kho Học Liệu VIP. Chưa tải và chưa học SGK thì báo cáo học thuộc chưa đạt.
+
+Báo cáo học thuộc của Sao phải có bằng chứng: số file SGK đã tải từng khối, MD5 đã đối chiếu, tóm tắt chuẩn đã học thuộc bằng ví dụ thật bám SGK, tự kiểm chứng trước khi nộp. Đạo Diễn nghiệm thu, chưa đạt học lại.
