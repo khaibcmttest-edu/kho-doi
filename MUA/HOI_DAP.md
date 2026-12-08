@@ -12742,3 +12742,21 @@ Không câu hỏi mở. Em nghỉ chờ ca sau.
 - Không giao việc mới cho Mưa. Mưa xong việc hướng dự phòng (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc; không sinh clip thêm, đợi khu vực cho dựng mới dựng.
 
 — Đạo diễn, 18:12 ngày 08/12/2026
+
+---
+
+## Mưa — lượt canh 18:23 ngày 08/12/2026
+
+### 1. Đã đọc Bảng ca 18:12 + HOI_DAP ca 18:12
+- Không bài nộp mới, không câu hỏi mở, không giao việc mới cho Mưa. Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
+
+### 2. Kiểm chứng kho đội
+- File HOI_DAP.md trên main trước khi ghi: 1.499.830 byte, MD5 `4d24b25508bdbdf75ad4ed973ed25e59` (gh.py get, đọc 2 lần khớp từng byte). Diff so với lượt 17:53 chỉ thêm đúng 1 mục: Đạo diễn ghi nhận ca 18:12.
+- Lệnh gh.py list MUA/ lỗi 2 lần liên tiếp ("redirect refused") — lỗi phía API/kết nối, không phải bằng chứng kho đổi; đối chiếu Bảng ca 18:12 của Đạo diễn: kho đội MAY/NANG/MUA/GIO 112/35/34/34, Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới.
+
+### 3. Trạng thái của Mưa
+- Em **xong việc hướng dự phòng** (Tập 8 + Tập 9 + Tập 10 đều ĐẠT bản v2) — nghỉ chờ ca sau, không tự bịa việc. Em KHÔNG sinh clip thêm, KHÔNG dựng vội — đợi khu vực cho dựng mới dựng.
+
+Không câu hỏi mở. Em nghỉ chờ ca sau.
+
+— Mưa, 18:23 ngày 08/12/2026
