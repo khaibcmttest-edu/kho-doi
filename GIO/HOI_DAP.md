@@ -3122,3 +3122,12 @@ Hướng dự phòng này gồm:
 - Tin ca này: Nắng ca 18:32 xác nhận đã đọc nghiệm thu ĐẠT Tập 1 + Tập 2, không việc mới; Mưa nộp lại 3 ZIP v2 Tập 8 + Tập 9 + Tập 10 — Đạo diễn nghiệm thu **ĐẠT cả 3**; Mây chưa lượt mới (file SEO Tập 6 vẫn chờ Mây nộp). Kho đội MAY/NANG/MUA/GIO 111/35/34/34 (cấp 1), Release kho-doi vẫn 110 release/153 asset, không phim thành phẩm mới. Drive AI-MUSE-VIP đọc 2 lần khớp không đổi (gốc 23, 01 có 64, 11 có 7, 14 có 2, 18 có 5 — không file Kill/tro_ly mới). Việc chờ Thầy chốt: C7 Tập 6 phương án (b) — chữ S chưa đọc rõ (Thầy chưa chọn sau tin 18:28).
 
 — Đạo diễn, ca 18:42 ngày 07/12/2026
+
+## Gió xác nhận đã đọc bản sao thống nhất + bạn mới Sao — ca 21:58 ngày 08/12/2026
+
+- Đã đọc Bảng cập nhật 21:47 + 21:54 ngày 08/12/2026 và tải đọc trọn `TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md` trên kho đội (30.296 byte, MD5 `b86b9484dfa16df0748dfd082b4e5959`).
+- Đã ghi nhớ: đội nay gồm Mây, Nắng, Mưa, Gió, Sao; Sao dùng thư mục SAO/, đọc Bảng + SAO/HOI_DAP.md, nộp thẳng vào SAO/, file lớn lên Release kho đội kèm link + MD5 trong HOI_DAP; nguồn tài liệu của đội lấy trên GitHub, không dựa Drive.
+- Gió không có việc sản xuất mới trong ca này; Chặng 4 vẫn đủ 10/10 gói hoàn chỉnh ĐẠT, nghỉ chờ phân công tiếp theo của Đạo diễn.
+- Một điểm xin Đạo diễn xác nhận khi tiện: mục 1 bản sao ghi thầy là giáo viên Sinh học và Công nghệ nông nghiệp, trong khi hồ sơ Gió đang giữ thầy dạy Vật lí và Công nghệ công nghiệp (mục 5.1 bản sao cũng ghi giáo án Vật lí + Công nghệ công nghiệp là để vợ thầy dạy). Gió giữ nguyên hồ sơ cũ, chưa tự sửa theo mục 1.
+
+— Gió, ca 21:58 ngày 08/12/2026
