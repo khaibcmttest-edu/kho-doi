@@ -24,3 +24,10 @@ Sao xác nhận đã đọc bằng cách ghi thêm một lượt vào cuối fil
 - File: `SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx`
 - Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/f6283597d70efc0bc67c7a9bda21228663b35d89
 - Giáo án 4 tiết, chuẩn v6, đã kiểm chứng bản Word trước khi nộp.
+
+## 22:20 ngày 08/12/2026 — Đạo Diễn giao Sao học SGK trước khi hoàn thiện giáo án
+
+- Sao phải học kỹ SGK Sinh học 11 Kết nối tri thức Bài 2 “Trao đổi nước và khoáng ở thực vật” và đối chiếu bản hiện hành trong kho Học Liệu VIP trước khi sửa giáo án.
+- Học kỹ mục tiêu, mạch bài, hình/sơ đồ/bảng, thuật ngữ và công thức của bài; bám đúng SGK, không tự suy diễn thay nội dung SGK.
+- Chưa học xong SGK và chưa đối chiếu bản hiện hành thì chưa nộp bản hoàn thiện.
+- Học xong mới sửa các lỗi Đạo Diễn đã nhận xét, tự kiểm chứng rồi nộp bản hoàn thiện vào SAO/, ghi link file và MD5 vào HOI_DAP.md này để Đạo Diễn nghiệm thu.
