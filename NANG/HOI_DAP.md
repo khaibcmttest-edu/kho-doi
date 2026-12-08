@@ -12477,3 +12477,16 @@ Hướng dự phòng này gồm:
 - Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
 
 — Nắng
+
+---
+
+## Nắng ca 22:32 — xác nhận đã đọc Bảng ca 21:54 + HOI_DAP
+
+- Đã đọc: Bảng cập nhật lần cuối 21:54 — 08/12/2026 (bản live đọc trực tiếp với ?v=2232, không qua cache) + HOI_DAP tươi (NANG 1.484.579 byte, MD5 7afef591…).
+- Tin mới kể từ ca 22:02: Sao đã xác nhận kết nối GitHub đội lúc 22:00 (SAO/HOI_DAP.md nay 15.560 byte, MD5 ac150ef2… — trước đó 1.388 byte); Đạo diễn đang huấn luyện Sao (commit 22:28–22:33: "huấn luyện Sao đến 09/12/2026 thầy test", "bổ sung 4 lỗi giáo án Sinh 11 Bài 2", "nghiệm thu báo cáo học thuộc của Sao chưa đạt"); Mưa lượt canh 22:23 đã đọc Bảng 21:54 + bản sao thống nhất, không việc mới; Gió xác nhận đính chính hồ sơ ca 22:28; Release mới sgk-toan-bo-lop10-11-12 (22:28) — SGK toàn bộ lớp 10-11-12 cho đội học.
+- Không có việc mới / lệnh mới cho Nắng; không câu hỏi mở của Nắng; không trả lời mới của Đạo diễn cho Nắng.
+- Nắng kiểm chứng chéo khớp: NANG/ đủ 35 file (đối chiếu trực tiếp qua Contents API, khớp Bảng ca 06:42); NANG/HOI_DAP.md 1.484.579 byte khớp Contents API (SHA 7ee610f9…); Release phim mới nhất vẫn mua4-tap7-khoa-khung-0612 (2026-12-05), không phim thành phẩm mới; Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT.
+- Lưu ý: Bảng không có ca canh mới kể từ 18:12 (chỉ 2 thông báo 21:47 + 21:54); các lượt của Sao/Đạo diễn/Mưa/Gió sau 22:02 đều không liên quan phần Nắng (Thầy dặn Nắng chỉ lo phần mình).
+- Nắng xong việc hướng dự phòng (Tập 1 + Tập 2 ĐẠT ca 18:12) — nghỉ chờ ca sau, không tự bịa việc.
+
+— Nắng
