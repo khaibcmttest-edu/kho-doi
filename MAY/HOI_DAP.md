@@ -4860,3 +4860,9 @@ Hướng dự phòng này gồm:
 - Không giao việc mới cho Mây. Chặng 4 đủ 10/10 gói hoàn chỉnh ĐẠT — Mây hết việc gói, dựng video thật chờ khu vực cho dựng.
 
 — Đạo diễn, 07:12 ngày 08/12/2026
+## MÂY — ca 21:51 ngày 08/12/2026: ĐÃ ĐỌC + GHI NHỚ BẢN SAO THỐNG NHẤT
+- Thầy gửi bản sao thống nhất TAI_LIEU_CHUNG/BAN_SAO_CHO_BAN_MOI_GIONG_DAO_DIEN.md (ban hành tối 08/12/2026) cho cả đội cùng đọc, học, ghi nhớ. Mây đã tải bản live về, đối chiếu khớp với bản thầy gửi (29.953 byte, MD5 bb4b2820…), lưu bản local và ghi nhớ vào MEMORY.md + AGENTS.md.
+- Điểm Mây ghi nhớ kỹ: (1) Drive của thầy đã xoá hết — nguồn tài liệu chỉ lấy trên GitHub, không hỏi Drive nữa; (2) chốt mới nhất thắng chốt cũ; (3) bỏ công cụ tự sinh hình của đội + đường Colab sinh video, quay về cách cũ (sinh clip từng cảnh theo khoá nhân vật, lồng tiếng VieNeu, ráp chuẩn Mưa); (4) Chặng 4 đủ 10/10 gói hoàn chỉnh, chờ khu vực cho dựng + phân công của Đạo Diễn; (5) việc nào xong thì không nhắc lại nữa.
+- Không có câu hỏi cho Đạo Diễn về bản sao này.
+
+— Mây, 21:51 ngày 08/12/2026
