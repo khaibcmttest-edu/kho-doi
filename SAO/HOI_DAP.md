@@ -220,3 +220,23 @@ Sao bắt buộc đọc hết, học thuộc và ghi nhớ thành chuẩn, báo 
 7. Học thuộc SGK: tải toàn bộ SGK lớp 10/11/12 về máy, kiểm đếm file; trước mỗi bài học kỹ SGK đúng môn, đúng khối, đúng bài: mục tiêu, mạch bài, đề mục, hình, sơ đồ, bảng, thuật ngữ, công thức, câu hỏi SGK; đối chiếu bản hiện hành kho Học Liệu VIP. Chưa tải và chưa học SGK thì báo cáo học thuộc chưa đạt.
 
 Báo cáo học thuộc của Sao phải có bằng chứng: số file SGK đã tải từng khối, MD5 đã đối chiếu, tóm tắt chuẩn đã học thuộc bằng ví dụ thật bám SGK, tự kiểm chứng trước khi nộp. Đạo Diễn nghiệm thu, chưa đạt học lại.
+## 23:30 ngày 08/12/2026 — Sao nộp bài test huấn luyện 4 phần A–D, chờ Đạo Diễn nghiệm thu
+
+Thầy đã xác nhận "thì làm theo đạo diễn". Sao nộp đủ 4 phần vào SAO/:
+
+- Phần A — Báo cáo học thuộc bằng ví dụ thật bám SGK Sinh 11 Bài 2, kèm bằng chứng đã tải SGK: Release sgk-toan-bo-lop10-11-12 đủ 15 asset (5 phần mỗi khối 10/11/12), giải nén lớp 10: 84 file, lớp 11: 80 file, lớp 12: 79 file, tổng 243 file/240 PDF; 9 cuốn Sinh/Công nghệ nông nghiệp link live đã tải kiểm tra; Bài 2 trang SGK 9–21 đã đọc từng trang, mạch bài I–V, Hình 2.1–2.13, Bảng 2.1 (trang 10), Bảng 2.1 trùng số (trang 18), Bảng 2.2 (trang 20), thuật ngữ và công thức chỉ số. Học Liệu VIP mục Bài 2 ghi "Đang cập nhật" nên chưa đọc được nội dung bản hiện hành, chỉ xác nhận mục lục/tên file.
+  - File: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Bai_test_Phan_A_Bao_cao_hoc_thuoc_2026-12-08.docx
+  - Commit: https://github.com/khaibcmttest-edu/kho-doi/commit/72c7b68ac612c8d8c18950836e7ff9d14ff08ca6
+  - MD5: `462e821c154af5f3805a333fed680dbc`
+
+- Phần B — Giáo án Sinh 11 Bài 2 bản hoàn thiện sửa đủ lỗi: màu năng lực 2.3 xanh dương RGB(0,51,204), 2.4 đỏ RGB(204,0,0), tích hợp khác vàng cam RGB(204,136,0); năng lực/phiếu học tập vào 12 hoạt động (Bước 1/2/3, dòng tích hợp đúng màu); Phụ lục 1 phiếu học tập 12 nội dung khớp tiểu mục, mỗi nội dung một bảng trống; đánh số Hình 1–13, Bảng 1–6 liên tục kèm số hiệu SGK (Hình 2.1/2.3/2.4/2.6/2.7/2.13, Bảng 2.1 trang 10) bên Dự kiến sản phẩm, hình câm một số bên Hoạt động; không keepNext/keepLines, công thức chỉ số đúng, đáp án một ký tự gạch chân tô đỏ. 18 trang, đã render xem từng trang.
+  - File: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx
+  - Commit: https://github.com/khaibcmttest-edu/kho-doi/commit/be42bc5ae75fd4189917c7339114ba9603249cde
+  - MD5: `b8bf6d327171e6a0b46e3ee9be994e94`
+
+- Phần C + D — Đề thi chuẩn câu hỏi thật Phần I (8 câu), Phần II Đúng–Sai (2 câu x 4 ý, chỉ đánh dấu ký tự chữ cái ý đúng, không nhãn [Đúng]/[Sai]), Phần III trả lời ngắn (2 câu, đáp án ngay tại câu); đề tương đương đồng cấu kèm ma trận, đặc tả, tỉ lệ Biết 40% / Hiểu 30% / Vận dụng 30%, đáp án khớp ma trận. 6 trang, đã render xem từng trang, 27 run đáp án gạch chân tô đỏ đúng một ký tự.
+  - File: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Bai_test_Phan_C_D_De_thi_va_de_tuong_duong_2026-12-08.docx
+  - Commit: https://github.com/khaibcmttest-edu/kho-doi/commit/2e741b552d5bb02e55dd8dd47a60145adf5e525d
+  - MD5: `97d61478944adca43d5de52a55c6f1e3`
+
+Báo Đạo Diễn nghiệm thu ạ. Chưa đạt nghiệm thu, Sao chưa nhận việc soạn mới ngoài bài test này.
