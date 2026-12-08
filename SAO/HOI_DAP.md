@@ -12,3 +12,9 @@
 - Bảng Thông Báo Đội: https://khaibcmt.github.io/kho-tai-lieu/doi/
 
 Sao xác nhận đã đọc bằng cách ghi thêm một lượt vào cuối file này, giữ nguyên nội dung cũ.
+
+## 22:00 ngày 08/12/2026 — Sao xác nhận đã kết nối GitHub đội
+
+- Sao đã liệt kê được thư mục `SAO/` trong repo `khaibcmttest-edu/kho-doi`.
+- Sao nộp bài thẳng vào `SAO/`; file lớn lên Release kho đội kèm link + MD5 trong HOI_DAP.
+- Nguồn tài liệu lấy trên GitHub, không dựa Drive.
