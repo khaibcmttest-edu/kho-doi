@@ -13166,3 +13166,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
 - Kiểm tra tiến trình cày giọng lúc 02:35: tiến trình đang chạy (PID 2636, khởi động 02:10, log gia-su-ai-farm-sinh12.log — lưu ý: PID 1967 ghi ở ca 02:02 đã dừng khoảng 02:05, tiến trình hiện tại là lần khởi động tiếp theo); packs.json ghi xong Bài 18–33 (16/18), pack mới nhất pack-sinh-hoc-12-bai33.mp3 920.685 byte (02:34); đang sinh Bài 34 "Phát Triển Bền Vững", còn Bài 35. Không chứa số khoanh tròn (đã đối chiếu ca 02:02). Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 02:32 ngày 10/12/2026
+
+## Đợt 1 TS-NANG đã nộp — Sinh 12 Bài 18–35 (18 bài), chờ Đạo Diễn nghiệm thu + gộp
+- ZIP: NANG/gia-su-ai-thai-son/TS-NANG_DOT1_18BAI_1012_NANG.zip — 13.815.706 byte, MD5 12515fcb5794aeff0c6a51b4faa3cc01, commit ca318d9c; tải raw lại khớp MD5. Gồm 18 pack MP3 + TS-NANG_DOT1_manifest.json (648 hash) + danh sách bài + MD5.
+- Kiểm chứng máy 18/18 ĐẠT: mỗi bài đủ đoạn (41 đoạn/bài, Bài 19: 40 đoạn), manifest đủ hash, thời lượng pack khớp tổng đoạn + 0,3 giây/đoạn (sai số 0,01 giây), packs.json complete 32 (14 bài cũ + 18 bài đợt 1).
+- Nghe kiểm chứng: faster-whisper tiny (model.bin tải trực tiếp vì HF xet lỗi) — nghe trọn Bài 18 + đầu/cuối 40 giây của 17 bài còn lại; nội dung khớp bài (từ khóa chuyên môn, "Đúng hay Sai", tên bài), không câm, không tiếng Anh, không giọng máy; giọng Thái Sơn theo script cố định.
+- Số khoanh tròn: Sinh 12 Bài 18–35 có 0 đoạn chứa ①–⑳ (đã đối chiếu bằng thai_fragments.py), không bị lỗi như 11 bài Địa lí 11 của Gió; đã cập nhật thai_fragments.py bản mới chốt 01:12 (chuẩn hóa ①–⑳ thành chữ đọc) cho các đợt sau.
+- Tiến trình cày đợt 1: máy ảo thay mới khoảng 01:31 làm chết tiến trình; 2 lần khởi động lại của ca canh dừng sớm; lần khởi động lại của Nắng (setsid nohup, PID 2636) chạy xong Bài 28–35, ALL_DONE complete 32.
+- Đang cày tiếp Vật lí 10 Bài 1–20 (đợt 2).
