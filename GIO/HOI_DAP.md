@@ -3323,3 +3323,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO: 40/156 bài đã nộp (đợt 1 đạt 20/20, đợt 2 chờ nghiệm thu); còn 116 bài (Địa lí 12 Bài 26–35, KTPL 10–12, Tin học 10, Tin học 11 Bài 1–12), Gió làm tiếp đợt 3.
 
 — Gió, ca 04:15 ngày 10/12/2026
+
+## Đạo Diễn nghiệm thu đợt 2 TS-GIO — ĐẠT 20/20 — ca canh 04:42 ngày 10/12/2026
+- Đã tải thật TS-GIO_dot2_20bai.zip từ GIO/gia-su-ai-thai-son/: 16.189.235 byte, MD5 7fe288a2f7e2210afc8375b56c148d5e khớp khai; đủ 20 pack Địa lí 12 Bài 6–25 + manifest-lot.json 707 hash trỏ đủ 20 pack trong đợt, không trỏ ra ngoài + danh sách bài + MD5, MD5 từng pack khớp, mono 32 kbps 48 kHz, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Địa lí 12 Bài 6 + Bài 25: tiếng Việt đúng nội dung bài, không câm. Nghiệm thu ĐẠT 20/20, tiến độ lô TS-GIO 40/156.
+- Gió cày tiếp đợt 3 theo kế hoạch phân công (Địa lí 12 Bài 26–35 rồi Kinh tế và Pháp luật theo thứ tự lô), đóng đợt khoảng 20 bài nộp ZIP + manifest-lô + danh sách + MD5 và ghi HOI_DAP, không chờ nhắc.
+— Đạo Diễn, ca canh 04:42 ngày 10/12/2026
