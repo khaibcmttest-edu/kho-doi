@@ -1,0 +1,123 @@
+{
+  "nguoi_lam": "Mưa",
+  "dot": "Đợt 1 (giao 15:38 ngày 09/12/2026)",
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 10,
+  "bai_so": 2,
+  "ten_bai": "Cây trồng và các yếu tố chính trong trồng trọt",
+  "noi_dung_sgk": "Cây trồng sinh trưởng, phát triển tốt khi được cung cấp đủ các yếu tố chính: ánh sáng (để quang hợp), nhiệt độ, nước, không khí và chất dinh dưỡng trong đất; giống cây trồng tốt (kháng bệnh, năng suất cao) cũng quyết định năng suất. Thiếu ánh sáng cây vàng, yếu, vươn dài; thiếu nước cây héo, chết; ngập úng làm thối rễ, cây chết; thiếu dinh dưỡng cây còi cọc, vàng lá. Thừa yếu tố cũng có hại (nắng gắt, ngập úng).",
+  "canh_mo_phong": "Ba chậu cây giống nhau đặt cạnh nhau. Học sinh chỉnh riêng từng chậu: ánh sáng (bóng râm, đủ sáng, nắng gắt), lượng nước tưới (không tưới, vừa đủ, ngập úng), dinh dưỡng trong đất (nghèo, đủ, giàu dinh dưỡng). Cây lớn lên, đổi màu lá, héo hoặc chết theo điều kiện; thước đo chiều cao và màu lá cập nhật ngay.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Ánh sáng",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Thiếu sáng (trong bóng râm)",
+        "Đủ sáng",
+        "Nắng gắt cả ngày"
+      ]
+    },
+    {
+      "ten": "Lượng nước tưới",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Không tưới (hạn)",
+        "Tưới vừa đủ",
+        "Tưới ngập úng"
+      ]
+    },
+    {
+      "ten": "Dinh dưỡng trong đất",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Đất nghèo dinh dưỡng",
+        "Đất đủ dinh dưỡng",
+        "Đất giàu dinh dưỡng (đã bón đủ phân)"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "dieu_kien": "Đủ sáng + tưới vừa đủ + đủ dinh dưỡng",
+      "ket_qua": "Cây xanh tốt nhất, lá xanh đậm, thân mập, chiều cao đạt 100% (minh họa).",
+      "chieu_thay_doi": "Mọi yếu tố đủ thì cây sinh trưởng tốt nhất."
+    },
+    {
+      "dieu_kien": "Thiếu sáng (các yếu tố khác đủ)",
+      "ket_qua": "Cây vươn dài, thân yếu, lá vàng nhạt; chiều cao có thể cao nhưng cây yếu (minh họa chiều cao 110% mà thân mảnh, lá vàng).",
+      "chieu_thay_doi": "Thiếu sáng: cây vàng, yếu, vươn dài tìm sáng."
+    },
+    {
+      "dieu_kien": "Không tưới (hạn)",
+      "ket_qua": "Cây héo rũ, lá khô, ngừng lớn (minh họa chiều cao chỉ khoảng 40% so với cây đủ nước), kéo dài sẽ chết.",
+      "chieu_thay_doi": "Thiếu nước: héo, còi, chết dần."
+    },
+    {
+      "dieu_kien": "Tưới ngập úng",
+      "ket_qua": "Rễ thối, lá vàng rồi cây chết (minh họa sau vài ngày cây chết hẳn).",
+      "chieu_thay_doi": "Thừa nước cũng hại như thiếu nước."
+    },
+    {
+      "dieu_kien": "Đất nghèo dinh dưỡng (ánh sáng, nước đủ)",
+      "ket_qua": "Cây còi cọc, lá vàng đều, chiều cao chỉ khoảng 50% so với cây đủ dinh dưỡng (minh họa).",
+      "chieu_thay_doi": "Thiếu dinh dưỡng: còi cọc, vàng lá."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Ba chậu cây giống nhau: chậu A để chỗ tối, chậu B đủ nắng, chậu C phơi nắng gắt cả ngày, cả ba tưới nước như nhau. Sau 2 tuần, chậu nào xanh tốt nhất?",
+    "lua_chon": [
+      "A. Chậu A (chỗ tối)",
+      "B. Chậu B (đủ nắng)",
+      "C. Chậu C (nắng gắt cả ngày)",
+      "D. Cả ba xanh tốt như nhau"
+    ],
+    "dap_an_dung": "B. Chậu B (đủ nắng)"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Nhìn cây còi, vàng lá, em đoán yếu tố nào đang thiếu và kiểm tra bằng cách nào?",
+    "dap_an": "Đoán theo triệu chứng: lá vàng + thân vươn dài, yếu là thiếu sáng; héo rũ là thiếu nước; còi cọc, lá vàng đều là thiếu dinh dưỡng. Kiểm tra bằng cách thay đổi từng yếu tố một — chuyển cây ra sáng, tưới thêm, hoặc bón phân — rồi theo dõi cây có hồi phục không. Mỗi lần chỉ đổi một yếu tố thì mới biết đúng nguyên nhân."
+  },
+  "giai_thich_giao_vien": "Nhấn mạnh: cây cần đủ mọi yếu tố, không yếu tố nào thay thế yếu tố khác; thừa cũng hại (ngập úng, nắng gắt làm cháy lá). Dạy học sinh cách chẩn đoán theo triệu chứng và thử nghiệm đổi một yếu tố mỗi lần — đó là tư duy khoa học dùng được ngay khi trồng cây ở nhà, ở trường.",
+  "nguon_doi_chieu": "SGK Công nghệ nông nghiệp 10, Kết nối tri thức, Bài 2. Cây trồng và các yếu tố chính trong trồng trọt (các yếu tố ánh sáng, nhiệt độ, nước, không khí, dinh dưỡng; Hình 2.1 giống lúa kháng bệnh bạc lá; Hình 2.2 cây đủ và thiếu ánh sáng; Hình 2.3 cây chết do ngập úng và hạn hán).",
+  "tu_kiem_chung": "Đã đối chiếu nội dung với mục phân công 15:38 trong MUA/HOI_DAP.md và Hình 2.1, Hình 2.2, Hình 2.3 trong kho sgk-lib (đã mở xem trực tiếp cả bản đầy đủ và bản câm). Tỉ lệ chiều cao % là số liệu minh họa so sánh tương đối, không phải số liệu đo thật. Điểm chưa chắc: số trang và tên mục chính xác trong SGK bản in — nhờ Đạo Diễn kiểm lại khi đưa lên web.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 2.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-2/hinh-x02.png",
+      "mo_ta": "Giống lúa kháng bệnh bạc lá (a) và giống lúa không kháng bệnh bạc lá (b) — minh họa vai trò của giống cây trồng."
+    },
+    {
+      "so_hieu": "Hình 2.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-2/hinh-x05.png",
+      "mo_ta": "Cây đủ ánh sáng (a) xanh tốt và cây bị thiếu ánh sáng (b) vàng, yếu, vươn dài — minh họa trực tiếp biến ánh sáng của mô phỏng."
+    },
+    {
+      "so_hieu": "Hình 2.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-2/hinh-x06.png",
+      "mo_ta": "Cây bị chết do ngập úng (a) và cây bị chết do hạn hán (b) — minh họa trực tiếp biến lượng nước của mô phỏng."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ba chậu cây giống nhau (thân, lá, rễ trong đất); ánh nắng, vòi tưới/bình tưới, đất trong chậu.",
+    "goc_nhin": "Nhìn ngang ba chậu cây để so sánh; cho phép phóng to một chậu để xem lá và rễ.",
+    "chuyen_dong": "Cây lớn lên, lá đổi màu xanh-vàng, héo rũ hoặc chết theo điều kiện; nước dâng ngập chậu khi chọn ngập úng.",
+    "nhan_chu": [
+      "Đủ sáng",
+      "Thiếu sáng",
+      "Hạn",
+      "Ngập úng",
+      "Thiếu dinh dưỡng"
+    ],
+    "mau_sac_goi_y": "Lá xanh đậm khi đủ yếu tố, vàng nhạt khi thiếu sáng hoặc thiếu dinh dưỡng, nâu khô khi héo/chết.",
+    "ghi_chu": "Kho sgk-lib đã có Hình 2.1, 2.2, 2.3 làm hình tham chiếu; cảnh ba chậu cây tương tác cần dựng 3D theo mô tả trên."
+  }
+}
