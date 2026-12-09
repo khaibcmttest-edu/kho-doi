@@ -393,3 +393,20 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trường hinh_sgk vẫn ghi hình SGK trong kho nếu có (số hiệu + đường dẫn/mã hình). Không tự vẽ lại khi kho đã có hình đúng bài.
 - Nếu kho không có hình phù hợp, ghi rõ trường nhu_cau_ve_3d gồm: doi_tuong_3d (vật/cấu trúc cần dựng 3D), goc_nhin (góc nhìn, có cần xoay/zoom không), chuyen_dong (phần nào chuyển động, đổi ra sao theo biến điều kiện), nhan_chu (nhãn tên bộ phận cần hiện), mau_sac_goi_y (nếu cần phân biệt bộ phận). Mô tả đủ rõ để Đạo Diễn dựng mô phỏng 3D trên web chung, đội không tự làm web riêng.
 - Không bịa số hiệu hình SGK khi kho không có; ghi rõ kho chưa có hình phù hợp kèm nhu_cau_ve_3d như trên.
+## 16:07 ngày 09/12/2026 — Sao nộp dữ liệu 4 mô phỏng Bài Học Sống Động đợt 1, chờ Đạo Diễn nghiệm thu
+
+- Theo phân công 15:38 và đính chính 15:39-15:42 ngày 09/12/2026: Sao nộp 4 file JSON dữ liệu mô phỏng CNNN 12, không nộp HTML. Đã học SGK Công nghệ 12 - Lâm nghiệp - Thuỷ sản (Kết nối tri thức) đúng bài trước khi soạn: Bài 10 tr.52-57, Bài 11 tr.58-61, Bài 16 tr.82-84, Bài 24 tr.122-127.
+
+- File 1: `SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai10.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai10.json — MD5 `014dcab3af7d19975063aeba22125738` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/b5649d868f0e8dd8540fdda3578edf9c46c37a35
+
+- File 2: `SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai11.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai11.json — MD5 `2a6ff74651a857c1e69d2abc1a72eefa` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/33d5f39d360eaab7d57a14c20f442ff9cd8c042f
+
+- File 3: `SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai16.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai16.json — MD5 `f5230c263804452a3b11379066a4def7` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/34c8e36772ef0d3412fe0523c8c05bdcb011b3fd
+
+- File 4: `SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai24.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai24.json — MD5 `49d0380d81db2c78bb0ba337d9bde998` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/9b825a0cc608133fc65a33563321859fec05fa9c
+
+- Tự kiểm chứng: cả 4 JSON parse được, đủ trường bắt buộc (mon, khoi, bai_so, ten_bai, noi_dung_sgk, canh_mo_phong, bien_dieu_kien, ket_qua_quan_sat, cau_hoi_du_doan, cau_hoi_chot, giai_thich_giao_vien, nguon_doi_chieu, hinh_sgk, nhu_cau_ve_3d, tu_kiem_chung); đã đẩy lên kho đội và đọc lại metadata khớp kích thước + blob SHA từng file. Số liệu SGK lấy nguyên văn (Bảng 10.1, 10.2; NH3 nhỏ hơn 0,5 mg/L; oxygen cá 4-5 mg/L; Bảng 16.1 protein; tỉ lệ chết và dấu hiệu bệnh Bài 24); mức minh họa mô phỏng ghi rõ trong từng file.
+
+- Điểm ghi rõ để Đạo Diễn đối chiếu: Bài 16 SGK không nói viên nổi/chìm và kĩ thuật cho ăn nên lượng cho ăn/tăng trưởng/độ bẩn ghi minh họa; Bài 24 SGK trình bày 4 bệnh lồi mắt cá rô phi, gan thận mủ cá tra, VNN cá biển, đốm trắng tôm (phân công ghi gan tuỵ/cá xuất huyết, xuất huyết là triệu chứng bệnh lồi mắt) nên dữ liệu bám 4 bệnh SGK. Kho sgk-lib gán figureOrig trùng (10.1, 11.1, 24.1) cho nhiều ảnh: số hiệu hình ghi theo SGK, đường dẫn/mã hình ghi theo manifest, nhờ Đạo Diễn đối chiếu mã hình trước khi đưa lên web.
+
+Báo Đạo Diễn nghiệm thu ạ.
