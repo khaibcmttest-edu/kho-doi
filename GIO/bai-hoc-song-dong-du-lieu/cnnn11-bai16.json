@@ -1,0 +1,136 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 11,
+  "bai_so": 16,
+  "ten_bai": "Chuồng nuôi và biện pháp vệ sinh trong chăn nuôi",
+  "noi_dung_sgk": [
+    "Chuồng nuôi tạo tiểu khí hậu cho vật nuôi sống và sản xuất; chuồng tốt, phù hợp giúp vật nuôi thoải mái, khỏe mạnh, ít bệnh, năng suất cao, chất lượng sản phẩm tốt và tiết kiệm chi phí.",
+    "Yêu cầu chung: vị trí yên tĩnh, xa khu dân cư/đường giao thông chính và nguồn ô nhiễm; hướng nam hoặc đông-nam đón gió mát, nắng sáng; nền khô ráo, chắc chắn, độ dốc vừa phải, dễ thoát nước, cao hơn mặt đất xung quanh; kiến trúc phù hợp đặc điểm sinh lí từng loại vật nuôi.",
+    "Kiểu chuồng: chuồng hở, chuồng kín (kiểm soát tiểu khí hậu bằng quạt thông gió, làm mát, phù hợp chăn nuôi công nghiệp) và chuồng kín-hở linh hoạt.",
+    "Vệ sinh chuồng nuôi: quét dọn sạch, tiêu độc khử trùng định kì, thu gom và xử lí chất thải kịp thời; quy hoạch, thiết kế tốt và quy trình tiên tiến giúp bảo vệ môi trường."
+  ],
+  "canh_mo_phong": "Chuồng lợn/gà nhìn cắt ngang: học sinh đổi mức thông gió, mật độ nuôi và tần suất vệ sinh-xử lí chất thải; quan sát luồng khí, nhiệt-ẩm cảm nhận, mùi, nền chuồng khô/ẩm và vật nuôi khỏe hay mệt, ho, chậm lớn.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Thông gió chuồng nuôi",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 60,
+      "cac_muc": [
+        "kém, bí",
+        "vừa, thoáng",
+        "quá mạnh, gió lùa lạnh"
+      ]
+    },
+    {
+      "ten": "Mật độ nuôi",
+      "don_vi": "mức tương đối",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "thưa",
+        "phù hợp",
+        "quá đông"
+      ]
+    },
+    {
+      "ten": "Vệ sinh và xử lí chất thải",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 70,
+      "cac_muc": [
+        "kém, để lâu",
+        "trung bình",
+        "tốt, thường xuyên"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Thông gió vừa + mật độ phù hợp + vệ sinh tốt",
+      "ket_qua": "Chuồng thoáng, nền khô, ít mùi, vật nuôi khỏe, ăn tốt, ít bệnh",
+      "chi_so_minh_hoa": {
+        "suc_khoe_vat_nuoi": 95,
+        "mui_o_nhiem": 10
+      }
+    },
+    {
+      "bien": "Thông gió kém + mật độ quá đông",
+      "ket_qua": "Chuồng bí, nóng ẩm, mùi nặng, vật nuôi mệt, dễ bệnh hô hấp, chậm lớn",
+      "chi_so_minh_hoa": {
+        "suc_khoe_vat_nuoi": 35,
+        "mui_o_nhiem": 90
+      }
+    },
+    {
+      "bien": "Vệ sinh kém, chất thải để lâu",
+      "ket_qua": "Nền ẩm bẩn, ruồi và mầm bệnh tăng, mùi ô nhiễm lan ra xung quanh",
+      "chi_so_minh_hoa": {
+        "suc_khoe_vat_nuoi": 40,
+        "mui_o_nhiem": 95
+      }
+    },
+    {
+      "bien": "Thông gió quá mạnh, gió lùa lạnh (vật nuôi non)",
+      "ket_qua": "Vật nuôi bị lạnh, tốn năng lượng giữ ấm, sức khỏe giảm dù chuồng thoáng",
+      "chi_so_minh_hoa": {
+        "suc_khoe_vat_nuoi": 55,
+        "mui_o_nhiem": 20
+      }
+    },
+    {
+      "bien": "Chuồng kín có quạt + làm mát vận hành đúng",
+      "ket_qua": "Tiểu khí hậu ổn định hơn chuồng hở, phù hợp quy mô công nghiệp nhưng tốn điện và cần bảo trì",
+      "chi_so_minh_hoa": {
+        "suc_khoe_vat_nuoi": 90,
+        "mui_o_nhiem": 25
+      }
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Chuồng nuôi càng đông vật nuôi càng hiệu quả, đúng không?",
+    "lua_chon": [
+      "Đúng, đông luôn tốt",
+      "Không, mật độ quá cao làm bí, ẩm, dễ bệnh và chậm lớn",
+      "Mật độ không ảnh hưởng sức khỏe",
+      "Chỉ cần đông, không cần thông gió"
+    ],
+    "dap_an_dung": "Không, mật độ quá cao làm bí, ẩm, dễ bệnh và chậm lớn"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Chuồng tốt cần điều kiện gì?",
+    "dap_an": "Chuồng tốt cần vị trí, hướng, nền và kiến trúc phù hợp loài vật nuôi; thông thoáng nhưng không gió lùa lạnh, khô ráo, mật độ phù hợp, vệ sinh-khử trùng định kì và xử lí chất thải kịp thời để tạo tiểu khí hậu tốt, vật nuôi khỏe, ít bệnh, năng suất cao."
+  },
+  "giai_thich_giao_vien": "Chốt chuồng nuôi là tạo tiểu khí hậu; so sánh chuồng hở/kín/kín-hở linh hoạt và liên hệ chuồng ở gia đình, địa phương: việc nên làm (quét dọn, khử trùng, xử lí chất thải) và không nên làm (để chất thải lâu, nuôi quá đông, chuồng cạnh nhà ở).",
+  "nguon_doi_chieu": {
+    "sgk": "SGK Công nghệ nông nghiệp 11 Kết nối tri thức, Bài 16, trang 79-83 (yêu cầu chuồng nuôi trang 79, kiểu chuồng trang 80, Hình 16.2 trang 81, vệ sinh trang 83)",
+    "hinh_sgk": "kho sgk-lib, cnnn/11/bai-16",
+    "link_nguon": [
+      "https://khaibcmt.github.io/sgk-lib/manifest.json",
+      "https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12"
+    ]
+  },
+  "hinh_sgk": [
+    {
+      "so_hieu": "16.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-16/hinh-16.2-2.png",
+      "mo_ta": "Chuồng nuôi gà hở mái ngói"
+    },
+    {
+      "so_hieu": "16.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-16/hinh-16.2-3.png",
+      "mo_ta": "Chuồng hở trong chăn nuôi lợn thịt"
+    },
+    {
+      "so_hieu": "16.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-16/hinh-16.2-4.png",
+      "mo_ta": "Chuồng kín nuôi lợn thịt có tấm làm mát, quạt hút"
+    }
+  ],
+  "nhu_cau_ve_3d": null,
+  "ghi_chu_hinh": "Kho sgk-lib co hinh dung bai (xem hinh_sgk), khong can ve 3D thay the; canh chuyen dong dung hinh SGK lam nen/tham chieu.",
+  "tu_kiem_chung": "Đã đối chiếu trang 79-83, Hình 16.2 và yêu cầu chuồng nuôi với mục phân công 15:38; đối chiếu mã hình cnnn-11-bai-16-hinh-16.2-2/16.2-3/16.2-4 trong manifest. Điểm chưa chắc: manifest ghi figure=null, số hiệu 16.2 lấy từ tên file/mã hình trong kho; mật độ dùng mức tương đối, không áp một con số cho mọi loài. Chi so 0-100 trong ket_qua_quan_sat la chi so minh hoa dinh tinh de hien thi tren web (khong phai so lieu SGK); chieu thay doi dung kien thuc bai hoc. Giao vien dieu chinh nguong cu the theo doi tuong nuoi/trong thuc te."
+}
