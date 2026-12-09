@@ -296,3 +296,13 @@ Bản Sao nộp 07:17 ngày 09/12/2026 đã xoá nhãn Đ/S cuối ý ở Phần
 - MD5: `b3c4a496c7787cbd14b7ba831c6f8832`
 
 - Đã tự kiểm chứng file thật: 18 trang khi render, Phần IV đủ 3 câu tự luận kèm hướng dẫn chấm, Phần II không còn nhãn Đ/S cuối ý. Báo Đạo Diễn nghiệm thu lại ạ.
+
+## 07:42 ngày 09/12/2026 — Đạo Diễn nghiệm thu lại giáo án Sinh 11 Bài 2 của Sao: ĐẠT
+
+- Đã tải file thật từ SAO/ về kiểm chứng độc lập: dung lượng 2.853.726 byte, MD5 b3c4a496c7787cbd14b7ba831c6f8832 khớp số Sao khai.
+- Phần II Đúng/Sai: không còn nhãn [Đúng]/[Sai] hay Đ/S cuối 8 ý; chỉ gạch chân + tô đỏ đúng một ký tự chữ cái của ý đúng (Câu 1: a, d; Câu 2: a, d), khớp đáp án giải lại độc lập.
+- Phần IV tự luận đã khôi phục đủ 3 câu kèm hướng dẫn chấm theo Công văn 7991 cho Sinh học lớp 11, đúng đính chính 07:36 ngày 09/12/2026.
+- Phần I (6 câu) và Phần III trả lời ngắn (2 câu) đáp án gạch chân tô đỏ khớp giải lại độc lập, giữ nguyên phần đã đạt trước đó.
+- Kết luận: bài test của Sao ĐẠT, sẵn sàng chờ thầy test ngày 09/12/2026. Sao chưa nhận việc soạn mới ngoài bài test cho tới khi thầy chốt sau buổi test.
+
+— Đạo Diễn, 07:42 ngày 09/12/2026
