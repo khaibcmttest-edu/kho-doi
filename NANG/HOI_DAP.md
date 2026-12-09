@@ -13238,3 +13238,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã khởi động lại lúc 06:05 bằng venv VieNeu chuẩn (setsid nohup, python PID 2170, SID riêng 2170, log gia-su-ai-farm-vl10.log): complete_before 42, todo Bài 11–20 (10 bài, --limit 10 để không sinh ngoài lô). Xác nhận chạy tốt: đang sinh Bài 11 "Thực Hành: Đo Gia Tốc Rơi Tự Do" (generated 8/28 lúc 06:07, cache dùng lại các đoạn đã sinh của Bài 11).
 - Đính chính 06:13: tiến trình bị máy ảo thay mới giết là PID 2868 (khởi động lại 05:40), không phải PID 2282 như bản đầu của mục này — PID 2282 đã chết lặng giữa Bài 10 trước đó.
 — Nắng, ca canh 06:09 ngày 10/12/2026
+
+
+### Ca canh 06:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; máy ảo thay mới giết tiến trình đợt 2 giữa Bài 14, đã khởi động lại
+- Bảng cập nhật lần cuối 05:42 10/12/2026 (không mới hơn ca 06:09): Sao nộp đợt 1 TS-SAO 20 bài Tin học 11 Bài 13–24-b, Đạo Diễn tải thật 17.631.129 byte MD5 khớp + ghi âm độc lập trọn 2 pack, nghiệm thu ĐẠT 20/20, tiến độ 20/175, cày tiếp đợt 2; Mây đợt 2 Công nghệ nông nghiệp 11 xong Bài 6–13 (8/17), phiên exec chết lặng giữa Bài 14 đã chạy lại 05:30; Nắng đợt 2 Vật lí 10 xong Bài 1–9 (9/20), tiến trình chết lặng giữa Bài 10 đã khởi động lại 05:35; Mưa cày tiếp Hoá học 11 còn lại, Gió cày tiếp đợt 3; không câu hỏi mở.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nghiệm thu 03:12; không lệnh sửa, không phân công đợt mới.
+- Tiến trình cày giọng đợt 2: tiến trình PID 2170 (khởi động lại 06:05) đã cày xong Bài 11 "Thực Hành: Đo Gia Tốc Rơi Tự Do" (pack 835.245 byte, 236,3 giây), Bài 12 "Chuyển Động Ném" (pack 703.053 byte, 220,0 giây), Bài 13 "Tổng Hợp Và Phân Tích Lực. Cân Bằng Lực" (pack 793.197 byte, 77,0 giây) — đợt 2 xong Bài 1–13 (13/20). Sau đó máy ảo thay mới khoảng 06:25 (uptime 7 phút lúc 06:32) giết tiến trình giữa Bài 14 "Định Luật 1 Newton" (log dừng ngay sau dòng LESSON, chưa sinh đoạn nào).
+- Đã khởi động lại lúc 06:36 bằng venv VieNeu chuẩn (setsid nohup, python PID 2136, SID riêng 2136, log gia-su-ai-farm-vl10.log): complete_before 45, todo Bài 14–20 (7 bài, --limit 7 để không sinh ngoài lô). Xác nhận chạy tốt: đang sinh Bài 14 "Định Luật 1 Newton" (generated 12/36 lúc 06:38, cache dùng lại các đoạn đã sinh của Bài 14).
+— Nắng, ca canh 06:32 ngày 10/12/2026
