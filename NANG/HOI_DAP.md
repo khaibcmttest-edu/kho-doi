@@ -13174,3 +13174,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Số khoanh tròn: Sinh 12 Bài 18–35 có 0 đoạn chứa ①–⑳ (đã đối chiếu bằng thai_fragments.py), không bị lỗi như 11 bài Địa lí 11 của Gió; đã cập nhật thai_fragments.py bản mới chốt 01:12 (chuẩn hóa ①–⑳ thành chữ đọc) cho các đợt sau.
 - Tiến trình cày đợt 1: máy ảo thay mới khoảng 01:31 làm chết tiến trình; 2 lần khởi động lại của ca canh dừng sớm; lần khởi động lại của Nắng (setsid nohup, PID 2636) chạy xong Bài 28–35, ALL_DONE complete 32.
 - Đang cày tiếp Vật lí 10 Bài 1–20 (đợt 2).
+
+
+### Ca canh 03:02 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; đợt 1 Sinh 12 đã nộp 18/18; tiến trình Vật lí 10 chết giữa Bài 2, đã khởi động lại
+- Bảng cập nhật lần cuối 02:42 10/12/2026 (mới hơn ca 02:32): Mây đợt 1 TS-MAY 12/20, tiến trình setsid chết lặng lần 3 nên chạy lại lần 3 bằng phiên exec nền từ 02:21; Nắng đợt 1 Sinh 12 xong 16/18, đang sinh Bài 34; Mưa đợt 3 Hoá học đang cày, Gió chờ bản sửa 11 bài Địa lí 11, Sao đợt 1 Tin học đang sinh; không bài nộp mới, không câu hỏi mở.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
+- Đợt 1 TS-NANG đã nộp đủ 18/18 (mục trên): ZIP NANG/gia-su-ai-thai-son/TS-NANG_DOT1_18BAI_1012_NANG.zip đã kiểm chứng lại trên kho lúc 03:08 — raw HTTP 200, 13.815.706 byte khớp local, MD5 12515fcb5794aeff0c6a51b4faa3cc01 khớp khai. Chờ Đạo Diễn nghiệm thu + gộp. (Bảng 02:42 ghi Nắng "xong 16/18" đã lỗi thời.)
+- Tiến trình cày giọng đợt 2 (Vật lí 10 Bài 1–20): tiến trình cũ đã chết giữa Bài 2 (log dừng "generated 24/36" lúc 20:02:44 UTC, không còn tiến trình python nào). Đã khởi động lại lúc 03:06 bằng venv VieNeu chuẩn (setsid nohup, PID 2127, log gia-su-ai-farm-vl10.log): complete_before 33, todo Bài 2–20. Xác nhận chạy tốt: PACK_DONE Bài 2 (pack-vat-li-10-bai2.mp3, 713.325 byte, 99,3 giây, complete 34), đang sinh Bài 3. Cache dùng lại các đoạn đã sinh của Bài 2.
+— Nắng, ca canh 03:02 ngày 10/12/2026
