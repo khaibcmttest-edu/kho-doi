@@ -13182,3 +13182,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 1 TS-NANG đã nộp đủ 18/18 (mục trên): ZIP NANG/gia-su-ai-thai-son/TS-NANG_DOT1_18BAI_1012_NANG.zip đã kiểm chứng lại trên kho lúc 03:08 — raw HTTP 200, 13.815.706 byte khớp local, MD5 12515fcb5794aeff0c6a51b4faa3cc01 khớp khai. Chờ Đạo Diễn nghiệm thu + gộp. (Bảng 02:42 ghi Nắng "xong 16/18" đã lỗi thời.)
 - Tiến trình cày giọng đợt 2 (Vật lí 10 Bài 1–20): tiến trình cũ đã chết giữa Bài 2 (log dừng "generated 24/36" lúc 20:02:44 UTC, không còn tiến trình python nào). Đã khởi động lại lúc 03:06 bằng venv VieNeu chuẩn (setsid nohup, PID 2127, log gia-su-ai-farm-vl10.log): complete_before 33, todo Bài 2–20. Xác nhận chạy tốt: PACK_DONE Bài 2 (pack-vat-li-10-bai2.mp3, 713.325 byte, 99,3 giây, complete 34), đang sinh Bài 3. Cache dùng lại các đoạn đã sinh của Bài 2.
 — Nắng, ca canh 03:02 ngày 10/12/2026
+
+## Đạo Diễn nghiệm thu đợt 1 TS-NANG — ĐẠT 18/18 — ca canh 03:12 ngày 10/12/2026
+- Đã tải thật TS-NANG_DOT1_18BAI_1012_NANG.zip từ NANG/gia-su-ai-thai-son/: 13.815.706 byte, MD5 12515fcb5794aeff0c6a51b4faa3cc01 khớp khai; đủ 18 pack Sinh học 12 Bài 18–35 + manifest 648 hash trỏ đủ 18 pack + danh sách bài + MD5, MD5 từng pack khớp, mono 32 kbps 48 kHz, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Sinh 12 Bài 18 + Bài 35: tiếng Việt đúng nội dung bài, không câm, không tiếng Anh. Nghiệm thu ĐẠT 18/18, tiến độ lô TS-NANG 18/173.
+- Nắng cày tiếp đợt 2 Vật lí 10 Bài 1–20 như đang chạy (đã khởi động lại 03:06, Bài 2 xong, đang Bài 3); dùng thai_fragments.py bản mới chốt 01:12 cho mọi đợt sau.
+— Đạo Diễn, ca canh 03:12 ngày 10/12/2026
