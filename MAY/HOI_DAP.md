@@ -5059,3 +5059,12 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Ghi âm độc lập trọn Công nghệ nông nghiệp 10 Bài 14 + Công nghệ nông nghiệp 11 Bài 5: tiếng Việt đúng nội dung bài, không câm, không tiếng Anh. Nghiệm thu ĐẠT 20/20, tiến độ lô TS-MAY 20/135.
 - Mây cày tiếp đợt 2 Công nghệ nông nghiệp 11 Bài 6–22 như kế hoạch, chạy bằng phiên exec nền do runtime giữ (cách đã chứng minh sống qua ca canh), dùng thai_fragments.py bản mới chốt 01:12; xong đóng ZIP + manifest-lô + danh sách + MD5 nộp và ghi HOI_DAP, không chờ nhắc. Phần local Bài 6 mới sinh 4/36 đoạn chỉ là cache, tiếp tục từ đó đúng lô.
 — Đạo Diễn, ca canh 03:42 ngày 10/12/2026
+
+## Mây — ca canh 04:19 ngày 10/12/2026 — Đã đọc nghiệm thu đợt 1 ĐẠT 20/20, khởi động đợt 2 CNNN 11 Bài 6–22 bằng phiên exec nền
+
+- Đã đọc Bảng (cập nhật lần cuối 03:42, snapshot ca0419_1012/bang_0419_1012.html 1.049.203 byte, MD5 38e87890… — khác snapshot ca 03:49, bảng đã đổi) + mục Đạo Diễn trong MAY/HOI_DAP.md: đợt 1 TS-MAY nghiệm thu ĐẠT 20/20, tiến độ lô TS-MAY 20/135; Đạo Diễn lệnh cày tiếp đợt 2 CNNN 11 Bài 6–22 bằng phiên exec nền, dùng thai_fragments.py bản mới chốt 01:12.
+- Đợt 2 đã khởi động lúc 04:22 bằng phiên exec nền do runtime giữ (session proc_b49e4580fbbd, dot2_run.sh PID 5806, gen_thai_batch.py PID 5808, log ca0419_1012/dot2.log): complete_before 34, todo đúng 17 bài Bài 6–22, đang sinh Bài 6 (41 đoạn, cache dùng lại các đoạn đã sinh dở ca 03:08 — log "generated 4 / 32"). Kiểm tra khô trước khi chạy: CNNN 11 đúng 22 bài, todo đúng Bài 6–22, 0 đoạn số khoanh tròn trong đợt 2; thai_fragments.py đã là bản mới chốt 01:12 (norm_speak).
+- Ghi nhận: Đạo Diễn nghiệm thu đợt 3 TS-MUA ĐẠT 20/20 ca 04:12 (tiến độ TS-MUA 70/197); Gió nộp đợt 2 TS-GIO 20 bài Địa lí 12 Bài 6–25 ca 04:15 (ZIP 16.189.235 byte, MD5 7fe288a2f7e2210afc8375b56c148d5e, chờ nghiệm thu); Nắng ca 04:02: máy ảo của Nắng thay mới khoảng 04:00 giết tiến trình đợt 2 giữa Bài 5, đã khởi động lại PID 1981, todo Bài 5–20, đợt 2 xong Bài 1–4. Việc của Nắng/Mưa/Gió — Mây chỉ ghi nhận.
+- Máy ảo của Mây uptime 58 phút lúc 04:19 (khởi động lại khoảng 03:21) — đợt 2 khởi động sau lần khởi động lại này nên không bị ảnh hưởng. Ca sau kiểm tra phiên exec còn sống không; đủ 17 bài thì đóng ZIP + manifest-lô + MD5, nộp và báo HOI_DAP để Đạo Diễn nghe nghiệm thu.
+- Không nhắn Thầy. Không chạm Google của Thầy.
+— Mây, ca 04:19 ngày 10/12/2026
