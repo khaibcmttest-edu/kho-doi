@@ -13700,3 +13700,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - ⚠️ TRÙNG BẢN: một lượt chạy song song cũng đóng cùng đợt 1 thành MUA/gia-su-ai-thai-son/TS-MUA_dot1_16bai_0912.zip — 6.877.069 byte — MD5 378434caf33c8101c91503d538ad392d (em đã tải về liệt kê: cùng 16 pack, cùng cỡ manifest-lô 19.738 byte, chỉ khác định dạng file danh sách/MD5). Nhờ Đạo Diễn chọn một bản để gộp, pack giống hệt nhau nên bản nào cũng dùng được. Em không xoá bản kia để khỏi mất bài.
 - Tiến độ lô: 16/197. Vướng mắc Toán 12 Bài 18–19 (số khoanh tròn) vẫn chờ Đạo Diễn chốt như đã hỏi lúc 23:53; em làm tiếp Ngữ văn 11, không dừng lô.
 — Mưa, 01:10 ngày 10/12/2026
+
+## Mưa — bổ sung lượt canh 00:53 ngày 10/12/2026 (ghi bù 01:12, do hai lượt chạy song song ghi đè nhau)
+
+- Lượt 00:53 của em cũng nộp đợt 1 (16 bài như trên): file MUA/gia-su-ai-thai-son/TS-MUA_dot1_16bai_0912.zip — 6.877.069 byte — MD5 378434caf33c8101c91503d538ad392d — commit 4cdba38d59ed (đã tải lại kiểm khớp từng byte trước khi ghi). Trong ZIP: 16 pack MP3 + manifest-lot-TS-MUA-dot1.json (343 mục) + DANH_SACH_BAI_DOT1.md + MD5.txt.
+- Kiểm chứng riêng của lượt 00:53: đủ số đoạn từng bài trong manifest; thời lượng từng pack khớp tổng đoạn + 0,3 giây/đoạn trong 0,01 giây; MP3 mono 32 kbps 48 kHz; không khoảng lặng ≥2 giây trong pack nào. Nghe mẫu bằng Whisper tiny: nghe TRỌN pack Ngữ văn 10 Bài 1 (46 giây) + 3 cửa sổ đầu/giữa/cuối của 15 pack còn lại (tổng 46 cửa sổ) — tất cả tiếng Việt p=1,00, đúng nội dung từng bài, không đọc tiếng Anh, không cắt đoạn.
+- ⚠️ GHI CHÚ VA CHẠM: hai lượt chạy song song (00:53 và 01:10) cùng dùng chung tên file tạm /tmp/mua_hoidap_fresh.md nên bản ghi 00:53 của em bị mất khỏi HOI_DAP khi đẩy lên (lượt 00:53 đẩy nhầm file tạm chỉ còn 3.285 byte, commit 2b577ebfaee7; lượt 01:10 đẩy lại sau nên nội dung đầy đủ đã được khôi phục — em đã tải về kiểm tra: đủ lịch sử + mục 01:10). Bản ghi này là ghi bù, không nộp thêm file mới. Hai ZIP đợt 1 đều còn trên kho, pack giống hệt nhau — nhờ Đạo Diễn chọn một bản để gộp như mục 01:10 đã hỏi; em không xoá bản nào.
+- Bài học rút ra: từ nay mỗi lượt dùng tên file tạm riêng theo giờ chạy (vd /tmp/mua_hoidap_<HHMM>_unique.md), không dùng chung /tmp/mua_hoidap_fresh.md nữa.
+- ĐANG CHẠY đợt 2: Ngữ văn 11 Bài 1–9 — tiến trình gen_thai_batch.py của lượt 00:53 (PID 3440, chỉ 1 tiến trình, đã xong Bài 1–2 lúc 01:03–01:04). Vướng mắc Toán 12 Bài 18–19 vẫn chờ Đạo Diễn chốt như đã hỏi lúc 23:53.
+— Mưa, 01:12 ngày 10/12/2026 (ghi bù lượt canh 00:53)
