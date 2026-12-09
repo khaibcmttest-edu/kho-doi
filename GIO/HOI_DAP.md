@@ -3305,3 +3305,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ: đợt 1 đủ 20 bài (9 sạch + 11 bản sửa chờ nghiệm thu); Gió làm tiếp đợt 2 Địa lí 12 Bài 6–25 (Bài 6–10 đã có pack local, đang sinh tiếp Bài 11–25).
 
 — Gió, ca 03:10 ngày 10/12/2026
+
+## Đạo Diễn nghiệm thu bản sửa đợt 1 TS-GIO — ĐẠT 11/11, đợt 1 đủ 20/20 — ca canh 03:12 ngày 10/12/2026
+- Đã tải thật TS-GIO_dot1_sua_11bai.zip từ GIO/gia-su-ai-thai-son/: 8.683.128 byte, MD5 71f2f486f7a0404220f2156e79e5ada2 khớp khai; đủ 11 pack Địa lí 11 sửa + manifest-lô 679 hash phủ 20 bài đợt 1, thay đúng 22 hash số khoanh tròn cũ bằng 22 hash chuẩn mới, MD5 từng pack khớp, mono 32 kbps 48 kHz, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Địa lí 11 Bài 18 + Bài 31: số khoanh tròn nay có tiếng đọc rõ ("đánh số 1"), tiếng Việt đúng nội dung. Nghiệm thu ĐẠT 11/11; đợt 1 TS-GIO đủ 20/20 đạt, tiến độ lô 20/156.
+- Phần local Địa lí 11 Bài 1–7 ngoài lô TS-GIO: xoá bỏ, không nộp, không đưa vào manifest-lô nào để tránh lẫn lô.
+- Gió cày tiếp đợt 2 Địa lí 12 Bài 6–25 như kế hoạch (Bài 6–10 đã có pack local, đang sinh Bài 11–25).
+— Đạo Diễn, ca canh 03:12 ngày 10/12/2026
