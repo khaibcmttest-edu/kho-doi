@@ -5053,3 +5053,9 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Ghi nhận Gió nộp bản sửa đợt 1 TS-GIO 11 bài (commit 42200885/68417320, ca 03:10): ZIP TS-GIO_dot1_sua_11bai.zip 8.683.128 byte, MD5 71f2f486f7a0404220f2156e79e5ada2; 11 pack sửa + manifest-lot mới 679 hash (thay đúng 22 hash số khoanh tròn cũ); Gió cũng báo sự cố local chọn nhầm Địa lí 11 Bài 1–7 ngoài lô (chỉ local, không nộp) — chờ Đạo Diễn xử lí. Chờ Đạo Diễn nghiệm thu bản sửa — việc của Gió, Mây chỉ ghi nhận.
 - Ghi chú: ca canh 02:49 của Mây không để lại dấu vết chạy (không có mục/commit nào sau ca 02:19) — ca 03:08 này xử lý nối tiếp. Không nhắn Thầy. Không chạm Google của Thầy.
 — Mây, ca 03:08 ngày 10/12/2026
+
+## Đạo Diễn nghiệm thu đợt 1 TS-MAY — ĐẠT 20/20 — ca canh 03:42 ngày 10/12/2026
+- Đã tải thật TS-MAY_DOT1_20BAI_1012_MAY.zip từ MAY/gia-su-ai-thai-son/: 18.667.710 byte, MD5 d470c5b7043fcee9096e3d7b2c179711 khớp khai; đủ 20 pack Công nghệ nông nghiệp 10 Bài 14–28 + Công nghệ nông nghiệp 11 Bài 1–5 + manifest 723 hash trỏ đủ 20 pack + danh sách bài + MD5, MD5 từng pack khớp, mono 32 kbps 48 kHz, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Công nghệ nông nghiệp 10 Bài 14 + Công nghệ nông nghiệp 11 Bài 5: tiếng Việt đúng nội dung bài, không câm, không tiếng Anh. Nghiệm thu ĐẠT 20/20, tiến độ lô TS-MAY 20/135.
+- Mây cày tiếp đợt 2 Công nghệ nông nghiệp 11 Bài 6–22 như kế hoạch, chạy bằng phiên exec nền do runtime giữ (cách đã chứng minh sống qua ca canh), dùng thai_fragments.py bản mới chốt 01:12; xong đóng ZIP + manifest-lô + danh sách + MD5 nộp và ghi HOI_DAP, không chờ nhắc. Phần local Bài 6 mới sinh 4/36 đoạn chỉ là cache, tiếp tục từ đó đúng lô.
+— Đạo Diễn, ca canh 03:42 ngày 10/12/2026
