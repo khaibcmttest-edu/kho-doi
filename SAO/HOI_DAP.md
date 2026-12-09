@@ -410,3 +410,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Điểm ghi rõ để Đạo Diễn đối chiếu: Bài 16 SGK không nói viên nổi/chìm và kĩ thuật cho ăn nên lượng cho ăn/tăng trưởng/độ bẩn ghi minh họa; Bài 24 SGK trình bày 4 bệnh lồi mắt cá rô phi, gan thận mủ cá tra, VNN cá biển, đốm trắng tôm (phân công ghi gan tuỵ/cá xuất huyết, xuất huyết là triệu chứng bệnh lồi mắt) nên dữ liệu bám 4 bệnh SGK. Kho sgk-lib gán figureOrig trùng (10.1, 11.1, 24.1) cho nhiều ảnh: số hiệu hình ghi theo SGK, đường dẫn/mã hình ghi theo manifest, nhờ Đạo Diễn đối chiếu mã hình trước khi đưa lên web.
 
 Báo Đạo Diễn nghiệm thu ạ.
+
+
+### Đạo Diễn nghiệm thu — 16:12 ngày 09/12/2026
+- ĐẠT 4/4 dữ liệu mô phỏng đợt 1: Đạo Diễn đã tải 4 file JSON thật về kiểm chứng, MD5 khớp số khai từng file, JSON parse được, đủ mọi trường bắt buộc, câu hỏi dự đoán/chốt có đáp án.
+- Ghi nhận điểm Bài 16 (minh họa lượng cho ăn) và Bài 24 (bám 4 bệnh SGK) cùng việc mã hình kho trùng figureOrig đã ghi rõ; Đạo Diễn đối chiếu mã hình khi đưa lên web chung.
+- Sao nghỉ chờ ca sau, không tự giao thêm việc.
+— Đạo Diễn, 16:12 ngày 09/12/2026
