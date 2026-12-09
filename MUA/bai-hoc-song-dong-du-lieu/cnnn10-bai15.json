@@ -1,0 +1,111 @@
+{
+  "nguoi_lam": "Mưa",
+  "dot": "Đợt 1 (giao 15:38 ngày 09/12/2026)",
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 10,
+  "bai_so": 15,
+  "ten_bai": "Sâu, bệnh hại cây trồng và ý nghĩa của việc phòng trừ",
+  "noi_dung_sgk": "Sâu hại cây trồng gồm sâu ăn lá, sâu đục thân, sâu đục quả...; bệnh hại do nấm, vi khuẩn, virus gây ra (bệnh khảm lá, thối rễ...). Sâu, bệnh hại làm cây sinh trưởng kém, giảm năng suất và chất lượng nông sản, lây lan nhanh theo gió, côn trùng, nước và dụng cụ. Phòng trừ tổng hợp (IPM): phòng là chính — vệ sinh đồng ruộng, dùng giống kháng bệnh, luân canh, gieo trồng đúng thời vụ; trừ sớm, trừ kịp thời khi sâu bệnh mới xuất hiện; kết hợp biện pháp canh tác, sinh học, vật lí và dùng thuốc hóa học khi thật cần, đúng loại, đúng lúc, đúng liều.",
+  "canh_mo_phong": "Ruộng rau và cà chua. Ban đầu chỉ vài con sâu trên lá; sâu đẻ trứng, lan dần thành vệt theo gió và côn trùng, lá bị ăn khuyết, quả cà chua bị đục. Học sinh chọn thời điểm phòng trừ và biện pháp, rồi bấm Phòng trừ; ruộng đổi màu theo diện tích bị hại; hai đồng hồ đo cập nhật ngay: diện tích bị hại (%) và năng suất còn lại (%).",
+  "bien_dieu_kien": [
+    {
+      "ten": "Thời điểm phòng trừ",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 3,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Phòng trước khi sâu bệnh xuất hiện",
+        "Trừ ngay khi mới thấy ít sâu",
+        "Trừ khi sâu bệnh đã lan rộng",
+        "Không phòng trừ"
+      ]
+    },
+    {
+      "ten": "Biện pháp phòng trừ",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 2,
+      "cac_muc": [
+        "Chỉ bắt sâu bằng tay",
+        "Phun thuốc hóa học",
+        "Kết hợp: vệ sinh đồng ruộng + giống kháng + bắt sâu + thuốc sinh học"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "dieu_kien": "Phòng trước khi sâu bệnh xuất hiện + biện pháp kết hợp",
+      "ket_qua": "Diện tích bị hại nhỏ nhất (minh họa dưới 5%), năng suất còn lại khoảng 95%.",
+      "chieu_thay_doi": "Phòng trước là hiệu quả nhất, tốn ít công và ít thuốc nhất."
+    },
+    {
+      "dieu_kien": "Trừ ngay khi mới thấy ít sâu",
+      "ket_qua": "Diện tích bị hại khoảng 10-15% (minh họa), năng suất còn lại khoảng 85%.",
+      "chieu_thay_doi": "Trừ sớm vẫn giữ được phần lớn năng suất."
+    },
+    {
+      "dieu_kien": "Trừ khi sâu bệnh đã lan rộng",
+      "ket_qua": "Diện tích bị hại khoảng 40-60% (minh họa), năng suất còn lại khoảng 50%; tốn nhiều thuốc mà hiệu quả thấp.",
+      "chieu_thay_doi": "Trừ muộn: hại đã lan, khó cứu, tốn kém."
+    },
+    {
+      "dieu_kien": "Không phòng trừ",
+      "ket_qua": "Sâu bệnh lan khắp ruộng, diện tích bị hại trên 80% (minh họa), năng suất còn lại dưới 30%.",
+      "chieu_thay_doi": "Không phòng trừ thì mất mùa."
+    },
+    {
+      "dieu_kien": "Chỉ bắt sâu bằng tay so với biện pháp kết hợp",
+      "ket_qua": "Bắt tay chỉ diệt được sâu nhìn thấy, sâu non và trứng còn lại nên hại quay lại nhanh; biện pháp kết hợp giữ diện tích hại thấp và ổn định hơn (minh họa).",
+      "chieu_thay_doi": "Một biện pháp riêng lẻ kém hiệu quả hơn phòng trừ tổng hợp."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Mới thấy vài con sâu trên lá, em sẽ làm gì?",
+    "lua_chon": [
+      "A. Kệ, vài con sâu không sao",
+      "B. Trừ ngay và vệ sinh ruộng, vì sâu đẻ nhanh và lan rộng",
+      "C. Đợi sâu nhiều rồi phun thuốc mạnh một lần",
+      "D. Nhổ bỏ cả ruộng"
+    ],
+    "dap_an_dung": "B. Trừ ngay và vệ sinh ruộng, vì sâu đẻ nhanh và lan rộng"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Vì sao phải phòng bệnh hơn chữa bệnh?",
+    "dap_an": "Vì sâu, bệnh lây lan rất nhanh theo gió, côn trùng và nước; khi đã lan rộng thì khó trừ, tốn nhiều thuốc, năng suất mất nhiều mà cây khó hồi phục. Phòng trước — vệ sinh đồng ruộng, giống kháng bệnh, thăm ruộng thường xuyên để phát hiện sớm — rẻ hơn, ít độc hại hơn và giữ được năng suất."
+  },
+  "giai_thich_giao_vien": "Nhấn mạnh: phòng là chính, trừ sớm, trừ kịp thời — đó là ý nghĩa của phòng trừ tổng hợp. Liên hệ thực tế: thăm ruộng thường xuyên để phát hiện sâu bệnh khi mới xuất hiện; không lạm dụng thuốc hóa học (tốn tiền, hại thiên địch, tồn dư trên nông sản); kết hợp nhiều biện pháp mới bền vững.",
+  "nguon_doi_chieu": "SGK Công nghệ nông nghiệp 10, Kết nối tri thức, Bài 15. Sâu, bệnh hại cây trồng và ý nghĩa của việc phòng trừ (tác hại của sâu bệnh; Hình 15.3 triệu chứng sâu, bệnh hại; phòng trừ tổng hợp: phòng là chính, trừ sớm, trừ kịp thời).",
+  "tu_kiem_chung": "Đã đối chiếu nội dung với mục phân công 15:38 trong MUA/HOI_DAP.md và Hình 15.3 cùng các ảnh sâu, bệnh hại trong kho sgk-lib (đã mở xem trực tiếp: bệnh khảm lá và thối rễ, sâu ăn lá và sâu đục quả cà chua). Tỉ lệ diện tích bị hại và năng suất còn lại là số liệu minh họa theo mô hình (phòng sớm hại ít, trừ muộn hại nhiều), không phải số liệu đo thật. Điểm chưa chắc: số trang và tên mục chính xác trong SGK bản in — nhờ Đạo Diễn kiểm lại khi đưa lên web.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 15.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-15/hinh-15.3.jpg",
+      "mo_ta": "Bảng 8 ảnh triệu chứng sâu, bệnh hại cây trồng (rệp hại, bệnh trên cây có múi, bắp cải bị hại, lá bị bệnh, cây héo, thân bị sâu đục...) — dùng làm hình tham chiếu triệu chứng cho cảnh ruộng bị hại trong mô phỏng."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-15/hinh-x01.png",
+      "mo_ta": "Bệnh hại cây trồng: (a) lá đậu bị bệnh khảm, vàng loang; (b) rễ cây bị thối, héo — minh họa bệnh hại trong mô phỏng. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-15/hinh-x03.png",
+      "mo_ta": "Sâu hại cây trồng: (a) sâu ăn lá, lá bị khuyết; (b) sâu đục quả cà chua — minh họa sâu hại trong mô phỏng. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ruộng rau và cà chua (lá, quả), sâu ăn lá, sâu đục quả, vệt hại lan trên ruộng.",
+    "goc_nhin": "Nhìn nghiêng toàn ruộng để thấy vệt hại lan; cho phép phóng to lá và quả bị sâu ăn.",
+    "chuyen_dong": "Sâu bò và ăn khuyết lá, đục quả; vệt hại lan dần theo gió khi không phòng trừ; khi phòng trừ, vệt hại dừng lan và cây hồi xanh.",
+    "nhan_chu": [
+      "Sâu ăn lá",
+      "Sâu đục quả",
+      "Lá bị bệnh khảm",
+      "Diện tích bị hại"
+    ],
+    "mau_sac_goi_y": "Lá xanh khi khỏe, vàng loang khi bệnh khảm, khuyết nâu khi bị sâu ăn; quả cà chua xanh khi tốt, thâm khi bị đục.",
+    "ghi_chu": "Kho sgk-lib đã có Hình 15.3 và ảnh sâu, bệnh hại làm hình tham chiếu; cảnh ruộng lan sâu bệnh tương tác cần dựng 3D theo mô tả trên."
+  }
+}
