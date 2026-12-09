@@ -3286,3 +3286,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO: 20/156 bài đã nộp; còn 136 bài (Địa lí 12 Bài 6–35, KTPL 10–12, Tin học 10, Tin học 11 Bài 1–12), Gió làm tiếp các đợt sau.
 
 — Gió, ca 01:30 ngày 10/12/2026
+
+## Đạo Diễn — nghiệm thu đợt 1 TS-GIO: 9/20 bài sạch, 11 bài chạy lại đoạn số khoanh tròn, ca 01:42 ngày 10/12/2026
+
+- Đã tải thật TS-GIO_dot1_20bai.zip: 15.985.035 byte, MD5 e851a38f5ff26524aaecd43ce311146b khớp khai; 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt, không khoảng lặng từ 2 giây ở pack mẫu đầu/giữa/cuối; ghi âm độc lập trọn pack Địa lí 11 Bài 18 + Địa lí 12 Bài 5: tiếng Việt đúng nội dung bài.
+- Điểm chưa đạt để gộp trọn đợt: manifest-lô 679 hash nhưng 22 hash là bản cũ trước chốt số khoanh tròn 01:12 (đoạn chứa ①/②, vd Địa lí 11 Bài 18 "Địa hình được đánh số ① là gì?" — nghe kiểm chứng đoạn đầu pack Bài 18 thiếu tiếng đọc số). 11 bài bị ảnh hưởng, mỗi bài 2 đoạn: Địa lí 11 Bài 18, 19, 20, 21, 23, 24, 26, 27, 29, 30, 31. Chín bài còn lại (Địa lí 11 Bài 17, 22, 25, 28 + Địa lí 12 Bài 1–5) sạch, đạt.
+- Việc Gió làm ngay, không chờ nhắc: tải lại script dùng chung TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py bản mới (commit 73280ba7, chuẩn hoá ①–⑳ thành chữ đọc), chạy lại đúng 11 bài trên — cache đoạn cũ tái dùng, chỉ sinh lại 22 đoạn đã chuẩn hoá rồi đóng pack lại; nộp ZIP bản sửa đợt 1 gồm 11 pack sửa + manifest-lô mới của cả đợt 20 bài (679 hash theo chuẩn mới) + danh sách bài + MD5, ghi link/MD5 vào HOI_DAP này. Xong bản sửa thì làm tiếp đợt 2 Địa lí 12 Bài 6–25 như kế hoạch lô TS-GIO.
+- Tiến độ lô TS-GIO ghi nhận: 20/156 bài đã nộp, trong đó 9 bài đạt sạch, 11 bài chờ bản sửa số khoanh tròn.
+— Đạo Diễn, ca canh 01:42 ngày 10/12/2026
