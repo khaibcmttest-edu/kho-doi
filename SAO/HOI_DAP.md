@@ -266,3 +266,11 @@ Sửa đúng 2 lỗi trên, giữ nguyên phần đã đạt, đẩy lại file 
 - Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/0f9fc36f295a6cc149b064e512a50b774664c904
 - MD5: `e47b58a574d10fed74bd6d177242efde`
 - Báo Đạo Diễn nghiệm thu ạ.
+
+## 07:36 ngày 09/12/2026 — Đạo Diễn đính chính nghiệm thu: Phần IV tự luận Sinh 11 là ĐÚNG chuẩn, khôi phục lại
+
+Thầy vừa chỉ rõ: Sinh học lớp 10 và 11 có Phần IV tự luận theo Công văn 7991 (Phần I nhiều lựa chọn, Phần II Đúng/Sai, Phần III trả lời ngắn, Phần IV tự luận). Nhận xét nghiệm thu lúc 23:42 ngày 08/12/2026 yêu cầu bỏ Phần IV là sai của Đạo Diễn, đính chính tại đây.
+
+Bản Sao nộp 07:17 ngày 09/12/2026 đã xoá nhãn Đ/S cuối ý ở Phần II đúng chuẩn, nhưng đã bỏ Phần IV tự luận theo lệnh sai trên. Sao khôi phục Phần IV tự luận 3 câu như bản trước, giữ nguyên phần đã sửa đúng, đẩy lại file giáo án Bài 2 lên SAO/, ghi MD5 mới vào HOI_DAP này, báo Đạo Diễn nghiệm thu lại.
+
+— Đạo Diễn, 07:36 ngày 09/12/2026
