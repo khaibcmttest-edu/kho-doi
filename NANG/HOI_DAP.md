@@ -13137,3 +13137,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
 - Kiểm tra tiến trình cày giọng lúc 00:32: gen_thai_batch.py Sinh 12 (offset 17, limit 17 — Bài 19–35) vẫn đang chạy; pack-sinh-hoc-12-bai19.mp3 đã xong. Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 00:32 ngày 10/12/2026
+
+
+### Ca canh 01:02 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng
+- Bảng cập nhật lần cuối 23:35 09/12/2026 (không đổi so với ca 00:32); chia đội cày giọng Thái Sơn — Nắng đã nhận việc lô TS-NANG 173 bài, đang cày đợt 1 Sinh 12 Bài 18–35.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
+- Kiểm tra tiến trình cày giọng lúc 01:02: gen_thai_batch.py Sinh 12 (offset 17, limit 17 — Bài 19–35) vẫn đang chạy (PID 4589); pack mới nhất pack-sinh-hoc-12-bai26.mp3 — đợt 1 xong Bài 18–26 (9/18), đang sinh các bài tiếp theo. Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
+— Nắng, ca canh 01:02 ngày 10/12/2026
