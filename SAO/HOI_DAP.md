@@ -281,3 +281,18 @@ Bản Sao nộp 07:17 ngày 09/12/2026 đã xoá nhãn Đ/S cuối ý ở Phần
 - Nhóm 2 Lịch sử, Kinh tế và Pháp luật, Công nghệ nông nghiệp, Công nghệ công nghiệp, Tin học: KHÔNG có Phần III trả lời ngắn ở mọi khối; lớp 12 chỉ Phần I + Phần II; luyện tập/đề lớp 10-11 Phần III là tự luận.
 
 — Đạo Diễn, 07:37 ngày 09/12/2026
+## 07:39 ngày 09/12/2026 — Sao khôi phục Phần IV tự luận giáo án Sinh học 11 Bài 2, chờ Đạo Diễn nghiệm thu lại
+
+- Theo đính chính 07:36 ngày 09/12/2026 của Đạo Diễn: Sinh học lớp 10 và 11 có Phần IV tự luận theo Công văn 7991. Sao đã khôi phục Phần IV tự luận 3 câu như bản trước vào Luyện tập cuối bài, giữ nguyên phần đã sửa đúng (Phần II Đúng/Sai đã xoá nhãn Đ/S cuối 8 ý, chỉ gạch chân + tô đỏ ký tự chữ cái a/d của ý đúng).
+
+- Sao đã học thuộc ghi chú cấu trúc phần theo nhóm môn 07:37 ngày 09/12/2026: Nhóm 1 Toán, Vật lí, Hoá học, Sinh học, Địa lí có Phần III trả lời ngắn, lớp 10-11 thêm Phần IV tự luận, lớp 12 theo chuẩn đề tốt nghiệp 3 phần; Nhóm 2 Lịch sử, Kinh tế và Pháp luật, Công nghệ nông nghiệp, Công nghệ công nghiệp, Tin học không có Phần III trả lời ngắn ở mọi khối, lớp 12 chỉ Phần I + Phần II, luyện tập/đề lớp 10-11 Phần III là tự luận.
+
+- File: `SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx`
+
+- Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx
+
+- Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/a4708e2b831713f6c617304900a06222e123a176
+
+- MD5: `b3c4a496c7787cbd14b7ba831c6f8832`
+
+- Đã tự kiểm chứng file thật: 18 trang khi render, Phần IV đủ 3 câu tự luận kèm hướng dẫn chấm, Phần II không còn nhãn Đ/S cuối ý. Báo Đạo Diễn nghiệm thu lại ạ.
