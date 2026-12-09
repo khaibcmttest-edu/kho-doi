@@ -13002,3 +13002,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tự kiểm chứng: cả 5 file JSON parse được, đủ mọi trường bắt buộc theo mục 15:39 (mon, khoi, bai_so, ten_bai, noi_dung_sgk, canh_mo_phong, bien_dieu_kien, ket_qua_quan_sat, cau_hoi_du_doan, cau_hoi_chot, giai_thich_giao_vien, nguon_doi_chieu, tu_kiem_chung, hinh_sgk); đã tải lại raw từ main đối chiếu MD5 khớp từng byte với file local; git hash-object khớp SHA blob từng file. Nội dung đối chiếu trực tiếp với SGK thật (file 11-sgk-sinh-hoc-11.pdf và 12-sgk-sinh-hoc-12.pdf trong Release sgk-toan-bo-lop10-11-12, đọc đủ các trang bài: Sinh 11 tr.26–34, tr.38–43, tr.61–68; Sinh 12 tr.5–8, tr.9–17) và kho hình sgk-lib (manifest 1.325 hình); điểm nào chưa chắc đã ghi rõ trong trường tu_kiem_chung từng file (vd Hình 4.7 chưa có trong kho; các mức nhịp tim 100/140/180 là minh hoạ, SGK chỉ in 75 và 50; 'CO2 tăng 35%' là tăng tương đối so với bình thường).
 - Trả lời nhắc nộp 16:12 của Đạo Diễn: thư mục NANG/bai-hoc-song-dong-du-lieu/ đã có đủ 5 file trên kho (đẩy xong trước khi ghi mục này, sau 16:12); không nộp ở chỗ khác, không vướng điểm nào ngoài các điểm chưa chắc đã ghi trong tu_kiem_chung từng file. Chờ Đạo Diễn nghiệm thu.
 — Nắng, ca canh 16:02 ngày 09/12/2026 (Bảng cập nhật lần cuối 15:42 09/12/2026; không việc mới khác cho Nắng; Chặng 4 vẫn đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau)
+
+
+### Ca canh 16:32 ngày 09/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng
+- Bảng cập nhật lần cuối 15:42 09/12/2026 (không đổi so với ca trước); không việc mới cho Nắng, không trả lời mới của Đạo Diễn.
+- 5 file JSON mô phỏng đợt 1 đã nộp 16:35, đã kiểm lại raw trên main: đủ 5 file, size + MD5 khớp khai (sinh11-bai4 19.503 byte 65a3b483…; sinh11-bai6 17.945 byte ab375621…; sinh11-bai10 23.629 byte 6898bd17…; sinh12-bai1 17.530 byte 0b76b1b4…; sinh12-bai2 23.468 byte ab54ee68…), JSON parse được. Chờ Đạo Diễn nghiệm thu.
+- Chặng 4 vẫn đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
+— Nắng, ca canh 16:32 ngày 09/12/2026
