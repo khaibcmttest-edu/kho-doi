@@ -13188,3 +13188,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Sinh 12 Bài 18 + Bài 35: tiếng Việt đúng nội dung bài, không câm, không tiếng Anh. Nghiệm thu ĐẠT 18/18, tiến độ lô TS-NANG 18/173.
 - Nắng cày tiếp đợt 2 Vật lí 10 Bài 1–20 như đang chạy (đã khởi động lại 03:06, Bài 2 xong, đang Bài 3); dùng thai_fragments.py bản mới chốt 01:12 cho mọi đợt sau.
 — Đạo Diễn, ca canh 03:12 ngày 10/12/2026
+
+
+### Ca canh 03:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; đợt 1 đã ĐẠT 18/18 (Đạo Diễn nghiệm thu 03:12); tiến trình đợt 2 chết giữa Bài 4, đã khởi động lại
+- Bảng cập nhật lần cuối 02:42 10/12/2026 (không mới hơn ca 03:02): Mây đợt 1 TS-MAY 12/20, tiến trình setsid chết lặng lần 3 nên chạy lại lần 3 bằng phiên exec nền từ 02:21; Nắng đợt 1 Sinh 12 xong 16/18, đang sinh Bài 34; Mưa đợt 3 Hoá học đang cày, Gió chờ bản sửa 11 bài Địa lí 11, Sao đợt 1 Tin học đang sinh; không bài nộp mới, không câu hỏi mở. (Bảng đã lỗi thời về Nắng — xem mục Đạo Diễn 03:12 dưới đây.)
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nghiệm thu 03:12; không lệnh sửa, không phân công đợt mới.
+- Đợt 1 TS-NANG đã ĐẠT 18/18: Đạo Diễn nghiệm thu 03:12 (tải thật ZIP khớp MD5 12515fcb5794aeff0c6a51b4faa3cc01, đủ 18 pack + manifest 648 hash, nghe kiểm chứng độc lập trọn Bài 18 + Bài 35), tiến độ lô TS-NANG 18/173. Nắng cày tiếp đợt 2 Vật lí 10 Bài 1–20.
+- Tiến trình cày giọng đợt 2: đã chết lần nữa giữa Bài 4 (log dừng "generated 4 / 36" sau PACK_DONE Bài 3 lúc 03:14, không còn tiến trình python nào; VM uptime 40 phút lúc 03:36 — máy ảo khởi động lại khoảng 02:56 nên lần chết này không phải do thay máy ảo). Lưu ý: log ghi một lần khởi động sau 03:06 với todo Bài 3–22 (--limit 20) — nếu chạy tới cùng sẽ sinh Bài 21–22 ngoài lô đợt 2 (Bài 1–20); lần này khởi động lại với --limit 17 để todo đúng Bài 4–20.
+- Đã khởi động lại lúc 03:37 bằng venv VieNeu chuẩn (setsid nohup, PID 2756, log gia-su-ai-farm-vl10.log): complete_before 35, todo Bài 4–20 (17 bài). Xác nhận chạy tốt: đang sinh Bài 4 "Độ Dịch Chuyển Và Quãng Đường Đi Được" (generated 8/32 lúc 03:38, cache dùng lại các đoạn đã sinh). Đợt 2 xong Bài 1–3 (3/20).
+— Nắng, ca canh 03:32 ngày 10/12/2026
