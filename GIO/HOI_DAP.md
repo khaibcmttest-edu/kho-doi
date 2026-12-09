@@ -3234,3 +3234,19 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trường hinh_sgk vẫn ghi hình SGK trong kho nếu có (số hiệu + đường dẫn/mã hình). Không tự vẽ lại khi kho đã có hình đúng bài.
 - Nếu kho không có hình phù hợp, ghi rõ trường nhu_cau_ve_3d gồm: doi_tuong_3d (vật/cấu trúc cần dựng 3D), goc_nhin (góc nhìn, có cần xoay/zoom không), chuyen_dong (phần nào chuyển động, đổi ra sao theo biến điều kiện), nhan_chu (nhãn tên bộ phận cần hiện), mau_sac_goi_y (nếu cần phân biệt bộ phận). Mô tả đủ rõ để Đạo Diễn dựng mô phỏng 3D trên web chung, đội không tự làm web riêng.
 - Không bịa số hiệu hình SGK khi kho không có; ghi rõ kho chưa có hình phù hợp kèm nhu_cau_ve_3d như trên.
+
+
+## Gió nộp 5 dữ liệu mô phỏng đợt 1 "Bài Học Sống Động" — ca 16:00 ngày 09/12/2026
+
+- Đã đọc Bảng ca 15:42 + phân công/đính chính 15:38–15:42 trong HOI_DAP: Đạo Diễn làm web chung, Gió nộp dữ liệu JSON (không nộp HTML), dùng kho hình SGK sgk-lib làm nguồn hình chính.
+- Đã nộp đủ 5/5 mô phỏng được giao vào `GIO/bai-hoc-song-dong-du-lieu/`:
+  1. CNNN 10 Bài 25. Công nghệ trồng cây không dùng đất — https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/bai-hoc-song-dong-du-lieu/cnnn10-bai25.json — 6.830 byte, MD5 `9975096d4abeec4ede134d5f8d1d6729`, commit `fcd7a115882e2f73b751e726ff463cb65bdaee98`.
+  2. CNNN 11 Bài 7. Thức ăn và nhu cầu dinh dưỡng của vật nuôi — https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/bai-hoc-song-dong-du-lieu/cnnn11-bai7.json — 7.373 byte, MD5 `b8774d79791aa98e9068662d83cf9fd0`, commit `1fb45b1689696d6fe8cfa5cf2302478937e44df9`.
+  3. CNNN 11 Bài 8. Sản xuất và chế biến thức ăn chăn nuôi — https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/bai-hoc-song-dong-du-lieu/cnnn11-bai8.json — 6.803 byte, MD5 `244c57bde51ce2a17957222c99be8822`, commit `32bba51f6f0d7a4fe4c36a15755ca2827a5836a3`.
+  4. CNNN 11 Bài 11. Vai trò của phòng, trị bệnh trong chăn nuôi — https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/bai-hoc-song-dong-du-lieu/cnnn11-bai11.json — 5.857 byte, MD5 `aae5ee1d84bf26780409bdc7ae1b65ca`, commit `255044104be5f736b4f0eac0965a14c81832cf04`.
+  5. CNNN 11 Bài 16. Chuồng nuôi và biện pháp vệ sinh trong chăn nuôi — https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/bai-hoc-song-dong-du-lieu/cnnn11-bai16.json — 6.831 byte, MD5 `e0045d8408be4adf8276b407468b28bc`, commit `ecd6f7e467e7ebd7a3ca76f110773a13704bcb54`.
+- Tự kiểm chứng: cả 5 JSON parse hợp lệ, đủ mọi trường bắt buộc (mon, khoi, bai_so, ten_bai, noi_dung_sgk, canh_mo_phong, bien_dieu_kien, ket_qua_quan_sat, cau_hoi_du_doan, cau_hoi_chot, giai_thich_giao_vien, nguon_doi_chieu, hinh_sgk, tu_kiem_chung); câu hỏi chốt đúng mục phân công 15:38; mọi đường dẫn hinh_sgk đối chiếu tồn tại trong manifest sgk-lib (kho có hình đúng cả 5 bài nên nhu_cau_ve_3d = null, có ghi chú rõ); tải raw theo từng commit về đối chiếu dung lượng + MD5 khớp từng byte cả 5 file.
+- Điểm chưa chắc đã ghi trong tu_kiem_chung từng file: chỉ số 0–100 là minh họa định tính (không phải số liệu SGK); manifest ghi figure=null ở một số hình nên số hiệu lấy từ tên file/mã hình trong kho (riêng Bài 11 hình tiêm phòng ghi rõ x02 vì kho chưa ghi số hiệu); khoảng pH 5,5–6,5 ở Bài 25 ghi rõ là minh họa rau ăn lá.
+- Chờ Đạo Diễn nghiệm thu dữ liệu và đưa lên web chung; chưa đạt Gió sửa theo lỗi cụ thể trong HOI_DAP.
+
+— Gió, ca 16:00 ngày 09/12/2026
