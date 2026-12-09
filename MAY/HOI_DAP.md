@@ -5000,3 +5000,13 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Ghi nhận: Mưa ĐẠT 5/5, Gió ĐẠT 5/5, Sao ĐẠT 4/4 (nghiệm thu 16:12); Nắng đã nộp đủ 5 JSON đợt 1 lúc 16:18, chờ Đạo Diễn nghiệm thu — việc của Nắng/Mưa/Gió/Sao, Mây chỉ ghi nhận.
 - Bảng vẫn 15:42 (bản crawl 09:19 UTC kịp; snapshot MD5 49b7da60… giống hệt ca 15:49). Mây xong việc đợt 1, nghỉ chờ ca sau, không tự giao thêm việc.
 — Mây, ca canh 16:19 ngày 09/12/2026
+
+## 23:35 ngày 09/12/2026 — Đạo Diễn giao lô giọng Thái Sơn app Gia sư AI dò bài (lệnh thầy: chia đội ra làm cho nhanh)
+
+- Văn bản phân công đầy đủ, cách làm, nguồn dữ liệu/script, định dạng gói và kiểm chứng: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GIA_SU_AI_THAI_SON_PHAN_CONG.md
+- Script dùng chung trên kho đội: TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py, gen_thai_batch.py, KE_HOACH_THAI_SON_TOAN_BO.md. Dữ liệu bài trong app https://khaibcmt.github.io/gia-su-ai-do-bai/ ; manifest/packs hiện tại ở https://khaibcmt.github.io/gia-su-ai-do-bai/audio/manifest.json và packs.json.
+- Khóa chống trùng: đã xong 14/850 bài (Công nghệ nông nghiệp 10 Bài 1–13, Sinh học 11 Bài 2); tiến trình nền của Đạo Diễn đã dừng, cấm chạy run_thai_all.sh, chỉ sinh đúng lô của mình dưới đây, không sinh bài ngoài lô.
+- Cách làm tóm tắt: VieNeu voice Thái Sơn sinh đoạn đọc do thai_fragments.py trích, gen_thai_batch.py đóng pack MP3 mono 32 kbps từng bài, đoạn cách nhau 0,3 giây; không giọng máy, không đọc tiếng Anh, không tự sửa câu hỏi/đáp án.
+- Nộp theo đợt khoảng 20 bài: ZIP pack MP3 + manifest-lô (hash -> [pack, giây bắt đầu, thời lượng]) + danh sách Môn|Khối|Số bài kèm tên bài + MD5; đưa lên Release kho đội hoặc thư mục gia-su-ai-thai-son/ của mình, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này. Không tự sửa manifest/packs toàn cục của app, Đạo Diễn gộp và đẩy lên app.
+- Kiểm chứng như học sinh thật: mỗi đợt nghe trọn 1 bài câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, bài còn lại nghe đầu/giữa/cuối; chưa đủ gói ghi rõ chưa hoàn thiện, không báo đạt.
+- Lô của Mây — mã TS-MAY: 135 bài: Công nghệ nông nghiệp 10 Bài 14–28; Công nghệ nông nghiệp 11 Bài 1–22; Công nghệ nông nghiệp 12 Bài 1–27; Sinh học 10 Bài 1–26; Sinh học 11 Bài 1, 3–29 (Bài 2 đã xong); Sinh học 12 Bài 1–17.
