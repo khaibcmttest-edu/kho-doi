@@ -1,0 +1,117 @@
+{
+  "nguoi_lam": "Mưa",
+  "dot": "Đợt 1 (giao 15:38 ngày 09/12/2026)",
+  "mon": "Sinh học",
+  "khoi": 12,
+  "bai_so": 20,
+  "ten_bai": "Quan niệm của Đacuyn về chọn lọc tự nhiên và hình thành loài",
+  "noi_dung_sgk": "Theo Đacuyn, trong quần thể luôn có biến dị di truyền; các cá thể mang biến dị giúp thích nghi tốt hơn với môi trường sẽ sống sót và để lại nhiều con hơn, qua nhiều thế hệ tỉ lệ cá thể mang đặc điểm có lợi tăng lên — đó là chọn lọc tự nhiên. Ví dụ bướm đêm Biston betularia: môi trường sạch, vỏ cây sáng màu, bướm trắng khó bị chim phát hiện nên chiếm ưu thế; khi công nghiệp hóa làm vỏ cây đen vì khói bụi, bướm đen khó bị phát hiện nên dần chiếm ưu thế. Chọn lọc nhân tạo (cải hoang dại thành nhiều giống cải) và chim sẻ Darwin (mỏ khác nhau theo thức ăn) là bằng chứng của chọn lọc.",
+  "canh_mo_phong": "Thân cây lớn giữa màn hình, đàn bướm trắng và bướm đen đậu trên vỏ cây. Học sinh kéo thanh đổi màu vỏ cây từ sáng sang tối (môi trường sạch sang nhiều khói bụi), chọn mật độ chim ăn bướm, rồi bấm Qua một thế hệ: chim bay qua bắt những con bướm lộ màu trên nền vỏ cây, số bướm còn lại sinh sản ra thế hệ sau; biểu đồ tỉ lệ bướm đen/trắng cập nhật sau mỗi thế hệ.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Độ tối của vỏ cây (môi trường nhiều khói bụi)",
+      "don_vi": "%",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 20,
+      "cac_muc": [
+        0,
+        50,
+        100
+      ]
+    },
+    {
+      "ten": "Mật độ chim ăn bướm",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Không có chim",
+        "Ít chim",
+        "Nhiều chim"
+      ]
+    },
+    {
+      "ten": "Số thế hệ theo dõi",
+      "don_vi": "thế hệ",
+      "min": 1,
+      "max": 10,
+      "mac_dinh": 5,
+      "cac_muc": [
+        1,
+        3,
+        5,
+        10
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "dieu_kien": "Vỏ cây sáng, có chim, sau 5 thế hệ",
+      "ket_qua": "Bướm trắng chiếm đa số (minh họa khoảng 75-85%), bướm đen còn ít vì dễ bị chim phát hiện trên nền sáng.",
+      "chieu_thay_doi": "Tỉ lệ bướm trắng tăng dần qua các thế hệ."
+    },
+    {
+      "dieu_kien": "Vỏ cây tối, có chim, sau 5 thế hệ",
+      "ket_qua": "Bướm đen chiếm đa số (minh họa khoảng 75-90%), bướm trắng còn ít vì lộ rõ trên nền tối.",
+      "chieu_thay_doi": "Tỉ lệ bướm đen tăng dần qua các thế hệ."
+    },
+    {
+      "dieu_kien": "Không có chim (dù vỏ cây sáng hay tối)",
+      "ket_qua": "Tỉ lệ bướm đen/trắng gần như không đổi qua các thế hệ (minh họa quanh 50/50).",
+      "chieu_thay_doi": "Không có áp lực chọn lọc thì tỉ lệ không lệch."
+    },
+    {
+      "dieu_kien": "Càng theo dõi nhiều thế hệ",
+      "ket_qua": "Tỉ lệ kiểu hình có lợi càng lệch rõ (minh họa: sau 1 thế hệ lệch ít, sau 10 thế hệ lệch mạnh).",
+      "chieu_thay_doi": "Chọn lọc tích lũy dần qua nhiều thế hệ."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Vỏ cây chuyển dần sang màu đen vì khói bụi, chim vẫn bắt bướm như trước. Sau nhiều thế hệ, đàn bướm sẽ thế nào?",
+    "lua_chon": [
+      "A. Bướm trắng vẫn chiếm đa số",
+      "B. Bướm đen dần chiếm đa số vì khó bị chim phát hiện",
+      "C. Cả hai màu bướm đều biến mất",
+      "D. Tỉ lệ hai màu không bao giờ thay đổi"
+    ],
+    "dap_an_dung": "B. Bướm đen dần chiếm đa số vì khó bị chim phát hiện"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Chọn lọc tự nhiên hoạt động thế nào qua ví dụ bướm đêm?",
+    "dap_an": "Môi trường (màu vỏ cây) cùng chim ăn bướm tạo áp lực chọn lọc: cá thể có màu hợp với nền vỏ cây sống sót nhiều hơn, sinh sản nhiều hơn và truyền đặc điểm đó cho đời sau. Qua nhiều thế hệ, tỉ lệ kiểu hình có lợi trong quần thể tăng lên. Quần thể thích nghi dần với môi trường — cá thể không tự biến đổi màu cho hợp môi trường."
+  },
+  "giai_thich_giao_vien": "Nhấn mạnh hai điểm hay nhầm: (1) chọn lọc tác động lên quần thể qua nhiều thế hệ, không làm cá thể đang sống đổi màu; (2) không có chim (không có áp lực chọn lọc) thì tỉ lệ không đổi dù môi trường đổi. Liên hệ thực tế: sâu kháng thuốc trừ sâu, vi khuẩn kháng kháng sinh — cùng một cơ chế chọn lọc.",
+  "nguon_doi_chieu": "SGK Sinh học 12, Kết nối tri thức, Bài 20. Quan niệm của Đacuyn về chọn lọc tự nhiên và hình thành loài (ví dụ bướm đêm Biston betularia; chọn lọc nhân tạo ở cải hoang dại; chim sẻ Darwin).",
+  "tu_kiem_chung": "Đã đối chiếu nội dung với mục phân công 15:38 trong MUA/HOI_DAP.md và các hình Bài 20 trong kho sgk-lib (đã mở xem trực tiếp: hình cải hoang dại và chọn lọc nhân tạo, cây phát sinh chủng loại, chim sẻ Darwin). Kho sgk-lib KHÔNG có hình bướm đêm Biston betularia cho bài này nên cảnh bướm trên cây ghi nhu_cau_ve_3d, không bịa số hiệu hình. Tỉ lệ % theo từng điều kiện là số liệu minh họa theo mô hình (neo SGK: vùng công nghiệp bướm đen chiếm ưu thế, vùng nông thôn bướm trắng chiếm ưu thế), không phải số liệu đo thật. Điểm chưa chắc: số trang và tên mục chính xác trong SGK bản in — nhờ Đạo Diễn kiểm lại khi đưa lên web.",
+  "hinh_sgk": [
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/12/bai-20/hinh-x03.jpg",
+      "mo_ta": "Cải hoang dại (Brassica oleracea) và các giống cải được chọn lọc nhân tạo theo chồi ngọn, cụm hoa, thân và hoa, chồi bên, thân, lá (bắp cải, súp lơ trắng, bông cải xanh, su hào, cải xoăn, cải brussel) — minh họa chọn lọc nhân tạo, bằng chứng của chọn lọc. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/12/bai-20/hinh-x04.png",
+      "mo_ta": "Cây phát sinh chủng loại: loài còn sống (chấm xanh) và loài đã tuyệt chủng (chấm đỏ) — minh họa sự phân hóa và tuyệt chủng trong tiến hóa. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/12/bai-20/hinh-x05.jpg",
+      "mo_ta": "Ảnh ba loài chim sẻ Darwin ở quần đảo Galápagos (a, b, c) với mỏ khác nhau thích nghi với thức ăn khác nhau — minh họa chọn lọc tự nhiên. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Thân cây có vỏ đổi màu từ sáng sang tối; bướm đêm cánh trắng và cánh đen đậu trên vỏ cây; chim ăn bướm bay qua.",
+    "goc_nhin": "Nhìn thẳng thân cây; cho phép phóng to để thấy rõ bướm đậu trên vỏ cây.",
+    "chuyen_dong": "Vỏ cây đổi màu dần khi kéo thanh trượt; chim bay qua bắt bướm lộ màu; bướm còn lại sinh sản, tỉ lệ đàn đổi sau mỗi thế hệ.",
+    "nhan_chu": [
+      "Bướm trắng",
+      "Bướm đen",
+      "Vỏ cây"
+    ],
+    "mau_sac_goi_y": "Bướm trắng: trắng rõ trên nền tối; bướm đen: đen rõ trên nền sáng; vỏ cây chuyển từ nâu sáng sang nâu đen.",
+    "ghi_chu": "Kho sgk-lib không có hình bướm đêm Biston betularia cho Bài 20 (chỉ có hình cải hoang dại, cây phát sinh chủng loại, chim sẻ Darwin đã ghi ở hinh_sgk). Cảnh bướm trên cây cần dựng 3D theo mô tả trên, Đạo Diễn xử lí."
+  }
+}
