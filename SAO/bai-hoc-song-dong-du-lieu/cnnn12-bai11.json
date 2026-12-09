@@ -1,0 +1,107 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 12,
+  "bai_so": 11,
+  "ten_bai": "Quản lí môi trường nuôi thuỷ sản",
+  "noi_dung_sgk": "Quản lí môi trường nhằm duy trì điều kiện sống ổn định, phù hợp cho thuỷ sản sinh trưởng, phát triển. Trong quá trình nuôi: định kì đo độ mặn, pH, oxygen hoà tan, NH3; cá nổi đầu nhiều có thể do oxygen thấp, cần sục khí/quạt nước; độ mặn cao thì thay một phần nước hoặc bổ sung nước ngọt. Tảo mật độ cao có dấu hiệu mặt nước nổi váng, bọt li ti, màu nước đổi; xử lí bằng thay một phần nước bề mặt, hoá chất diệt tảo phù hợp, sục khí/quạt nước. Thức ăn dư thừa và chất thải không xử lí kịp gây ô nhiễm; bổ sung chế phẩm vi sinh, enzyme, thu gom cơ học.",
+  "canh_mo_phong": "Ao nuôi có quạt nước/sục khí, vòi thay nước, khay thức ăn, lớp tảo trên mặt nước và đồng hồ oxygen/NH3/mật độ tảo (mức minh họa). Học sinh đổi lượng thức ăn, bật/tắt sục khí và tỉ lệ thay nước, quan sát oxygen, ammonia, tảo và hành vi cá đổi ngay.",
+  "bien_dieu_kien": [
+    {
+      "ten": "luong_thuc_an",
+      "don_vi": "mức minh họa",
+      "min": 0,
+      "max": 3,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "ít",
+        "vừa đủ",
+        "thừa nhiều"
+      ]
+    },
+    {
+      "ten": "suc_khi_quat_nuoc",
+      "don_vi": null,
+      "min": 0,
+      "max": 1,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "tắt",
+        "bật"
+      ]
+    },
+    {
+      "ten": "thay_nuoc",
+      "don_vi": "% nước ao/lần (minh họa)",
+      "min": 0,
+      "max": 50,
+      "mac_dinh": 0,
+      "cac_muc": [
+        0,
+        20,
+        50
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "luong_thuc_an",
+      "muc": "thừa nhiều, không thay nước, tắt sục khí",
+      "ket_qua": "Thức ăn dư thừa + chất thải tích tụ gây ô nhiễm; minh họa NH3 tăng, oxygen giảm, tảo dày, mặt nước nổi váng/bọt li ti, cá nổi đầu.",
+      "chieu_thay_doi": "thức ăn thừa càng nhiều, NH3 và tảo càng tăng, oxygen càng giảm"
+    },
+    {
+      "bien": "suc_khi_quat_nuoc",
+      "muc": "bật",
+      "ket_qua": "Bổ sung oxygen cho nước, cá bớt nổi đầu, bơi đều hơn.",
+      "chieu_thay_doi": "sục khí/quạt nước tăng oxygen hoà tan"
+    },
+    {
+      "bien": "thay_nuoc",
+      "muc": "thay một phần nước bề mặt",
+      "ket_qua": "Giảm mật độ tảo và chất ô nhiễm tích tụ, màu nước nhạt dần về xanh nhạt (minh họa mức độ).",
+      "chieu_thay_doi": "thay nước làm giảm tảo và chất thải tích tụ"
+    },
+    {
+      "bien": "luong_thuc_an",
+      "muc": "vừa đủ + sục khí bật",
+      "ket_qua": "Môi trường ổn định, cá bắt mồi tốt, nước xanh nhạt, không váng.",
+      "chieu_thay_doi": "cho ăn vừa đủ giữ môi trường ổn định"
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Cho cá ăn thừa nhiều ngày liên tục, điều gì dễ xảy ra nhất?",
+    "lua_chon": [
+      "A. Nước sạch hơn vì cá ăn hết",
+      "B. Thức ăn dư và chất thải gây ô nhiễm, NH3 tăng, oxygen giảm",
+      "C. Tảo biến mất hoàn toàn",
+      "D. Độ mặn tăng vọt"
+    ],
+    "dap_an_dung": "B"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Cho ăn thừa gây hại thế nào?",
+    "dap_an": "Thức ăn dư thừa cùng chất thải của thuỷ sản tích tụ gây ô nhiễm môi trường nuôi, làm tăng khí độc như NH3, giảm oxygen hoà tan, tảo phát triển quá mức (nổi váng, bọt li ti, đổi màu nước), cá nổi đầu, chậm lớn và dễ bệnh. Khắc phục: cho ăn vừa đủ, sục khí/quạt nước, thay một phần nước, bổ sung chế phẩm vi sinh/enzyme."
+  },
+  "giai_thich_giao_vien": "Chốt quản lí: đo định kì độ mặn, pH, oxygen, NH3; cá nổi đầu thì sục khí/quạt nước; tảo dày thì thay một phần nước bề mặt + sục khí; thức ăn dư là nguồn ô nhiễm phải kiểm soát từ đầu.",
+  "nguon_doi_chieu": "SGK Công nghệ 12 - Lâm nghiệp - Thuỷ sản (Kết nối tri thức), Bài 11 trang 58-61: vai trò quản lí và Hình 11.2 tr.58, quản lí thuỷ lí/thuỷ hoá/thuỷ sinh/chất thải tr.59, thực hành đo chỉ tiêu tr.60-61. SGK không cho ngưỡng số cho NH3/tảo/tỉ lệ thay nước ở bài này nên các mức trong mô phỏng ghi rõ là minh họa.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 11.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-11/hinh-11.1.png",
+      "mo_ta": "Kiểm tra chất lượng nước nuôi thuỷ sản"
+    },
+    {
+      "so_hieu": "Hình 11.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-11/hinh-11.1-2.png",
+      "mo_ta": "Thiết bị đo độ mặn, pH, oxygen hoà tan, ca nhựa, cốc đong (mã hình trong kho sgk-lib ghi figureOrig 11.1)"
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ao nuôi, quạt nước, vòi thay nước, lớp tảo mặt nước, đàn cá",
+    "goc_nhin": "Ngang ao thấy mặt nước và tầng giữa",
+    "chuyen_dong": "Quạt quay tạo bọt khi bật sục khí; váng tảo dày lên khi cho ăn thừa, tan dần khi thay nước; cá nổi đầu khi oxygen thấp",
+    "nhan_chu": "Oxygen hoà tan, NH3, mật độ tảo (mức minh họa)",
+    "mau_sac_goi_y": "Xanh nhạt khi ổn định, xanh rêu đậm + váng khi tảo dày"
+  },
+  "tu_kiem_chung": "Đã đối chiếu SGK Bài 11 tr.58-61. SGK bài này không nêu ngưỡng số NH3, mật độ tảo hay % thay nước nên mô phỏng dùng mức định tính/minh họa và ghi rõ. Kho sgk-lib gán figureOrig 11.1 cho ảnh thiết bị đo; số hiệu Hình 11.3 ghi theo SGK, đường dẫn theo manifest, nhờ Đạo Diễn đối chiếu mã hình."
+}
