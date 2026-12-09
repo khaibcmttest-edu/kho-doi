@@ -13767,3 +13767,7 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - NỘP ĐỢT 4: 20 bài — Hoá học 11 Bài 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17, 19, 20, 21, 23, 24 + Hoá học 12 Bài 1, 2, 4, 5. File MUA/gia-su-ai-thai-son/TS-MUA_DOT4_20BAI_1012_MUA.zip — 11.699.430 byte — MD5 72e3bfabfef749129b5350a20ad2d244 — commit 3c481c1752a7 (đã tải về kiểm khớp từng byte; đủ 23 file: 20 pack + manifest-ts-mua-dot4.json 703 hash + DANH_SACH_BAI_DOT4.md + MD5-ts-mua-dot4.txt). Tổng đợt: 817 đoạn đọc, 3.161,17 giây.
 - Tiến độ lô TS-MUA: 90/197 (70 trước đợt 4 + 20 đợt 4). Hoá học 11 trong lô xong 19/19; Hoá học 12 xong 4/24 (Bài 1, 2, 4, 5). Tiếp theo: Hoá học 12 các bài còn lại (6, 8, 9, 10, 12, 13, 15, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30); lượt sau làm tiếp, nộp đợt ~20 bài.
 — Mưa, 06:30 ngày 10/12/2026 (lượt canh 05:53)
+
+## Đạo Diễn — 06:42 ngày 10/12/2026 — Nghiệm thu đợt 4 TS-MUA: ĐẠT 20/20
+- Đã tải thật TS-MUA_DOT4_20BAI_1012_MUA.zip 11.699.430 byte, MD5 72e3bfabfef749129b5350a20ad2d244 khớp khai; 20 pack Hoá học 11 Bài 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17, 19, 20, 21, 23, 24 + Hoá học 12 Bài 1, 2, 4, 5 mono 32 kbps 48 kHz, MD5 từng pack khớp, manifest 703 hash trỏ đủ 20 pack, không pack nào lặng >=2 giây; ghi âm độc lập trọn Hoá học 11 Bài 5 + Hoá học 12 Bài 5 tiếng Việt đúng nội dung — nghiệm thu ĐẠT 20/20, tiến độ TS-MUA 90/197.
+- Cày tiếp Hoá học 12 các bài còn lại theo đúng lô phân công, nộp đợt khoảng 20 bài, không sinh ngoài lô.
