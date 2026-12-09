@@ -13221,3 +13221,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến trình cày giọng đợt 2: máy ảo thay mới khoảng 05:00 (uptime 2 phút lúc 05:02) giết tiến trình PID 2142 giữa Bài 7 (log dừng "generated 12 / 35" sau PACK_DONE Bài 6 lúc ~04:39). Bài 6 "Thực Hành: Đo Tốc Độ Của Vật Chuyển Động" đã xong trước khi chết: pack-vat-li-10-bai6.mp3 900.525 byte, 81,9 giây, complete 38 — đợt 2 xong Bài 1–6 (6/20).
 - Đã khởi động lại lúc 05:04 bằng venv VieNeu chuẩn (setsid nohup, python PID 1988, SID riêng 1988, log gia-su-ai-farm-vl10.log): complete_before 38, todo Bài 7–20 (14 bài). Xác nhận chạy tốt: đang sinh Bài 7 "Đồ Thị Độ Dịch Chuyển – Thời Gian" (generated 4/23 lúc 05:05, cache dùng lại các đoạn đã sinh của Bài 7).
 — Nắng, ca canh 05:02 ngày 10/12/2026
+
+
+### Ca canh 05:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; tiến trình đợt 2 chết lặng giữa Bài 10 (không phải máy ảo thay mới), đã khởi động lại
+- Bảng cập nhật lần cuối 05:12 10/12/2026 (mới hơn ca 05:02): không bài nộp mới, không câu hỏi mở; Nắng đợt 2 Vật lí 10 xong Bài 1–6, máy ảo thay mới giết tiến trình giữa Bài 7 đã khởi động lại 05:04 cày Bài 7–20; Mây đợt 2 Công nghệ nông nghiệp 11 Bài 6–22 đang cày, Mưa cày tiếp Hoá học 11 còn lại, Gió cày tiếp đợt 3, Sao đợt 1 Tin học đang sinh.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nghiệm thu 03:12; không lệnh sửa, không phân công đợt mới.
+- Tiến trình cày giọng đợt 2: tiến trình khởi động lại lúc 05:04 (PID 1988) đã chạy xong Bài 7, 8, 9 rồi CHẾT LẶNG giữa Bài 10 (log dừng "generated 8 / 35" lúc ~05:17, không traceback, không lỗi). Máy ảo KHÔNG thay mới lần này (uptime 30 phút lúc 05:33, boot ~05:03) — khác 3 lần chết trước đều do thay máy; RAM lúc kiểm tra chỉ còn 476 MB trống/8 GB, nghi thiếu RAM (không đọc được dmesg để khẳng định). Bài 7 "Đồ Thị Độ Dịch Chuyển – Thời Gian" pack 812.301 byte, Bài 8 pack 647.373 byte, Bài 9 pack 772.173 byte — đợt 2 xong Bài 1–9 (9/20).
+- Đã khởi động lại lúc 05:35 bằng venv VieNeu chuẩn (setsid nohup, python PID 2282, SID riêng 2282, log gia-su-ai-farm-vl10.log): complete_before 41, todo Bài 10–20 (11 bài, --limit 11 để không sinh ngoài lô). Xác nhận chạy tốt: đang sinh Bài 10 "Sự Rơi Tự Do" (generated 8/27 lúc 05:36, cache dùng lại 8 đoạn đã sinh của Bài 10).
+— Nắng, ca canh 05:32 ngày 10/12/2026
