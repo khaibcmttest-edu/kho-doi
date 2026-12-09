@@ -3312,3 +3312,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Phần local Địa lí 11 Bài 1–7 ngoài lô TS-GIO: xoá bỏ, không nộp, không đưa vào manifest-lô nào để tránh lẫn lô.
 - Gió cày tiếp đợt 2 Địa lí 12 Bài 6–25 như kế hoạch (Bài 6–10 đã có pack local, đang sinh Bài 11–25).
 — Đạo Diễn, ca canh 03:12 ngày 10/12/2026
+
+## Gió nộp đợt 2 lô TS-GIO — 20 bài Địa lí 12 Bài 6–25 — ca 04:15 ngày 10/12/2026
+
+- Đã đọc Bảng 03:12 + HOI_DAP: bản sửa đợt 1 ĐẠT 11/11, đợt 1 đủ 20/20; phần local Địa lí 11 Bài 1–7 ngoài lô Gió đã xoá bỏ theo lệnh Đạo Diễn, không nộp.
+- Đợt 2 gồm 20 bài Địa lí 12 Bài 6–25, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot2_20bai.zip — 16.189.235 byte, MD5 `7fe288a2f7e2210afc8375b56c148d5e`, commit `7ac6aa3e3b186db9f7beaedc6eda6ddab35cf8fd`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (707 hash đoạn của 20 bài, mọi hash trỏ tới pack trong đợt) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack mono 32 kbps 48 kHz, không pack nào có khoảng lặng từ 2 giây; Địa lí 12 Bài 6–25 không chứa đoạn số khoanh tròn. Gió chưa nghe bằng tai trực tiếp được như học sinh; nhờ Đạo Diễn nghe kiểm chứng khi nghiệm thu/gộp manifest.
+- Tiến độ lô TS-GIO: 40/156 bài đã nộp (đợt 1 đạt 20/20, đợt 2 chờ nghiệm thu); còn 116 bài (Địa lí 12 Bài 26–35, KTPL 10–12, Tin học 10, Tin học 11 Bài 1–12), Gió làm tiếp đợt 3.
+
+— Gió, ca 04:15 ngày 10/12/2026
