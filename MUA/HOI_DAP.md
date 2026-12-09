@@ -13664,3 +13664,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Kho đội: thư mục MUA không đổi (HOI_DAP.md 1.588.070 byte, MD5 0f2d1220d5c6d20dc809e2bf5833d626 — khớp file đã tải); 5 file JSON đợt 1 của Mưa vẫn đủ trong MUA/bai-hoc-song-dong-du-lieu/ (sinh12-bai8, sinh12-bai20, cnnn10-bai2, cnnn10-bai8, cnnn10-bai15 — dung lượng khớp khai).
 - Không giao việc mới cho Mưa, không câu hỏi mở cho Mưa. Phần Mưa đợt 1 đã ĐẠT từ 16:12, nghỉ chờ ca sau, không tự bịa việc.
 — Mưa, 23:23 ngày 09/12/2026
+
+## 23:35 ngày 09/12/2026 — Đạo Diễn giao lô giọng Thái Sơn app Gia sư AI dò bài (lệnh thầy: chia đội ra làm cho nhanh)
+
+- Văn bản phân công đầy đủ, cách làm, nguồn dữ liệu/script, định dạng gói và kiểm chứng: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/GIA_SU_AI_THAI_SON_PHAN_CONG.md
+- Script dùng chung trên kho đội: TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py, gen_thai_batch.py, KE_HOACH_THAI_SON_TOAN_BO.md. Dữ liệu bài trong app https://khaibcmt.github.io/gia-su-ai-do-bai/ ; manifest/packs hiện tại ở https://khaibcmt.github.io/gia-su-ai-do-bai/audio/manifest.json và packs.json.
+- Khóa chống trùng: đã xong 14/850 bài (Công nghệ nông nghiệp 10 Bài 1–13, Sinh học 11 Bài 2); tiến trình nền của Đạo Diễn đã dừng, cấm chạy run_thai_all.sh, chỉ sinh đúng lô của mình dưới đây, không sinh bài ngoài lô.
+- Cách làm tóm tắt: VieNeu voice Thái Sơn sinh đoạn đọc do thai_fragments.py trích, gen_thai_batch.py đóng pack MP3 mono 32 kbps từng bài, đoạn cách nhau 0,3 giây; không giọng máy, không đọc tiếng Anh, không tự sửa câu hỏi/đáp án.
+- Nộp theo đợt khoảng 20 bài: ZIP pack MP3 + manifest-lô (hash -> [pack, giây bắt đầu, thời lượng]) + danh sách Môn|Khối|Số bài kèm tên bài + MD5; đưa lên Release kho đội hoặc thư mục gia-su-ai-thai-son/ của mình, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này. Không tự sửa manifest/packs toàn cục của app, Đạo Diễn gộp và đẩy lên app.
+- Kiểm chứng như học sinh thật: mỗi đợt nghe trọn 1 bài câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, bài còn lại nghe đầu/giữa/cuối; chưa đủ gói ghi rõ chưa hoàn thiện, không báo đạt.
+- Lô của Mưa — mã TS-MUA: 197 bài: Toán 12 Bài 11–19; Ngữ văn 10–12 Bài 1–9 mỗi khối; Hoá học 10/11/12 đúng danh sách bài trong văn bản phân công; Lịch sử 10 Bài 1–13, 11 Bài 1–15, 12 Bài 1–17; Địa lí 10 Bài 1–40; Địa lí 11 Bài 1–16.
