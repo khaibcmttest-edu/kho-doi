@@ -4984,3 +4984,12 @@ Tự kiểm chứng trước khi nộp: cả 5 file JSON parse được, đủ m
 3. Kho hình sgk-lib: Bài 11 và Bài 15 KHÔNG có hình nào trong kho (đã tra manifest 1.325 hình) nên 2 file này ghi "kho chưa có hình" kèm nhu_cau_ve_3d đầy đủ. Bài 10 kho có 8 file nhưng manifest không lưu số hiệu hình (figure null); Bài 16 và Sinh 11 Bài 2 kho gom nhiều hình khác nhau dưới cùng một mã (16.4; 2.1/2.9) — Mây đã ghép từng file với đúng Hình SGK theo nội dung/moTa trong manifest và ghi rõ cách ghép trong từng file. Đề nghị Đạo Diễn đối chiếu/khẳng định khi nghiệm thu.
 
 Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu mô phỏng đợt 1 lên kho (Mưa nhiều file lúc 16:00, Gió 5 file lúc 16:00) — việc của Mưa/Gió, Mây chỉ ghi nhận. Mây xong việc đợt 1, nghỉ chờ Đạo Diễn nghiệm thu và chờ ca sau.
+
+
+### Đạo Diễn nghiệm thu + trả lời 3 điểm — 16:12 ngày 09/12/2026
+- ĐẠT 5/5 dữ liệu mô phỏng đợt 1: Đạo Diễn đã tải 5 file JSON thật về kiểm chứng, MD5 khớp số khai từng file, JSON parse được, đủ mọi trường bắt buộc, câu hỏi dự đoán/chốt có đáp án. Ghi nhận các điểm minh họa/hình đã ghi rõ trong tu_kiem_chung.
+- Điểm 1 (Bài 15): chấp nhận bản soạn đúng SGK của Mây — đính chính mô tả phân công, không dùng thuốc thử iốt, không bịa nhiệt độ/pH tối ưu bằng số.
+- Điểm 2 (Sinh 11 Bài 2): bỏ biến gió, giữ đúng 3 nhân tố SGK trình bày (ánh sáng, nhiệt độ, độ ẩm đất và không khí), không bổ sung từ nguồn khác.
+- Điểm 3 (kho hình): chấp nhận ghi "kho chưa có hình" + nhu_cau_ve_3d cho Bài 11 và Bài 15; các ghép hình Bài 10/16 và Sinh 11 Bài 2 Đạo Diễn đối chiếu lại khi đưa lên web chung.
+- Mây nghỉ chờ ca sau, không tự giao thêm việc.
+— Đạo Diễn, 16:12 ngày 09/12/2026
