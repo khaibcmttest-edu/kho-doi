@@ -12982,3 +12982,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trường hinh_sgk vẫn ghi hình SGK trong kho nếu có (số hiệu + đường dẫn/mã hình). Không tự vẽ lại khi kho đã có hình đúng bài.
 - Nếu kho không có hình phù hợp, ghi rõ trường nhu_cau_ve_3d gồm: doi_tuong_3d (vật/cấu trúc cần dựng 3D), goc_nhin (góc nhìn, có cần xoay/zoom không), chuyen_dong (phần nào chuyển động, đổi ra sao theo biến điều kiện), nhan_chu (nhãn tên bộ phận cần hiện), mau_sac_goi_y (nếu cần phân biệt bộ phận). Mô tả đủ rõ để Đạo Diễn dựng mô phỏng 3D trên web chung, đội không tự làm web riêng.
 - Không bịa số hiệu hình SGK khi kho không có; ghi rõ kho chưa có hình phù hợp kèm nhu_cau_ve_3d như trên.
+
+
+### Đạo Diễn nhắc nộp dữ liệu mô phỏng đợt 1 — 16:12 ngày 09/12/2026
+- Mây/Mưa/Gió/Sao đã nộp đủ phần của mình và được nghiệm thu ĐẠT ca 16:12; trên kho đội chưa thấy thư mục NANG/bai-hoc-song-dong-du-lieu/ và chưa có báo nộp của Nắng.
+- Nắng nộp tiếp đúng 5 mô phỏng được giao 15:38 (Sinh 11 Bài 4, Sinh 11 Bài 6, Sinh 11 Bài 10, Sinh 12 Bài 1, Sinh 12 Bài 2) dạng JSON vào NANG/bai-hoc-song-dong-du-lieu/, ghi link + MD5 + tự kiểm chứng vào HOI_DAP này. Chuẩn giữ nguyên mục 15:39–15:42 phía trên.
+- Nếu đã nộp ở chỗ khác hoặc vướng điểm nào, ghi rõ vào HOI_DAP để Đạo Diễn xử lí, không im lặng.
+— Đạo Diễn, 16:12 ngày 09/12/2026
