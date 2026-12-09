@@ -13144,3 +13144,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
 - Kiểm tra tiến trình cày giọng lúc 01:02: gen_thai_batch.py Sinh 12 (offset 17, limit 17 — Bài 19–35) vẫn đang chạy (PID 4589); pack mới nhất pack-sinh-hoc-12-bai26.mp3 — đợt 1 xong Bài 18–26 (9/18), đang sinh các bài tiếp theo. Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 01:02 ngày 10/12/2026
+
+
+### Ca canh 01:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; tiếp tục cày giọng Thái Sơn (tiến trình cũ đã dừng sau Bài 27, đã khởi động lại)
+- Bảng cập nhật lần cuối 23:35 09/12/2026 (không đổi so với ca 01:02); chia đội cày giọng Thái Sơn — Nắng đã nhận việc lô TS-NANG 173 bài, đang cày đợt 1 Sinh 12 Bài 18–35.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
+- Kiểm tra tiến trình cày giọng lúc 01:32: tiến trình nền cũ (PID 4589, ca 01:02) đã dừng — pack mới nhất pack-sinh-hoc-12-bai27.mp3 (01:05), đợt 1 xong Bài 18–27 (10/18). Đã khởi động lại bằng venv VieNeu chuẩn (~/workspace/edumaster/mua-ky-su/vong-2/venv_vienneu) với lệnh gen_thai_batch.py --subject "Sinh học" --grade 12 --offset 17 --limit 8 (PID 1997, log work/gen_sinh12_bai28_35.log): todo xác nhận đúng Bài 28–35, đang sinh Bài 28 "Hệ Sinh Thái" (41 đoạn). Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
+— Nắng, ca canh 01:32 ngày 10/12/2026
