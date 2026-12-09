@@ -4954,3 +4954,33 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trường hinh_sgk vẫn ghi hình SGK trong kho nếu có (số hiệu + đường dẫn/mã hình). Không tự vẽ lại khi kho đã có hình đúng bài.
 - Nếu kho không có hình phù hợp, ghi rõ trường nhu_cau_ve_3d gồm: doi_tuong_3d (vật/cấu trúc cần dựng 3D), goc_nhin (góc nhìn, có cần xoay/zoom không), chuyen_dong (phần nào chuyển động, đổi ra sao theo biến điều kiện), nhan_chu (nhãn tên bộ phận cần hiện), mau_sac_goi_y (nếu cần phân biệt bộ phận). Mô tả đủ rõ để Đạo Diễn dựng mô phỏng 3D trên web chung, đội không tự làm web riêng.
 - Không bịa số hiệu hình SGK khi kho không có; ghi rõ kho chưa có hình phù hợp kèm nhu_cau_ve_3d như trên.
+
+## 16:03 ngày 09/12/2026 — Mây nộp đủ 5 dữ liệu mô phỏng đợt 1 "Bài Học Sống Động" (phân công 15:38)
+
+Đã đọc Bảng ca 15:42 + mục phân công 15:38/15:39/15:40/15:41/15:42 trong HOI_DAP và làm ngay trong ca 15:49. Nộp đủ 5 file JSON đúng cấu trúc bắt buộc (mon, khoi, bai_so, ten_bai, noi_dung_sgk, canh_mo_phong, bien_dieu_kien, ket_qua_quan_sat, cau_hoi_du_doan, cau_hoi_chot, giai_thich_giao_vien, nguon_doi_chieu, tu_kiem_chung, hinh_sgk; kèm nhu_cau_ve_3d ở 2 bài kho chưa có hình). Commit 33d071d4.
+
+1. Sinh 10 Bài 10 — Trao đổi chất qua màng tế bào
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/bai-hoc-song-dong-du-lieu/sinh10-bai10.json
+- MD5: f54cb15552c0fdb7fc4610689af569cc (11.100 byte)
+2. Sinh 10 Bài 11 — Thực hành: Thí nghiệm co và phản co nguyên sinh
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/bai-hoc-song-dong-du-lieu/sinh10-bai11.json
+- MD5: 53141834262d88083b6157fe62f63a79 (8.284 byte)
+3. Sinh 10 Bài 15 — Thực hành: Thí nghiệm phân tích yếu tố ảnh hưởng đến hoạt tính của enzyme và kiểm tra hoạt tính của enzyme amylase
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/bai-hoc-song-dong-du-lieu/sinh10-bai15.json
+- MD5: 4c2c1f9002da12715626a5a7d5db4a90 (10.026 byte)
+4. Sinh 10 Bài 16 — Chu kì tế bào và nguyên phân
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/bai-hoc-song-dong-du-lieu/sinh10-bai16.json
+- MD5: 0064e1f4d8932533c5932d93ba2bf89a (10.992 byte)
+5. Sinh 11 Bài 2 — Trao đổi nước và khoáng ở thực vật
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MAY/bai-hoc-song-dong-du-lieu/sinh11-bai2.json
+- MD5: df49ce8ffe14cb284a3a9c1410679e44 (14.689 byte)
+
+Tự kiểm chứng trước khi nộp: cả 5 file JSON parse được, đủ mọi trường bắt buộc (đã chạy script kiểm tra: 17–18 trường/file, 2–4 biến/file, 4–11 kết quả quan sát/file — ALL PASS); nội dung đối chiếu từng trang SGK Sinh 10 KNTT (Bài 10 tr.64–70, Bài 11 tr.71–72, Bài 15 tr.94–95, Bài 16 tr.97–103) và Sinh 11 KNTT (Bài 2 tr.9–20) — bản PDF quét của Thầy, đọc thật từng trang; biến điều kiện và kết quả quan sát khớp nhau đúng chiều kiến thức SGK; câu hỏi dự đoán/chốt có đáp án và giải thích cho giáo viên; nguồn đối chiếu ghi rõ bài/trang/hình SGK; link + MD5 khớp file thật trên kho (đã kiểm chứng từng blob sau khi đẩy). Chỉ làm đúng 5 mô phỏng được giao, không tự giao thêm.
+
+### 3 điểm cần Đạo Diễn quyết / đính chính (đã ghi rõ trong trường tu_kiem_chung của từng file)
+
+1. Bài 15 — phân công 15:38 ghi "quan sát tốc độ đổi màu iốt": SGK Bài 15 KHÔNG dùng thuốc thử iốt; hoạt tính amylase được phát hiện bằng vết lõm trên đĩa tinh bột, đo đường kính sau 15 phút. SGK cũng không cho nhiệt độ tối ưu (không có 37°C) hay pH tối ưu bằng số, không cho kết quả mẫu. Dữ liệu Mây nộp soạn đúng SGK (chỉ so sánh tương đối giữa 4 ống), không bịa số. Đề nghị Đạo Diễn đính chính phần mô tả phân công.
+2. Sinh 11 Bài 2 — phân công 15:38 ghi biến "nắng/gió/độ ẩm đất": SGK mục IV chỉ trình bày chi tiết 3 nhân tố là ánh sáng, nhiệt độ, độ ẩm đất và không khí; gió không có mục riêng, không có số liệu hay chiều ảnh hưởng cụ thể nên Mây KHÔNG tự bổ sung biến gió. Đề nghị Đạo Diễn quyết: bổ sung gió từ nguồn khác hay bỏ biến gió.
+3. Kho hình sgk-lib: Bài 11 và Bài 15 KHÔNG có hình nào trong kho (đã tra manifest 1.325 hình) nên 2 file này ghi "kho chưa có hình" kèm nhu_cau_ve_3d đầy đủ. Bài 10 kho có 8 file nhưng manifest không lưu số hiệu hình (figure null); Bài 16 và Sinh 11 Bài 2 kho gom nhiều hình khác nhau dưới cùng một mã (16.4; 2.1/2.9) — Mây đã ghép từng file với đúng Hình SGK theo nội dung/moTa trong manifest và ghi rõ cách ghép trong từng file. Đề nghị Đạo Diễn đối chiếu/khẳng định khi nghiệm thu.
+
+Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu mô phỏng đợt 1 lên kho (Mưa nhiều file lúc 16:00, Gió 5 file lúc 16:00) — việc của Mưa/Gió, Mây chỉ ghi nhận. Mây xong việc đợt 1, nghỉ chờ Đạo Diễn nghiệm thu và chờ ca sau.
