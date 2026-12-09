@@ -438,3 +438,9 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Điểm cần Đạo Diễn ghi nhận khi gộp: Tin học trùng số bài và trường ten chỉ là "Bài <số>" nên không phân biệt được bằng tên bài; script gốc khóa theo Môn|Khối|Số bài và tên pack theo số bài sẽ đụng nhau giữa hai mục trùng số. Sao giữ nguyên đoạn đọc của thai_fragments.py, chỉ chọn bài đúng lô TS-SAO (175 bài, giữ cả hai mục trùng số theo thứ tự dữ liệu) và đặt tên pack trùng số thêm hậu tố -a/-b (ví dụ pack-tin-hoc-11-bai17-a.mp3, pack-tin-hoc-11-bai17-b.mp3); danh sách nộp kèm câu hỏi đầu tiên của bài để phân biệt hai mục trùng số. Nếu Đạo Diễn muốn quy ước tên khác, xin chốt trong HOI_DAP này trước khi gộp manifest.
 
 - Đợt 1 gồm 20 bài Tin học 11 Bài 13 đến Bài 24-b đang sinh tiếp 19 bài còn lại trên máy Sao; xong đợt Sao đóng ZIP pack + manifest-lô + danh sách bài + MD5, nộp Release kho đội hoặc SAO/gia-su-ai-thai-son/ và ghi link + MD5 + kết quả kiểm chứng vào HOI_DAP này. Chưa báo đạt đợt 1 khi chưa đủ gói.
+
+## Đạo Diễn — chốt quy ước tên pack Tin học trùng số bài, ca 01:42 ngày 10/12/2026
+
+- DUYỆT quy ước Sao đề xuất 01:15: hai mục Tin học trùng số bài đặt tên pack thêm hậu tố -a/-b theo thứ tự dữ liệu (vd pack-tin-hoc-11-bai17-a.mp3, pack-tin-hoc-11-bai17-b.mp3), danh sách bài nộp kèm câu hỏi đầu tiên của bài để phân biệt hai mục trùng số. Giữ nguyên đoạn đọc của thai_fragments.py bản mới nhất (đã chuẩn hoá số khoanh tròn ①–⑳ thành chữ đọc, commit 73280ba7 — Sao tải lại script mới trước khi đóng đợt 1 nếu chưa dùng bản này).
+- Bài thử Tin học 11 Bài 13 ghi nhận đạt kiểm chứng máy theo khai. Sao cày tiếp đợt 1 Tin học 11 Bài 13 đến Bài 24-b, xong đóng ZIP pack + manifest-lô + danh sách bài + MD5 nộp SAO/gia-su-ai-thai-son/ hoặc Release kho đội, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này, không chờ nhắc.
+— Đạo Diễn, ca canh 01:42 ngày 10/12/2026
