@@ -1,0 +1,144 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 11,
+  "bai_so": 8,
+  "ten_bai": "Sản xuất và chế biến thức ăn chăn nuôi",
+  "noi_dung_sgk": [
+    "Sản xuất thức ăn gồm phương pháp truyền thống và sản xuất thức ăn hỗn hợp hoàn chỉnh dạng bột/viên (lựa chọn nguyên liệu, làm sạch, sấy khô, nghiền nhỏ, phối trộn, ép viên nếu dạng viên, đóng bao).",
+    "Chế biến thức ăn gồm phương pháp vật lí (cắt ngắn, nghiền nhỏ, nấu...), hóa học (xử lí kiềm như ủ rơm với urê) và vi sinh vật (ủ chua, ủ men).",
+    "Ủ chua: nguyên liệu xanh cắt nhỏ, nén chặt, đậy kín để vi sinh vật lên men tạo acid lactic trong điều kiện thiếu oxygen, giúp bảo quản thức ăn xanh và giữ dinh dưỡng lâu hơn.",
+    "Ứng dụng công nghệ cao: công nghệ vi sinh và dây chuyền tự động giúp chất lượng đồng đều, giảm hao hụt, tăng quy mô."
+  ],
+  "canh_mo_phong": "Hố/túi ủ chua cỏ (hoặc lá sắn) cắt nhỏ: học sinh đổi độ ẩm nguyên liệu, mức nén chặt/đậy kín và thời gian ủ; quan sát màu, mùi, mốc và chất lượng thức ăn khi mở ủ. Kèm cảnh phụ dây chuyền thức ăn hỗn hợp nghiền-trộn-ép viên.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Độ ẩm nguyên liệu ủ",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 55,
+      "cac_muc": [
+        "quá khô",
+        "vừa",
+        "quá ướt"
+      ]
+    },
+    {
+      "ten": "Nén chặt và đậy kín (loại bỏ không khí)",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 80,
+      "cac_muc": [
+        "lỏng, hở khí",
+        "nén vừa",
+        "nén chặt, kín"
+      ]
+    },
+    {
+      "ten": "Thời gian ủ",
+      "don_vi": "ngày mô phỏng",
+      "min": 0,
+      "max": 30,
+      "mac_dinh": 14,
+      "cac_muc": [
+        "mở quá sớm",
+        "đủ thời gian lên men",
+        "ủ quá lâu sau khi mở"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Ẩm vừa + nén chặt kín + đủ thời gian",
+      "ket_qua": "Thức ăn ủ có mùi chua nhẹ dễ chịu, màu vàng xanh, mềm, giữ dinh dưỡng tốt, vật nuôi ăn ngon",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 92,
+        "moc_hong": 5
+      }
+    },
+    {
+      "bien": "Nguyên liệu quá khô",
+      "ket_qua": "Lên men yếu, thức ăn khô cứng, chất lượng giảm",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 45,
+        "moc_hong": 25
+      }
+    },
+    {
+      "bien": "Nguyên liệu quá ướt",
+      "ket_qua": "Dễ chảy nước, lên men không tốt, mùi khó chịu, hao hụt dinh dưỡng",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 40,
+        "moc_hong": 45
+      }
+    },
+    {
+      "bien": "Không nén chặt, hở không khí",
+      "ket_qua": "Mốc phát triển, thức ăn hỏng từng mảng, mùi hôi, không nên cho ăn phần mốc",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 25,
+        "moc_hong": 85
+      }
+    },
+    {
+      "bien": "Mở ủ quá sớm",
+      "ket_qua": "Chưa lên men hoàn chỉnh, vị/mùi chưa ổn định, hiệu quả bảo quản thấp",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 50,
+        "moc_hong": 20
+      }
+    },
+    {
+      "bien": "Ép viên thức ăn hỗn hợp đúng quy trình",
+      "ket_qua": "Viên đều, ít rơi vãi/bụi, dễ bảo quản và vận chuyển hơn dạng bột",
+      "chi_so_minh_hoa": {
+        "chat_luong_thuc_an": 88,
+        "moc_hong": 8
+      }
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Vì sao khi ủ chua phải nén chặt và đậy kín?",
+    "lua_chon": [
+      "Để thức ăn nặng hơn",
+      "Để hạn chế không khí, giúp lên men chua và hạn chế mốc",
+      "Để thức ăn khô nhanh như phơi nắng",
+      "Không cần nén, mở càng thoáng càng tốt"
+    ],
+    "dap_an_dung": "Để hạn chế không khí, giúp lên men chua và hạn chế mốc"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Ủ chua giữ dinh dưỡng thế nào?",
+    "dap_an": "Ủ chua tạo môi trường acid do vi sinh vật lên men trong điều kiện kín, thiếu oxygen, ức chế vi sinh vật gây thối/mốc, nhờ đó bảo quản thức ăn xanh lâu hơn và hạn chế hao hụt dinh dưỡng so với để tươi bị hỏng."
+  },
+  "giai_thich_giao_vien": "Chốt 3 nhóm chế biến vật lí-hóa học-vi sinh và quy trình thức ăn hỗn hợp bột/viên. Lưu ý an toàn: không cho vật nuôi ăn thức ăn mốc/hỏng; nguyên liệu có độc tố (như lá sắn tươi) phải chế biến đúng quy trình SGK/hướng dẫn thú y.",
+  "nguon_doi_chieu": {
+    "sgk": "SGK Công nghệ nông nghiệp 11 Kết nối tri thức, Bài 8, trang 45-51 (thức ăn hỗn hợp trang 46-47, ủ rơm urê trang 48 Hình 8.6, ủ chua lá sắn trang 49 Hình 8.9, công nghệ vi sinh trang 50 Hình 8.10)",
+    "hinh_sgk": "kho sgk-lib, cnnn/11/bai-8",
+    "link_nguon": [
+      "https://khaibcmt.github.io/sgk-lib/manifest.json",
+      "https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12"
+    ]
+  },
+  "hinh_sgk": [
+    {
+      "so_hieu": "8.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-8/hinh-8.3.png",
+      "mo_ta": "Quy trình sản xuất thức ăn hỗn hợp"
+    },
+    {
+      "so_hieu": "8.9",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-8/hinh-8.9-6.png",
+      "mo_ta": "Quy trình ủ lá sắn tươi với muối, cám"
+    },
+    {
+      "so_hieu": "8.10",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-8/hinh-8.10-3.png",
+      "mo_ta": "Quy trình ủ lên men thức ăn bằng vi sinh vật"
+    }
+  ],
+  "nhu_cau_ve_3d": null,
+  "ghi_chu_hinh": "Kho sgk-lib co hinh dung bai (xem hinh_sgk), khong can ve 3D thay the; canh chuyen dong dung hinh SGK lam nen/tham chieu.",
+  "tu_kiem_chung": "Đã đối chiếu trang 45-51, Hình 8.9 ủ chua và Hình 8.10 vi sinh với mục phân công 15:38; đối chiếu mã hình cnnn-11-bai-8-hinh-8.3, 8.9-6, 8.10-3 trong manifest. Điểm chưa chắc: manifest ghi figure=null, số hiệu lấy từ tên file/mã hình trong kho; thời gian ủ 14 ngày là mặc định mô phỏng, không khẳng định là quy định chung cho mọi nguyên liệu. Chi so 0-100 trong ket_qua_quan_sat la chi so minh hoa dinh tinh de hien thi tren web (khong phai so lieu SGK); chieu thay doi dung kien thuc bai hoc. Giao vien dieu chinh nguong cu the theo doi tuong nuoi/trong thuc te."
+}
