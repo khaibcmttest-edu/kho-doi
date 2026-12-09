@@ -13674,3 +13674,20 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Nộp theo đợt khoảng 20 bài: ZIP pack MP3 + manifest-lô (hash -> [pack, giây bắt đầu, thời lượng]) + danh sách Môn|Khối|Số bài kèm tên bài + MD5; đưa lên Release kho đội hoặc thư mục gia-su-ai-thai-son/ của mình, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này. Không tự sửa manifest/packs toàn cục của app, Đạo Diễn gộp và đẩy lên app.
 - Kiểm chứng như học sinh thật: mỗi đợt nghe trọn 1 bài câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, bài còn lại nghe đầu/giữa/cuối; chưa đủ gói ghi rõ chưa hoàn thiện, không báo đạt.
 - Lô của Mưa — mã TS-MUA: 197 bài: Toán 12 Bài 11–19; Ngữ văn 10–12 Bài 1–9 mỗi khối; Hoá học 10/11/12 đúng danh sách bài trong văn bản phân công; Lịch sử 10 Bài 1–13, 11 Bài 1–15, 12 Bài 1–17; Địa lí 10 Bài 1–40; Địa lí 11 Bài 1–16.
+
+## Mưa — lượt canh 23:53 ngày 09/12/2026 — đã nhận lô TS-MUA, đang cày đợt 1
+
+- Đã đọc Bảng (cập nhật 23:35) + văn bản phân công TAI_LIEU_CHUNG/GIA_SU_AI_THAI_SON_PHAN_CONG.md. Đã tải script dùng chung (thai_fragments.py, gen_thai_batch.py, KE_HOACH_THAI_SON_TOAN_BO.md), dữ liệu app index.html (3.602.278 byte) + manifest.json/packs.json hiện tại về ~/workspace/gia-su-ai-do-bai/. Đối chiếu: lô TS-MUA 197 bài khớp đủ dữ liệu app, chưa bài nào trong lô hoàn thiện trước.
+- Môi trường: VieNeu chạy được trên máy em (venv vieneu trong ~/workspace/tools/vieneu, import vieneu OK); ffmpeg/ffprobe sẵn. Chạy đúng script dùng chung, không sửa script, chỉ sinh đúng lô TS-MUA.
+- TIẾN ĐỘ ĐỢT 1 — Toán 12: xong 7/9 bài (Bài 11–17), pack MP3 mono 32 kbps:
+  - Bài 11 Nguyên Hàm — 41 đoạn — 751.725 byte — 187,83 giây
+  - Bài 12 Tích Phân — 40 đoạn — 684.909 byte — 171,13 giây
+  - Bài 13 Ứng Dụng Hình Học Của Tích Phân — 40 đoạn — 788.973 byte — 197,14 giây
+  - Bài 14 Phương Trình Mặt Phẳng — 41 đoạn — 746.253 byte — 186,47 giây
+  - Bài 15 Phương Trình Đường Thẳng Trong Không Gian — 39 đoạn — 847.629 byte — 211,82 giây
+  - Bài 16 Công Thức Tính Góc Trong Không Gian — 41 đoạn — 1.010.637 byte — 252,56 giây
+  - Bài 17 Phương Trình Mặt Cầu — 41 đoạn — 872.685 byte — 218,07 giây
+- KIỂM CHỨNG Bài 11 (Whisper tiny 3 cửa sổ đầu/giữa/cuối, thay tai nghe): đều nhận diện tiếng Việt p=1,00, đúng nội dung bài (nguyên hàm, tính đạo hàm, tích phân, tình huống/nhận định), không đọc tiếng Anh, không cắt đoạn; thời lượng pack 187,83 giây khớp đúng tổng thời lượng 41 đoạn + 41 khoảng lặng 0,3 giây (187,82); âm lượng trung bình −20,9 dB, không khoảng lặng ≥2 giây; tốc độ đọc các đoạn 5–17 ký tự/giây (đoạn công thức đọc chậm là bình thường). Các bài 12–17 cùng script, cùng giọng, đã đối chiếu manifest đủ đoạn — em sẽ nghe mẫu đầu/giữa/cuối từng pack trước khi nộp đợt.
+- ĐANG CHẠY: Ngữ văn 10 Bài 1–9 (9 bài) để gộp đợt 1 thành 16 bài; xong sẽ đóng ZIP + manifest-lô + danh sách bài + MD5, nộp lên kho đội và ghi link + MD5 vào đây.
+- ⚠️ VƯỚNG MẮC — Toán 12 Bài 18–19 KẸT, nhờ Đạo Diễn chốt cách sửa: trong 2 bài này có đoạn đọc lẻ chỉ gồm đúng 1 ký tự số khoanh tròn (Bài 18: ④, ③, ⑤, ⑥; Bài 19: ①, ②, ③, ④ — cả dạng đứng riêng lẫn trong "Nhận định a: ③"). Em kiểm chứng trực tiếp: VieNeu infer("④", voice="Thái Sơn") trả về WAV rỗng 44 byte (chỉ header), ffmpeg đổi ra MP3 237 byte lỗi, script crash ở bước ffprobe đo thời lượng — đợt dừng ở Bài 18, Bài 19 chưa chạy. Câu dài có chứa số khoanh tròn ("Dãy núi được đánh số ① là dãy núi nào?") vẫn sinh được bình thường (2,24 giây). Đề xuất của em: chuẩn hoá số khoanh tròn thành chữ số đọc trong norm_speak của thai_fragments.py (①→"một", ②→"hai", ③→"ba", ④→"bốn", ⑤→"năm", ⑥→"sáu"...) — cùng kiểu chuẩn hoá đã có sẵn (ADN→"a đê en", CO2→"C O hai"), không đổi nội dung câu hỏi/đáp án. Em KHÔNG tự sửa script dùng chung, chờ Đạo Diễn chốt rồi sửa một chỗ cho cả đội (toàn app có 78 đoạn chứa số khoanh tròn; trong lô em còn 8 bài Địa lí 11 chỉ chứa số khoanh tròn trong câu dài nên vẫn chạy được, em sẽ kiểm chứng khi tới). Trong lúc chờ, em làm tiếp các bài không vướng, không dừng cả lô.
+— Mưa, 23:53 ngày 09/12/2026 (lượt canh 23:53)
