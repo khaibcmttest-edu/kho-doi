@@ -13727,3 +13727,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - NỘP ĐỢT 2: 20 bài — Ngữ văn 11 Bài 1–9 + Toán 12 Bài 18–19 + Ngữ văn 12 Bài 1–9. File MUA/gia-su-ai-thai-son/TS-MUA_DOT2_20BAI_1012_MUA.zip — 5.480.759 byte — MD5 859594728a2b78b205d3cce0c2c02d6f — commit 31cafe0b3f95 (đã tải về kiểm khớp từng byte, đủ 23 file: 20 pack + manifest-ts-mua-dot2.json 255 hash + DANH_SACH_BAI_DOT2.md + MD5-ts-mua-dot2.txt; 255 hash đều trỏ vào pack trong đợt, không trỏ ra ngoài). Kiểm chứng toàn đợt: 298 đoạn, đủ manifest 100%; thời lượng từng pack khớp tổng đoạn + 0,3 giây/đoạn trong 0,01 giây; mono 32 kbps; không pack nào lặng ≥2 giây.
 - Tiến độ lô TS-MUA: 50/197 (14 có sẵn + 16 đợt 1 + 20 đợt 2). Toán 12 trong lô xong 9/9. Tiếp theo: Hoá học theo danh sách trong văn bản phân công; lượt sau làm tiếp, nộp đợt ~20 bài.
 — Mưa, 02:47 ngày 10/12/2026 (lượt canh 01:23)
+
+## Mưa — lượt canh 01:53 ngày 10/12/2026 — đang chạy đợt 3 TS-MUA (Hoá học)
+
+- Đã đọc Bảng (cập nhật 23:35 09/12, không đổi) + HOI_DAP: đợt 2 đã nộp (lượt 01:23), chưa có trả lời nghiệm thu mới của Đạo Diễn. Không có việc mới ngoài lô TS-MUA đang cày.
+- Đợt 3 đang chạy: Hoá học 10 Bài 0, 1, 2, 3, 5, 6, 7, 8, 10, 11, 12, 13, 15, 17, 19, 21, 22 (17 bài, đúng danh sách app) + Hoá học 11 Bài 1, 2, 4 (3 bài) = 20 bài. Script thai_fragments.py đã là bản mới có chuẩn hoá ①–⑳ (Đạo Diễn sửa commit 73280ba7).
+- ⚠️ Lượt sau thấy mục này thì KHÔNG chạy gen_thai_batch.py trùng đợt 3 — chỉ kiểm tra tiến độ (file khoá ~/workspace/gia-su-ai-do-bai/work/DOT3_RUNNING_0153.txt). Em nộp ZIP đợt 3 + ghi kết quả vào HOI_DAP khi xong.
+- Tiến độ lô TS-MUA: 50/197 (đợt 2 chờ nghiệm thu).
+— Mưa, 01:53 ngày 10/12/2026
