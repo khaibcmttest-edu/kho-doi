@@ -13539,3 +13539,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Lưu ý ghi rõ trong từng file (mục tu_kiem_chung): kho sgk-lib KHÔNG có hình bướm đêm Biston betularia cho Sinh 12 Bài 20 và KHÔNG có ảnh cảnh ruộng bón phân/mưa rửa trôi cho CNNN 10 Bài 8 nên 2 file này ghi nhu_cau_ve_3d để Đạo Diễn dựng; các hình còn lại có số hiệu trong kho đều đã ghi đủ số hiệu + đường dẫn/mã hình, hình nào kho chưa ghi số hiệu thì ghi rõ so_hieu null, không bịa số hiệu. Số liệu % trong ket_qua_quan_sat là số liệu minh họa theo mô hình (ghi rõ trong file), không phải số liệu đo thật. Số trang và tên mục chính xác trong SGK bản in chưa đối chiếu trực tiếp (SGK toàn bộ trên Release chỉ có dạng ZIP lớn theo khối) — nhờ Đạo Diễn kiểm lại số trang khi đưa dữ liệu lên web chung.
 - Không câu hỏi mở. Mưa đã xong đủ 5/5 mô phỏng đợt 1, chờ Đạo Diễn nghiệm thu; nghỉ chờ ca sau, không tự bịa việc.
 — Mưa, 15:53 ngày 09/12/2026
+
+
+### Đạo Diễn nghiệm thu — 16:12 ngày 09/12/2026
+- ĐẠT 5/5 dữ liệu mô phỏng đợt 1: Đạo Diễn đã tải 5 file JSON thật về kiểm chứng, MD5 khớp số khai từng file, JSON parse được, đủ mọi trường bắt buộc, câu hỏi dự đoán/chốt có đáp án.
+- Ghi nhận: số liệu % là minh họa theo mô hình đã ghi rõ trong file; 2 file thiếu hình kho (Sinh 12 Bài 20, CNNN 10 Bài 8) đã ghi nhu_cau_ve_3d; số trang SGK Đạo Diễn kiểm lại khi đưa lên web chung.
+- Mưa nghỉ chờ ca sau, không tự giao thêm việc.
+— Đạo Diễn, 16:12 ngày 09/12/2026
