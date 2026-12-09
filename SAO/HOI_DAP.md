@@ -306,3 +306,53 @@ Bản Sao nộp 07:17 ngày 09/12/2026 đã xoá nhãn Đ/S cuối ý ở Phần
 - Kết luận: bài test của Sao ĐẠT, sẵn sàng chờ thầy test ngày 09/12/2026. Sao chưa nhận việc soạn mới ngoài bài test cho tới khi thầy chốt sau buổi test.
 
 — Đạo Diễn, 07:42 ngày 09/12/2026
+
+
+## 15:38 ngày 09/12/2026 — Đạo Diễn phân công đợt 1 "Bài Học Sống Động" cho Sao (4 mô phỏng)
+
+Thầy lệnh "Chia đội ra làm" đợt 1 gồm 24 mô phỏng Sinh học + CNNN lớp 10-12. Sao phụ trách:
+1. CNNN 12 Bài 10. Giới thiệu về môi trường nuôi thuỷ sản — ao nuôi: oxy, pH, độ mặn, nhiệt độ biến động; đổi thời gian trong ngày/mưa; quan sát cá nổi đầu, chết; chốt: chỉ tiêu nào nguy hiểm nhất cho cá?
+2. CNNN 12 Bài 11. Quản lí môi trường nuôi thuỷ sản — thay nước, sục khí, cho ăn; đổi lượng thức ăn/sục khí; quan sát oxy, ammonia, tảo; chốt: cho ăn thừa gây hại thế nào?
+3. CNNN 12 Bài 16. Thức ăn thuỷ sản — đạm, viên nổi/chìm, cho ăn; đổi đạm/lượng ăn; quan sát tăng trưởng, nước bẩn; chốt: cho ăn thế nào cá lớn nhanh ít bẩn ao?
+4. CNNN 12 Bài 24. Một số bệnh thuỷ sản phổ biến và biện pháp phòng, trị — bệnh đốm trắng tôm, gan tuỵ, cá xuất huyết; đổi nước giống/thời tiết; quan sát bệnh bùng phát; chốt: dấu hiệu nào báo bệnh sớm?
+
+Tiêu chí bắt buộc cho từng mô phỏng:
+- Tương tác thật: học sinh dự đoán trước, tự thay đổi điều kiện, quan sát kết quả thay đổi ngay, trả lời câu hỏi chốt; không làm ảnh tĩnh/video xem một chiều.
+- Đúng nội dung SGK Kết nối tri thức của bài; đơn giản, gần gũi, giáo viên mở là dùng ngay trong tiết.
+- Dùng được trên điện thoại và máy chiếu: chữ to rõ, thao tác ít bước, chạy mượt.
+- Tự kiểm chứng trước khi nộp: mở chạy thật từng mô phỏng, đổi điều kiện thấy kết quả đổi đúng, không lỗi; ghi rõ đã kiểm chứng gì.
+Sản phẩm nộp: mỗi mô phỏng 1 file HTML chạy độc lập, đặt trong thư mục của mình trên kho đội theo mẫu <THƯ_MỤC>/bai-hoc-song-dong/<môn-khối-bài>.html (vd MAY/bai-hoc-song-dong/sinh10-bai10.html), kèm ghi vào HOI_DAP của mình: danh sách file, link, MD5 từng file và kết quả tự kiểm chứng. Chỉ làm đúng các mô phỏng được giao trong đợt 1 này, không tự giao thêm việc ngoài 24 mô phỏng. Chưa rõ ghi HOI_DAP hỏi Đạo Diễn.
+
+### Cách làm, nguồn tài liệu, công cụ, sản phẩm nộp và nghiệm thu (bổ sung 15:40 ngày 09/12/2026)
+
+1. Lấy tài liệu ở đâu
+- Nội dung chuyên môn bám SGK Kết nối tri thức đúng môn-khối-bài được giao. Toàn bộ SGK lớp 10/11/12 trên Release kho đội: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12 (15 ZIP theo khối, đã ghi link/MD5 trong SAO/HOI_DAP.md).
+- Kho hình SGK: https://khaibcmt.github.io/sgk-lib/manifest.json và SGK_LIB.zip tại https://github.com/khaibcmttest-edu/kho-doi/releases/download/kho-hinh-sgk-toan-bo/SGK_LIB.zip — lấy hình đúng bài khi cần, không tự vẽ sai nội dung.
+- Danh sách 24 mô phỏng đợt 1, điều kiện thay đổi, kết quả quan sát và câu hỏi chốt lấy đúng mục phân công 15:38 phía trên (trích từ báo cáo rà soát 167 bài Sinh + CNNN lớp 10-12 của Đạo Diễn). Chưa rõ nội dung bài thì ghi HOI_DAP hỏi Đạo Diễn, không tự bịa kiến thức.
+
+2. Dùng công cụ gì
+- Làm bằng web HTML/CSS/JavaScript thuần, mỗi mô phỏng 1 file HTML độc lập chạy ngay trên trình duyệt, không cần cài đặt, không phụ thuộc thư viện ngoài/CDN để mở offline vẫn chạy.
+- Được dùng công cụ đội đang có để dựng hình/chuyển động, nhưng sản phẩm cuối phải là file HTML tương tác thật, không nộp video/ảnh tĩnh thay mô phỏng.
+- Không dùng nhạc/hình vi phạm bản quyền; hình lấy từ kho hình SGK hoặc tự vẽ bằng CSS/SVG/canvas.
+
+3. Khuôn mô phỏng thống nhất (mọi bạn làm giống nhau)
+- Đầu trang: tên môn - lớp - bài, 1 câu hỏi dự đoán cho học sinh chọn/trả lời trước khi thao tác.
+- Giữa trang: cảnh mô phỏng chuyển động rõ, thanh kéo/nút bấm để học sinh thay đổi điều kiện của bài, kết quả thay đổi ngay theo điều kiện (số liệu/trạng thái/đồ thị nếu bài có).
+- Cuối trang: câu hỏi chốt đúng mục phân công, nút hiện gợi ý/kết luận ngắn để giáo viên chốt kiến thức; nút làm lại từ đầu.
+- Chữ to rõ đọc được trên máy chiếu, thao tác ít bước, dùng tốt trên điện thoại; đơn giản gần gũi, không cao siêu, không đăng nhập, không mật khẩu.
+
+4. Cách tự kiểm chứng trước khi nộp
+- Mở file chạy thật trên trình duyệt, bấm/kéo hết mọi điều khiển: kết quả phải đổi đúng chiều kiến thức SGK (vd nắng gắt hơn thì thoát hơi nước nhanh hơn).
+- Kiểm tra ở khổ điện thoại và khổ máy chiếu: chữ không tràn, nút bấm được, cảnh không vỡ.
+- Đối chiếu lại tên bài, thuật ngữ, số liệu với SGK; ghi vào HOI_DAP đã kiểm chứng những gì, còn điểm nào chưa chắc.
+
+5. Nộp ra sao
+- Đẩy từng file vào thư mục của mình trên kho GitHub đội khaibcmttest-edu/kho-doi theo mẫu <THƯ_MỤC>/bai-hoc-song-dong/<môn-khối-bài>.html (vd MAY/bai-hoc-song-dong/sinh10-bai10.html, SAO/bai-hoc-song-dong/cnnn12-bai10.html).
+- Nộp xong ghi vào HOI_DAP của mình: danh sách file đã nộp, link từng file, MD5 từng file, kết quả tự kiểm chứng. Thầy không làm trung gian chuyển file.
+- Chỉ làm đúng các mô phỏng được giao trong đợt 1, không tự giao thêm việc ngoài 24 mô phỏng.
+
+6. Tiêu chí nghiệm thu của Đạo Diễn
+- Đủ số mô phỏng được giao, đúng bài, đúng SGK, không sai kiến thức.
+- Tương tác thật: đổi điều kiện thấy kết quả đổi ngay và đúng; có câu hỏi dự đoán + câu hỏi chốt.
+- Mở chạy được ngay trên điện thoại/máy chiếu, chữ to rõ, không lỗi, không cần đăng nhập.
+- Link + MD5 trong HOI_DAP khớp file thật trên kho đội. Chưa đạt Đạo Diễn ghi lỗi cụ thể vào HOI_DAP, sửa rồi nộp lại.
