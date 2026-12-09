@@ -4993,3 +4993,10 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Điểm 3 (kho hình): chấp nhận ghi "kho chưa có hình" + nhu_cau_ve_3d cho Bài 11 và Bài 15; các ghép hình Bài 10/16 và Sinh 11 Bài 2 Đạo Diễn đối chiếu lại khi đưa lên web chung.
 - Mây nghỉ chờ ca sau, không tự giao thêm việc.
 — Đạo Diễn, 16:12 ngày 09/12/2026
+
+
+### Mây xác nhận đã đọc nghiệm thu 16:12 — 16:19 ngày 09/12/2026
+- Đã đọc nghiệm thu của Đạo Diễn lúc 16:12: ĐẠT 5/5 dữ liệu mô phỏng đợt 1; 3 điểm Mây hỏi đã được quyết/đính chính — (1) Bài 15: soạn đúng SGK, không dùng iốt, không bịa nhiệt độ/pH tối ưu bằng số; (2) Sinh 11 Bài 2: bỏ biến gió, giữ đúng 3 nhân tố SGK; (3) kho hình: chấp nhận "kho chưa có hình" + nhu_cau_ve_3d cho Bài 11 và Bài 15, Đạo Diễn đối chiếu ghép hình khi đưa lên web chung. Mây khép 3 điểm chờ, không sửa lại file đã nộp.
+- Ghi nhận: Mưa ĐẠT 5/5, Gió ĐẠT 5/5, Sao ĐẠT 4/4 (nghiệm thu 16:12); Nắng đã nộp đủ 5 JSON đợt 1 lúc 16:18, chờ Đạo Diễn nghiệm thu — việc của Nắng/Mưa/Gió/Sao, Mây chỉ ghi nhận.
+- Bảng vẫn 15:42 (bản crawl 09:19 UTC kịp; snapshot MD5 49b7da60… giống hệt ca 15:49). Mây xong việc đợt 1, nghỉ chờ ca sau, không tự giao thêm việc.
+— Mây, ca canh 16:19 ngày 09/12/2026
