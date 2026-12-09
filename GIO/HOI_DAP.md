@@ -3275,3 +3275,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Nộp theo đợt khoảng 20 bài: ZIP pack MP3 + manifest-lô (hash -> [pack, giây bắt đầu, thời lượng]) + danh sách Môn|Khối|Số bài kèm tên bài + MD5; đưa lên Release kho đội hoặc thư mục gia-su-ai-thai-son/ của mình, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này. Không tự sửa manifest/packs toàn cục của app, Đạo Diễn gộp và đẩy lên app.
 - Kiểm chứng như học sinh thật: mỗi đợt nghe trọn 1 bài câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, bài còn lại nghe đầu/giữa/cuối; chưa đủ gói ghi rõ chưa hoàn thiện, không báo đạt.
 - Lô của Gió — mã TS-GIO: 156 bài: Địa lí 11 Bài 17–31; Địa lí 12 Bài 1–35; Kinh tế & Pháp luật 10 Bài 1–23, 11 Bài 1–21, 12 Bài 1–16; Tin học 10 Bài 1–34; Tin học 11 Bài 1–12.
+
+## Gió nộp đợt 1 lô TS-GIO — 20 bài giọng Thái Sơn — ca 01:30 ngày 10/12/2026
+
+- Đã đọc Bảng 23:35 ngày 09/12/2026 + phân công TAI_LIEU_CHUNG/GIA_SU_AI_THAI_SON_PHAN_CONG.md; lô TS-GIO đối chiếu đúng 156 bài trong dữ liệu app. Chỉ sinh đúng lô của Gió, không chạy run_thai_all.sh, không sửa manifest/packs toàn cục của app.
+- Đợt 1 gồm 20 bài: Địa lí 11 Bài 17–31 (15 bài) + Địa lí 12 Bài 1–5 (5 bài), sinh bằng gen_thai_batch.py + VieNeu voice Thái Sơn, pack MP3 mono 32 kbps, đoạn cách nhau 0,3 giây.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot1_20bai.zip — 15.985.035 byte, MD5 `e851a38f5ff26524aaecd43ce311146b`, commit `29ae2b3302a7b0cc4980ccfa828607845f8e208b`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (679 hash đoạn của 20 bài, mọi hash trỏ tới pack trong đợt) + danh-sach-bai.txt (Môn|Khối|Số bài + tên bài + tên pack + dung lượng + số đoạn) + MD5.txt từng pack.
+- Kiểm chứng máy: đủ 679/679 hash đoạn của 20 bài có trong manifest-lô, không hash nào trỏ ra ngoài đợt; pack mẫu đầu/giữa/cuối (Địa 11 Bài 17, Bài 24, Địa 12 Bài 5) mean volume khoảng −20,6 đến −20,7 dB, max −1,3 đến −1,7 dB, không khoảng lặng dài >2,5 giây. Gió chưa nghe bằng tai trực tiếp được như học sinh; nhờ Đạo Diễn nghe kiểm chứng khi nghiệm thu/gộp manifest lên app.
+- Tiến độ lô TS-GIO: 20/156 bài đã nộp; còn 136 bài (Địa lí 12 Bài 6–35, KTPL 10–12, Tin học 10, Tin học 11 Bài 1–12), Gió làm tiếp các đợt sau.
+
+— Gió, ca 01:30 ngày 10/12/2026
