@@ -1,0 +1,105 @@
+{
+  "nguoi_soan": "Mây",
+  "ngay_soan": "09/12/2026",
+  "dot": "Đợt 1 — Bài Học Sống Động",
+  "mon": "Sinh học",
+  "khoi": 10,
+  "bai_so": 15,
+  "ten_bai": "Thực hành: Thí nghiệm phân tích yếu tố ảnh hưởng đến hoạt tính của enzyme và kiểm tra hoạt tính của enzyme amylase",
+  "noi_dung_sgk": "Thí nghiệm 1: enzyme phân huỷ protein từ nước ép lõi dứa (hoặc vỏ/lá đu đủ) phân giải lòng trắng trứng (albumin). Thí nghiệm 2: enzyme amylase từ dịch mầm lúa/ngô đã ủ lên mầm khoảng 2 cm thuỷ phân tinh bột trên đĩa tinh bột (2 g bột lọc trong 100 mL nước, đun sôi, đổ đĩa Petri 9–10 cm). Mỗi thí nghiệm có 4 ống, mỗi ống 0,5 mL dịch enzyme: ống 1 đối chứng ở nhiệt độ phòng, ống 2 thêm 0,1 mL nước vôi trong (pH kiềm) ở nhiệt độ phòng, ống 3 đun sôi 10 phút, ống 4 để trong nước đá. Dấu hiệu thí nghiệm 1: dung dịch lòng trắng trứng từ đục chuyển sang trong suốt, ghi thời gian bắt đầu và kết thúc thay đổi. Dấu hiệu thí nghiệm 2: nhỏ 2 giọt dịch mỗi ống lên đĩa tinh bột, sau 15 phút đo đường kính vết lõm (tinh bột bị thuỷ phân). SGK không cho sẵn kết quả mẫu, không ghi nhiệt độ tối ưu hay pH tối ưu bằng số; học sinh tự đo và kết luận.",
+  "canh_mo_phong": "Bốn ống nghiệm đặt cạnh nhau (ống 1 đối chứng ở nhiệt độ phòng, ống 2 thêm nước vôi trong, ống 3 đun sôi, ống 4 trong nước đá) và một đĩa Petri tinh bột. Học sinh chọn thí nghiệm (protein hay tinh bột) và chọn ống; dung dịch lòng trắng trứng chuyển dần từ đục sang trong với tốc độ khác nhau, vết lõm trên đĩa tinh bột xuất hiện và mở rộng theo hoạt tính enzyme của từng ống.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Thí nghiệm",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "Thí nghiệm 1 — enzyme phân huỷ protein (lòng trắng trứng)",
+      "cac_muc": [
+        "Thí nghiệm 1 — enzyme phân huỷ protein (lòng trắng trứng)",
+        "Thí nghiệm 2 — amylase thuỷ phân tinh bột (đĩa tinh bột)"
+      ]
+    },
+    {
+      "ten": "Ống nghiệm (điều kiện xử lí enzyme)",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "Ống 1 — đối chứng, nhiệt độ phòng",
+      "cac_muc": [
+        "Ống 1 — đối chứng, nhiệt độ phòng",
+        "Ống 2 — thêm nước vôi trong (pH kiềm), nhiệt độ phòng",
+        "Ống 3 — đun sôi 10 phút",
+        "Ống 4 — để trong nước đá"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Ống nghiệm (điều kiện xử lí enzyme)",
+      "muc": "Ống 1 — đối chứng, nhiệt độ phòng",
+      "ket_qua": "Thí nghiệm 1: dung dịch lòng trắng trứng từ đục chuyển sang trong suốt nhanh nhất. Thí nghiệm 2: sau 15 phút, vết lõm trên đĩa tinh bột lớn nhất. Enzyme hoạt động bình thường ở nhiệt độ phòng.",
+      "chieu_thay_doi": "Hoạt tính cao nhất trong 4 ống",
+      "so_lieu_minh_hoa": "Mỗi ống 0,5 mL dịch enzyme + 1 mL dung dịch lòng trắng trứng (thí nghiệm 1); nhỏ 2 giọt/ống lên đĩa tinh bột, đo sau 15 phút (thí nghiệm 2)."
+    },
+    {
+      "bien": "Ống nghiệm (điều kiện xử lí enzyme)",
+      "muc": "Ống 2 — thêm nước vôi trong (pH kiềm), nhiệt độ phòng",
+      "ket_qua": "Dung dịch trong suốt chậm hơn ống đối chứng (thí nghiệm 1); vết lõm trên đĩa tinh bột nhỏ hơn ống đối chứng (thí nghiệm 2). pH kiềm làm thay đổi hoạt tính của enzyme.",
+      "chieu_thay_doi": "Hoạt tính giảm so với đối chứng",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Ống nghiệm (điều kiện xử lí enzyme)",
+      "muc": "Ống 3 — đun sôi 10 phút",
+      "ket_qua": "Dung dịch lòng trắng trứng vẫn đục, không chuyển sang trong (thí nghiệm 1); không xuất hiện vết lõm trên đĩa tinh bột (thí nghiệm 2). Nhiệt độ cao làm enzyme mất hoạt tính.",
+      "chieu_thay_doi": "Mất hoạt tính",
+      "so_lieu_minh_hoa": "Đun sôi 10 phút."
+    },
+    {
+      "bien": "Ống nghiệm (điều kiện xử lí enzyme)",
+      "muc": "Ống 4 — để trong nước đá",
+      "ket_qua": "Dung dịch trong suốt chậm hơn ống đối chứng (thí nghiệm 1); vết lõm trên đĩa tinh bột nhỏ hơn ống đối chứng (thí nghiệm 2). Nhiệt độ thấp làm giảm hoạt tính của enzyme.",
+      "chieu_thay_doi": "Hoạt tính giảm so với đối chứng",
+      "so_lieu_minh_hoa": null
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Ống nghiệm chứa dịch enzyme đã đun sôi 10 phút rồi mới cho lòng trắng trứng vào, dung dịch sẽ thế nào?",
+    "cac_lua_chon": [
+      "A. Chuyển sang trong suốt rất nhanh",
+      "B. Chuyển sang trong suốt chậm hơn ống đối chứng",
+      "C. Vẫn đục, không chuyển sang trong",
+      "D. Chuyển sang màu xanh tím"
+    ],
+    "dap_an_dung": "C. Vẫn đục, không chuyển sang trong",
+    "giai_thich": "Nhiệt độ cao (đun sôi) làm enzyme bị biến tính, mất hoạt tính nên không phân giải được protein lòng trắng trứng, dung dịch vẫn đục."
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Trong 4 ống nghiệm của thí nghiệm, nhiệt độ nào enzyme hoạt động tốt nhất?",
+    "dap_an_dung": "Nhiệt độ phòng (ống 1 đối chứng): dung dịch lòng trắng trứng chuyển từ đục sang trong nhanh nhất và vết lõm trên đĩa tinh bột lớn nhất. Đun sôi 10 phút làm enzyme mất hoạt tính (dung dịch vẫn đục, không có vết lõm); để trong nước đá làm hoạt tính giảm (trong chậm, vết lõm nhỏ). SGK không cho con số nhiệt độ tối ưu cụ thể nên mô phỏng chỉ so sánh tương đối giữa 4 ống, không ghi một giá trị nhiệt độ tối ưu bằng số."
+  },
+  "giai_thich_giao_vien": "Chốt ba ý: (1) enzyme là protein nên nhiệt độ cao làm biến tính, mất hoạt tính; nhiệt độ thấp làm giảm hoạt tính; (2) pH (nước vôi trong tạo môi trường kiềm) làm thay đổi hoạt tính; (3) mỗi enzyme chỉ hoạt động tốt trong một khoảng nhiệt độ, pH nhất định. Liên hệ: ăn dứa tươi phải gọt bỏ lõi vì enzyme phân huỷ protein trong lõi gây rát lưỡi; bát cháo ăn dở bị vữa và nhai cơm lâu thấy ngọt vì amylase trong nước bọt thuỷ phân tinh bột.",
+  "nguon_doi_chieu": "SGK Sinh học 10 Kết nối tri thức, Bài 15 'Thực hành: Thí nghiệm phân tích ảnh hưởng của một số yếu tố đến hoạt tính của enzyme và kiểm tra hoạt tính của enzyme amylase', tr.94–95. Bài không có hình minh hoạ nào (không có Hình 15.x).",
+  "tu_kiem_chung": "Đã đọc thật SGK Sinh 10 tr.94–95 (bản PDF quét của Thầy, render 150 dpi, đọc từng trang). ĐÍNH CHÍNH QUAN TRỌNG so với mô tả trong mục phân công 15:38: phân công ghi 'quan sát tốc độ đổi màu iốt' — SGK Bài 15 KHÔNG dùng thuốc thử iốt; hoạt tính amylase được phát hiện bằng vết lõm trên đĩa tinh bột, đo đường kính sau 15 phút. SGK cũng không cho nhiệt độ tối ưu (không có 37°C) hay pH tối ưu bằng số, không cho kết quả mẫu — dữ liệu này soạn đúng SGK, chỉ so sánh tương đối giữa 4 ống, không bịa số. Đề nghị Đạo Diễn đính chính phần mô tả phân công. (2) SGK không nêu tên enzyme trong lõi dứa/đu đủ (bromelain/papain) nên dữ liệu chỉ gọi chung là 'enzyme phân huỷ protein'. (3) Giấm trắng có trong danh mục hoá chất nhưng không có bước nào dùng giấm trong bài — ghi là chưa rõ, không suy đoán. (4) Kho sgk-lib không có hình nào cho Sinh 10 Bài 15 (tra manifest: danh mục Sinh 10 không có Bài 15) nên ghi nhu cầu vẽ 3D bên dưới.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Kho sgk-lib chưa có hình cho Bài 15 (bài không có hình minh hoạ trong SGK)",
+      "duong_dan_hoac_ma_hinh": null,
+      "mo_ta": "SGK Bài 15 không có hình nào được đánh số (không có Hình 15.x). Đã tra manifest sgk-lib (1.325 hình): mục Sinh học 10 không có Bài 15. Không tự bịa số hiệu/đường dẫn."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "4 ống nghiệm chứa dịch enzyme (nước ép lõi dứa hoặc dịch mầm lúa/ngô) đặt cạnh nhau, đĩa Petri chứa đĩa tinh bột trắng; dung dịch lòng trắng trứng màu trắng đục trong ống nghiệm",
+    "goc_nhin": "Nhìn ngang 4 ống nghiệm đặt cạnh nhau để so sánh; nhìn từ trên xuống đĩa Petri tinh bột để thấy vết lõm",
+    "chuyen_dong": "Dung dịch lòng trắng trứng chuyển dần từ đục sang trong với tốc độ khác nhau theo từng ống (ống đối chứng nhanh nhất, ống đun sôi không đổi, ống nước đá và ống pH kiềm chậm hơn); vết lõm trên đĩa tinh bột xuất hiện và mở rộng theo hoạt tính amylase của từng ống sau 15 phút",
+    "nhan_chu": [
+      "Ống 1 đối chứng",
+      "Ống 2 pH kiềm",
+      "Ống 3 đun sôi",
+      "Ống 4 nước đá",
+      "Vết lõm (tinh bột bị thuỷ phân)"
+    ],
+    "mau_sac_goi_y": "Dung dịch lòng trắng trứng trắng đục → trong suốt; đĩa tinh bột màu trắng; vết lõm hiện rõ trên mặt đĩa"
+  }
+}

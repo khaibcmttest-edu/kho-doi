@@ -1,0 +1,157 @@
+{
+  "nguoi_soan": "Mây",
+  "ngay_soan": "09/12/2026",
+  "dot": "Đợt 1 — Bài Học Sống Động",
+  "mon": "Sinh học",
+  "khoi": 10,
+  "bai_so": 16,
+  "ten_bai": "Chu kì tế bào và nguyên phân",
+  "noi_dung_sgk": "Chu kì tế bào là khoảng thời gian từ khi tế bào được sinh ra, lớn lên và phân chia thành hai tế bào con, gồm kì trung gian (pha G1: lớn lên, tổng hợp bào quan và các chất; pha S: nhân đôi DNA dẫn đến nhân đôi NST tạo NST kép; pha G2: chuẩn bị phân chia) và pha M (nguyên phân + phân chia tế bào chất); một số tế bào rời chu kì vào trạng thái G0. Chu kì được kiểm soát nghiêm ngặt tại 3 điểm kiểm soát: G1/S (quyết định nhân đôi DNA), G2/M (rà soát nhân đôi DNA), thoi phân bào (rà soát NST gắn vi ống). Nguyên phân gồm 4 kì: kì đầu (thoi bắt đầu hình thành, NST co xoắn, màng nhân và hạch nhân tiêu biến), kì giữa (NST co xoắn tối đa, nằm ở mặt phẳng xích đạo, vi ống đính vào 2 phía tâm động), kì sau (2 chromatid chị em tách thành 2 NST đơn về 2 cực; kì ngắn nhất), kì cuối (NST dãn xoắn, màng nhân và hạch nhân tái xuất hiện tạo 2 nhân mới, thoi tiêu biến). Phân chia tế bào chất: tế bào động vật co thắt ở giữa, tế bào thực vật hình thành vách ngăn ở mặt phẳng xích đạo. Kết quả: 1 tế bào mẹ tạo 2 tế bào con có bộ NST giống nhau và giống tế bào mẹ — nguyên phân giữ ổn định vật chất di truyền qua các thế hệ tế bào.",
+  "canh_mo_phong": "Vòng tròn chu kì tế bào (G1 → S → G2 → M) với 3 điểm kiểm soát; học sinh bấm từng kì của nguyên phân và xem NST chuyển động: nhân đôi ở pha S, co xoắn và xếp hàng ở mặt phẳng xích đạo ở kì giữa, tách đôi về 2 cực ở kì sau, hình thành 2 nhân mới ở kì cuối; cuối cùng 1 tế bào mẹ tách thành 2 tế bào con giống hệt mẹ.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Pha của chu kì tế bào",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "G1 (tế bào lớn lên, tổng hợp)",
+      "cac_muc": [
+        "G1 (tế bào lớn lên, tổng hợp bào quan và các chất)",
+        "S (nhân đôi DNA, nhân đôi NST)",
+        "G2 (chuẩn bị phân chia)",
+        "M (nguyên phân + phân chia tế bào chất)"
+      ]
+    },
+    {
+      "ten": "Kì của nguyên phân (bấm từng kì)",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "Kì đầu",
+      "cac_muc": [
+        "Kì đầu",
+        "Kì giữa",
+        "Kì sau",
+        "Kì cuối"
+      ]
+    },
+    {
+      "ten": "Loại tế bào (phân chia tế bào chất)",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "Tế bào động vật (co thắt ở giữa)",
+      "cac_muc": [
+        "Tế bào động vật (co thắt ở giữa)",
+        "Tế bào thực vật (vách ngăn ở mặt phẳng xích đạo)"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Pha của chu kì tế bào",
+      "muc": "G1 (tế bào lớn lên, tổng hợp bào quan và các chất)",
+      "ket_qua": "Tế bào tăng kích thước, tổng hợp các bào quan, tổng hợp và tích luỹ các chất; một số tế bào rời chu kì vào trạng thái G0.",
+      "chieu_thay_doi": "Tế bào lớn lên",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Pha của chu kì tế bào",
+      "muc": "S (nhân đôi DNA, nhân đôi NST)",
+      "ket_qua": "Mỗi NST đơn nhân đôi tạo thành NST kép gồm 2 chromatid chị em dính nhau ở tâm động.",
+      "chieu_thay_doi": "Số lượng NST kép tăng gấp đôi",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Pha của chu kì tế bào",
+      "muc": "G2 (chuẩn bị phân chia)",
+      "ket_qua": "Tế bào gia tăng kích thước, chuẩn bị đầy đủ điều kiện cho phân bào; điểm kiểm soát G2/M rà soát quá trình nhân đôi DNA.",
+      "chieu_thay_doi": "Chuẩn bị phân chia",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Pha của chu kì tế bào",
+      "muc": "M (nguyên phân + phân chia tế bào chất)",
+      "ket_qua": "Phân chia nhân qua 4 kì rồi phân chia tế bào chất, tạo 2 tế bào con.",
+      "chieu_thay_doi": "1 tế bào mẹ → 2 tế bào con",
+      "so_lieu_minh_hoa": "Thời gian một chu kì: tế bào phôi động vật khoảng 20 phút; nguyên bào sợi người nuôi cấy khoảng 24 giờ; tế bào gan người hơn 1 năm."
+    },
+    {
+      "bien": "Kì của nguyên phân (bấm từng kì)",
+      "muc": "Kì đầu",
+      "ket_qua": "Thoi phân bào bắt đầu hình thành; NST dần co xoắn; màng nhân và hạch nhân tiêu biến.",
+      "chieu_thay_doi": "NST co xoắn; màng nhân tiêu biến",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Kì của nguyên phân (bấm từng kì)",
+      "muc": "Kì giữa",
+      "ket_qua": "Các NST co xoắn tối đa và nằm ở mặt phẳng xích đạo của thoi phân bào; các vi ống của thoi phân bào đính vào 2 phía tâm động của NST.",
+      "chieu_thay_doi": "NST xếp hàng ở mặt phẳng xích đạo",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Kì của nguyên phân (bấm từng kì)",
+      "muc": "Kì sau",
+      "ket_qua": "Hai chromatid chị em của mỗi NST kép tách rời nhau thành 2 NST đơn và di chuyển trên thoi phân bào về 2 cực đối diện của tế bào. Đây là kì có thời gian ngắn nhất.",
+      "chieu_thay_doi": "NST đơn tách về 2 cực",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Kì của nguyên phân (bấm từng kì)",
+      "muc": "Kì cuối",
+      "ket_qua": "Các NST dãn xoắn; hạch nhân và màng nhân tái xuất hiện, hình thành 2 nhân mới; thoi phân bào tiêu biến. Sau đó phân chia tế bào chất tạo 2 tế bào con.",
+      "chieu_thay_doi": "Hình thành 2 nhân mới",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Loại tế bào (phân chia tế bào chất)",
+      "muc": "Tế bào động vật (co thắt ở giữa)",
+      "ket_qua": "Vùng giữa của tế bào động vật dần co thắt lại, chia tế bào thành 2 tế bào con.",
+      "chieu_thay_doi": "Co thắt ở giữa",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Loại tế bào (phân chia tế bào chất)",
+      "muc": "Tế bào thực vật (vách ngăn ở mặt phẳng xích đạo)",
+      "ket_qua": "Vách ngăn xuất hiện ở mặt phẳng xích đạo, chia tế bào thành 2 tế bào con.",
+      "chieu_thay_doi": "Hình thành vách ngăn",
+      "so_lieu_minh_hoa": null
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Bấm đến kì giữa của nguyên phân, các NST sẽ nằm ở đâu trong tế bào?",
+    "cac_lua_chon": [
+      "A. Nằm ở hai cực đối diện của tế bào",
+      "B. Nằm ở mặt phẳng xích đạo của thoi phân bào",
+      "C. Rải rác khắp tế bào chất",
+      "D. Nằm gọn trong nhân như lúc đầu"
+    ],
+    "dap_an_dung": "B. Nằm ở mặt phẳng xích đạo của thoi phân bào",
+    "giai_thich": "Ở kì giữa, các NST co xoắn tối đa và tập trung ở mặt phẳng xích đạo của thoi phân bào, vi ống đính vào 2 phía tâm động của NST."
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Nguyên phân giữ ổn định bộ NST thế nào?",
+    "dap_an_dung": "Nhờ nhân đôi NST ở pha S của kì trung gian (mỗi NST đơn nhân đôi thành NST kép gồm 2 chromatid chị em) rồi phân li đồng đều ở kì sau (2 chromatid tách thành 2 NST đơn về 2 cực), nên từ 1 tế bào mẹ tạo ra 2 tế bào con có bộ NST giống nhau và giống tế bào mẹ — nguyên phân duy trì ổn định vật chất di truyền qua các thế hệ tế bào."
+  },
+  "giai_thich_giao_vien": "Chốt hai cơ chế: nhân đôi ở pha S và phân li đồng đều ở kì sau. Nếu phân li sai (chromatid không tách) sẽ tạo tế bào con thừa/thiếu NST. Liên hệ: nguyên phân giúp cơ thể lớn lên, thay thế tế bào già/tổn thương, tái sinh bộ phận; rối loạn kiểm soát phân bào có thể dẫn đến ung thư (chỉ hơn 10% ung thư do gene di truyền từ bố mẹ; Việt Nam xếp thứ 91/185 nước về tỉ lệ mắc mới năm 2020 theo Bộ Y tế).",
+  "nguon_doi_chieu": "SGK Sinh học 10 Kết nối tri thức, Bài 16 'Chu kì tế bào và nguyên phân', tr.97–103. Hình 16.1 (các giai đoạn chu kì tế bào) tr.97; Hình 16.2 (điểm kiểm soát) tr.98; Hình 16.3 (NST kép ở kì giữa) tr.99; Hình 16.4 (diễn biến các kì nguyên phân) tr.99–100.",
+  "tu_kiem_chung": "Đã đọc thật SGK Sinh 10 tr.97–103 (bản PDF quét của Thầy, render 150 dpi, đọc từng trang) và đối chiếu từng hình, từng con số. Điểm lưu ý: (1) SGK không cho tỉ lệ % thời gian từng pha trong chu kì tế bào nên dữ liệu không ghi tỉ lệ phần trăm. (2) Thời gian chu kì theo SGK: tế bào phôi động vật khoảng 20 phút, nguyên bào sợi người khoảng 24 giờ, tế bào gan người hơn 1 năm. (3) Kho sgk-lib gom nhiều hình khác nhau dưới cùng mã 16.4 (figureOrig 16.4 cho cả nội dung Hình 16.3 NST kép, Hình 16.5 biểu đồ ung thư, Hình 16.6 di căn) — đã ghép từng file với đúng Hình SGK theo nội dung/moTa trong manifest (hinh-16.4-2 = Hình 16.3; hinh-16.4-7 = Hình 16.4).",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 16.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/10/bai-16/hinh-16.1.png",
+      "mo_ta": "Sơ đồ các giai đoạn trong chu kì tế bào: kì trung gian G1, S, G2 + vòng lặp G0 và pha M (nguyên phân). Các file cùng nội dung: hinh-16.1-2.png, hinh-16.1-3.png, hinh-16.1-4.png."
+    },
+    {
+      "so_hieu": "Hình 16.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/10/bai-16/hinh-16.4-2.png",
+      "mo_ta": "NST kép ở kì giữa, 2 chromatid chị em gắn với nhau ở tâm động. Lưu ý: mã file trong kho là 16.4 (manifest ghi figureOrig 16.4 cho cả nhóm hình 16.4); số hiệu Hình 16.3 đối chiếu theo nội dung/moTa trong manifest và SGK tr.99."
+    },
+    {
+      "so_hieu": "Hình 16.4",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/10/bai-16/hinh-16.4-7.png",
+      "mo_ta": "Diễn biến các kì của nguyên phân: kì đầu (a), kì giữa (b), kì sau (c), kì cuối (d). File cùng nội dung: hinh-16.4-8.png."
+    }
+  ]
+}

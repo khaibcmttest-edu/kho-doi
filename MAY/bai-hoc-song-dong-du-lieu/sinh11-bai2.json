@@ -1,0 +1,193 @@
+{
+  "nguoi_soan": "Mây",
+  "ngay_soan": "09/12/2026",
+  "dot": "Đợt 1 — Bài Học Sống Động",
+  "mon": "Sinh học",
+  "khoi": 11,
+  "bai_so": 2,
+  "ten_bai": "Trao đổi nước và khoáng ở thực vật",
+  "noi_dung_sgk": "Trao đổi nước ở thực vật gồm 3 giai đoạn: hấp thụ nước ở rễ, vận chuyển nước ở thân, thoát hơi nước ở lá; trao đổi khoáng đi kèm với trao đổi nước. Nước chiếm khoảng 70–90% khối lượng tươi của cây. Rễ hấp thụ nước và khoáng chủ yếu qua lông hút: nước vào bằng thẩm thấu (dịch tế bào lông hút ưu trương so với đất), khoáng vào bằng khuếch tán thụ động hoặc vận chuyển chủ động; nước và khoáng từ lông hút vào mạch gỗ theo con đường gian bào (bị đai Caspary ở nội bì chặn, phải xuyên qua màng tế bào nội bì) và con đường tế bào chất (qua cầu sinh chất). Dòng mạch gỗ vận chuyển nước và khoáng từ rễ lên lá nhờ 3 lực: lực đẩy của áp suất rễ, lực liên kết giữa các phân tử nước và lực bám vào thành mạch, lực kéo do thoát hơi nước ở lá; có thể lên cao hàng trăm mét. Dòng mạch rây vận chuyển sucrose theo 2 chiều, từ cơ quan nguồn đến cơ quan đích. Thoát hơi nước chủ yếu qua khí khổng: ánh sáng làm khí khổng mở (tăng K+, NO3-, Cl- trong tế bào khí khổng, tăng áp suất thẩm thấu), stress hạn hán làm khí khổng đóng (abscisic acid đẩy K+ ra); chỉ khoảng 2% nước cây hút dùng cho hoạt động sống, 98% còn lại mất qua thoát hơi nước. Các nhân tố ảnh hưởng: ánh sáng, nhiệt độ (trên 45°C lông hút bị tổn thương), độ ẩm đất và không khí. Bón phân hợp lí theo 4 nguyên tắc: đúng loại, đúng liều lượng, đúng thời điểm, đúng phương pháp.",
+  "canh_mo_phong": "Một cây xanh với giọt nước đi từ rễ lên lá: nước thấm từ đất vào lông hút, chạy lên thân theo mạch gỗ, thoát ra ở lá qua khí khổng. Học sinh đổi nắng (cường độ ánh sáng), độ ẩm không khí, độ ẩm đất và nhiệt độ vùng rễ; giọt nước chạy nhanh/chậm theo, khí khổng mở/khép, lá tươi/héo ngay trên màn hình, kèm đồ thị tốc độ thoát hơi nước.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Cường độ ánh sáng",
+      "don_vi": "%",
+      "min": 25,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "25%",
+        "50%",
+        "75%",
+        "100%"
+      ]
+    },
+    {
+      "ten": "Độ ẩm không khí",
+      "don_vi": "%",
+      "min": 40,
+      "max": 80,
+      "mac_dinh": 40,
+      "cac_muc": [
+        "40%",
+        "80%"
+      ]
+    },
+    {
+      "ten": "Độ ẩm đất",
+      "don_vi": "%",
+      "min": 60,
+      "max": 90,
+      "mac_dinh": 60,
+      "cac_muc": [
+        "60%",
+        "90%"
+      ]
+    },
+    {
+      "ten": "Nhiệt độ vùng rễ",
+      "don_vi": "°C",
+      "min": 10,
+      "max": 20,
+      "mac_dinh": 20,
+      "cac_muc": [
+        "10°C",
+        "20°C"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Cường độ ánh sáng",
+      "muc": "25%",
+      "ket_qua": "Khí khổng mở ít, tốc độ thoát hơi nước thấp nhất; lực kéo nước từ rễ lên lá yếu.",
+      "chieu_thay_doi": "Thoát hơi nước chậm",
+      "so_lieu_minh_hoa": "Hình 2.10 SGK: lá xô thơm thoát hơi khoảng 3,9 µmol/m2/s ở 25% ánh sáng (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Cường độ ánh sáng",
+      "muc": "50%",
+      "ket_qua": "Khí khổng mở rộng hơn, tốc độ thoát hơi nước tăng.",
+      "chieu_thay_doi": "Thoát hơi nước tăng",
+      "so_lieu_minh_hoa": "Hình 2.10 SGK: khoảng 5,0 µmol/m2/s ở 50% ánh sáng (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Cường độ ánh sáng",
+      "muc": "75%",
+      "ket_qua": "Khí khổng mở, tốc độ thoát hơi nước tiếp tục tăng.",
+      "chieu_thay_doi": "Thoát hơi nước tăng",
+      "so_lieu_minh_hoa": "Hình 2.10 SGK: khoảng 5,0 µmol/m2/s ở 75% ánh sáng (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Cường độ ánh sáng",
+      "muc": "100%",
+      "ket_qua": "Khí khổng mở nhiều nhất, tốc độ thoát hơi nước cao nhất; lực kéo nước từ rễ lên lá mạnh nhất. Lưu ý: nếu ánh sáng quá mạnh làm tăng nhiệt độ lá, tế bào khí khổng mất nước và khí khổng sẽ đóng lại.",
+      "chieu_thay_doi": "Thoát hơi nước nhanh nhất",
+      "so_lieu_minh_hoa": "Hình 2.10 SGK: khoảng 5,6 µmol/m2/s ở 100% ánh sáng (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Độ ẩm không khí",
+      "muc": "40%",
+      "ket_qua": "Độ ẩm không khí thấp, khí khổng mở rộng, cường độ thoát hơi nước tăng, thúc đẩy hấp thụ nước và khoáng.",
+      "chieu_thay_doi": "Khí khổng mở rộng; thoát hơi tăng",
+      "so_lieu_minh_hoa": "Hình 2.11 SGK: độ mở khí khổng ở Arabidopsis thaliana khoảng 4,2 µm ở độ ẩm 40% (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Độ ẩm không khí",
+      "muc": "80%",
+      "ket_qua": "Độ ẩm không khí cao làm giảm độ mở của khí khổng, cường độ thoát hơi nước giảm.",
+      "chieu_thay_doi": "Khí khổng khép lại; thoát hơi giảm",
+      "so_lieu_minh_hoa": "Hình 2.11 SGK: độ mở khí khổng khoảng 1,9 µm ở độ ẩm 80% (đọc gần đúng từ đồ thị)."
+    },
+    {
+      "bien": "Độ ẩm đất",
+      "muc": "60%",
+      "ket_qua": "Rễ hấp thụ nước và khoáng ở mức cơ bản; cây phát triển bình thường.",
+      "chieu_thay_doi": "Hấp thụ ở mức cơ bản",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Độ ẩm đất",
+      "muc": "90%",
+      "ket_qua": "Độ ẩm đất phù hợp giúp hô hấp thuận lợi, rễ sinh trưởng tốt nên lượng nước và khoáng hấp thụ tăng.",
+      "chieu_thay_doi": "Rễ dài thêm; hấp thụ tăng",
+      "so_lieu_minh_hoa": "Ví dụ SGK: rễ cây đậu tương dài thêm 8,8 cm và lượng Fe rễ hấp thụ tăng khoảng 50 µg khi độ ẩm đất tăng từ 60% lên 90%."
+    },
+    {
+      "bien": "Nhiệt độ vùng rễ",
+      "muc": "10°C",
+      "ket_qua": "Nhiệt độ thấp làm giảm hô hấp của rễ và khuếch tán chất khoáng trong đất, khả năng hấp thụ khoáng của rễ giảm.",
+      "chieu_thay_doi": "Hấp thụ khoáng giảm",
+      "so_lieu_minh_hoa": "Bảng SGK (dưa chuột): ở 10°C, N 13,48; K 18,98; P 7,45 mg/kg chất khô."
+    },
+    {
+      "bien": "Nhiệt độ vùng rễ",
+      "muc": "20°C",
+      "ket_qua": "Nhiệt độ tăng trong giới hạn sinh thái làm tăng tốc độ hấp thụ nước và khoáng của rễ.",
+      "chieu_thay_doi": "Hấp thụ khoáng tăng",
+      "so_lieu_minh_hoa": "Bảng SGK (dưa chuột): ở 20°C, N 21,47; K 20,97; P 15,23 mg/kg chất khô. Lưu ý: trên 45°C lông hút bị tổn thương hoặc chết, hấp thụ giảm hoặc dừng."
+    },
+    {
+      "bien": "Cân bằng nước của cây (kết quả tổng hợp)",
+      "muc": "Lượng nước thoát ra lớn hơn lượng nước hấp thụ (trưa nắng)",
+      "ket_qua": "Cây mất cân bằng nước, lá và thân non héo. Trưa nắng: ánh sáng mạnh thúc đẩy khí khổng mở, nhiệt độ cao làm thoát hơi nước mạnh, rễ hút không kịp lượng nước đã mất.",
+      "chieu_thay_doi": "Cây héo",
+      "so_lieu_minh_hoa": "Chỉ khoảng 2% lượng nước cây hấp thụ dùng cho hoạt động sống, 98% còn lại mất qua thoát hơi nước."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Tăng cường độ ánh sáng từ 25% lên 100%, tốc độ thoát hơi nước của lá sẽ thế nào?",
+    "cac_lua_chon": [
+      "A. Giảm xuống",
+      "B. Không thay đổi",
+      "C. Tăng lên",
+      "D. Tăng rồi giảm về 0"
+    ],
+    "dap_an_dung": "C. Tăng lên",
+    "giai_thich": "Ánh sáng thúc đẩy khí khổng mở, làm tăng tốc độ thoát hơi nước ở lá. Theo Hình 2.10 SGK, tốc độ thoát hơi nước của lá xô thơm tăng từ khoảng 3,9 lên khoảng 5,6 µmol/m2/s khi cường độ ánh sáng tăng từ 25% lên 100%."
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Vì sao trưa nắng cây dễ héo?",
+    "dap_an_dung": "Trưa nắng, ánh sáng mạnh thúc đẩy khí khổng mở và nhiệt độ cao làm thoát hơi nước rất mạnh; lượng nước thoát ra lớn hơn lượng nước rễ hút vào được nên cây mất cân bằng nước, lá và thân non héo. Chỉ khoảng 2% lượng nước cây hấp thụ dùng cho hoạt động sống, còn 98% mất qua thoát hơi nước nên khi nắng gắt, cây rất dễ rơi vào trạng thái mất nước."
+  },
+  "giai_thich_giao_vien": "Chốt bằng cân bằng nước: cây tươi khi lượng nước hấp thụ vào bằng hoặc lớn hơn lượng nước thoát ra; cây héo khi thoát ra nhiều hơn hút vào. Trưa nắng là lúc thoát hơi mạnh nhất (nắng + nóng) nên cây dễ héo nhất; tưới nước hợp lí là tưới đúng nhu cầu sinh lí của cây, đúng thời điểm cây cần và đúng phương pháp. Liên hệ: lá biến thành gai ở xương rồng để giảm thoát hơi nước; bón phân hợp lí theo 4 nguyên tắc đúng loại, đúng liều, đúng thời điểm, đúng phương pháp.",
+  "nguon_doi_chieu": "SGK Sinh học 11 Kết nối tri thức, Bài 2 'Trao đổi nước và khoáng ở thực vật', tr.9–20. Hình 2.2 (3 giai đoạn trao đổi nước) tr.11; Hình 2.3 (rễ và lông hút) tr.11; Hình 2.4 (2 con đường vào mạch gỗ, đai Caspary) tr.12; Hình 2.5 (mạch gỗ và 3 động lực) tr.13; Hình 2.7 (khí khổng mở/đóng) tr.14; Hình 2.10 (thoát hơi nước theo ánh sáng) tr.17; Hình 2.11 (độ mở khí khổng theo độ ẩm) tr.18. Bảng 2.1 (nguyên tố khoáng) tr.10; bảng nhiệt độ vùng rễ với cây dưa chuột tr.18; Bảng 2.2 (phân bón cho mía) tr.20.",
+  "tu_kiem_chung": "Đã đọc thật SGK Sinh 11 tr.9–20 (bản PDF quét của Thầy, render 150 dpi, đọc đủ 12 trang) và đối chiếu từng hình, từng con số. Điểm lưu ý: (1) GIÓ: mục phân công 15:38 ghi biến 'nắng/gió/độ ẩm đất' — SGK mục IV chỉ trình bày chi tiết 3 nhân tố là ánh sáng, nhiệt độ, độ ẩm đất và không khí; gió không có mục riêng, không có số liệu hay chiều ảnh hưởng cụ thể nên dữ liệu này KHÔNG tự bổ sung biến gió — đề nghị Đạo Diễn quyết có bổ sung từ nguồn khác hay bỏ biến gió. (2) Số liệu Hình 2.10 và Hình 2.11 chỉ đọc gần đúng từ chiều cao cột trên đồ thị (SGK không in số liệu dạng bảng), sai số khoảng ±0,1–0,2; đã ghi rõ là 'đọc gần đúng từ đồ thị'. (3) SGK in trùng số hiệu 'Bảng 2.1' cho cả bảng nguyên tố khoáng (tr.10) và bảng nhiệt độ dưa chuột (tr.18) — ghi đúng như sách in. (4) Kho sgk-lib gom nhiều hình khác nhau dưới cùng mã 2.1 và 2.9 (figureOrig 2.1 cho 16 file, 2.9 cho 12 file) — đã ghép từng file với đúng Hình SGK theo nội dung/moTa trong manifest (ví dụ hinh-2.1-4 = Hình 2.2, hinh-2.1-14 = Hình 2.1, hinh-2.9-10 = Hình 2.10).",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 2.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.1-4.png",
+      "mo_ta": "Sơ đồ khái quát quá trình trao đổi nước trong cây: 1. Hấp thụ nước ở rễ, 2. Vận chuyển nước ở thân, 3. Thoát hơi nước ở lá. Lưu ý: mã file trong kho là hinh-2.1-4 (manifest ghi figureOrig 2.1); số hiệu Hình 2.2 đối chiếu theo nội dung/moTa và SGK tr.11."
+    },
+    {
+      "so_hieu": "Hình 2.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.1-7.png",
+      "mo_ta": "Hệ rễ và cấu tạo ngoài của rễ, tế bào lông hút (thành mỏng, không phủ cutin, không bào trung tâm lớn). Mã kho hinh-2.1-7 (figureOrig 2.1); số hiệu Hình 2.3 đối chiếu theo nội dung/moTa và SGK tr.11."
+    },
+    {
+      "so_hieu": "Hình 2.4",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.1-16.png",
+      "mo_ta": "Hai con đường vận chuyển nước và khoáng từ lông hút vào mạch gỗ: con đường gian bào và con đường tế bào chất, đai Caspary ở nội bì. Mã kho hinh-2.1-16 (figureOrig 2.1); số hiệu Hình 2.4 đối chiếu theo nội dung/moTa và SGK tr.12."
+    },
+    {
+      "so_hieu": "Hình 2.5",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.1-11.png",
+      "mo_ta": "Các động lực của dòng mạch gỗ: lực đẩy của áp suất rễ, lực liên kết/bám của phân tử nước, lực kéo do thoát hơi nước ở lá. Mã kho hinh-2.1-11 (figureOrig 2.1); số hiệu Hình 2.5 đối chiếu theo nội dung/moTa và SGK tr.13."
+    },
+    {
+      "so_hieu": "Hình 2.7",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.1-3.png",
+      "mo_ta": "Khí khổng mở khi tế bào trương nước (a) và đóng khi tế bào mất nước (b). Mã kho hinh-2.1-3 (figureOrig 2.1); số hiệu Hình 2.7 đối chiếu theo nội dung/moTa và SGK tr.14."
+    },
+    {
+      "so_hieu": "Hình 2.10",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.9-10.png",
+      "mo_ta": "Biểu đồ tốc độ thoát hơi nước của lá xô thơm theo cường độ ánh sáng. Mã kho hinh-2.9-10 (figureOrig 2.9); số hiệu Hình 2.10 đối chiếu theo nội dung/moTa và SGK tr.17."
+    },
+    {
+      "so_hieu": "Hình 2.11",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/11/bai-2/hinh-2.9-6.png",
+      "mo_ta": "Biểu đồ độ mở khí khổng ở Arabidopsis thaliana theo độ ẩm không khí. Mã kho hinh-2.9-6 (figureOrig 2.9); số hiệu Hình 2.11 đối chiếu theo nội dung/moTa và SGK tr.18."
+    }
+  ]
+}

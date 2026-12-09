@@ -1,0 +1,111 @@
+{
+  "nguoi_soan": "Mây",
+  "ngay_soan": "09/12/2026",
+  "dot": "Đợt 1 — Bài Học Sống Động",
+  "mon": "Sinh học",
+  "khoi": 10,
+  "bai_so": 11,
+  "ten_bai": "Thực hành: Thí nghiệm co và phản co nguyên sinh",
+  "noi_dung_sgk": "Nguyên lí: khi môi trường ngoài tế bào có nồng độ chất tan cao hơn trong tế bào, nước thẩm thấu từ trong tế bào ra ngoài, toàn bộ nguyên sinh chất co lại, tách khỏi thành tế bào (co nguyên sinh); ngược lại, khi trong tế bào có nồng độ chất tan cao hơn bên ngoài, nước thẩm thấu vào làm tế bào căng phồng lên (phản co nguyên sinh). Thí nghiệm dùng lá thài lài tía (tế bào lớn, có màu, dễ tách biểu bì), dung dịch NaCl loãng, nước cất; quan sát dưới kính hiển vi quang học vật kính 10x rồi 40x. Khi tế bào co nguyên sinh thì khí khổng đóng; khi phản co nguyên sinh thì khí khổng mở. SGK không ghi nồng độ NaCl cụ thể và không cho số liệu định lượng — kết quả chỉ ở mức định tính (quan sát và vẽ).",
+  "canh_mo_phong": "Tiêu bản biểu bì dưới lá thài lài tía dưới kính hiển vi: các tế bào có màu tím, thấy rõ thành tế bào và khối nguyên sinh chất. Học sinh nhỏ dung dịch muối hoặc nước cất vào tiêu bản, chuyển vật kính 10x/40x; khối nguyên sinh chất co dần, tách khỏi thành tế bào hoặc trương lại ngay trên màn hình; khí khổng đóng/mở theo.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Dung dịch nhỏ vào tiêu bản",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "Dung dịch NaCl loãng",
+      "cac_muc": [
+        "Nước cất (nhược trương)",
+        "Dung dịch NaCl loãng (ưu trương nhẹ)",
+        "Dung dịch NaCl đậm đặc hơn (ưu trương mạnh)"
+      ]
+    },
+    {
+      "ten": "Vật kính kính hiển vi",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "10x",
+      "cac_muc": [
+        "10x (quan sát toàn cảnh tiêu bản)",
+        "40x (quan sát rõ từng tế bào)"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Dung dịch nhỏ vào tiêu bản",
+      "muc": "Nước cất (nhược trương)",
+      "ket_qua": "Nước thẩm thấu từ ngoài vào trong tế bào; tế bào căng phồng trở lại (phản co nguyên sinh), khối nguyên sinh chất áp sát thành tế bào; khí khổng mở.",
+      "chieu_thay_doi": "Tế bào trương lên; khí khổng mở",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Dung dịch nhỏ vào tiêu bản",
+      "muc": "Dung dịch NaCl loãng (ưu trương nhẹ)",
+      "ket_qua": "Nước thẩm thấu ra ngoài, khối nguyên sinh chất co lại chậm, tách khỏi thành tế bào ít.",
+      "chieu_thay_doi": "Co nguyên sinh chậm, mức độ co ít",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Dung dịch nhỏ vào tiêu bản",
+      "muc": "Dung dịch NaCl đậm đặc hơn (ưu trương mạnh)",
+      "ket_qua": "Nước thẩm thấu ra ngoài nhanh, khối nguyên sinh chất co lại nhanh, tách khỏi thành tế bào nhiều; khí khổng đóng.",
+      "chieu_thay_doi": "Co nguyên sinh nhanh, mức độ co nhiều; khí khổng đóng",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Vật kính kính hiển vi",
+      "muc": "10x (quan sát toàn cảnh tiêu bản)",
+      "ket_qua": "Thấy toàn cảnh vùng biểu bì một lớp tế bào và vị trí khí khổng.",
+      "chieu_thay_doi": "Quan sát toàn cảnh",
+      "so_lieu_minh_hoa": null
+    },
+    {
+      "bien": "Vật kính kính hiển vi",
+      "muc": "40x (quan sát rõ từng tế bào)",
+      "ket_qua": "Thấy rõ từng tế bào: thành tế bào, khối nguyên sinh chất co/tách khỏi thành, tế bào bảo vệ đóng/mở khí khổng.",
+      "chieu_thay_doi": "Quan sát chi tiết từng tế bào",
+      "so_lieu_minh_hoa": null
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Nhỏ dung dịch muối đậm đặc vào tiêu bản biểu bì lá thài lài tía, khối nguyên sinh chất trong tế bào sẽ thế nào?",
+    "cac_lua_chon": [
+      "A. Trương phồng lên, áp sát thành tế bào",
+      "B. Co lại, tách khỏi thành tế bào",
+      "C. Không thay đổi",
+      "D. Vỡ ra, chất nguyên sinh tràn ra ngoài"
+    ],
+    "dap_an_dung": "B. Co lại, tách khỏi thành tế bào",
+    "giai_thich": "Dung dịch muối đậm đặc là môi trường ưu trương nên nước trong tế bào thẩm thấu ra ngoài, khối nguyên sinh chất co lại và tách khỏi thành tế bào — hiện tượng co nguyên sinh."
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Vì sao rau ngâm muối bị héo?",
+    "dap_an_dung": "Muối tạo môi trường ưu trương bên ngoài tế bào; nước trong tế bào lá rau thẩm thấu ra ngoài, tế bào mất nước, chất nguyên sinh co lại tách khỏi thành tế bào (co nguyên sinh) nên lá rau héo. Ngâm lại vào nước lã (môi trường nhược trương) thì nước thẩm thấu vào, tế bào trương lại (phản co nguyên sinh) nên rau tươi trở lại."
+  },
+  "giai_thich_giao_vien": "Chốt bằng nguyên lí thẩm thấu: nước đi từ nơi nồng độ chất tan thấp đến nơi nồng độ chất tan cao. Muối ngoài tế bào càng đậm thì nước ra càng nhanh, co nguyên sinh càng nhanh và càng nhiều. Liên hệ thực tế: ướp muối bảo quản thực phẩm (vi khuẩn mất nước, ngừng phân chia), rau héo khi mất nước, rễ cây hút nước vì tế bào rễ ưu trương so với đất.",
+  "nguon_doi_chieu": "SGK Sinh học 10 Kết nối tri thức, Bài 11 'Thực hành: Thí nghiệm co và phản co nguyên sinh', tr.71–72. Hình 11.1 (nhỏ nước vào tiêu bản và thấm nước thừa) tr.72.",
+  "tu_kiem_chung": "Đã đọc thật SGK Sinh 10 tr.71–72 (bản PDF quét của Thầy, render 150 dpi, đọc từng trang). Điểm lưu ý: (1) SGK không ghi nồng độ NaCl cụ thể (không có %, không có mol/l) và không cho thời gian hay số liệu kết quả — mọi kết quả trong dữ liệu này chỉ ở mức định tính (loãng/đậm đặc, nhanh/chậm tương đối), không bịa số. (2) Kho sgk-lib không có hình nào cho Sinh 10 Bài 11 (tra manifest: danh mục Sinh 10 không có Bài 11) nên ghi nhu cầu vẽ 3D bên dưới; SGK có Hình 11.1 tr.72 nhưng kho chưa có file. (3) Mẫu vật SGK dùng là lá thài lài tía; vật kính 10x và 40x.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Kho sgk-lib chưa có hình cho Bài 11 (SGK có Hình 11.1 tr.72 nhưng kho chưa có file)",
+      "duong_dan_hoac_ma_hinh": null,
+      "mo_ta": "Hình 11.1 trong SGK: nhỏ nước vào tiêu bản và thấm nước thừa (minh hoạ bước 1 thí nghiệm phản co nguyên sinh). Đã tra manifest sgk-lib (1.325 hình): mục Sinh học 10 không có Bài 11. Không tự bịa số hiệu/đường dẫn."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Tế bào biểu bì lá thài lài tía dưới kính hiển vi: thành tế bào, khối nguyên sinh chất màu tím, không bào, nhân, khí khổng với hai tế bào bảo vệ",
+    "goc_nhin": "Nhìn từ trên xuống qua thị trường kính hiển vi; có nút chuyển vật kính 10x/40x để phóng to",
+    "chuyen_dong": "Khối nguyên sinh chất co dần và tách khỏi thành tế bào khi tăng nồng độ muối (co càng nhanh, tách càng nhiều khi muối càng đậm); trương lại, áp sát thành tế bào khi nhỏ nước cất; khí khổng đóng khi co nguyên sinh, mở khi phản co nguyên sinh",
+    "nhan_chu": [
+      "Thành tế bào",
+      "Chất nguyên sinh",
+      "Không bào",
+      "Khí khổng",
+      "Tế bào bảo vệ"
+    ],
+    "mau_sac_goi_y": "Chất nguyên sinh màu tím (lá thài lài tía), thành tế bào màu nhạt, nền lam kính trong suốt"
+  }
+}
