@@ -1,0 +1,120 @@
+{
+  "nguoi_lam": "Mưa",
+  "dot": "Đợt 1 (giao 15:38 ngày 09/12/2026)",
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 10,
+  "bai_so": 8,
+  "ten_bai": "Sử dụng và bảo quản phân bón",
+  "noi_dung_sgk": "Sử dụng phân bón phải đúng 4 đúng: đúng loại phân, đúng liều lượng, đúng thời điểm, đúng cách bón. Phân hữu cơ phải ủ hoai trước khi bón (ủ nóng 60-70 độ C, ủ nguội, ủ hỗn hợp); phân đạm, phân kali dễ tan nên bón thúc, chia nhiều lần; phân lân khó tan nên bón lót; phân hỗn hợp NPK có thể bón lót hoặc bón thúc. Bảo quản phân bón nơi khô ráo, thoáng mát, chống ẩm, không để lẫn lộn các loại, chống acid, chống nóng, xa nguồn nhiệt và ánh nắng trực tiếp. Bón thừa phân, bón trước mưa lớn làm phân bị rửa trôi xuống ao hồ, gây phú dưỡng và ô nhiễm nguồn nước, vừa lãng phí vừa hại môi trường.",
+  "canh_mo_phong": "Ruộng lúa bên cạnh một ao nước. Học sinh chọn liều lượng phân, thời điểm bón và cách bón, rồi bấm Bón phân; trời đổ mưa, dòng nước mang phân trôi khỏi ruộng xuống ao; cây lúa lớn lên theo lượng phân giữ lại được, ao đổi màu từ trong sang xanh đục khi bị phú dưỡng; ba đồng hồ đo cập nhật ngay: chiều cao lúa, tỉ lệ phân bị rửa trôi, chất lượng nước ao.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Liều lượng phân bón",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Bón ít (thiếu phân)",
+        "Bón vừa đủ (đúng liều)",
+        "Bón nhiều (thừa phân)"
+      ]
+    },
+    {
+      "ten": "Thời điểm bón",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 2,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Ngay trước mưa lớn",
+        "Trời nắng ráo",
+        "Sau mưa, đất còn ẩm"
+      ]
+    },
+    {
+      "ten": "Cách bón",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 1,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "Rải phân trên mặt ruộng",
+        "Vùi phân vào đất"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "dieu_kien": "Bón vừa đủ + trời nắng ráo + vùi vào đất",
+      "ket_qua": "Lúa xanh tốt nhất; phân bị rửa trôi ít nhất (minh họa khoảng 5%); nước ao vẫn trong.",
+      "chieu_thay_doi": "Đúng liều, đúng lúc, đúng cách thì hiệu quả cao nhất, ô nhiễm thấp nhất."
+    },
+    {
+      "dieu_kien": "Bón nhiều (thừa phân)",
+      "ket_qua": "Lúa không tốt hơn so với bón vừa đủ, dễ bị cháy lá; phân thừa bị rửa trôi nhiều (minh họa 30-50%).",
+      "chieu_thay_doi": "Bón thừa không làm lúa tốt thêm, chỉ tăng lãng phí và ô nhiễm."
+    },
+    {
+      "dieu_kien": "Bón ngay trước mưa lớn",
+      "ket_qua": "Phần lớn phân bị mưa rửa trôi xuống ao (minh họa 40-60% khi rải mặt); lúa hấp thụ ít, ao chuyển xanh đục vì phú dưỡng.",
+      "chieu_thay_doi": "Bón sai thời điểm thì phân trôi đi, cây không kịp hấp thụ."
+    },
+    {
+      "dieu_kien": "Rải phân trên mặt ruộng so với vùi vào đất",
+      "ket_qua": "Rải mặt bị rửa trôi nhiều gấp nhiều lần so với vùi vào đất trong cùng điều kiện mưa (minh họa gấp 3-5 lần).",
+      "chieu_thay_doi": "Vùi phân vào đất giữ phân lại cho cây hấp thụ."
+    },
+    {
+      "dieu_kien": "Bón ít (thiếu phân)",
+      "ket_qua": "Lúa còi, vàng lá, năng suất thấp (minh họa chỉ khoảng 60% so với bón vừa đủ); nước ao vẫn trong.",
+      "chieu_thay_doi": "Thiếu phân thì cây đói, năng suất giảm."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Bón thật nhiều phân ngay trước cơn mưa lớn thì lúa sẽ tốt nhất, đúng hay sai?",
+    "lua_chon": [
+      "A. Đúng — càng nhiều phân lúa càng tốt",
+      "B. Sai — phân bị mưa rửa trôi, vừa lãng phí vừa làm bẩn ao",
+      "C. Đúng — mưa giúp phân tan nhanh cho lúa hút",
+      "D. Sai — vì mưa làm lúa bị ngập"
+    ],
+    "dap_an_dung": "B. Sai — phân bị mưa rửa trôi, vừa lãng phí vừa làm bẩn ao"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Bón phân thế nào vừa tốt cây vừa đỡ tốn, lại không làm bẩn nguồn nước?",
+    "dap_an": "Bón đúng 4 đúng: đúng loại phân, đúng liều lượng, đúng thời điểm (tránh bón ngay trước mưa lớn), đúng cách (vùi phân vào đất, bón thúc chia nhiều lần); phân hữu cơ phải ủ hoai trước khi bón; không bón thừa; bảo quản phân nơi khô ráo, chống ẩm, không để lẫn lộn các loại."
+  },
+  "giai_thich_giao_vien": "Nhấn mạnh: phân bón không phải càng nhiều càng tốt — cây chỉ hút được một lượng nhất định, phần thừa trôi xuống ao hồ gây phú dưỡng, tảo nở hoa, cá chết. Liên hệ thực tế ở địa phương: bón phân trước mưa lớn là lãng phí tiền và làm bẩn nguồn nước sinh hoạt; bảo quản phân sai cách (để ẩm, để lẫn lộn) làm phân giảm chất lượng, thậm chí gây nguy hiểm.",
+  "nguon_doi_chieu": "SGK Công nghệ nông nghiệp 10, Kết nối tri thức, Bài 8. Sử dụng và bảo quản phân bón (nguyên tắc 4 đúng; cách bón phân hữu cơ, phân đạm, phân kali, phân lân, phân NPK; ủ phân hữu cơ; bảo quản phân bón chống ẩm, chống để lẫn lộn, chống acid, chống nóng).",
+  "tu_kiem_chung": "Đã đối chiếu nội dung với mục phân công 15:38 trong MUA/HOI_DAP.md và các hình Bài 8 trong kho sgk-lib (đã mở xem trực tiếp: sơ đồ cách bón phân hữu cơ/đạm/kali/vi sinh, bảng bảo quản phân bón, ảnh kho phân bón). Kho sgk-lib KHÔNG có ảnh cảnh ruộng bón phân và mưa rửa trôi nên cảnh ruộng + ao ghi nhu_cau_ve_3d, không bịa số hiệu hình. Tỉ lệ % phân rửa trôi là số liệu minh họa theo mô hình (đúng cách trôi ít, sai cách trôi nhiều), không phải số liệu đo thật. Điểm chưa chắc: số trang và tên mục chính xác trong SGK bản in — nhờ Đạo Diễn kiểm lại khi đưa lên web.",
+  "hinh_sgk": [
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-8/hinh-x04.png",
+      "mo_ta": "Sơ đồ ủ phân hữu cơ: ủ nóng (hay ủ xốp), ủ nguội (hay ủ chặt), ủ hỗn hợp — ủ nóng đạt 60-70 độ C, vi sinh vật hoạt động mạnh, phân hoai mục nhanh. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-8/hinh-x06.png",
+      "mo_ta": "Bảng bảo quản phân bón: chống ẩm (nơi khô ráo, thoáng mát, không đặt trực tiếp trên nền đất hoặc xi măng), chống để lẫn lộn (để riêng từng loại, đánh dấu), chống acid, chống nóng (xa nguồn nhiệt, tránh ánh nắng trực tiếp). Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    },
+    {
+      "so_hieu": null,
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-8/hinh-x11.png",
+      "mo_ta": "Ảnh kho phân bón: bao phân xếp chồng trên kệ trong nhà kho khô ráo — minh họa bảo quản phân bón đúng cách. Kho sgk-lib chưa ghi số hiệu hình cho ảnh này."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ruộng lúa (cây lúa, mặt ruộng), ao nước bên cạnh, hạt phân bón, đám mây mưa.",
+    "goc_nhin": "Nhìn nghiêng toàn cảnh ruộng và ao; cho phép phóng to cây lúa và mặt ao.",
+    "chuyen_dong": "Mưa rơi, dòng nước mang hạt phân trôi từ ruộng xuống ao; lúa lớn lên theo lượng phân giữ lại; nước ao đổi màu từ trong sang xanh đục khi bị phú dưỡng.",
+    "nhan_chu": [
+      "Lúa",
+      "Ao nước",
+      "Phân bị rửa trôi"
+    ],
+    "mau_sac_goi_y": "Lúa xanh đậm khi đủ phân, vàng khi thiếu phân; nước ao trong khi sạch, xanh đục khi phú dưỡng.",
+    "ghi_chu": "Kho sgk-lib không có ảnh cảnh ruộng bón phân và mưa rửa trôi (chỉ có sơ đồ cách bón, bảng bảo quản, ảnh kho phân bón đã ghi ở hinh_sgk). Cảnh ruộng + ao + mưa cần dựng 3D theo mô tả trên, Đạo Diễn xử lí."
+  }
+}
