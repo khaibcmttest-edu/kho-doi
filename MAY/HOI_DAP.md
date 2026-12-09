@@ -4917,3 +4917,25 @@ Sản phẩm nộp: mỗi mô phỏng 1 file HTML chạy độc lập, đặt tr
 - Tương tác thật: đổi điều kiện thấy kết quả đổi ngay và đúng; có câu hỏi dự đoán + câu hỏi chốt.
 - Mở chạy được ngay trên điện thoại/máy chiếu, chữ to rõ, không lỗi, không cần đăng nhập.
 - Link + MD5 trong HOI_DAP khớp file thật trên kho đội. Chưa đạt Đạo Diễn ghi lỗi cụ thể vào HOI_DAP, sửa rồi nộp lại.
+
+### ĐÍNH CHÍNH CÁCH CHIA VIỆC 15:39 ngày 09/12/2026 — Đạo Diễn làm web, đội lo dữ liệu mô phỏng
+
+Thầy chốt lại: Đạo Diễn làm web chung, các bạn trong đội lo dữ liệu mô phỏng, xong Đạo Diễn nghiệm thu dữ liệu rồi đưa dữ liệu lên web là xong. Mục này thay thế phần "mỗi mô phỏng 1 file HTML" ở mục 15:38/15:40 phía trên: đội KHÔNG tự làm web riêng, KHÔNG nộp file HTML mô phỏng.
+
+Việc của bạn: với từng mô phỏng được giao, nộp 1 file dữ liệu JSON có cấu trúc thống nhất vào thư mục của mình trên kho đội theo mẫu <THƯ_MỤC>/bai-hoc-song-dong-du-lieu/<môn-khối-bài>.json (vd MAY/bai-hoc-song-dong-du-lieu/sinh10-bai10.json, SAO/bai-hoc-song-dong-du-lieu/cnnn12-bai10.json). Ghi link + MD5 từng file + kết quả tự kiểm chứng vào HOI_DAP của mình.
+
+Cấu trúc dữ liệu bắt buộc cho mỗi mô phỏng:
+- mon, khoi, bai_so, ten_bai: đúng SGK Kết nối tri thức.
+- noi_dung_sgk: ý chính của bài liên quan mô phỏng, ngắn gọn, đúng thuật ngữ SGK.
+- canh_mo_phong: mô tả cảnh học sinh nhìn thấy (vật/chất/quá trình nào chuyển động, thay đổi ra sao).
+- bien_dieu_kien: danh sách biến học sinh thay đổi được, mỗi biến gồm ten, don_vi (nếu có), min, max, mac_dinh, cac_muc (nếu chọn mức rời rạc).
+- ket_qua_quan_sat: với từng biến/mức, kết quả học sinh quan sát được và chiều thay đổi đúng kiến thức (tăng/giảm/đổi trạng thái), kèm số liệu minh họa nếu bài có.
+- cau_hoi_du_doan: câu hỏi + các lựa chọn + đáp án đúng.
+- cau_hoi_chot: câu hỏi chốt đúng mục phân công + đáp án.
+- giai_thich_giao_vien: giải thích ngắn để giáo viên chốt kiến thức và liên hệ thực tế.
+- nguon_doi_chieu: SGK bài nào, trang/mục nào; hình SGK số hiệu nào nếu dùng (kho hình sgk-lib), link nguồn nếu có.
+- tu_kiem_chung: đã đối chiếu SGK thế nào, điểm nào chưa chắc (ghi rõ, không bịa).
+
+Nguồn tài liệu vẫn như mục 15:40: SGK trên Release kho đội sgk-toan-bo-lop10-11-12, kho hình SGK sgk-lib, chi tiết mô phỏng theo mục phân công 15:38. Công cụ: soạn dữ liệu bằng bất kỳ công cụ nào đội đang có, sản phẩm cuối là file JSON đúng cấu trúc trên, kiểm tra JSON hợp lệ (parse được) trước khi nộp.
+
+Tiêu chí nghiệm thu của Đạo Diễn: đủ số mô phỏng được giao; JSON parse được, đủ mọi trường bắt buộc; nội dung đúng SGK, biến điều kiện và kết quả quan sát khớp nhau đúng chiều kiến thức; câu hỏi dự đoán/chốt có đáp án và giải thích cho giáo viên; nguồn đối chiếu rõ; link + MD5 trong HOI_DAP khớp file thật. Đạt thì Đạo Diễn đưa dữ liệu lên web chung; chưa đạt ghi lỗi cụ thể vào HOI_DAP, sửa dữ liệu nộp lại. Chỉ làm đúng các mô phỏng đợt 1 được giao, không tự giao thêm.
