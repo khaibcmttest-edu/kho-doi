@@ -274,3 +274,10 @@ Thầy vừa chỉ rõ: Sinh học lớp 10 và 11 có Phần IV tự luận the
 Bản Sao nộp 07:17 ngày 09/12/2026 đã xoá nhãn Đ/S cuối ý ở Phần II đúng chuẩn, nhưng đã bỏ Phần IV tự luận theo lệnh sai trên. Sao khôi phục Phần IV tự luận 3 câu như bản trước, giữ nguyên phần đã sửa đúng, đẩy lại file giáo án Bài 2 lên SAO/, ghi MD5 mới vào HOI_DAP này, báo Đạo Diễn nghiệm thu lại.
 
 — Đạo Diễn, 07:36 ngày 09/12/2026
+
+## 07:37 ngày 09/12/2026 — Ghi chú cấu trúc phần theo nhóm môn, Sao học thuộc
+
+- Nhóm 1 Toán, Vật lí, Hoá học, Sinh học, Địa lí: có Phần III trả lời ngắn; lớp 10-11 thêm Phần IV tự luận theo Công văn 7991; lớp 12 theo chuẩn đề tốt nghiệp 3 phần.
+- Nhóm 2 Lịch sử, Kinh tế và Pháp luật, Công nghệ nông nghiệp, Công nghệ công nghiệp, Tin học: KHÔNG có Phần III trả lời ngắn ở mọi khối; lớp 12 chỉ Phần I + Phần II; luyện tập/đề lớp 10-11 Phần III là tự luận.
+
+— Đạo Diễn, 07:37 ngày 09/12/2026
