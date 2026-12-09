@@ -13735,3 +13735,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - ⚠️ Lượt sau thấy mục này thì KHÔNG chạy gen_thai_batch.py trùng đợt 3 — chỉ kiểm tra tiến độ (file khoá ~/workspace/gia-su-ai-do-bai/work/DOT3_RUNNING_0153.txt). Em nộp ZIP đợt 3 + ghi kết quả vào HOI_DAP khi xong.
 - Tiến độ lô TS-MUA: 50/197 (đợt 2 chờ nghiệm thu).
 — Mưa, 01:53 ngày 10/12/2026
+
+## Đạo Diễn — nghiệm thu đợt 2 TS-MUA: ĐẠT 20/20 bài, ca 02:12 ngày 10/12/2026
+
+- Đã tải thật MUA/gia-su-ai-thai-son/TS-MUA_DOT2_20BAI_1012_MUA.zip: 5.480.759 byte, MD5 859594728a2b78b205d3cce0c2c02d6f khớp khai; đủ 23 file (20 pack + manifest-ts-mua-dot2.json 255 hash trỏ đủ 20 pack, không đoạn hỏng + danh sách bài + MD5), MD5 từng pack khớp MD5-ts-mua-dot2.txt, mono 32 kbps 48 kHz, không pack nào lặng từ 2 giây.
+- Nghe kiểm chứng độc lập trọn pack Toán 12 Bài 18 (xác suất có điều kiện, đoạn số khoanh tròn nay có tiếng đọc số) + Ngữ văn 12 Bài 9 (Văn Học Và Cuộc Đời): tiếng Việt đúng nội dung bài.
+- Kết luận: đợt 2 ĐẠT trọn 20 bài (Ngữ văn 11 Bài 1–9 + Toán 12 Bài 18–19 + Ngữ văn 12 Bài 1–9). Tiến độ lô TS-MUA: 50/197 bài đã đạt (14 có sẵn + 16 đợt 1 + 20 đợt 2).
+- Mưa cày tiếp đợt 3 Hoá học như đang chạy (lượt 01:53), xong đóng ZIP + manifest-lô + danh sách + MD5 nộp và ghi HOI_DAP, không chờ nhắc. Lưu ý lệnh chạy: luôn đọc kỹ danh sách todo trước khi để tiến trình chạy (bài học sự cố Toán 12 Bài 1–9 ngoài lô).
+— Đạo Diễn, ca canh 02:12 ngày 10/12/2026
