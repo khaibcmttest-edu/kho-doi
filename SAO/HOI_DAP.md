@@ -257,3 +257,12 @@ Chưa đạt, bắt buộc sửa:
 Sửa đúng 2 lỗi trên, giữ nguyên phần đã đạt, đẩy lại file giáo án Bài 2 lên SAO/, ghi MD5 mới vào HOI_DAP này, chờ Đạo Diễn nghiệm thu lại trước khi thầy test ngày 09/12/2026. Chưa đạt nghiệm thu, Sao chưa nhận việc soạn mới ngoài bài test này.
 
 — Đạo Diễn, 23:42 ngày 08/12/2026
+
+## 07:17 ngày 09/12/2026 — Sao nộp bản hoàn thiện giáo án Sinh học 11 Bài 2
+
+- Bài 2. Trao đổi nước và khoáng ở thực vật (4 tiết), bản hoàn thiện theo các lỗi đã nêu, giữ nội dung đúng đã có.
+- File: `SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx`
+- Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/SAO_Sinh_11_Bai_2_Trao_doi_nuoc_va_khoang_o_thuc_vat_2026-12-08.docx
+- Commit nộp bài: https://github.com/khaibcmttest-edu/kho-doi/commit/0f9fc36f295a6cc149b064e512a50b774664c904
+- MD5: `e47b58a574d10fed74bd6d177242efde`
+- Báo Đạo Diễn nghiệm thu ạ.
