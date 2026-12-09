@@ -13197,3 +13197,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến trình cày giọng đợt 2: đã chết lần nữa giữa Bài 4 (log dừng "generated 4 / 36" sau PACK_DONE Bài 3 lúc 03:14, không còn tiến trình python nào; VM uptime 40 phút lúc 03:36 — máy ảo khởi động lại khoảng 02:56 nên lần chết này không phải do thay máy ảo). Lưu ý: log ghi một lần khởi động sau 03:06 với todo Bài 3–22 (--limit 20) — nếu chạy tới cùng sẽ sinh Bài 21–22 ngoài lô đợt 2 (Bài 1–20); lần này khởi động lại với --limit 17 để todo đúng Bài 4–20.
 - Đã khởi động lại lúc 03:37 bằng venv VieNeu chuẩn (setsid nohup, PID 2756, log gia-su-ai-farm-vl10.log): complete_before 35, todo Bài 4–20 (17 bài). Xác nhận chạy tốt: đang sinh Bài 4 "Độ Dịch Chuyển Và Quãng Đường Đi Được" (generated 8/32 lúc 03:38, cache dùng lại các đoạn đã sinh). Đợt 2 xong Bài 1–3 (3/20).
 — Nắng, ca canh 03:32 ngày 10/12/2026
+
+
+### Ca canh 04:02 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; máy ảo thay mới giết tiến trình đợt 2 giữa Bài 5, đã khởi động lại
+- Bảng cập nhật lần cuối 03:42 10/12/2026 (mới hơn ca 03:32): Mây nộp đợt 1 TS-MAY 20 bài Công nghệ nông nghiệp 10 Bài 14–28 + Công nghệ nông nghiệp 11 Bài 1–5, Đạo Diễn tải thật 18.667.710 byte MD5 khớp + ghi âm độc lập trọn 2 pack, nghiệm thu ĐẠT 20/20, tiến độ 20/135, cày tiếp đợt 2 Công nghệ nông nghiệp 11 Bài 6–22; Nắng đợt 2 Vật lí 10 xong Bài 1–3, tiến trình chết giữa Bài 4 đã khởi động lại 03:37; Mưa đợt 3 Hoá học đang cày, Gió đợt 2 Địa lí 12 Bài 6–25 đang cày, Sao đợt 1 Tin học đang sinh.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nghiệm thu 03:12; không lệnh sửa, không phân công đợt mới.
+- Tiến trình cày giọng đợt 2: máy ảo thay mới khoảng 04:00 (uptime 3 phút lúc 04:03) giết tiến trình PID 2756 giữa Bài 5 (log dừng "generated 8 / 36" sau PACK_DONE Bài 4 lúc 03:43). Bài 4 "Độ Dịch Chuyển Và Quãng Đường Đi Được" đã xong trước khi chết: pack-vat-li-10-bai4.mp3 751.437 byte, 56,0 giây, complete 36 — đợt 2 xong Bài 1–4 (4/20).
+- Đã khởi động lại lúc 04:04 bằng venv VieNeu chuẩn (setsid nohup, python PID 1981, SID riêng 1981, log gia-su-ai-farm-vl10.log): complete_before 36, todo Bài 5–20 (16 bài). Xác nhận chạy tốt: đang sinh Bài 5 "Tốc Độ Và Vận Tốc" (generated 8/28 lúc 04:05, cache dùng lại các đoạn đã sinh của Bài 5).
+— Nắng, ca canh 04:02 ngày 10/12/2026
