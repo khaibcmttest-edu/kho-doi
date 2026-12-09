@@ -1,0 +1,116 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 12,
+  "bai_so": 16,
+  "ten_bai": "Thức ăn thuỷ sản",
+  "noi_dung_sgk": "Thức ăn thuỷ sản gồm 4 nhóm: thức ăn hỗn hợp, chất bổ sung, thức ăn tươi sống và nguyên liệu. Thành phần gồm nước và chất khô; chất khô có chất hữu cơ (protein, lipid, carbohydrate, vitamin) và chất vô cơ (khoáng đa lượng Ca, P, Mg, Na, Cl; khoáng vi lượng Fe, Cu, Mn, Zn). Thức ăn hỗn hợp chứa đầy đủ dinh dưỡng phù hợp từng loài, từng giai đoạn; chất bổ sung (vitamin, khoáng, amino acid) tăng giá trị dinh dưỡng, giúp tiêu hoá, hấp thu tốt hơn; thức ăn tươi sống thường giàu protein, hợp tính bắt mồi chủ động; nguyên liệu dùng phối chế thức ăn. Tỉ lệ protein trong thức ăn: cá quả 40%, cá rô phi giống 35%, cá rô phi thương phẩm 30%, tôm thẻ chân trắng 40%, cá chim vây vàng 43-46% (Bảng 16.1).",
+  "canh_mo_phong": "Ao cá với khay thức ăn viên, cá tranh ăn ở tầng mặt; bên cạnh là thanh tỉ lệ protein và cột tăng trưởng/độ bẩn nước (minh họa). Học sinh đổi tỉ lệ protein, lượng cho ăn và nhóm thức ăn, quan sát cá lớn nhanh/chậm và nước bẩn hay sạch.",
+  "bien_dieu_kien": [
+    {
+      "ten": "ti_le_protein",
+      "don_vi": "%",
+      "min": 20,
+      "max": 50,
+      "mac_dinh": 30,
+      "cac_muc": [
+        25,
+        30,
+        35,
+        40,
+        46
+      ]
+    },
+    {
+      "ten": "luong_cho_an",
+      "don_vi": "mức minh họa",
+      "min": 0,
+      "max": 3,
+      "mac_dinh": 1,
+      "cac_muc": [
+        "ít",
+        "vừa đủ",
+        "thừa nhiều"
+      ]
+    },
+    {
+      "ten": "nhom_thuc_an",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "thức ăn hỗn hợp",
+      "cac_muc": [
+        "thức ăn hỗn hợp",
+        "thức ăn tươi sống",
+        "thức ăn hỗn hợp + chất bổ sung"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "ti_le_protein",
+      "muc": "30% cho cá rô phi thương phẩm (đúng Bảng 16.1)",
+      "ket_qua": "Khẩu phần phù hợp loài và giai đoạn, cá tăng trưởng tốt (minh họa).",
+      "chieu_thay_doi": "protein đúng nhu cầu loài/giai đoạn thì tăng trưởng tốt"
+    },
+    {
+      "bien": "ti_le_protein",
+      "muc": "25% cho cá rô phi thương phẩm (thấp hơn Bảng 16.1)",
+      "ket_qua": "Minh họa: thiếu protein so với nhu cầu, cá lớn chậm hơn.",
+      "chieu_thay_doi": "protein thấp hơn nhu cầu thì tăng trưởng giảm"
+    },
+    {
+      "bien": "luong_cho_an",
+      "muc": "thừa nhiều",
+      "ket_qua": "Minh họa: thức ăn dư lắng đáy, nước đục/bẩn dần, cá không lớn nhanh hơn tương ứng.",
+      "chieu_thay_doi": "cho ăn thừa làm nước bẩn tăng, hiệu quả tăng trưởng không tăng tương ứng"
+    },
+    {
+      "bien": "nhom_thuc_an",
+      "muc": "thức ăn hỗn hợp + chất bổ sung",
+      "ket_qua": "Vitamin, khoáng, amino acid giúp tăng giá trị dinh dưỡng, tiêu hoá và hấp thu tốt hơn.",
+      "chieu_thay_doi": "thêm chất bổ sung cải thiện hấp thu dinh dưỡng"
+    },
+    {
+      "bien": "nhom_thuc_an",
+      "muc": "thức ăn tươi sống",
+      "ket_qua": "Giàu protein, phù hợp loài bắt mồi chủ động như giun quế, sinh vật phù du, tảo xanh là ví dụ trong SGK.",
+      "chieu_thay_doi": "thức ăn tươi sống kích thích bắt mồi chủ động"
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Cá rô phi thương phẩm cần tỉ lệ protein trong thức ăn khoảng bao nhiêu theo SGK?",
+    "lua_chon": [
+      "A. 20%",
+      "B. 30%",
+      "C. 40%",
+      "D. 46%"
+    ],
+    "dap_an_dung": "B"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Cho ăn thế nào cá lớn nhanh ít bẩn ao?",
+    "dap_an": "Chọn thức ăn hỗn hợp có tỉ lệ protein đúng loài và giai đoạn (ví dụ cá rô phi thương phẩm 30%, cá rô phi giống 35%), bổ sung vitamin/khoáng/amino acid khi cần, và cho lượng vừa đủ để cá ăn hết, tránh dư thừa làm bẩn nước. Protein cao hơn nhu cầu hoặc cho ăn thừa không giúp cá lớn nhanh tương ứng mà làm ô nhiễm ao (phần lượng ăn là minh họa mô phỏng)."
+  },
+  "giai_thich_giao_vien": "Chốt: khẩu phần xây dựng theo loài và giai đoạn sinh trưởng; 4 nhóm thức ăn có vai trò khác nhau, không nhóm nào thay thế hoàn toàn các nhóm còn lại.",
+  "nguon_doi_chieu": "SGK Công nghệ 12 - Lâm nghiệp - Thuỷ sản (Kết nối tri thức), Bài 16 trang 82-84: khái niệm và 4 nhóm tr.82, thành phần dinh dưỡng + Hình 16.3 + Bảng 16.1 tr.83, Bảng 16.2 vai trò các nhóm tr.84.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 16.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-16/hinh-16.1.png",
+      "mo_ta": "Thức ăn viên cho cá"
+    },
+    {
+      "so_hieu": "Hình 16.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-16/hinh-16.3-6.png",
+      "mo_ta": "Sơ đồ thành phần dinh dưỡng trong thức ăn thuỷ sản (mã hình trong kho sgk-lib ghi figureOrig 16.3)"
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ao cá, viên thức ăn nổi trên mặt nước, đàn cá tranh ăn, cột tăng trưởng",
+    "goc_nhin": "Ngang ao thấy mặt nước và đáy ao",
+    "chuyen_dong": "Viên thức ăn rơi xuống, cá đớp ăn; viên dư lắng đáy khi cho ăn thừa, nước đục dần; cá to dần theo mức tăng trưởng minh họa",
+    "nhan_chu": "Protein (%), lượng cho ăn, tăng trưởng (minh họa), độ bẩn nước (minh họa)",
+    "mau_sac_goi_y": "Nước xanh nhạt khi sạch, nâu đục khi bẩn"
+  },
+  "tu_kiem_chung": "Đã đối chiếu SGK Bài 16 tr.82-84. Lưu ý: SGK bài này không nói viên nổi/chìm hay kĩ thuật cho ăn; mô phỏng chỉ dùng viên thức ăn theo Hình 16.1 và ghi lượng cho ăn/tăng trưởng/độ bẩn là minh họa, số protein lấy nguyên Bảng 16.1."
+}
