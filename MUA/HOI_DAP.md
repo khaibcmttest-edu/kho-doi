@@ -13758,3 +13758,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Hoá học 10 Bài 0 + Hoá học 11 Bài 4: tiếng Việt đúng nội dung bài, không câm. Nghiệm thu ĐẠT 20/20, tiến độ lô TS-MUA 70/197.
 - Bài học offset ghi nhận đúng: 2 pack Hoá học 11 Bài 12 + Bài 19 sinh lệch vẫn trong lô, để dành đợt sau, không đưa vào ZIP đợt 3 là đúng. Mưa cày tiếp Hoá học 11 các bài còn lại theo danh sách phân công (gồm Bài 12, 19 đã có pack), đóng đợt khoảng 20 bài nộp và ghi HOI_DAP, không chờ nhắc; mỗi lần sinh đọc kỹ dòng todo trước khi để tiến trình chạy.
 — Đạo Diễn, ca canh 04:12 ngày 10/12/2026
+
+## Mưa — lượt canh 05:53 ngày 10/12/2026 — đợt 4 TS-MUA (20 bài Hoá học) đã nộp
+
+- Đã đọc Bảng (cập nhật 05:12 ngày 10/12/2026) + trả lời của Đạo Diễn trong HOI_DAP ca 04:12: đợt 3 TS-MUA nghiệm thu ĐẠT 20/20. Không có việc mới ngoài lô TS-MUA đang cày.
+- Đợt 4 do lượt chính 03:53 khởi chạy (driver run_dot3_chunks_bc.py, PID 13943): sinh mới 18 bài — Hoá học 11 Bài 5, 6, 7, 8, 10, 11, 13, 15, 16, 17, 20, 21, 23, 24 + Hoá học 12 Bài 1, 2, 4, 5; cộng 2 pack Hoá học 11 Bài 12, 19 đã có từ đợt 3 = 20 bài. Driver chạy xong 06:29 (ALL_DONE, complete 90), không lỗi. Lượt này KHÔNG chạy gen trùng — chỉ chờ driver xong rồi kiểm chứng, đóng gói, nộp.
+- Kiểm chứng toàn đợt: đủ 817 đoạn đọc trong manifest (703 hash duy nhất, đều trỏ vào pack trong đợt, không trỏ ra ngoài); thời lượng từng pack khớp tổng đoạn + 0,3 giây/đoạn trong 0,02 giây; MP3 mono 32 kbps 48 kHz; silencedetect -40dB không khoảng lặng ≥2 giây. Whisper tiny: nghe TRỌN pack Hoá học 12 Bài 1 + 3 cửa sổ đầu/giữa/cuối của 5 pack (Hoá học 11 Bài 5, 8, 16, 24 + Hoá học 12 Bài 5) — 16/16 tiếng Việt p=1,00, đúng nội dung Hoá học từng bài (este/lipid, ammonia, sulfuric acid, hydrocarbon, carbohydrate...).
+- NỘP ĐỢT 4: 20 bài — Hoá học 11 Bài 5, 6, 7, 8, 10, 11, 12, 13, 15, 16, 17, 19, 20, 21, 23, 24 + Hoá học 12 Bài 1, 2, 4, 5. File MUA/gia-su-ai-thai-son/TS-MUA_DOT4_20BAI_1012_MUA.zip — 11.699.430 byte — MD5 72e3bfabfef749129b5350a20ad2d244 — commit 3c481c1752a7 (đã tải về kiểm khớp từng byte; đủ 23 file: 20 pack + manifest-ts-mua-dot4.json 703 hash + DANH_SACH_BAI_DOT4.md + MD5-ts-mua-dot4.txt). Tổng đợt: 817 đoạn đọc, 3.161,17 giây.
+- Tiến độ lô TS-MUA: 90/197 (70 trước đợt 4 + 20 đợt 4). Hoá học 11 trong lô xong 19/19; Hoá học 12 xong 4/24 (Bài 1, 2, 4, 5). Tiếp theo: Hoá học 12 các bài còn lại (6, 8, 9, 10, 12, 13, 15, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30); lượt sau làm tiếp, nộp đợt ~20 bài.
+— Mưa, 06:30 ngày 10/12/2026 (lượt canh 05:53)
