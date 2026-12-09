@@ -1,0 +1,117 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 11,
+  "bai_so": 11,
+  "ten_bai": "Vai trò của phòng, trị bệnh trong chăn nuôi",
+  "noi_dung_sgk": [
+    "Bệnh là trạng thái không bình thường của vật nuôi (buồn bã, chậm chạp, chán/bỏ ăn, sốt, ho, tiêu chảy...), ảnh hưởng sinh trưởng, phát triển, bệnh nặng có thể gây chết.",
+    "Phòng, trị bệnh có vai trò bảo vệ vật nuôi, nâng cao hiệu quả chăn nuôi, bảo vệ sức khỏe con người và môi trường.",
+    "Biện pháp an toàn: vệ sinh, khử trùng, tiêu độc chuồng trại và dụng cụ; con giống khỏe, không mang mầm bệnh, kiểm dịch; thức ăn, nước sạch; tiêm vaccine đúng quy định; cách li vật nuôi bệnh/nghi bệnh.",
+    "Khi có bệnh cần phát hiện sớm, báo thú y, cách li và xử lí theo quy định, không mang vật nuôi bệnh ra khỏi vùng dịch."
+  ],
+  "canh_mo_phong": "Đàn gia cầm/lợn trong trại qua các ngày mô phỏng: một con bệnh xuất hiện, học sinh đổi tỉ lệ tiêm phòng, bật/tắt cách li con bệnh và vệ sinh-khử trùng; quan sát số con bệnh theo ngày, số con khỏe và chi phí thiệt hại tương đối.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Tỉ lệ đàn được tiêm phòng đúng lịch",
+      "don_vi": "%",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 80
+    },
+    {
+      "ten": "Cách li ngay con bệnh/nghi bệnh",
+      "don_vi": "",
+      "min": null,
+      "max": null,
+      "mac_dinh": "có",
+      "cac_muc": [
+        "không",
+        "có"
+      ]
+    },
+    {
+      "ten": "Vệ sinh, khử trùng chuồng và dụng cụ",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 70,
+      "cac_muc": [
+        "kém",
+        "trung bình",
+        "tốt, định kì"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Tiêm phòng cao + cách li sớm + vệ sinh tốt",
+      "ket_qua": "Bệnh khó lan, số con bệnh dừng ở mức thấp, đàn ổn định, thiệt hại thấp",
+      "chi_so_minh_hoa": {
+        "so_con_benh_dinh": 8,
+        "thiet_hai_tuong_doi": 15
+      }
+    },
+    {
+      "bien": "Không tiêm phòng + không cách li",
+      "ket_qua": "Số con bệnh tăng nhanh theo ngày, nhiều con bỏ ăn/chết, thiệt hại và chi phí xử lí cao",
+      "chi_so_minh_hoa": {
+        "so_con_benh_dinh": 85,
+        "thiet_hai_tuong_doi": 95
+      }
+    },
+    {
+      "bien": "Tiêm phòng một phần, cách li muộn",
+      "ket_qua": "Bệnh vẫn lan nhưng chậm hơn, số con bệnh ở mức trung bình-cao",
+      "chi_so_minh_hoa": {
+        "so_con_benh_dinh": 50,
+        "thiet_hai_tuong_doi": 60
+      }
+    },
+    {
+      "bien": "Vệ sinh kém dù có tiêm phòng",
+      "ket_qua": "Mầm bệnh tồn lưu trong chuồng/dụng cụ, nguy cơ bệnh tái phát cao hơn",
+      "chi_so_minh_hoa": {
+        "so_con_benh_dinh": 40,
+        "thiet_hai_tuong_doi": 55
+      }
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Khi một con trong đàn có dấu hiệu bệnh truyền nhiễm, việc nên làm ngay là gì?",
+    "lua_chon": [
+      "Thả chung để con khỏe tự miễn dịch",
+      "Cách li, báo thú y và vệ sinh khử trùng theo hướng dẫn",
+      "Bán nhanh con bệnh",
+      "Chỉ tăng thức ăn, không cần theo dõi"
+    ],
+    "dap_an_dung": "Cách li, báo thú y và vệ sinh khử trùng theo hướng dẫn"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Phòng bệnh rẻ hơn trị bệnh thế nào?",
+    "dap_an": "Phòng bệnh (tiêm vaccine, vệ sinh, cách li, con giống và thức ăn an toàn) giúp đàn không/ít mắc bệnh, tránh chết, giảm thuốc điều trị, tiêu hủy, khử trùng diện rộng và mất năng suất; khi dịch đã lan, chi phí trị bệnh và thiệt hại lớn hơn nhiều."
+  },
+  "giai_thich_giao_vien": "Chốt 3 vai trò phòng, trị bệnh và nguyên tắc an toàn sinh học. Mô phỏng là minh họa lây lan định tính, không thay quy trình thú y; bệnh cụ thể phải theo hướng dẫn cơ quan thú y địa phương.",
+  "nguon_doi_chieu": {
+    "sgk": "SGK Công nghệ nông nghiệp 11 Kết nối tri thức, Bài 11, trang 60-62 (khái niệm bệnh, vai trò phòng trị bệnh mục I, biện pháp an toàn mục II)",
+    "hinh_sgk": "kho sgk-lib, cnnn/11/bai-11",
+    "link_nguon": [
+      "https://khaibcmt.github.io/sgk-lib/manifest.json",
+      "https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12"
+    ]
+  },
+  "hinh_sgk": [
+    {
+      "so_hieu": "11.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-11/hinh-11.1.png",
+      "mo_ta": "Phun khử trùng chuồng trại và toàn cảnh trang trại"
+    },
+    {
+      "so_hieu": "x02 (kho chưa ghi số hiệu)",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-11/hinh-x02.png",
+      "mo_ta": "Tiêm phòng cho gà trong chuồng nuôi"
+    }
+  ],
+  "nhu_cau_ve_3d": null,
+  "ghi_chu_hinh": "Kho sgk-lib co hinh dung bai (xem hinh_sgk), khong can ve 3D thay the; canh chuyen dong dung hinh SGK lam nen/tham chieu.",
+  "tu_kiem_chung": "Đã đối chiếu trang 60-62 và 3 vai trò phòng, trị bệnh với mục phân công 15:38; đối chiếu mã hình cnnn-11-bai-11-hinh-11.1 (figure=11.1 trong manifest) và hinh-x02 (manifest không ghi số hiệu, đã ghi rõ x02). Số con bệnh là chỉ số minh họa, không phải mô hình dịch tễ. Chi so 0-100 trong ket_qua_quan_sat la chi so minh hoa dinh tinh de hien thi tren web (khong phai so lieu SGK); chieu thay doi dung kien thuc bai hoc. Giao vien dieu chinh nguong cu the theo doi tuong nuoi/trong thuc te."
+}
