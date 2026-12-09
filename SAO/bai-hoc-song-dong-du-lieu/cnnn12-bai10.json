@@ -1,0 +1,163 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 12,
+  "bai_so": 10,
+  "ten_bai": "Giới thiệu về môi trường nuôi thuỷ sản",
+  "noi_dung_sgk": "Môi trường nuôi cần yêu cầu thuỷ lí, thuỷ hoá, thuỷ sinh phù hợp. Cá rô phi: nhiệt độ thích hợp 25-30 °C (giới hạn 10-39 °C), độ mặn thích hợp 0-5‰. Độ trong thích hợp của hầu hết cá 20-30 cm, tôm 30-45 cm. Tôm thích hợp pH 6,5-8,5; NH3 cho phép nhỏ hơn 0,5 mg/L; oxygen hoà tan thích hợp khoảng 3 mg/L với tôm, 4-5 mg/L với cá. Thời tiết, mưa bão, tính lưu động của nước và mật độ nuôi ảnh hưởng môi trường; nước đứng dễ ô nhiễm, cần sục khí/quạt nước/thay nước.",
+  "canh_mo_phong": "Ao nuôi cá rô phi nhìn cắt ngang: cá bơi theo đàn, quạt nước, tảo lục, đồng hồ oxygen hoà tan/pH/nhiệt độ/độ mặn. Học sinh đổi thời điểm trong ngày và thời tiết, cá đổi vị trí bơi (giữa nước, nổi đầu, bơi lờ đờ) và màu nước đổi theo điều kiện.",
+  "bien_dieu_kien": [
+    {
+      "ten": "thoi_diem_trong_ngay",
+      "don_vi": "giờ",
+      "min": 5,
+      "max": 18,
+      "mac_dinh": 9,
+      "cac_muc": [
+        "5 giờ sáng",
+        "9 giờ sáng",
+        "14 giờ chiều",
+        "18 giờ chiều"
+      ]
+    },
+    {
+      "ten": "thoi_tiet",
+      "don_vi": null,
+      "min": null,
+      "max": null,
+      "mac_dinh": "nắng nhẹ",
+      "cac_muc": [
+        "nắng nhẹ",
+        "nắng gắt",
+        "mưa lớn"
+      ]
+    },
+    {
+      "ten": "oxygen_hoa_tan",
+      "don_vi": "mg/L",
+      "min": 1,
+      "max": 7,
+      "mac_dinh": 4.5,
+      "cac_muc": [
+        2,
+        3,
+        4.5,
+        6
+      ]
+    },
+    {
+      "ten": "ph_nuoc",
+      "don_vi": "pH",
+      "min": 5,
+      "max": 10,
+      "mac_dinh": 7.5,
+      "cac_muc": [
+        5.5,
+        7.5,
+        9.5
+      ]
+    },
+    {
+      "ten": "do_man",
+      "don_vi": "‰",
+      "min": 0,
+      "max": 20,
+      "mac_dinh": 2,
+      "cac_muc": [
+        2,
+        10,
+        20
+      ]
+    },
+    {
+      "ten": "nhiet_do_nuoc",
+      "don_vi": "°C",
+      "min": 15,
+      "max": 38,
+      "mac_dinh": 28,
+      "cac_muc": [
+        20,
+        28,
+        36
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "oxygen_hoa_tan",
+      "muc": "2 mg/L (dưới khoảng thích hợp 4-5 mg/L của cá)",
+      "ket_qua": "Cá nổi đầu, tập trung tầng mặt, bơi lờ đờ; kéo dài cá có thể chết.",
+      "chieu_thay_doi": "oxygen giảm thì cá càng nổi đầu"
+    },
+    {
+      "bien": "oxygen_hoa_tan",
+      "muc": "4,5 mg/L",
+      "ket_qua": "Cá bơi đều trong nước, bắt mồi bình thường.",
+      "chieu_thay_doi": "oxygen về khoảng thích hợp thì cá ổn định"
+    },
+    {
+      "bien": "thoi_diem_trong_ngay + thoi_tiet",
+      "muc": "5 giờ sáng hoặc mưa lớn, trời âm u",
+      "ket_qua": "Minh họa: quang hợp yếu, oxygen hoà tan có xu hướng giảm, cá dễ nổi đầu hơn buổi sáng nắng nhẹ. Đây là chiều minh họa mô phỏng, SGK chỉ nêu thời tiết/mưa bão ảnh hưởng oxygen và độ trong.",
+      "chieu_thay_doi": "sáng sớm/mưa lớn thì nguy cơ thiếu oxygen tăng"
+    },
+    {
+      "bien": "ph_nuoc",
+      "muc": "5,5 hoặc 9,5",
+      "ket_qua": "pH quá thấp hoặc quá cao đều ảnh hưởng sinh trưởng, phát triển; cá giảm ăn, bơi bất thường (minh họa).",
+      "chieu_thay_doi": "pH càng lệch xa khoảng phù hợp càng bất lợi"
+    },
+    {
+      "bien": "do_man",
+      "muc": "10-20‰ với cá rô phi (thích hợp 0-5‰)",
+      "ket_qua": "Độ mặn không phù hợp ảnh hưởng sinh trưởng, phát triển của cá rô phi.",
+      "chieu_thay_doi": "độ mặn vượt khoảng thích hợp thì cá càng bất lợi"
+    },
+    {
+      "bien": "nhiet_do_nuoc",
+      "muc": "36 °C (trên khoảng thích hợp 25-30 °C của cá rô phi)",
+      "ket_qua": "Cá là động vật biến nhiệt nên hô hấp, tiêu hoá, sinh sản bị ảnh hưởng khi nhiệt độ ngoài khoảng thích hợp.",
+      "chieu_thay_doi": "nhiệt độ lệch khoảng thích hợp thì hoạt động sống càng bị ảnh hưởng"
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Sáng sớm sau đêm mưa lớn, cá trong ao nổi đầu hàng loạt. Nguyên nhân đáng ngờ nhất là gì?",
+    "lua_chon": [
+      "A. Oxygen hoà tan trong nước thấp",
+      "B. Nước quá trong",
+      "C. Cá đói nên lên mặt nước xin ăn",
+      "D. Độ mặn tăng cao"
+    ],
+    "dap_an_dung": "A"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Chỉ tiêu nào nguy hiểm nhất cho cá?",
+    "dap_an": "Oxygen hoà tan thấp là nguy hiểm cấp tính nhất trong mô phỏng: cá cần oxygen để hô hấp, thiếu oxygen cá nổi đầu và có thể chết nhanh; các chỉ tiêu khác lệch khoảng thích hợp cũng gây hại nhưng thường biểu hiện chậm hơn. Cần sục khí/quạt nước ngay khi cá nổi đầu."
+  },
+  "giai_thich_giao_vien": "Chốt: giữ các chỉ tiêu trong khoảng thích hợp của loài (cá rô phi 25-30 °C, độ mặn 0-5‰, oxygen 4-5 mg/L, NH3 nhỏ hơn 0,5 mg/L, độ trong 20-30 cm). Thấy cá nổi đầu phải nghĩ thiếu oxygen trước và bổ sung oxygen bằng sục khí, quạt nước.",
+  "nguon_doi_chieu": "SGK Công nghệ 12 - Lâm nghiệp - Thuỷ sản (Kết nối tri thức), Bài 10 trang 52-57: Bảng 10.1 nhiệt độ, độ trong/màu nước tr.53, pH/NH3 tr.53, Bảng 10.2 độ mặn và oxygen hoà tan tr.54, thời tiết/quy trình nuôi tr.57. Hình SGK 10.1, 10.2, 10.5.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 10.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-10/hinh-10.1.png",
+      "mo_ta": "Môi trường nước ao nuôi thuỷ sản (cảnh ao nền)"
+    },
+    {
+      "so_hieu": "Hình 10.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-10/hinh-10.1-8.png",
+      "mo_ta": "Màu nước ao nuôi nâu vàng và xanh lục (mã hình trong kho sgk-lib ghi figureOrig 10.1)"
+    },
+    {
+      "so_hieu": "Hình 10.5",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/12/bai-10/hinh-10.1-5.png",
+      "mo_ta": "Máy quạt nước sục khí trong ao nuôi (mã hình trong kho sgk-lib ghi figureOrig 10.1)"
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Ao nuôi cắt ngang, đàn cá rô phi, quạt nước, tảo lục",
+    "goc_nhin": "Ngang ao, thấy tầng mặt và tầng giữa; không cần xoay tự do",
+    "chuyen_dong": "Cá bơi giữa nước khi oxygen đủ, nổi đầu tầng mặt khi oxygen thấp; quạt nước quay tạo bọt; mưa rơi và mây che khi chọn mưa lớn",
+    "nhan_chu": "Oxygen hoà tan (mg/L), pH, nhiệt độ (°C), độ mặn (‰)",
+    "mau_sac_goi_y": "Nước xanh nõn chuối khi phù hợp, xanh rêu/đục khi bất lợi"
+  },
+  "tu_kiem_chung": "Đã đối chiếu trực tiếp SGK Bài 10 tr.52-57 (bản PDF trong kho đội): mọi khoảng số liệu lấy nguyên Bảng 10.1, 10.2 và tr.53-54. Điểm chưa chắc: kho sgk-lib gán figureOrig 10.1 cho nhiều ảnh khác nhau nên số hiệu Hình 10.2/10.5 ghi theo SGK, đường dẫn ghi theo manifest; Đạo Diễn đối chiếu lại mã hình khi đưa lên web. Chiều thay đổi theo thời điểm trong ngày là minh họa mô phỏng, đã ghi rõ không phải số liệu SGK."
+}
