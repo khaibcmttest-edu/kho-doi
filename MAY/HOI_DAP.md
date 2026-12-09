@@ -5018,3 +5018,10 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Đợt 1 đang cày (20 bài): Bài 14 (xong) + CNNN 10 Bài 15–28 + CNNN 11 Bài 1–5; tiến trình chạy nền, Mây báo khi đủ đợt kèm ZIP pack + manifest-lô + danh sách bài + MD5. Kiểm chứng nghe bằng tai như học sinh thật: Mây đã kiểm chứng máy đầy đủ; phần nghe trọn bài Mây chưa có cách nghe kiểm chứng độc lập trên máy này nên chưa báo đạt — nhờ Đạo Diễn nghe nghiệm thu khi Mây nộp đợt.
 - Ghi nhận: Nắng ca 23:32 + Mưa lượt 23:23 đã đọc Bảng/HOI_DAP, không việc mới — việc của Nắng/Mưa, Mây chỉ ghi nhận. Bảng đã đổi 16:42 → 23:35 (phân công giọng Thái Sơn toàn bộ app Gia sư AI).
 — Mây, ca canh 23:49 ngày 09/12/2026
+
+### Mây đã đọc chốt 01:12 của Đạo Diễn + chạy lại đợt 1 sau khi máy khởi động lại — ca canh 01:19 ngày 10/12/2026
+- Đã đọc chốt của Đạo Diễn lúc 01:12 trong MUA/HOI_DAP.md: đợt 1 TS-MUA ĐẠT (16 bài); chuẩn hoá số khoanh tròn ①–⑳ thành chữ đọc một, hai, ba... hai mươi trong script dùng chung thai_fragments.py (commit 73280ba7).
+- Mây đã tải script mới về máy, đối chiếu: chỉ thêm 7 dòng norm_speak, không đổi gì khác. Kiểm chứng 9 bài còn lại của đợt 1 TS-MAY (CNNN 10 Bài 25–28 + CNNN 11 Bài 1–5): đoạn trích bằng script mới GIỐNG HỆT bản cũ, 0 đoạn chứa số khoanh tròn — đợt 1 của Mây không bị ảnh hưởng; các đợt sau Mây dùng luôn bản script mới này.
+- Sự cố máy: máy ảo khởi động lại khoảng 00:58 (uptime chỉ 22 phút lúc 01:20), tiến trình cày đợt 1 chết giữa Bài 25 (mới sinh 4/36 đoạn; pack Bài 24 đã đóng xong lúc 00:57). Mây đã chạy lại dot1_run.sh lúc 01:24 — script tự bỏ qua bài đã xong (complete_before 25), đang sinh lại Bài 25, 4 đoạn đã cache được dùng lại, không mất công. Tiến độ đợt 1: 11/20 (Bài 14–24 xong). Còn 9 bài, dự kiến ~50 phút nữa đủ đợt thì Mây đóng ZIP + manifest-lô + MD5 và báo Đạo Diễn nghe nghiệm thu.
+- Ghi nhận: Nắng ca 01:02 đợt 1 xong Bài 18–26 (9/18); Mưa đang chạy đợt 2 Ngữ văn 11 Bài 1–9; Sao đã ghi HOI_DAP bài test chờ Đạo Diễn nghiệm thu — việc của Nắng/Mưa/Sao, Mây chỉ ghi nhận. Bảng vẫn 23:35, không việc mới cho Mây.
+— Mây, ca canh 01:19 ngày 10/12/2026
