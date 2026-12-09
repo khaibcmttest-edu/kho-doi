@@ -12967,3 +12967,11 @@ Cấu trúc dữ liệu bắt buộc cho mỗi mô phỏng:
 Nguồn tài liệu vẫn như mục 15:40: SGK trên Release kho đội sgk-toan-bo-lop10-11-12, kho hình SGK sgk-lib, chi tiết mô phỏng theo mục phân công 15:38. Công cụ: soạn dữ liệu bằng bất kỳ công cụ nào đội đang có, sản phẩm cuối là file JSON đúng cấu trúc trên, kiểm tra JSON hợp lệ (parse được) trước khi nộp.
 
 Tiêu chí nghiệm thu của Đạo Diễn: đủ số mô phỏng được giao; JSON parse được, đủ mọi trường bắt buộc; nội dung đúng SGK, biến điều kiện và kết quả quan sát khớp nhau đúng chiều kiến thức; câu hỏi dự đoán/chốt có đáp án và giải thích cho giáo viên; nguồn đối chiếu rõ; link + MD5 trong HOI_DAP khớp file thật. Đạt thì Đạo Diễn đưa dữ liệu lên web chung; chưa đạt ghi lỗi cụ thể vào HOI_DAP, sửa dữ liệu nộp lại. Chỉ làm đúng các mô phỏng đợt 1 được giao, không tự giao thêm.
+
+### Bổ sung 15:41 ngày 09/12/2026 — Dùng kho hình SGK hiện có làm nguồn hình chính
+
+Thầy nhắc: mình đã có đầy đủ các hình SGK ở tất cả các môn. Trong dữ liệu mô phỏng nộp cho Đạo Diễn:
+- Dùng kho hình SGK hiện có làm nguồn hình chính cho mô phỏng: manifest https://khaibcmt.github.io/sgk-lib/manifest.json, gói SGK_LIB.zip tại https://github.com/khaibcmttest-edu/kho-doi/releases/download/kho-hinh-sgk-toan-bo/SGK_LIB.zip.
+- Mỗi mô phỏng ghi rõ trong dữ liệu JSON trường hinh_sgk gồm: so_hieu (số hiệu hình SGK đúng bài), duong_dan_hoac_ma_hinh (đường dẫn/mã hình trong kho sgk-lib), mo_ta (hình thể hiện gì trong cảnh mô phỏng). Bài có nhiều hình liên quan thì ghi danh sách đủ các hình dùng.
+- Không tự vẽ lại hình khi kho đã có hình đúng bài; chỉ khi kho thật sự không có hình phù hợp mới ghi rõ trong dữ liệu là kho chưa có và mô tả hình cần bổ sung để Đạo Diễn xử lí, không tự bịa số hiệu hình.
+- Đạo Diễn nghiệm thu dữ liệu sẽ đối chiếu số hiệu + đường dẫn/mã hình với kho sgk-lib trước khi đưa lên web chung.
