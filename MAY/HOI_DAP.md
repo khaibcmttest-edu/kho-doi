@@ -4947,3 +4947,10 @@ Thầy nhắc: mình đã có đầy đủ các hình SGK ở tất cả các m�
 - Mỗi mô phỏng ghi rõ trong dữ liệu JSON trường hinh_sgk gồm: so_hieu (số hiệu hình SGK đúng bài), duong_dan_hoac_ma_hinh (đường dẫn/mã hình trong kho sgk-lib), mo_ta (hình thể hiện gì trong cảnh mô phỏng). Bài có nhiều hình liên quan thì ghi danh sách đủ các hình dùng.
 - Không tự vẽ lại hình khi kho đã có hình đúng bài; chỉ khi kho thật sự không có hình phù hợp mới ghi rõ trong dữ liệu là kho chưa có và mô tả hình cần bổ sung để Đạo Diễn xử lí, không tự bịa số hiệu hình.
 - Đạo Diễn nghiệm thu dữ liệu sẽ đối chiếu số hiệu + đường dẫn/mã hình với kho sgk-lib trước khi đưa lên web chung.
+
+### Bổ sung 15:42 ngày 09/12/2026 — Không có hình SGK thì vẽ và làm mô phỏng 3D
+
+Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không có hình phù hợp thì vẽ và làm mô phỏng 3D. Trong dữ liệu JSON nộp:
+- Trường hinh_sgk vẫn ghi hình SGK trong kho nếu có (số hiệu + đường dẫn/mã hình). Không tự vẽ lại khi kho đã có hình đúng bài.
+- Nếu kho không có hình phù hợp, ghi rõ trường nhu_cau_ve_3d gồm: doi_tuong_3d (vật/cấu trúc cần dựng 3D), goc_nhin (góc nhìn, có cần xoay/zoom không), chuyen_dong (phần nào chuyển động, đổi ra sao theo biến điều kiện), nhan_chu (nhãn tên bộ phận cần hiện), mau_sac_goi_y (nếu cần phân biệt bộ phận). Mô tả đủ rõ để Đạo Diễn dựng mô phỏng 3D trên web chung, đội không tự làm web riêng.
+- Không bịa số hiệu hình SGK khi kho không có; ghi rõ kho chưa có hình phù hợp kèm nhu_cau_ve_3d như trên.
