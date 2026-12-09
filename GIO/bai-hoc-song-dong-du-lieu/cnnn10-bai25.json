@@ -1,0 +1,156 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 10,
+  "bai_so": 25,
+  "ten_bai": "Công nghệ trồng cây không dùng đất",
+  "noi_dung_sgk": [
+    "Trồng cây không dùng đất thay đất bằng dung dịch dinh dưỡng hoặc dung dịch kết hợp giá thể; hai hình thức chính là thủy canh và khí canh.",
+    "Dung dịch dinh dưỡng cung cấp nước và nguyên tố khoáng đa lượng (N, P, K, Ca, Mg, S) và vi lượng (Fe, B, Mn, Zn, Cu, Mo...) cho rễ.",
+    "Thủy canh hồi lưu bơm tuần hoàn dung dịch tới rễ rồi thu hồi phần dư, giúp rễ được cấp dinh dưỡng và oxygen đều hơn, pH ổn định hơn so với không hồi lưu.",
+    "Khí canh phun sương dung dịch vào rễ lơ lửng trong không khí; dung dịch cần hòa tan tốt, sạch để không tắc vòi phun."
+  ],
+  "canh_mo_phong": "Giàn rau thủy canh hồi lưu (ống/khay, thùng chứa, máy bơm) cạnh mô hình khí canh phun sương; rễ trắng dài ra, lá lớn dần theo ngày mô phỏng. Học sinh đổi mức dinh dưỡng, pH và oxygen ở rễ, quan sát màu rễ, tốc độ lớn của cây và trạng thái lá.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Mức dinh dưỡng trong dung dịch (EC tương đối)",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "thấp",
+        "phù hợp",
+        "cao"
+      ]
+    },
+    {
+      "ten": "pH dung dịch",
+      "don_vi": "pH",
+      "min": 4,
+      "max": 8,
+      "mac_dinh": 6,
+      "cac_muc": [
+        "thấp (<5,5)",
+        "phù hợp (5,5-6,5, minh họa rau ăn lá)",
+        "cao (>6,5)"
+      ]
+    },
+    {
+      "ten": "Oxygen hòa tan ở vùng rễ (tuần hoàn/sục khí)",
+      "don_vi": "mức",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 60,
+      "cac_muc": [
+        "thấp",
+        "phù hợp",
+        "cao"
+      ]
+    },
+    {
+      "ten": "Hình thức trồng",
+      "don_vi": "",
+      "min": null,
+      "max": null,
+      "mac_dinh": "thủy canh hồi lưu",
+      "cac_muc": [
+        "thủy canh hồi lưu",
+        "thủy canh không hồi lưu",
+        "khí canh phun sương"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Mức dinh dưỡng thấp",
+      "ket_qua": "Cây lớn chậm, lá nhạt màu, rễ vẫn trắng nhưng ít rễ tơ",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 35,
+        "suc_khoe_re": 60
+      }
+    },
+    {
+      "bien": "Mức dinh dưỡng phù hợp + pH phù hợp + oxygen đủ",
+      "ket_qua": "Rễ trắng nhiều rễ tơ, lá xanh, cây lớn nhanh nhất",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 90,
+        "suc_khoe_re": 95
+      }
+    },
+    {
+      "bien": "Mức dinh dưỡng quá cao",
+      "ket_qua": "Cây hút nước khó, mép lá có thể cháy, tốc độ lớn giảm dù dung dịch nhiều chất",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 45,
+        "suc_khoe_re": 50
+      }
+    },
+    {
+      "bien": "pH quá thấp hoặc quá cao",
+      "ket_qua": "Rễ hấp thụ một số nguyên tố khoáng kém đi, cây biểu hiện thiếu dinh dưỡng dù dung dịch có đủ chất",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 40,
+        "suc_khoe_re": 55
+      }
+    },
+    {
+      "bien": "Oxygen ở rễ thấp (không hồi lưu lâu, không sục khí)",
+      "ket_qua": "Rễ sẫm màu, dễ thối, cây héo và lớn chậm",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 30,
+        "suc_khoe_re": 25
+      }
+    },
+    {
+      "bien": "Khí canh phun sương đều",
+      "ket_qua": "Rễ lơ lửng nhận sương dinh dưỡng, tiếp xúc nhiều oxygen, rễ phát triển mạnh; nếu vòi tắc/ngừng phun cây héo nhanh",
+      "chi_so_minh_hoa": {
+        "toc_do_lon": 85,
+        "suc_khoe_re": 90
+      }
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Không có đất, cây rau thủy canh lấy chất dinh dưỡng ở đâu?",
+    "lua_chon": [
+      "Từ không khí là chính",
+      "Từ dung dịch dinh dưỡng rễ tiếp xúc",
+      "Từ giá thể tự sinh ra chất",
+      "Không cần dinh dưỡng, chỉ cần nước tinh khiết"
+    ],
+    "dap_an_dung": "Từ dung dịch dinh dưỡng rễ tiếp xúc"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Không đất cây sống nhờ gì?",
+    "dap_an": "Cây sống nhờ nước và các nguyên tố khoáng hòa tan trong dung dịch dinh dưỡng được đưa tới rễ (thủy canh) hoặc phun sương vào rễ (khí canh), cùng ánh sáng để quang hợp và oxygen cho rễ hô hấp; giá thể nếu có chỉ giúp đỡ cây, giữ ẩm."
+  },
+  "giai_thich_giao_vien": "Chốt: đất không phải điều kiện bắt buộc, điều bắt buộc là nước + khoáng + oxygen ở rễ + ánh sáng. Liên hệ trồng rau sạch tại nhà/trường bằng thùng xốp, ống nhựa, máy bơm nhỏ; nhấn mạnh kiểm tra pH/EC và vệ sinh hệ thống.",
+  "nguon_doi_chieu": {
+    "sgk": "SGK Công nghệ nông nghiệp 10 Kết nối tri thức, Bài 25, trang 124-132 (thủy canh, thủy canh hồi lưu trang 127, khí canh trang 128-129, Hình 25.7)",
+    "hinh_sgk": "kho sgk-lib, cnnn/10/bai-25",
+    "link_nguon": [
+      "https://khaibcmt.github.io/sgk-lib/manifest.json",
+      "https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12"
+    ]
+  },
+  "hinh_sgk": [
+    {
+      "so_hieu": "25.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-25/hinh-25.1-2.png",
+      "mo_ta": "Mô hình trồng rau thủy canh"
+    },
+    {
+      "so_hieu": "25.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-25/hinh-25.3-2.png",
+      "mo_ta": "Sơ đồ hệ thống thủy canh hồi lưu có máy bơm"
+    },
+    {
+      "so_hieu": "25.6",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/10/bai-25/hinh-25.6.png",
+      "mo_ta": "Sơ đồ hệ thống khí canh phun sương"
+    }
+  ],
+  "nhu_cau_ve_3d": null,
+  "ghi_chu_hinh": "Kho sgk-lib co hinh dung bai (xem hinh_sgk), khong can ve 3D thay the; canh chuyen dong dung hinh SGK lam nen/tham chieu.",
+  "tu_kiem_chung": "Đã đối chiếu tên bài, trang 124-132 và các ý thủy canh hồi lưu/khí canh với mục phân công 15:38 và nguồn SGK; đối chiếu 3 mã hình trong manifest sgk-lib (cnnn-10-bai-25-hinh-25.1-2, 25.3-2, 25.6). Điểm chưa chắc: khoảng pH 5,5-6,5 ghi rõ là minh họa rau ăn lá, không khẳng định là số in trong SGK. Chi so 0-100 trong ket_qua_quan_sat la chi so minh hoa dinh tinh de hien thi tren web (khong phai so lieu SGK); chieu thay doi dung kien thuc bai hoc. Giao vien dieu chinh nguong cu the theo doi tuong nuoi/trong thuc te."
+}
