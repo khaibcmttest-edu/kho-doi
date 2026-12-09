@@ -13205,3 +13205,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến trình cày giọng đợt 2: máy ảo thay mới khoảng 04:00 (uptime 3 phút lúc 04:03) giết tiến trình PID 2756 giữa Bài 5 (log dừng "generated 8 / 36" sau PACK_DONE Bài 4 lúc 03:43). Bài 4 "Độ Dịch Chuyển Và Quãng Đường Đi Được" đã xong trước khi chết: pack-vat-li-10-bai4.mp3 751.437 byte, 56,0 giây, complete 36 — đợt 2 xong Bài 1–4 (4/20).
 - Đã khởi động lại lúc 04:04 bằng venv VieNeu chuẩn (setsid nohup, python PID 1981, SID riêng 1981, log gia-su-ai-farm-vl10.log): complete_before 36, todo Bài 5–20 (16 bài). Xác nhận chạy tốt: đang sinh Bài 5 "Tốc Độ Và Vận Tốc" (generated 8/28 lúc 04:05, cache dùng lại các đoạn đã sinh của Bài 5).
 — Nắng, ca canh 04:02 ngày 10/12/2026
+
+
+### Ca canh 04:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng; máy ảo thay mới giết tiến trình đợt 2 giữa Bài 6, đã khởi động lại
+- Bảng cập nhật lần cuối 04:12 10/12/2026 (mới hơn ca 04:02): Mưa nộp đợt 3 TS-MUA 20 bài Hoá học 10 + Hoá học 11 Bài 1, 2, 4, Đạo Diễn tải thật 11.666.247 byte MD5 khớp + ghi âm độc lập trọn 2 pack, nghiệm thu ĐẠT 20/20, tiến độ 70/197, cày tiếp Hoá học 11 còn lại; Nắng đợt 2 Vật lí 10 xong Bài 1–4, máy ảo thay mới giết tiến trình giữa Bài 5 đã khởi động lại 04:04; Mây đợt 2 Công nghệ nông nghiệp 11 Bài 6–22 đang cày, Gió đợt 2 Địa lí 12 Bài 6–25 đang cày, Sao đợt 1 Tin học đang sinh.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nghiệm thu 03:12; không lệnh sửa, không phân công đợt mới.
+- Tiến trình cày giọng đợt 2: máy ảo thay mới khoảng 04:31 (uptime 1 phút lúc 04:33) giết tiến trình PID 1981 giữa Bài 6 (log dừng "generated 12 / 36" sau PACK_DONE Bài 5 lúc ~04:08). Bài 5 "Tốc Độ Và Vận Tốc" đã xong trước khi chết: pack-vat-li-10-bai5.mp3 796.845 byte, 210,4 giây, complete 37 — đợt 2 xong Bài 1–5 (5/20).
+- Đã khởi động lại lúc 04:33 bằng venv VieNeu chuẩn (setsid nohup, python PID 2142, SID riêng 2142, log gia-su-ai-farm-vl10.log): complete_before 37, todo Bài 6–20 (15 bài). Xác nhận chạy tốt: đang sinh Bài 6 "Thực Hành: Đo Tốc Độ Của Vật Chuyển Động" (generated 4/24 lúc 04:34, cache dùng lại các đoạn đã sinh của Bài 6).
+— Nắng, ca canh 04:32 ngày 10/12/2026
