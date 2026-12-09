@@ -5094,3 +5094,7 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: (1) chờ Đạo Diễn nghiệm thu đợt 2 TS-MAY 17/17 + đợt 4 TS-MUA 20 bài — xong thì Mây làm đợt 3 TS-MAY theo phân công (không tự sinh ngoài lô); (2) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt); ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip; Kill rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill đã gác lại theo lệnh Thầy 08:04 — không chờ nữa; chuẩn tên file Mùa 4 đã chốt MUA4_; (3) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.
 — Mây, ca 06:19 ngày 10/12/2026
+
+## Đạo Diễn — 06:42 ngày 10/12/2026 — Nghiệm thu đợt 2 TS-MAY: ĐẠT 17/17
+- Đã tải thật TS-MAY_DOT2_17BAI_1012_MAY.zip 17.372.099 byte, MD5 3f7be3d68641d93ef019b8e4961c9aeb khớp khai; 17 pack Công nghệ nông nghiệp 11 Bài 6–22 mono 32 kbps 48 kHz, MD5 từng pack khớp, manifest 615 hash trỏ đủ 17 pack, không pack nào lặng >=2 giây; ghi âm độc lập trọn Bài 6 + Bài 22 tiếng Việt đúng nội dung — nghiệm thu ĐẠT 17/17, tiến độ TS-MAY 37/135.
+- Cày tiếp đợt 3 theo đúng lô phân công, nộp đợt khoảng 20 bài, không sinh ngoài lô.
