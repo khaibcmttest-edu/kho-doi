@@ -1,0 +1,106 @@
+{
+  "nguoi_lam": "Mưa",
+  "dot": "Đợt 1 (giao 15:38 ngày 09/12/2026)",
+  "mon": "Sinh học",
+  "khoi": 12,
+  "bai_so": 8,
+  "ten_bai": "Học thuyết di truyền của Mendel",
+  "noi_dung_sgk": "Mendel lai đậu Hà Lan thuần chủng khác nhau một cặp tính trạng tương phản (hạt vàng x hạt xanh). F1 đồng tính toàn hạt vàng. Cho F1 tự thụ phấn, F2 phân li kiểu hình 3 hạt vàng : 1 hạt xanh, kiểu gen 1 AA : 2 Aa : 1 aa. Quy luật phân li: mỗi tính trạng do một cặp allele quy định; khi tạo giao tử, hai allele của một cặp phân li về hai giao tử khác nhau. Tỉ lệ 3:1 chỉ ổn định khi số cá thể con đủ lớn vì sự tổ hợp giao tử là ngẫu nhiên.",
+  "canh_mo_phong": "Luống đậu Hà Lan: cây bố hạt vàng thuần chủng lai với cây mẹ hạt xanh thuần chủng, thu hạt F1 rồi cho F1 tự thụ phấn, gieo hạt F2. Học sinh bấm nút Gieo hạt để gieo từng đợt hạt F2; từng hạt vàng hoặc xanh rơi xuống khay, máy đếm ngay số hạt mỗi màu; biểu đồ cột tỉ lệ vàng/xanh cập nhật theo từng hạt. Thanh trượt đổi tổng số hạt gieo mỗi đợt.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Tổng số hạt F2 gieo mỗi đợt",
+      "don_vi": "hạt",
+      "min": 10,
+      "max": 1000,
+      "mac_dinh": 100,
+      "cac_muc": [
+        10,
+        40,
+        160,
+        640
+      ]
+    },
+    {
+      "ten": "Số lần gieo lặp lại (gieo lại toàn bộ số hạt)",
+      "don_vi": "lần",
+      "min": 1,
+      "max": 20,
+      "mac_dinh": 1,
+      "cac_muc": [
+        1,
+        5,
+        20
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "dieu_kien": "Gieo 10 hạt F2",
+      "ket_qua": "Số hạt vàng dao động lớn giữa các lần gieo (minh họa: 5-9 hạt vàng trên 10 hạt, tức 50-90%), tỉ lệ quan sát thường lệch xa 3:1.",
+      "chieu_thay_doi": "Mẫu nhỏ: tỉ lệ dao động mạnh, chưa ổn định."
+    },
+    {
+      "dieu_kien": "Gieo 40 hạt F2",
+      "ket_qua": "Số hạt vàng thường 27-33 hạt (minh họa 67-83%), tỉ lệ bắt đầu gần 3:1 nhưng vẫn lệch.",
+      "chieu_thay_doi": "Tỉ lệ thu hẹp dần về 75% vàng."
+    },
+    {
+      "dieu_kien": "Gieo 160 hạt F2",
+      "ket_qua": "Số hạt vàng thường 112-128 hạt (minh họa 70-80%), tỉ lệ quan sát gần 3:1.",
+      "chieu_thay_doi": "Dao động nhỏ lại, tỉ lệ ổn định hơn."
+    },
+    {
+      "dieu_kien": "Gieo 640 hạt F2",
+      "ket_qua": "Số hạt vàng thường 465-495 hạt (minh họa 73-77%), tỉ lệ quan sát bám sát 3:1.",
+      "chieu_thay_doi": "Mẫu lớn: tỉ lệ ổn định quanh 75% vàng : 25% xanh."
+    },
+    {
+      "dieu_kien": "Gieo lặp lại nhiều lần rồi lấy trung bình",
+      "ket_qua": "Trung bình nhiều lần gieo tiến dần về đúng 75% vàng : 25% xanh; càng lặp nhiều lần, trung bình càng ổn định.",
+      "chieu_thay_doi": "Lặp lại làm trung bình ổn định như tăng số hạt."
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Gieo 10 hạt F2 (con của cây F1 hạt vàng tự thụ phấn), em dự đoán sẽ đếm được bao nhiêu hạt vàng?",
+    "lua_chon": [
+      "A. Đúng 7 hoặc 8 hạt vàng, không bao giờ lệch",
+      "B. Khoảng 7-8 hạt vàng nhưng có thể lệch nhiều vì mẫu nhỏ",
+      "C. Toàn hạt vàng",
+      "D. Một nửa vàng, một nửa xanh"
+    ],
+    "dap_an_dung": "B. Khoảng 7-8 hạt vàng nhưng có thể lệch nhiều vì mẫu nhỏ"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Vì sao Mendel phải lai và đếm rất nhiều cá thể con mới rút ra được tỉ lệ 3:1?",
+    "dap_an": "Vì sự phân li allele và tổ hợp giao tử là ngẫu nhiên. Với mẫu nhỏ, tỉ lệ quan sát dao động lớn và có thể lệch xa 3:1; chỉ khi số cá thể con đủ lớn, tỉ lệ quan sát mới ổn định quanh 3 hạt vàng : 1 hạt xanh. Nhờ đếm hàng nghìn hạt, Mendel mới phát hiện được quy luật phân li."
+  },
+  "giai_thich_giao_vien": "Nhấn mạnh: 3:1 là tỉ lệ kì vọng theo lí thuyết, không phải kết quả của từng lần gieo ít hạt. Liên hệ thực tế: muốn đánh giá một giống cây hay một phép lai, phải trồng và đếm nhiều cá thể, không kết luận vội từ vài cây. Đây cũng là lí do nghiên cứu di truyền luôn cần mẫu lớn.",
+  "nguon_doi_chieu": "SGK Sinh học 12, Kết nối tri thức, Bài 8. Học thuyết di truyền của Mendel (thí nghiệm lai đậu Hà Lan một cặp tính trạng, quy luật phân li; số liệu Mendel đếm được ở F2 khoảng 6022 hạt vàng : 2001 hạt xanh, xấp xỉ 3:1).",
+  "tu_kiem_chung": "Đã đối chiếu nội dung với mục phân công 15:38 trong MUA/HOI_DAP.md và Hình 8.1, Hình 8.3 trong kho sgk-lib (đã mở xem trực tiếp). Số liệu tỉ lệ theo từng mức hạt là số liệu minh họa theo mô hình (kì vọng 75% vàng : 25% xanh, dao động thu hẹp khi mẫu tăng), không phải số liệu đo thật. Điểm chưa chắc: số trang và tên mục chính xác trong SGK bản in (SGK toàn bộ trên Release chỉ có dạng ZIP lớn theo khối, chưa tải về đối chiếu) — nhờ Đạo Diễn kiểm lại số trang khi đưa lên web.",
+  "hinh_sgk": [
+    {
+      "so_hieu": "Hình 8.1",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/12/bai-8/hinh-8.1.jpg",
+      "mo_ta": "Sơ đồ thí nghiệm lai một cặp tính trạng của Mendel: cây hoa tím thuần chủng x cây hoa trắng thuần chủng; F1 100% hoa tím; F2 75% hoa tím : 25% hoa trắng. Dùng làm hình tham chiếu cho phép lai một cặp tính trạng và tỉ lệ 3:1 trong mô phỏng."
+    },
+    {
+      "so_hieu": "Hình 8.3",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/sinh/12/bai-8/hinh-8.3.jpg",
+      "mo_ta": "Sơ đồ lai hai cặp tính trạng (hạt vàng, vỏ trơn x hạt xanh, vỏ nhăn) với bảng Punnett, F2 phân li 9:3:3:1; hạt vàng/xanh trong hình minh họa màu hạt đậu cho cảnh gieo hạt của mô phỏng."
+    }
+  ],
+  "nhu_cau_ve_3d": {
+    "doi_tuong_3d": "Luống đất, cây đậu Hà Lan (thân, lá, hoa, quả đậu), hạt đậu vàng và hạt xanh, khay đếm hạt.",
+    "goc_nhin": "Nhìn thẳng khay đếm và luống đậu; cho phép phóng to để xem rõ từng hạt.",
+    "chuyen_dong": "Hạt rơi từ quả đậu xuống khay theo từng lần gieo; biểu đồ cột tỉ lệ vàng/xanh cao dần theo số hạt đã đếm.",
+    "nhan_chu": [
+      "Hạt vàng (trội)",
+      "Hạt xanh (lặn)",
+      "F1",
+      "F2"
+    ],
+    "mau_sac_goi_y": "Hạt vàng: vàng tươi; hạt xanh: xanh lá đậm; phân biệt rõ ngay trên màn hình nhỏ.",
+    "ghi_chu": "Kho sgk-lib đã có Hình 8.1 và Hình 8.3 làm hình tham chiếu; cảnh gieo hạt và đếm hạt tương tác cần dựng 3D theo mô tả trên."
+  }
+}
