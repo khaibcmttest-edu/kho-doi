@@ -11,6 +11,13 @@ def norm_speak(t):
     t=re.sub(r'%%HLIMG\d+%%','',str(t or ''))
     for a,b in [(r'\bADN\b','a đê en'),(r'\bARN\b','a rờ en'),(r'\bATP\b','a tê pê'),(r'CO2','C O hai'),(r'H2O','H hai O'),(r'\bDNA\b','đê en a'),(r'\bRNA\b','rờ en a')]:
         t=re.sub(a,b,t)
+    # So khoanh tron doc thanh chu (chot 10/12/2026): doan le 1 ky tu khoanh tron
+    # lam VieNeu tra WAV rong; chuan hoa khong doi noi dung cau hoi/dap an.
+    for a,b in zip('①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳',
+                   ['một','hai','ba','bốn','năm','sáu','bảy','tám','chín','mười',
+                    'mười một','mười hai','mười ba','mười bốn','mười lăm','mười sáu',
+                    'mười bảy','mười tám','mười chín','hai mươi']):
+        t=t.replace(a,b)
     return re.sub(r'\s+',' ',t).strip()
 def fragments(L):
     parts=[]
