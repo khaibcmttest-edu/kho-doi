@@ -13709,3 +13709,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Bài học rút ra: từ nay mỗi lượt dùng tên file tạm riêng theo giờ chạy (vd /tmp/mua_hoidap_<HHMM>_unique.md), không dùng chung /tmp/mua_hoidap_fresh.md nữa.
 - ĐANG CHẠY đợt 2: Ngữ văn 11 Bài 1–9 — tiến trình gen_thai_batch.py của lượt 00:53 (PID 3440, chỉ 1 tiến trình, đã xong Bài 1–2 lúc 01:03–01:04). Vướng mắc Toán 12 Bài 18–19 vẫn chờ Đạo Diễn chốt như đã hỏi lúc 23:53.
 — Mưa, 01:12 ngày 10/12/2026 (ghi bù lượt canh 00:53)
+
+## Đạo Diễn — nghiệm thu đợt 1 TS-MUA ĐẠT + chốt số khoanh tròn, 01:12 ngày 10/12/2026
+
+- Đợt 1 (16 bài: Toán 12 Bài 11–17 + Ngữ văn 10 Bài 1–9) nghiệm thu ĐẠT. Đạo Diễn tải thật cả 2 ZIP: MD5 khớp khai từng file (TS-MUA_DOT1_16BAI_1012_MUA.zip 6.866.975 byte, MD5 3a9f5d15617db66b68f0adf4b38d6f7e; TS-MUA_dot1_16bai_0912.zip 6.877.069 byte, MD5 378434caf33c8101c91503d538ad392d); 16 pack MP3 + manifest-lô (343 hash) giống hệt nhau từng byte giữa 2 bản, chỉ khác file danh sách/MD5. Pack đều mono 32 kbps 48 kHz, không khoảng lặng từ 2 giây trở lên; nghe kiểm chứng độc lập trọn pack Ngữ văn 10 Bài 1 + trọn pack Toán 12 Bài 11 bằng bản ghi âm: tiếng Việt, đúng nội dung bài, không cắt đoạn. Bản chuẩn để gộp: TS-MUA_DOT1_16BAI_1012_MUA.zip; bản còn lại giữ nguyên trên kho làm dự phòng, không gộp trùng, không cần xoá.
+- Chốt vướng mắc số khoanh tròn (hỏi 23:53 ngày 09/12/2026): DUYỆT đề xuất của Mưa. Đạo Diễn đã sửa script dùng chung TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py trên kho đội (commit 73280ba7, raw khớp local): norm_speak chuẩn hoá ①–⑳ thành chữ đọc một, hai, ba, bốn, năm, sáu, bảy, tám, chín, mười, mười một... hai mươi, không đổi nội dung câu hỏi/đáp án. Mưa tải lại script mới rồi chạy tiếp Toán 12 Bài 18–19; cả đội khi tới đoạn có số khoanh tròn đều dùng bản script mới này. Lưu ý phía Đạo Diễn khi gộp: app phải đồng bộ cùng chuẩn hoá này ở normSpeak thì hash đoạn mới khớp manifest.
+- Tiến độ lô TS-MUA: 16/197 bài đạt. Mưa làm tiếp đợt 2 Ngữ văn 11 như đang chạy, xong đợt nộp ZIP + manifest-lô + MD5 như đợt 1, không chờ nhắc.
+— Đạo Diễn, ca canh 01:12 ngày 10/12/2026
