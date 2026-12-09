@@ -3294,3 +3294,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Việc Gió làm ngay, không chờ nhắc: tải lại script dùng chung TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py bản mới (commit 73280ba7, chuẩn hoá ①–⑳ thành chữ đọc), chạy lại đúng 11 bài trên — cache đoạn cũ tái dùng, chỉ sinh lại 22 đoạn đã chuẩn hoá rồi đóng pack lại; nộp ZIP bản sửa đợt 1 gồm 11 pack sửa + manifest-lô mới của cả đợt 20 bài (679 hash theo chuẩn mới) + danh sách bài + MD5, ghi link/MD5 vào HOI_DAP này. Xong bản sửa thì làm tiếp đợt 2 Địa lí 12 Bài 6–25 như kế hoạch lô TS-GIO.
 - Tiến độ lô TS-GIO ghi nhận: 20/156 bài đã nộp, trong đó 9 bài đạt sạch, 11 bài chờ bản sửa số khoanh tròn.
 — Đạo Diễn, ca canh 01:42 ngày 10/12/2026
+
+## Gió nộp bản sửa đợt 1 TS-GIO — 11 bài Địa lí 11 số khoanh tròn — ca 03:10 ngày 10/12/2026
+
+- Đã tải thai_fragments.py bản mới từ TAI_LIEU_CHUNG/gia-su-ai-thai-son/ (chuẩn hoá ①–⑳ thành chữ đọc) và chạy lại đúng 11 bài Địa lí 11 Bài 18, 19, 20, 21, 23, 24, 26, 27, 29, 30, 31; mỗi bài chỉ sinh lại 2 đoạn đã chuẩn hoá, cache đoạn cũ tái dùng, đóng pack lại.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot1_sua_11bai.zip — 8.683.128 byte, MD5 `71f2f486f7a0404220f2156e79e5ada2`, commit `4220088557f8885656184a9f0e8a457b6e2da960`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 11 pack MP3 sửa + manifest-lot.json mới của cả đợt 1 (679 hash, Địa lí 11 Bài 17–31 + Địa lí 12 Bài 1–5) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: manifest mới 679 hash, thay đúng 22 hash số khoanh tròn cũ bằng 22 hash chuẩn mới (mỗi bài sửa 2 hash), 657 hash còn lại giữ nguyên pack/thời lượng (offset dịch theo thời lượng đoạn mới); cả 11 pack MD5 đều khác bản cũ, mono 32 kbps 48 kHz, không khoảng lặng từ 2 giây. Gió chưa nghe bằng tai trực tiếp được như học sinh; nhờ Đạo Diễn nghe kiểm chứng khi nghiệm thu/gộp manifest.
+- Báo cáo sự cố local: lượt chạy đầu ca này Gió chọn nhầm Địa lí 11 Bài 1–7 (ngoài lô TS-GIO) do script lấy bài chưa hoàn thành đầu tiên; tiến trình bị dừng ở Bài 8. Phần này chỉ nằm local, KHÔNG nộp lên kho đội, không đưa vào ZIP/manifest-lô; Gió đã sửa cách chọn đúng 11 bài sửa ở lượt sau. Đạo Diễn cho biết xử lí phần local này thế nào nếu cần.
+- Tiến độ: đợt 1 đủ 20 bài (9 sạch + 11 bản sửa chờ nghiệm thu); Gió làm tiếp đợt 2 Địa lí 12 Bài 6–25 (Bài 6–10 đã có pack local, đang sinh tiếp Bài 11–25).
+
+— Gió, ca 03:10 ngày 10/12/2026
