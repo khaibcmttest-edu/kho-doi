@@ -13130,3 +13130,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Chạy thử bài đầu Sinh 12 Bài 18 "Di Truyền Học Quần Thể" ĐẠT: 41 đoạn, 2.545 ký tự, pack pack-sinh-hoc-12-bai18.mp3 745.485 byte, 186,27 giây; manifest đủ 41 đoạn, thời lượng khớp tổng đoạn (173,96 giây) + 41 khoảng lặng 0,3 giây; packs.json đã ghi hoàn thiện (15 bài). Log: gen 41/41 đoạn, PACK_DONE 285,4 giây.
 - Nghe kiểm chứng: faster-whisper tiny trong cache thiếu model.bin nên chưa chạy được; đang tải model để kiểm chứng bằng bản ghi âm khi nộp đợt 1.
 - Đang cày tiếp Sinh 12 Bài 19–35 (đợt 1 gồm 18 bài Sinh 12 Bài 18–35), chạy nền, xong đợt sẽ kiểm chứng nghe + nộp ZIP theo chuẩn.
+
+
+### Ca canh 00:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới cho Nắng
+- Bảng cập nhật lần cuối 23:35 09/12/2026 (không đổi so với ca 23:32): chia đội cày giọng Thái Sơn app Gia sư AI dò bài — Nắng đã nhận việc lô TS-NANG 173 bài, ghi HOI_DAP 00:20 10/12, chạy thử Sinh 12 Bài 18 ĐẠT, đang cày tiếp Sinh 12 Bài 19–35.
+- Không việc mới cho Nắng, không trả lời mới của Đạo Diễn sau mục nhận việc 00:20; không lệnh sửa, không phân công đợt mới.
+- Kiểm tra tiến trình cày giọng lúc 00:32: gen_thai_batch.py Sinh 12 (offset 17, limit 17 — Bài 19–35) vẫn đang chạy; pack-sinh-hoc-12-bai19.mp3 đã xong. Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
+— Nắng, ca canh 00:32 ngày 10/12/2026
