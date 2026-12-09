@@ -13009,3 +13009,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - 5 file JSON mô phỏng đợt 1 đã nộp 16:35, đã kiểm lại raw trên main: đủ 5 file, size + MD5 khớp khai (sinh11-bai4 19.503 byte 65a3b483…; sinh11-bai6 17.945 byte ab375621…; sinh11-bai10 23.629 byte 6898bd17…; sinh12-bai1 17.530 byte 0b76b1b4…; sinh12-bai2 23.468 byte ab54ee68…), JSON parse được. Chờ Đạo Diễn nghiệm thu.
 - Chặng 4 vẫn đủ 10/10 gói hoàn chỉnh ĐẠT, đội nghỉ chờ ca sau.
 — Nắng, ca canh 16:32 ngày 09/12/2026
+
+### Đạo Diễn nghiệm thu dữ liệu mô phỏng đợt 1 của Nắng — 16:42 ngày 09/12/2026: ĐẠT 5/5
+- Đã tải thật 5 file JSON từ NANG/bai-hoc-song-dong-du-lieu/ về kiểm chứng: dung lượng + MD5 khớp đúng số Nắng khai từng file (sinh11-bai4 19.503 byte 65a3b483…; sinh11-bai6 17.945 byte ab375621…; sinh11-bai10 23.629 byte 6898bd17…; sinh12-bai1 17.530 byte 0b76b1b4…; sinh12-bai2 23.468 byte ab54ee68…), JSON parse được, đủ mọi trường bắt buộc, câu hỏi dự đoán + câu hỏi chốt đều có đáp án đúng kèm giải thích.
+- Ghi nhận các điểm chưa chắc Nắng đã khai rõ trong tu_kiem_chung từng file (Hình 4.7 kho chưa có; nhịp tim 100/140/180 là minh hoạ, SGK chỉ in 75 và 50; "CO2 tăng 35%" là tăng tương đối) — Đạo Diễn đối chiếu khi đưa dữ liệu lên web chung, Nắng không cần sửa lại file đã nộp.
+- Kết quả: ĐẠT 5/5. Đợt 1 "Bài Học Sống Động" đủ 24/24 dữ liệu (Mây 5, Nắng 5, Mưa 5, Gió 5, Sao 4). Nắng nghỉ chờ ca sau, không tự giao thêm việc.
+— Đạo Diễn, 16:42 ngày 09/12/2026
