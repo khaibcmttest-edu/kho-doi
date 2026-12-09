@@ -1,0 +1,151 @@
+{
+  "mon": "Công nghệ nông nghiệp",
+  "khoi": 11,
+  "bai_so": 7,
+  "ten_bai": "Thức ăn và nhu cầu dinh dưỡng của vật nuôi",
+  "noi_dung_sgk": [
+    "Thức ăn chăn nuôi là sản phẩm vật nuôi ăn, uống ở dạng tươi, sống hoặc đã qua chế biến; gồm thức ăn hỗn hợp hoàn chỉnh, đậm đặc, bổ sung và truyền thống.",
+    "Thức ăn cung cấp năng lượng cho hoạt động sống, chất dinh dưỡng để sinh trưởng, phát triển và tạo sản phẩm (thịt, trứng, sữa...).",
+    "Các nhóm thức ăn: giàu năng lượng, giàu protein, giàu khoáng, giàu vitamin; thành phần dinh dưỡng gồm nước và chất khô (chất vô cơ/khoáng, chất hữu cơ như protein, lipid, carbohydrate, vitamin).",
+    "Nhu cầu dinh dưỡng là lượng chất dinh dưỡng cần cung cấp để duy trì sự sống và tạo sản phẩm, gồm nhu cầu duy trì và nhu cầu sản xuất; tiêu chuẩn ăn là mức ăn trong một ngày đêm, khẩu phần ăn là tiêu chuẩn ăn cụ thể hóa bằng loại thức ăn và khối lượng/tỉ lệ xác định.",
+    "Lập khẩu phần cần tính khoa học (đủ tiêu chuẩn, hợp sinh lí/khẩu vị) và tính kinh tế."
+  ],
+  "canh_mo_phong": "Một vật nuôi (lợn thịt/gà) bên máng ăn có 3 thanh kéo tỉ lệ nhóm giàu protein, giàu năng lượng, khoáng-vitamin trong khẩu phần. Đổi tỉ lệ thấy vật nuôi lớn nhanh/chậm, thể trạng, lượng thức ăn thừa và chi phí khẩu phần thay đổi.",
+  "bien_dieu_kien": [
+    {
+      "ten": "Tỉ lệ thức ăn giàu protein trong khẩu phần",
+      "don_vi": "mức tương đối",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "thiếu",
+        "đủ/cân đối",
+        "thừa"
+      ]
+    },
+    {
+      "ten": "Tỉ lệ thức ăn giàu năng lượng",
+      "don_vi": "mức tương đối",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "thiếu",
+        "đủ/cân đối",
+        "thừa"
+      ]
+    },
+    {
+      "ten": "Khoáng và vitamin bổ sung",
+      "don_vi": "mức tương đối",
+      "min": 0,
+      "max": 100,
+      "mac_dinh": 50,
+      "cac_muc": [
+        "thiếu",
+        "đủ",
+        "thừa"
+      ]
+    }
+  ],
+  "ket_qua_quan_sat": [
+    {
+      "bien": "Thiếu protein, năng lượng đủ",
+      "ket_qua": "Vật nuôi chậm lớn, ít tạo thịt/sản phẩm dù ăn no, thể trạng kém",
+      "chi_so_minh_hoa": {
+        "tang_trong": 40,
+        "chi_phi_khau_phan": 45,
+        "suc_khoe": 55
+      }
+    },
+    {
+      "bien": "Protein + năng lượng + khoáng/vitamin cân đối",
+      "ket_qua": "Tăng trọng/sản phẩm tốt nhất, thức ăn được dùng hiệu quả, chi phí hợp lí",
+      "chi_so_minh_hoa": {
+        "tang_trong": 90,
+        "chi_phi_khau_phan": 60,
+        "suc_khoe": 95
+      }
+    },
+    {
+      "bien": "Thừa protein",
+      "ket_qua": "Tăng trọng không tăng tương xứng, chi phí khẩu phần cao, thải nhiều chất chứa nitrogen ra môi trường",
+      "chi_so_minh_hoa": {
+        "tang_trong": 80,
+        "chi_phi_khau_phan": 95,
+        "suc_khoe": 80
+      }
+    },
+    {
+      "bien": "Thiếu năng lượng",
+      "ket_qua": "Vật nuôi thiếu năng lượng hoạt động và tạo sản phẩm, chậm lớn, có thể gầy",
+      "chi_so_minh_hoa": {
+        "tang_trong": 35,
+        "chi_phi_khau_phan": 40,
+        "suc_khoe": 50
+      }
+    },
+    {
+      "bien": "Thừa năng lượng kéo dài",
+      "ket_qua": "Vật nuôi dễ tích mỡ, hiệu quả tạo sản phẩm nạc/trứng/sữa giảm, lãng phí thức ăn",
+      "chi_so_minh_hoa": {
+        "tang_trong": 65,
+        "chi_phi_khau_phan": 85,
+        "suc_khoe": 65
+      }
+    },
+    {
+      "bien": "Thiếu khoáng/vitamin",
+      "ket_qua": "Xương và quá trình trao đổi chất bị ảnh hưởng, sức đề kháng giảm, sinh trưởng kém",
+      "chi_so_minh_hoa": {
+        "tang_trong": 50,
+        "chi_phi_khau_phan": 50,
+        "suc_khoe": 45
+      }
+    }
+  ],
+  "cau_hoi_du_doan": {
+    "cau_hoi": "Cho vật nuôi ăn thật nhiều thức ăn giàu đạm có luôn tốt nhất không?",
+    "lua_chon": [
+      "Có, càng nhiều đạm càng lớn nhanh vô hạn",
+      "Không, cần cân đối đạm-năng lượng-khoáng theo nhu cầu",
+      "Chỉ cần đạm, không cần năng lượng",
+      "Đạm không liên quan tăng trọng"
+    ],
+    "dap_an_dung": "Không, cần cân đối đạm-năng lượng-khoáng theo nhu cầu"
+  },
+  "cau_hoi_chot": {
+    "cau_hoi": "Thiếu đạm vật nuôi ra sao?",
+    "dap_an": "Thiếu protein vật nuôi thiếu nguyên liệu tổng hợp protein của cơ thể nên chậm lớn, giảm tạo thịt/trứng/sữa, thể trạng và sức đề kháng kém; khẩu phần cần cân đối protein với năng lượng, khoáng, vitamin theo nhu cầu duy trì và sản xuất."
+  },
+  "giai_thich_giao_vien": "Chốt phân biệt nhu cầu dinh dưỡng - tiêu chuẩn ăn - khẩu phần ăn. Ví dụ SGK lợn thịt 60-90 kg (tiêu chuẩn 7 000 Kcal, 224 g protein...) chỉ dùng khi giáo viên mở SGK đối chiếu; mô phỏng dùng mức tương đối để tránh áp một khẩu phần cho mọi loài/giai đoạn.",
+  "nguon_doi_chieu": {
+    "sgk": "SGK Công nghệ nông nghiệp 11 Kết nối tri thức, Bài 7, mục I-IV (Hình 7.1, 7.2, Bảng 7.1, 7.2; trang 39-41 phần thức ăn chăn nuôi)",
+    "hinh_sgk": "kho sgk-lib, cnnn/11/bai-7",
+    "link_nguon": [
+      "https://khaibcmt.github.io/sgk-lib/manifest.json",
+      "https://github.com/khaibcmttest-edu/kho-doi/releases/tag/sgk-toan-bo-lop10-11-12"
+    ]
+  },
+  "hinh_sgk": [
+    {
+      "so_hieu": "7.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-7/hinh-7.2-9.png",
+      "mo_ta": "Sơ đồ thành phần thức ăn: nước, chất khô, khoáng, chất hữu cơ"
+    },
+    {
+      "so_hieu": "7.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-7/hinh-7.2-3.png",
+      "mo_ta": "Bảng nhóm thức ăn giàu năng lượng, protein, khoáng, vitamin"
+    },
+    {
+      "so_hieu": "7.2",
+      "duong_dan_hoac_ma_hinh": "sgk-lib/cnnn/11/bai-7/hinh-7.2-4.png",
+      "mo_ta": "Sơ đồ nhu cầu dinh dưỡng duy trì và sản xuất"
+    }
+  ],
+  "nhu_cau_ve_3d": null,
+  "ghi_chu_hinh": "Kho sgk-lib co hinh dung bai (xem hinh_sgk), khong can ve 3D thay the; canh chuyen dong dung hinh SGK lam nen/tham chieu.",
+  "tu_kiem_chung": "Đã đối chiếu khái niệm nhu cầu/tiêu chuẩn/khẩu phần và vai trò nhóm thức ăn với mục phân công 15:38 và nội dung Bài 7; đối chiếu mã hình cnnn-11-bai-7-hinh-7.2-9/7.2-3/7.2-4 trong manifest. Điểm chưa chắc: manifest ghi figure=null cho các hình này, số hiệu 7.2 lấy từ tên file/mã hình trong kho, Đạo Diễn đối chiếu lại khi đưa lên web. Chi so 0-100 trong ket_qua_quan_sat la chi so minh hoa dinh tinh de hien thi tren web (khong phai so lieu SGK); chieu thay doi dung kien thuc bai hoc. Giao vien dieu chinh nguong cu the theo doi tuong nuoi/trong thuc te."
+}
