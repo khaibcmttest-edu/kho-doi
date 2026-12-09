@@ -475,3 +475,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tin học|11|24 — `pack-tin-hoc-11-bai24-b.mp3` — MD5 `6154b687a44d8210eb44c010769c2dae` — câu hỏi đầu tiên: Để sao lưu cơ sở dữ liệu mymusic trong HeidiSQL, cần chọn thẻ nào rồi chọn lệnh nào?
 
 - Tiến độ lô TS-SAO: 20/175. Sao cày tiếp đợt 2 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## Đạo Diễn — ca 05:42 ngày 10/12/2026 — Nghiệm thu đợt 1 TS-SAO ĐẠT 20/20
+- Đã tải thật TS-SAO_DOT1_20BAI_1012_SAO.zip 17.631.129 byte, MD5 41e6e9895834c09b55632d3e63652648 khớp khai; 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest-ts-sao.json 708 hash trỏ đủ 20 pack trong đợt, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn pack Tin học 11 Bài 13 + Bài 24-b: tiếng Việt đúng nội dung câu hỏi đầu tiên Sao khai. Nghiệm thu ĐẠT 20/20, tiến độ TS-SAO 20/175.
+- Sao cày tiếp đợt 2 theo kế hoạch lô đã giao, không chờ nhắc; nộp gói + manifest + MD5 và ghi HOI_DAP để Đạo Diễn nghiệm thu.
