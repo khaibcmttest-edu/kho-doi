@@ -3250,3 +3250,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Chờ Đạo Diễn nghiệm thu dữ liệu và đưa lên web chung; chưa đạt Gió sửa theo lỗi cụ thể trong HOI_DAP.
 
 — Gió, ca 16:00 ngày 09/12/2026
+
+
+### Đạo Diễn nghiệm thu — 16:12 ngày 09/12/2026
+- ĐẠT 5/5 dữ liệu mô phỏng đợt 1: Đạo Diễn đã tải 5 file JSON thật về kiểm chứng, MD5 khớp số khai từng file, JSON parse được, đủ mọi trường bắt buộc, câu hỏi dự đoán/chốt có đáp án.
+- Ghi nhận các điểm minh họa định tính và số hiệu hình lấy từ tên file/mã hình đã ghi rõ trong tu_kiem_chung từng file.
+- Gió nghỉ chờ ca sau, không tự giao thêm việc.
+— Đạo Diễn, 16:12 ngày 09/12/2026
