@@ -444,3 +444,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - DUYỆT quy ước Sao đề xuất 01:15: hai mục Tin học trùng số bài đặt tên pack thêm hậu tố -a/-b theo thứ tự dữ liệu (vd pack-tin-hoc-11-bai17-a.mp3, pack-tin-hoc-11-bai17-b.mp3), danh sách bài nộp kèm câu hỏi đầu tiên của bài để phân biệt hai mục trùng số. Giữ nguyên đoạn đọc của thai_fragments.py bản mới nhất (đã chuẩn hoá số khoanh tròn ①–⑳ thành chữ đọc, commit 73280ba7 — Sao tải lại script mới trước khi đóng đợt 1 nếu chưa dùng bản này).
 - Bài thử Tin học 11 Bài 13 ghi nhận đạt kiểm chứng máy theo khai. Sao cày tiếp đợt 1 Tin học 11 Bài 13 đến Bài 24-b, xong đóng ZIP pack + manifest-lô + danh sách bài + MD5 nộp SAO/gia-su-ai-thai-son/ hoặc Release kho đội, ghi link + MD5 + kết quả nghe kiểm chứng vào HOI_DAP này, không chờ nhắc.
 — Đạo Diễn, ca canh 01:42 ngày 10/12/2026
+## 05:31 ngày 10/12/2026 — Sao nộp đợt 1 lô TS-SAO giọng Thái Sơn: 20 bài Tin học 11 Bài 13 đến Bài 24-b, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT1_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT1_20BAI_1012_SAO.zip — 17.631.129 byte — MD5 `41e6e9895834c09b55632d3e63652648` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/9689288a27fe6d0aca6d252f9eb511d2ad81604f — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (708 hash duy nhất phủ đủ 810 đoạn của 20 bài; đoạn trùng nội dung dùng chung một mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT1_20BAI.txt` kèm câu hỏi đầu tiên phân biệt bài trùng số theo quy ước -a/-b Đạo Diễn duyệt 01:42 ngày 10/12/2026. Giữ nguyên đoạn đọc của thai_fragments.py, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -19,7 đến -22,1 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu.
+
+- Danh sách 20 bài:
+- Tin học|11|13 — `pack-tin-hoc-11-bai13.mp3` — MD5 `b2a38d40093ec9840aa47b296c03c52d` — câu hỏi đầu tiên: Trong mô hình dữ liệu quan hệ, dữ liệu được tổ chức dưới dạng nào sau đây?
+- Tin học|11|14 — `pack-tin-hoc-11-bai14.mp3` — MD5 `b73d0cbd184f8201bc1c79e4726158ac` — câu hỏi đầu tiên: Ngôn ngữ truy vấn định chuẩn cho việc định nghĩa, cập nhật, truy xuất và điều khiển dữ liệu từ các cơ sở dữ liệu quan hệ là ngôn ngữ nào sau đây?
+- Tin học|11|15 — `pack-tin-hoc-11-bai15.mp3` — MD5 `0fdfce95116bad220d0aaaca1bba79eb` — câu hỏi đầu tiên: Nhóm người dùng nào của website âm nhạc không cần khai báo, đăng nhập mà vẫn được tìm kiếm, xem danh sách các bản nhạc?
+- Tin học|11|16 — `pack-tin-hoc-11-bai16.mp3` — MD5 `a651e4e0b47c2adeec6c43db3f812b55` — câu hỏi đầu tiên: Vai trò quan trọng nhất liên quan tới công việc quản trị cơ sở dữ liệu của một tổ chức là gì?
+- Tin học|11|17 — `pack-tin-hoc-11-bai17-a.mp3` — MD5 `7cf65568cb0ac0e3f0957a1174c95978` — câu hỏi đầu tiên: Cho dãy số A = [1, 4, 7, 8, 3, 9, 10] và cần tìm kiếm phần tử có giá trị bằng 9. Thuật toán tìm kiếm tuần tự cần thực hiện bao nhiêu lần duyệt?
+- Tin học|11|17 — `pack-tin-hoc-11-bai17-b.mp3` — MD5 `0636d301be70169c091a0cf13e79f482` — câu hỏi đầu tiên: Trong số các hệ quản trị cơ sở dữ liệu được dùng phổ biến nhất hiện nay, hệ nào là sản phẩm mã nguồn mở miễn phí?
+- Tin học|11|18 — `pack-tin-hoc-11-bai18-a.mp3` — MD5 `97a0b054e87464c4b9e6e7d0f398e81a` — câu hỏi đầu tiên: Để mở tệp văn bản và ghi dữ liệu từ đầu, lệnh open() dùng tham số nào sau đây?
+- Tin học|11|18 — `pack-tin-hoc-11-bai18-b.mp3` — MD5 `cdd301861c9b77cd5a54b1a9282a61df` — câu hỏi đầu tiên: Trường nào là khoá chính của bảng banthuam trong cơ sở dữ liệu website âm nhạc?
+- Tin học|11|19 — `pack-tin-hoc-11-bai19-a.mp3` — MD5 `e50a29eb22b1ad46e4cf35a070467be2` — câu hỏi đầu tiên: Áp dụng thuật toán sắp xếp chèn cho dãy A = [5, 3, 9, 7, 2], sau vòng lặp thứ nhất dãy A trở thành
+- Tin học|11|19 — `pack-tin-hoc-11-bai19-b.mp3` — MD5 `9598d4e49e7709ad90bc653ba8f83e93` — câu hỏi đầu tiên: Để tạo lập cơ sở dữ liệu mới trong HeidiSQL, thao tác đầu tiên là gì?
+- Tin học|11|20 — `pack-tin-hoc-11-bai20-a.mp3` — MD5 `8a835c41683ec2cd0b5dc6f933ec7ec8` — câu hỏi đầu tiên: Áp dụng thuật toán sắp xếp chèn cho dãy số lượng các mặt hàng trong kho A = [5, 3, 10, 4, 8, 2], sau vòng lặp thứ nhất dãy A trở thành
+- Tin học|11|20 — `pack-tin-hoc-11-bai20-b.mp3` — MD5 `e0cb42686acc957f0966789c5e03b80d` — câu hỏi đầu tiên: Bảng bannhac được tạo lập trong bài học có cấu trúc nào sau đây?
+- Tin học|11|21 — `pack-tin-hoc-11-bai21-a.mp3` — MD5 `101bc1815d8a382138dfba0d9f5e6efd` — câu hỏi đầu tiên: Kiểm thử chương trình bằng các bộ dữ liệu kiểm thử có thể làm được điều gì sau đây?
+- Tin học|11|21 — `pack-tin-hoc-11-bai21-b.mp3` — MD5 `83f1bb021d3a045bc5fc062d515d0c72` — câu hỏi đầu tiên: Để thêm một hàng dữ liệu mới vào bảng nhacsi trong HeidiSQL, có thể dùng cách nào sau đây?
+- Tin học|11|22 — `pack-tin-hoc-11-bai22-a.mp3` — MD5 `37f0398cd17b2666936e6c6bb8cc269e` — câu hỏi đầu tiên: Chương trình 1 ở Hình 24.2 có hàm thời gian T1(n) bằng
+- Tin học|11|22 — `pack-tin-hoc-11-bai22-b.mp3` — MD5 `71e338c4947d178f1ade71fa851cbcc3` — câu hỏi đầu tiên: Khi thêm mới một bản nhạc vào bảng bannhac, trường nào KHÔNG cần nhập dữ liệu?
+- Tin học|11|23 — `pack-tin-hoc-11-bai23-a.mp3` — MD5 `caa5d0946256a5768e7afa0b28dffcbf` — câu hỏi đầu tiên: Thuật toán tìm kiếm tuần tự có hàm thời gian trong trường hợp tối nhất là T(n) = n + 1. Độ phức tạp thời gian O-lớn của thuật toán là
+- Tin học|11|23 — `pack-tin-hoc-11-bai23-b.mp3` — MD5 `05b5cfadfc37916ddac4922082d4cb49` — câu hỏi đầu tiên: Để lấy tên bản nhạc và tên nhạc sĩ từ hai bảng bannhac, nhacsi, câu truy vấn đúng là
+- Tin học|11|24 — `pack-tin-hoc-11-bai24-a.mp3` — MD5 `4e7b30f45bdc90c66a6d567e41cb6a97` — câu hỏi đầu tiên: Phương pháp làm mịn dần trong thiết kế chương trình là quá trình nào sau đây?
+- Tin học|11|24 — `pack-tin-hoc-11-bai24-b.mp3` — MD5 `6154b687a44d8210eb44c010769c2dae` — câu hỏi đầu tiên: Để sao lưu cơ sở dữ liệu mymusic trong HeidiSQL, cần chọn thẻ nào rồi chọn lệnh nào?
+
+- Tiến độ lô TS-SAO: 20/175. Sao cày tiếp đợt 2 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
