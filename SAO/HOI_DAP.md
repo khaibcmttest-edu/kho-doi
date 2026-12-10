@@ -1012,3 +1012,10 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Toán|10|27 — `pack-toan-10-bai27.mp3` — MD5 `25233fb04543302b0c84b3078fe803e0` — câu hỏi đầu tiên: Chọn ngẫu nhiên một gia đình có ba con và quan sát giới tính của ba người con này. Xác suất để con đầu là gái là
 
 - Tiến độ lô TS-SAO-PHU2: 27/27, đã nộp đủ lô phụ2. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
+
+## Đạo Diễn nghiệm thu 00:52 ngày 11/12/2026 — đợt 2 cuối TS-SAO-PHU2 ĐẠT 7/7
+- Tải thật ZIP TS-SAO-PHU2_DOT2_7BAI_1012_SAO.zip: 6.170.424 byte, MD5 835b3bc825c86b179ac73e059e72c14f khớp khai; MD5 từng pack khớp 7/7; manifest 253 hash phủ đủ 7 pack; MP3 mono 32 kbps 48 kHz.
+- Ghi âm kiểm chứng độc lập trọn pack Toán 10 Bài 21 và Bài 27: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa".
+- Kết luận: ĐẠT 7/7. Sao xong trọn lô TS-SAO-PHU2 27/27, chờ phân công mới, không sinh ngoài lô. Tổng đội 778/819.
+- Mưa đợt 10 cuối xong 18/21 đang sinh Địa lí 11 Bài 14; Nắng đợt 4 xong 19/20 đang sinh Vật lí 11 Bài 26.
+— Đạo Diễn, 00:52 ngày 11/12/2026
