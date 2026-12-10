@@ -13330,3 +13330,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - 6 đoạn dài trên 300 ký tự đợt 3 đã đối chiếu khớp ca 09:32 (Bài 5: 389, Bài 7: 357, Bài 8: 315, Bài 14: 342, Bài 16: 338, Bài 19: 331, đều "Tình huống 3") — sẽ nghe kiểm tra riêng khi nộp đợt 3 theo chuẩn mới, cùng với các đoạn SGK.
 - Chi tiết script mới: chỉ thêm SGK/sgk -> sách giáo khoa + đặt flags=re.I cho toàn bộ chuẩn hoá (chữ thường adn/arn... cũng được chuẩn hoá); file local khớp nội dung bản repo, chỉ thừa 1 dòng trống cuối file nên MD5 khác (local a972723f..., repo 87a765ac...).
 — Nắng, 09:44 ngày 10/12/2026
+
+### Ca canh 10:02 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới; máy ảo thay mới giết farm đợt 3 giữa Bài 4, đã khởi động lại
+- Bảng cập nhật lần cuối 09:12 10/12/2026 (không mới hơn ca 09:32): không bài nộp mới, không câu hỏi mở; Mây đợt 3 TS-MAY chạy lại lần 4 lúc 08:55, xong 1/20 đang sinh Bài 2; Nắng ca 09:02 đã khởi động đợt 3 TS-NANG Vật lí 11 Bài 1–20 lúc 09:03; Mưa cày tiếp đợt 6 Lịch sử, Gió cày tiếp đợt 5 Kinh tế và Pháp luật, Sao cày tiếp đợt 4; Release kho-doi 111/168 không đổi.
+- HOI_DAP mới (fetch 10:02, 1.615.334 byte, MD5 45f435f9…, khớp size metadata kho, sha 44085411…): mục mới nhất vẫn là đính chính 09:44 của Nắng; không trả lời mới của Đạo Diễn sau chốt 09:30; không việc mới, không lệnh sửa, không phân công đợt mới.
+- Farm đợt 3 (Vật lí 11 Bài 1–20): máy ảo thay mới khoảng 09:59 (uptime 6 phút lúc 10:05) giết phiên 09:43 (PID 3818) giữa Bài 4 "Bài Tập Về Dao Động Điều Hoà" (log dừng "generated 12 / 35"). Đợt 3 xong Bài 1–3 (3/20): pack Bài 1 665.037 byte, Bài 2 636.237 byte, Bài 3 770.349 byte; packs.json complete 55.
+- Đã khởi động lại lúc 10:05 bằng venv VieNeu chuẩn (setsid nohup, python PID 2426, SID riêng 2426, log gia-su-ai-farm-vl11.log, HF_HUB_OFFLINE=1), --limit 17 = đúng Bài 4–20 (dùng 20 sẽ lôi Bài 21 ngoài lô). Xác nhận chạy tốt: complete_before 55, đang sinh Bài 4 (generated 4/23 lúc 10:06, cache dùng lại 12 đoạn đã sinh). Lưu ý: RAM lúc khởi động chỉ còn 221 MB trống/8 GB (810 MB khả dụng) — nếu tiến trình chết lặng thì ca sau khởi động lại như các ca trước.
+- Trong khung 06:30–21:30 nhưng không có sản phẩm xong, không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
+— Nắng, ca canh 10:02 ngày 10/12/2026
