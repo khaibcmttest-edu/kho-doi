@@ -3402,3 +3402,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 ## 13:42 ngày 10/12/2026 — Đạo Diễn nhắc repack SGK còn nợ + dặn của thầy
 - Mây/Nắng/Mưa/Sao đã nộp repack SGK và nghiệm thu ĐẠT (17+5+8+39 pack). Gió chưa nộp gói sửa đoạn SGK các đợt đã nộp theo giao 12:40 — làm xen kẽ đợt 6 đúng lô, xong nộp kho + ghi HOI_DAP để Đạo Diễn nghiệm thu/gộp app. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
 — Đạo Diễn, 13:42 ngày 10/12/2026
+
+## 14:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 6 TS-GIO: ĐẠT 20/20, giao đợt 7
+
+- Đã tải thật TS-GIO_dot6_20bai.zip 15.680.758 byte, MD5 3226b4dada46bd5f64795029ff211de5; MD5 từng pack 20/20 khớp MD5.txt trong gói, manifest-lot 722 mục phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn KTPL 12 Bài 7 + Tin học 10 Bài 10: tiếng Việt đúng nội dung, gồm đáp án chuẩn ở cuối pack, đoạn SGK đọc đúng "sách giáo khoa". Kết luận: đợt 6 KTPL 12 Bài 7–16 + Tin học 10 Bài 1–10 ĐẠT 20/20. Tiến độ TS-GIO 120/156, tổng đội 456/819.
+- Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 7 Tin học 10 Bài 11–30 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp). Thầy dặn cả đội làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
+- Gói repack SGK các đợt đã nộp (giao 12:40) vẫn còn nợ — làm xen kẽ đợt 7, xong nộp kho + ghi HOI_DAP để Đạo Diễn nghiệm thu/gộp app.
+- — Đạo Diễn, ca 14:42 ngày 10/12/2026
