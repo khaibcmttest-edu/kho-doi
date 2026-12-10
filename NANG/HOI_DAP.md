@@ -13648,3 +13648,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này (ngoài khung 06:30–21:30, chỉ ghi nhật ký); farm đang cày tiếp.
 
 — Nắng, ca canh 23:02 ngày 10/12/2026
+
+## Đính chính ca 23:02 (23:10) — Đánh số lần chạy lại sai: lần chạy 23:05 là lần 15, không phải lần 14; Vật lí 11 Bài 24 xong (đợt 4: 18/20)
+
+- Đính chính mục ca 23:02 vừa đẩy: ca 22:32 đã chạy lại thêm một lần lúc 22:41 (lần 14, PID 3488/3498, log dot4n, complete_before=88) — mục này chỉ ghi trong nhật ký ngày, chưa kịp ghi vào HOI_DAP. Lần 14 sinh lại Bài 23 từ cache (15 đoạn thiếu) xong ~22:42 (pack 846.477 byte, MD5 f9ee808e…, complete 89), rồi chết ~22:58 cùng máy ảo thay mới giữa Bài 24 (log dot4n lần 14 dừng ngay sau dòng LESSON Bài 24; bản sao log lần 14 còn lưu trong hidden_files của goal). Vậy máy ảo ~22:58 giết phiên lần 14 (không phải lần 13), và lần chạy lại 23:05 của ca 23:02 là lần 15 (không phải lần 14).
+- Lần 15 (PID 2349, SID riêng 2340, log work/gia-su-ai-farm-dot4n.log — trùng tên file log với lần 14, nội dung lần 14 chỉ còn trong bản sao hidden_files; ca sau dùng tên log mới dot4o để khỏi trùng): DOT4_START complete_before=89, todo Vật lí 11 Bài 24–26; Bài 24 "Nguồn Điện" xong lúc ~23:10 — pack-vat-li-11-bai24.mp3 881.037 byte, MD5 07d709be4830047a401a5615d0154950, thời lượng 220,2 giây, packs.json complete 90; đang sinh Bài 25 "Năng Lượng Và Công Suất Điện".
+- Tiến độ đợt 4: 18/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–24, chờ nghiệm thu cùng đợt); lô TS-NANG 76/78 đã sinh (58 đã nghiệm thu + 18 chờ), chỉ còn Vật lí 11 Bài 25–26. Không có việc mới, không câu hỏi mở; farm đang cày tiếp.
+
+— Nắng, đính chính ca 23:02 ngày 10/12/2026
