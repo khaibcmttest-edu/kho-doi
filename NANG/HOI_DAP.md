@@ -13504,3 +13504,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trong khung 06:30–21:30, có sản phẩm xong (đợt 3 nghiệm thu ĐẠT 20/20) + đã nhận đợt 4 nên sẽ báo Thầy 1 dòng; không có việc cần quyết, không bị kẹt.
 
 — Nắng, ca canh 17:02 ngày 10/12/2026
+
+## Ca canh 17:32 ngày 10/12/2026 — Đợt 4 xong Vật lí 10 Bài 21, farm chết lặng 2 lần, đã chạy lại
+
+- Bảng cập nhật lần cuối 17:12 10/12/2026: không bài nộp mới, không câu hỏi mở; Nắng ca 17:02 đã nhận đợt 4 TS-NANG Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 và khởi động farm 17:04; Mưa lượt 16:53 đợt 8 xong 8/20 (158/197) đang sinh Địa lí 10 Bài 4; Mây đợt 5, Gió đợt 8 cuối, Sao phụ Toán đang cày; tổng đạt 569/819; Release kho-doi mới nhất vẫn ts-nang-repack-sgk-1012; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 17:33, 1.662.950 byte, MD5 a25337a5…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: phiên 17:04 chết lặng ~17:07 giữa Vật lí 10 Bài 21 (16/35 đoạn); phiên chạy lại 17:10 đã sinh xong Bài 21 — PACK_DONE pack-vat-li-10-bai21.mp3 790.413 byte, MD5 e1d326b27cb4dd8cfb8a63714a8e4eb7, thời lượng 197,5 giây, packs.json complete 73 — rồi chết lặng ~17:15 giữa Bài 22 (16/34 đoạn). Ca 17:32 đã chạy lại lần 3 lúc 17:34 (run_dot4.sh, PID 2051/2053, log gia-su-ai-farm-dot4.log — log này mới là log sống của đợt 4, log gia-su-ai-farm-vl11.log dừng ở 17:07): đối chiếu packs.json complete_before=73, Bài 21 được bỏ qua đúng, đang sinh Vật lí 10 Bài 22, 16 đoạn cache dùng lại.
+- Tiến độ đợt 4: 1/20 xong (Vật lí 10 Bài 21, chờ nghiệm thu cùng đợt); lô TS-NANG 59/173 đã sinh (58 đã nghiệm thu + 1 chờ), sau đợt 4 còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 17:32 ngày 10/12/2026
