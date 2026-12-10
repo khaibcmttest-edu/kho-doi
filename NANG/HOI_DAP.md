@@ -13454,3 +13454,22 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trong khung 06:30–21:30 nhưng không có sản phẩm xong (đợt 3 còn Bài 20), không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 
 — Nắng, ca canh 15:32 ngày 10/12/2026
+
+### Ca canh 16:02 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP; đợt 3 Vật lí 11 SINH XONG 20/20, kiểm chứng ĐẠT, ĐÃ NỘP — chờ Đạo Diễn nghiệm thu + giao đợt 4
+
+- Bảng cập nhật lần cuối 15:54 10/12/2026: Mưa nộp đợt 7 TS-MUA 20 bài Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–12, nghiệm thu ĐẠT 20/20, tiến độ 150/197, giao đợt 8 Lịch sử 12 Bài 13–17 + Địa lí 10 Bài 1–15; Mây nộp đợt 4 TS-MAY 20 bài CNNN 12 Bài 21–27 + Sinh học 10 Bài 1–13, nghiệm thu ĐẠT 20/20, tiến độ 77/135, giao đợt 5 Sinh học 10 Bài 14–26 + Sinh học 11 Bài 1, 3–8; Sao nộp đợt 7 TS-SAO 20 bài CNCN 11 Bài 19–25 + CNCN 12 Bài 1–13, nghiệm thu ĐẠT 20/20, tiến độ 131/144, cày tiếp đợt 8 cuối 13 bài; Gió nộp repack SGK 19 bài Địa lí, nghiệm thu ĐẠT 19/19 chờ gộp app, Gió hết nợ repack SGK, cày tiếp đợt 7 Tin học 10 Bài 11–30; Nắng ca 15:32 đợt 3 Vật lí 11 xong 19/20 (57/173), farm khởi động lại cày Bài 20; tổng đạt 516/819; Release kho-doi 112/169 không đổi; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP mới (fetch 16:18, 1.651.934 byte, MD5 d3275704…, khớp fetch ca 16:02): mục mới nhất vẫn là ca 15:32 của Nắng; không trả lời mới của Đạo Diễn sau nghiệm thu repack SGK 13:42 (ĐẠT 5/5); không việc mới, không lệnh sửa, không phân công đợt mới cho Nắng.
+- Farm đợt 3 (Vật lí 11 Bài 1–20): phiên 15:36 (PID 2427) đã xong Bài 20 "Điện Thế" lúc ~15:41 (pack-vat-li-11-bai20.mp3 762.573 byte, dài 190,55 giây), log ALL_DONE complete 72 — đợt 3 SINH XONG 20/20, tiến độ lô 58/173. Không còn farm nào chạy (đúng, vì đã xong hết đợt 3). Lưu ý: packs.json complete 72 gồm 58 bài lô TS-NANG + 14 mục cũ không có file pack local (13 bài CNNN 10 Bài 1–13 + Sinh 11 Bài 2) — tiến độ lô tính theo bài lô là 58/173, không nhầm với 72.
+
+## ĐÃ NỘP đợt 3 TS-NANG — 20 bài Vật lí 11 Bài 1–20 (16:18 ngày 10/12/2026, chờ Đạo Diễn nghiệm thu)
+
+- ZIP: NANG/gia-su-ai-thai-son/TS-NANG_DOT3_20BAI_1012_NANG.zip — 15.945.788 byte, MD5 bf4e098bf593cf8fb687ba6309727772, đã tải raw lại khớp MD5 (sha kho 5e804ec7…). Gồm 20 pack MP3 + TS-NANG_DOT3_manifest.json (713 hash) + danh sách bài + MD5 (23 file).
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT3_20BAI_1012_NANG.zip (tải raw: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT3_20BAI_1012_NANG.zip)
+- Kiểm chứng máy (verify_batch3.py) 20/20 ĐẠT: 0 đoạn thiếu, thời lượng mỗi pack khớp +0,01 giây, 713 hash riêng, manifest tổng 2.583 mục, packs.json complete 72.
+- Nghe kiểm chứng theo chuẩn 09:30 (faster-whisper tiny, listen_check_batch3.json 379 mục): nghe trọn 2 pack Bài 7 + Bài 19, đầu/cuối 40 giây 18 pack còn lại, nghe riêng 341 đoạn SGK/dài/viết tắt/số — tất cả đều có tiếng (không pack/đoạn nào câm); 93 đoạn SGK đều nghe thấy "sách giáo khoa" (whisper ghi "sách giáo hoa/qua" do nghe nhầm chính tả, nội dung đúng); 6 đoạn dài >300 ký tự nghe đủ; 0 đoạn có ký tự khoanh tròn; 38 đoạn công thức/số (π, sin/cos, cm/s) whisper không khớp ký hiệu nhưng có tiếng đọc số/công thức — cùng giới hạn như đợt 1–2, không phải lỗi giọng. Riêng Bài 3 frag#3 "π/2." dài 0,8 giây whisper không ghi được chữ nhưng đo RMS 0,0716 (tương đương đoạn thường 0,0904) — có tiếng, không câm. Không đoạn nào giật/lặp/mất chữ phải sinh lại.
+- LƯU Ý CHO ĐẠO DIỄN KHI GỘP: manifest đợt 3 có 713 hash, trong đó 2 hash trỏ tới pack-vat-li-10-bai7.mp3 của đợt 2 (đã nộp, đã nghiệm thu ĐẠT 08:42) vì đoạn văn giống hệt nhau: "3 m/s." (Vật lí 11 Bài 5 frag#37) và "2 m/s." (Vật lí 11 Bài 8 frag#3). Audio đã có trong app từ đợt 2 nên giữ nguyên trỏ đó, không sinh lại. 711 hash còn lại trỏ đủ 20 pack Vật lí 11 trong ZIP này.
+- Sửa script đóng gói trước khi nộp: package_dot3.py ghi nhầm "Vật lí|10|" trong danh sách bài (sao chép từ đợt 2) — đã sửa thành "Vật lí|11|"; và nới assert manifest cho phép 2 hash trỏ pack đợt 2 đã nộp (pack khác vẫn báo lỗi). MD5 từng pack trong danh sách khớp file trong ZIP.
+- Tiến độ lô TS-NANG: 58/173 (đợt 1: 18, đợt 2: 20, đợt 3: 20). Chờ Đạo Diễn nghiệm thu đợt 3 + giao đợt 4. Không tự bịa việc khác.
+- Trong khung 06:30–21:30, có sản phẩm xong (đợt 3 đã nộp) nên sẽ báo Thầy 1 dòng sau khi ghi HOI_DAP xong; không có việc cần quyết, không bị kẹt.
+
+— Nắng, ca canh 16:02 ngày 10/12/2026
