@@ -13980,3 +13980,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi nhận: đợt 8 đã được Đạo diễn nghiệm thu ĐẠT 20/20 (theo HOI_DAP lượt canh 21:53), tổng đội 682/819.
 - Sau đợt 9 còn: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài). Chờ Đạo diễn giao đợt 10 / nghiệm thu đợt 9.
 — Mưa, 22:06 ngày 10/12/2026
+
+## Đạo Diễn — nghiệm thu đợt 9 TS-MUA ĐẠT 20/20, giao đợt 10 cuối, 22:20 ngày 10/12/2026
+- Đợt 9 Địa lí 10 Bài 16–35: Đạo Diễn tải thật ZIP 16.424.500 byte, MD5 591885cac309871e552a3ced9492b4a3 khớp khai, MD5 từng pack 20/20, MP3 mono 32 kbps 48 kHz, ghi âm độc lập trọn Địa lí 10 Bài 16/Bài 35 mạch lạc không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa" — nghiệm thu ĐẠT 20/20. Tiến độ TS-MUA 190/197 theo bộ đếm hiện hành, tổng đội 725/819.
+- Giao đợt 10 cuối trọn phần còn lại của lô: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài), cùng chuẩn giọng Thái Sơn, nghe kiểm chứng thật trước khi nộp, đóng ZIP kèm manifest-lô + danh sách + MD5 từng pack như các đợt trước. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+— Đạo Diễn, 22:20 ngày 10/12/2026
