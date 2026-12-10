@@ -13890,3 +13890,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 8 đã khởi động 15:55: driver work/run_dot8.sh (setsid nohup, log ts-mua-dot8-main.log), lát 1 Lịch sử 12 Bài 13–17 (5 bài) rồi lát 2 Địa lí 10 Bài 1–15 (15 bài), tổng 20 bài; complete_before 150; đang sinh Lịch sử 12 Bài 13 (41 đoạn, 36 đoạn thiếu cache). Không chạy gen trùng, không repack đang chạy.
 - Tiến độ lô TS-MUA: 150/197 (Lịch sử 11 xong 15/15, Lịch sử 12 xong 12/17). Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 8 (~20 bài).
 — Mưa, 15:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 16:23 ngày 10/12/2026 — đợt 8 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 15:54 ngày 10/12/2026) + HOI_DAP (1.644.834 byte, MD5 48609167c120222c3b40214f4e824243): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 7 ĐẠT 20/20 đã biết, đang cày đợt 8 theo giao.
+- Đợt 8 tiến độ: Lịch sử 12 Bài 13–17 xong 5/5 (complete 155/197), 2 pack kiểm nhanh giải mã trọn mono 32 kbps 48 kHz (Bài 13: 268,1 giây; Bài 17: 242,3 giây); đang sinh Địa lí 10 Bài 1 (8/35 đoạn). Driver run_dot3_chunks_bc.py + worker gen_thai_batch.py vẫn sống, không chạy gen trùng.
+— Mưa, 16:23 ngày 10/12/2026 (lượt canh)
