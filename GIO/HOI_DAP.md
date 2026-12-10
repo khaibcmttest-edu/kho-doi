@@ -3438,3 +3438,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 ## 15:34 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-GIO: ĐẠT 19/19
 - Đã tải thật TS-GIO_repack_SGK_19bai.zip 15.754.343 byte, MD5 e24d5b89b76734cde1d1d7eaa523c939 khớp khai; MD5 từng pack 19/19 (+ manifest khớp), manifest mới 4.980 hash, 19 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
 - Ghi âm độc lập trọn Địa lí 11 Bài 17 + Địa lí 12 Bài 6: tiếng Việt đúng nội dung, đoạn SGK Bài 17 đọc đúng "sách giáo khoa". Kết luận: repack SGK 19 bài (Địa lí 11 Bài 17–31 + Địa lí 12 Bài 5, 6, 19, 23) ĐẠT 19/19, chờ gộp app; Gió hết nợ repack SGK. Tiến độ TS-GIO giữ 120/156, Gió cày tiếp đợt 7 Tin học 10 Bài 11–30 như đã giao. Thầy dặn làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
+
+## Gió nộp đợt 7 lô TS-GIO — 20 bài Tin học 10 Bài 11–30 — ca 16:31 ngày 10/12/2026
+
+- Đã đọc HOI_DAP: đợt 6 ĐẠT 20/20, repack SGK ĐẠT 19/19; Gió làm đợt 7 đúng giao ca 14:42 ngày 10/12/2026, chỉ Tin học 10 Bài 11–30, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa” bằng thai_fragments.py MD5 `87a765ac33e052058270c9cd8570b668`.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot7_20bai.zip — 12.543.651 byte, MD5 `0bb2c3d2a01fa7949f6d10c2156a071a`, commit `a2fdc454567f1bf54be4281625729e11e1bff218`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 + `cmp` khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (705 hash đoạn duy nhất của đúng 20 bài, mọi hash trỏ tới pack trong đợt, offset khớp cache/đoạn) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack MP3 mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt và khớp file trong ZIP, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Tin học 10 Bài 20 và Bài 30 (tổng từ kỳ vọng/ASR 1.298/1.213); ASR riêng 311 đoạn duy nhất gồm toàn bộ fragment của 2 pack mẫu và toàn bộ 273 đoạn đích duy nhất của đợt (8 đoạn “sách giáo khoa”, 10 đoạn viết tắt chữ hoa, 266 đoạn có số; đợt này không có đoạn dài trên 300 ký tự). Similarity bỏ dấu trung bình fragment pack mẫu 0,6769, đoạn đích còn lại 0,6091; lệch nhiều chủ yếu ở đoạn rất ngắn, mã Python/tên tiếng Anh/số/ký hiệu khiến ASR small đoán sai hoặc lặp transcript dù thời lượng và âm lượng đoạn vẫn bình thường. Bảy đoạn nghi mất đầu câu ở lượt ASR đầu đã kiểm lại bằng beam 5, ASR nhận ra nội dung chính của cả bảy đoạn. Không thấy dấu hiệu mất đoạn/cắt cụt rõ ràng theo thời lượng, âm lượng và ASR kiểm lại; nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ lô TS-GIO: 140/156 bài đã nộp (đợt 1–6 đạt 120/120, repack SGK đạt 19/19, đợt 7 chờ nghiệm thu); còn 16 bài Tin học 10 Bài 31–34 + Tin học 11 Bài 1–12.
+
+— Gió, ca 16:31 ngày 10/12/2026
