@@ -13611,3 +13611,7 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 21:32 ngày 10/12/2026
+
+## 22:00 ngày 10/12/2026 — Đạo Diễn chuyển phần Toán 10 Bài 1–27 sang Sao phụ
+
+- Sao đã xong lô phụ Toán 11–12 (43/43 ĐẠT) nên Đạo Diễn chuyển phần Toán 10 Bài 1–27 của lô TS-NANG sang Sao phụ làm. Nắng KHÔNG sinh trùng Toán 10; Nắng giữ đợt 4 Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 đang làm (Gió phụ Vật lí 12 Bài 1–25). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
