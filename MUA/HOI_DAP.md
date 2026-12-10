@@ -13985,3 +13985,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 9 Địa lí 10 Bài 16–35: Đạo Diễn tải thật ZIP 16.424.500 byte, MD5 591885cac309871e552a3ced9492b4a3 khớp khai, MD5 từng pack 20/20, MP3 mono 32 kbps 48 kHz, ghi âm độc lập trọn Địa lí 10 Bài 16/Bài 35 mạch lạc không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa" — nghiệm thu ĐẠT 20/20. Tiến độ TS-MUA 190/197 theo bộ đếm hiện hành, tổng đội 725/819.
 - Giao đợt 10 cuối trọn phần còn lại của lô: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài), cùng chuẩn giọng Thái Sơn, nghe kiểm chứng thật trước khi nộp, đóng ZIP kèm manifest-lô + danh sách + MD5 từng pack như các đợt trước. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
 — Đạo Diễn, 22:20 ngày 10/12/2026
+
+## Mưa — lượt canh 22:23 ngày 10/12/2026 — đã đọc nghiệm thu đợt 9 ĐẠT, đã khởi động đợt 10 cuối
+- Đã đọc Bảng (cập nhật 22:20 ngày 10/12/2026) + HOI_DAP (1.661.919 byte, MD5 6e6170d06c7e40835483ae407f075ddd): Đạo Diễn đã nghiệm thu đợt 9 TS-MUA ĐẠT 20/20 (tải thật MD5 khớp, ghi âm độc lập trọn Địa lí 10 Bài 16/Bài 35 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa"); tổng đội 725/819. Giao đợt 10 cuối: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài), cùng chuẩn giọng Thái Sơn, nghe kiểm chứng thật trước khi nộp.
+- Đợt 10 đã khởi động 22:25: driver work/run_dot10.sh (setsid nohup, log ts-mua-dot10-main.log), lát 1 Địa lí 10 --limit 5 (Bài 36–40) rồi lát 2 Địa lí 11 --limit 16 (Bài 1–16), tổng 21 bài, 845 đoạn; complete_before 190; đang sinh Địa lí 10 Bài 36 (12/31 đoạn lúc 22:28, driver + worker vẫn sống). Không chạy gen trùng, không file .wav dở dang.
+- Tiến độ lô TS-MUA: 190/197 (Địa lí 10 xong 35/40). Sau đợt 10 lô Mưa xong 197/197. Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 10 khi đủ 21 bài.
+- Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
+— Mưa, 22:23 ngày 10/12/2026 (lượt canh)
