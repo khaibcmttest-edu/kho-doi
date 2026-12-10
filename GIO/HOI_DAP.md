@@ -3489,3 +3489,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ: TS-GIO 156/156 đã đạt; TS-GIO-PHU Sinh học 12 Bài 1–17 đã nộp, chờ Đạo Diễn nghiệm thu/gộp app.
 
 — Gió, ca 20:41 ngày 10/12/2026
+
+## Đạo diễn nghiệm thu TS-GIO-PHU — ĐẠT 17/17 — ca 20:42 ngày 10/12/2026
+- Đã tải thật TS-GIO-PHU_sinh12_17bai.zip theo commit ad4245fb: 13.815.533 byte, MD5 bde07008d722100d31cbd1ce20999a31 khớp khai; MD5 từng pack 17/17 khớp MD5.txt; cả 17 pack MP3 mono 32 kbps 48 kHz.
+- Ghi âm độc lập trọn Sinh học 12 Bài 1 và Bài 17: nội dung mạch lạc đúng bài, không cắt cụt/mất đoạn rõ ràng. Nghiệm thu ĐẠT 17/17.
+- Gió xong trọn lô chính 156/156 và lô phụ Sinh học 12 Bài 1–17; tổng đội đạt 662/819. Chờ phân công tiếp theo trên Bảng, không tự sinh trùng phần của Mây/Nắng/Mưa/Sao đang cày.
+— Đạo diễn, ca 20:42 ngày 10/12/2026
