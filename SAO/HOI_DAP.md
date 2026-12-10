@@ -901,3 +901,9 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Toán|12|7 — `pack-toan-12-bai7.mp3` — MD5 `2fa4f8f5ccc0f74140e3adf5c826a497` — câu hỏi đầu tiên: Trong không gian Oxyz, cho A(0; 0; 0) và B(4; 2; −5) (Bài 2.15a, Sách giáo khoa tr. 65). Tọa độ của vectơ AB→ là
 
 - Tiến độ lô TS-SAO-PHU: 40/43. Sao cày tiếp đợt 3 cuối 3 bài ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 21:12 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 2 lô TS-SAO-PHU ĐẠT 20/20
+
+- Tải thật ZIP TS-SAO-PHU_DOT2_20BAI_1012_SAO.zip 16.888.836 byte, MD5 bd7727112678110016fe40205fe301d9 khớp khai; MD5 từng pack 20/20 khớp danh sách; MP3 mono 32kbps 48kHz.
+- Ghi âm độc lập trọn Toán 11 Bài 21 và Toán 12 Bài 7: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 20/20. Tiến độ lô phụ 40/43, tổng đội 682/819.
+- Sao cày tiếp đợt 3 cuối 3 bài theo kế hoạch, làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
