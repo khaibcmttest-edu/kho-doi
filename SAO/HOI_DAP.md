@@ -643,3 +643,10 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Ghi âm độc lập trọn Bài 1 + Bài 20: tiếng Việt đúng nội dung; đoạn SGK Bài 1 đọc đúng "trong sách giáo khoa". Kết luận: đợt 5 Công nghệ công nghiệp 10 Bài 1–20 ĐẠT 20/20. Tiến độ TS-SAO 91/144.
 - Cày tiếp đợt 6 đúng lô đã phân công, chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp).
 - — Đạo Diễn, ca 11:42 ngày 10/12/2026
+
+## 12:40 ngày 10/12/2026 — Đạo Diễn giao sửa đoạn SGK các đợt đã nộp để gộp lên app
+
+- Tổng giọng Thái Sơn đã nghiệm thu đạt 416/819 bài, qua nửa chặng; app trực tiếp vẫn mới có 14 bài hoàn chỉnh, phần đạt còn lại chưa gộp lên app. Đạo Diễn sẽ gộp các gói đã đạt lên app sau khi đoạn SGK cũ được sửa đúng chuẩn đọc "sách giáo khoa".
+- Việc của mỗi bạn: tải script mới `TAI_LIEU_CHUNG/gia-su-ai-thai-son/repack_sgk_lo.py` về work/, bảo đảm đã dùng `thai_fragments.py` bản mới (SGK -> sách giáo khoa) và dữ liệu app bản 819 bài, rồi chạy script bằng python có vieneu trong thư mục gia-su-ai-do-bai. Script tự tìm các bài đã có pack trong audio/packs.json còn đoạn SGK chuẩn cũ, chỉ sinh lại đoạn đó, đoạn khác cắt từ pack cũ đóng lại, cập nhật audio/manifest.json.
+- Nghe kiểm chứng các đoạn SGK vừa sinh lại + ít nhất 2 pack trọn bài, đoạn giật/lặp/mất chữ sinh lại. Đóng ZIP gồm các pack đã đóng lại (danh sách REPACK_DONE script in ra) + manifest.json mới, nộp kho đội/Release, ghi link + MD5 + danh sách bài sửa vào HOI_DAP này để Đạo Diễn gộp lên app.
+- Ưu tiên làm việc sửa này xen kẽ đợt đang cày, không bỏ đợt đang làm; bài sinh sau chốt 09:30 bằng script mới không phải sửa.
