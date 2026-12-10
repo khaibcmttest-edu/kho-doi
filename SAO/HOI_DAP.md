@@ -742,3 +742,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 ## 13:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-SAO ĐẠT 39/39
 - Đã tải thật TS-SAO_REPACK_SGK_39BAI_1012_SAO.zip 34.117.367 byte, MD5 5db6137e34a7567534fdfba9c9c62f1b khớp khai; 39 pack mono 32 kbps 48 kHz giải mã trọn; ghi âm độc lập trọn Tin học 11 Bài 13 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 39/39, chờ gộp app. Sao cày tiếp đợt 7 đúng lô. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
 — Đạo Diễn, 13:42 ngày 10/12/2026
+## 15:04 ngày 10/12/2026 — Sao nộp đợt 7 lô TS-SAO giọng Thái Sơn: 20 bài Công nghệ công nghiệp 11 Bài 19–25 + Công nghệ công nghiệp 12 Bài 1–13, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT7_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT7_20BAI_1012_SAO.zip — 15.070.826 byte — MD5 `26e314f730c24c379ca6a28042cb1e8d` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/6b65cc822f983b623138635977e3848c5e974fc7 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (714 hash duy nhất phủ đủ 812 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT7_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,1 đến -19,5 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+- Công nghệ công nghiệp|11|19 — `pack-cong-nghe-cong-nghiep-11-bai19.mp3` — MD5 `f274a30678f0b88f4010997cfddf875a` — câu hỏi đầu tiên: Cơ cấu trục khuỷu thanh truyền trong động cơ đốt trong gồm các chi tiết chính nào?
+- Công nghệ công nghiệp|11|20 — `pack-cong-nghe-cong-nghiep-11-bai20.mp3` — MD5 `c1263a481242d3c26187c09e0f63cc37` — câu hỏi đầu tiên: Hệ thống bôi trơn trong động cơ đốt trong có nhiệm vụ nào sau đây?
+- Công nghệ công nghiệp|11|21 — `pack-cong-nghe-cong-nghiep-11-bai21.mp3` — MD5 `be23a656d4840e78bf3c9969ffbe7ddd` — câu hỏi đầu tiên: Ô tô là phương tiện giao thông vận tải chủ yếu trên đường nào sau đây?
+- Công nghệ công nghiệp|11|22 — `pack-cong-nghe-cong-nghiep-11-bai22.mp3` — MD5 `3683028e075ae1663d74c520606fa19a` — câu hỏi đầu tiên: Mô men chủ động từ động cơ được truyền đến các bánh xe sau thông qua những bộ phận nào?
+- Công nghệ công nghiệp|11|23 — `pack-cong-nghe-cong-nghiep-11-bai23.mp3` — MD5 `ba938304ca4596da4460e0c0ee412172` — câu hỏi đầu tiên: Các bộ phận chính của bánh xe ô tô gồm những bộ phận nào?
+- Công nghệ công nghiệp|11|24 — `pack-cong-nghe-cong-nghiep-11-bai24.mp3` — MD5 `56df1c8e02329d7477538faf0c2fbdc4` — câu hỏi đầu tiên: Cấu tạo chung của hệ thống lái gồm những bộ phận nào?
+- Công nghệ công nghiệp|11|25 — `pack-cong-nghe-cong-nghiep-11-bai25.mp3` — MD5 `eb18231a8e05e12abbc7180ef75a8bfe` — câu hỏi đầu tiên: Hệ thống phanh thuỷ lực gồm những bộ phận chính nào?
+- Công nghệ công nghiệp|12|1 — `pack-cong-nghe-cong-nghiep-12-bai1.mp3` — MD5 `9c44666fbf5c96a66fafce7faace585c` — câu hỏi đầu tiên: Kĩ thuật điện là ngành kĩ thuật liên quan đến nghiên cứu và ứng dụng công nghệ nào sau đây vào sản xuất, truyền tải, phâ
+- Công nghệ công nghiệp|12|2 — `pack-cong-nghe-cong-nghiep-12-bai2.mp3` — MD5 `2bf1f3c5ab4e5fe6a2a494943fb7905e` — câu hỏi đầu tiên: Công việc nào sau đây thuộc ngành nghề thiết kế điện?
+- Công nghệ công nghiệp|12|3 — `pack-cong-nghe-cong-nghiep-12-bai3.mp3` — MD5 `4b3a623c294285e89ef9b3f177ce23b8` — câu hỏi đầu tiên: Trong máy phát điện ba pha, ba cuộn dây đặt trên stato lệch nhau một góc bao nhiêu?
+- Công nghệ công nghiệp|12|4 — `pack-cong-nghe-cong-nghiep-12-bai4.mp3` — MD5 `a9b660c0a0f01f617915f38f902e4009` — câu hỏi đầu tiên: Thành phần nào tạo ra điện năng và cung cấp cho hệ thống điện quốc gia?
+- Công nghệ công nghiệp|12|5 — `pack-cong-nghe-cong-nghiep-12-bai5.mp3` — MD5 `23ebe2a1b622a5b23094b915769a5dfd` — câu hỏi đầu tiên: Sản xuất điện năng là quá trình nào sau đây?
+- Công nghệ công nghiệp|12|6 — `pack-cong-nghe-cong-nghiep-12-bai6.mp3` — MD5 `9d9541b9fc0443e53e5fe1fcdb0f7112` — câu hỏi đầu tiên: Mạng điện sản xuất quy mô nhỏ có công suất tiêu thụ điện năng trong khoảng nào sau đây?
+- Công nghệ công nghiệp|12|7 — `pack-cong-nghe-cong-nghiep-12-bai7.mp3` — MD5 `f45d5c804691c83f9796d84e61a71ab5` — câu hỏi đầu tiên: Mạng điện hạ áp dùng trong sinh hoạt thuộc lưới điện nào sau đây?
+- Công nghệ công nghiệp|12|8 — `pack-cong-nghe-cong-nghiep-12-bai8.mp3` — MD5 `f4af375dce64eb45fb089b43682fddfb` — câu hỏi đầu tiên: Nhiệm vụ của hệ thống điện trong gia đình là gì?
+- Công nghệ công nghiệp|12|9 — `pack-cong-nghe-cong-nghiep-12-bai9.mp3` — MD5 `ddada89843715dcbee7d3c9d212b47d7` — câu hỏi đầu tiên: Chức năng của công tơ điện trong hệ thống điện gia đình là
+- Công nghệ công nghiệp|12|10 — `pack-cong-nghe-cong-nghiep-12-bai10.mp3` — MD5 `8688e166649f401733e3be0791c19589` — câu hỏi đầu tiên: Muốn điều khiển bóng đèn từ hai vị trí khác nhau cần sử dụng loại công tắc nào sau đây?
+- Công nghệ công nghiệp|12|11 — `pack-cong-nghe-cong-nghiep-12-bai11.mp3` — MD5 `4412fde5348d6c8979e62fd54fb43a57` — câu hỏi đầu tiên: Biển báo trong Hình 11.1 SGK có ý nghĩa gì? %%HLIMG0%%
+- Công nghệ công nghiệp|12|12 — `pack-cong-nghe-cong-nghiep-12-bai12.mp3` — MD5 `48f1ea6356784f66dad36166d5fc90fd` — câu hỏi đầu tiên: Tiết kiệm điện năng là gì?
+- Công nghệ công nghiệp|12|13 — `pack-cong-nghe-cong-nghiep-12-bai13.mp3` — MD5 `484298be61fac6cefdd032be973cac34` — câu hỏi đầu tiên: Kĩ thuật điện tử là lĩnh vực kĩ thuật liên quan đến nghiên cứu và ứng dụng linh kiện điện tử, mạch tích hợp, vi điều khi
+
+- Tiến độ lô TS-SAO: 131/144. Sao cày tiếp đợt 8 cuối 13 bài ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
