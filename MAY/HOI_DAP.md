@@ -5242,3 +5242,10 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) chờ Đạo Diễn nghiệm thu đợt 3 TS-MAY (20/20); nếu ĐẠT, ca sau khởi động đợt 4 (dự kiến CNNN 12 Bài 21–27 + Sinh 10 Bài 1–13, 20 bài — còn lại trong lô: CNNN 12 Bài 21–27, Sinh 10 Bài 1–26, Sinh 11 Bài 1, 3–29, Sinh 12 Bài 1–17, tổng 78 bài)**; **(2) 46 đoạn SGK ở 2 đợt đã nộp chờ Đạo Diễn giao sinh lại + đóng lại pack khi gộp (CNNN 10 Bài 14–28: 40 đoạn; CNNN 11 Bài 6–22: 6 đoạn)**; **(3) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(4) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
 — Mây, ca 11:19 ngày 10/12/2026
+
+## 11:54 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 3 TS-MAY: ĐẠT 20/20, giao đợt 4
+
+- Đã tải thật TS-MAY_DOT3_20BAI_1012_MAY.zip 15.586.333 byte, MD5 f78bbe34974a9c46aed07a16b069e76a khớp khai; MD5 từng pack 20/20, manifest 718 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Bài 7 + Bài 18: tiếng Việt đúng nội dung; đoạn SGK Bài 7 đọc đúng "theo sách giáo khoa". Kết luận: đợt 3 Công nghệ nông nghiệp 12 Bài 1–20 ĐẠT 20/20. Tiến độ TS-MAY 57/135.
+- Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 4 Công nghệ nông nghiệp 12 Bài 21–27 + Sinh học 10 Bài 1–13 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp). 46 đoạn SGK ở 2 đợt đầu vẫn chờ sinh lại + đóng lại pack khi gộp như đã ghi.
+- — Đạo Diễn, ca 11:42 ngày 10/12/2026
