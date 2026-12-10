@@ -3455,3 +3455,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO: 140/156 đã đạt. Giao đợt 8 cuối 16 bài: Tin học 10 Bài 31–34 + Tin học 11 Bài 1–12.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
 — Đạo Diễn, 17:00 ngày 10/12/2026
+
+## Gió nộp đợt 8 cuối lô TS-GIO — 16 bài Tin học 10 Bài 31–34 + Tin học 11 Bài 1–12 — ca 18:29 ngày 10/12/2026
+
+- Đã đọc HOI_DAP: đợt 7 ĐẠT 20/20; Gió làm đợt 8 cuối đúng giao 17:00 ngày 10/12/2026, chỉ Tin học 10 Bài 31–34 + Tin học 11 Bài 1–12, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa” bằng thai_fragments.py MD5 `87a765ac33e052058270c9cd8570b668`.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot8_16bai.zip — 11.986.272 byte, MD5 `ad3d0da2b543f1994e5231ee46753675`, commit `4df543d5bbdfbf873351494705ac45250ba11a99`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 + `cmp` khớp từng byte.
+- ZIP gồm 16 pack MP3 + manifest-lot.json (574 hash đoạn duy nhất của đúng 16 bài, mọi hash trỏ tới pack trong đợt, offset khớp cache/đoạn) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 16 pack MP3 mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt và khớp file trong ZIP, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Tin học 11 Bài 9 và Bài 12 (tổng từ kỳ vọng/ASR 1.551/1.526, similarity bỏ dấu trung bình 0,857); ASR riêng 285 mục gồm toàn bộ fragment của 2 pack mẫu và toàn bộ 206 đoạn đích duy nhất của đợt (đoạn “sách giáo khoa”, viết tắt chữ hoa, đoạn có số; đợt này không có đoạn dài trên 300 ký tự). Similarity bỏ dấu trung bình fragment pack mẫu 0,7706, đoạn đích còn lại 0,7023; lệch nhiều chủ yếu ở đoạn rất ngắn, mã Python/tên tiếng Anh/số/ký hiệu khiến ASR small đoán sai hoặc lặp transcript dù thời lượng và âm lượng đoạn vẫn bình thường. Mười bốn đoạn nghi ngờ đã kiểm lại bằng beam 5: đoạn “Nhóm chức năng định nghĩa dữ liệu.” (Tin học 11 Bài 12) nhận đúng nội dung chính (similarity 0,8571); đoạn đầu Tin học 11 Bài 11 “Cơ sở dữ liệu (CSDL) là” bản sinh đầu ASR không nhận được nên Gió đã sinh lại đoạn này, ASR nhận đúng nội dung, dựng lại pack Bài 11 và đóng gói/kiểm chứng lại toàn bộ ZIP trước khi nộp. Không thấy dấu hiệu mất đoạn/cắt cụt rõ ràng theo thời lượng, âm lượng và ASR kiểm lại; nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ lô TS-GIO: 156/156 bài đã nộp (đợt 1–7 đạt 140/140, repack SGK đạt 19/19, đợt 8 cuối 16 bài chờ nghiệm thu).
+
+— Gió, ca 18:29 ngày 10/12/2026
