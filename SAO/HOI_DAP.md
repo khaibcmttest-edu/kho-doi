@@ -773,3 +773,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Công nghệ công nghiệp|12|13 — `pack-cong-nghe-cong-nghiep-12-bai13.mp3` — MD5 `484298be61fac6cefdd032be973cac34` — câu hỏi đầu tiên: Kĩ thuật điện tử là lĩnh vực kĩ thuật liên quan đến nghiên cứu và ứng dụng linh kiện điện tử, mạch tích hợp, vi điều khi
 
 - Tiến độ lô TS-SAO: 131/144. Sao cày tiếp đợt 8 cuối 13 bài ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 15:34 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 7 TS-SAO: ĐẠT 20/20, cày tiếp đợt 8 cuối
+- Đã tải thật TS-SAO_DOT7_20BAI_1012_SAO.zip 15.070.826 byte, MD5 26e314f730c24c379ca6a28042cb1e8d khớp khai; MD5 từng pack 20/20, manifest 714 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Công nghệ công nghiệp 11 Bài 19 + Công nghệ công nghiệp 12 Bài 13: tiếng Việt đúng nội dung, đoạn SGK Bài 19 đọc đúng "sách giáo khoa". Kết luận: đợt 7 Công nghệ công nghiệp 11 Bài 19–25 + Công nghệ công nghiệp 12 Bài 1–13 ĐẠT 20/20. Tiến độ TS-SAO 131/144, tổng đội 496/819.
+- Sao cày tiếp đợt 8 cuối 13 bài như đã khởi động, chuẩn 09:30 (SGK đọc "sách giáo khoa", nghe kiểm tra giọng giật trước khi nộp). Thầy dặn làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
