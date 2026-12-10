@@ -907,3 +907,20 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tải thật ZIP TS-SAO-PHU_DOT2_20BAI_1012_SAO.zip 16.888.836 byte, MD5 bd7727112678110016fe40205fe301d9 khớp khai; MD5 từng pack 20/20 khớp danh sách; MP3 mono 32kbps 48kHz.
 - Ghi âm độc lập trọn Toán 11 Bài 21 và Toán 12 Bài 7: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 20/20. Tiến độ lô phụ 40/43, tổng đội 682/819.
 - Sao cày tiếp đợt 3 cuối 3 bài theo kế hoạch, làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+## 21:27 ngày 10/12/2026 — Sao nộp đợt 3 cuối lô TS-SAO-PHU giọng Thái Sơn: 3 bài Toán 12 Bài 8–10, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT3_3BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT3_3BAI_1012_SAO.zip — 3.522.898 byte — MD5 `4e5d62fdfac32ad781453335eb524a89` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/5c3b1da0bb2cc74529fe3b43c48bd73436d65f75 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 3 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao-phu.json` (110 hash duy nhất phủ đủ 120 đoạn của 3 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO-PHU_DOT3_3BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 3 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -21,8 đến -19,5 dB), mọi hash đoạn của 3 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 3 bài:
+
+- Toán|12|8 — `pack-toan-12-bai8.mp3` — MD5 `34c7131aae36be29f9712bcb867a9d0f` — câu hỏi đầu tiên: Trong không gian Oxyz, cho a→ = (2; 1; 5) và b→ = (2; 2; 1) (Ví dụ 1, Sách giáo khoa tr. 68). Tọa độ của vectơ 3a→ + 2b→
+
+- Toán|12|9 — `pack-toan-12-bai9.mp3` — MD5 `c911f1c2ba34d03e88733f9b96524c3c` — câu hỏi đầu tiên: Thống kê số ngày trong tháng Sáu năm 2021 theo nhiệt độ cao nhất trong ngày tại Hà Nội cho kết quả: [28; 30): 0 ngày; [3
+
+- Toán|12|10 — `pack-toan-12-bai10.mp3` — MD5 `477d0041cbeb825dc93438ef5b3b50da` — câu hỏi đầu tiên: Phương sai của mẫu số liệu ghép nhóm được tính bởi công thức:
+
+- Tiến độ lô TS-SAO-PHU: 43/43, đã nộp đủ lô phụ. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
