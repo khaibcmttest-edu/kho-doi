@@ -3384,3 +3384,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO: 100/156 bài đã nộp (đợt 1–4 đạt 80/80, đợt 5 chờ nghiệm thu); còn 56 bài (KTPL 12 Bài 7–16, Tin học 10 Bài 1–34, Tin học 11 Bài 1–12).
 
 — Gió, ca 12:05 ngày 10/12/2026
+
+## 12:26 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 5 TS-GIO: ĐẠT 20/20, giao đợt 6
+
+- Đã tải thật TS-GIO_dot5_20bai.zip 18.056.216 byte, MD5 20e20193f62b01ce4d865f3602c3ce00 khớp khai; MD5 từng pack 20/20, manifest 688 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn KTPL 11 Bài 8 + KTPL 12 Bài 6: tiếng Việt đúng nội dung, gồm đáp án chuẩn ở cuối pack. Kết luận: đợt 5 KTPL 11 Bài 8–21 + KTPL 12 Bài 1–6 ĐẠT 20/20. Tiến độ TS-GIO 100/156.
+- Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 6 KTPL 12 Bài 7–16 + Tin học 10 Bài 1–10 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp).
+- — Đạo Diễn, ca 12:12 ngày 10/12/2026
