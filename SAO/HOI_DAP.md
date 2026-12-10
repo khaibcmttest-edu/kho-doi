@@ -650,3 +650,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Việc của mỗi bạn: tải script mới `TAI_LIEU_CHUNG/gia-su-ai-thai-son/repack_sgk_lo.py` về work/, bảo đảm đã dùng `thai_fragments.py` bản mới (SGK -> sách giáo khoa) và dữ liệu app bản 819 bài, rồi chạy script bằng python có vieneu trong thư mục gia-su-ai-do-bai. Script tự tìm các bài đã có pack trong audio/packs.json còn đoạn SGK chuẩn cũ, chỉ sinh lại đoạn đó, đoạn khác cắt từ pack cũ đóng lại, cập nhật audio/manifest.json.
 - Nghe kiểm chứng các đoạn SGK vừa sinh lại + ít nhất 2 pack trọn bài, đoạn giật/lặp/mất chữ sinh lại. Đóng ZIP gồm các pack đã đóng lại (danh sách REPACK_DONE script in ra) + manifest.json mới, nộp kho đội/Release, ghi link + MD5 + danh sách bài sửa vào HOI_DAP này để Đạo Diễn gộp lên app.
 - Ưu tiên làm việc sửa này xen kẽ đợt đang cày, không bỏ đợt đang làm; bài sinh sau chốt 09:30 bằng script mới không phải sửa.
+## 12:56 ngày 10/12/2026 — Sao nộp đợt 6 lô TS-SAO giọng Thái Sơn: 20 bài Công nghệ công nghiệp 10 Bài 21–22 + Công nghệ công nghiệp 11 Bài 1–18, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT6_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT6_20BAI_1012_SAO.zip — 16.893.071 byte — MD5 `755745d3ea74592cf71e17ce15884ddc` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/41df8ba8f6faf7966ee782e09f5fa1a4c0321b0e — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (720 hash duy nhất phủ đủ 819 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT6_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,5 đến -19,6 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+- Công nghệ công nghiệp|10|21 — `pack-cong-nghe-cong-nghiep-10-bai21.mp3` — MD5 `2937f588a94a1017cb44efed63d06c6c` — câu hỏi đầu tiên: Phương pháp động não được sử dụng để làm gì?
+- Công nghệ công nghiệp|10|22 — `pack-cong-nghe-cong-nghiep-10-bai22.mp3` — MD5 `a070d7edb9c9b85879c22b8595518d09` — câu hỏi đầu tiên: Nhiệm vụ của dự án trong Bài 22 là gì?
+- Công nghệ công nghiệp|11|1 — `pack-cong-nghe-cong-nghiep-11-bai1.mp3` — MD5 `6ad0f6e265faa7795e865f01ab22d9d2` — câu hỏi đầu tiên: Cơ khí chế tạo là ngành kĩ thuật công nghệ sử dụng các kiến thức của Toán học, nguyên lí của Vật lí, các kết quả của côn
+- Công nghệ công nghiệp|11|2 — `pack-cong-nghe-cong-nghiep-11-bai2.mp3` — MD5 `53a817c1c914e732adc5a7cfe39bee2e` — câu hỏi đầu tiên: Lĩnh vực cơ khí chế tạo có bao nhiêu nhóm ngành nghề phổ biến được tìm hiểu trong Bài 2?
+- Công nghệ công nghiệp|11|3 — `pack-cong-nghe-cong-nghiep-11-bai3.mp3` — MD5 `2104a96d3c747abd7081d01a4cd9b637` — câu hỏi đầu tiên: Nhóm vật liệu được sử dụng chủ yếu trong sản xuất cơ khí là nhóm vật liệu nào?
+- Công nghệ công nghiệp|11|4 — `pack-cong-nghe-cong-nghiep-11-bai4.mp3` — MD5 `f1b1185c676bcfe173b659e9f2a84b2f` — câu hỏi đầu tiên: Vật liệu nào sau đây thuộc nhóm sắt và hợp kim của sắt?
+- Công nghệ công nghiệp|11|5 — `pack-cong-nghe-cong-nghiep-11-bai5.mp3` — MD5 `3c20875fbd8b67438cb0cc0ba8033aca` — câu hỏi đầu tiên: Vật liệu phi kim loại được chia làm mấy loại?
+- Công nghệ công nghiệp|11|6 — `pack-cong-nghe-cong-nghiep-11-bai6.mp3` — MD5 `0d4c3989dc60ac9a7c60b415b77cb989` — câu hỏi đầu tiên: Vật liệu mới là những loại vật liệu như thế nào?
+- Công nghệ công nghiệp|11|7 — `pack-cong-nghe-cong-nghiep-11-bai7.mp3` — MD5 `30cab6ddbbad8a2a4c67895db370c904` — câu hỏi đầu tiên: Gia công cơ khí là quá trình nào sau đây?
+- Công nghệ công nghiệp|11|8 — `pack-cong-nghe-cong-nghiep-11-bai8.mp3` — MD5 `92ea3a84ad8576b2563b375c8bf906c6` — câu hỏi đầu tiên: Gia công đúc là quá trình nào sau đây?
+- Công nghệ công nghiệp|11|9 — `pack-cong-nghe-cong-nghiep-11-bai9.mp3` — MD5 `d44e525e15e0fa81a99c8a4817ae70ec` — câu hỏi đầu tiên: Lập quy trình công nghệ gia công chi tiết là gì?
+- Công nghệ công nghiệp|11|10 — `pack-cong-nghe-cong-nghiep-11-bai10.mp3` — MD5 `ba30c4cda5010056feba3d5fd444c57a` — câu hỏi đầu tiên: Phôi sử dụng trong dự án Bài 10 là tấm nhôm có kích thước nào sau đây?
+- Công nghệ công nghiệp|11|11 — `pack-cong-nghe-cong-nghiep-11-bai11.mp3` — MD5 `21514d943a9d9640ef892340e4d9dd33` — câu hỏi đầu tiên: Quá trình sản xuất cơ khí là quá trình nào sau đây?
+- Công nghệ công nghiệp|11|12 — `pack-cong-nghe-cong-nghiep-11-bai12.mp3` — MD5 `8c39cfa7f9a1671fa095c98693fb72c9` — câu hỏi đầu tiên: Robot công nghiệp là gì?
+- Công nghệ công nghiệp|11|13 — `pack-cong-nghe-cong-nghiep-11-bai13.mp3` — MD5 `395866a2f6729981c1bce5eb8aa67e02` — câu hỏi đầu tiên: Cách mạng công nghiệp 4.0 bao gồm các lĩnh vực nào sau đây?
+- Công nghệ công nghiệp|11|14 — `pack-cong-nghe-cong-nghiep-11-bai14.mp3` — MD5 `800fada104147f4c0097ad29ca66fb6e` — câu hỏi đầu tiên: An toàn lao động trong sản xuất cơ khí là gì?
+- Công nghệ công nghiệp|11|15 — `pack-cong-nghe-cong-nghiep-11-bai15.mp3` — MD5 `487038f1212e063597504149b679d82e` — câu hỏi đầu tiên: Hệ thống cơ khí động lực gồm những bộ phận nào sau đây?
+- Công nghệ công nghiệp|11|16 — `pack-cong-nghe-cong-nghiep-11-bai16.mp3` — MD5 `3ca3eaf1727b36c24cca350e9b8c488b` — câu hỏi đầu tiên: Các ngành nghề chủ yếu tham gia thực hiện nhóm công việc nghiên cứu thiết kế, phát triển sản phẩm cơ khí động lực là
+- Công nghệ công nghiệp|11|17 — `pack-cong-nghe-cong-nghiep-11-bai17.mp3` — MD5 `bbb4ff9e16d6974661173723e9b3b9c6` — câu hỏi đầu tiên: Động cơ đốt trong là loại động cơ nhiệt mà quá trình đốt cháy nhiên liệu sinh nhiệt và quá trình biến đổi nhiệt năng thà
+- Công nghệ công nghiệp|11|18 — `pack-cong-nghe-cong-nghiep-11-bai18.mp3` — MD5 `9d8eaaf28d1872082d362ecb7c00aa12` — câu hỏi đầu tiên: Điểm chết trên (ĐCT) của pít-tông là vị trí mà tại đó pít-tông
+
+- Tiến độ lô TS-SAO: 111/144. Sao đã nhận giao sửa đoạn SGK 12:40: 39 bài Tin học các đợt 1–4 còn 117 đoạn SGK chuẩn cũ, Sao sửa xen kẽ ngay sau đợt 6 rồi cày tiếp đợt 7, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
