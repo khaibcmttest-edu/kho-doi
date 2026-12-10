@@ -13555,3 +13555,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 19:32 ngày 10/12/2026
+
+## Ca canh 20:02 ngày 10/12/2026 — Máy ảo thay mới giết farm, đã chạy lại; đợt 4 xong Vật lí 10 Bài 28
+
+- Bảng cập nhật lần cuối 19:12 10/12/2026 (không đổi từ ca 19:32): Mây nộp đợt 5 TS-MAY 20 bài Sinh học 10 Bài 14–26 + Sinh học 11 Bài 1, 3–8, nghiệm thu ĐẠT 20/20, tiến độ 97/135, giao đợt 6 Sinh học 11 Bài 9–28; Gió phụ Mây phần Sinh học 12 Bài 1–17 theo giao 18:58; Mưa đợt 9, Sao đợt 2 lô phụ đang cày; Nắng ca 19:02 đợt 4 xong 5/20 (Bảng ghi lúc 19:12 — thực tế đã 8/20, xem dưới); tổng đạt 645/819; không câu hỏi mở; Release kho-doi API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 20:03, raw 1.673.762 byte, MD5 7f609e82…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: máy ảo thay mới ~20:00 (uptime chỉ 4 phút lúc 20:03) giết phiên 19:34. Trước khi chết, phiên này đã sinh xong Vật lí 10 Bài 28 — pack-vat-li-10-bai28.mp3 647.181 byte, MD5 b85c945e1fbc0561f84f1768657842aa, thời lượng 161,7 giây; packs.json complete 80 (Vật lí 10 Bài 21–28 đủ, Bài 29 chưa). Log dot4g dừng giữa Bài 29 (8/35 đoạn) do chưa kịp flush — tin packs.json + pack file theo luật, không tin log.
+- Ca 20:02 đã chạy lại lần 8 lúc 20:03 (run_dot4.sh, PID 1924, SID riêng 1921, log gia-su-ai-farm-dot4h.log): DOT4_START complete_before=80, Bài 21–28 được bỏ qua đúng, đang sinh Vật lí 10 Bài 29 "Định Luật Bảo Toàn Động Lượng", đã sinh 4/15 đoạn (một phần dùng lại cache).
+- Tiến độ đợt 4: 8/20 xong (Vật lí 10 Bài 21–28, chờ nghiệm thu cùng đợt); lô TS-NANG 66/173 đã sinh (58 đã nghiệm thu + 8 chờ), sau đợt 4 còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 20:02 ngày 10/12/2026
