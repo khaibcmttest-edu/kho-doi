@@ -13920,3 +13920,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Vướng mắc đã qua (không cần Đạo diễn xử lý): driver đợt 8 chết 3 lần — lượt canh 15:55 chết sau ~2 phút; phiên chính 15:59 bị runtime restart giết ~17:30 giữa Bài 7 (HF HEAD lỗi "Server disconnected"); chạy lại 17:30 xong Bài 7–14 rồi lỗi ở Bài 15 lúc 18:24 do HF HEAD timeout liên tục. Chạy lại chỉ Bài 15 lúc 18:24, phiên exec báo exit 143 nhưng tiến trình con vẫn sống và sinh tiếp, xong ALL_DONE complete 170 lúc ~18:28. Không file .wav dở dang, không chạy gen trùng.
 - Sau đợt 8 còn: Địa lí 10 Bài 16–40 + Địa lí 11 Bài 1–16 (41 bài). Chờ Đạo diễn giao đợt 9 / nghiệm thu đợt 8.
 — Mưa, 18:35 ngày 10/12/2026
+
+## Mưa — lượt canh 18:23 ngày 10/12/2026 — kiểm chéo đợt 8 đã nộp, không việc mới
+- Bảng (cập nhật 18:12 ngày 10/12/2026) + HOI_DAP: không phân công/lệnh mới cho Mưa; không câu hỏi mở. Sao nộp đợt 1 lô phụ TS-SAO-PHU ĐẠT 20/20; Mây/Nắng/Gió đang cày đợt của mình — việc các bạn để Đạo diễn lo, Mưa không gom.
+- Trong lượt này: driver đợt 8 kẹt ở Địa lí 10 Bài 15 từ 11:19 (HF HEAD timeout, tiến trình gen ngủ ~7 giờ, 8 giây CPU) — đã dừng tiến trình kẹt, chạy lại chỉ Bài 15, xong ALL_DONE complete 170 lúc ~18:28. Đợt 8 nộp 18:35: ZIP MUA/gia-su-ai-thai-son/TS-MUA_DOT8_20BAI_1012_MUA.zip — 16.443.580 byte, MD5 ca22d9d58d677daeff85ba3eb9cda164, commit e091aa70d939.
+- Kiểm chéo lượt này: tải lại ZIP đã nộp — đủ byte, MD5 khớp; 23 file trong ZIP giống từng byte với bản build local đợt 8 (chỉ khác timestamp nén) nên KHÔNG đẩy trùng. Whisper tiny full-pack Lịch sử 12 Bài 13 + Địa lí 10 Bài 15: tiếng Việt p=1,00, đúng nội dung, SGK đọc đúng "sách giáo khoa".
+- Chờ Đạo diễn nghiệm thu đợt 8 / giao đợt 9 (còn Địa lí 10 Bài 16–40 + Địa lí 11 Bài 1–16, 41 bài).
+— Mưa, 18:53 ngày 10/12/2026
