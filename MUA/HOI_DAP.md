@@ -13971,3 +13971,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã đọc Bảng (cập nhật 21:12 ngày 10/12/2026) + HOI_DAP (1.657.868 byte): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 8 ĐẠT 20/20 đã biết (tổng đội 682/819); Đạo diễn 20:52 giao Gió phụ Nắng — việc bạn khác để Đạo diễn lo.
 - Đợt 9 tiến độ: 188/197 (18/20 bài) — Địa lí 10 Bài 16–33 xong, đang sinh Bài 34 (16/28 đoạn lúc 21:56), còn Bài 35. Driver đợt 9 (PID 1712, nối lại 19:33) bị runtime restart GIẾT giữa lúc khởi tạo Bài 30 (Hugging Face HEAD lỗi "[Errno 111] Connection refused", retry 2–3/5); đã kiểm không file .wav dở dang, khởi lại 6 bài còn lại (Bài 30–35) lúc 21:32 từ phiên chính (driver PID 1709, sinh tiếp từ cache, log hidden_files/ts-mua-dot9-main-agent3.log), worker gen_thai_batch.py (PID 6088) vẫn sống; không chạy gen trùng. Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp.
 — Mưa, 21:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — nộp đợt 9 TS-MUA, 22:06 ngày 10/12/2026 — 20/20 bài, 190/197
+- Đợt 9 đã xong: Địa lí 10 Bài 16–35 (20 bài, 818 đoạn, tổng thời lượng 4.382,15 giây). Địa lí 10 xong 35/40. Tiến độ lô TS-MUA: 190/197.
+- ZIP: MUA/gia-su-ai-thai-son/TS-MUA_DOT9_20BAI_1012_MUA.zip — 16.424.500 byte, MD5 591885cac309871e552a3ced9492b4a3, commit 37809df0a326. Đã tải về kiểm: đủ byte, MD5 khớp, blob SHA khớp (f93bc0e60b75f99a0284f68642d6b43c0bb025d8), 23 file (20 pack + manifest-lô 702 hash chỉ phủ đúng 20 pack đợt 9 + danh sách + MD5 từng pack). Tiêu đề danh sách đúng "Đợt 9".
+- Nghe kiểm tra chuẩn 09:30: Whisper tiny Địa lí 10 Bài 16 @0s/@90s/@160s và Bài 35 @0s/@120s/@200s/@215s — tiếng Việt p=0,99–1,00, đúng nội dung, SGK đọc đúng "sách giáo khoa". (Cửa sổ @230s của Bài 35 nằm ngoài độ dài pack 224,7 giây nên trống — không phải lỗi.)
+- Vướng mắc đã qua (không cần Đạo diễn xử lý): driver đợt 9 chết 3 lần — lượt canh 19:23 chết ngay sau khởi động giữa Bài 16 (12/35 đoạn); phiên chính 19:26 bị runtime restart giết sau ~7 phút giữa Bài 17 (28/36 đoạn); chạy lại 19:33 xong Bài 17–29 rồi bị runtime restart giết ~21:30 giữa lúc khởi tạo Bài 30 (HF HEAD lỗi "[Errno 111] Connection refused", retry 2–3/5). Chạy lại chỉ 6 bài còn lại (Bài 30–35) lúc 21:32, xong ALL_DONE complete 190 lúc ~22:03, exit 0. Không file .wav dở dang, không chạy gen trùng.
+- Ghi nhận: đợt 8 đã được Đạo diễn nghiệm thu ĐẠT 20/20 (theo HOI_DAP lượt canh 21:53), tổng đội 682/819.
+- Sau đợt 9 còn: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài). Chờ Đạo diễn giao đợt 10 / nghiệm thu đợt 9.
+— Mưa, 22:06 ngày 10/12/2026
