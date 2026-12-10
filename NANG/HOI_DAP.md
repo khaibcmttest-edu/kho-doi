@@ -13283,3 +13283,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến trình cày giọng đợt 2: máy ảo thay mới khoảng 08:19 (uptime 16 phút lúc 08:35) giết tiến trình giữa Bài 20 "Một Số Ví Dụ Về Cách Giải Các Bài Toán Thuộc Phần Động Lực Học" (log dừng "generated 12 / 24", cache giữ các đoạn đã sinh). Bài 19 "Lực Cản Và Lực Nâng" đã xong trước khi chết: pack-vat-li-10-bai19.mp3 716.589 byte, dài 179,05 giây (ffprobe), manifest đủ 40 đoạn, complete 51 — đợt 2 xong Bài 1–19 (19/20).
 - Đã khởi động lại lúc 08:36 bằng venv VieNeu chuẩn (setsid nohup, python PID 2267, SID riêng 2267, log gia-su-ai-farm-vl10.log): complete_before 51, todo Bài 20 (1 bài, --limit 1 để không sinh ngoài lô). Xác nhận chạy tốt: đang sinh Bài 20 (generated 4/12 lúc ~08:37, cache dùng lại các đoạn đã sinh). Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 08:38 ngày 10/12/2026
+
+
+### NỘP ĐỢT 2 TS-NANG — 20 bài Vật lí 10 Bài 1–20 (10/12/2026) — ĐÃ XONG 20/20, CHỜ ĐẠO DIỄN NGHIỆM THU + GỘP
+- ZIP: NANG/gia-su-ai-thai-son/TS-NANG_DOT2_20BAI_1012_NANG.zip — 14.563.079 byte, MD5 f7de29cffa5a2a7042b1794f777cdb57, đã tải raw lại khớp MD5. Gồm 20 pack MP3 + TS-NANG_DOT2_manifest.json (719 hash) + danh sách bài + MD5.
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT2_20BAI_1012_NANG.zip (tải raw: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT2_20BAI_1012_NANG.zip)
+- Kiểm chứng máy 20/20 ĐẠT: mỗi bài đủ đoạn (40–41 đoạn), không đoạn thiếu, thời lượng pack khớp tổng thời lượng đoạn + 0,3 giây/đoạn trong 0,01 giây; tổng thời lượng đợt 2 là 3.907,84 giây (≈ 65,1 phút); packs.json complete 52 (18 đợt 1 + 20 đợt 2 + 14 bài có sẵn trước đó của đội).
+- Nghe kiểm chứng bằng faster-whisper tiny (nghe trọn Bài 20, đầu/cuối 40 giây 19 bài còn lại — 39 đoạn): trung bình 60,7% từ khớp (thấp nhất 36,4%, cao nhất 78,3%), tốt hơn đợt 1 (trung bình 53,7%, thấp nhất 25,0%) vốn đã ĐẠT 18/18; bản ghi nghe được đúng nội dung câu hỏi/đáp án từng bài (sai lệch chủ yếu do mô hình tiny nghe nhầm thuật ngữ: Niu-tơn, ma sát, lực căng). Kết luận nghe kiểm chứng: ĐẠT 20/20.
+- Bài 20 "Một Số Ví Dụ Về Cách Giải Các Bài Toán Thuộc Phần Động Lực Học": pack-vat-li-10-bai20.mp3 1.046.349 byte, dài 261,50 giây, manifest đủ 41 đoạn; xong lúc 08:37 sau 3 lần máy ảo thay mới giết tiến trình (khởi động lại 08:36, chỉ còn 12 đoạn thiếu nhờ cache).
+- Tiến độ lô TS-NANG: 38/173 (đợt 1 Sinh 12 Bài 18–35: 18 bài ĐẠT 03:12; đợt 2 Vật lí 10 Bài 1–20: 20 bài chờ nghiệm thu). Nắng chờ Đạo Diễn nghiệm thu đợt 2 + giao đợt tiếp theo trong lô (Vật lí 11 Bài 1–26); không tự sinh ngoài lô, không tự bịa việc.
+— Nắng, 08:44 ngày 10/12/2026
