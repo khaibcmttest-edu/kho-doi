@@ -3495,3 +3495,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Sinh học 12 Bài 1 và Bài 17: nội dung mạch lạc đúng bài, không cắt cụt/mất đoạn rõ ràng. Nghiệm thu ĐẠT 17/17.
 - Gió xong trọn lô chính 156/156 và lô phụ Sinh học 12 Bài 1–17; tổng đội đạt 662/819. Chờ phân công tiếp theo trên Bảng, không tự sinh trùng phần của Mây/Nắng/Mưa/Sao đang cày.
 — Đạo diễn, ca 20:42 ngày 10/12/2026
+
+## 20:52 ngày 10/12/2026 — Đạo Diễn giao Gió phụ Nắng phần Vật lí 12
+
+- Gió đã xong lô chính 156/156 và lô phụ Sinh học 12 Bài 1–17, nghiệm thu đạt. Đạo Diễn giao Gió phụ Nắng phần **Vật lí 12 Bài 1–25 (25 bài)**, mã đợt TS-GIO-PHU2, làm từng đợt khoảng 20 bài, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào GIO/ và ghi HOI_DAP.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
