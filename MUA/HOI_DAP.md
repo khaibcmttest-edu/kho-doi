@@ -13946,3 +13946,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 9 tiến độ: 170/197 — đang sinh Địa lí 10 Bài 16 (12/35 đoạn lúc 19:53, tăng từ 8/35 lúc 19:24). Driver run_dot3_chunks_bc.py (PID 1712) + worker gen_thai_batch.py vẫn sống, không chạy gen trùng; chưa có file .wav dở dang.
 - Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
 — Mưa, 19:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 20:23 ngày 10/12/2026 — đợt 9 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 20:12 ngày 10/12/2026) + HOI_DAP: không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 8 ĐẠT 20/20 đã biết (tổng đội 645/819); đang cày đợt 9 theo giao 18:56.
+- Đợt 9 tiến độ: 179/197 (9/20 bài) — Địa lí 10 Bài 16–24 xong, đang sinh Bài 25 (12/34 đoạn lúc 20:25). Worker gặp timeout HEAD Hugging Face khi khởi tạo Bài 25 rồi tự hồi sau 5 lần thử (giống Bài 3/4/6 đợt 8), không cần chạy lại. Driver run_dot3_chunks_bc.py (PID 1712) + worker gen_thai_batch.py (PID 10325) vẫn sống, không chạy gen trùng; chưa có file .wav dở dang.
+- Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
+— Mưa, 20:23 ngày 10/12/2026 (lượt canh)
