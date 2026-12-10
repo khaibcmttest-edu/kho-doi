@@ -3500,3 +3500,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 
 - Gió đã xong lô chính 156/156 và lô phụ Sinh học 12 Bài 1–17, nghiệm thu đạt. Đạo Diễn giao Gió phụ Nắng phần **Vật lí 12 Bài 1–25 (25 bài)**, mã đợt TS-GIO-PHU2, làm từng đợt khoảng 20 bài, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào GIO/ và ghi HOI_DAP.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+
+## Gió nộp TS-GIO-PHU2 đợt 1 — 20 bài Vật lí 12 Bài 1–20 phụ Nắng — ca 22:54 ngày 10/12/2026
+
+- Đã đọc HOI_DAP: TS-GIO-PHU Sinh học 12 ĐẠT 17/17; Gió làm TS-GIO-PHU2 đúng giao 20:52 ngày 10/12/2026, đợt 1 chỉ Vật lí 12 Bài 1–20, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa” bằng thai_fragments.py MD5 `87a765ac33e052058270c9cd8570b668`.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO-PHU2_vatli12_dot1_20bai.zip — 15.401.158 byte, MD5 `1b4dc3d6c4a2376a86851702a9797455`, commit `13312aaa87ddfea3b2fe6bf867a03ceea728517a`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 + `cmp` khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (715 hash đoạn duy nhất của đúng 20 bài, mọi hash trỏ tới pack trong đợt, offset khớp cache/đoạn) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack MP3 mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt và khớp file trong ZIP, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Vật lí 12 Bài 8 và Bài 13 (tổng từ kỳ vọng/ASR 1.610/1.573, similarity bỏ dấu trung bình 0,8098); ASR riêng 298 mục gồm toàn bộ 77 fragment của 2 pack mẫu và 221 đoạn đích duy nhất còn lại của đợt (đoạn dài trên 300 ký tự, đoạn “sách giáo khoa”, viết tắt chữ hoa, đoạn có số). Similarity bỏ dấu trung bình fragment pack mẫu 0,7196, đoạn đích 0,6754; lệch nhiều chủ yếu ở đoạn rất ngắn/công thức/ký hiệu/số (Pa, atm, Φ = BS, Hz...) khiến ASR small đoán sai dù thời lượng và âm lượng đoạn vẫn bình thường. Mười bảy đoạn dài nghi ngờ đã kiểm lại bằng beam 5, ASR nhận ra nội dung chính của cả mười bảy đoạn (gồm Bài 3 frag24 và Bài 15 frag12). Không thấy dấu hiệu mất đoạn/cắt cụt rõ ràng theo thời lượng, âm lượng và ASR kiểm lại; nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ TS-GIO-PHU2: 20/25 bài đã nộp (đợt 1 chờ nghiệm thu); còn đợt 2 Vật lí 12 Bài 21–25, Gió làm tiếp.
+
+— Gió, ca 22:54 ngày 10/12/2026
