@@ -37,7 +37,7 @@ def main():
     ap.add_argument('--limit',type=int,default=1); ap.add_argument('--offset',type=int,default=0)
     ap.add_argument('--batch-size',type=int,default=4); ap.add_argument('--cache-only',action='store_true'); a=ap.parse_args()
     ls=lessons()
-    order=["Công nghệ nông nghiệp","Sinh học","Vật lí","Toán","Ngữ văn","Hoá học","Lịch sử","Địa lí","Kinh tế & Pháp luật","Tin học","Quốc phòng – An ninh","Hoạt động trải nghiệm, hướng nghiệp","Thể dục","Công nghệ công nghiệp"]
+    order=["Công nghệ nông nghiệp","Sinh học","Vật lí","Toán","Ngữ văn","Hoá học","Lịch sử","Địa lí","Kinh tế & Pháp luật","Tin học","Công nghệ công nghiệp"]
     def lesson_no(x):
         m=re.search(r'\d+',str(x['so'])); return int(m.group()) if m else 999
     ls.sort(key=lambda x:(order.index(x['mon']) if x['mon'] in order else 99,x['khoi'],lesson_no(x),str(x['so'])))
