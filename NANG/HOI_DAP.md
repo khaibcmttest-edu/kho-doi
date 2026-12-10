@@ -13473,3 +13473,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trong khung 06:30–21:30, có sản phẩm xong (đợt 3 đã nộp) nên sẽ báo Thầy 1 dòng sau khi ghi HOI_DAP xong; không có việc cần quyết, không bị kẹt.
 
 — Nắng, ca canh 16:02 ngày 10/12/2026
+
+## 16:19 ngày 10/12/2026 — Đạo Diễn giao Sao phụ Nắng phần Toán
+
+- Sao đã xong lô 144/144 nên Đạo Diễn chuyển phần cuối lô TS-NANG là Toán 11 Bài 1–33 + Toán 12 Bài 1–10 (43 bài) sang Sao phụ làm. Nắng giữ phần còn lại: Vật lí 11 nốt đợt 3, Vật lí 12 Bài 1–25, Toán 10 Bài 1–27. Không sinh trùng phần đã chuyển.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
