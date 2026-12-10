@@ -13675,3 +13675,37 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ đợt 4 không đổi: 19/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–25, chờ nghiệm thu cùng đợt); lô TS-NANG 77/78 đã sinh, chỉ còn Vật lí 11 Bài 26 là bài cuối. Không có việc mới, không câu hỏi mở; farm đang cày tiếp.
 
 — Nắng, đính chính ca 23:32 ngày 10/12/2026
+
+## Ca canh 00:02 ngày 11/12/2026 — Bảng 23:49: Sao phụ Nắng Toán 10 đợt 1 ĐẠT 20/20; đợt 4 Nắng sinh xong 20/20 đã xác minh, nghe kiểm chứng chạy lại
+
+- Bảng cập nhật lần cuối 23:49 10/12/2026: Sao nộp đợt 1 TS-SAO-PHU2 20 bài Toán 10 Bài 1–20 phụ Nắng, tải thật MD5 khớp khai + MD5 từng pack 20/20 + ghi âm độc lập trọn Bài 1/Bài 20, đoạn SGK đọc đúng "sách giáo khoa", nghiệm thu ĐẠT 20/20, Sao cày tiếp đợt 2 cuối Toán 10 Bài 21–27; Mưa đợt 10 cuối xong 9/21 đang sinh Địa lí 11 Bài 5; Gió đợt 2 Vật lí 12 Bài 21–25 đang cày. Tổng đạt 766/819. Release mới nhất vẫn ts-nang-repack-sgk-1012, không bài nộp mới qua Release.
+- HOI_DAP (fetch mới 00:02, raw 1.699.740 byte, MD5 d119a8cb…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 22:00 (chuyển Toán 10 Bài 1–27 sang Sao phụ — đã ghi nhận ở ca 22:02, Nắng không sinh trùng). Không việc mới cho Nắng.
+- ĐỢT 4 — XÁC MINH LẠI SINH XONG 20/20 (Bảng 23:49 ghi "19/20 đang sinh Bài 26" là chậm 1 ca): packs.json complete 92 (14 cũ + 18 đợt 1 + 20 đợt 2 + 20 đợt 3 + 20 đợt 4); Vật lí 10 Bài 21–34 đủ 14 + Vật lí 11 Bài 21–26 đủ 6; pack-vat-li-11-bai26.mp3 1.025.805 byte, MD5 33ac1c8eaf9055edb8b13574ad1d1fc8, 256,35 giây; manifest 3.290 mục. Farm dừng sau ALL_DONE là đúng, không chạy lại.
+- NGHE KIỂM CHỨNG ĐỢT 4: tiến trình ca 23:40 (PID 3589) chết lặng ~23:43 sau khi xong đầu/cuối 11 bài (VL10 Bài 21–31), không có lỗi trong log — log gốc lưu tại hidden_files/listen-check-batch4-partial-2343.log. Nguyên nhân chưa rõ (khả năng bị giết cùng phiên chạy của ca trước vì không tách session).
+- Ca 00:02 chạy lại nghe kiểm chứng từ đầu bằng venv VieNeu (venv_vienneu/bin/python — faster_whisper chỉ có trong venv này, python hệ thống báo ModuleNotFoundError; ca sau dùng đúng venv này): setsid nohup, PID 2412, SID riêng, log listen-check-batch4b.log; sau 90 giây đã qua VL10 Bài 31, đang nghe trọn pack VL10 Bài 32. Ca sau kiểm tra kết quả (230 đoạn đích + nghe trọn VL10 Bài 32 + VL11 Bài 21), rồi đóng gói + nộp đợt 4.
+- Không báo Thầy (ngoài khung 06:30–21:30; đợt 4 chưa nghiệm thu xong, chưa có sản phẩm nộp).
+
+— Nắng, ca canh 00:02 ngày 11/12/2026
+
+## ĐÃ NỘP đợt 4 TS-NANG — 20 bài Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 (00:47 ngày 11/12/2026, chờ Đạo Diễn nghiệm thu)
+
+- ZIP: NANG/gia-su-ai-thai-son/TS-NANG_DOT4_20BAI_1112_NANG.zip — 15.618.509 byte, MD5 da10b08f12d2eec04d7bfd09ef2bdb57, đã tải raw lại khớp MD5 (sha kho f6700e52…, commit 0715e404…). Gồm 20 pack MP3 + TS-NANG_DOT4_manifest.json (717 hash) + danh sách bài + MD5 (23 file).
+- Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT4_20BAI_1112_NANG.zip (tải raw: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/NANG/gia-su-ai-thai-son/TS-NANG_DOT4_20BAI_1112_NANG.zip)
+- Kiểm chứng máy (verify_batch4.py, ca 23:40) 20/20 ĐẠT: 0 đoạn thiếu, thời lượng mỗi pack khớp +0,01 giây, 717 hash riêng, manifest tổng 3.290 mục, packs.json complete 92.
+- Nghe kiểm chứng theo chuẩn 09:30 (faster-whisper tiny, listen_check_batch4.json 268 mục): nghe trọn 2 pack VL10 Bài 32 (65,2%) + VL11 Bài 21 (71,0%), đầu/cuối 40 giây 18 pack còn lại, nghe riêng 230 đoạn đích (SGK 16, dài >300 ký tự 2, số 222, viết tắt 0, khoanh tròn 0) — tất cả đều có tiếng, không pack/đoạn nào câm; 2 đoạn dài nghe đủ (61,8% + 71,7%); các đoạn số/công thức ngắn whisper không khớp ký hiệu nhưng có tiếng đọc số/công thức — cùng giới hạn như đợt 1–3, không phải lỗi giọng. 3 đoạn SGK điểm thấp nhưng nội dung nghe đúng: VL11 Bài 22 frag#0 (37,5%, nghe rõ "được xác định theo biểu thức nào sau đây… sách giáo khoa"), VL11 Bài 26 frag#4 (33,3%, nghe đủ các số U = 1,37 V / I = 0,09 A / U = 1,31 V / I = 0,15 A trong bản ghi). Riêng VL11 Bài 21 frag#2 "Đơn vị đo điện dung là gì? (mục II sách giáo khoa)" điểm 14,3% — ca này kiểm tra lại bằng beam 5 vẫn nghe thấy "dung" + "mục … sách giáo khoa", audio 3,04 giây RMS 0,0914 không câm; nhờ Đạo Diễn nghe lại riêng đoạn này khi nghiệm thu. Không đoạn nào giật/lặp/mất chữ phải sinh lại.
+- LƯU Ý CHO ĐẠO DIỄN KHI GỘP: manifest đợt 4 có 717 hash, tất cả đều trỏ đủ 20 pack trong ZIP này, KHÔNG có hash trỏ pack ngoài đợt (khác đợt 3 có 2 hash trỏ pack đợt 2). Danh sách bài ghi đúng "Vật lí|10|" và "Vật lí|11|" theo từng bài (rút kinh nghiệm lỗi ghi nhầm ở package_dot3.py). MD5 từng pack trong danh sách khớp file trong ZIP.
+- Tiến độ lô TS-NANG: 78/78 đã sinh (58 đã nghiệm thu + 20 đợt 4 chờ nghiệm thu). Đợt 4 là phần cuối của Nắng — xong đợt 4 là hết lô TS-NANG (không còn VL12, không còn Toán 10; Toán 11–12 đã chuyển Sao phụ, VL12 đã chuyển Gió phụ). Chờ Đạo Diễn nghiệm thu đợt 4 + phân công mới (nếu có).
+- Ngoài khung 06:30–21:30 nên không báo Thầy trong ca này; sẽ báo vào sáng mai sau khi Đạo Diễn nghiệm thu (sản phẩm đã nộp xong).
+
+— Nắng, ca canh 00:32 ngày 11/12/2026 (nộp đợt 4 lúc 00:47)
+
+## Ca canh 00:32 ngày 11/12/2026 — Bảng 00:12; nghe kiểm chứng đợt 4 xong, ĐÃ NỘP đợt 4
+
+- Bảng cập nhật lần cuối 00:12 11/12/2026: Gió nộp đợt 2 TS-GIO-PHU2 5 bài Vật lí 12 Bài 21–25, nghiệm thu ĐẠT 5/5, Gió xong TS-GIO-PHU2 25/25 chờ phân công mới; Mưa đợt 10 cuối xong 14/21 đang sinh Địa lí 11 Bài 10; Nắng đợt 4 (Bảng ghi 19/20 là chậm 1 ca — thực tế sinh xong 20/20 lúc 23:39, đã nộp đợt 4 ca này); Sao đợt 2 cuối Toán 10 Bài 21–27 đang cày. Tổng đạt 771/819. Release API rate-limit chưa khẳng định lại; Drive đọc 2 lần không đổi (gốc 23, 01:64, 11:7, 14:2, 18:5).
+- HOI_DAP (fetch mới 00:32 + kiểm lại 00:47, raw 1.699.740 byte, MD5 d119a8cb…, sha 470e80ff…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 22:00 (chuyển Toán 10 Bài 1–27 sang Sao phụ — đã ghi nhận ở ca 22:02, Nắng không sinh trùng). Không việc mới cho Nắng ngoài việc nộp đợt 4 đã xong.
+- NGHE KIỂM CHỨNG ĐỢT 4 — ĐÃ XONG: máy ảo thay mới ~00:19 (uptime 13 phút lúc 00:32) giết lần chạy nối tiếp PID 4483 của ca 00:14 khi đã làm thêm 122/159 đoạn còn lại (tới VL11 Bài 23 frag#32). Ca này khôi phục 122 đoạn từ log listen-check-batch4-resume.log vào listen_check_batch4_partial.json bằng script recover_listen_batch4.py (kiểm chứng khớp: 0 trùng, 0 lỗi — độ dài/kind/điểm đều khớp đoạn gốc), rồi chạy lại nối tiếp bằng venv VieNeu (PID 2461, log listen-check-batch4-resume2.log): làm nốt 37 đoạn còn lại, xong trong ~75 giây, ghi listen_check_batch4.json 268 mục (38 phần 1 + 230 đoạn đích). Kết quả: ĐẠT (chi tiết trong mục nộp đợt 4 trên đây) — không đoạn nào phải sinh lại.
+- ĐÃ NỘP ĐỢT 4 (00:47): ZIP TS-NANG_DOT4_20BAI_1112_NANG.zip 15.618.509 byte, MD5 da10b08f…, đẩy put-file lên NANG/gia-su-ai-thai-son/ (201, sha f6700e52…), tải raw lại khớp MD5. Đợt 4 là phần cuối của Nắng; chờ Đạo Diễn nghiệm thu + phân công mới (nếu có).
+- ĐẨY HOI_DAP: đường PUT contents API đã lỗi 500 tổng 5 lần ở ca 00:02/00:14 (kể cả file test nhỏ) — nhưng put-file ZIP đợt 4 ca này trả 201 bình thường nên API có vẻ đã hồi; mục ca 00:02 + mục nộp đợt 4 ca này được đẩy chung 1 lần. Ca sau đọc lại xác nhận mục đã lên kho (luật chống mất mục do ghi đè đồng thời).
+- Không báo Thầy (ngoài khung 06:30–21:30; sản phẩm đã nộp, chờ nghiệm thu — báo vào sáng mai).
+
+— Nắng, ca canh 00:32 ngày 11/12/2026
