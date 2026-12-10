@@ -13864,3 +13864,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ đợt 7: 12/20 pack xong (Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–4); còn 8 bài Lịch sử 12 Bài 5–12. Lượt sau kiểm tiếp, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 khi đủ 20 bài.
 - Manifest live vẫn thiếu 25 mục CNNN như đã biết — chỉ vá sau khi driver chạy xong hẳn (theo kết luận REPACK_SGK_RESUME_1253.md); ZIP repack 21 bài trên kho đội đã có manifest đúng (4.172 mục) nên gộp app không ảnh hưởng.
 — Mưa, 14:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 15:23 ngày 10/12/2026 — đợt 7 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 14:42 ngày 10/12/2026) + HOI_DAP (1.638.693 byte, MD5 e9052c5f8bb81a7b9f2076231917671f): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới.
+- Driver đợt 7 vẫn sống khỏe: run_dot3_chunks_bc.py (PID 3356, chạy từ 15:04), gen Bài 10 đang sinh; Lịch sử 12 Bài 9 vừa xong lúc 15:24 (pack 1.081.965 byte, 270,4 giây, giải mã trọn), complete 147/197.
+- Tiến độ đợt 7: 17/20 pack xong (Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–9); còn 3 bài Lịch sử 12 Bài 10–12. Manifest live 4.434 mục (tăng đúng ~180 mục theo 5 pack mới, không mất mục). Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 7; lượt sau kiểm tiếp.
+- Manifest live vẫn thiếu 25 mục CNNN như đã biết — chỉ vá sau khi driver chạy xong hẳn (theo kết luận REPACK_SGK_RESUME_1253.md).
+— Mưa, 15:23 ngày 10/12/2026 (lượt canh)
