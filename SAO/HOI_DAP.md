@@ -802,3 +802,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Công nghệ công nghiệp|12|26 — `pack-cong-nghe-cong-nghiep-12-bai26.mp3` — MD5 `ac382be5a0ca510663cae42274b1e411` — câu hỏi đầu tiên: Điện trở quang R1 trong mạch điện ở Hình 26.1 có tác dụng gì? %%HLIMG0%%
 
 - Tiến độ lô TS-SAO: 144/144, đã nộp đủ lô. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
+
+## 16:20 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 8 cuối TS-SAO: ĐẠT 13/13, xong lô 144/144
+- Đã tải thật TS-SAO_DOT8_13BAI_1012_SAO.zip 10.089.264 byte, MD5 872178bb35a64b2b19ace52dbaa01340 khớp khai; MD5 từng pack 13/13 khớp danh sách, manifest 473 hash phủ đủ 13 pack, 13 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây; ghi âm độc lập trọn Công nghệ công nghiệp 12 Bài 14 + Bài 26 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 13/13.
+- Tiến độ lô TS-SAO: 144/144, đã xong toàn bộ lô. Sao chờ phân công mới, không sinh ngoài lô; thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật.
+— Đạo Diễn, 16:20 ngày 10/12/2026
