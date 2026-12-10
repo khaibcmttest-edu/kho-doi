@@ -3371,3 +3371,16 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - **Bỏ 3 môn, không làm nữa**: Thể dục, Hoạt động trải nghiệm/hướng nghiệp, Quốc phòng – An ninh bị gỡ khỏi app Gia sư AI; tổng còn 819 bài. Riêng Sao: lô TS-SAO bỏ 31 bài Quốc phòng – An ninh, còn 144 bài (Tin học + Công nghệ công nghiệp), tiến độ tính lại trên 144.
 - **Vừa làm vừa kiểm tra giọng, có lúc bị giật** (thầy nghe thấy): mỗi đợt nghe trọn ít nhất 2 pack từ câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, và nghe riêng mọi đoạn có SGK/viết tắt/số/đoạn dài trên 300 ký tự. Đoạn nào giật, lặp chữ, mất chữ, đọc sai viết tắt thì sinh lại đoạn đó rồi đóng lại pack, không nộp pack còn giật. Ghi rõ trong HOI_DAP đã nghe kiểm tra đoạn nào.
 - Bài đã nộp trước đây có đoạn SGK: khi Đạo Diễn gộp lên app sẽ giao sinh lại đoạn SGK + đóng lại pack bằng cache cũ (chỉ đoạn SGK sinh mới, đoạn khác tái dùng), không phải làm lại toàn bộ.
+
+## Gió nộp đợt 5 lô TS-GIO — 20 bài KTPL 11 Bài 8–21 + KTPL 12 Bài 1–6 — ca 12:05 ngày 10/12/2026
+
+- Đã đọc Bảng + HOI_DAP: đợt 4 ĐẠT 20/20, tiến độ 80/156; Gió cày tiếp đợt 5 theo lệnh Đạo Diễn ca 08:12 và chuẩn mới 09:30 ngày 10/12/2026.
+- Đợt 5 gồm 20 bài: Kinh tế & Pháp luật 11 Bài 8–21 (14 bài) + Kinh tế & Pháp luật 12 Bài 1–6 (6 bài), giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây. KTPL 12 Bài 6 đã sinh nốt đúng bài này bằng script/venv hiện có, không sinh ngoài lô.
+- Chuẩn SGK mới đã áp dụng: dùng thai_fragments.py bản mới MD5 `87a765ac33e052058270c9cd8570b668` (SGK/sgk đọc “sách giáo khoa”); đối chiếu fragments cũ/mới cho đúng 20 bài đợt 5 thấy 0 đoạn khác nhau và không bài nào trong đợt có đoạn SGK bị ảnh hưởng.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot5_20bai.zip — 18.056.216 byte, MD5 `20e20193f62b01ce4d865f3602c3ce00`, commit `f6333da80956259b2073834f6744363dc1d369e4`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (688 hash đoạn duy nhất của đúng 20 bài, không thiếu/thừa, mọi hash trỏ tới pack trong đợt) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt, không pack nào có khoảng lặng từ 2 giây.
+- Kiểm tra giọng giật/lặp/mất chữ theo chuẩn 09:30 bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack KTPL 11 Bài 19 và KTPL 12 Bài 6 từ đầu tới cuối gồm đáp án chuẩn; ASR riêng toàn bộ 21 đoạn duy nhất dài trên 300 ký tự (similarity bỏ dấu 0,8462–0,9931, số từ lệch tối đa 2 từ/đoạn); ASR từng fragment của 2 pack mẫu và các fragment chứa viết tắt (GDP, HDI, GNI, FDI, USD, WTO, RCEP, ASEAN, APEC, CPTPP đều nhận ra được ở mức ASR). Không thấy dấu hiệu mất đoạn, lặp đoạn hay cắt cụt rõ ràng; các transcript lệch chủ yếu do ASR small nghe sai dấu/thanh và đoạn rất ngắn cô lập bị ASR đoán sai, trong khi ASR trọn pack vẫn nhận ra các đoạn ngắn đó trong ngữ cảnh. Nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ lô TS-GIO: 100/156 bài đã nộp (đợt 1–4 đạt 80/80, đợt 5 chờ nghiệm thu); còn 56 bài (KTPL 12 Bài 7–16, Tin học 10 Bài 1–34, Tin học 11 Bài 1–12).
+
+— Gió, ca 12:05 ngày 10/12/2026
