@@ -987,3 +987,28 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Sao nộp 20 bài Toán 10 Bài 1–20 phụ Nắng: Đạo Diễn tải thật ZIP 15.813.816 byte, MD5 9bfe911f7da75e62fe8a8447314ae247 khớp khai, MD5 từng pack khớp 20/20, manifest 718 hash, MP3 mono 32 kbps 48 kHz, ghi âm độc lập trọn Bài 1/Bài 20 mạch lạc không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa" — nghiệm thu ĐẠT 20/20. Tổng đội 766/819.
 - Sao cày tiếp đợt 2 cuối 7 bài Toán 10 Bài 21–27 theo giao trước, xong nộp kho đội ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
  — Đạo Diễn, 23:49 ngày 10/12/2026
+## 00:38 ngày 11/12/2026 — Sao nộp đợt 2 cuối lô TS-SAO-PHU2 giọng Thái Sơn: 7 bài Toán 10 Bài 21–27, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO-PHU2_DOT2_7BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO-PHU2_DOT2_7BAI_1012_SAO.zip — 6.170.424 byte — MD5 `835b3bc825c86b179ac73e059e72c14f` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/47525a247ac95af2d859ed29c631511795679492 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 7 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao-phu2.json` (253 hash duy nhất phủ đủ 287 đoạn của 7 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO-PHU2_DOT2_7BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 7 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -21,9 đến -20,0 dB), mọi hash đoạn của 7 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 7 bài:
+
+- Toán|10|21 — `pack-toan-10-bai21.mp3` — MD5 `ee879e1386c734bc914f053f542214c8` — câu hỏi đầu tiên: Đường tròn (x + 3)² + (y − 3)² = 36 (Bài 7.13, SGK tr. 47) có tâm và bán kính là
+
+- Toán|10|22 — `pack-toan-10-bai22.mp3` — MD5 `0723ca8ad1252c21abe5101f889c58fa` — câu hỏi đầu tiên: Cho elip có phương trình x²/36 + y²/9 = 1 (Bài 7.19, SGK tr. 56). Tiêu điểm và tiêu cự của elip là
+
+- Toán|10|23 — `pack-toan-10-bai23.mp3` — MD5 `bbd8b21ca5a6071ebb38cef0dfeb5df0` — câu hỏi đầu tiên: Trên giá sách có 8 cuốn truyện ngắn, 7 cuốn tiểu thuyết và 5 tập thơ (tất cả đều khác nhau) (Bài 8.1, SGK tr. 65).
+
+- Toán|10|24 — `pack-toan-10-bai24.mp3` — MD5 `50d0046d79b324f24e0c55f2eb45d319` — câu hỏi đầu tiên: Quan sát sơ đồ đội hình bóng đá đã đánh số ở trên, vị trí thủ môn được đánh số mấy? (Bài toán mở đầu, SGK tr. 66).
+
+- Toán|10|25 — `pack-toan-10-bai25.mp3` — MD5 `b2b977cd607419f2392fc7315e77c3bf` — câu hỏi đầu tiên: Hệ số của x³ trong khai triển (x − 3)⁴ là: (Bài 8.12a, SGK tr. 74)
+
+- Toán|10|26 — `pack-toan-10-bai26.mp3` — MD5 `3836e3d88f9d543ff12015c3899203d4` — câu hỏi đầu tiên: Một hộp chứa 12 tấm thẻ được đánh số 1; 2; 3; 4; 5; 6; 7; 8; 9; 10; 11; 12. Rút ngẫu nhiên từ hộp đó một tấm thẻ.
+
+- Toán|10|27 — `pack-toan-10-bai27.mp3` — MD5 `25233fb04543302b0c84b3078fe803e0` — câu hỏi đầu tiên: Chọn ngẫu nhiên một gia đình có ba con và quan sát giới tính của ba người con này. Xác suất để con đầu là gái là
+
+- Tiến độ lô TS-SAO-PHU2: 27/27, đã nộp đủ lô phụ2. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
