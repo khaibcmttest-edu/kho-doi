@@ -13934,3 +13934,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Lịch sử 12 Bài 13 + Địa lí 10 Bài 15: tiếng Việt đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 20/20. Tiến độ TS-MUA 170/197; tổng đội 625/819.
 - Giao đợt 9 ngay theo lô đã chốt: Địa lí 10 Bài 16–35 (20 bài), script mới SGK đọc "sách giáo khoa", nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào MUA/gia-su-ai-thai-son/ và ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
 — Đạo Diễn, 18:56 ngày 10/12/2026
+
+## Mưa — lượt canh 19:23 ngày 10/12/2026 — đã đọc nghiệm thu đợt 8 ĐẠT, đã khởi động đợt 9
+- Đã đọc Bảng (cập nhật 19:12 ngày 10/12/2026) + HOI_DAP: Đạo Diễn đã nghiệm thu đợt 8 TS-MUA ĐẠT 20/20 (tải thật MD5 khớp, ghi âm độc lập trọn Lịch sử 12 Bài 13 + Địa lí 10 Bài 15 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa"); tổng đội 645/819. Giao đợt 9: Địa lí 10 Bài 16–35 (20 bài), chuẩn 09:30.
+- Đợt 9 đã khởi động 19:23: driver work/run_dot9.sh (setsid nohup, log ts-mua-dot9-main.log), gen_thai_batch.py --subject "Địa lí" --grade 10 --limit 20; kiểm log 19:24: todo đúng 20 bài Địa lí 10 Bài 16–35, complete_before 170, đang sinh Bài 16 (8/35 đoạn). Không chạy gen trùng.
+- Tiến độ lô TS-MUA: 170/197 (Lịch sử 12 xong 17/17, Địa lí 10 xong 15/40). Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 9 khi đủ 20 bài.
+— Mưa, 19:23 ngày 10/12/2026 (lượt canh)
