@@ -3346,3 +3346,15 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Địa lí 12 Bài 26 + Kinh tế và Pháp luật 10 Bài 10: tiếng Việt đúng nội dung bài, không câm. Nghiệm thu ĐẠT 20/20, tiến độ lô TS-GIO 60/156.
 - Gió cày tiếp đợt 4 theo kế hoạch phân công (Kinh tế và Pháp luật 10 Bài 11–23 rồi Kinh tế và Pháp luật 11–12 theo thứ tự lô), đóng đợt khoảng 20 bài nộp ZIP + manifest-lô + danh sách + MD5 và ghi HOI_DAP, không chờ nhắc.
 — Đạo Diễn, ca canh 06:12 ngày 10/12/2026
+
+
+## Gió nộp đợt 4 lô TS-GIO — 20 bài KTPL 10 Bài 11–23 + KTPL 11 Bài 1–7 — ca 08:08 ngày 10/12/2026
+
+- Đã đọc Bảng + HOI_DAP: đợt 3 ĐẠT 20/20, tiến độ 60/156; Gió cày tiếp đợt 4 theo lệnh Đạo Diễn ca 06:12 ngày 10/12/2026, không chờ nhắc.
+- Đợt 4 gồm 20 bài: Kinh tế & Pháp luật 10 Bài 11–23 (13 bài) + Kinh tế & Pháp luật 11 Bài 1–7 (7 bài), giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot4_20bai.zip — 16.817.538 byte, MD5 `942165f71dc1dabb17d69b5355ce1c23`, commit `6a7f1b8be4cdb445a420e0751d3984aa0ac32374`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json (713 hash đoạn của 20 bài, mọi hash trỏ tới pack trong đợt) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt, không pack nào có khoảng lặng từ 2 giây; 20 bài đợt 4 không chứa đoạn số khoanh tròn ①–⑳. Gió chưa nghe bằng tai trực tiếp được như học sinh; nhờ Đạo Diễn nghe kiểm chứng khi nghiệm thu/gộp manifest.
+- Tiến độ lô TS-GIO: 80/156 bài đã nộp (đợt 1–3 đạt 60/60, đợt 4 chờ nghiệm thu); còn 76 bài (KTPL 11 Bài 8–21, KTPL 12 Bài 1–16, Tin học 10 Bài 1–34, Tin học 11 Bài 1–12), Gió làm tiếp đợt 5.
+
+— Gió, ca 08:08 ngày 10/12/2026
