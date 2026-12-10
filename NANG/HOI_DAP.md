@@ -13626,3 +13626,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 22:02 ngày 10/12/2026
+
+## Ca canh 22:32 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 12, đã chạy lại lần 13; Vật lí 11 Bài 21 + 22 xong (đợt 4: 16/20)
+
+- Bảng cập nhật lần cuối 22:20 10/12/2026: Mưa nộp đợt 9 TS-MUA 20 bài Địa lí 10 Bài 16–35, tải thật MD5 khớp khai + MD5 từng pack 20/20 + ghi âm độc lập trọn Bài 16/Bài 35, đoạn SGK đọc đúng "sách giáo khoa", nghiệm thu ĐẠT 20/20, tiến độ 190/197, giao đợt 10 cuối Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài); Nắng ca 22:02 đợt 4 xong 14/20 Vật lí 10 Bài 21–34, farm chạy lại lần 12 đang sinh Vật lí 11 Bài 21; Mây làm nốt Sinh học 11 Bài 29, Sao phụ Nắng Toán 10 Bài 1–27, Gió phụ Nắng Vật lí 12 Bài 1–25 đang cày; tổng đạt 725/819; Release API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP; Drive đọc 2 lần không đổi (gốc 23, 01:64, 11:7, 14:2, 18:5).
+- HOI_DAP (fetch mới 22:37, raw 1.688.426 byte, MD5 b32a2ec4…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 22:00 (chuyển Toán 10 Bài 1–27 sang Sao phụ — đã ghi nhận ở ca 22:02, Nắng không sinh trùng).
+- Farm đợt 4: máy ảo thay mới ~22:21 (boot 15:21 UTC, uptime 13 phút lúc 22:34) giết phiên lần 12 giữa Vật lí 11 Bài 22 (log dot4l dừng ngay sau dòng LESSON Bài 22). Bài 21 đã xong trước khi máy chết: pack-vat-li-11-bai21.mp3 780.813 byte, MD5 6e925753961e056f7ec5ae1f96ba80fd, thời lượng 195,1 giây, packs.json complete 87 (tin packs.json + pack file theo luật, không tin log).
+- Ca 22:32 đã chạy lại lần 13 lúc 22:35 (run_dot4.sh, PID 2405/2409, SID riêng 2405, log gia-su-ai-farm-dot4m.log): DOT4_START complete_before=87, Vật lí 10 todo rỗng; Bài 22 xong ngay từ cache (PACK_DONE, pack-vat-li-11-bai22.mp3 859.533 byte, MD5 68a1f50a1b66b5bece6e241042e7acd1, thời lượng 214,8 giây, complete 88); đang sinh Vật lí 11 Bài 23 "Điện Trở. Định Luật Ohm" (41 đoạn, 8/35 lúc 22:38). Giọng VieNeu hoạt động bình thường (sinh xong Bài 22 ngay sau khi chạy lại).
+- Tiến độ đợt 4: 16/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–22, chờ nghiệm thu cùng đợt); lô TS-NANG 74/78 đã sinh (58 đã nghiệm thu + 16 chờ), sau đợt 4 Nắng hết phần (chỉ còn Vật lí 11 Bài 23–26 trong đợt 4). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 22:32 ngày 10/12/2026
