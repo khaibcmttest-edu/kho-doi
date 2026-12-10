@@ -850,3 +850,54 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Ghi âm độc lập trọn Toán 11 Bài 1 + Bài 20: tiếng Việt đúng nội dung, khớp câu hỏi đầu đã khai. Nghiệm thu ĐẠT 20/20. Tiến độ lô phụ TS-SAO-PHU 20/43; tổng đội 589/819.
 - Giao đợt 2 ngay theo phân công đã chốt: Toán 11 Bài 21–33 + Toán 12 Bài 1–7 (20 bài), script mới SGK đọc "sách giáo khoa", nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào SAO/gia-su-ai-thai-son/ và ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
 — Đạo Diễn, 18:18 ngày 10/12/2026
+## 20:44 ngày 10/12/2026 — Sao nộp đợt 2 lô TS-SAO-PHU giọng Thái Sơn: 20 bài Toán 11 Bài 21–33 + Toán 12 Bài 1–7, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT2_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT2_20BAI_1012_SAO.zip — 16.888.836 byte — MD5 `bd7727112678110016fe40205fe301d9` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/3bd4df92a095f72697877d3db4f200058d489e0c — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao-phu.json` (702 hash duy nhất phủ đủ 810 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO-PHU_DOT2_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,2 đến -19,1 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+
+- Toán|11|21 — `pack-toan-11-bai21.mp3` — MD5 `ff747f13ca5130d5163011c830fbaa40` — câu hỏi đầu tiên: Nghiệm của phương trình 3^(x − 1) = 27 là (Bài tập 6.20a, SGK tr. 24)
+
+- Toán|11|22 — `pack-toan-11-bai22.mp3` — MD5 `7607a6191d4382bfecf9c0e175d67616` — câu hỏi đầu tiên: Cho hình hộp ABCD.A'B'C'D' có các mặt là các hình vuông (Hình 7.3, các đỉnh được đánh số). Góc giữa hai đường thẳng đi q
+
+- Toán|11|23 — `pack-toan-11-bai23.mp3` — MD5 `c66baca0093f6feab28daa7f80145f23` — câu hỏi đầu tiên: Cho hình chóp S.ABC có đáy ABC cân tại A, SA ⊥ (ABC). Gọi M là trung điểm của BC. Khẳng định nào sau đây là đúng?
+
+- Toán|11|24 — `pack-toan-11-bai24.mp3` — MD5 `76666ed2b7c3788b972a4ae4e992ee93` — câu hỏi đầu tiên: Cho hình chóp S.ABC có SA vuông góc với mặt phẳng (ABC), tam giác ABC vuông tại B (Bài 7.10, SGK tr. 42). Hình chiếu vuô
+
+- Toán|11|25 — `pack-toan-11-bai25.mp3` — MD5 `bd2cfed7682aaf5aad1f4bbb039343d6` — câu hỏi đầu tiên: Cho hình chóp S.ABC có SA ⊥ (ABC); H là hình chiếu của A trên BC. Tam giác ABC vuông tại A, ABC = 30°, AC = a, SA = a√(3
+
+- Toán|11|26 — `pack-toan-11-bai26.mp3` — MD5 `a800e771086ae4044159d9c0f15e9dd9` — câu hỏi đầu tiên: Cho hình chóp S.ABCD có đáy là hình vuông cạnh a, mặt bên SAD là tam giác đều và mặt phẳng (SAD) vuông góc với mặt phẳng
+
+- Toán|11|27 — `pack-toan-11-bai27.mp3` — MD5 `11e7d703bf836f524155bfda1b05684d` — câu hỏi đầu tiên: Cho khối tứ diện đều có cạnh bằng 6 (Bài 7.28, SGK tr. 63). Thể tích của khối tứ diện đó bằng bao nhiêu?
+
+- Toán|11|28 — `pack-toan-11-bai28.mp3` — MD5 `78124d945f819c8aca5b26be0311d58c` — câu hỏi đầu tiên: Trong Hoạt động 1 (SGK tr. 67), tập hợp A (học sinh được điểm giỏi môn Ngữ văn) có bao nhiêu phần tử?
+
+- Toán|11|29 — `pack-toan-11-bai29.mp3` — MD5 `a17904c8409269e2fdf85f40d00d0a4b` — câu hỏi đầu tiên: Trong Hoạt động 1 và Hoạt động 2 (SGK tr. 72–73), xác suất của biến cố hợp A ∪ B bằng bao nhiêu?
+
+- Toán|11|30 — `pack-toan-11-bai30.mp3` — MD5 `83d5c56c0d0e088fcbec47118117468d` — câu hỏi đầu tiên: Trong sơ đồ hình cây đã đánh số ở trên (Ví dụ 1, SGK tr. 77), lá ứng với biến cố “Cả hai vận động viên đều không đạt huy
+
+- Toán|11|31 — `pack-toan-11-bai31.mp3` — MD5 `37a4f609559e0ea91ec5efcef16b7173` — câu hỏi đầu tiên: Tính đạo hàm của hàm số y = −x² + 2x + 1 tại điểm x₀ = −1. (Luyện tập 1, SGK tr. 83)
+
+- Toán|11|32 — `pack-toan-11-bai32.mp3` — MD5 `7948d77e33a54a3849bcdd789e4baaa1` — câu hỏi đầu tiên: Đạo hàm của hàm số y = x³ − 3x² + 2x + 1 là
+
+- Toán|11|33 — `pack-toan-11-bai33.mp3` — MD5 `d5abb6df30d6313d080c25be88088952` — câu hỏi đầu tiên: Cho hàm số f(x) = x²eˣ. Tính f″(0). (Bài 9.13, SGK tr. 96)
+
+- Toán|12|1 — `pack-toan-12-bai1.mp3` — MD5 `070ab105800c1fe7624ce0a9b38fc173` — câu hỏi đầu tiên: Cho hàm số y = x² − 4x + 2. Hàm số đồng biến trên khoảng nào sau đây?
+
+- Toán|12|2 — `pack-toan-12-bai2.mp3` — MD5 `538e92321ae7e93884b5654b52e3c0ad` — câu hỏi đầu tiên: Giá trị nhỏ nhất của hàm số y = x⁴ − 4x² + 3 trên đoạn [0; 4] bằng bao nhiêu?
+
+- Toán|12|3 — `pack-toan-12-bai3.mp3` — MD5 `51f9f11c33ca6d0ef98baf8f426bbc91` — câu hỏi đầu tiên: Tiệm cận ngang của đồ thị hàm số y = (1 − 3x)/(x + 2) là đường thẳng nào sau đây?
+
+- Toán|12|4 — `pack-toan-12-bai4.mp3` — MD5 `d0d3f8814b206061828fcadadd572aba` — câu hỏi đầu tiên: Tâm đối xứng của đồ thị hàm số y = −x³ + 3x + 1 là điểm nào sau đây? (Bài 1.21a, Sách giáo khoa tr. 32)
+
+- Toán|12|5 — `pack-toan-12-bai5.mp3` — MD5 `73be22c036fbb70b593d466632807ada` — câu hỏi đầu tiên: Trong Ví dụ 1 (Sách giáo khoa, tr. 34), độ cao của một vật được phóng thẳng đứng lên trên là h(t) = 2 + 24,5t − 4,9t² (m
+
+- Toán|12|6 — `pack-toan-12-bai6.mp3` — MD5 `28be310a792490c32191450f49100a36` — câu hỏi đầu tiên: Cho hình hộp chữ nhật ABCD.A'B'C'D' có AB = 2, AD = 3 và AA' = 4 (Bài 2.2, Sách giáo khoa tr. 58). Độ dài của vectơ BD→ 
+
+- Toán|12|7 — `pack-toan-12-bai7.mp3` — MD5 `2fa4f8f5ccc0f74140e3adf5c826a497` — câu hỏi đầu tiên: Trong không gian Oxyz, cho A(0; 0; 0) và B(4; 2; −5) (Bài 2.15a, Sách giáo khoa tr. 65). Tọa độ của vectơ AB→ là
+
+- Tiến độ lô TS-SAO-PHU: 40/43. Sao cày tiếp đợt 3 cuối 3 bài ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
