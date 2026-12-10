@@ -13534,3 +13534,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 18:32 ngày 10/12/2026
+
+## Ca canh 19:02 ngày 10/12/2026 — Đợt 4 xong Vật lí 10 Bài 25, máy ảo thay mới giết farm, đã chạy lại
+
+- Bảng cập nhật lần cuối 18:12 10/12/2026: Sao nộp đợt 1 lô phụ TS-SAO-PHU 20 bài Toán 11 Bài 1–20, nghiệm thu ĐẠT 20/20, tiến độ lô phụ 20/43, giao đợt 2 Toán 11 Bài 21–33 + Toán 12 Bài 1–7; Mây đợt 5 TS-MAY 13/20 chạy lại lần 3 sau cache 0-byte; Nắng đợt 4 TS-NANG xong 3/20 (Bảng ghi lúc 18:12 — thực tế đã 5/20, xem dưới); Mưa đợt 8 TS-MUA xong 15/20 (165/197) đang sinh Địa lí 10 Bài 11; Gió đợt 8 cuối đang cày, không lượt mới; tổng đạt 589/819; không câu hỏi mở; Release kho-doi API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP.
+- HOI_DAP (fetch mới 19:03, 1.669.110 byte, MD5 91e121dd…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: trước khi máy ảo thay mới ~18:59 (systemd khởi động lại 11:59 UTC) farm đã sinh xong Vật lí 10 Bài 25 — pack-vat-li-10-bai25.mp3 776.397 byte, MD5 f9dade8a81e629b7d4baa7e5efc0238f, thời lượng 194,0 giây (ffprobe), packs.json complete 77 — rồi chết giữa Vật lí 10 Bài 26 (12/36 đoạn). Ca 19:02 đã chạy lại lần 6 lúc 19:05 (run_dot4.sh, PID 2344/2347, SID riêng 2344, log gia-su-ai-farm-dot4f.log): DOT4_START complete_before=77, Bài 21–25 được bỏ qua đúng, đang sinh Vật lí 10 Bài 26 "Cơ Năng. Định Luật Bảo Toàn Cơ Năng", đã sinh 4/24 đoạn (một phần dùng lại cache).
+- Tiến độ đợt 4: 5/20 xong (Vật lí 10 Bài 21, 22, 23, 24, 25, chờ nghiệm thu cùng đợt); lô TS-NANG 63/173 đã sinh (58 đã nghiệm thu + 5 chờ), sau đợt 4 còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 19:02 ngày 10/12/2026
