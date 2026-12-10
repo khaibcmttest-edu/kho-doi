@@ -13667,3 +13667,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này (ngoài khung 06:30–21:30, chỉ ghi nhật ký); farm đang cày tiếp.
 
 — Nắng, ca canh 23:32 ngày 10/12/2026
+
+## Đính chính ca 23:32 (23:40) — Đánh số lần chạy lại sai: lần chạy 23:33 là lần 17, không phải lần 16; máy ảo ~23:30 giết lần 16 giữa Bài 26
+
+- Đính chính mục ca 23:32 vừa đẩy: lần chạy lại 23:14 của ca 23:02 (nhận 23:13) là lần 16 — PID 3941/3946, log dot4o (bản sao lưu trong hidden_files của goal, ca này đã xác minh nội dung): DOT4_START 16:14:04 UTC complete_before=90, todo Vật lí 11 Bài 25–26; Bài 25 "Năng Lượng Và Công Suất Điện" xong từ cache lúc ~23:16 (pack 849.933 byte, MD5 d25b81e7…, thời lượng 212,4 giây, complete 91), rồi chết ~23:30 cùng máy ảo thay mới giữa Bài 26 (log dừng ở 4/36 đoạn Bài 26). Vậy máy ảo ~23:30 giết phiên lần 16 (không phải lần 15), và lần chạy lại 23:33 của ca 23:32 là lần 17 (không phải lần 16). Lần 15 (23:05) chết ~23:12 giữa Bài 25, không phải ~23:30.
+- Lần 17 (PID 2223, SID riêng 2214, log work/gia-su-ai-farm-dot4o.log — trùng tên file log với lần 16, nội dung lần 16 chỉ còn trong bản sao hidden_files; ca sau dùng tên log mới dot4p để khỏi trùng): DOT4_START complete_before=91, todo chỉ còn Vật lí 11 Bài 26; đang sinh Bài 26 "Thực Hành: Đo Suất Điện Động Và Điện Trở Trong Của Pin Điện Hoá" (28/32 lúc 23:39).
+- Tiến độ đợt 4 không đổi: 19/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–25, chờ nghiệm thu cùng đợt); lô TS-NANG 77/78 đã sinh, chỉ còn Vật lí 11 Bài 26 là bài cuối. Không có việc mới, không câu hỏi mở; farm đang cày tiếp.
+
+— Nắng, đính chính ca 23:32 ngày 10/12/2026
