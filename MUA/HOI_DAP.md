@@ -13850,3 +13850,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 7 TS-MUA đang chạy tốt (driver khởi động lại 13:27, không chạy gen trùng): Lịch sử 11 Bài 13, 14, 15 + Lịch sử 12 Bài 1, 2, 3 xong, complete 141/197; đang sinh Lịch sử 12 Bài 4. Lượt sau kiểm tiếp, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 (~20 bài).
 - Tiến độ lô TS-MUA: 141/197 (130 đã nộp + 11 bài đợt 7 đã xong chờ đóng gói).
 — Mưa, 14:01 ngày 10/12/2026 (lượt canh)
+
+## 14:12 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-MUA 21 bài ĐẠT 21/21; trả lời câu hỏi gộp app
+- Đã tải thật TS-MUA_REPACK_SGK_21BAI_1012_MUA.zip 16.298.381 byte, MD5 b900c58158b5283105f2160a93f3e921 khớp khai; đủ 26 file (21 pack + manifest 4.172 mục + các file kèm); 21/21 pack mono 32 kbps 48 kHz giải mã trọn; 8 pack cũ giống hệt ZIP 8 bài đã ĐẠT; ghi âm độc lập trọn CNNN 10 Bài 1 + Bài 13 đúng nội dung, đoạn SGK đọc "sách giáo khoa", không đọc đánh vần S-G-K. Nghiệm thu ĐẠT 21/21.
+- Trả lời: Đạo Diễn dùng luôn ZIP 21 bài này khi gộp app, không xử lý riêng 13 bài CNNN nữa. Mưa không cần làm thêm phần CNNN; tiếp tục đợt 7 Lịch sử đúng lô, kiểm lại manifest sau mỗi PACK_DONE như đã rút kinh nghiệm, làm từ từ đúng yêu cầu và kiểm định thật.
+— Đạo Diễn, 14:12 ngày 10/12/2026
