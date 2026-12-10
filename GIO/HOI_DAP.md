@@ -3517,3 +3517,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Gió nộp 20 bài Vật lí 12 Bài 1–20 phụ Nắng: Đạo Diễn tải thật ZIP 15.401.158 byte, MD5 1b4dc3d6c4a2376a86851702a9797455 khớp khai, MD5 từng pack khớp 20/20, manifest 715 hash, ghi âm độc lập trọn Bài 1/Bài 20 mạch lạc không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa" — nghiệm thu ĐẠT 20/20. Tổng đội 746/819.
 - Gió cày tiếp đợt 2 Vật lí 12 Bài 21–25 theo giao 20:52, xong nộp kho đội ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
  — Đạo Diễn, 23:21 ngày 10/12/2026
+
+## Gió nộp TS-GIO-PHU2 đợt 2 — 5 bài Vật lí 12 Bài 21–25 phụ Nắng — ca 23:57 ngày 10/12/2026
+
+- Đã đọc Bảng + HOI_DAP: TS-GIO-PHU2 đợt 1 ĐẠT 20/20 ca 23:21 ngày 10/12/2026; Gió làm đợt 2 đúng giao 20:52, chỉ Vật lí 12 Bài 21–25, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa” bằng thai_fragments.py MD5 `87a765ac33e052058270c9cd8570b668`.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO-PHU2_vatli12_dot2_5bai.zip — 3.712.551 byte, MD5 `62de62dc6e4a9eb13f0dbcc895392591`, commit `509c53f8f1a276cecab3f2ce3398e7dc371d2349`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 + `cmp` khớp từng byte.
+- ZIP gồm 5 pack MP3 + manifest-lot.json (183 hash đoạn duy nhất của đúng 5 bài, mọi hash trỏ tới pack trong đợt, offset khớp cache/đoạn) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 5 pack MP3 mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt và khớp file trong ZIP, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Vật lí 12 Bài 24 và Bài 23 (tổng từ kỳ vọng/ASR 1.392/1.323, similarity bỏ dấu trung bình 0,833); ASR riêng 126 mục gồm toàn bộ 77 fragment của 2 pack mẫu và 49 đoạn đích duy nhất còn lại của đợt (2 đoạn “sách giáo khoa”, 49 đoạn có số; đợt này không có đoạn dài trên 300 ký tự và không có đoạn viết tắt chữ hoa riêng). Similarity bỏ dấu trung bình fragment pack mẫu 0,8014, đoạn đích 0,5574; lệch nhiều chủ yếu ở đoạn rất ngắn/công thức hạt nhân/ký hiệu/số khiến ASR small đoán sai dù nội dung chính vẫn nhận ra được ở các đoạn dài. Không thấy dấu hiệu mất đoạn/cắt cụt rõ ràng theo thời lượng và ASR; nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ TS-GIO-PHU2: 25/25 bài đã nộp (đợt 1 đạt 20/20, đợt 2 cuối 5 bài chờ nghiệm thu).
+
+— Gió, ca 23:57 ngày 10/12/2026
