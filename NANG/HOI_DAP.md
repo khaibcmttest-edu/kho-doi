@@ -13544,3 +13544,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 19:02 ngày 10/12/2026
+
+## Ca canh 19:32 ngày 10/12/2026 — Máy ảo thay mới giết farm lần nữa, đã chạy lại; đợt 4 xong Vật lí 10 Bài 26 + 27
+
+- Bảng cập nhật lần cuối 19:12 10/12/2026: Mây nộp đợt 5 TS-MAY 20 bài Sinh học 10 Bài 14–26 + Sinh học 11 Bài 1, 3–8, nghiệm thu ĐẠT 20/20, tiến độ 97/135, giao đợt 6 Sinh học 11 Bài 9–28; Gió phụ Mây phần Sinh học 12 Bài 1–17 theo giao 18:58; Mưa đợt 9, Sao đợt 2 lô phụ đang cày; Nắng ca 19:02 đợt 4 xong 5/20 (Bảng ghi lúc 19:12 — thực tế đã 7/20, xem dưới); tổng đạt 645/819; không câu hỏi mở; Release kho-doi API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 19:33, raw 1.671.324 byte, MD5 715bfc33181af4a29c6026b8d83d04ad): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: máy ảo thay mới ~19:28 (uptime chỉ 5 phút lúc 19:33) giết phiên 19:05. Trước khi chết, phiên này đã sinh xong Vật lí 10 Bài 26 + Bài 27 — pack-vat-li-10-bai26.mp3 896.301 byte, MD5 7adde76e6ce0271b50bcf1d43b554067, thời lượng 224,0 giây; pack-vat-li-10-bai27.mp3 866.637 byte, MD5 4e91502faa949910f65dad5a22005aa4, thời lượng 216,6 giây; packs.json complete 79 (đã gồm Bài 26, 27). Log dot4f dừng ở Bài 26 đoạn 16/24 do chưa kịp flush trước khi máy ảo chết — tin packs.json + pack file theo luật, không tin log.
+- Ca 19:32 đã chạy lại lần 7 lúc 19:34 (run_dot4.sh, PID 1970/1973, SID riêng, log gia-su-ai-farm-dot4g.log, venv VieNeu kiểm tra OK trước khi chạy): DOT4_START complete_before=79, Bài 21–27 được bỏ qua đúng, đang sinh Vật lí 10 Bài 28 "Động Lượng" (40 đoạn).
+- Tiến độ đợt 4: 7/20 xong (Vật lí 10 Bài 21–27, chờ nghiệm thu cùng đợt); lô TS-NANG 65/173 đã sinh (58 đã nghiệm thu + 7 chờ), sau đợt 4 còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 19:32 ngày 10/12/2026
