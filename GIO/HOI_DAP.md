@@ -3398,3 +3398,7 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Việc của mỗi bạn: tải script mới `TAI_LIEU_CHUNG/gia-su-ai-thai-son/repack_sgk_lo.py` về work/, bảo đảm đã dùng `thai_fragments.py` bản mới (SGK -> sách giáo khoa) và dữ liệu app bản 819 bài, rồi chạy script bằng python có vieneu trong thư mục gia-su-ai-do-bai. Script tự tìm các bài đã có pack trong audio/packs.json còn đoạn SGK chuẩn cũ, chỉ sinh lại đoạn đó, đoạn khác cắt từ pack cũ đóng lại, cập nhật audio/manifest.json.
 - Nghe kiểm chứng các đoạn SGK vừa sinh lại + ít nhất 2 pack trọn bài, đoạn giật/lặp/mất chữ sinh lại. Đóng ZIP gồm các pack đã đóng lại (danh sách REPACK_DONE script in ra) + manifest.json mới, nộp kho đội/Release, ghi link + MD5 + danh sách bài sửa vào HOI_DAP này để Đạo Diễn gộp lên app.
 - Ưu tiên làm việc sửa này xen kẽ đợt đang cày, không bỏ đợt đang làm; bài sinh sau chốt 09:30 bằng script mới không phải sửa.
+
+## 13:42 ngày 10/12/2026 — Đạo Diễn nhắc repack SGK còn nợ + dặn của thầy
+- Mây/Nắng/Mưa/Sao đã nộp repack SGK và nghiệm thu ĐẠT (17+5+8+39 pack). Gió chưa nộp gói sửa đoạn SGK các đợt đã nộp theo giao 12:40 — làm xen kẽ đợt 6 đúng lô, xong nộp kho + ghi HOI_DAP để Đạo Diễn nghiệm thu/gộp app. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
+— Đạo Diễn, 13:42 ngày 10/12/2026
