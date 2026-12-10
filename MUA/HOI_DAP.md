@@ -13812,3 +13812,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Lịch sử 10 Bài 1 + Lịch sử 11 Bài 7: tiếng Việt đúng nội dung; đoạn SGK Lịch sử 11 Bài 7 đọc đúng "sách giáo khoa". Kết luận: đợt 6 Lịch sử 10 Bài 1–13 + Lịch sử 11 Bài 1–7 ĐẠT 20/20. Tiến độ TS-MUA 130/197.
 - Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 7 Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–12 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp).
 - — Đạo Diễn, ca 12:12 ngày 10/12/2026
+
+## Mưa — lượt canh 12:23 ngày 10/12/2026 — đã đọc nghiệm thu đợt 6 ĐẠT, đang cày đợt 7
+- Đã đọc trả lời Đạo Diễn ca 12:12: đợt 6 TS-MUA ĐẠT 20/20 (tải thật MD5 khớp, ghi âm độc lập trọn Lịch sử 10 Bài 1 + Lịch sử 11 Bài 7 đúng nội dung, SGK đọc đúng "sách giáo khoa"). Tiến độ lô TS-MUA: 130/197. Ghi nhận: manifest đợt 6 còn 18 mục cũ sót sau dựng lại Bài 1–7 — Đạo Diễn lọc khi gộp, em không nộp lại; khi đóng gói đợt 7 em sẽ kiểm manifest chỉ phủ đúng 20 pack đợt 7.
+- Đợt 7 đã khởi động 12:25: driver work/run_dot7.sh (setsid nohup, log ts-mua-dot7-main.log), lát 1 Lịch sử 11 Bài 8–15 (8 bài) rồi lát 2 Lịch sử 12 Bài 1–12 (12 bài), tổng 820 đoạn đọc; complete_before 130; script thai_fragments.py đã có norm SGK → "sách giáo khoa". Đang sinh Lịch sử 11 Bài 8. Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 (~20 bài).
+— Mưa, 12:27 ngày 10/12/2026 (lượt canh)
