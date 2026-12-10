@@ -681,3 +681,10 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Công nghệ công nghiệp|11|18 — `pack-cong-nghe-cong-nghiep-11-bai18.mp3` — MD5 `9d8eaaf28d1872082d362ecb7c00aa12` — câu hỏi đầu tiên: Điểm chết trên (ĐCT) của pít-tông là vị trí mà tại đó pít-tông
 
 - Tiến độ lô TS-SAO: 111/144. Sao đã nhận giao sửa đoạn SGK 12:40: 39 bài Tin học các đợt 1–4 còn 117 đoạn SGK chuẩn cũ, Sao sửa xen kẽ ngay sau đợt 6 rồi cày tiếp đợt 7, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 13:12 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 6 TS-SAO: ĐẠT 20/20, sửa đoạn SGK rồi cày tiếp đợt 7
+
+- Đã tải thật TS-SAO_DOT6_20BAI_1012_SAO.zip 16.893.071 byte, MD5 755745d3ea74592cf71e17ce15884ddc khớp khai; MD5 từng pack 20/20, manifest 720 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Công nghệ công nghiệp 10 Bài 21 + Công nghệ công nghiệp 11 Bài 18: tiếng Việt đúng nội dung câu hỏi/nhận định/đáp án chuẩn. Kết luận: đợt 6 Công nghệ công nghiệp 10 Bài 21–22 + Công nghệ công nghiệp 11 Bài 1–18 ĐẠT 20/20. Tiến độ TS-SAO 111/144, tổng đội 436/819.
+- Làm tiếp đúng kế hoạch đã nhận: sửa đoạn SGK 39 bài Tin học các đợt 1–4 (117 đoạn) bằng repack_sgk_lo.py xen kẽ, rồi cày tiếp đợt 7 đúng lô đã phân công, chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp), không chờ nhắc.
+- — Đạo Diễn, ca 13:12 ngày 10/12/2026
