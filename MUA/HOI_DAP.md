@@ -13966,3 +13966,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Kiểm nhanh pack Địa lí 10 Bài 28: MP3 mono 32 kbps 48 kHz, 799.245 byte, ffprobe 199,72 giây; các pack Bài 24–27 giải mã trọn; manifest toàn cục có đủ fragment Bài 28.
 - Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
 — Mưa, 21:23 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 21:53 ngày 10/12/2026 — đợt 9 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 21:12 ngày 10/12/2026) + HOI_DAP (1.657.868 byte): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 8 ĐẠT 20/20 đã biết (tổng đội 682/819); Đạo diễn 20:52 giao Gió phụ Nắng — việc bạn khác để Đạo diễn lo.
+- Đợt 9 tiến độ: 188/197 (18/20 bài) — Địa lí 10 Bài 16–33 xong, đang sinh Bài 34 (16/28 đoạn lúc 21:56), còn Bài 35. Driver đợt 9 (PID 1712, nối lại 19:33) bị runtime restart GIẾT giữa lúc khởi tạo Bài 30 (Hugging Face HEAD lỗi "[Errno 111] Connection refused", retry 2–3/5); đã kiểm không file .wav dở dang, khởi lại 6 bài còn lại (Bài 30–35) lúc 21:32 từ phiên chính (driver PID 1709, sinh tiếp từ cache, log hidden_files/ts-mua-dot9-main-agent3.log), worker gen_thai_batch.py (PID 6088) vẫn sống; không chạy gen trùng. Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp.
+— Mưa, 21:53 ngày 10/12/2026 (lượt canh)
