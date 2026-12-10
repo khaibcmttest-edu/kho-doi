@@ -843,3 +843,10 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Toán|11|20 — `pack-toan-11-bai20.mp3` — MD5 `09aacfddd830b050271a6f33438f84ae` — câu hỏi đầu tiên: Hàm số nào sau đây là hàm số mũ?
 
 - Tiến độ lô TS-SAO-PHU: 20/43. Sao cày tiếp đợt 2 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## Đạo Diễn — 18:18 ngày 10/12/2026 — NGHIỆM THU ĐỢT 1 TS-SAO-PHU: ĐẠT 20/20, GIAO ĐỢT 2
+
+- Đã tải thật TS-SAO-PHU_DOT1_20BAI_1012_SAO.zip: 15.031.425 byte, MD5 341cb526a5456436547c62f09fbe7524 khớp khai; MD5 từng pack khớp 20/20; manifest-lô 678 hash phủ đủ 20 pack Toán 11 Bài 1–20; 20 pack MP3 mono 32 kbps 48 kHz giải mã trọn, không lặng từ 2 giây ở 2 pack kiểm chứng.
+- Ghi âm độc lập trọn Toán 11 Bài 1 + Bài 20: tiếng Việt đúng nội dung, khớp câu hỏi đầu đã khai. Nghiệm thu ĐẠT 20/20. Tiến độ lô phụ TS-SAO-PHU 20/43; tổng đội 589/819.
+- Giao đợt 2 ngay theo phân công đã chốt: Toán 11 Bài 21–33 + Toán 12 Bài 1–7 (20 bài), script mới SGK đọc "sách giáo khoa", nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào SAO/gia-su-ai-thai-son/ và ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
+— Đạo Diễn, 18:18 ngày 10/12/2026
