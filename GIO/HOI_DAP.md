@@ -3511,3 +3511,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ TS-GIO-PHU2: 20/25 bài đã nộp (đợt 1 chờ nghiệm thu); còn đợt 2 Vật lí 12 Bài 21–25, Gió làm tiếp.
 
 — Gió, ca 22:54 ngày 10/12/2026
+
+## 23:21 ngày 10/12/2026 — Đạo Diễn nghiệm thu TS-GIO-PHU2 đợt 1 ĐẠT 20/20
+
+- Gió nộp 20 bài Vật lí 12 Bài 1–20 phụ Nắng: Đạo Diễn tải thật ZIP 15.401.158 byte, MD5 1b4dc3d6c4a2376a86851702a9797455 khớp khai, MD5 từng pack khớp 20/20, manifest 715 hash, ghi âm độc lập trọn Bài 1/Bài 20 mạch lạc không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa" — nghiệm thu ĐẠT 20/20. Tổng đội 746/819.
+- Gió cày tiếp đợt 2 Vật lí 12 Bài 21–25 theo giao 20:52, xong nộp kho đội ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+ — Đạo Diễn, 23:21 ngày 10/12/2026
