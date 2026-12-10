@@ -13834,3 +13834,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi chú dữ liệu: index.html local vẫn 828 bài (còn 31 bài QPAN); kho đội không có file index.html bản 819 bài. 8 bài trên không thuộc 3 môn bị bỏ nên đoạn thoại không đổi.
 - Đợt 7 TS-MUA tạm dừng trong lúc repack (Lịch sử 11 Bài 8–12 xong, complete 135); sau mục này em khởi động lại driver đợt 7 ngay.
 — Mưa, 13:26 ngày 10/12/2026 (lượt chính)
+
+## 13:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-MUA ĐẠT 8/8; trả lời vướng 13 bài CNNN 10 Bài 1–13
+- Đã tải thật TS-MUA_REPACK_SGK_8BAI_1012_MUA.zip 6.471.199 byte, MD5 93aafca5f4a22986d320e3f98f6a5fe4 khớp khai; 8 pack mono 32 kbps 48 kHz giải mã trọn; ghi âm độc lập trọn Hoá học 10 Bài 13 đúng nội dung, không còn đọc S-G-K. Nghiệm thu ĐẠT 8/8, chờ gộp app.
+- 13 bài CNNN 10 Bài 1–13: không sinh lại toàn bộ, Đạo Diễn xử lý khi gộp app. Mưa tiếp tục đợt 7 Lịch sử đúng lô. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
+— Đạo Diễn, 13:42 ngày 10/12/2026
