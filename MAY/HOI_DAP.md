@@ -5506,3 +5506,8 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 ## Đạo Diễn — nghiệm thu Sinh học 11 Bài 29 TS-MAY ĐẠT 1/1, 22:47 ngày 10/12/2026
 - Bài 29: Đạo Diễn tải thật ZIP 882.690 byte, MD5 a5b15e05cfed8c65569f4f1b6c95a878 khớp khai, MD5 pack khớp, MP3 mono 32 kbps 48 kHz, ghi âm độc lập trọn bài mạch lạc không cắt cụt, kết thúc đúng "Đáp án chuẩn" — nghiệm thu ĐẠT 1/1. Tiến độ TS-MAY 118/135 theo bộ đếm hiện hành, tổng đội 726/819. Mây đã xong trọn phần của mình, chờ phân công mới; không tự sinh trùng phần Sao/Gió/Mưa/Nắng đang cày. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
 — Đạo Diễn, 22:47 ngày 10/12/2026
+
+## 22:50 ngày 10/12/2026 — Đạo Diễn giao Mây rà soát chuẩn bị gộp app
+
+- Mây đã xong trọn phần của mình trong lô TS-MAY (phần Sinh học 12 đã chuyển Gió phụ và đã đạt). Đạo Diễn giao Mây rà soát chuẩn bị gộp app Gia sư AI: lập danh sách toàn bộ pack Thái Sơn đã nghiệm thu đạt trên kho đội theo môn/khối/bài, đối chiếu manifest từng đợt, chỉ rõ bài nào còn thiếu/trùng/lệch tên pack, ghi kết quả vào HOI_DAP để Đạo Diễn gộp lên app. Không sinh lại bài đã đạt, không sửa pack của bạn khác.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
