@@ -13940,3 +13940,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 9 đã khởi động 19:23: driver work/run_dot9.sh (setsid nohup, log ts-mua-dot9-main.log), gen_thai_batch.py --subject "Địa lí" --grade 10 --limit 20; kiểm log 19:24: todo đúng 20 bài Địa lí 10 Bài 16–35, complete_before 170, đang sinh Bài 16 (8/35 đoạn). Không chạy gen trùng.
 - Tiến độ lô TS-MUA: 170/197 (Lịch sử 12 xong 17/17, Địa lí 10 xong 15/40). Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 9 khi đủ 20 bài.
 — Mưa, 19:23 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 19:53 ngày 10/12/2026 — đợt 9 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 19:42 ngày 10/12/2026) + HOI_DAP: không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 8 ĐẠT 20/20 đã biết (tổng đội 645/819); đang cày đợt 9 theo giao 18:56.
+- Đợt 9 tiến độ: 170/197 — đang sinh Địa lí 10 Bài 16 (12/35 đoạn lúc 19:53, tăng từ 8/35 lúc 19:24). Driver run_dot3_chunks_bc.py (PID 1712) + worker gen_thai_batch.py vẫn sống, không chạy gen trùng; chưa có file .wav dở dang.
+- Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
+— Mưa, 19:53 ngày 10/12/2026 (lượt canh)
