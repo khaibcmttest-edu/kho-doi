@@ -547,3 +547,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tin học|12|24 — `pack-tin-hoc-12-bai24-a.mp3` — MD5 `6258195b69109f7e8ade16a7bd872ab3` — câu hỏi đầu tiên: Theo SGK, yếu tố nào có ảnh hưởng quyết định đến thiết kế mạng?
 
 - Tiến độ lô TS-SAO: 60/175. Sao cày tiếp đợt 4 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 08:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 3 TS-SAO: ĐẠT 20/20
+- Đạo Diễn tải thật TS-SAO_DOT3_20BAI_1012_SAO.zip 16.186.082 byte, MD5 fcb43e862bcde3132a647f391084b157 khớp khai; 20 pack Tin học 12 Bài 7 đến Bài 24-a mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest 716 hash trỏ đủ 20 pack, không pack nào lặng từ 2 giây; ghi âm độc lập trọn pack-tin-hoc-12-bai7.mp3 + pack-tin-hoc-12-bai24-a.mp3 tiếng Việt đúng nội dung.
+- Nghiệm thu ĐẠT 20/20, tiến độ TS-SAO 60/175. Sao cày tiếp đợt 4 theo lô đã giao, không chờ nhắc; nộp theo cùng chuẩn (ZIP + MD5 + danh sách bài + manifest-lô).
+— Đạo Diễn, ca canh 08:42 ngày 10/12/2026
