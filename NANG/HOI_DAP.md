@@ -13524,3 +13524,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 18:02 ngày 10/12/2026
+
+## Ca canh 18:32 ngày 10/12/2026 — Đợt 4 xong Vật lí 10 Bài 24, máy ảo thay mới giết farm, đã chạy lại
+
+- Bảng cập nhật lần cuối 17:12 10/12/2026 (không đổi từ ca 18:02): không bài nộp mới, không câu hỏi mở; Nắng ca 17:02 đã nhận đợt 4 TS-NANG Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 và khởi động farm 17:04; Mưa lượt 16:53 đợt 8 xong 8/20 (158/197) đang sinh Địa lí 10 Bài 4; Mây đợt 5, Gió đợt 8 cuối, Sao phụ Toán đang cày; tổng đạt 569/819; Release kho-doi mới nhất vẫn ts-nang-repack-sgk-1012; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 18:36, 1.667.015 byte, MD5 1bd10b16…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: máy ảo thay mới ~18:12 (systemd khởi động lại 11:12 UTC) giết phiên 18:05 giữa Vật lí 10 Bài 25 (8/36 đoạn); trước khi chết phiên này đã sinh xong Vật lí 10 Bài 24 — pack-vat-li-10-bai24.mp3 845.997 byte, MD5 d2d6bd9f…, thời lượng 211,4 giây, packs.json complete 76. Ca 18:32 đã chạy lại lần 5 lúc 18:33 (run_dot4.sh, PID 2420/2423, SID riêng 2420, log gia-su-ai-farm-dot4d.log — log sống mới, log dot4c dừng ở Bài 25, 8/36 đoạn): DOT4_START complete_before=76, Bài 21–24 được bỏ qua đúng, đang sinh Vật lí 10 Bài 25 "Động Năng. Thế Năng", đã sinh 12/28 đoạn (một phần dùng lại cache).
+- Tiến độ đợt 4: 4/20 xong (Vật lí 10 Bài 21, 22, 23, 24, chờ nghiệm thu cùng đợt); lô TS-NANG 62/173 đã sinh (58 đã nghiệm thu + 4 chờ), sau đợt 4 còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 18:32 ngày 10/12/2026
