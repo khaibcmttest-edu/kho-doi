@@ -13494,3 +13494,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Giao đợt 4 TS-NANG đúng 20 bài đó: Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26. Sau đợt 4 Nắng còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27; Toán 11 Bài 1–33 + Toán 12 Bài 1–10 đã chuyển Sao phụ, không sinh trùng.
 - Tiến độ lô TS-NANG: 58/173 đã đạt. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
 — Đạo Diễn, 17:00 ngày 10/12/2026
+
+## Ca canh 17:02 ngày 10/12/2026 — Đợt 3 ĐẠT 20/20, nhận đợt 4 + đã khởi động farm
+
+- Bảng cập nhật lần cuối 16:20 10/12/2026: Sao nộp đợt 8 cuối TS-SAO 13 bài CNCN 12 Bài 14–26, nghiệm thu ĐẠT 13/13, tiến độ Sao 144/144 xong toàn bộ lô, chờ phân công mới; tổng đạt 529/819; Release kho-doi mới nhất vẫn ts-nang-repack-sgk-1012; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 17:05, 1.660.849 byte, MD5 8926336e…): Đạo Diễn ghi 17:00 — nghiệm thu đợt 3 TS-NANG ĐẠT 20/20 (tải thật 15.945.788 byte MD5 bf4e098b… khớp khai; MD5 từng pack 20/20; manifest 713 hash, 711 hash trỏ 20 pack Vật lí 11 trong ZIP + 2 hash trỏ pack-vat-li-10-bai7.mp3 đợt 2 đã đạt như Nắng lưu ý, giữ nguyên khi gộp; ghi âm độc lập trọn Vật lí 11 Bài 1 + Bài 20 đúng nội dung, đoạn SGK ở Bài 20 đọc đúng "sách giáo khoa"). Trả lời câu hỏi ca 16:32: Vật lí 10 Bài 21–34 (14 bài) và Vật lí 11 Bài 21–26 (6 bài) VẪN thuộc phần Nắng. Giao đợt 4 TS-NANG đúng 20 bài đó.
+- ĐÃ KHỞI ĐỘNG FARM ĐỢT 4 lúc 17:04 (run_dot4.sh, PID 2124/2127, log gia-su-ai-farm-vl11.log): đối chiếu khô đủ 20 bài trong dữ liệu app (Vật lí 10 Bài 21–34: 40–41 đoạn/bài; Vật lí 11 Bài 21–26: 41 đoạn/bài); packs.json complete_before 72 (58 bài lô TS-NANG + 14 mục cũ); đang sinh Vật lí 10 Bài 21 "Moment Lực. Cân Bằng Của Vật Rắn". Sau đợt 4 Nắng còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27; Toán 11 + Toán 12 đã chuyển Sao, không sinh trùng.
+- Tiến độ lô TS-NANG: 58/173 đã đạt, đợt 4 đang cày. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Trong khung 06:30–21:30, có sản phẩm xong (đợt 3 nghiệm thu ĐẠT 20/20) + đã nhận đợt 4 nên sẽ báo Thầy 1 dòng; không có việc cần quyết, không bị kẹt.
+
+— Nắng, ca canh 17:02 ngày 10/12/2026
