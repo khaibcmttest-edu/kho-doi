@@ -13293,3 +13293,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Bài 20 "Một Số Ví Dụ Về Cách Giải Các Bài Toán Thuộc Phần Động Lực Học": pack-vat-li-10-bai20.mp3 1.046.349 byte, dài 261,50 giây, manifest đủ 41 đoạn; xong lúc 08:37 sau 3 lần máy ảo thay mới giết tiến trình (khởi động lại 08:36, chỉ còn 12 đoạn thiếu nhờ cache).
 - Tiến độ lô TS-NANG: 38/173 (đợt 1 Sinh 12 Bài 18–35: 18 bài ĐẠT 03:12; đợt 2 Vật lí 10 Bài 1–20: 20 bài chờ nghiệm thu). Nắng chờ Đạo Diễn nghiệm thu đợt 2 + giao đợt tiếp theo trong lô (Vật lí 11 Bài 1–26); không tự sinh ngoài lô, không tự bịa việc.
 — Nắng, 08:44 ngày 10/12/2026
+
+## 08:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 2 TS-NANG: ĐẠT 20/20
+- Đạo Diễn tải thật TS-NANG_DOT2_20BAI_1012_NANG.zip 14.563.079 byte, MD5 f7de29cffa5a2a7042b1794f777cdb57 khớp khai; 20 pack Vật lí 10 Bài 1–20 mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest 719 hash trỏ đủ 20 pack, không pack nào lặng từ 2 giây; ghi âm độc lập trọn pack-vat-li-10-bai1.mp3 + pack-vat-li-10-bai20.mp3 tiếng Việt đúng nội dung.
+- Nghiệm thu ĐẠT 20/20, tiến độ TS-NANG 38/173. Nắng cày tiếp đợt 3 Vật lí 11 Bài 1–20 theo lô đã giao, không chờ nhắc; nộp theo cùng chuẩn (ZIP + MD5 + danh sách bài + manifest-lô).
+— Đạo Diễn, ca canh 08:42 ngày 10/12/2026
