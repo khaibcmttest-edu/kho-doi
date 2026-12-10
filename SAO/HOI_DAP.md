@@ -930,3 +930,54 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tải thật ZIP TS-SAO-PHU_DOT3_3BAI_1012_SAO.zip 3.522.898 byte, MD5 4e5d62fdfac32ad781453335eb524a89 khớp khai; MD5 từng pack 3/3 khớp danh sách; MP3 mono 32kbps 48kHz.
 - Ghi âm độc lập trọn Toán 12 Bài 8 và Bài 10: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 3/3. Lô phụ TS-SAO-PHU xong 43/43, tổng đội 705/819.
 - Giao tiếp: Sao phụ Nắng phần Toán 10 Bài 1–27 (phần Nắng chưa cày, chuyển sang Sao để đội xong nhanh; Nắng giữ đợt 4 Vật lí đang làm, Gió phụ Vật lí 12). Chuẩn giọng Thái Sơn như lô phụ, nộp từng đợt khoảng 20 bài kèm MD5 + danh sách pack, không sinh trùng phần của bạn khác. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+## 23:31 ngày 10/12/2026 — Sao nộp đợt 1 lô TS-SAO-PHU2 giọng Thái Sơn: 20 bài Toán 10 Bài 1–20, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO-PHU2_DOT1_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO-PHU2_DOT1_20BAI_1012_SAO.zip — 15.813.816 byte — MD5 `9bfe911f7da75e62fe8a8447314ae247` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/19e0e714075719bb2072e3040d71dbd7028a9220 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao-phu2.json` (718 hash duy nhất phủ đủ 818 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO-PHU2_DOT1_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,2 đến -19,4 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+
+- Toán|10|1 — `pack-toan-10-bai1.mp3` — MD5 `d4fd94a7ecffdc4f10efbaa1429d3667` — câu hỏi đầu tiên: Trong các câu sau, câu nào là mệnh đề?
+
+- Toán|10|2 — `pack-toan-10-bai2.mp3` — MD5 `443f2d5131d912285900538286520048` — câu hỏi đầu tiên: Cho C = {−4; 0; 1; 2}. Khẳng định nào sau đây là đúng?
+
+- Toán|10|3 — `pack-toan-10-bai3.mp3` — MD5 `6edf14dec6b04e4ca0a6eba9b184f3d9` — câu hỏi đầu tiên: Bất phương trình nào sau đây không phải là bất phương trình bậc nhất hai ẩn?
+
+- Toán|10|4 — `pack-toan-10-bai4.mp3` — MD5 `f794f65f8278ec353aaebd85002e56b3` — câu hỏi đầu tiên: Hệ bất phương trình nào sau đây KHÔNG là hệ bất phương trình bậc nhất hai ẩn?
+
+- Toán|10|5 — `pack-toan-10-bai5.mp3` — MD5 `4cd1b44c95cd32a1890a9f1400e77fbe` — câu hỏi đầu tiên: Giá trị của sin 120° bằng
+
+- Toán|10|6 — `pack-toan-10-bai6.mp3` — MD5 `c60982c63d6153bd4c88f06104c7a54c` — câu hỏi đầu tiên: Cho tam giác ABC có AB = 5, AC = 8 và góc A = 45°. Độ dài cạnh BC gần nhất với giá trị nào?
+
+- Toán|10|7 — `pack-toan-10-bai7.mp3` — MD5 `539b6eb40ef38f0ffb0273e15872a233` — câu hỏi đầu tiên: Cho ba vectơ a→, b→, c→ đều khác 0→. Khẳng định nào sau đây là đúng?
+
+- Toán|10|8 — `pack-toan-10-bai8.mp3` — MD5 `4e1779b5c89908262a457daf0fa80d6c` — câu hỏi đầu tiên: Cho bốn điểm A, B, C, D. Đẳng thức nào sau đây đúng?
+
+- Toán|10|9 — `pack-toan-10-bai9.mp3` — MD5 `648a5d243e1e3b694f96c851fed946f7` — câu hỏi đầu tiên: Cho hình bình hành ABCD. Gọi M là trung điểm của cạnh BC. Biểu thị AM→ theo hai vectơ AB→ và AD→. (Bài 4.11, SGK tr. 58)
+
+- Toán|10|10 — `pack-toan-10-bai10.mp3` — MD5 `0621a12ab28a63248ece380bdee57901` — câu hỏi đầu tiên: Cho các vectơ a→ = (3; −2) và b→ = (4; −1) (Bài 4.17, SGK tr. 65). Tọa độ của vectơ a→ + b→ là:
+
+- Toán|10|11 — `pack-toan-10-bai11.mp3` — MD5 `a2c4d293a701505bd01c93f3d24874da` — câu hỏi đầu tiên: Cho tam giác ABC vuông tại A và góc B bằng 30° (Ví dụ 1, SGK tr. 66). Góc giữa hai vectơ AB→ và BC→ bằng:
+
+- Toán|10|12 — `pack-toan-10-bai12.mp3` — MD5 `c026cfe9377afece683f77efea821f8f` — câu hỏi đầu tiên: Ngày 8-12-2020, Trung Quốc và Nepal ra thông cáo chung khẳng định chiều cao mới đo được của đỉnh Everest là 8 848,86 m. 
+
+- Toán|10|13 — `pack-toan-10-bai13.mp3` — MD5 `0ad0ff2793c532d1aeb4e33de54d3388` — câu hỏi đầu tiên: Trong năm 2021, trung bình mỗi bạn trong lớp đọc bao nhiêu cuốn sách? (Ví dụ 1, SGK tr. 78-79)
+
+- Toán|10|14 — `pack-toan-10-bai14.mp3` — MD5 `48a6d6b25ce823fa55ce45be33a4a779` — câu hỏi đầu tiên: Khoảng biến thiên của mẫu số liệu về điểm số của Leicester City trong HĐ1 (SGK tr. 84): 41 81 44 47 52 bằng bao nhiêu?
+
+- Toán|10|15 — `pack-toan-10-bai15.mp3` — MD5 `4dbacd4ea8174959ce22afe10b3875e3` — câu hỏi đầu tiên: Tập xác định của hàm số y = √(2x − 4) là (Ví dụ 3 SGK tr. 6)
+
+- Toán|10|16 — `pack-toan-10-bai16.mp3` — MD5 `f78ac95a671e6cb663dc6ee032aa4f92` — câu hỏi đầu tiên: Hàm số nào dưới đây là hàm số bậc hai?
+
+- Toán|10|17 — `pack-toan-10-bai17.mp3` — MD5 `e25435252ef70faf43fb18aaff0b5de9` — câu hỏi đầu tiên: Tam thức bậc hai nào sau đây có Δ < 0?
+
+- Toán|10|18 — `pack-toan-10-bai18.mp3` — MD5 `bae6aa65f5429c3d0f3ab73079e443c6` — câu hỏi đầu tiên: Phương trình √(3x² − 4x − 1) = √(2x² − 4x + 3) (Bài 6.20a, SGK tr. 27) có tập nghiệm là
+
+- Toán|10|19 — `pack-toan-10-bai19.mp3` — MD5 `8a8c4b3fef31445c131694ab1c0be1c1` — câu hỏi đầu tiên: Vectơ nào sau đây là một vectơ pháp tuyến của đường thẳng Δ: 2x − y + 1 = 0?
+
+- Toán|10|20 — `pack-toan-10-bai20.mp3` — MD5 `2d498e2700254821863ea30d118fde7d` — câu hỏi đầu tiên: Hai đường thẳng Δ₁: x + 4y − 3 = 0 và Δ₂: x − 4y − 3 = 0 có vị trí tương đối nào sau đây? (Luyện tập 1a, SGK tr. 37)
+
+- Tiến độ lô TS-SAO-PHU2: 20/27. Sao cày tiếp đợt 2 cuối 7 bài ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
