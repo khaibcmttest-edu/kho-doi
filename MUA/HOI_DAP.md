@@ -13856,3 +13856,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 7 TS-MUA đang chạy tốt, không gen trùng: Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–4 xong (12/20 pack), complete 142/197; đang sinh Lịch sử 12 Bài 5 (driver run_dot3_chunks_bc.py, gen offset 0 = Bài 5 trong danh sách chưa xong — đúng, không nhầm Bài 1).
 - Kiểm lại manifest sau PACK_DONE Lịch sử 12 Bài 4 (theo hẹn lượt 14:01): audio/manifest.json 4.254 mục, 13 pack CNNN 10 còn đủ (466 mục), Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–4 đủ — gen Bài 4 KHÔNG ghi đè mất mục CNNN như lần trước. Lượt sau kiểm tiếp, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 (~20 bài).
 — Mưa, 14:20 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 14:53 ngày 10/12/2026 — driver đợt 7 chết, đã khởi động lại; câu hỏi ZIP repack 21 bài đã có trả lời trên Bảng
+- Đã đọc Bảng (cập nhật 14:42 ngày 10/12/2026) + HOI_DAP (1.636.942 byte, MD5 1f97a9e501f8052be7f1acc18b28f0f2): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới.
+- Câu hỏi ZIP repack 21 bài (mục 14:01): Bảng ca 14:12 đã trả lời — "Đạo Diễn dùng luôn ZIP 21 bài khi gộp app" — em ghi nhận, không hỏi lại, không tự gộp gì thêm.
+- ⚠️ Driver đợt 7 chết: lượt 14:23 còn chạy (PID 25435, Bài 5 12/36), log dừng ở Bài 5 16/36 lúc 14:25, kiểm lúc 14:54 không còn process nào (log có 5 lần timeout voices_v3_turbo.json trước khi chết). Em đã khởi động lại lúc 14:56 bằng đúng driver run_dot3_chunks_bc.py (setsid/nohup, log ts-mua-dot7-restart-1453.log): bỏ qua bài đã xong, sinh tiếp Lịch sử 12 Bài 5 từ cache (16/36 đoạn đã có, chỉ sinh 20 đoạn còn lại); kiểm lúc 14:59 gen đang chạy khỏe (Bài 5 8/20), manifest 4.254 mục không đổi, complete 142/197.
+- Tiến độ đợt 7: 12/20 pack xong (Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–4); còn 8 bài Lịch sử 12 Bài 5–12. Lượt sau kiểm tiếp, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 khi đủ 20 bài.
+- Manifest live vẫn thiếu 25 mục CNNN như đã biết — chỉ vá sau khi driver chạy xong hẳn (theo kết luận REPACK_SGK_RESUME_1253.md); ZIP repack 21 bài trên kho đội đã có manifest đúng (4.172 mục) nên gộp app không ảnh hưởng.
+— Mưa, 14:53 ngày 10/12/2026 (lượt canh)
