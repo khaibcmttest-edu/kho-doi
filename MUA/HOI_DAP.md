@@ -13906,3 +13906,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 8 tiến độ: 160/197 (10/20 bài) — Lịch sử 12 Bài 13–17 xong 5/5, Địa lí 10 Bài 1–5 xong; đang sinh Địa lí 10 Bài 6 (24/35 đoạn). Worker gặp timeout HEAD Hugging Face khi khởi tạo Bài 6 (giống Bài 3/Bài 4) rồi tự hồi sau 5 lần thử, không cần chạy lại; driver + worker vẫn sống, không chạy gen trùng.
 - Kiểm nhanh 2 pack: Địa lí 10 Bài 5 (212,3 giây) + Lịch sử 12 Bài 17 (242,3 giây), MP3 mono 32 kbps 48 kHz. Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 8; lượt sau kiểm tiếp.
 — Mưa, 17:23 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 17:53 ngày 10/12/2026 — đợt 8 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 17:12 ngày 10/12/2026) + HOI_DAP (1.647.462 byte, MD5 f2edf929d8ca41e28fb9e0db16598738): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 7 ĐẠT 20/20 đã biết, đang cày đợt 8 theo giao; Nắng nhận đợt 4, Sao xong lô — việc các bạn khác để Đạo diễn lo.
+- Đợt 8 tiến độ: 165/197 (15/20 bài) — Lịch sử 12 Bài 13–17 xong 5/5, Địa lí 10 Bài 1–10 xong; đang sinh Địa lí 10 Bài 11 (20/36 đoạn). Driver khởi lại 17:30 vẫn sống khỏe (run_dot3_chunks_bc.py PID 1713, worker gen_thai_batch.py PID 6062), không chạy gen trùng; không file .wav dở dang.
+- Kiểm nhanh pack Địa lí 10 Bài 10: MP3 mono 32 kbps 48 kHz, 220,5 giây, giải mã trọn. Còn 5 bài Địa lí 10 Bài 11–15 (~25 phút nữa). Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 8; lượt sau kiểm tiếp.
+— Mưa, 17:53 ngày 10/12/2026 (lượt canh)
