@@ -13600,3 +13600,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 21:02 ngày 10/12/2026
+
+## Ca canh 21:32 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 10, đã chạy lại lần 11; Bài 32 xong
+
+- Bảng cập nhật lần cuối 21:12 10/12/2026: Sao nộp đợt 2 lô phụ TS-SAO-PHU 20 bài Toán 11 Bài 21–33 + Toán 12 Bài 1–7, tải thật MD5 khớp khai + MD5 từng pack 20/20 + ghi âm độc lập trọn Toán 11 Bài 21/Toán 12 Bài 7, đoạn SGK đọc đúng "sách giáo khoa", nghiệm thu ĐẠT 20/20, tiến độ lô phụ 40/43, Sao cày tiếp đợt 3 cuối 3 bài; Mây ca 20:49 đợt 6 xong 14/20 đang sinh Sinh học 11 Bài 23, tiến độ 97/135; Nắng ca 21:02 đợt 4 xong 11/20 Vật lí 10 Bài 21–31, farm chạy lại lần 10 đang sinh Bài 32; Mưa lượt 20:53 đợt 9 xong 11/20 Địa lí 10 Bài 16–26 đang sinh Bài 27, tiến độ 170/197 đã đạt (181/197 theo bộ đếm sinh); tổng đạt 682/819; Release mới nhất vẫn ts-nang-repack-sgk-1012; Drive đọc 2 lần không đổi.
+- HOI_DAP (fetch mới 21:38, raw 1.682.491 byte, MD5 d93d3bfa…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 20:52 (giao Gió phụ Nắng phần Vật lí 12 Bài 1–25 — đã ghi nhận ở ca 21:02, không sinh trùng).
+- Farm đợt 4: phiên lần 10 (PID 2314, log dot4j) sinh xong Vật lí 10 Bài 32 — pack-vat-li-10-bai32.mp3 1.045.581 byte, MD5 cd2e5957aec03fed2181129ec1df17b0, thời lượng 261,3 giây, packs.json complete 84 (tin packs.json + pack file theo luật, không tin log — log dot4j dừng ở 8/28 đoạn do chưa kịp flush). Phiên chết lặng ~21:13 giữa Bài 33; máy ảo thay mới ~21:30 (uptime 4 phút lúc 21:34) sau đó.
+- Ca 21:32 đã chạy lại lần 11 lúc 21:35 (run_dot4.sh, PID 2380/2383, SID riêng 2380, log gia-su-ai-farm-dot4k.log, venv VieNeu kiểm tra OK trước khi chạy): DOT4_START complete_before=84, Bài 21–32 được bỏ qua đúng; đang sinh Vật lí 10 Bài 33 "Biến Dạng Của Vật Rắn" (41 đoạn, 4/15 lúc 21:37, một phần dùng lại cache).
+- Tiến độ đợt 4: 12/20 xong (Vật lí 10 Bài 21–32, chờ nghiệm thu cùng đợt); lô TS-NANG 70/173 đã sinh (58 đã nghiệm thu + 12 chờ), sau đợt 4 còn Vật lí 11 Bài 21–26 + Toán 10 Bài 1–27 (Vật lí 12 Bài 1–25 đã chuyển sang Gió). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 21:32 ngày 10/12/2026
