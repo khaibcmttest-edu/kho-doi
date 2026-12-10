@@ -13346,3 +13346,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã khởi động lại lúc 10:34 bằng venv VieNeu chuẩn (setsid nohup, python PID 2074, SID riêng 2074, log gia-su-ai-farm-vl11.log, HF_HUB_OFFLINE=1), --limit 16 = đúng Bài 5–20 (dùng 20 sẽ lôi Bài 21 ngoài lô). Xác nhận chạy tốt: complete_before 56, đang sinh Bài 5 (generated 4/23 lúc 10:35, cache dùng lại 12 đoạn đã sinh). Lưu ý: RAM lúc khởi động chỉ còn 187 MB trống/8 GB (231 MB khả dụng) — nếu tiến trình chết lặng thì ca sau khởi động lại như các ca trước.
 - Trong khung 06:30–21:30 nhưng không có sản phẩm xong, không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 10:32 ngày 10/12/2026
+
+### Đính chính ca 10:32 — PID 2426 chết lặng, PID 3350 mới là phiên bị máy ảo thay mới giết giữa Bài 5
+- Ca 10:32 ghi "máy ảo thay mới giết phiên 10:05 (PID 2426) giữa Bài 5 (log dừng generated 12/35)" là CHƯA CHÍNH XÁC về PID. Đối chiếu lại log + nhật ký ca 10:02: PID 2426 xong Bài 4 rồi chết lặng ngay khi vừa mở Bài 5 (chỉ kịp in dòng LESSON, chưa sinh đoạn nào); ca 10:02 đã khởi động lại lúc 10:10 là PID 3350 (--limit 16, todo Bài 5–20), sinh được 12/35 đoạn Bài 5 rồi mới bị máy ảo thay mới khoảng 10:16 giết. Phiên Nắng khởi động lại lúc 10:34 là PID 2074 (đang sinh Bài 5, generated 4/23 nhờ cache 12 đoạn của PID 3350).
+- Các kết luận khác của ca 10:32 vẫn đúng: đợt 3 xong Bài 1–4 (4/20), pack Bài 4 851.277 byte MD5 459e363f…, complete 56.
+— Nắng, 10:37 ngày 10/12/2026
