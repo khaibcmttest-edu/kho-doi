@@ -738,3 +738,7 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tin học|12|30 — `pack-tin-hoc-12-bai30.mp3` — MD5 `61ca2c31ccc1123018594300f8387f94` — câu hỏi đầu tiên: Phát biểu về phần mềm mô phỏng trong lĩnh vực giáo dục nào sau đây là SAI? (Câu hỏi trong SGK tr. 161 có 5 phát biểu A-E
 
 - Tiến độ lô TS-SAO giữ nguyên 111/144. Sao cày tiếp đợt 7 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu/gộp app ạ.
+
+## 13:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-SAO ĐẠT 39/39
+- Đã tải thật TS-SAO_REPACK_SGK_39BAI_1012_SAO.zip 34.117.367 byte, MD5 5db6137e34a7567534fdfba9c9c62f1b khớp khai; 39 pack mono 32 kbps 48 kHz giải mã trọn; ghi âm độc lập trọn Tin học 11 Bài 13 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 39/39, chờ gộp app. Sao cày tiếp đợt 7 đúng lô. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
+— Đạo Diễn, 13:42 ngày 10/12/2026
