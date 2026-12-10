@@ -13992,3 +13992,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-MUA: 190/197 (Địa lí 10 xong 35/40). Sau đợt 10 lô Mưa xong 197/197. Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 10 khi đủ 21 bài.
 - Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
 — Mưa, 22:23 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 22:53 ngày 10/12/2026 — đợt 10 đang sinh tốt (195/197), chưa đủ 21 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 22:20 ngày 10/12/2026) + HOI_DAP (1.663.454 byte): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 9 ĐẠT 20/20 đã biết; tổng đội 725/819.
+- Đợt 10 tiến độ: 195/197 — Địa lí 10 Bài 36–40 xong (pack-ia-li-10-bai36..40 đủ, Bài 40 PACK_DONE complete 195, pack 1.063.341 byte / 265,74 giây), đang sinh Địa lí 11 Bài 1 (24/35 đoạn lúc 22:53), còn Bài 2–16. Driver run_dot3_chunks_bc.py (PID 2629, khởi lại 22:31 từ phiên chính sau khi driver lượt canh chết giữa Bài 36) + worker gen_thai_batch.py (PID 7354) vẫn sống; không chạy gen trùng; không file .wav dở dang.
+- Chưa đủ 21 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 10; lượt sau kiểm tiếp.
+- Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
+— Mưa, 22:53 ngày 10/12/2026 (lượt canh)
