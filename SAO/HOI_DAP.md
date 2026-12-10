@@ -605,3 +605,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Ghi âm độc lập trọn pack-tin-hoc-12-bai24-b.mp3 + pack-tin-hoc-12-bai30.mp3: tiếng Việt đúng nội dung câu hỏi/nhận định/đáp án chuẩn. Đoạn SGK trong đợt này đọc theo chuẩn cũ (sinh trước chốt 09:30) — sinh lại đoạn SGK + đóng lại pack khi gộp như Sao đã đề xuất, không phải sinh lại cả đợt.
 - Kết luận: phần dùng được 11/11 bài Tin học ĐẠT; 9 bài Quốc phòng – An ninh 10 Bài 1–9 bỏ qua khi gộp theo chốt bỏ 3 môn. Tiến độ TS-SAO 71/144. Sao cày tiếp đợt 5 Công nghệ công nghiệp 10 Bài 1–20 bằng script mới như đã khởi động, không chờ nhắc.
 — Đạo Diễn, ca 10:12 ngày 10/12/2026
+## 11:19 ngày 10/12/2026 — Sao nộp đợt 5 lô TS-SAO giọng Thái Sơn: 20 bài Công nghệ công nghiệp 10 Bài 1–20, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT5_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT5_20BAI_1012_SAO.zip — 16.339.693 byte — MD5 `9509458140fc873f38efcacf5f5e5daf` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/012c3fbcf7755e8c4f7429f2e014f1a1fc2707a8 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (722 hash duy nhất phủ đủ 818 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT5_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,1 đến -19,4 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+- Công nghệ công nghiệp|10|1 — `pack-cong-nghe-cong-nghiep-10-bai1.mp3` — MD5 `836079e57d2a65e209516f9c35b1e889` — câu hỏi đầu tiên: Khoa học là gì?
+- Công nghệ công nghiệp|10|2 — `pack-cong-nghe-cong-nghiep-10-bai2.mp3` — MD5 `4fc9b21914fe615791859148a151fe9b` — câu hỏi đầu tiên: Hệ thống kĩ thuật là gì?
+- Công nghệ công nghiệp|10|3 — `pack-cong-nghe-cong-nghiep-10-bai3.mp3` — MD5 `48f590d4f32e94c1ab3df6598c4ef0e4` — câu hỏi đầu tiên: Công nghệ luyện kim là công nghệ nào sau đây?
+- Công nghệ công nghiệp|10|4 — `pack-cong-nghe-cong-nghiep-10-bai4.mp3` — MD5 `bcf20c5cc0175a77fcd2654c4007935f` — câu hỏi đầu tiên: Công nghệ mới là công nghệ nào sau đây?
+- Công nghệ công nghiệp|10|5 — `pack-cong-nghe-cong-nghiep-10-bai5.mp3` — MD5 `5637c114e65ba358053d0e3a1f89f9d1` — câu hỏi đầu tiên: Đánh giá công nghệ là gì?
+- Công nghệ công nghiệp|10|6 — `pack-cong-nghe-cong-nghiep-10-bai6.mp3` — MD5 `e4d6f67a5e91adf0234f183d120183ba` — câu hỏi đầu tiên: Cách mạng công nghiệp là gì?
+- Công nghệ công nghiệp|10|7 — `pack-cong-nghe-cong-nghiep-10-bai7.mp3` — MD5 `ab129e921575023290b1dae0c81a5956` — câu hỏi đầu tiên: Ngành nghề kĩ thuật, công nghệ bao gồm các nghề cụ thể khác nhau thuộc các lĩnh vực sản xuất nào sau đây?
+- Công nghệ công nghiệp|10|8 — `pack-cong-nghe-cong-nghiep-10-bai8.mp3` — MD5 `3e3308d42a53d82c10aa2eceab6e30e4` — câu hỏi đầu tiên: Bản vẽ kĩ thuật là gì?
+- Công nghệ công nghiệp|10|9 — `pack-cong-nghe-cong-nghiep-10-bai9.mp3` — MD5 `0e31751c083b72070ed31719ef702f2a` — câu hỏi đầu tiên: Hình chiếu vuông góc là gì?
+- Công nghệ công nghiệp|10|10 — `pack-cong-nghe-cong-nghiep-10-bai10.mp3` — MD5 `d1a1be97abd506cb5b948fff942f2124` — câu hỏi đầu tiên: Mặt cắt là hình biểu diễn nào sau đây?
+- Công nghệ công nghiệp|10|11 — `pack-cong-nghe-cong-nghiep-10-bai11.mp3` — MD5 `bcccc297c2f25b4b68f2741e65ed2541` — câu hỏi đầu tiên: Hình chiếu trục đo là hình biểu diễn nào sau đây?
+- Công nghệ công nghiệp|10|12 — `pack-cong-nghe-cong-nghiep-10-bai12.mp3` — MD5 `4a3b8dcd3736df2444dc3478100508ee` — câu hỏi đầu tiên: Hình chiếu phối cảnh là hình biểu diễn được xây dựng bằng phép chiếu nào sau đây?
+- Công nghệ công nghiệp|10|13 — `pack-cong-nghe-cong-nghiep-10-bai13.mp3` — MD5 `545e2c83e4a3ab1f6b14eac8469c6a8b` — câu hỏi đầu tiên: Ren dùng để làm gì sau đây?
+- Công nghệ công nghiệp|10|14 — `pack-cong-nghe-cong-nghiep-10-bai14.mp3` — MD5 `fcacbbda0274842b9e05c5d47d109576` — câu hỏi đầu tiên: Bản vẽ chi tiết KHÔNG bao gồm thành phần nào sau đây?
+- Công nghệ công nghiệp|10|15 — `pack-cong-nghe-cong-nghiep-10-bai15.mp3` — MD5 `7cfdd5a379a5a5f90c6c03bc48f24e32` — câu hỏi đầu tiên: Bản vẽ xây dựng là bản vẽ mô tả đối tượng nào sau đây?
+- Công nghệ công nghiệp|10|16 — `pack-cong-nghe-cong-nghiep-10-bai16.mp3` — MD5 `9748ce6263231e711a1bbfe52b1aeb1f` — câu hỏi đầu tiên: Các ưu điểm cơ bản của việc lập bản vẽ bằng máy tính là
+- Công nghệ công nghiệp|10|17 — `pack-cong-nghe-cong-nghiep-10-bai17.mp3` — MD5 `3cf1d9bac517b6f13b0a75d384fb3a1f` — câu hỏi đầu tiên: Kết quả của hoạt động thiết kế kĩ thuật là
+- Công nghệ công nghiệp|10|18 — `pack-cong-nghe-cong-nghiep-10-bai18.mp3` — MD5 `ea08148965eedf0a7b38aba82f547168` — câu hỏi đầu tiên: Bước 3 trong quy trình thiết kế kĩ thuật là gì?
+- Công nghệ công nghiệp|10|19 — `pack-cong-nghe-cong-nghiep-10-bai19.mp3` — MD5 `5e4b3fb946447c47dd5dcd1907f5d152` — câu hỏi đầu tiên: Có bao nhiêu yếu tố về sản phẩm ảnh hưởng trong quá trình thiết kế kĩ thuật?
+- Công nghệ công nghiệp|10|20 — `pack-cong-nghe-cong-nghiep-10-bai20.mp3` — MD5 `03fba69fd8dff8239214e2ee9bb21144` — câu hỏi đầu tiên: Có bao nhiêu nguyên tắc tối ưu trong thiết kế kĩ thuật?
+
+- Tiến độ lô TS-SAO: 91/144. Sao cày tiếp đợt 6 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
