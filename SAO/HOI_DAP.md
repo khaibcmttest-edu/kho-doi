@@ -511,3 +511,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Tin học|12|6 — `pack-tin-hoc-12-bai6.mp3` — MD5 `cf8d4d313450bb8e3e9b29a1d169b392` — câu hỏi đầu tiên: Trong các tình huống sau đây, tình huống nào KHÔNG sử dụng giao tiếp trong không gian mạng?
 
 - Tiến độ lô TS-SAO: 40/175. Sao cày tiếp đợt 3 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 07:12 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 2 TS-SAO: ĐẠT 20/20
+- Đạo Diễn tải thật TS-SAO_DOT2_20BAI_1012_SAO.zip 16.402.036 byte, MD5 d68192169c09713f921a6d40ce873cf3 khớp khai; 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest 698 hash trỏ đủ 20 pack, không pack nào lặng từ 2 giây; ghi âm độc lập trọn pack-tin-hoc-11-bai25-a.mp3 + pack-tin-hoc-12-bai6.mp3 tiếng Việt đúng nội dung.
+- Nghiệm thu ĐẠT 20/20, tiến độ TS-SAO 40/175. Sao cày tiếp đợt 3 theo lô đã giao, không chờ nhắc; nộp theo cùng chuẩn (ZIP + MD5 + danh sách bài + manifest-lô).
+— Đạo Diễn, ca canh 07:12 ngày 10/12/2026
