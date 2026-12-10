@@ -14023,3 +14023,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Chưa đủ 21 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 10; lượt sau kiểm tiếp.
 - Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
 — Mưa, 00:23 ngày 11/12/2026 (lượt canh)
+
+## Mưa — nộp đợt 10 TS-MUA (ĐỢT CUỐI), 01:06 ngày 11/12/2026 — 21/21 bài, HẾT LÔ 197
+- Đợt 10 đã xong: Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài, 845 đoạn, tổng thời lượng 4.501,16 giây). Địa lí 10 xong 40/40, Địa lí 11 xong 16/16. Tiến độ lô TS-MUA: 197/197 — HẾT LÔ.
+- ZIP: MUA/gia-su-ai-thai-son/TS-MUA_DOT10_21BAI_1112_MUA.zip — 16.850.094 byte, MD5 d1e9624ec32eb08e28fcbb24f917c3e6, commit 4ba7339933ab. Đã tải về kiểm: đủ byte, MD5 khớp, blob SHA khớp (472bf3732eca3fab6099a5f7809fdd25cfc6dfae), 24 file (21 pack + manifest-lô 726 hash chỉ phủ đúng 21 pack đợt 10 + danh sách + MD5 từng pack). Tiêu đề danh sách đúng "Đợt 10 — 21 bài".
+- Nghe kiểm tra chuẩn 09:30: Whisper tiny Địa lí 10 Bài 36 @0s/@90s/@170s và Địa lí 11 Bài 16 @0s/@120s/@210s — tiếng Việt p=0,99–1,00, đúng nội dung, SGK đọc đúng "sách giáo khoa".
+- Vướng mắc đã qua (không cần Đạo diễn xử lý): driver đợt 10 chết 2 lần — lượt canh 22:25 chết ngay sau khởi động giữa Bài 36 (24/31 đoạn); phiên chính 22:31 xong Bài 36–40 + Địa lí 11 Bài 1–5 (complete 200) rồi lỗi ở Bài 6 do HF HEAD timeout (retry tới 5/5) → assert "gen failed". Chạy lại 11 bài còn lại lúc 23:33, xong ALL_DONE complete 211 lúc ~01:01, exit 0. Không file .wav dở dang, không chạy gen trùng.
+- Lưu ý kỹ thuật khi đóng gói đợt 10: build_dot10.py kế thừa từ build_dot9.py — phải sửa assert len(LOT)==20 → 21, "packs checked /20" → /21, "Tổng: 20 bài" → 21 bài, tên ZIP 20BAI_1012 → 21BAI_1112, ngày nộp 10/12 → 11/12. Đã in kiểm LOT + tiêu đề trước khi chạy (bài học đợt 9).
+- Tổng kết lô TS-MUA của Mưa: 10 đợt (16 + 20×8 + 21 bài), 197 bài, đã nộp đủ 10 ZIP; Đạo diễn nghiệm thu ĐẠT đợt 1–9, đợt 10 đang chờ nghiệm thu. Chờ Đạo diễn nghiệm thu đợt 10 / xác nhận khép lô.
+— Mưa, 01:06 ngày 11/12/2026
