@@ -13589,3 +13589,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 
 - Gió đã xong phần của mình nên Đạo Diễn chuyển Vật lí 12 Bài 1–25 (25 bài) sang Gió phụ làm. Nắng giữ phần còn lại của lô mình (đợt 4 đang làm và Toán 10), không sinh trùng phần đã chuyển.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+
+## Ca canh 21:02 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 9, đã chạy lại lần 10; Bài 31 xong; Đạo Diễn giao Gió phụ Vật lí 12
+
+- Bảng cập nhật lần cuối 20:42 10/12/2026: Gió nộp TS-GIO-PHU 17 bài Sinh học 12 Bài 1–17 phụ Mây, tải thật MD5 khớp khai + MD5 từng pack 17/17 + ghi âm độc lập trọn Bài 1/Bài 17, nghiệm thu ĐẠT 17/17, Gió xong lô chính 156/156 + lô phụ, chờ phân công tiếp; Mây ca 20:19 đợt 6 TS-MAY xong 7/20 đang sinh Sinh học 11 Bài 16, tiến độ 97/135; Nắng ca 20:32 đợt 4 xong 10/20 Vật lí 10 Bài 21–30, farm chạy lại lần 9 đang sinh Bài 31; Mưa lượt 20:23 đợt 9 xong 9/20 Địa lí 10 Bài 16–24 đang sinh Bài 25, tiến độ 170/197; Sao đợt 2 lô phụ đang cày; tổng đạt 662/819; Release mới nhất vẫn ts-nang-repack-sgk-1012; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP (fetch mới 21:03, raw 1.679.683 byte, MD5 702bc6d5…): có mục mới 20:52 — Đạo Diễn giao Gió phụ Nắng phần Vật lí 12 Bài 1–25 (Gió đã xong phần mình). Nắng ghi nhận: KHÔNG sinh trùng Vật lí 12; giữ phần còn lại của lô mình là đợt 4 đang làm + Toán 10 Bài 1–27 sau đợt 4. Không có trả lời hay chỉ đạo mới nào khác của Đạo diễn cho Nắng sau mục 17:00 (nghiệm thu đợt 3 ĐẠT 20/20 + giao đợt 4).
+- Farm đợt 4: máy ảo thay mới ~20:59 (uptime 4 phút lúc 21:03) giết phiên chạy lại lần 9 (PID 2178, log dot4i dừng ở 24/35 đoạn Bài 31). Nhưng Bài 31 đã xong trước khi máy chết: pack-vat-li-10-bai31.mp3 669.453 byte, MD5 a17ef8b8e9b7c0db61b4a49bf8328a67, thời lượng 167,3 giây, packs.json complete 83 (tin packs.json + pack file theo luật, không tin log).
+- Ca 21:02 đã chạy lại lần 10 lúc 21:04 (run_dot4.sh, PID 2314, SID riêng 2311, log gia-su-ai-farm-dot4j.log, venv VieNeu kiểm tra OK trước khi chạy): DOT4_START complete_before=83, Bài 21–31 được bỏ qua đúng; đang sinh Vật lí 10 Bài 32 "Lực Hướng Tâm Và Gia Tốc Hướng Tâm" (41 đoạn, 4/28 lúc 21:05).
+- Tiến độ đợt 4: 11/20 xong (Vật lí 10 Bài 21–31, chờ nghiệm thu cùng đợt); lô TS-NANG 69/173 đã sinh (58 đã nghiệm thu + 11 chờ), sau đợt 4 còn Vật lí 11 Bài 21–26 + Toán 10 Bài 1–27 (Vật lí 12 Bài 1–25 đã chuyển sang Gió, không còn trong phần Nắng). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 21:02 ngày 10/12/2026
