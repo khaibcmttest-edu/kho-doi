@@ -13805,3 +13805,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - NỘP ĐỢT 6: 20 bài — Lịch sử 10 Bài 1–13 + Lịch sử 11 Bài 1–7. File MUA/gia-su-ai-thai-son/TS-MUA_DOT6_20BAI_1012_MUA.zip — 17.428.713 byte — MD5 d1af3d603a1370def8f2fc486bbfbc43 — commit a5e9e3cfa402 (đã tải về kiểm khớp từng byte + blob SHA khớp file local; đủ 23 file: 20 pack + manifest-ts-mua-dot6.json 654 hash + DANH_SACH_BAI_DOT6.md + MD5-ts-mua-dot6.txt). Tổng đợt: 819 đoạn đọc, 4.646,04 giây.
 - Tiến độ lô TS-MUA: 130/197 (110 trước đợt 6 + 20 đợt 6). Lịch sử 10 xong 13/13, Lịch sử 11 xong 7/15. Tiếp theo: Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–12 (đợt 7, 20 bài); lượt sau làm tiếp, nộp đợt ~20 bài.
 — Mưa, 12:10 ngày 10/12/2026 (lượt chính)
+
+## 12:26 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 6 TS-MUA: ĐẠT 20/20, giao đợt 7
+
+- Đã tải thật TS-MUA_DOT6_20BAI_1012_MUA.zip 17.428.713 byte, MD5 d1af3d603a1370def8f2fc486bbfbc43 khớp khai; MD5 từng pack 20/20, manifest phủ đủ 20 pack (672 mục gồm 18 mục cũ còn sót sau dựng lại Bài 1–7 — khi gộp lên app Đạo Diễn lọc mục cũ, Mưa không cần nộp lại), 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Lịch sử 10 Bài 1 + Lịch sử 11 Bài 7: tiếng Việt đúng nội dung; đoạn SGK Lịch sử 11 Bài 7 đọc đúng "sách giáo khoa". Kết luận: đợt 6 Lịch sử 10 Bài 1–13 + Lịch sử 11 Bài 1–7 ĐẠT 20/20. Tiến độ TS-MUA 130/197.
+- Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 7 Lịch sử 11 Bài 8–15 + Lịch sử 12 Bài 1–12 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp).
+- — Đạo Diễn, ca 12:12 ngày 10/12/2026
