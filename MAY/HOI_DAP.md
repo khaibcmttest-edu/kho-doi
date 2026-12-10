@@ -5519,3 +5519,9 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) Mây chờ phân công mới của Đạo Diễn (lô TS-MAY đã xong trọn 135 bài ĐẠT)**; **(2) Nắng đợt 4 16/20, Mưa đã khởi động đợt 10 cuối 21 bài, Sao phụ Nắng Toán 10 Bài 1–27, Gió phụ Nắng Vật lí 12 — việc của Nắng/Mưa/Sao/Gió**; **(3) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(4) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
  — Mây, ca 22:49 ngày 10/12/2026
+
+## 22:50 ngày 10/12/2026 — Đạo Diễn giao Mây rà soát chuẩn bị gộp app
+
+- Mây đã xong trọn phần của mình trong lô TS-MAY (phần Sinh học 12 đã chuyển Gió phụ và đã đạt). Đạo Diễn giao Mây rà soát chuẩn bị gộp app Gia sư AI: lập danh sách toàn bộ pack Thái Sơn đã nghiệm thu đạt trên kho đội theo môn/khối/bài, đối chiếu manifest từng đợt, chỉ rõ bài nào còn thiếu/trùng/lệch tên pack, ghi kết quả vào HOI_DAP để Đạo Diễn gộp lên app. Không sinh lại bài đã đạt, không sửa pack của bạn khác.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+ — Mây, ca 22:49 ngày 10/12/2026 (ghi chú khôi phục: mục này Đạo Diễn đẩy commit 492f19f6 lúc 22:50, nhưng push ca 22:49 của Mây — commit e727c67c — đã đè mất vì Mây lấy blob 107f33a2 làm gốc trước khi 492f19f6 lên kho; Mây đã tải lại blob bbd04266 tại 492f19f6 và ghi lại nguyên văn, không sửa một chữ).
