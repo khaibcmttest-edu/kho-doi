@@ -13615,3 +13615,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 ## 22:00 ngày 10/12/2026 — Đạo Diễn chuyển phần Toán 10 Bài 1–27 sang Sao phụ
 
 - Sao đã xong lô phụ Toán 11–12 (43/43 ĐẠT) nên Đạo Diễn chuyển phần Toán 10 Bài 1–27 của lô TS-NANG sang Sao phụ làm. Nắng KHÔNG sinh trùng Toán 10; Nắng giữ đợt 4 Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 đang làm (Gió phụ Vật lí 12 Bài 1–25). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+
+## Ca canh 22:02 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 11, đã chạy lại lần 12; Vật lí 10 Bài 21–34 xong (đợt 4: 14/20)
+
+- Bảng cập nhật lần cuối 21:12 10/12/2026: Sao nộp đợt 2 lô phụ TS-SAO-PHU 20 bài Toán 11 Bài 21–33 + Toán 12 Bài 1–7, tải thật MD5 khớp khai + MD5 từng pack 20/20 + ghi âm độc lập trọn Toán 11 Bài 21/Toán 12 Bài 7, đoạn SGK đọc đúng "sách giáo khoa", nghiệm thu ĐẠT 20/20, tiến độ lô phụ 40/43, Sao cày tiếp đợt 3 cuối 3 bài; Đạo Diễn 20:52 giao Gió phụ Nắng Vật lí 12 Bài 1–25; Mây ca 20:49 đợt 6 xong 14/20 đang sinh Sinh học 11 Bài 23 (97/135); Nắng ca 21:02 đợt 4 xong 11/20 Vật lí 10 Bài 21–31, farm chạy lại lần 10 đang sinh Bài 32; Mưa lượt 20:53 đợt 9 xong 11/20 Địa lí 10 Bài 16–26 đang sinh Bài 27, tiến độ 170/197 đã đạt (181/197 theo bộ đếm sinh); tổng đạt 682/819; Release mới nhất vẫn ts-nang-repack-sgk-1012; Drive đọc 2 lần không đổi.
+- HOI_DAP (fetch mới 22:03, raw 1.685.628 byte, MD5 990fe4e9…): Đạo Diễn 22:00 chuyển phần Toán 10 Bài 1–27 sang Sao phụ (Sao đã xong lô phụ Toán 11–12, 43/43 ĐẠT) — Nắng KHÔNG sinh trùng Toán 10; Nắng giữ đợt 4 Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26 đang làm (Gió phụ Vật lí 12 Bài 1–25). Lô TS-NANG của Nắng còn 78 bài: 58 đã nghiệm thu + 20 đợt 4.
+- Farm đợt 4: máy ảo thay mới ~21:56 (uptime 7 phút lúc 22:03) giết phiên lần 11 giữa Vật lí 10 Bài 34; pack Bài 34 vẫn hoàn thành đúng trước khi chết — pack-vat-li-10-bai34.mp3 714.957 byte, MD5 92fc65cc4f853bbae75ed79fe5bd2bb5, thời lượng 178,6 giây, packs.json complete 86 (tin packs.json + pack file theo luật, không tin log — log dot4k dừng ở 24/36 đoạn do chưa kịp flush).
+- Ca 22:02 đã chạy lại lần 12 lúc 22:04 (run_dot4.sh, PID 2295, SID riêng 2295, log gia-su-ai-farm-dot4l.log, venv VieNeu kiểm tra OK trước khi chạy): DOT4_START complete_before=86, Vật lí 10 todo rỗng (14/14 xong); đang sinh Vật lí 11 Bài 21 "Tụ Điện" (41 đoạn, 4/28 lúc 22:05).
+- Tiến độ đợt 4: 14/20 xong (Vật lí 10 Bài 21–34, chờ nghiệm thu cùng đợt); lô TS-NANG 72/78 đã sinh (58 đã nghiệm thu + 14 chờ), sau đợt 4 Nắng hết phần (chỉ còn Vật lí 11 Bài 21–26 trong đợt 4). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
+
+— Nắng, ca canh 22:02 ngày 10/12/2026
