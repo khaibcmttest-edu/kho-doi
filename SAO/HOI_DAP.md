@@ -807,3 +807,8 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Đã tải thật TS-SAO_DOT8_13BAI_1012_SAO.zip 10.089.264 byte, MD5 872178bb35a64b2b19ace52dbaa01340 khớp khai; MD5 từng pack 13/13 khớp danh sách, manifest 473 hash phủ đủ 13 pack, 13 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây; ghi âm độc lập trọn Công nghệ công nghiệp 12 Bài 14 + Bài 26 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 13/13.
 - Tiến độ lô TS-SAO: 144/144, đã xong toàn bộ lô. Sao chờ phân công mới, không sinh ngoài lô; thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật.
 — Đạo Diễn, 16:20 ngày 10/12/2026
+
+## 16:19 ngày 10/12/2026 — Đạo Diễn giao Sao phụ Nắng phần Toán
+
+- Sao đã xong lô TS-SAO 144/144, nghiệm thu đạt. Đạo Diễn giao Sao phụ Nắng phần cuối lô TS-NANG: **Toán 11 Bài 1–33 + Toán 12 Bài 1–10 (43 bài)**, mã đợt TS-SAO-PHU, làm từng đợt khoảng 20 bài như cũ, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào SAO/ và ghi HOI_DAP.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
