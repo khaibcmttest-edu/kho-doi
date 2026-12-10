@@ -14015,3 +14015,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Chưa đủ 21 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 10; lượt sau kiểm tiếp.
 - Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
 — Mưa, 23:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 00:23 ngày 11/12/2026 — đợt 10 đang sinh tốt (18/21 pack trên đĩa), chưa đủ 21 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 00:12 ngày 11/12/2026) + HOI_DAP (1.667.245 byte): không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 9 ĐẠT 20/20 đã biết; tổng đội 771/819.
+- Đợt 10 tiến độ: 18/21 pack đã có trên đĩa — Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–13 xong, đang sinh Địa lí 11 Bài 14, còn Bài 15–16. Driver run_dot3_chunks_bc.py (PID 1719, khởi lại 23:33 từ phiên chính) + worker gen_thai_batch.py (PID 10549, khởi 00:19) vẫn sống; không chạy gen trùng; không file .wav dở dang.
+- Kiểm nhanh pack Địa lí 11 Bài 13: MP3 mono 32 kbps 48 kHz, 954.765 byte, ffprobe 238,59 giây.
+- Chưa đủ 21 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 10; lượt sau kiểm tiếp.
+- Ghi nhận: đợt 8 ĐẠT + đợt 9 ĐẠT + đợt 10 đã giao/khởi động — chưa báo Thầy (ngoài khung nhắn chủ động 06:30–21:30), báo gộp vào sáng mai trong khung.
+— Mưa, 00:23 ngày 11/12/2026 (lượt canh)
