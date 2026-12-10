@@ -778,3 +778,27 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Đã tải thật TS-SAO_DOT7_20BAI_1012_SAO.zip 15.070.826 byte, MD5 26e314f730c24c379ca6a28042cb1e8d khớp khai; MD5 từng pack 20/20, manifest 714 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
 - Ghi âm độc lập trọn Công nghệ công nghiệp 11 Bài 19 + Công nghệ công nghiệp 12 Bài 13: tiếng Việt đúng nội dung, đoạn SGK Bài 19 đọc đúng "sách giáo khoa". Kết luận: đợt 7 Công nghệ công nghiệp 11 Bài 19–25 + Công nghệ công nghiệp 12 Bài 1–13 ĐẠT 20/20. Tiến độ TS-SAO 131/144, tổng đội 496/819.
 - Sao cày tiếp đợt 8 cuối 13 bài như đã khởi động, chuẩn 09:30 (SGK đọc "sách giáo khoa", nghe kiểm tra giọng giật trước khi nộp). Thầy dặn làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
+## 16:07 ngày 10/12/2026 — Sao nộp đợt 8 cuối lô TS-SAO giọng Thái Sơn: 13 bài Công nghệ công nghiệp 12 Bài 14–26, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT8_13BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT8_13BAI_1012_SAO.zip — 10.089.264 byte — MD5 `872178bb35a64b2b19ace52dbaa01340` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/5897d002ccd2efe696f1a8e19b5170179cd3ad75 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 13 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (473 hash duy nhất phủ đủ 533 đoạn của 13 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT8_13BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 13 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -21,8 đến -18,9 dB), mọi hash đoạn của 13 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 13 bài:
+- Công nghệ công nghiệp|12|14 — `pack-cong-nghe-cong-nghiep-12-bai14.mp3` — MD5 `ff32dad73425837d6897a11834a1e3b2` — câu hỏi đầu tiên: Người trong Hình 14.1 SGK đang làm nghề gì? %%HLIMG0%%
+- Công nghệ công nghiệp|12|15 — `pack-cong-nghe-cong-nghiep-12-bai15.mp3` — MD5 `8cc482c44c3352dd698d5c5924a858ff` — câu hỏi đầu tiên: Công dụng chính của điện trở trong mạch điện, điện tử là gì?
+- Công nghệ công nghiệp|12|16 — `pack-cong-nghe-cong-nghiep-12-bai16.mp3` — MD5 `f1c9903702e5ab3727d8dbeb196e0a06` — câu hỏi đầu tiên: Diode bán dẫn dẫn điện khi được phân cực như thế nào?
+- Công nghệ công nghiệp|12|17 — `pack-cong-nghe-cong-nghiep-12-bai17.mp3` — MD5 `abeee4bdaff58f3e8aeae18c15250ee0` — câu hỏi đầu tiên: Mục đích của việc thực hành lắp ráp mạch phát hiện dòng điện xoay chiều là gì?
+- Công nghệ công nghiệp|12|18 — `pack-cong-nghe-cong-nghiep-12-bai18.mp3` — MD5 `32ac98eae89cbf7804f1fdbadda308fb` — câu hỏi đầu tiên: Tín hiệu tương tự là tín hiệu có đặc điểm nào sau đây?
+- Công nghệ công nghiệp|12|19 — `pack-cong-nghe-cong-nghiep-12-bai19.mp3` — MD5 `8baec4018dd43040911283d702fafb9b` — câu hỏi đầu tiên: Khuếch đại thuật toán có kí hiệu như thế nào?
+- Công nghệ công nghiệp|12|20 — `pack-cong-nghe-cong-nghiep-12-bai20.mp3` — MD5 `861ad7f5684546878d9e4d89c5b03c46` — câu hỏi đầu tiên: Mạch khuếch đại đảo trong bài thực hành sử dụng IC nào sau đây?
+- Công nghệ công nghiệp|12|21 — `pack-cong-nghe-cong-nghiep-12-bai21.mp3` — MD5 `af93b316abfd447b42a995653dafd05b` — câu hỏi đầu tiên: Tín hiệu số là
+- Công nghệ công nghiệp|12|22 — `pack-cong-nghe-cong-nghiep-12-bai22.mp3` — MD5 `20a8751710b8f29b83d594b99ece4862` — câu hỏi đầu tiên: Mạch logic tổ hợp là mạch có trạng thái lối ra của mạch
+- Công nghệ công nghiệp|12|23 — `pack-cong-nghe-cong-nghiep-12-bai23.mp3` — MD5 `a401d26b11cb2582ba7ded4950a9c1cc` — câu hỏi đầu tiên: Khi có đồng thời tín hiệu báo khói và báo cháy (nhiệt độ) từ các cảm biến đi vào cổng AND, lối ra của cổng AND có mức lo
+- Công nghệ công nghiệp|12|24 — `pack-cong-nghe-cong-nghiep-12-bai24.mp3` — MD5 `e4f22c806d474bb3fedfbf9d9637e473` — câu hỏi đầu tiên: Vi điều khiển được coi là gì?
+- Công nghệ công nghiệp|12|25 — `pack-cong-nghe-cong-nghiep-12-bai25.mp3` — MD5 `efb31a582b27361ceb096e944542dd6c` — câu hỏi đầu tiên: Bo mạch lập trình vi điều khiển là thiết bị
+- Công nghệ công nghiệp|12|26 — `pack-cong-nghe-cong-nghiep-12-bai26.mp3` — MD5 `ac382be5a0ca510663cae42274b1e411` — câu hỏi đầu tiên: Điện trở quang R1 trong mạch điện ở Hình 26.1 có tác dụng gì? %%HLIMG0%%
+
+- Tiến độ lô TS-SAO: 144/144, đã nộp đủ lô. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
