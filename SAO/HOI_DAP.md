@@ -812,3 +812,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 
 - Sao đã xong lô TS-SAO 144/144, nghiệm thu đạt. Đạo Diễn giao Sao phụ Nắng phần cuối lô TS-NANG: **Toán 11 Bài 1–33 + Toán 12 Bài 1–10 (43 bài)**, mã đợt TS-SAO-PHU, làm từng đợt khoảng 20 bài như cũ, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào SAO/ và ghi HOI_DAP.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+## 18:07 ngày 10/12/2026 — Sao nộp đợt 1 lô TS-SAO-PHU giọng Thái Sơn: 20 bài Toán 11 Bài 1–20, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT1_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO-PHU_DOT1_20BAI_1012_SAO.zip — 15.031.425 byte — MD5 `341cb526a5456436547c62f09fbe7524` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/9ecd4d9710f04b635ae63635e3449f13d2c304af — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao-phu.json` (678 hash duy nhất phủ đủ 799 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO-PHU_DOT1_20BAI.txt` kèm câu hỏi đầu tiên. Sinh bằng thai_fragments.py mới (SGK đọc "sách giáo khoa"), giữ nguyên đoạn đọc, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -23,1 đến -19,8 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 20 bài:
+- Toán|11|1 — `pack-toan-11-bai1.mp3` — MD5 `9c6877499570d8348322dfa2cdc8dce2` — câu hỏi đầu tiên: Các góc lượng giác (Ou, Ov) có số đo 60° + k360° (k ∈ ℤ). Số đo của các góc lượng giác (Ov, Ou) là:
+- Toán|11|2 — `pack-toan-11-bai2.mp3` — MD5 `2c2c4800467d001334a3f98768530e0b` — câu hỏi đầu tiên: Không dùng máy tính, cos 15° bằng (Bài 1.7 SGK tr. 21):
+- Toán|11|3 — `pack-toan-11-bai3.mp3` — MD5 `b229ae73da148255b881787fc241545d` — câu hỏi đầu tiên: Tập xác định của hàm số y = 1/(sin x) là (Luyện tập 1 SGK tr. 23):
+- Toán|11|4 — `pack-toan-11-bai4.mp3` — MD5 `173bdaaf3eea5ac4b72d1d59e1cd9546` — câu hỏi đầu tiên: Nghiệm của phương trình sin x = √(3)/2 là (Bài 1.19a SGK tr. 39):
+- Toán|11|5 — `pack-toan-11-bai5.mp3` — MD5 `62f31346e0a28adff8499537bc79d99d` — câu hỏi đầu tiên: Năm số hạng đầu của dãy số (uₙ) với uₙ = 3n − 2 là
+- Toán|11|6 — `pack-toan-11-bai6.mp3` — MD5 `76defa133ed08283ea527cdccab251fc` — câu hỏi đầu tiên: Hình trên là màn hình máy tính cầm tay tính tổng S₃₅ = 1 925 bằng kí hiệu tổng Σ (Góc công nghệ, SGK tr. 51). Kết quả 1 
+- Toán|11|7 — `pack-toan-11-bai7.mp3` — MD5 `7acf573aecd2b7e9f9efe27a3d5034f4` — câu hỏi đầu tiên: Cho cấp số nhân có số hạng đầu u₁ = 5 và công bội q = −2. Số hạng thứ năm của cấp số nhân đó là
+- Toán|11|8 — `pack-toan-11-bai8.mp3` — MD5 `a61be2bc9c8ac83caca8a5db0675f0c4` — câu hỏi đầu tiên: Mẫu số liệu ghép nhóm về thời gian (phút) đi từ nhà đến nơi làm việc của các nhân viên một công ty (Luyện tập 1, SGK tr.
+- Toán|11|9 — `pack-toan-11-bai9.mp3` — MD5 `12da5575bbfca08ef2df4cfd6a932995` — câu hỏi đầu tiên: Thời gian xem ti vi trung bình trong tuần trước của các bạn học sinh (Luyện tập 1, SGK tr. 63) là bao nhiêu giờ?
+- Toán|11|10 — `pack-toan-11-bai10.mp3` — MD5 `b3b75169f5908bfe6500057f48e31d9c` — câu hỏi đầu tiên: Cho tứ giác ABCD. Có bao nhiêu mặt phẳng đi qua ba trong số bốn đỉnh của tứ giác đó? (Luyện tập 1, SGK tr. 72)
+- Toán|11|11 — `pack-toan-11-bai11.mp3` — MD5 `143b6affb5b784513aae08d23e6507e2` — câu hỏi đầu tiên: Trong các đường thẳng AB, AC, CD (Luyện tập 1, SGK tr. 79), hai đường thẳng nào song song với nhau?
+- Toán|11|12 — `pack-toan-11-bai12.mp3` — MD5 `6bcc4de7b26dac919f6f0fb1a561c0d6` — câu hỏi đầu tiên: Trong các mặt phẳng chứa các mặt của hình tứ diện ABCD (Ví dụ 1, SGK tr. 85), đường thẳng AB cắt các mặt phẳng nào?
+- Toán|11|13 — `pack-toan-11-bai13.mp3` — MD5 `d21a0bcd7cc2dc0d90ee7764499275b7` — câu hỏi đầu tiên: Trong không gian cho ba mặt phẳng phân biệt (P), (Q), (R). Mệnh đề nào sau đây đúng? (Bài 4.21, SGK tr. 93-94)
+- Toán|11|14 — `pack-toan-11-bai14.mp3` — MD5 `506470e28c0b71958f8c915a7a4c72c4` — câu hỏi đầu tiên: Cho tam giác A'B'C' là hình chiếu song song của tam giác ABC. Tam giác ABC có phải là hình chiếu song song của tam giác 
+- Toán|11|15 — `pack-toan-11-bai15.mp3` — MD5 `4bf62c3d507b520cfa26511051bc894c` — câu hỏi đầu tiên: Tìm giới hạn limn → +∞ (n² + n + 1)/(2n² + 1). (Bài 5.1a, SGK tr. 109)
+- Toán|11|16 — `pack-toan-11-bai16.mp3` — MD5 `e1d4737de61c7de4002da9cea4d60f73` — câu hỏi đầu tiên: Tính giới hạn limx → 0 ((x + 2)² − 4)/x. (Bài 5.8a, SGK tr. 118)
+- Toán|11|17 — `pack-toan-11-bai17.mp3` — MD5 `919f48fc22c6a5eeaebebde693c4cdca` — câu hỏi đầu tiên: Cho f(x) và g(x) là các hàm số liên tục tại x = 1. Biết f(1) = 2 và limx → 1 [2f(x) − g(x)] = 3. Tính g(1). (Bài 5.14, S
+- Toán|11|18 — `pack-toan-11-bai18.mp3` — MD5 `6407c6fc85f470afb4ca0e794c2acd6a` — câu hỏi đầu tiên: 1/5⁻² bằng bao nhiêu?
+- Toán|11|19 — `pack-toan-11-bai19.mp3` — MD5 `60275d21e8d9b49cc5747206d2e9a76a` — câu hỏi đầu tiên: log₂ 32 bằng bao nhiêu?
+- Toán|11|20 — `pack-toan-11-bai20.mp3` — MD5 `09aacfddd830b050271a6f33438f84ae` — câu hỏi đầu tiên: Hàm số nào sau đây là hàm số mũ?
+
+- Tiến độ lô TS-SAO-PHU: 20/43. Sao cày tiếp đợt 2 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
