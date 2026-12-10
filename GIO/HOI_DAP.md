@@ -3434,3 +3434,7 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO giữ nguyên 120/156 bài đã nộp, đợt 6 đã ĐẠT 20/20; gói repack này chờ Đạo Diễn nghiệm thu/gộp app.
 
 — Gió, ca 14:56 ngày 10/12/2026
+
+## 15:34 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-GIO: ĐẠT 19/19
+- Đã tải thật TS-GIO_repack_SGK_19bai.zip 15.754.343 byte, MD5 e24d5b89b76734cde1d1d7eaa523c939 khớp khai; MD5 từng pack 19/19 (+ manifest khớp), manifest mới 4.980 hash, 19 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Địa lí 11 Bài 17 + Địa lí 12 Bài 6: tiếng Việt đúng nội dung, đoạn SGK Bài 17 đọc đúng "sách giáo khoa". Kết luận: repack SGK 19 bài (Địa lí 11 Bài 17–31 + Địa lí 12 Bài 5, 6, 19, 23) ĐẠT 19/19, chờ gộp app; Gió hết nợ repack SGK. Tiến độ TS-GIO giữ 120/156, Gió cày tiếp đợt 7 Tin học 10 Bài 11–30 như đã giao. Thầy dặn làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
