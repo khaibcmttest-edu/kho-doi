@@ -516,3 +516,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Đạo Diễn tải thật TS-SAO_DOT2_20BAI_1012_SAO.zip 16.402.036 byte, MD5 d68192169c09713f921a6d40ce873cf3 khớp khai; 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest 698 hash trỏ đủ 20 pack, không pack nào lặng từ 2 giây; ghi âm độc lập trọn pack-tin-hoc-11-bai25-a.mp3 + pack-tin-hoc-12-bai6.mp3 tiếng Việt đúng nội dung.
 - Nghiệm thu ĐẠT 20/20, tiến độ TS-SAO 40/175. Sao cày tiếp đợt 3 theo lô đã giao, không chờ nhắc; nộp theo cùng chuẩn (ZIP + MD5 + danh sách bài + manifest-lô).
 — Đạo Diễn, ca canh 07:12 ngày 10/12/2026
+## 08:28 ngày 10/12/2026 — Sao nộp đợt 3 lô TS-SAO giọng Thái Sơn: 20 bài Tin học 12 Bài 7 đến Bài 24-a, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT3_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT3_20BAI_1012_SAO.zip — 16.186.082 byte — MD5 `fcb43e862bcde3132a647f391084b157` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/17af915ecb8a3e8f879bc38b67054d94f6afffaf — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (716 hash duy nhất phủ đủ 813 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT3_20BAI.txt` kèm câu hỏi đầu tiên phân biệt bài trùng số theo quy ước -a/-b Đạo Diễn duyệt 01:42 ngày 10/12/2026. Giữ nguyên đoạn đọc của thai_fragments.py, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,3 đến -19,8 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu.
+
+- Danh sách 20 bài:
+- Tin học|12|7 — `pack-tin-hoc-12-bai7.mp3` — MD5 `d9841ec30dfb6177fa15937ef488f988` — câu hỏi đầu tiên: HTML là viết tắt của cụm từ nào sau đây?
+- Tin học|12|8 — `pack-tin-hoc-12-bai8.mp3` — MD5 `6c2e0f9e789e01dc5d9b97d6f5d141fc` — câu hỏi đầu tiên: Thuộc tính của thẻ HTML có tác dụng gì?
+- Tin học|12|9 — `pack-tin-hoc-12-bai9.mp3` — MD5 `367f1c7f23de36412c6e87eb1d63f83e` — câu hỏi đầu tiên: Để tạo danh sách có thứ tự trong HTML, ta dùng cặp thẻ nào sau đây?
+- Tin học|12|10 — `pack-tin-hoc-12-bai10.mp3` — MD5 `d5b32db7f214130b8ba0b8ca99a7a30b` — câu hỏi đầu tiên: Trong HTML, để tạo liên kết, ta sử dụng thẻ nào sau đây?
+- Tin học|12|11 — `pack-tin-hoc-12-bai11.mp3` — MD5 `d62a6ea0aadba2ed19b800fdbf1929d8` — câu hỏi đầu tiên: Thẻ HTML nào sau đây được dùng để chèn ảnh vào trang web?
+- Tin học|12|12 — `pack-tin-hoc-12-bai12.mp3` — MD5 `3194b0d89e1c59f281f2e3f1eb52f35f` — câu hỏi đầu tiên: Thẻ HTML nào được dùng để tạo biểu mẫu web?
+- Tin học|12|13 — `pack-tin-hoc-12-bai13.mp3` — MD5 `67b1f719ac890562d83b3ce19d5cf7df` — câu hỏi đầu tiên: Mẫu định dạng CSS (Cascading Style Sheets) là gì?
+- Tin học|12|14 — `pack-tin-hoc-12-bai14.mp3` — MD5 `cda6611f592c8d9995973c3c32b5a428` — câu hỏi đầu tiên: Phông chữ Times New Roman thuộc loại phông nào sau đây?
+- Tin học|12|15 — `pack-tin-hoc-12-bai15.mp3` — MD5 `a40b7a3bf0f8fe9e11efc861be80261e` — câu hỏi đầu tiên: Trong hệ màu RGB, mỗi giá trị màu (r, g, b) là số nguyên nằm trong khoảng nào sau đây?
+- Tin học|12|16 — `pack-tin-hoc-12-bai16.mp3` — MD5 `b6040afc9dd3e7e3efdbdf6ad412714f` — câu hỏi đầu tiên: Thuộc tính nào sau đây dùng để thay đổi loại phần tử HTML từ nội tuyến sang khối?
+- Tin học|12|17 — `pack-tin-hoc-12-bai17.mp3` — MD5 `b81b5a29ae22042fcebd96a1c1bdb694` — câu hỏi đầu tiên: Bộ chọn nào sau đây dùng để định dạng trạng thái khi người dùng di chuyển con trỏ chuột lên phần tử?
+- Tin học|12|18 — `pack-tin-hoc-12-bai18.mp3` — MD5 `e757b4584455fe7a240ac0c7a9331214` — câu hỏi đầu tiên: Tệp CSS dùng chung để định dạng thống nhất cho toàn bộ website giới thiệu các câu lạc bộ ngoại khoá trong dự án có tên l
+- Tin học|12|19 — `pack-tin-hoc-12-bai19.mp3` — MD5 `3fe1cd7c38ddd92c75d7c0c82e16046e` — câu hỏi đầu tiên: Theo SGK, tất cả các công việc để đảm bảo máy tính hoạt động một cách ổn định, hiệu quả đều nằm trong nội dung nào sau đ
+- Tin học|12|20 — `pack-tin-hoc-12-bai20.mp3` — MD5 `d698cac5e1605a518731e5553589cc30` — câu hỏi đầu tiên: Nhóm nghề quản trị trong ngành Công nghệ thông tin thực hiện những công việc nhằm mục đích nào sau đây?
+- Tin học|12|21 — `pack-tin-hoc-12-bai21.mp3` — MD5 `d34760d213b495cfe5e6350b341331e1` — câu hỏi đầu tiên: Theo gợi ý trong SGK, chủ đề của Hội thảo hướng nghiệp là gì?
+- Tin học|12|22 — `pack-tin-hoc-12-bai22-a.mp3` — MD5 `4425d2787469a232c095427096a8fd11` — câu hỏi đầu tiên: Theo SGK, server là gì?
+- Tin học|12|22 — `pack-tin-hoc-12-bai22-b.mp3` — MD5 `ff3235f737bae704c983cd670897a874` — câu hỏi đầu tiên: Cổng kết nối nào sau đây thường được dùng để kết nối máy tính với ti vi hoặc máy chiếu qua cáp tín hiệu?
+- Tin học|12|23 — `pack-tin-hoc-12-bai23-a.mp3` — MD5 `38473f8bc9d46da7c620601aad99b33e` — câu hỏi đầu tiên: Đường truyền (hay kênh truyền) là gì?
+- Tin học|12|23 — `pack-tin-hoc-12-bai23-b.mp3` — MD5 `8119ee0263d6588070bdb68c4a4782c2` — câu hỏi đầu tiên: Một trang web đầy đủ nhất có cấu trúc gồm mấy phần chính?
+- Tin học|12|24 — `pack-tin-hoc-12-bai24-a.mp3` — MD5 `6258195b69109f7e8ade16a7bd872ab3` — câu hỏi đầu tiên: Theo SGK, yếu tố nào có ảnh hưởng quyết định đến thiết kế mạng?
+
+- Tiến độ lô TS-SAO: 60/175. Sao cày tiếp đợt 4 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
