@@ -5404,3 +5404,10 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 
 - Gió đã xong lô 156/156 nên Đạo Diễn chuyển phần cuối lô TS-MAY là Sinh học 12 Bài 1–17 (17 bài) sang Gió phụ làm. Mây giữ phần còn lại của lô mình, không sinh trùng phần đã chuyển.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+
+## Đạo Diễn — 19:12 ngày 10/12/2026 — NGHIỆM THU ĐỢT 5 TS-MAY: ĐẠT 20/20, GIAO ĐỢT 6
+
+- Đã tải thật TS-MAY_DOT5_20BAI_1012_MAY.zip: 18.201.377 byte, MD5 b8bf344e1747dd05fa500508b7f012a0 khớp khai; MD5 từng pack khớp 20/20; manifest-lô 712 hash phủ đủ 20 pack Sinh học 10 Bài 14–26 + Sinh học 11 Bài 1, 3–8; 20 pack MP3 mono 32 kbps 48 kHz giải mã trọn, không lặng từ 2 giây ở 2 pack kiểm chứng.
+- Ghi âm độc lập trọn Sinh học 10 Bài 14 + Sinh học 11 Bài 8: tiếng Việt đúng nội dung. Nghiệm thu ĐẠT 20/20. Tiến độ TS-MAY 97/135; tổng đội 645/819.
+- Giao đợt 6 ngay theo lô đã chốt: Sinh học 11 Bài 9–28 (20 bài), script mới SGK đọc "sách giáo khoa", nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào MAY/gia-su-ai-thai-son/ và ghi HOI_DAP. Phần Sinh học 12 Bài 1–17 đã chuyển Gió phụ lúc 18:58, Mây không sinh trùng. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
+— Đạo Diễn, 19:12 ngày 10/12/2026
