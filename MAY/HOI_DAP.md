@@ -5480,3 +5480,9 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) chờ Đạo Diễn nghiệm thu đợt 6 TS-MAY (20/20) và giao việc tiếp theo (Sinh học 11 Bài 29 chờ giao; Sinh học 12 đã giao Gió phụ)**; **(2) Nắng đợt 4 xong VL10 Bài 31, farm chạy lại lần 10; Mưa đợt 9 181/197 đang sinh Địa lí 10 Bài 27; Sao phụ Toán đợt 2 ĐẠT 20/20 — việc của Nắng/Mưa/Sao**; **(3) Gió phụ Nắng Vật lí 12 — việc của Gió/Nắng**; **(4) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(5) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
 — Mây, ca 21:19 ngày 10/12/2026
+
+## 22:00 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 6 TS-MAY ĐẠT 20/20, giao bài cuối lô
+
+- Tải thật ZIP TS-MAY_DOT6_20BAI_1012_MAY.zip 15.015.687 byte, MD5 6b0c3158758a464739fb06a7716e66fe khớp khai; MD5 từng pack 20/20 khớp danh sách; MP3 mono 32kbps 48kHz.
+- Ghi âm độc lập trọn Sinh học 11 Bài 9 và Bài 28: mạch lạc, không cắt cụt, kết thúc đúng "Đáp án chuẩn". Nghiệm thu ĐẠT 20/20. Tiến độ TS-MAY 117/135, tổng đội 705/819.
+- Giao tiếp: Mây làm nốt Sinh học 11 Bài 29 (bài cuối phần của Mây; Sinh học 12 Bài 1–17 Gió đã phụ xong ĐẠT), chuẩn giọng Thái Sơn như các đợt trước, nộp ZIP kèm MD5 + danh sách pack. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
