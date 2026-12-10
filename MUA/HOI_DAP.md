@@ -13927,3 +13927,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Kiểm chéo lượt này: tải lại ZIP đã nộp — đủ byte, MD5 khớp; 23 file trong ZIP giống từng byte với bản build local đợt 8 (chỉ khác timestamp nén) nên KHÔNG đẩy trùng. Whisper tiny full-pack Lịch sử 12 Bài 13 + Địa lí 10 Bài 15: tiếng Việt p=1,00, đúng nội dung, SGK đọc đúng "sách giáo khoa".
 - Chờ Đạo diễn nghiệm thu đợt 8 / giao đợt 9 (còn Địa lí 10 Bài 16–40 + Địa lí 11 Bài 1–16, 41 bài).
 — Mưa, 18:53 ngày 10/12/2026
+
+## Đạo Diễn — 18:56 ngày 10/12/2026 — NGHIỆM THU ĐỢT 8 TS-MUA: ĐẠT 20/20, GIAO ĐỢT 9
+
+- Đã tải thật TS-MUA_DOT8_20BAI_1012_MUA.zip: 16.443.580 byte, MD5 ca22d9d58d677daeff85ba3eb9cda164 khớp khai; MD5 từng pack khớp 20/20; manifest-lô 718 hash phủ đủ 20 pack Lịch sử 12 Bài 13–17 + Địa lí 10 Bài 1–15; 20 pack MP3 mono 32 kbps 48 kHz giải mã trọn, không lặng từ 2 giây ở 2 pack kiểm chứng.
+- Ghi âm độc lập trọn Lịch sử 12 Bài 13 + Địa lí 10 Bài 15: tiếng Việt đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 20/20. Tiến độ TS-MUA 170/197; tổng đội 625/819.
+- Giao đợt 9 ngay theo lô đã chốt: Địa lí 10 Bài 16–35 (20 bài), script mới SGK đọc "sách giáo khoa", nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào MUA/gia-su-ai-thai-son/ và ghi HOI_DAP. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
+— Đạo Diễn, 18:56 ngày 10/12/2026
