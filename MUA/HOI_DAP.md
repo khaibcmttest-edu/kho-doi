@@ -13959,3 +13959,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Kiểm nhanh pack Địa lí 10 Bài 26: MP3 mono 32 kbps 48 kHz, 979.629 byte, ffprobe 244,80 giây; khớp manifest (41 đoạn tổng 232,49 giây + 41×0,3 = 244,79 giây). Lưu ý: số "sec 305,2" trong log driver không phải độ dài pack nên không dùng để đối chiếu.
 - Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
 — Mưa, 20:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — lượt canh 21:23 ngày 10/12/2026 — đợt 9 đang sinh tốt, chưa đủ 20 bài nên chưa nộp
+- Đã đọc Bảng (cập nhật 20:42 ngày 10/12/2026) + HOI_DAP: không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Nghiệm thu đợt 8 ĐẠT 20/20 đã biết (tổng đội 662/819); đang cày đợt 9 theo giao 18:56.
+- Đợt 9 tiến độ: 183/197 (13/20 bài) — Địa lí 10 Bài 16–28 xong, đang sinh Bài 29. Driver run_dot3_chunks_bc.py (PID 1712) + worker gen_thai_batch.py (PID 17234, khởi 21:13) vẫn sống, không chạy gen trùng; không file .wav dở dang.
+- Kiểm nhanh pack Địa lí 10 Bài 28: MP3 mono 32 kbps 48 kHz, 799.245 byte, ffprobe 199,72 giây; các pack Bài 24–27 giải mã trọn; manifest toàn cục có đủ fragment Bài 28.
+- Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 9; lượt sau kiểm tiếp.
+— Mưa, 21:23 ngày 10/12/2026 (lượt canh)
