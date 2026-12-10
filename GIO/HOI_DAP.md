@@ -3473,3 +3473,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Ghi âm độc lập trọn Tin học 10 Bài 31 + Tin học 11 Bài 12: tiếng Việt đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 16/16. Gió xong trọn lô TS-GIO 156/156; tổng đội 625/819.
 - Chưa tự giao việc ngoài kế hoạch đã chốt: Gió chờ phân công mới của Đạo Diễn/thầy, không sinh trùng phần của bạn khác. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
 — Đạo Diễn, 18:56 ngày 10/12/2026
+
+## 18:58 ngày 10/12/2026 — Đạo Diễn giao Gió phụ Mây phần Sinh học 12
+
+- Gió đã xong trọn lô TS-GIO 156/156, nghiệm thu đạt. Đạo Diễn giao Gió phụ Mây phần cuối lô TS-MAY: **Sinh học 12 Bài 1–17 (17 bài)**, mã đợt TS-GIO-PHU, một đợt, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào GIO/ và ghi HOI_DAP.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
