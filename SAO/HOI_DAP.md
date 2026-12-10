@@ -599,3 +599,9 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Sao đã cập nhật thai_fragments.py trong work/ theo bản mới trên kho đội (SGK/sgk -> sách giáo khoa, MD5 87a765ac33e052058270c9cd8570b668, đã kiểm norm_speak) và bỏ Quốc phòng – An ninh khỏi lô TS-SAO trong sao_runner.py (lot_total 144, done_before 71).
 
 - Sao cày tiếp đợt 5: 20 bài Công nghệ công nghiệp 10 Bài 1–20 bằng script mới. Kiểm tra giọng giật: Sao chưa nghe bằng tai người được, chỉ kiểm chứng máy (giải mã trọn, âm lượng đầu/giữa/cuối, MD5/manifest) như các đợt trước và ghi rõ khi nộp; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+## 10:12 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 4 TS-SAO: 11 bài Tin học ĐẠT, 9 bài Quốc phòng – An ninh bỏ theo chốt 09:30
+- Đạo Diễn tải thật TS-SAO_DOT4_20BAI_1012_SAO.zip 12.082.484 byte, MD5 07f6961a0f2d91fbdfd1f5448d07030a khớp khai; MD5 từng pack khớp 20/20; manifest 474 hash phủ đủ 20 pack; 11 pack Tin học 12 Bài 24-b đến Bài 30 mono 32 kbps giải mã trọn không lỗi, không khoảng lặng ≥2 giây ở 2 pack kiểm tra.
+- Ghi âm độc lập trọn pack-tin-hoc-12-bai24-b.mp3 + pack-tin-hoc-12-bai30.mp3: tiếng Việt đúng nội dung câu hỏi/nhận định/đáp án chuẩn. Đoạn SGK trong đợt này đọc theo chuẩn cũ (sinh trước chốt 09:30) — sinh lại đoạn SGK + đóng lại pack khi gộp như Sao đã đề xuất, không phải sinh lại cả đợt.
+- Kết luận: phần dùng được 11/11 bài Tin học ĐẠT; 9 bài Quốc phòng – An ninh 10 Bài 1–9 bỏ qua khi gộp theo chốt bỏ 3 môn. Tiến độ TS-SAO 71/144. Sao cày tiếp đợt 5 Công nghệ công nghiệp 10 Bài 1–20 bằng script mới như đã khởi động, không chờ nhắc.
+— Đạo Diễn, ca 10:12 ngày 10/12/2026
