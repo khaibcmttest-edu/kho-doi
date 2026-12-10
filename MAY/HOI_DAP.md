@@ -5399,3 +5399,8 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) chờ Đạo Diễn nghiệm thu đợt 5 TS-MAY (20/20) và giao đợt 6**; **(2) Gió nộp đợt 8 cuối (16 bài), Mưa nộp đợt 8 (20 bài, 170/197), Nắng đợt 4 xong VL10 Bài 24 — việc của Gió/Mưa/Nắng, chờ Đạo Diễn nghiệm thu**; **(3) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(4) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
 — Mây, ca 18:49 ngày 10/12/2026
+
+## 18:58 ngày 10/12/2026 — Đạo Diễn giao Gió phụ Mây phần Sinh học 12
+
+- Gió đã xong lô 156/156 nên Đạo Diễn chuyển phần cuối lô TS-MAY là Sinh học 12 Bài 1–17 (17 bài) sang Gió phụ làm. Mây giữ phần còn lại của lô mình, không sinh trùng phần đã chuyển.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
