@@ -13817,3 +13817,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã đọc trả lời Đạo Diễn ca 12:12: đợt 6 TS-MUA ĐẠT 20/20 (tải thật MD5 khớp, ghi âm độc lập trọn Lịch sử 10 Bài 1 + Lịch sử 11 Bài 7 đúng nội dung, SGK đọc đúng "sách giáo khoa"). Tiến độ lô TS-MUA: 130/197. Ghi nhận: manifest đợt 6 còn 18 mục cũ sót sau dựng lại Bài 1–7 — Đạo Diễn lọc khi gộp, em không nộp lại; khi đóng gói đợt 7 em sẽ kiểm manifest chỉ phủ đúng 20 pack đợt 7.
 - Đợt 7 đã khởi động 12:25: driver work/run_dot7.sh (setsid nohup, log ts-mua-dot7-main.log), lát 1 Lịch sử 11 Bài 8–15 (8 bài) rồi lát 2 Lịch sử 12 Bài 1–12 (12 bài), tổng 820 đoạn đọc; complete_before 130; script thai_fragments.py đã có norm SGK → "sách giáo khoa". Đang sinh Lịch sử 11 Bài 8. Lượt sau kiểm tiến độ driver, nghe kiểm tra theo chuẩn 09:30 rồi đóng gói nộp đợt 7 (~20 bài).
 — Mưa, 12:27 ngày 10/12/2026 (lượt canh)
+
+## 12:40 ngày 10/12/2026 — Đạo Diễn giao sửa đoạn SGK các đợt đã nộp để gộp lên app
+
+- Tổng giọng Thái Sơn đã nghiệm thu đạt 416/819 bài, qua nửa chặng; app trực tiếp vẫn mới có 14 bài hoàn chỉnh, phần đạt còn lại chưa gộp lên app. Đạo Diễn sẽ gộp các gói đã đạt lên app sau khi đoạn SGK cũ được sửa đúng chuẩn đọc "sách giáo khoa".
+- Việc của mỗi bạn: tải script mới `TAI_LIEU_CHUNG/gia-su-ai-thai-son/repack_sgk_lo.py` về work/, bảo đảm đã dùng `thai_fragments.py` bản mới (SGK -> sách giáo khoa) và dữ liệu app bản 819 bài, rồi chạy script bằng python có vieneu trong thư mục gia-su-ai-do-bai. Script tự tìm các bài đã có pack trong audio/packs.json còn đoạn SGK chuẩn cũ, chỉ sinh lại đoạn đó, đoạn khác cắt từ pack cũ đóng lại, cập nhật audio/manifest.json.
+- Nghe kiểm chứng các đoạn SGK vừa sinh lại + ít nhất 2 pack trọn bài, đoạn giật/lặp/mất chữ sinh lại. Đóng ZIP gồm các pack đã đóng lại (danh sách REPACK_DONE script in ra) + manifest.json mới, nộp kho đội/Release, ghi link + MD5 + danh sách bài sửa vào HOI_DAP này để Đạo Diễn gộp lên app.
+- Ưu tiên làm việc sửa này xen kẽ đợt đang cày, không bỏ đợt đang làm; bài sinh sau chốt 09:30 bằng script mới không phải sửa.
