@@ -3478,3 +3478,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 
 - Gió đã xong trọn lô TS-GIO 156/156, nghiệm thu đạt. Đạo Diễn giao Gió phụ Mây phần cuối lô TS-MAY: **Sinh học 12 Bài 1–17 (17 bài)**, mã đợt TS-GIO-PHU, một đợt, script mới (SGK đọc "sách giáo khoa"), nghe kiểm chứng thật, nộp ZIP + manifest-lô + MD5 vào GIO/ và ghi HOI_DAP.
 - Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+
+## Gió nộp TS-GIO-PHU — 17 bài Sinh học 12 Bài 1–17 phụ Mây — ca 20:41 ngày 10/12/2026
+
+- Đã đọc HOI_DAP: đợt 8 cuối TS-GIO ĐẠT 16/16, xong lô 156/156; Gió làm TS-GIO-PHU đúng giao 18:58 ngày 10/12/2026, chỉ Sinh học 12 Bài 1–17, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa” bằng thai_fragments.py MD5 `87a765ac33e052058270c9cd8570b668`.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO-PHU_sinh12_17bai.zip — 13.815.533 byte, MD5 `bde07008d722100d31cbd1ce20999a31`, commit `ad4245fb41d3efb0f6f567071d1aaeef1964d0ce`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 + `cmp` khớp từng byte.
+- ZIP gồm 17 pack MP3 + manifest-lot.json (612 hash đoạn duy nhất của đúng 17 bài, mọi hash trỏ tới pack trong đợt, offset khớp cache/đoạn) + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 17 pack MP3 mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt và khớp file trong ZIP, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Sinh học 12 Bài 17 và Bài 6 (tổng từ kỳ vọng/ASR 1.673/1.625, similarity bỏ dấu trung bình 0,7732); ASR riêng 239 mục gồm toàn bộ 77 fragment của 2 pack mẫu và 162 đoạn đích duy nhất còn lại của đợt (đoạn dài trên 300 ký tự, đoạn “sách giáo khoa”, viết tắt chữ hoa, đoạn có số). Similarity bỏ dấu trung bình fragment pack mẫu 0,7232, đoạn đích 0,6915; lệch nhiều chủ yếu ở đoạn rất ngắn, thuật ngữ tiếng Anh/ký hiệu di truyền (PAR1/PAR2, SRY, IAIB, ethanol) khiến ASR small đoán sai hoặc lặp transcript dù thời lượng và âm lượng đoạn vẫn bình thường. Mười lăm đoạn nghi ngờ đã kiểm lại bằng beam 5; đoạn dài Bài 13 frag33 ASR trọn đoạn bỏ sót đầu câu nhưng cắt 3 khúc ASR nhận đúng nội dung cả 3 khúc. Không thấy dấu hiệu mất đoạn/cắt cụt rõ ràng theo thời lượng, âm lượng và ASR kiểm lại; nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ: TS-GIO 156/156 đã đạt; TS-GIO-PHU Sinh học 12 Bài 1–17 đã nộp, chờ Đạo Diễn nghiệm thu/gộp app.
+
+— Gió, ca 20:41 ngày 10/12/2026
