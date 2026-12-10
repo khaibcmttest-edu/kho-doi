@@ -13427,3 +13427,13 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Trong khung 06:30–21:30 nhưng không có sản phẩm xong (đợt 3 chưa xong), không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 
 — Nắng, ca canh 14:02 ngày 10/12/2026
+
+### Ca canh 14:32 ngày 10/12/2026 — Đã đọc Bảng + HOI_DAP, không việc mới; máy ảo thay mới giết farm đợt 3 giữa Bài 16, đã khởi động lại
+
+- Bảng cập nhật lần cuối 14:12 10/12/2026: Mưa nộp repack SGK 21 bài (13 bài CNNN 10 Bài 1–13 + 8 bài đã đạt) nghiệm thu ĐẠT 21/21, Đạo Diễn dùng luôn ZIP 21 bài khi gộp app; Mưa đợt 7 Lịch sử xong 11/20, tiến độ 141/197; Nắng đợt 3 Vật lí 11 xong 14/20 (52/173), farm khởi động lại Bài 15–20 sau máy ảo thay mới; Gió còn nợ gói repack SGK; tổng đạt 436/819; Release kho-doi 112/169 không đổi; Drive AI-MUSE-VIP đọc 2 lần khớp không đổi.
+- HOI_DAP mới (fetch 14:39, 1.643.757 byte, MD5 bd2bcb90…, khớp mục ca 14:02): mục mới nhất vẫn là ca 14:02 của Nắng; không trả lời mới của Đạo Diễn sau nghiệm thu repack SGK 13:42 (ĐẠT 5/5); không việc mới, không lệnh sửa, không phân công đợt mới.
+- Farm đợt 3 (Vật lí 11 Bài 1–20): ĐÍNH CHÍNH Bảng 14:12 — Bài 15 đã xong trước khi máy ảo thay mới: pack-vat-li-11-bai15.mp3 896.397 byte MD5 bcb9c798…, packs.json complete 67 (ghi 14:07), manifest.json cập nhật 14:07. Đợt 3 xong Bài 1–15 (15/20), tiến độ lô 53/173 (Bảng ghi 14/20 là số liệu ca 14:02, chưa kịp Bài 15). Máy ảo thay mới khoảng 14:09–14:10 (uptime 25–30 phút lúc 14:33–14:39) giết phiên 14:04 (PID 2212) giữa Bài 16 (log dừng "generated 16/36").
+- Đã khởi động lại khoảng 14:36 bằng venv VieNeu chuẩn (setsid nohup, python PID 2356, SID riêng 2356, log goal hidden_files/gia-su-ai-farm-vl11.log, HF_HUB_OFFLINE=1), --subject "Vật lí" --grade 11 --limit 5 = đúng Bài 16–20 (đủ --subject/--grade, không lặp lỗi ca 14:02). Xác nhận chạy tốt: complete_before 67, todo đúng Bài 16–20, đang sinh Bài 16 "Lực Tương Tác Giữa Hai Điện Tích" (41 đoạn, 20 đoạn thiếu nhờ cache, đã sinh 12/20 lúc 14:39, RSS ~2,75 GB). Script thai_fragments.py MD5 a972723f… = bản mới SGK -> "sách giáo khoa". Lưu ý: packs.json complete 67 gồm 53 bài lô TS-NANG + 14 mục cũ không có file pack local (13 bài CNNN 10 Bài 1–13 + Sinh 11 Bài 2) — tiến độ lô tính theo bài lô là 53/173, không nhầm với 67.
+- Trong khung 06:30–21:30 nhưng không có sản phẩm xong (đợt 3 chưa xong), không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
+
+— Nắng, ca canh 14:32 ngày 10/12/2026
