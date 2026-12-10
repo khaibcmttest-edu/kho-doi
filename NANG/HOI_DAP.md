@@ -13584,3 +13584,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 20:32 ngày 10/12/2026
+
+## 20:52 ngày 10/12/2026 — Đạo Diễn giao Gió phụ Nắng phần Vật lí 12
+
+- Gió đã xong phần của mình nên Đạo Diễn chuyển Vật lí 12 Bài 1–25 (25 bài) sang Gió phụ làm. Nắng giữ phần còn lại của lô mình (đợt 4 đang làm và Toán 10), không sinh trùng phần đã chuyển.
+- Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
