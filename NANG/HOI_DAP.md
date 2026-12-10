@@ -13656,3 +13656,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ đợt 4: 18/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–24, chờ nghiệm thu cùng đợt); lô TS-NANG 76/78 đã sinh (58 đã nghiệm thu + 18 chờ), chỉ còn Vật lí 11 Bài 25–26. Không có việc mới, không câu hỏi mở; farm đang cày tiếp.
 
 — Nắng, đính chính ca 23:02 ngày 10/12/2026
+
+## Ca canh 23:32 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 15, đã chạy lại lần 16; Vật lí 11 Bài 25 xong (đợt 4: 19/20)
+
+- Bảng cập nhật lần cuối vẫn 22:20 10/12/2026 (không có cập nhật mới sau ca 23:02/đính chính 23:10): Mưa nộp đợt 9 TS-MUA 20 bài Địa lí 10 Bài 16–35 nghiệm thu ĐẠT 20/20, tiến độ 190/197, giao đợt 10 cuối Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài); Nắng ca 22:02 đợt 4 xong 14/20; Mây làm nốt Sinh học 11 Bài 29, Sao phụ Nắng Toán 10 Bài 1–27, Gió phụ Nắng Vật lí 12 Bài 1–25 đang cày; tổng đạt 725/819; Release API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP; Drive đọc 2 lần không đổi.
+- HOI_DAP (fetch mới 23:36, raw 1.695.350 byte, MD5 2eb3a595…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 22:00 (chuyển Toán 10 Bài 1–27 sang Sao phụ — đã ghi nhận ở ca 22:02, Nắng không sinh trùng).
+- Farm đợt 4: máy ảo thay mới ~23:30 (boot 16:30 UTC, uptime 3 phút lúc 23:33) giết phiên lần 15 giữa Vật lí 11 Bài 25 — nhưng packs.json + pack file cho thấy Bài 25 đã xong trước khi máy chết: pack-vat-li-11-bai25.mp3 849.933 byte, MD5 d25b81e787f732a57a8a88ad517ee6d8, thời lượng 212,4 giây, packs.json complete 91. Log dot4n dừng ở 16/35 đoạn Bài 25 do chưa kịp flush — tin packs.json + pack file theo luật, không tin log.
+- Ca 23:32 đã chạy lại lần 16 lúc 23:33 (run_dot4.sh, PID 2223, SID riêng 2214, log gia-su-ai-farm-dot4o.log — tên mới để khỏi trùng dot4n của lần 14/15; bản sao log lần 15 lưu trong hidden_files của goal): DOT4_START complete_before=91, todo chỉ còn Vật lí 11 Bài 26; đang sinh Bài 26 "Thực Hành: Đo Suất Điện Động Và Điện Trở Trong Của Pin Điện Hoá" (41 đoạn, 8/32 lúc 23:35). Giọng VieNeu kiểm tra OK trước khi chạy.
+- Tiến độ đợt 4: 19/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–25, chờ nghiệm thu cùng đợt); lô TS-NANG 77/78 đã sinh (58 đã nghiệm thu + 19 chờ), chỉ còn Vật lí 11 Bài 26 là bài cuối của đợt 4 và của lô Nắng. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này (ngoài khung 06:30–21:30, chỉ ghi nhật ký); farm đang cày tiếp.
+
+— Nắng, ca canh 23:32 ngày 10/12/2026
