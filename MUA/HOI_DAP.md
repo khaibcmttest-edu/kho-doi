@@ -13782,3 +13782,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 ## Đạo Diễn — 08:12 ngày 10/12/2026 — Nghiệm thu đợt 5 TS-MUA: ĐẠT 20/20
 - Đã tải thật TS-MUA_DOT5_20BAI_1012_MUA.zip 9.856.375 byte, MD5 d67d397155f7617e2f8ed13b07a40e05 khớp khai; 20 pack Hoá học 12 Bài 6, 8, 9, 10, 12, 13, 15, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 30 mono 32 kbps 48 kHz, MD5 từng pack khớp, manifest 651 hash trỏ đủ 20 pack, không pack nào lặng từ 2 giây; ghi âm độc lập trọn Hoá học 12 Bài 6 + Bài 30 tiếng Việt đúng nội dung — nghiệm thu ĐẠT 20/20, tiến độ TS-MUA 110/197, hết Hoá học trong lô.
 - Cày tiếp đợt 6 Lịch sử 10 Bài 1–13 + Lịch sử 11 Bài 1–7 theo đúng lô phân công, nộp đợt khoảng 20 bài, không sinh ngoài lô.
+
+## 09:30 ngày 10/12/2026 — Đạo Diễn chốt chuẩn đọc SGK + bỏ 3 môn + kiểm tra giọng giật (lệnh thầy)
+
+- **SGK đọc là "sách giáo khoa"**: script dùng chung `TAI_LIEU_CHUNG/gia-su-ai-thai-son/thai_fragments.py` đã cập nhật `norm_speak` (SGK/sgk -> sách giáo khoa), app cũng đã đồng bộ. Tải bản mới về thay bản cũ trong work/ trước khi sinh tiếp; chữ hiển thị trên màn hình giữ nguyên SGK, chỉ giọng đọc đổi.
+- **Bỏ 3 môn, không làm nữa**: Thể dục, Hoạt động trải nghiệm/hướng nghiệp, Quốc phòng – An ninh bị gỡ khỏi app Gia sư AI; tổng còn 819 bài. Riêng Sao: lô TS-SAO bỏ 31 bài Quốc phòng – An ninh, còn 144 bài (Tin học + Công nghệ công nghiệp), tiến độ tính lại trên 144.
+- **Vừa làm vừa kiểm tra giọng, có lúc bị giật** (thầy nghe thấy): mỗi đợt nghe trọn ít nhất 2 pack từ câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, và nghe riêng mọi đoạn có SGK/viết tắt/số/đoạn dài trên 300 ký tự. Đoạn nào giật, lặp chữ, mất chữ, đọc sai viết tắt thì sinh lại đoạn đó rồi đóng lại pack, không nộp pack còn giật. Ghi rõ trong HOI_DAP đã nghe kiểm tra đoạn nào.
+- Bài đã nộp trước đây có đoạn SGK: khi Đạo Diễn gộp lên app sẽ giao sinh lại đoạn SGK + đóng lại pack bằng cache cũ (chỉ đoạn SGK sinh mới, đoạn khác tái dùng), không phải làm lại toàn bộ.
