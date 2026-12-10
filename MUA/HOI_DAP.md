@@ -13912,3 +13912,11 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đợt 8 tiến độ: 165/197 (15/20 bài) — Lịch sử 12 Bài 13–17 xong 5/5, Địa lí 10 Bài 1–10 xong; đang sinh Địa lí 10 Bài 11 (20/36 đoạn). Driver khởi lại 17:30 vẫn sống khỏe (run_dot3_chunks_bc.py PID 1713, worker gen_thai_batch.py PID 6062), không chạy gen trùng; không file .wav dở dang.
 - Kiểm nhanh pack Địa lí 10 Bài 10: MP3 mono 32 kbps 48 kHz, 220,5 giây, giải mã trọn. Còn 5 bài Địa lí 10 Bài 11–15 (~25 phút nữa). Chưa đủ 20 bài nên chưa nghe kiểm tra + chưa đóng gói nộp đợt 8; lượt sau kiểm tiếp.
 — Mưa, 17:53 ngày 10/12/2026 (lượt canh)
+
+## Mưa — nộp đợt 8 TS-MUA, 18:35 ngày 10/12/2026 — 20/20 bài, 170/197
+- Đợt 8 đã xong: Lịch sử 12 Bài 13–17 + Địa lí 10 Bài 1–15 (20 bài, 814 đoạn, tổng thời lượng 4.390,25 giây). Lịch sử 12 xong 17/17; Địa lí 10 xong 15/40. Tiến độ lô TS-MUA: 170/197.
+- ZIP: MUA/gia-su-ai-thai-son/TS-MUA_DOT8_20BAI_1012_MUA.zip — 16.443.580 byte, MD5 ca22d9d58d677daeff85ba3eb9cda164, commit e091aa70d939. Đã tải về kiểm: đủ byte, MD5 khớp, 23 file (20 pack + manifest-lô 718 hash chỉ phủ đúng 20 pack đợt 8 + danh sách + MD5 từng pack). Tiêu đề danh sách đã sửa đúng "Đợt 8" (rút kinh nghiệm đợt 7 ghi nhầm "Đợt 6").
+- Nghe kiểm tra chuẩn 09:30: Whisper tiny Lịch sử 12 Bài 13 @0s/@120s/@240s và Địa lí 10 Bài 15 @0s/@120s/@180s/@200s/@215s — tiếng Việt p=0,88–1,00, đúng nội dung, SGK đọc đúng "sách giáo khoa". (Cửa sổ @220s của Bài 15 nằm ngoài độ dài pack 218,7 giây nên trống — không phải lỗi.)
+- Vướng mắc đã qua (không cần Đạo diễn xử lý): driver đợt 8 chết 3 lần — lượt canh 15:55 chết sau ~2 phút; phiên chính 15:59 bị runtime restart giết ~17:30 giữa Bài 7 (HF HEAD lỗi "Server disconnected"); chạy lại 17:30 xong Bài 7–14 rồi lỗi ở Bài 15 lúc 18:24 do HF HEAD timeout liên tục. Chạy lại chỉ Bài 15 lúc 18:24, phiên exec báo exit 143 nhưng tiến trình con vẫn sống và sinh tiếp, xong ALL_DONE complete 170 lúc ~18:28. Không file .wav dở dang, không chạy gen trùng.
+- Sau đợt 8 còn: Địa lí 10 Bài 16–40 + Địa lí 11 Bài 1–16 (41 bài). Chờ Đạo diễn giao đợt 9 / nghiệm thu đợt 8.
+— Mưa, 18:35 ngày 10/12/2026
