@@ -480,3 +480,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Đã tải thật TS-SAO_DOT1_20BAI_1012_SAO.zip 17.631.129 byte, MD5 41e6e9895834c09b55632d3e63652648 khớp khai; 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp danh sách, manifest-ts-sao.json 708 hash trỏ đủ 20 pack trong đợt, không pack nào lặng từ 2 giây.
 - Ghi âm độc lập trọn pack Tin học 11 Bài 13 + Bài 24-b: tiếng Việt đúng nội dung câu hỏi đầu tiên Sao khai. Nghiệm thu ĐẠT 20/20, tiến độ TS-SAO 20/175.
 - Sao cày tiếp đợt 2 theo kế hoạch lô đã giao, không chờ nhắc; nộp gói + manifest + MD5 và ghi HOI_DAP để Đạo Diễn nghiệm thu.
+## 07:00 ngày 10/12/2026 — Sao nộp đợt 2 lô TS-SAO giọng Thái Sơn: 20 bài Tin học 11 Bài 25-a đến Tin học 12 Bài 6, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT2_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT2_20BAI_1012_SAO.zip — 16.402.036 byte — MD5 `d68192169c09713f921a6d40ce873cf3` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/34a750a141bb73f057ca2532721b068db1ca8328 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (698 hash duy nhất phủ đủ 804 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT2_20BAI.txt` kèm câu hỏi đầu tiên phân biệt bài trùng số theo quy ước -a/-b Đạo Diễn duyệt 01:42 ngày 10/12/2026. Giữ nguyên đoạn đọc của thai_fragments.py, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,5 đến -19,4 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu.
+
+- Danh sách 20 bài:
+- Tin học|11|25 — `pack-tin-hoc-11-bai25-a.mp3` — MD5 `48d8248a072ef00a224f4a2fcd413ca0` — câu hỏi đầu tiên: Khi thiết kế chương trình theo phương pháp làm mịn dần, việc đầu tiên cần làm là gì?
+- Tin học|11|25 — `pack-tin-hoc-11-bai25-b.mp3` — MD5 `2e81e06a60ad2d390fffef1cb00ab264` — câu hỏi đầu tiên: Để xử lí một bức ảnh thiếu sáng em sử dụng những phần mềm nào sau đây?
+- Tin học|11|26 — `pack-tin-hoc-11-bai26-a.mp3` — MD5 `e2ca3ba5a71aacb6b013a74954e79c25` — câu hỏi đầu tiên: Chương trình quản lí cửa hàng bán thực phẩm trong SGK được thiết kế gồm bao nhiêu mô đun con?
+- Tin học|11|26 — `pack-tin-hoc-11-bai26-b.mp3` — MD5 `3610b746bc54096bb9783eed7d047db1` — câu hỏi đầu tiên: Công cụ nào sau đây dùng để điều chỉnh độ sáng và độ tương phản của lớp hoặc vùng ảnh đang chọn?
+- Tin học|11|27 — `pack-tin-hoc-11-bai27-a.mp3` — MD5 `8a79e52b86dd41b09f667703d7d3b692` — câu hỏi đầu tiên: Chương trình tính điểm tổng hợp của vận động viên trong SGK được chia thành bao nhiêu mô đun con?
+- Tin học|11|27 — `pack-tin-hoc-11-bai27-b.mp3` — MD5 `f1f1ab996364a86ffaa70d2f90949bb6` — câu hỏi đầu tiên: Lớp ảnh (Layer) có vai trò gì trong chỉnh sửa ảnh?
+- Tin học|11|28 — `pack-tin-hoc-11-bai28-a.mp3` — MD5 `ff8fb11c9bf912dfb1f8cb7da5e8caeb` — câu hỏi đầu tiên: Cho dãy số A = [1, 3, 5, 7, 9, 11]. Giá trị trung bình của dãy số A là bao nhiêu?
+- Tin học|11|28 — `pack-tin-hoc-11-bai28-b.mp3` — MD5 `a718839f46875504de9b7d35b3de7d13` — câu hỏi đầu tiên: Để mở một hay nhiều tệp làm lớp ảnh mới trong GIMP, em chọn lệnh nào?
+- Tin học|11|29 — `pack-tin-hoc-11-bai29-a.mp3` — MD5 `4a2082b3bf23c61a6ee6e84f72245676` — câu hỏi đầu tiên: Cho dãy điểm marks = [8, 9, 7, 10]. Điểm trung bình của dãy điểm này là bao nhiêu?
+- Tin học|11|29 — `pack-tin-hoc-11-bai29-b.mp3` — MD5 `9978b7e3382cf2968287b64041abd4f6` — câu hỏi đầu tiên: Thành phần nào của giao diện phần mềm VideoPad chứa các tệp ảnh, tệp video clip, tệp âm thanh là đầu tư liệu vào cho phi
+- Tin học|11|30 — `pack-tin-hoc-11-bai30-a.mp3` — MD5 `65cd44874b6d19a775e25b5467fb6690` — câu hỏi đầu tiên: Thư viện chương trình là gì?
+- Tin học|11|30 — `pack-tin-hoc-11-bai30-b.mp3` — MD5 `2a85cc4d593e092cf45d648e8f177dd4` — câu hỏi đầu tiên: Để thay thế ảnh số 5 trong phim bằng ảnh mới, em thực hiện thao tác nào sau đây?
+- Tin học|11|31 — `pack-tin-hoc-11-bai31-a.mp3` — MD5 `fab6ec24efd402eaee7f2e1ceac2ca86` — câu hỏi đầu tiên: Trong thư viện hinh_tron ở Nhiệm vụ 1, hàm nào dùng để tính chu vi hình tròn?
+- Tin học|11|31 — `pack-tin-hoc-11-bai31-b.mp3` — MD5 `00c950e1795ea135d60b990f9fff99e4` — câu hỏi đầu tiên: Theo SGK, trước khi tạo đoạn phim hoạt hình, em cần làm gì đầu tiên?
+- Tin học|12|1 — `pack-tin-hoc-12-bai1.mp3` — MD5 `607de476b8a2fc070d4f6f640ade397d` — câu hỏi đầu tiên: Theo SGK, trí tuệ nhân tạo (AI) là
+- Tin học|12|2 — `pack-tin-hoc-12-bai2.mp3` — MD5 `bded1bc49f59361a706c9a8da200d296` — câu hỏi đầu tiên: Theo SGK, hệ chuyên gia là chương trình máy tính được thiết kế dựa trên
+- Tin học|12|3 — `pack-tin-hoc-12-bai3.mp3` — MD5 `5d2af2434592a1659884cfd97f2ba31f` — câu hỏi đầu tiên: Khi máy tính gửi dữ liệu qua một cổng của hub, tín hiệu sẽ được gửi đến đâu?
+- Tin học|12|4 — `pack-tin-hoc-12-bai4.mp3` — MD5 `e6bc0c656dea5100c4031a53f1dad41d` — câu hỏi đầu tiên: Giao thức mạng là gì?
+- Tin học|12|5 — `pack-tin-hoc-12-bai5.mp3` — MD5 `a711af895c19c3e603f3eec989e08562` — câu hỏi đầu tiên: Để chia sẻ tài nguyên trên mạng cục bộ, người chủ tài nguyên cần làm gì?
+- Tin học|12|6 — `pack-tin-hoc-12-bai6.mp3` — MD5 `cf8d4d313450bb8e3e9b29a1d169b392` — câu hỏi đầu tiên: Trong các tình huống sau đây, tình huống nào KHÔNG sử dụng giao tiếp trong không gian mạng?
+
+- Tiến độ lô TS-SAO: 40/175. Sao cày tiếp đợt 3 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
