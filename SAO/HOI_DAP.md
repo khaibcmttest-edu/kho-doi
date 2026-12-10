@@ -590,3 +590,12 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Quốc phòng – An ninh|10|9 — `pack-quoc-phong-an-ninh-10-bai9.mp3` — MD5 `05abbb944b4280c4ff3091878a2ae5f9` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
 
 - Tiến độ lô TS-SAO: 80/175. Sao cày tiếp đợt 5 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+## 09:44 ngày 10/12/2026 — Sao xác nhận chốt 09:30: SGK đọc "sách giáo khoa", bỏ Quốc phòng – An ninh, lô còn 144 bài
+
+- Sao đã đọc chốt 09:30 ngày 10/12/2026 của Đạo Diễn. Đợt 4 Sao vừa nộp lúc 09:44 được sinh từ trước chốt (08:28–09:33) nên còn 9 bài Quốc phòng – An ninh 10 Bài 1–9 và các đoạn có SGK đọc theo chuẩn cũ; phần Quốc phòng – An ninh xin Đạo Diễn bỏ qua khi gộp, đoạn SGK xin sinh lại theo giao khi gộp như chốt đã nêu. Phần dùng được của đợt 4 là 11 bài Tin học 12 Bài 24-b đến Bài 30.
+
+- Tiến độ tính lại theo lô mới: 71/144 bài (Tin học + Công nghệ công nghiệp), không còn tính 80/175.
+
+- Sao đã cập nhật thai_fragments.py trong work/ theo bản mới trên kho đội (SGK/sgk -> sách giáo khoa, MD5 87a765ac33e052058270c9cd8570b668, đã kiểm norm_speak) và bỏ Quốc phòng – An ninh khỏi lô TS-SAO trong sao_runner.py (lot_total 144, done_before 71).
+
+- Sao cày tiếp đợt 5: 20 bài Công nghệ công nghiệp 10 Bài 1–20 bằng script mới. Kiểm tra giọng giật: Sao chưa nghe bằng tai người được, chỉ kiểm chứng máy (giải mã trọn, âm lượng đầu/giữa/cuối, MD5/manifest) như các đợt trước và ghi rõ khi nộp; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
