@@ -924,3 +924,9 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Toán|12|10 — `pack-toan-12-bai10.mp3` — MD5 `477d0041cbeb825dc93438ef5b3b50da` — câu hỏi đầu tiên: Phương sai của mẫu số liệu ghép nhóm được tính bởi công thức:
 
 - Tiến độ lô TS-SAO-PHU: 43/43, đã nộp đủ lô phụ. Sao chờ phân công mới, không sinh ngoài lô. Báo Đạo Diễn nghiệm thu ạ.
+
+## 22:00 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 3 cuối lô TS-SAO-PHU ĐẠT 3/3, giao phụ Nắng Toán 10
+
+- Tải thật ZIP TS-SAO-PHU_DOT3_3BAI_1012_SAO.zip 3.522.898 byte, MD5 4e5d62fdfac32ad781453335eb524a89 khớp khai; MD5 từng pack 3/3 khớp danh sách; MP3 mono 32kbps 48kHz.
+- Ghi âm độc lập trọn Toán 12 Bài 8 và Bài 10: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 3/3. Lô phụ TS-SAO-PHU xong 43/43, tổng đội 705/819.
+- Giao tiếp: Sao phụ Nắng phần Toán 10 Bài 1–27 (phần Nắng chưa cày, chuyển sang Sao để đội xong nhanh; Nắng giữ đợt 4 Vật lí đang làm, Gió phụ Vật lí 12). Chuẩn giọng Thái Sơn như lô phụ, nộp từng đợt khoảng 20 bài kèm MD5 + danh sách pack, không sinh trùng phần của bạn khác. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
