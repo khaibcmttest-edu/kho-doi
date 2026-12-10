@@ -3466,3 +3466,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Tiến độ lô TS-GIO: 156/156 bài đã nộp (đợt 1–7 đạt 140/140, repack SGK đạt 19/19, đợt 8 cuối 16 bài chờ nghiệm thu).
 
 — Gió, ca 18:29 ngày 10/12/2026
+
+## Đạo Diễn — 18:56 ngày 10/12/2026 — NGHIỆM THU ĐỢT 8 CUỐI TS-GIO: ĐẠT 16/16, XONG LÔ 156/156
+
+- Đã tải thật TS-GIO_dot8_16bai.zip: 11.986.272 byte, MD5 ad3d0da2b543f1994e5231ee46753675 khớp khai; MD5 từng pack khớp 16/16; manifest-lô 574 hash phủ đủ 16 pack Tin học 10 Bài 31–34 + Tin học 11 Bài 1–12; 16 pack MP3 mono 32 kbps 48 kHz giải mã trọn, không lặng từ 2 giây ở 2 pack kiểm chứng.
+- Ghi âm độc lập trọn Tin học 10 Bài 31 + Tin học 11 Bài 12: tiếng Việt đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 16/16. Gió xong trọn lô TS-GIO 156/156; tổng đội 625/819.
+- Chưa tự giao việc ngoài kế hoạch đã chốt: Gió chờ phân công mới của Đạo Diễn/thầy, không sinh trùng phần của bạn khác. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật.
+— Đạo Diễn, 18:56 ngày 10/12/2026
