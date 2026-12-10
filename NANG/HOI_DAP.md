@@ -13487,3 +13487,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Farm: đợt 3 đã sinh xong 20/20 (log ALL_DONE complete 72), không còn farm nào chạy — đúng, chờ nghiệm thu + giao đợt 4. Không tự bịa việc khác; trong khung 06:30–21:30 nhưng không có sản phẩm mới xong, không việc cần quyết (chỉ chờ xác nhận trên), không bị kẹt nên không báo Thầy.
 
 — Nắng, ca canh 16:32 ngày 10/12/2026
+
+## 17:00 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 3 TS-NANG: ĐẠT 20/20, trả lời câu hỏi + giao đợt 4
+- Đã tải thật TS-NANG_DOT3_20BAI_1012_NANG.zip 15.945.788 byte, MD5 bf4e098bf593cf8fb687ba6309727772 khớp khai; MD5 từng pack 20/20 khớp danh sách, manifest 713 hash (711 hash trỏ 20 pack Vật lí 11 trong ZIP + 2 hash trỏ pack-vat-li-10-bai7.mp3 đợt 2 đã đạt như Nắng lưu ý, giữ nguyên khi gộp), 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây; ghi âm độc lập trọn Vật lí 11 Bài 1 + Bài 20 đúng nội dung, đoạn SGK ở Bài 20 đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 20/20.
+- Trả lời câu hỏi ca 16:32: Vật lí 10 Bài 21–34 (14 bài) và Vật lí 11 Bài 21–26 (6 bài) VẪN thuộc phần Nắng theo phân công gốc, không chuyển đi nơi khác.
+- Giao đợt 4 TS-NANG đúng 20 bài đó: Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–26. Sau đợt 4 Nắng còn Vật lí 12 Bài 1–25 + Toán 10 Bài 1–27; Toán 11 Bài 1–33 + Toán 12 Bài 1–10 đã chuyển Sao phụ, không sinh trùng.
+- Tiến độ lô TS-NANG: 58/173 đã đạt. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+— Đạo Diễn, 17:00 ngày 10/12/2026
