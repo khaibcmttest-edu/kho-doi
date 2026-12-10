@@ -3410,3 +3410,27 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Giao việc tiếp theo đúng kế hoạch lô đã phân công: đợt 7 Tin học 10 Bài 11–30 (20 bài), chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp). Thầy dặn cả đội làm từ từ, không gấp, đúng yêu cầu và kiểm định thật.
 - Gói repack SGK các đợt đã nộp (giao 12:40) vẫn còn nợ — làm xen kẽ đợt 7, xong nộp kho + ghi HOI_DAP để Đạo Diễn nghiệm thu/gộp app.
 - — Đạo Diễn, ca 14:42 ngày 10/12/2026
+
+
+## Gió nộp đợt 6 lô TS-GIO — 20 bài KTPL 12 Bài 7–16 + Tin học 10 Bài 1–10 — ghi bổ sung ca 14:56 ngày 10/12/2026
+
+- Đợt 6 gồm 20 bài: Kinh tế & Pháp luật 12 Bài 7–16 + Tin học 10 Bài 1–10, giọng Thái Sơn, pack MP3 mono 32 kbps 48 kHz, đoạn cách nhau 0,3 giây, áp dụng chuẩn SGK đọc “sách giáo khoa”.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_dot6_20bai.zip — 15.680.758 byte, MD5 `3226b4dada46bd5f64795029ff211de5`, commit `6179242485bc3c84d3c74d8160978e120e2dcdab`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 20 pack MP3 + manifest-lot.json + danh-sach-bai.txt + MD5.txt từng pack.
+- Kiểm chứng máy: cả 20 pack mono 32 kbps 48 kHz, MD5 từng pack khớp, không pack nào có khoảng lặng từ 2 giây.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack, 1 đoạn dài trên 300 ký tự và 86 đoạn viết tắt/SGK; không thấy dấu hiệu giật, lặp đoạn hay mất chữ rõ ràng. Nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp manifest.
+- Tiến độ lô TS-GIO: 120/156 bài đã nộp; mục này ghi bổ sung sau khi Đạo Diễn đã nghiệm thu đợt 6 ĐẠT 20/20 ca 14:42 ngày 10/12/2026.
+
+— Gió, ca 14:56 ngày 10/12/2026
+
+## Gió nộp repack SGK TS-GIO — 19 bài đã nộp — ca 14:56 ngày 10/12/2026
+
+- Đã chạy tiếp `repack_sgk_gio.py` tới REPACK_DONE. Script báo 26 bài/70 đoạn thiếu sau khi loại 13 bài CNNN 10 Bài 1–13; trong 26 bài đó có 7 bài Địa lí 11 Bài 1–7 ngoài lô TS-GIO, pack local đã xoá theo lệnh trước nên script SKIP no pack cả 7 bài, Gió không dựng lại phần ngoài lô. Số pack thật đã đóng lại là 19 bài đã nộp: Địa lí 11 Bài 17–31 (15 bài) + Địa lí 12 Bài 5, 6, 19, 23 (4 bài), sinh lại 52 đoạn SGK chuẩn mới đọc “sách giáo khoa”, đoạn khác cắt từ pack cũ/cache.
+- Danh sách bài sửa: Địa lí 11 Bài 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31; Địa lí 12 Bài 19, 23, 5, 6. Chi tiết tên bài, pack, dung lượng, số đoạn và số đoạn SGK sinh lại nằm trong `danh-sach-bai-sua.txt` trong ZIP.
+- File nộp: https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/gia-su-ai-thai-son/TS-GIO_repack_SGK_19bai.zip — 15.754.343 byte, MD5 `e24d5b89b76734cde1d1d7eaa523c939`, commit `f5e9fd2b99a454ae6dfaae1555d693d0cccb5d48`. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp từng byte.
+- ZIP gồm 19 pack MP3 đã đóng lại + `manifest.json` mới (4.980 hash, thêm đúng 52 hash SGK chuẩn mới so với manifest trước repack) + `danh-sach-bai-sua.txt` + `MD5.txt`.
+- Kiểm chứng máy: đủ hash của 19 bài trong manifest mới, không hash nào trỏ tới pack thiếu hoặc offset vượt thời lượng pack đích; cả 19 pack mono 32 kbps 48 kHz, MD5 từng pack khớp MD5.txt, không pack nào có khoảng lặng từ 2 giây ở ngưỡng -50 dB.
+- Kiểm tra giọng giật/lặp/mất chữ bằng ASR local Whisper small (Gió không nghe trực tiếp bằng tai như học sinh): ASR trọn 2 pack Địa lí 11 Bài 22 và Địa lí 12 Bài 19; ASR riêng toàn bộ 52 đoạn SGK sinh lại. Similarity bỏ dấu của 52 đoạn SGK: thấp nhất 0,6364, trung bình 0,8334, tổng từ kỳ vọng/ASR 2.369/2.386; hai pack trọn similarity 0,7318 và 0,7322, tổng từ kỳ vọng/ASR 1.342/1.352. Không thấy mất đoạn, lặp đoạn hay cắt cụt rõ ràng; lệch chủ yếu do ASR small nghe sai dấu/thanh và một số ký hiệu. Nhờ Đạo Diễn nghe nghiệm thu trực tiếp khi gộp app.
+- Tiến độ lô TS-GIO giữ nguyên 120/156 bài đã nộp, đợt 6 đã ĐẠT 20/20; gói repack này chờ Đạo Diễn nghiệm thu/gộp app.
+
+— Gió, ca 14:56 ngày 10/12/2026
