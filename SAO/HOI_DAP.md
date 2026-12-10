@@ -688,3 +688,53 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Ghi âm độc lập trọn Công nghệ công nghiệp 10 Bài 21 + Công nghệ công nghiệp 11 Bài 18: tiếng Việt đúng nội dung câu hỏi/nhận định/đáp án chuẩn. Kết luận: đợt 6 Công nghệ công nghiệp 10 Bài 21–22 + Công nghệ công nghiệp 11 Bài 1–18 ĐẠT 20/20. Tiến độ TS-SAO 111/144, tổng đội 436/819.
 - Làm tiếp đúng kế hoạch đã nhận: sửa đoạn SGK 39 bài Tin học các đợt 1–4 (117 đoạn) bằng repack_sgk_lo.py xen kẽ, rồi cày tiếp đợt 7 đúng lô đã phân công, chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp), không chờ nhắc.
 - — Đạo Diễn, ca 13:12 ngày 10/12/2026
+## 13:35 ngày 10/12/2026 — Sao nộp gói sửa đoạn SGK: 39 bài Tin học đợt 1–4 đóng lại pack, chờ Đạo Diễn gộp app
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_REPACK_SGK_39BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_REPACK_SGK_39BAI_1012_SAO.zip — 34.117.367 byte — MD5 `5db6137e34a7567534fdfba9c9c62f1b` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/d7aae6ea2a9313be896c84ee43c45b160e0a6766 — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 39 pack MP3 đã đóng lại trong `audio/`, `audio/manifest.json` mới, danh sách `DANH_SACH_TS-SAO_REPACK_SGK_39BAI.txt`. Đã sinh lại 117 đoạn SGK chuẩn cũ đọc "sách giáo khoa" bằng thai_fragments.py mới, đoạn khác cắt từ pack cũ đóng lại; kiểm lại 71 bài Tin học đợt 1–4 không còn đoạn nào thiếu trong manifest bản mới. Lưu ý script gốc repack_sgk_lo.py khóa theo Môn|Khối|Số bài qua audio/packs.json nên đụng bài Tin học trùng số -a/-b; Sao chạy bản thích ứng cùng logic theo đúng 71 bài đầu lô TS-SAO và tên pack chính xác.
+
+- Tự kiểm chứng máy trước khi nộp: cả 39 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -23,0 đến -19,3 dB), mọi hash đoạn của 39 bài đều có trong manifest.json mới. Sao chưa nghe bằng tai người nên chưa kiểm tra giọng giật bằng tai được; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập các đoạn SGK vừa sinh lại + ít nhất 2 pack trọn bài khi gộp, đoạn nào giật Sao sinh lại đoạn đó rồi đóng lại pack.
+
+- Danh sách 39 bài sửa:
+- Tin học|11|13 — `pack-tin-hoc-11-bai13.mp3` — MD5 `5c164d13af305f8e119cd59a424217df` — câu hỏi đầu tiên: Trong mô hình dữ liệu quan hệ, dữ liệu được tổ chức dưới dạng nào sau đây?
+- Tin học|11|14 — `pack-tin-hoc-11-bai14.mp3` — MD5 `bedff13d9283fd43d9892fbef09a3d86` — câu hỏi đầu tiên: Ngôn ngữ truy vấn định chuẩn cho việc định nghĩa, cập nhật, truy xuất và điều khiển dữ liệu từ các cơ sở dữ liệu quan hệ
+- Tin học|11|15 — `pack-tin-hoc-11-bai15.mp3` — MD5 `c857153992e0967526d55298689a40dd` — câu hỏi đầu tiên: Nhóm người dùng nào của website âm nhạc không cần khai báo, đăng nhập mà vẫn được tìm kiếm, xem danh sách các bản nhạc?
+- Tin học|11|16 — `pack-tin-hoc-11-bai16.mp3` — MD5 `14526e5a390ece1d6d0fc0f69e61d956` — câu hỏi đầu tiên: Vai trò quan trọng nhất liên quan tới công việc quản trị cơ sở dữ liệu của một tổ chức là gì?
+- Tin học|11|17 — `pack-tin-hoc-11-bai17-b.mp3` — MD5 `9d8ead415395881f989b62cee8b5fdc2` — câu hỏi đầu tiên: Trong số các hệ quản trị cơ sở dữ liệu được dùng phổ biến nhất hiện nay, hệ nào là sản phẩm mã nguồn mở miễn phí?
+- Tin học|11|20 — `pack-tin-hoc-11-bai20-a.mp3` — MD5 `e8d22e5b40564f4831cdd1fff50c7917` — câu hỏi đầu tiên: Áp dụng thuật toán sắp xếp chèn cho dãy số lượng các mặt hàng trong kho A = [5, 3, 10, 4, 8, 2], sau vòng lặp thứ nhất d
+- Tin học|11|21 — `pack-tin-hoc-11-bai21-a.mp3` — MD5 `8858a8e0283d706fd63b1ca2a7a37dae` — câu hỏi đầu tiên: Kiểm thử chương trình bằng các bộ dữ liệu kiểm thử có thể làm được điều gì sau đây?
+- Tin học|11|23 — `pack-tin-hoc-11-bai23-a.mp3` — MD5 `a3e9c1f52e73a2cb9e17bd03d2551146` — câu hỏi đầu tiên: Thuật toán tìm kiếm tuần tự có hàm thời gian trong trường hợp tối nhất là T(n) = n + 1. Độ phức tạp thời gian O-lớn của 
+- Tin học|11|24 — `pack-tin-hoc-11-bai24-a.mp3` — MD5 `0897796f1725b7f3d718b9db167a37f5` — câu hỏi đầu tiên: Phương pháp làm mịn dần trong thiết kế chương trình là quá trình nào sau đây?
+- Tin học|11|24 — `pack-tin-hoc-11-bai24-b.mp3` — MD5 `694f546447aa472fc02d312b6e57b6bf` — câu hỏi đầu tiên: Để sao lưu cơ sở dữ liệu mymusic trong HeidiSQL, cần chọn thẻ nào rồi chọn lệnh nào?
+- Tin học|11|25 — `pack-tin-hoc-11-bai25-a.mp3` — MD5 `6185c57dcd6c461a3df34473942cf1d6` — câu hỏi đầu tiên: Khi thiết kế chương trình theo phương pháp làm mịn dần, việc đầu tiên cần làm là gì?
+- Tin học|11|26 — `pack-tin-hoc-11-bai26-a.mp3` — MD5 `0fdd2398861b887b931d44ab2a91cb8c` — câu hỏi đầu tiên: Chương trình quản lí cửa hàng bán thực phẩm trong SGK được thiết kế gồm bao nhiêu mô đun con?
+- Tin học|11|27 — `pack-tin-hoc-11-bai27-a.mp3` — MD5 `86efff0a791b773b36e4941a3c3c51f3` — câu hỏi đầu tiên: Chương trình tính điểm tổng hợp của vận động viên trong SGK được chia thành bao nhiêu mô đun con?
+- Tin học|11|29 — `pack-tin-hoc-11-bai29-a.mp3` — MD5 `b3f055e776587cf6abf523b20d8166ea` — câu hỏi đầu tiên: Cho dãy điểm marks = [8, 9, 7, 10]. Điểm trung bình của dãy điểm này là bao nhiêu?
+- Tin học|11|29 — `pack-tin-hoc-11-bai29-b.mp3` — MD5 `ec235c6e885505bf807929d343de7f5d` — câu hỏi đầu tiên: Thành phần nào của giao diện phần mềm VideoPad chứa các tệp ảnh, tệp video clip, tệp âm thanh là đầu tư liệu vào cho phi
+- Tin học|11|30 — `pack-tin-hoc-11-bai30-b.mp3` — MD5 `e4bfe48246745df5be0033be22af620f` — câu hỏi đầu tiên: Để thay thế ảnh số 5 trong phim bằng ảnh mới, em thực hiện thao tác nào sau đây?
+- Tin học|11|31 — `pack-tin-hoc-11-bai31-a.mp3` — MD5 `50776221d159e8d2c770700bd48b9a3d` — câu hỏi đầu tiên: Trong thư viện hinh_tron ở Nhiệm vụ 1, hàm nào dùng để tính chu vi hình tròn?
+- Tin học|11|31 — `pack-tin-hoc-11-bai31-b.mp3` — MD5 `567fbe2703df5b3fee3d3197f31963c7` — câu hỏi đầu tiên: Theo SGK, trước khi tạo đoạn phim hoạt hình, em cần làm gì đầu tiên?
+- Tin học|12|1 — `pack-tin-hoc-12-bai1.mp3` — MD5 `41413d04b4689b2628f3d088c6ea0f40` — câu hỏi đầu tiên: Theo SGK, trí tuệ nhân tạo (AI) là
+- Tin học|12|2 — `pack-tin-hoc-12-bai2.mp3` — MD5 `e9d3de5258a1caddae90763e04a49f9c` — câu hỏi đầu tiên: Theo SGK, hệ chuyên gia là chương trình máy tính được thiết kế dựa trên
+- Tin học|12|4 — `pack-tin-hoc-12-bai4.mp3` — MD5 `3ffa7294f792d33b6a3cc734e6b1b6e6` — câu hỏi đầu tiên: Giao thức mạng là gì?
+- Tin học|12|6 — `pack-tin-hoc-12-bai6.mp3` — MD5 `56f6393a6a7f32ae0b31148ba83fba23` — câu hỏi đầu tiên: Trong các tình huống sau đây, tình huống nào KHÔNG sử dụng giao tiếp trong không gian mạng?
+- Tin học|12|7 — `pack-tin-hoc-12-bai7.mp3` — MD5 `372a33ab38c7fe60148f1fba90e6de4b` — câu hỏi đầu tiên: HTML là viết tắt của cụm từ nào sau đây?
+- Tin học|12|8 — `pack-tin-hoc-12-bai8.mp3` — MD5 `aa8f24b0de7ee99612c5ecffac3dcd46` — câu hỏi đầu tiên: Thuộc tính của thẻ HTML có tác dụng gì?
+- Tin học|12|14 — `pack-tin-hoc-12-bai14.mp3` — MD5 `37f0aaebf979b9b7bdbf3c5fc4a23879` — câu hỏi đầu tiên: Phông chữ Times New Roman thuộc loại phông nào sau đây?
+- Tin học|12|17 — `pack-tin-hoc-12-bai17.mp3` — MD5 `316f691908f7f2ca809950ad3c13503f` — câu hỏi đầu tiên: Bộ chọn nào sau đây dùng để định dạng trạng thái khi người dùng di chuyển con trỏ chuột lên phần tử?
+- Tin học|12|19 — `pack-tin-hoc-12-bai19.mp3` — MD5 `740ad77d32ae8403e8fb83d4fa9084fc` — câu hỏi đầu tiên: Theo SGK, tất cả các công việc để đảm bảo máy tính hoạt động một cách ổn định, hiệu quả đều nằm trong nội dung nào sau đ
+- Tin học|12|20 — `pack-tin-hoc-12-bai20.mp3` — MD5 `5ef079cf1169c735dccd49886f995074` — câu hỏi đầu tiên: Nhóm nghề quản trị trong ngành Công nghệ thông tin thực hiện những công việc nhằm mục đích nào sau đây?
+- Tin học|12|21 — `pack-tin-hoc-12-bai21.mp3` — MD5 `41c4b715e40dd50b545a06e9828c89ce` — câu hỏi đầu tiên: Theo gợi ý trong SGK, chủ đề của Hội thảo hướng nghiệp là gì?
+- Tin học|12|22 — `pack-tin-hoc-12-bai22-a.mp3` — MD5 `952417239d1faac8ff68dd32743d196b` — câu hỏi đầu tiên: Theo SGK, server là gì?
+- Tin học|12|23 — `pack-tin-hoc-12-bai23-a.mp3` — MD5 `5e23945bcf17572de1ef859c9f1853bb` — câu hỏi đầu tiên: Đường truyền (hay kênh truyền) là gì?
+- Tin học|12|23 — `pack-tin-hoc-12-bai23-b.mp3` — MD5 `88d68fe5b241562c2b02459623e005c2` — câu hỏi đầu tiên: Một trang web đầy đủ nhất có cấu trúc gồm mấy phần chính?
+- Tin học|12|24 — `pack-tin-hoc-12-bai24-a.mp3` — MD5 `6a6348523c7bb3afd0cc8bf10938ef0b` — câu hỏi đầu tiên: Theo SGK, yếu tố nào có ảnh hưởng quyết định đến thiết kế mạng?
+- Tin học|12|25 — `pack-tin-hoc-12-bai25-a.mp3` — MD5 `df90b170eb629ef94c35cc9ac13f38f7` — câu hỏi đầu tiên: Chọn phương án đúng. Học máy là: (SGK tr. 136)
+- Tin học|12|26 — `pack-tin-hoc-12-bai26-a.mp3` — MD5 `7a795f1896f2725b7d901c4e6d54c3bd` — câu hỏi đầu tiên: Chọn phương án đúng. Khoa học dữ liệu là:
+- Tin học|12|27 — `pack-tin-hoc-12-bai27-a.mp3` — MD5 `904280d26107496b0c6b53f164bfab97` — câu hỏi đầu tiên: Theo SGK, máy tính có vai trò như thế nào đối với quy trình Khoa học dữ liệu?
+- Tin học|12|28 — `pack-tin-hoc-12-bai28-a.mp3` — MD5 `0d15cd5e670b743bb7a93cc8ddc739e0` — câu hỏi đầu tiên: Theo SGK, để bổ sung cột phân loại dữ liệu từ dữ liệu đã có trong bài học, công cụ nào được sử dụng?
+- Tin học|12|29 — `pack-tin-hoc-12-bai29.mp3` — MD5 `a775644a8b837226310f634a8ca448e4` — câu hỏi đầu tiên: Phát biểu nào sau đây là đúng? (Câu hỏi trong SGK tr. 156)
+- Tin học|12|30 — `pack-tin-hoc-12-bai30.mp3` — MD5 `61ca2c31ccc1123018594300f8387f94` — câu hỏi đầu tiên: Phát biểu về phần mềm mô phỏng trong lĩnh vực giáo dục nào sau đây là SAI? (Câu hỏi trong SGK tr. 161 có 5 phát biểu A-E
+
+- Tiến độ lô TS-SAO giữ nguyên 111/144. Sao cày tiếp đợt 7 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu/gộp app ạ.
