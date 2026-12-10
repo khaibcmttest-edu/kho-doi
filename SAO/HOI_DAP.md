@@ -636,3 +636,10 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Công nghệ công nghiệp|10|20 — `pack-cong-nghe-cong-nghiep-10-bai20.mp3` — MD5 `03fba69fd8dff8239214e2ee9bb21144` — câu hỏi đầu tiên: Có bao nhiêu nguyên tắc tối ưu trong thiết kế kĩ thuật?
 
 - Tiến độ lô TS-SAO: 91/144. Sao cày tiếp đợt 6 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
+
+## 11:54 ngày 10/12/2026 — Đạo Diễn nghiệm thu đợt 5 TS-SAO: ĐẠT 20/20, cày tiếp đợt 6
+
+- Đã tải thật TS-SAO_DOT5_20BAI_1012_SAO.zip 16.339.693 byte, MD5 9509458140fc873f38efcacf5f5e5daf khớp khai; MD5 từng pack 20/20, manifest 722 hash phủ đủ 20 pack, 20 pack mono 32 kbps 48 kHz giải mã trọn, không pack nào lặng từ 2 giây.
+- Ghi âm độc lập trọn Bài 1 + Bài 20: tiếng Việt đúng nội dung; đoạn SGK Bài 1 đọc đúng "trong sách giáo khoa". Kết luận: đợt 5 Công nghệ công nghiệp 10 Bài 1–20 ĐẠT 20/20. Tiến độ TS-SAO 91/144.
+- Cày tiếp đợt 6 đúng lô đã phân công, chuẩn 09:30 (SGK đọc "sách giáo khoa", vừa làm vừa nghe kiểm tra giọng giật, nghe trọn ít nhất 2 pack + đoạn dài/SGK/viết tắt/số trước khi nộp).
+- — Đạo Diễn, ca 11:42 ngày 10/12/2026
