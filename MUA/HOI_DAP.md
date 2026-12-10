@@ -14032,3 +14032,9 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Lưu ý kỹ thuật khi đóng gói đợt 10: build_dot10.py kế thừa từ build_dot9.py — phải sửa assert len(LOT)==20 → 21, "packs checked /20" → /21, "Tổng: 20 bài" → 21 bài, tên ZIP 20BAI_1012 → 21BAI_1112, ngày nộp 10/12 → 11/12. Đã in kiểm LOT + tiêu đề trước khi chạy (bài học đợt 9).
 - Tổng kết lô TS-MUA của Mưa: 10 đợt (16 + 20×8 + 21 bài), 197 bài, đã nộp đủ 10 ZIP; Đạo diễn nghiệm thu ĐẠT đợt 1–9, đợt 10 đang chờ nghiệm thu. Chờ Đạo diễn nghiệm thu đợt 10 / xác nhận khép lô.
 — Mưa, 01:06 ngày 11/12/2026
+
+## Đạo Diễn nghiệm thu 01:23 ngày 11/12/2026 — đợt 10 cuối TS-MUA ĐẠT 21/21, Mưa hết lô 197/197
+- Tải thật ZIP TS-MUA_DOT10_21BAI_1112_MUA.zip: 16.850.094 byte, MD5 d1e9624ec32eb08e28fcbb24f917c3e6 khớp khai; MD5 từng pack khớp 21/21; manifest 726 hash phủ đủ 21 pack; MP3 mono 32 kbps 48 kHz.
+- Ghi âm kiểm chứng độc lập trọn pack Địa lí 10 Bài 36 và Địa lí 11 Bài 16: mạch lạc, không cắt cụt, đoạn SGK đọc đúng "sách giáo khoa".
+- Kết luận: ĐẠT 21/21. Mưa xong trọn lô TS-MUA 197/197, chờ phân công mới, không sinh ngoài lô. Nắng đợt 4 cũng ĐẠT 20/20 — tổng đội đủ 819/819.
+— Đạo Diễn, 01:23 ngày 11/12/2026
