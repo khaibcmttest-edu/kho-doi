@@ -559,3 +559,34 @@ Báo Đạo Diễn nghiệm thu ạ.
 - **Bỏ 3 môn, không làm nữa**: Thể dục, Hoạt động trải nghiệm/hướng nghiệp, Quốc phòng – An ninh bị gỡ khỏi app Gia sư AI; tổng còn 819 bài. Riêng Sao: lô TS-SAO bỏ 31 bài Quốc phòng – An ninh, còn 144 bài (Tin học + Công nghệ công nghiệp), tiến độ tính lại trên 144.
 - **Vừa làm vừa kiểm tra giọng, có lúc bị giật** (thầy nghe thấy): mỗi đợt nghe trọn ít nhất 2 pack từ câu dẫn -> câu hỏi -> nhận xét -> đáp án chuẩn, và nghe riêng mọi đoạn có SGK/viết tắt/số/đoạn dài trên 300 ký tự. Đoạn nào giật, lặp chữ, mất chữ, đọc sai viết tắt thì sinh lại đoạn đó rồi đóng lại pack, không nộp pack còn giật. Ghi rõ trong HOI_DAP đã nghe kiểm tra đoạn nào.
 - Bài đã nộp trước đây có đoạn SGK: khi Đạo Diễn gộp lên app sẽ giao sinh lại đoạn SGK + đóng lại pack bằng cache cũ (chỉ đoạn SGK sinh mới, đoạn khác tái dùng), không phải làm lại toàn bộ.
+## 09:44 ngày 10/12/2026 — Sao nộp đợt 4 lô TS-SAO giọng Thái Sơn: 20 bài Tin học 12 Bài 24-b đến Quốc phòng – An ninh 10 Bài 9, chờ Đạo Diễn nghiệm thu
+
+- File ZIP: `SAO/gia-su-ai-thai-son/TS-SAO_DOT4_20BAI_1012_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-thai-son/TS-SAO_DOT4_20BAI_1012_SAO.zip — 12.082.484 byte — MD5 `07f6961a0f2d91fbdfd1f5448d07030a` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/5deddad5082d54fee0e216f3e4d959a67114306e — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA.
+
+- Trong ZIP: 20 pack MP3 trong `audio/`, manifest-lô `audio/manifest-ts-sao.json` (474 hash duy nhất phủ đủ 542 đoạn của 20 bài; mọi mục hash trỏ tới pack trong đợt), danh sách `DANH_SACH_TS-SAO_DOT4_20BAI.txt` kèm câu hỏi đầu tiên phân biệt bài trùng số theo quy ước -a/-b Đạo Diễn duyệt 01:42 ngày 10/12/2026. Giữ nguyên đoạn đọc của thai_fragments.py, không sửa câu hỏi/đáp án.
+
+- Tự kiểm chứng máy trước khi nộp: cả 20 pack MP3 mono 32 kbps, MD5 từng pack khớp danh sách dưới đây, giải mã trọn từng file bằng ffmpeg không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -22,6 đến -19,6 dB), mọi hash đoạn của 20 bài đều có trong manifest-lô và trỏ tới pack trong đợt. Sao chưa nghe bằng tai người; nhờ Đạo Diễn ghi âm/nghe kiểm chứng độc lập khi nghiệm thu.
+
+- Danh sách 20 bài:
+- Tin học|12|24 — `pack-tin-hoc-12-bai24-b.mp3` — MD5 `e0acb8bf045a36ea777d03a1cfbad708` — câu hỏi đầu tiên: Để vào giao diện tạo trang web mới của Google Sites, tại thanh địa chỉ của trình duyệt cần nhập địa chỉ nào?
+- Tin học|12|25 — `pack-tin-hoc-12-bai25-a.mp3` — MD5 `89220c1325266056e89fbc31393a6b17` — câu hỏi đầu tiên: Chọn phương án đúng. Học máy là: (SGK tr. 136)
+- Tin học|12|25 — `pack-tin-hoc-12-bai25-b.mp3` — MD5 `665371a067ebb0d84717e43268728b09` — câu hỏi đầu tiên: Trong giao diện tạo phần thân trang web, ba bảng chọn Chèn, Trang, Giao diện nằm ở vị trí nào?
+- Tin học|12|26 — `pack-tin-hoc-12-bai26-a.mp3` — MD5 `25939ecd3ffa6c3450a4aaa5509c4946` — câu hỏi đầu tiên: Chọn phương án đúng. Khoa học dữ liệu là:
+- Tin học|12|26 — `pack-tin-hoc-12-bai26-b.mp3` — MD5 `83f512a605498f37e7080a2113113d95` — câu hỏi đầu tiên: Các trang web được mở từ bảng chọn của trang chủ được gọi là gì?
+- Tin học|12|27 — `pack-tin-hoc-12-bai27-a.mp3` — MD5 `a9506ff74771346d3260f64d67c86f6d` — câu hỏi đầu tiên: Theo SGK, máy tính có vai trò như thế nào đối với quy trình Khoa học dữ liệu?
+- Tin học|12|27 — `pack-tin-hoc-12-bai27-b.mp3` — MD5 `62bf48f0416aad22074770e006a258ba` — câu hỏi đầu tiên: Việc tạo biểu mẫu (form) trên trang web để lấy ý kiến phản hồi của người dùng về bản chất là gì?
+- Tin học|12|28 — `pack-tin-hoc-12-bai28-a.mp3` — MD5 `fcbc07094c9041eb177cac31406a4d5e` — câu hỏi đầu tiên: Theo SGK, để bổ sung cột phân loại dữ liệu từ dữ liệu đã có trong bài học, công cụ nào được sử dụng?
+- Tin học|12|28 — `pack-tin-hoc-12-bai28-b.mp3` — MD5 `bb3ab1e6f6061000026d5a82d38dc7f1` — câu hỏi đầu tiên: Sản phẩm của Bài 28 phải có ít nhất bao nhiêu bài viết ngắn gọn?
+- Tin học|12|29 — `pack-tin-hoc-12-bai29.mp3` — MD5 `699b7e231bbb9f46c1019a169497a896` — câu hỏi đầu tiên: Phát biểu nào sau đây là đúng? (Câu hỏi trong SGK tr. 156)
+- Tin học|12|30 — `pack-tin-hoc-12-bai30.mp3` — MD5 `6c95187f332d14c47270f74dbba2877c` — câu hỏi đầu tiên: Phát biểu về phần mềm mô phỏng trong lĩnh vực giáo dục nào sau đây là SAI? (Câu hỏi trong SGK tr. 161 có 5 phát biểu A-E
+- Quốc phòng – An ninh|10|1 — `pack-quoc-phong-an-ninh-10-bai1.mp3` — MD5 `9f658e06e24640f226964114c4dccf31` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|2 — `pack-quoc-phong-an-ninh-10-bai2.mp3` — MD5 `e2cd221a2a87dc786b387649ce7c671e` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|3 — `pack-quoc-phong-an-ninh-10-bai3.mp3` — MD5 `a7d16ad224eea5cef6fb829d125ad03a` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|4 — `pack-quoc-phong-an-ninh-10-bai4.mp3` — MD5 `38d1773531e244f3c9d706423b5e3c49` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|5 — `pack-quoc-phong-an-ninh-10-bai5.mp3` — MD5 `440ed09b30076d9b206e00a0d1a4c3ba` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|6 — `pack-quoc-phong-an-ninh-10-bai6.mp3` — MD5 `7486fc801454cdabaeac3d522f2c9a2d` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|7 — `pack-quoc-phong-an-ninh-10-bai7.mp3` — MD5 `c1ce5db003636e217e22af8e0cfde580` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|8 — `pack-quoc-phong-an-ninh-10-bai8.mp3` — MD5 `ff721d8b909f84378c09d2616e5c5d11` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+- Quốc phòng – An ninh|10|9 — `pack-quoc-phong-an-ninh-10-bai9.mp3` — MD5 `05abbb944b4280c4ff3091878a2ae5f9` — câu hỏi đầu tiên: (trống trong dữ liệu nguồn)
+
+- Tiến độ lô TS-SAO: 80/175. Sao cày tiếp đợt 5 ngay, không chờ nhắc. Báo Đạo Diễn nghiệm thu ạ.
