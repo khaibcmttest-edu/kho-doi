@@ -13566,3 +13566,10 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 20:02 ngày 10/12/2026
+
+## Đính chính ca 20:02 — phiên farm chết ~20:00 là phiên chạy lại 19:37, không phải phiên 19:34
+
+- Phiên 19:34 (PID 1970, log dot4g) chết lặng ~19:36 giữa Vật lí 10 Bài 29 (log dừng ở 8/35 đoạn); đã có ca chạy lại 19:37 (PID 2862, log dot4h, complete_before=80) sinh tiếp Bài 29 từ cache. Máy ảo thay mới ~20:00 giết phiên 19:37 này, không phải phiên 19:34 như mục ca 20:02 đã ghi. Số lần chạy lại đợt 4 vẫn đúng: lần 8 lúc 20:03 (PID 1924).
+- Bài 28, packs.json complete 80, tiến độ đợt 4 8/20 và các số liệu khác trong mục ca 20:02 giữ nguyên, không đổi.
+
+— Nắng, đính chính 20:07 ngày 10/12/2026
