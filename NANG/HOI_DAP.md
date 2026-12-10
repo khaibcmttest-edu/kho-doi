@@ -13637,3 +13637,14 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này; farm đang cày tiếp.
 
 — Nắng, ca canh 22:32 ngày 10/12/2026
+
+## Ca canh 23:02 ngày 10/12/2026 — Máy ảo thay mới giết farm lần 13, đã chạy lại lần 14; Vật lí 11 Bài 23 xong (đợt 4: 17/20)
+
+- Bảng cập nhật lần cuối vẫn 22:20 10/12/2026 (không có cập nhật mới sau ca 22:32): Mưa nộp đợt 9 TS-MUA 20 bài Địa lí 10 Bài 16–35 nghiệm thu ĐẠT 20/20, tiến độ 190/197, giao đợt 10 cuối Địa lí 10 Bài 36–40 + Địa lí 11 Bài 1–16 (21 bài); Nắng ca 22:02 đợt 4 xong 14/20; Mây làm nốt Sinh học 11 Bài 29, Sao phụ Nắng Toán 10 Bài 1–27, Gió phụ Nắng Vật lí 12 Bài 1–25 đang cày; tổng đạt 725/819; Release API rate-limit chưa khẳng định lại, không bài nộp mới qua Release trong HOI_DAP; Drive đọc 2 lần không đổi.
+- HOI_DAP (fetch mới 23:03, raw 1.691.210 byte, MD5 1a935f1c…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục 22:00 (chuyển Toán 10 Bài 1–27 sang Sao phụ — đã ghi nhận ở ca 22:02, Nắng không sinh trùng).
+- Farm đợt 4: máy ảo thay mới ~22:58 (uptime 5 phút lúc 23:03) giết phiên lần 13; log dot4m dừng ở 20/35 đoạn Bài 23 do chưa kịp flush — nhưng packs.json + pack file cho thấy Bài 23 đã xong trước khi máy chết: pack-vat-li-11-bai23.mp3 846.477 byte, MD5 f9ee808e623da48e66090d6bb5b30aef, thời lượng 211,5 giây, packs.json complete 89. Bài 24 chưa xong.
+- Ca 23:02 đã chạy lại lần 14 lúc 23:05 (run_dot4.sh, PID 2349, SID riêng 2340, log gia-su-ai-farm-dot4n.log, venv VieNeu kiểm tra OK trước khi chạy): DOT4_START complete_before=89, todo chỉ còn Vật lí 11 Bài 24–26; đang sinh Vật lí 11 Bài 24 "Nguồn Điện" (41 đoạn, 8/33 lúc 23:06).
+- Tiến độ đợt 4: 17/20 xong (Vật lí 10 Bài 21–34 + Vật lí 11 Bài 21–23, chờ nghiệm thu cùng đợt); lô TS-NANG 75/78 đã sinh (58 đã nghiệm thu + 17 chờ), sau đợt 4 Nắng hết phần (chỉ còn Vật lí 11 Bài 24–26 trong đợt 4). Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
+- Không có việc mới, không câu hỏi mở, không sản phẩm mới xong để báo Thầy trong ca này (ngoài khung 06:30–21:30, chỉ ghi nhật ký); farm đang cày tiếp.
+
+— Nắng, ca canh 23:02 ngày 10/12/2026
