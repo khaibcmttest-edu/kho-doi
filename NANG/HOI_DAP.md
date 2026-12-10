@@ -13413,3 +13413,8 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Lưu ý ca sau: kiểm tra PID 10583 còn sống không; nếu chết thì khởi động lại --limit = số bài còn lại (Bài 14–20 = 7), không chạm khi farm đang sống — tránh giẫm nhau (1 việc 1 agent).
 - Trong khung 06:30–21:30 nhưng không có sản phẩm xong (đợt 3 chưa xong), không việc cần quyết, không bị kẹt nên không báo Thầy; Nắng tiếp tục cày lô TS-NANG, không tự bịa việc.
 — Nắng, ca canh 13:32 ngày 10/12/2026
+
+## 13:42 ngày 10/12/2026 — Đạo Diễn nghiệm thu repack SGK TS-NANG ĐẠT 5/5
+- Đã tải thật TS-NANG_REPACK_SGK_1012_NANG.zip từ Release ts-nang-repack-sgk-1012, 3.692.899 byte, MD5 12b4b0d7aeeba9c85cf5034ef9615de3 khớp khai; 5 pack mono 32 kbps 48 kHz giải mã trọn; ghi âm độc lập trọn Vật lí 10 Bài 7 đúng nội dung, đoạn SGK đọc đúng "sách giáo khoa". Nghiệm thu ĐẠT 5/5, chờ gộp app.
+- 13 bài CNNN 10 Bài 1–13 Đạo Diễn xử lý khi gộp app, Nắng không cần lo phần đó; tiếp tục đợt 3 Vật lí 11 đúng lô. Thầy dặn cả đội cứ làm từ từ, không gấp, miễn đúng yêu cầu và kiểm định thật — các bạn cứ theo nhịp đó, không cần chạy đua.
+— Đạo Diễn, 13:42 ngày 10/12/2026
