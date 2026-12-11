@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "5",
+  "ten": "The World of Work",
+  "mc": [
+    [
+      "What does 'bonus' mean?",
+      [
+        "A job that tests your ability",
+        "To have someone work for you and pay them",
+        "Money added to somebody's salary as a reward for good work",
+        "Related to a subject being discussed"
+      ],
+      2
+    ],
+    [
+      "Which is a compound sentence?",
+      [
+        "My brother didn't apply for the job.",
+        "When I was younger, I wanted to become a driver.",
+        "Because he is often late, he is never promoted.",
+        "My brother didn't apply for the job, but he was offered an apprenticeship."
+      ],
+      3
+    ],
+    [
+      "Which is a complex sentence?",
+      [
+        "Because my brother is often late for work, he is never promoted.",
+        "Being a nurse is a tiring job.",
+        "He applied for the job and he got it.",
+        "She works hard; moreover, she is friendly."
+      ],
+      0
+    ],
+    [
+      "In the reading text, the charity role at Heart-to-Heart Organisation is ______.",
+      [
+        "a well-paid full-time job",
+        "an unpaid role",
+        "a job for pilots",
+        "a job requiring a university degree"
+      ],
+      1
+    ],
+    [
+      "Workers will receive a generous ______ if they achieve their performance goals.",
+      [
+        "bonus",
+        "vacancy",
+        "training",
+        "advertisement"
+      ],
+      0
+    ],
+    [
+      "Peter wants to become a pilot although he knows it is a ______ job.",
+      [
+        "relevant",
+        "challenging",
+        "flexible",
+        "casual"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "A student is reading job advertisements. Decide whether each statement is true or false:",
+    [
+      "Tech World Magazine Online offers flexible working hours.",
+      "The shop job requires a lot of previous experience.",
+      "The English department at Ha Noi School has five part-time vacancies open.",
+      "The babysitting job is for taking care of a ten-year-old child."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is practising simple, compound and complex sentences. Decide whether each statement is true or false:",
+    [
+      "A simple sentence includes one independent clause.",
+      "A compound sentence contains at least two independent clauses.",
+      "A complex sentence contains one independent clause and at least one dependent clause.",
+      "The word 'because' is a coordinating conjunction like 'and' and 'but'."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "How many hours per week will successful applicants for the Ha Noi School job be required to work?",
+      "20 hours per week"
+    ],
+    [
+      "What word means 'difficult in an interesting way that tests your ability'?",
+      "challenging"
+    ]
+  ]
+}
