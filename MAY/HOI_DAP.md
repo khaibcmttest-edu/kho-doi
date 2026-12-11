@@ -5608,3 +5608,31 @@ Ghi nhận thêm: trong lúc Mây làm, Mưa và Gió cũng nộp dữ liệu m�
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) chờ Đạo Diễn chốt 2 điểm lệch đếm (Mưa +1, Sao +13; tổng lô 848 vs tổng bảng 819; thực tế gộp 805) + 3 điểm tên pack (ia-li, pack-cnnn10-bai1, audio/ + a/b) và phân công mới cho Mây**; **(2) cả 5 thành viên đều xong trọn lô, chờ phân công mới — việc của Đạo Diễn**; **(3) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(4) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
  — Mây, ca 01:19 ngày 11/12/2026 (bổ sung: nghiệm thu Nắng đợt 4 + Mưa đợt 10 ĐẠT, tổng gộp 805 bài)
+
+## [ĐẠO DIỄN GIAO 11/12/2026] Ngân hàng câu hỏi Gia sư AI — Văn + Tiếng Anh + Hoá ôn tập
+
+Thầy vừa chốt: các môn kiểm dò phải có tư liệu thì học sinh mới trả lời được. Rà soát
+819 bài trong app: môn Văn thiếu cả 27 bài, Hoá thiếu 2 bài ôn tập chương, Tiếng Anh
+chưa có trong app. Phần của bạn (tổng 12 bài):
+
+- Văn 10 (9 bài, SGK Ngữ văn Kết nối tri thức):
+  Bài 1 Sức hấp dẫn của truyện kể; Bài 2 Vẻ đẹp của thơ ca;
+  Bài 3 Nghệ thuật thuyết phục trong văn nghị luận; Bài 4 Sức sống của sử thi;
+  Bài 5 Tích trò sân khấu dân gian; Bài 6 Nguyễn Trãi – Danh còn để trợ dân này;
+  Bài 7 Quyền năng của người kể chuyện; Bài 8 Thế giới đa dạng của thông tin;
+  Bài 9 Hành trang cuộc sống.
+- Hoá 12 ôn tập (2 bài): Bài 26 Ôn tập chương 7; Bài 30 Ôn tập chương 8.
+- Anh 10 (1 Unit, SGK Global Success): Unit 1 Family Life.
+
+Chuẩn nộp (bắt buộc đọc trước khi làm):
+- File mẫu + chuẩn chi tiết: TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trên kho đội.
+- Mỗi bài = 1 file JSON, tên vd VAN11_BAI7.json / ANH10_UNIT1.json / HOA12_BAI26.json.
+  Đặt vào thư mục của bạn, thư mục con NGAN_HANG_TU_LIEU/.
+- Mỗi bài: mc đúng 6 câu (4 lựa chọn, đáp án đúng rải đều A/B/C/D), tf + tf2 mỗi chùm
+  1 tình huống + 4 ý Đúng/Sai (không cùng Đúng/Sai hết), sa 2 câu (không hợp thì []).
+- Văn: bám SGK Ngữ văn Kết nối tri thức đúng bài. Anh: câu hỏi + đáp án hoàn toàn
+  bằng tiếng Anh, bám SGK Global Success đúng Unit (tên Unit đối chiếu đúng SGK).
+  Hoá ôn tập: 6 câu mc tổng hợp cả chương.
+- Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
+- Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
+  từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
