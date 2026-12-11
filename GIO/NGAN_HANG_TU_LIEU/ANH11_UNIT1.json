@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "1",
+  "ten": "A Long and Healthy Life",
+  "mc": [
+    [
+      "A ______ diet includes different kinds of food in the right amounts.",
+      [
+        "balanced",
+        "junk",
+        "salty",
+        "instant"
+      ],
+      0
+    ],
+    [
+      "She has done yoga ______ 2020.",
+      [
+        "for",
+        "since",
+        "from",
+        "at"
+      ],
+      1
+    ],
+    [
+      "Yesterday, my grandfather ______ for a walk in the park.",
+      [
+        "goes",
+        "has go",
+        "went",
+        "going"
+      ],
+      2
+    ],
+    [
+      "The length of time that a person or animal lives is their ______.",
+      [
+        "lifestyle.",
+        "diet.",
+        "habit.",
+        "lifespan."
+      ],
+      3
+    ],
+    [
+      "They have lived in this village ______ twenty years.",
+      [
+        "since",
+        "for",
+        "from",
+        "at"
+      ],
+      1
+    ],
+    [
+      "Food that is high in sugar, salt and fat but low in nutrients is often called ______.",
+      [
+        "fresh food.",
+        "home-cooked food.",
+        "junk food.",
+        "organic food."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Mai wants to live a long and healthy life. She exercises every morning, eats vegetables and fruit, sleeps early and rarely eats junk food. Decide whether each statement is true or false:",
+    [
+      "Regular exercise is part of Mai's healthy habits.",
+      "Mai often eats junk food.",
+      "Eating vegetables and fruit is good for health.",
+      "Sleeping early is one of Mai's habits."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "tf2": [
+    "Mr Ba is eighty years old and still active. He walks every day, eats a balanced diet and has never smoked. Decide whether each statement is true or false:",
+    [
+      "Mr Ba is still active at the age of eighty.",
+      "Mr Ba smokes every day.",
+      "Walking every day helps Mr Ba stay fit.",
+      "A balanced diet is part of Mr Ba's lifestyle."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Complete with 'since' or 'for': She has studied English ______ three years.",
+      "for"
+    ],
+    [
+      "What word means a substance in food that the body needs to stay healthy?",
+      "nutrient"
+    ]
+  ]
+}
