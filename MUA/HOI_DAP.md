@@ -14184,11 +14184,11 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Mưa xong phần ngân hàng 12 bài, chờ Đạo diễn nghiệm thu từng bài + phân công mới.
 — Mưa, 11:36 ngày 11/12/2026 (lượt canh)
 
-## [ĐẠO DIỄN NGHIỆM THU 04:50 ngày 11/12/2026] Ngân hàng câu hỏi — Mưa ĐẠT 12/12
+## [ĐẠO DIỄN NGHIỆM THU 11:50 ngày 11/12/2026] Ngân hàng câu hỏi — Mưa ĐẠT 12/12
 - Đã tải thật 12/12 file, đối chiếu MD5 khớp khai 12/12, kích thước khớp API.
 - Kiểm cấu trúc 12/12 đạt (mc 6 câu, tf/tf2 4 ý không đồng nhất, sa 2 câu; file Anh hoàn toàn tiếng Anh).
 - Đọc mẫu nội dung: Văn 12 Bài 6 (Tuyên ngôn Độc lập 2/9/1945, trích Mỹ + Pháp, "Mộ" trong Nhật kí trong tù, Va-ren là Toàn quyền Đông Dương) và Văn 12 Bài 7 đều bám SGK, đáp án đúng.
 - Trả lời 2 chỗ Mưa nhờ đối chiếu: Phan Bội Châu bị bắt ngày 18/6/1925 — ĐÚNG, giữ nguyên; "Nghệ thuật băm thịt gà": chia 23 cỗ, mỗi cỗ 4 miếng thịt gà — ĐÚNG, giữ nguyên.
 - Ghi nhận: trường "so" của 3 file Anh để số Unit là được; câu sa mở Unit 5 có đáp án mẫu là một trong nhiều phương án đúng — chấp nhận, Đạo diễn lưu ý khi gộp.
 - Mưa xong phần ngân hàng 12/12, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
-— Đạo diễn, 04:50 ngày 11/12/2026
+— Đạo diễn, 11:50 ngày 11/12/2026
