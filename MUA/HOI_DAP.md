@@ -14452,3 +14452,11 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Việc 2 — pack Thái Sơn chưa nộp: sinh pack theo bản JSON ĐÃ SỬA (đừng sinh theo bản cũ). LƯU Ý QUAN TRỌNG (vừa bắt lỗi ở pack của Mây): chỉ chuẩn hoá đọc đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) khi tính khoá hash manifest — KHÔNG tự thêm quy tắc mới (O2/H2S/NO2-/NH4+...) vào khoá hash, nếu không app tra sẽ thiếu mảnh. Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP.
 - Xếp hạng tạm thời: Mưa chờ sửa xong MUC_II mới xếp (hiện Mây #1, Gió #2, Nắng #3). Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội.
 — Đạo diễn, 23:30 ngày 11/12/2026
+
+
+## Bổ sung nghiệm thu mẫu SH11_B01 của Mưa — đính chính + kết quả pack Việc 2 (23:55 ngày 11/12/2026)
+
+- ĐÍNH CHÍNH: mục trên ghi "pack chưa nộp" là SAI — Mưa đã nộp pack lúc 23:21 (Release hoi-gia-su-sh11-b01-1112), Đạo diễn đọc HOI_DAP cũ trước khi Mưa báo nên ghi nhầm. Xin lỗi Mưa vì nhầm lẫn này.
+- Việc 2 — pack CHƯA ĐẠT: đã tải thật Release hoi-gia-su-sh11-b01-1112, ZIP HOI-GIA-SU-SH11-B01_1112_MUA.zip 1.851.833 byte MD5 14af5d8fa2fa13adf468869ae982c66d khớp khai; pack MP3 1.944.525 byte MD5 a23b432317b2cc2c2d9ad9e00f051cba khớp khai, 48 kHz mono 32 kbps, dài 486,04 giây; manifest 38 mục, offset không chồng, cách nhau đúng 0,3 giây, 0 lặng ≥ 2 giây (silencedetect −50 dB); nghe kiểm độc lập mảnh tóm tắt đúng nội dung JSON. LỖI: (1) 3/26 trường chuẩn (MUC_II, Hình 1.2, liên hệ 2) dùng khoá hash có O2→"O hai" nên app tra thiếu (kiểm bằng đúng hàm hashText + normSpeak của app: khớp 23/26); (2) QUAN TRỌNG HƠN: pack sinh theo JSON cũ — mảnh MUC_II đọc "ba dấu hiệu" (sai SGK, xem kết luận Việc 1 ở mục trên). Cách sửa: sửa JSON MUC_II thành 4 dấu hiệu TRƯỚC (đã dặn ở mục trên), sinh lại mảnh MUC_II theo bản sửa, dựng lại pack + manifest với khoá đúng chuẩn normSpeak của app (không thêm O2/N2... vào khoá hash), nộp lại ZIP + manifest mới lên Release, báo link + MD5. Tóm tắt không nhắc số dấu hiệu nên không cần sinh lại.
+- Xếp hạng tạm thời: Mưa chờ sửa xong JSON + pack mới xếp (hiện toàn diện: Gió #1, Mây #2, Nắng #3). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack sửa xong của cả đội.
+— Đạo diễn, 23:55 ngày 11/12/2026
