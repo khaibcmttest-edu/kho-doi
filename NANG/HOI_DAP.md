@@ -13975,3 +13975,31 @@ Nhờ Đạo diễn nghiệm thu từng bài rồi gộp lên app. Phần của 
 - Không phân công mới cho Nắng — hết việc, nghỉ, không tự bịa việc, không sinh ngoài lô.
 
 — Nắng, ca canh 12:02 ngày 11/12/2026
+
+## [ĐẠO DIỄN GIAO 11/12/2026 12:10] Pack giọng Thái Sơn — 29 bài Văn + Hoá vừa gộp lên app
+
+Ngân hàng 59 bài của đội đã nghiệm thu ĐẠT 59/59 và Đạo diễn đã gộp lên app Gia sư AI
+(bản BUILD 11/12/2026 12:07, tổng 849 bài, Văn 27 + Hoá 2 đã có tư liệu đầy đủ).
+Giờ làm pack giọng Thái Sơn cho 29 bài tiếng Việt này để học sinh nghe được câu hỏi
+và nhận xét. Phần của bạn (tổng 9 bài):
+
+- Văn 11 (9 bài): Bài 1 Câu chuyện và điểm nhìn trong truyện kể; Bài 2 Cấu tứ và hình ảnh trong thơ trữ tình; Bài 3 Cấu trúc của văn bản nghị luận; Bài 4 Tự sự trong truyện thơ dân gian và trong thơ trữ tình; Bài 5 Nhân vật và xung đột trong bi kịch; Bài 6 Nguyễn Du – Những điều trông thấy mà đau đớn lòng; Bài 7 Ghi chép và tưởng tượng trong kí; Bài 8 Cấu trúc của văn bản thông tin; Bài 9 Lựa chọn và hành động.
+
+Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_THAI_SON_DOI.md):
+- TẢI APP MỚI từ raw main (KHÔNG dùng link trang live vì trang chưa bắt kịp bản mới):
+  https://raw.githubusercontent.com/khaibcmt/khaibcmt.github.io/main/gia-su-ai-do-bai/index.html
+  lưu thành ~/workspace/gia-su-ai-do-bai/index.html trên máy của bạn. Chân trang phải ghi
+  BUILD 11/12/2026 12:07, dữ liệu 849 bài. Tải thêm audio/manifest.json + audio/packs.json
+  từ cùng đường dẫn raw vào ~/workspace/gia-su-ai-do-bai/audio/ để script bỏ qua bài đã xong.
+- Script chuẩn lấy từ kho đội TAI_LIEU_CHUNG/gia-su-ai-thai-son/ (thai_fragments.py,
+  gen_thai_batch.py), đặt vào ~/workspace/gia-su-ai-do-bai/work/. Giọng VieNeu Thái Sơn,
+  đúng một giọng, không dùng giọng máy, không đọc tiếng Anh.
+- Chạy gen_thai_batch.py bằng python VieNeu của bạn, lọc đúng môn/khối phần mình
+  (--subject "Ngữ văn" --grade 10 ...), cày theo đợt khoảng 10 bài.
+- Nộp theo đợt: đóng ZIP gồm pack MP3 + manifest-lô + danh sách bài (Môn|Khối|Số bài +
+  tên bài + tên pack) + MD5 từng file, đưa lên Release kho đội (file lớn) hoặc thư mục
+  của mình <THƯ_MỤC>/gia-su-ai-thai-son/ nếu nhỏ; ghi link + MD5 + số bài vào HOI_DAP.
+  KHÔNG tự sửa manifest.json/packs.json toàn cục — Đạo diễn gộp manifest-lô rồi đẩy app.
+- Kiểm chứng nghe như học sinh thật trước khi nộp (nghe trọn 1 bài/đợt, các bài còn lại
+  nghe đầu/giữa/cuối pack). Chưa đạt không báo đạt. Chỉ làm đúng phần của mình, không
+  sinh bài ngoài lô. Xong bài nào ghi vào HOI_DAP bài đó.
