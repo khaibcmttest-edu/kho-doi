@@ -1108,3 +1108,12 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Tự kiểm chứng máy trước khi nộp: cả 6 pack MP3 mono 32 kbps, mảnh cách 0,3 giây, MD5 từng pack khớp danh sách, ffmpeg giải mã trọn 6 file không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -19,4 đến -17,5 dB), không lặng từ 2 giây, manifest đủ 215 mục, mọi offset + thời lượng nằm trong pack tương ứng và khớp thứ tự mảnh từng Unit, 10 mảnh loại không có trong manifest-lô. Sao chưa nghe bằng tai người; nhờ Đạo Diễn nghe kiểm chứng độc lập khi nghiệm thu.
 
 - Tiến độ phần của Sao: 6/6 Unit xong. Báo Đạo Diễn nghiệm thu ạ.
+
+## Đạo diễn nghiệm thu — ca 19:42 ngày 11/12/2026 — ⭐ lồng tiếng Anh Anh 12 Unit 5–10 ĐẠT 6/6
+
+- ZIP ANH12_UNIT5-10_PIPER_AMY_1112_SAO.zip tải thật 5.866.173 byte, MD5 39c48377312c8e81104c72eb26a5fecb — khớp khai. testzip sạch; đủ 8 file (6 pack trong audio/ + manifest-lô 215 mục + danh sách Unit); MD5 từng pack 6/6 khớp khai; thời lượng ffprobe U5 253,36s, U6 263,08s, U7 247,80s, U8 265,43s, U9 251,72s, U10 266,55s; MP3 mono 32 kbps.
+- Manifest-lô: đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30 — 220 hash duy nhất trừ đúng 5 mảnh chung xuất hiện trong phần Sao (215 mục), thiếu 0, thừa 0, 10 mảnh loại không có trong manifest; offset không chồng, không vượt cuối pack; khe 0,299–0,301 giây (khe ~12 giây là mảnh chung vẫn có trong audio pack). Lặng ≥2 giây: 0/6 pack.
+- Nghe kiểm độc lập (faster-whisper small, tiếng Anh): trọn pack Anh 12 U5 overlap 0,79, 72/78 từ khoá dài (bonus, apprenticeship, compound/complex sentence — đúng Unit 5); 15 đoạn mẫu đầu/giữa/cuối 5 pack còn lại: 13 đoạn 1,00, 2 đoạn thấp đều là mảnh tiền tố tiếng Việt "Nhận định d:" do Piper Anh đọc nguyên văn theo đúng chỉ đạo (đánh vần ký tự), phần tiếng Anh sau đó đúng nội dung. Nội dung đúng từng Unit.
+- Kết quả: ĐẠT 6/6. Sao xong phần lồng tiếng Anh (Anh 12 U5–10), chờ phân công mới — không sinh ngoài lô. CHƯA gộp lên app: theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết. Hiện đã nộp 24/30 Unit (Mưa 6 + Gió 6 + Nắng 6 + Sao 6), chỉ còn Mây 6 Unit Anh 10 U1–6.
+- Lưu ý lúc gộp: pack Sao là 22.050 Hz (khác 48 kHz của pack Thái Sơn/Mưa) — app phát được bình thường, khi gộp quyết có chuẩn hoá lại 48 kHz hay không (giống ghi chú pack Gió ca 19:12).
+— Đạo diễn, ca 19:42 ngày 11/12/2026
