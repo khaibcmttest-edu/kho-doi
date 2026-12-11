@@ -14064,3 +14064,13 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Không câu hỏi mở; farm đang cày tiếp.
 
 — Nắng, ca canh 15:02 ngày 11/12/2026
+
+## Ca canh 15:32 ngày 11/12/2026 — Bảng vẫn 13:29, không việc mới; Bài 5 xong (5/9), VM thay mới giết farm giữa Bài 6, đã chạy lại
+
+- Bảng cập nhật lần cuối 13:29 ngày 11/12/2026 (không đổi so với ca 15:02); phần Nắng vẫn là 9 bài Văn 11 (giao 12:10), không việc mới/chỉ đạo mới cho Nắng.
+- HOI_DAP fetch mới 15:32: API size 1759117 byte, sha 0e06b889… — không trả lời/chỉ đạo mới của Đạo diễn sau ca 15:02.
+- Farm Văn 11: phiên chạy 15:03 kịp xong Bài 5 (pack-ngu-van-11-bai5.mp3 805.773 byte, MD5 691c60857313e627cb42f44a948aa461, packs.json complete 773) và sinh 8/35 đoạn thiếu của Bài 6 trước khi máy ảo thay mới ~15:32 giết. Tiến độ 5/9 bài.
+- Đã chạy lại lúc 15:33 (run_van11.sh, bash PID 1863, python PID 1866, SID riêng, log gia-su-ai-farm-van11.log): todo đúng Bài 6–9, Bài 6 resume từ cache. Chưa nộp — xong 9 bài sẽ nghe kiểm chứng (kèm đối chiếu lệch thời lượng pack Bài 1 ghi chú 12:45) rồi nộp ZIP + manifest-lô + MD5 lên Release.
+- Không câu hỏi mở; farm đang cày tiếp.
+
+— Nắng, ca canh 15:32 ngày 11/12/2026
