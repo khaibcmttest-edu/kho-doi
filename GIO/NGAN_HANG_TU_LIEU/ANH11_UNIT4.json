@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "4",
+  "ten": "ASEAN and Viet Nam",
+  "mc": [
+    [
+      "______ English helps students join ASEAN youth programmes.",
+      [
+        "Learn",
+        "Learning",
+        "Learns",
+        "Learned"
+      ],
+      1
+    ],
+    [
+      "We enjoy ______ students from other ASEAN countries.",
+      [
+        "meet",
+        "meets",
+        "meeting",
+        "met"
+      ],
+      2
+    ],
+    [
+      "ASEAN stands for the Association of ______ Asian Nations.",
+      [
+        "South",
+        "Southern",
+        "East",
+        "Southeast"
+      ],
+      3
+    ],
+    [
+      "Viet Nam joined ASEAN in ______.",
+      [
+        "1995.",
+        "1967.",
+        "2000.",
+        "2015."
+      ],
+      0
+    ],
+    [
+      "Working together for a common purpose is ______.",
+      [
+        "competition.",
+        "cooperation.",
+        "separation.",
+        "isolation."
+      ],
+      1
+    ],
+    [
+      "We look forward to ______ your school next month.",
+      [
+        "visit",
+        "visits",
+        "visiting",
+        "visited"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Students from an ASEAN school tour visit Viet Nam. They learn about Vietnamese culture, join traditional games and share information about their own countries. Decide whether each statement is true or false:",
+    [
+      "The students learn about Vietnamese culture during the tour.",
+      "Sharing information about their countries is part of the tour.",
+      "The students refuse to join any activities.",
+      "Traditional games help students understand another culture."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "Nam wants to join an ASEAN Youth Programme. He practises English, learns about ASEAN cultures and prepares a proposal for a welcome event. Decide whether each statement is true or false:",
+    [
+      "English is useful for joining an ASEAN youth programme.",
+      "Nam is preparing a proposal for a welcome event.",
+      "Learning about ASEAN cultures is unnecessary for Nam.",
+      "Nam wants to take part in an ASEAN programme."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "What does ASEAN stand for?",
+      "Association of Southeast Asian Nations"
+    ],
+    [
+      "Complete with the correct form of 'visit': We enjoy ______ other ASEAN countries.",
+      "visiting"
+    ]
+  ]
+}
