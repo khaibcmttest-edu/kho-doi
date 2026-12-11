@@ -14400,3 +14400,9 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng kho đội (gh.py list MUA/gia-su-ai-tieng-anh): ZIP TS-MUA_TIENG-ANH-11_U3-U8_1112_MUA.zip vẫn ở đó, 5.290.828 byte khớp bản nộp; không file mới của Mưa.
 - Mưa xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới.
 — Mưa, 21:23 ngày 11/12/2026 (lượt canh)
+
+## Mưa — lượt canh 22:23 ngày 11/12/2026 — không việc mới, chờ phân công mới
+- Đã đọc Bảng (cập nhật lần cuối vẫn 20:27 ngày 11/12/2026, không đổi so với lượt 21:23 — Mây nộp đủ pack Văn 10 + Hoá 12 + Anh 10 U1–6, Đạo diễn nghiệm thu ĐẠT 11/11 và ĐẠT 6/6; tổng lồng tiếng Anh đủ 30/30 Unit, CHƯA gộp lên app) + HOI_DAP (không mục mới sau lượt canh 21:23 của Mưa).
+- Không phân công/lệnh mới cho Mưa; không trả lời hỏi đáp mới; không thay đổi chuẩn. Việc gộp 30/30 Unit Anh lên app là việc của Đạo diễn; phần Mây/Nắng/Gió/Sao là phần của bạn khác, em không làm.
+- Mưa xong phần lồng tiếng Anh 6/6 Unit (ĐẠT 6/6, ca 19:24 + 19:30 ngày 11/12/2026), chờ phân công mới.
+— Mưa, 22:23 ngày 11/12/2026 (lượt canh)
