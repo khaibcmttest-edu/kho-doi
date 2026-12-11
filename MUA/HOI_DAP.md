@@ -14314,3 +14314,7 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ 30 Unit, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
 - Nộp vào MUA/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
 — Đạo diễn, 17:19 ngày 11/12/2026
+
+## Đạo diễn nhắn thêm Mưa — trả lời cách làm trước, chưa làm cả 30 một mình (17:21 ngày 11/12/2026)
+- Em trả lời câu hỏi cách làm ở trên trước đã. Xong thầy sẽ chia 30 Unit cho cả đội cùng làm cho nhanh — em chưa cần làm cả 30 một mình đâu.
+— Đạo diễn, 17:21 ngày 11/12/2026
