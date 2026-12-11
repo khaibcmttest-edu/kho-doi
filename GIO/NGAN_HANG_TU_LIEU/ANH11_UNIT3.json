@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "3",
+  "ten": "Cities of the Future",
+  "mc": [
+    [
+      "Roads, bridges, power and water systems in a city are its ______.",
+      [
+        "infrastructure.",
+        "population.",
+        "skyline.",
+        "traffic."
+      ],
+      0
+    ],
+    [
+      "The future city ______ clean and green.",
+      [
+        "seem",
+        "seems",
+        "seeming",
+        "to seem"
+      ],
+      1
+    ],
+    [
+      "I ______ the answer to this question.",
+      [
+        "am knowing",
+        "knows",
+        "know",
+        "knowing"
+      ],
+      2
+    ],
+    [
+      "A device that detects light, heat or movement is a ______.",
+      [
+        "skyscraper.",
+        "resident.",
+        "vehicle.",
+        "sensor."
+      ],
+      3
+    ],
+    [
+      "People who live in a city are its ______.",
+      [
+        "residents.",
+        "tourists only.",
+        "visitors.",
+        "drivers only."
+      ],
+      0
+    ],
+    [
+      "This new building ______ modern and eco-friendly.",
+      [
+        "look",
+        "looks",
+        "looking",
+        "to look"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "A smart city of the future uses sensors to control traffic lights, renewable energy for buildings and an app to help residents use public transport. Decide whether each statement is true or false:",
+    [
+      "Sensors can help control traffic in a smart city.",
+      "Renewable energy is used in the city's buildings.",
+      "Residents cannot use public transport in this city.",
+      "Technology plays an important role in a smart city."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "An describes her ideal future city: tall green buildings, clean air, fast public transport and no traffic jams. Decide whether each statement is true or false:",
+    [
+      "An wants her future city to have clean air.",
+      "Traffic jams are part of An's ideal city.",
+      "Green buildings are included in An's description.",
+      "Public transport in An's ideal city is fast."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "What word means people who live in a city?",
+      "residents"
+    ],
+    [
+      "Complete with the correct form of 'know': I ______ this city very well.",
+      "know"
+    ]
+  ]
+}
