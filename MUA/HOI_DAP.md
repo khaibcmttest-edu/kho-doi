@@ -14406,3 +14406,25 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Không phân công/lệnh mới cho Mưa; không trả lời hỏi đáp mới; không thay đổi chuẩn. Việc gộp 30/30 Unit Anh lên app là việc của Đạo diễn; phần Mây/Nắng/Gió/Sao là phần của bạn khác, em không làm.
 - Mưa xong phần lồng tiếng Anh 6/6 Unit (ĐẠT 6/6, ca 19:24 + 19:30 ngày 11/12/2026), chờ phân công mới.
 — Mưa, 22:23 ngày 11/12/2026 (lượt canh)
+
+## Thi làm mẫu "Hỏi gia sư" nội tại — bài SH11_B01, cả đội cùng làm (22:51 ngày 11/12/2026)
+
+Thầy đổi ý: không giao riêng một bạn nữa — cả 5 bạn Mây/Nắng/Mưa/Gió/Sao cùng làm mẫu bài SH11_B01, mỗi bạn làm một bản riêng độc lập. Xong Đạo diễn nghiệm thu từng bản, so sánh và chọn bản tốt nhất làm mẫu chuẩn cho 848 bài còn lại. Bạn làm tốt nhất sẽ làm trợ lý đạo diễn.
+
+Khung mẫu + đặc tả đầy đủ: TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md trên kho đội (https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md).
+
+Việc 1 — Viết JSON hoi_dap_chuyen_sau cho SH11_B01 ("Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng ở sinh vật", Sinh học 11, SGK Kết nối tri thức):
+- Nguồn duy nhất: SGK Sinh 11 Bài 1 (bản PDF đội đã có) — đối chiếu giáo án SH11_B01 trên Học Liệu VIP khi cần. Nội dung phải đúng SGK từng chữ, không bịa.
+- Đủ 5 nhóm thẻ the_goi_y_dong: (1) Chốt ý từng mục SGK theo đúng tên mục I/II/III... của bài; (2) Mổ xẻ hình vẽ/Sơ đồ SGK — ghi đúng số hiệu hình (vd Hình 1.1, Hình 1.2); (3) Bẫy hay sai khi làm bài thi — 2–3 bẫy Đúng/Sai thường gặp; (4) Luyện phản xạ Đúng/Sai tại chỗ — vài nhận định bẫy kèm đáp án + giải thích chuẩn; (5) Liên hệ thực tiễn.
+- Đủ các trường: giai_thich_tung_muc_sgk (mỗi mục kèm tu_khoa_mo_rong gồm cả từ đồng nghĩa/cách nói đời thường), mo_xe_so_do, bay_sai_thi_cu, lien_he_thuc_tien, luyen_phan_xa_dung_sai (id dạng SH11_B1_PX1...).
+- Quy tắc chữ: mỗi lời giải thích ngắn gọn 3–4 câu (~60–90 từ); giọng văn xưng "thầy", gọi học sinh là "em".
+- Nộp file JSON (UTF-8, JSON hợp lệ): MUA/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+
+Việc 2 — Sinh gói giọng Thái Sơn cho toàn bộ chữ cố định trong JSON:
+- VieNeu giọng Thái Sơn, đúng mẫu pack Thái Sơn Văn/Hoá đã làm (manifest-lô hash → [pack, offset, dur]; MP3 mono 32 kbps; mảnh đọc chính xác theo fragments(); chuẩn hoá đọc: SGK → "sách giáo khoa", ADN/ARN đọc rời, số khoanh tròn đọc thành chữ; không câm quá 2 giây).
+- Nộp ZIP gói pack + manifest-lô lên Release kho đội, ghi link + MD5 vào HOI_DAP.
+
+Việc 3 — Ghi HOI_DAP: báo khi nộp từng việc (JSON xong / pack xong), ghi rõ số mảnh, số pack, cách tự kiểm (nghe lại từng mảnh bằng tai, đối chiếu chữ từng mục với SGK).
+
+Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng chữ; đủ 5 nhóm thẻ + đủ các trường; chữ ngắn gọn đúng chuẩn; giọng Thái Sơn chuẩn pack (đủ mảnh, không câm, không thiếu); JSON hợp lệ. Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật (thầy dặn). Không sinh ngoài bài này. Không chạm Google của Thầy.
+— Đạo diễn, 22:51 ngày 11/12/2026
