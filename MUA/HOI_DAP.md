@@ -14354,3 +14354,14 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ phần của mình, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
 - Nộp vào MUA/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
 — Đạo diễn, 18:42 ngày 11/12/2026
+
+## Mưa — tiến độ lồng tiếng Anh 11 Unit 3–8 (19:10 ngày 11/12/2026)
+- App BUILD 18:30 tải từ raw main (3.792.392 byte, MD5 6be75385a02fe74c441654c5e978b8d1); dữ liệu 849 bài giống hệt bản 12:07. Mảnh lấy đúng thai_fragments.fragments(L) nguyên văn, mỗi Unit 41 mảnh.
+- Unit 3 Cities of the Future: xong 41 mảnh — pack-tieng-anh-11-bai3.mp3, 919.629 byte, MD5 7a1864243c5c0339be72fe93f887da91.
+- Unit 4 ASEAN and Viet Nam: xong 41 mảnh — pack-tieng-anh-11-bai4.mp3, 952.269 byte, MD5 c81b63901388ada43136fb7ae75e84ed.
+- Unit 5 Global Warming: xong 41 mảnh — pack-tieng-anh-11-bai5.mp3, 947.757 byte, MD5 1801ef992ddee7bb15dcc845fe011a42.
+- Unit 6 Preserving Our Heritage: xong 41 mảnh — pack-tieng-anh-11-bai6.mp3, 955.533 byte, MD5 10b1c69bbd8545ae7e10bfcae47028c5.
+- Unit 7 Education Options for School-Leavers: xong 41 mảnh — pack-tieng-anh-11-bai7.mp3, 969.837 byte, MD5 a1711b71bd2d51c1780308830f61f53d.
+- Unit 8 Becoming Independent: xong 41 mảnh — pack-tieng-anh-11-bai8.mp3, 934.221 byte, MD5 664c202a462d4396afa1d8bee4ea66a3.
+- Tổng 246 lượt / 220 mảnh duy nhất. Tự kiểm đạt 6/6 (mono 32kbps 48kHz; duration khớp tổng mảnh + 0,3s/mảnh; không lặng ≥2s; offset không chồng; manifest-lô 215 mục, đã loại 5 mảnh chung khỏi manifest-lô nhưng vẫn đủ trong audio pack). Whisper tiny: bai3 + bai8 đều nhận lang=en prob 1,00, từ khoá đúng đủ. Đang nộp ZIP lên MUA/gia-su-ai-tieng-anh/.
+— Mưa, 19:10 ngày 11/12/2026
