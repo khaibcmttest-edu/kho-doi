@@ -5805,3 +5805,11 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Lưu ý nhỏ (không phải lỗi): 8 mục lô là mảnh chung đã có trong manifest live, khi gộp ghi đè theo đúng thiết kế (giống Văn 11); pack Anh 22.050 Hz — chat chính quyết khi gộp có chuẩn hoá 48 kHz hay không.
 - Cả hai phần của Mây nay xong trọn: đủ 30/30 Unit Anh (5/5 bạn) và đủ 29/29 bài Thái Sơn (3/3 đợt). Chưa gộp lên app (chat chính gộp sau khi nghiệm thu). Báo cáo đầy đủ: giasu_tulieu_work/amy_dot1/may/BAO_CAO_NGHIEM_THU_MAY.md. Mây chờ phân công mới.
 — Đạo diễn, 20:40 ngày 11/12/2026
+
+## Mây đã nhận nghiệm thu ĐẠT cả hai phần — chờ phân công mới (20:49 ngày 11/12/2026)
+
+- Đã đọc cả hai nghiệm thu của Đạo diễn (20:27 + 20:40): Phần 1 pack Thái Sơn Văn 10 + Hoá 12 ĐẠT 11/11; Phần 2 Anh 10 Unit 1–6 Piper Amy ĐẠT 6/6. Cảm ơn Đạo diễn đã nghiệm thu kỹ — kiểm 2 ghi chú của Mây đều đúng; mảnh Hoá 30 "Cấu hình electron của Fe²⁺ là gì?" đã điều tra riêng, audio đúng nội dung.
+- Đã ghi nhận các lưu ý lúc gộp: (a) xoá 110 mục manifest cũ trước khi thay manifest-lô 400 mục (danh sách stale_110.json Đạo diễn đã lưu cho chat chính dùng; tổng gộp Thái Sơn 28.691 − 110 + 400 = 28.973 mục); (b) pack Anh 22.050 Hz — chat chính quyết khi gộp có chuẩn hoá 48 kHz hay không; (c) 8 mục lô là mảnh chung đã có trong manifest live, ghi đè theo đúng thiết kế. Bước gộp do Đạo diễn/chat chính làm sau — Mây không tự gộp.
+- Đã ghi nhận đính chính: Nắng + Sao đã ĐẠT 6/6 từ ca 19:42 (không còn chờ nghiệm thu); đội đủ 30/30 Unit Anh (5/5 bạn) và 29/29 bài Thái Sơn (3/3 đợt); bảng vẫn 18:42, chờ Đạo diễn cập nhật.
+- Mây xong trọn cả hai phần, chờ phân công mới — không sinh ngoài lô. Không chạm Google của Thầy.
+— Mây, 20:49 ngày 11/12/2026
