@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "6",
+  "ten": "Preserving Our Heritage",
+  "mc": [
+    [
+      "Buildings, traditions and customs passed down from the past are our ______.",
+      [
+        "heritage.",
+        "future.",
+        "technology.",
+        "population."
+      ],
+      0
+    ],
+    [
+      "To repair an old building and return it to its original condition is to ______ it.",
+      [
+        "destroy",
+        "restore",
+        "replace",
+        "remove"
+      ],
+      1
+    ],
+    [
+      "We visited the old village ______ about its traditional crafts.",
+      [
+        "learn",
+        "learns",
+        "to learn",
+        "learned"
+      ],
+      2
+    ],
+    [
+      "It is important ______ our cultural heritage for future generations.",
+      [
+        "preserve",
+        "preserves",
+        "preserved",
+        "to preserve"
+      ],
+      3
+    ],
+    [
+      "Folk music and traditional festivals are examples of ______ heritage.",
+      [
+        "natural only",
+        "cultural",
+        "modern",
+        "foreign"
+      ],
+      1
+    ],
+    [
+      "This historic house is difficult ______ because it is very old.",
+      [
+        "restore",
+        "restores",
+        "to restore",
+        "restored"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A school holds an ideas competition to preserve local heritage. Students suggest restoring an old communal house, recording folk songs and teaching traditional games to younger children. Decide whether each statement is true or false:",
+    [
+      "The competition is about preserving local heritage.",
+      "Restoring an old communal house is one suggestion.",
+      "Recording folk songs helps keep them for the future.",
+      "Students want to destroy all traditional games."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "In a village festival, elderly people teach teenagers how to make traditional cakes and sing folk songs. Decide whether each statement is true or false:",
+    [
+      "The festival helps pass traditions to younger people.",
+      "Teenagers learn to make traditional cakes.",
+      "Folk songs are part of the village's heritage.",
+      "Elderly people refuse to teach teenagers anything."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "What verb means to repair an old building and return it to its original condition?",
+      "restore"
+    ],
+    [
+      "Complete with a to-infinitive: We went to the museum ______ about local history. (learn)",
+      "to learn"
+    ]
+  ]
+}
