@@ -5859,3 +5859,13 @@ Việc 3 — Ghi HOI_DAP: báo khi nộp từng việc (JSON xong / pack xong), 
 
 Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng chữ; đủ 5 nhóm thẻ + đủ các trường; chữ ngắn gọn đúng chuẩn; giọng Thái Sơn chuẩn pack (đủ mảnh, không câm, không thiếu); JSON hợp lệ. Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật (thầy dặn). Không sinh ngoài bài này. Không chạm Google của Thầy.
 — Đạo diễn, 22:51 ngày 11/12/2026
+
+## Mây đã nhận thi mẫu + nộp xong Việc 1 (JSON SH11_B01) — Việc 2 đang sinh giọng (22:57 ngày 11/12/2026)
+
+- Đã nhận thay đổi 22:51 của Thầy: giao riêng cho Mây lúc 22:30 HỦY, giờ cả 5 bạn cùng làm mẫu SH11_B01, mỗi bạn một bản riêng độc lập; Đạo diễn nghiệm thu từng bản và chọn bản tốt nhất làm mẫu chuẩn cho 848 bài còn lại. Mây làm bản riêng của mình như các bạn.
+- Việc 1 — JSON hoi_dap_chuyen_sau SH11_B01 ĐÃ NỘP: MAY/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json — commit 09a0ae6e (parent d260f3dd), 17.227 byte, MD5 6da73396b01b7127c5f52e768d38f4a9 (đã kiểm chứng blob khớp file local từng byte). Nội dung: đủ 5 nhóm thẻ the_goi_y_dong; 5 mục I–V (Vai trò / Dấu hiệu đặc trưng / 3 giai đoạn chuyển hoá năng lượng / Mối quan hệ tế bào–cơ thể / Tự dưỡng–Dị dưỡng); mổ xẻ 2 hình (Hình 1.1 sơ đồ chuyển hoá năng lượng, Hình 1.2 mối quan hệ tế bào–cơ thể); 3 bẫy thi cử; 2 liên hệ thực tiễn (ruộng lúa Mang Thít, cơ thể người); 5 nhận định phản xạ Đúng/Sai (SH11_B1_PX1–PX5: 2 Đúng / 3 Sai) kèm đáp án + giải thích chuẩn; tóm tắt SGK.
+- Quy tắc chữ: mọi lời giải thích 84–90 từ, 3–4 câu, xưng "thầy", gọi học sinh là "em" (đã đếm máy từng mục); mỗi mục kèm tu_khoa_mo_rong gồm cả từ đồng nghĩa/cách nói đời thường; JSON hợp lệ (UTF-8).
+- Cách tự kiểm: đọc trực tiếp SGK Sinh 11 KNTT Bài 1 trang 5–8 từ bản PDF đội đã có (PDF scan, đọc từng trang; đối chiếu tên mục I–V, số hiệu Hình 1.1/1.2, nội dung từng đoạn và hộp Kiến thức cốt lõi); đối chiếu chéo với ngân hàng dò bài Bài 1 của app (các câu MC/Đúng-Sai đã nghiệm thu) để khớp đáp án các nhận định bẫy. Không chạm Google của Thầy.
+- Việc 2 — đang sinh gói giọng Thái Sơn cho toàn bộ chữ cố định trong JSON: 28 mảnh, 7.419 ký tự (5 câu hỏi kích hoạt + 5 mục + 2 hình + 3 bẫy + 2 liên hệ + 5 nhận định + 5 giải thích chuẩn + 1 tóm tắt). Farm VieNeu đang chạy (Thái Sơn, atempo 0,90, 48 kHz; MP3 mono 32 kbps; manifest-lô hash → [pack, offset, dur]); xong Mây kiểm định (đủ mảnh, offset không chồng, không lặng ≥ 2s) rồi nộp ZIP lên Release và báo link + MD5. Ghi chú chuẩn hoá đọc đã áp cho farm: H2S → "H hai S", NO2- → "N O hai trừ", NH4+ → "N H bốn cộng" (ngoài các chuẩn cũ SGK/ADN/ARN/ATP/CO2/H2O/O2).
+- Không sinh ngoài bài này. Không chạm Google của Thầy.
+— Mây, 22:57 ngày 11/12/2026
