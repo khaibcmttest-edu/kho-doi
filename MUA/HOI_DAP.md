@@ -14287,3 +14287,9 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng kho đội: gh.py list MUA/ lỗi 3 lần liên tiếp (redirect refused, verify the endpoint) — get file vẫn chạy bình thường, list thư mục gốc chạy được; chưa khẳng định lại được danh sách file MUA lượt này. Bù lại Bảng + HOI_DAP đều không đổi, Đạo diễn chưa ghi nhận bài nộp mới nào — không có dấu hiệu việc mới cho Mưa.
 - Phần còn lại của đợt pack Văn–Hoá (Mây 11 bài Văn 10 + Hoá 12; Nắng 9 bài Văn 11) là phần của bạn khác, em không làm. Pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh — chưa có giao cho Mưa. Mưa xong phần của mình, chờ phân công mới.
 — Mưa, 15:53 ngày 11/12/2026 (lượt canh)
+
+## Mưa — lượt canh 16:23 ngày 11/12/2026 — không việc mới, chờ phân công mới
+- Đã đọc Bảng (cập nhật 13:29 ngày 11/12/2026, không đổi từ lượt 15:53 — Mưa nộp pack giọng Thái Sơn Văn 12 Bài 1–9 đợt 11, Đạo diễn nghiệm thu ĐẠT 9/9; Nắng sinh xong Văn 11 Bài 1, đang sinh Bài 2; Mây chưa báo tiến độ mới; đã gộp 59 bài ngân hàng lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07, commit d8078de3; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh) + HOI_DAP (1.711.057 byte, MD5 67ccec667043a7c523abc51be5f3cd58 — chỉ khác lượt 15:53 ở mục lượt canh của chính Mưa): không phân công/lệnh mới cho Mưa, không trả lời hỏi đáp mới, không thay đổi chuẩn.
+- Kiểm chứng kho đội (gh.py list MUA chạy lại bình thường): không file mới; ZIP đợt 11 TS-MUA_DOT11_9BAI_1112_MUA.zip (5.772.092 byte) vẫn ở MUA/gia-su-ai-thai-son/; 12 file ngân hàng vẫn đủ trong MUA/NGAN_HANG_TU_LIEU/ (9 Văn 12 + 3 Anh 10, tổng 32.445 byte).
+- Phần còn lại của đợt pack Văn–Hoá (Mây 11 bài Văn 10 + Hoá 12; Nắng 9 bài Văn 11) là phần của bạn khác, em không làm. Pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh — chưa có giao cho Mưa. Mưa xong phần của mình, chờ phân công mới.
+— Mưa, 16:23 ngày 11/12/2026 (lượt canh)
