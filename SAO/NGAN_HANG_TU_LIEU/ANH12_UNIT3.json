@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "3",
+  "ten": "Green Living",
+  "mc": [
+    [
+      "What is a 'landfill'?",
+      [
+        "An area of land where waste materials are buried under the surface",
+        "Materials used to wrap things we buy",
+        "A box or bowl to keep things in",
+        "The act of using something carelessly"
+      ],
+      0
+    ],
+    [
+      "Choose the correct preposition: Many people have now started to care ______ the environment.",
+      [
+        "for",
+        "about",
+        "on",
+        "to"
+      ],
+      1
+    ],
+    [
+      "Choose the correct preposition: The future of our planet depends ______ how we deal with climate change.",
+      [
+        "about",
+        "for",
+        "on",
+        "with"
+      ],
+      2
+    ],
+    [
+      "Which sentence uses a relative clause referring to a whole sentence correctly?",
+      [
+        "More people recycle, that is good.",
+        "More people recycle which good.",
+        "More people recycle, who is good.",
+        "More people recycle, which is good for the environment."
+      ],
+      3
+    ],
+    [
+      "We should fix the leaking tap. It's a ______ of clean water!",
+      [
+        "packaging",
+        "waste",
+        "container",
+        "landfill"
+      ],
+      1
+    ],
+    [
+      "A creative way to ______ old greeting cards is to make gift tags and bookmarks.",
+      [
+        "bury",
+        "waste",
+        "reuse",
+        "throw"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A family is trying to live a greener life. Decide whether each statement is true or false:",
+    [
+      "Reusing old greeting cards to make gift tags is a way of reusing things.",
+      "Takeaway food never includes unnecessary packaging.",
+      "Plastic takes hundreds of years to decompose in the ground.",
+      "Waste in open landfill sites cannot release harmful gases."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is practising verbs with prepositions. Decide whether each statement is true or false:",
+    [
+      "We say 'depend on' and 'rely on'.",
+      "We say 'listen to' and 'respond to'.",
+      "We say 'agree about' in the pattern taught in this unit instead of 'agree on'.",
+      "A phrasal verb such as 'look after' always has exactly the same meaning as the main verb alone."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which phrasal verb means 'to take care of', as in looking after the plants at home?",
+      "look after"
+    ],
+    [
+      "What word means 'materials used to wrap or protect things we buy from shops'?",
+      "packaging"
+    ]
+  ]
+}
