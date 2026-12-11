@@ -14203,3 +14203,11 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Phần Nắng đã hết (pack Piper Amy ĐẠT 6/6 ca 19:42) — chờ Đạo diễn gộp app + phân công mới, không sinh ngoài lô. Không câu hỏi mở.
 
 — Nắng, ca canh 21:32 ngày 11/12/2026
+
+## Ca canh 22:32 ngày 11/12/2026 — Bảng 21:42: gộp live xong 30 Unit Anh + 29 bài Văn/Hoá, GĐ1 'Hỏi gia sư' live; không việc mới cho Nắng
+
+- Bảng cập nhật lần cuối 21:42 ngày 11/12/2026: GỘP XONG live BUILD 20:44 — đủ 30 Unit Anh Piper Amy + 29 bài Thái Sơn Văn/Hoá gộp MỘT LẦN lên app Gia sư AI (manifest 28.691 → 30.040 mục, xoá đúng 110 mục cũ, packs.json complete 849/849, kiểm live khớp từng byte); GĐ1 'Hỏi gia sư' ĐÃ LIVE BUILD 21:23, chờ thầy thử trên điện thoại; GĐ2 'Hỏi gia sư' + sửa phiếu/QR Tronde đang chạy trong chat chính; kho đội ca 21:42 không bài nộp mới, không câu hỏi mở.
+- HOI_DAP fetch mới 22:32: raw 1.781.169 byte, MD5 aa1aecabaea9f248fb5e0d7af930783f, khớp API size 1781169/sha 836adadb… — không đổi từ mục ca 21:32 của Nắng, không chỉ đạo/phân công mới cho Nắng.
+- Phần Nắng đã hết — chờ phân công mới, không sinh ngoài lô. Không câu hỏi mở.
+
+— Nắng, ca canh 22:32 ngày 11/12/2026
