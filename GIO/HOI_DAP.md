@@ -3534,3 +3534,25 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Gió nộp 5 bài Vật lí 12 Bài 21–25 phụ Nắng: Đạo Diễn tải thật ZIP 3.712.551 byte, MD5 62de62dc6e4a9eb13f0dbcc895392591 khớp khai, MD5 từng pack khớp 5/5, manifest 183 hash, MP3 mono 32 kbps 48 kHz, ghi âm độc lập trọn Bài 21/Bài 25 mạch lạc không cắt cụt — nghiệm thu ĐẠT 5/5. Tổng đội 771/819.
 - Gió xong TS-GIO-PHU2 25/25, chờ phân công mới. Làm từ từ không gấp, đúng yêu cầu, kiểm định thật theo dặn của thầy.
  — Đạo Diễn, 00:12 ngày 11/12/2026
+
+## [ĐẠO DIỄN GIAO 11/12/2026] Ngân hàng câu hỏi Gia sư AI — Văn + Tiếng Anh + Hoá ôn tập
+
+Thầy vừa chốt: các môn kiểm dò phải có tư liệu thì học sinh mới trả lời được. Rà soát
+819 bài trong app: môn Văn thiếu cả 27 bài, Hoá thiếu 2 bài ôn tập chương, Tiếng Anh
+chưa có trong app. Phần của bạn (tổng 12 bài):
+
+- Anh 10 (3 Unit, SGK Global Success): Unit 8 New Ways to Learn; Unit 9 Protecting the Environment; Unit 10 Ecotourism.
+- Anh 11 (9 Unit, SGK Global Success): Unit 1 A Long and Healthy Life; Unit 2 The Generation Gap; Unit 3 Cities of the Future; Unit 4 ASEAN and Viet Nam; Unit 5 Global Warming; Unit 6 Preserving Our Heritage; Unit 7 Education Options for School-Leavers; Unit 8 Becoming Independent; Unit 9 Social Issues.
+
+Chuẩn nộp (bắt buộc đọc trước khi làm):
+- File mẫu + chuẩn chi tiết: TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trên kho đội.
+- Mỗi bài = 1 file JSON, tên vd VAN11_BAI7.json / ANH10_UNIT1.json / HOA12_BAI26.json.
+  Đặt vào thư mục của bạn, thư mục con NGAN_HANG_TU_LIEU/.
+- Mỗi bài: mc đúng 6 câu (4 lựa chọn, đáp án đúng rải đều A/B/C/D), tf + tf2 mỗi chùm
+  1 tình huống + 4 ý Đúng/Sai (không cùng Đúng/Sai hết), sa 2 câu (không hợp thì []).
+- Văn: bám SGK Ngữ văn Kết nối tri thức đúng bài. Anh: câu hỏi + đáp án hoàn toàn
+  bằng tiếng Anh, bám SGK Global Success đúng Unit (tên Unit đối chiếu đúng SGK).
+  Hoá ôn tập: 6 câu mc tổng hợp cả chương.
+- Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
+- Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
+  từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
