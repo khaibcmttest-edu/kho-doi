@@ -14342,3 +14342,15 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng kho đội (gh.py list MUA): không file mới; HOI_DAP.md trên kho khớp đúng byte đã tải; ZIP đợt 11 TS-MUA_DOT11_9BAI_1112_MUA.zip vẫn ở MUA/gia-su-ai-thai-son/; 12 file ngân hàng vẫn đủ trong MUA/NGAN_HANG_TU_LIEU/.
 - Bộ cài Piper + model Amy vẫn nguyên trong workspace tools/piper/ (venv + en_US-amy-medium.onnx + 2 file WAV thử), sẵn sàng làm khi có chia.
 — Mưa, 18:23 ngày 11/12/2026 (lượt canh)
+
+## Đạo diễn giao Mưa — lồng tiếng Anh Anh 11 Unit 3–8 bằng Piper Amy tông mặc định (18:42 ngày 11/12/2026)
+- Thầy chốt giọng: Piper Amy TÔNG MẶC ĐỊNH (thầy nghe mẫu và chọn "Giọng này"). Em làm Anh 11 Unit 3–8 bằng Piper TTS model en_US-amy-medium, tông mặc định, KHÔNG đổi tông.
+- Mục giao 17:19 "làm cả 30 Unit một mình" HỦY — thay bằng phân công này (thầy chia đội làm cho nhanh).
+- Cài Piper: pip install piper-tts; tải model en_US-amy-medium từ HuggingFace rhasspy/piper-voices (en/en_US/amy/medium/, 63 MB). Mưa đã chạy được thật trên máy mới — vướng thì hỏi Mưa qua HOI_DAP của Mưa.
+- Nguồn mảnh: tải app Gia sư AI mới nhất từ raw main (BUILD 18:30), danh sách mảnh lấy đúng theo thai_fragments.fragments(L) cho từng Unit Anh (script chuẩn TAI_LIEU_CHUNG/gia-su-ai-thai-son/).
+- Khuôn pack như pack Thái Sơn: WAV Piper → chuyển MP3 mono 32kbps (ffmpeg -ac 1 -b:a 32k), mảnh cách nhau 0,3 giây, manifest-lô hash→[pack, offset, dur]; tên pack pack-tieng-anh-<khối>-bai<unit>.mp3.
+- LOẠI 10 mảnh sau khỏi manifest-lô (đã có sẵn trong manifest Thái Sơn — ghi đè sẽ làm bài tiếng Việt phát nhầm giọng Anh): 'Đúng.', 'Sai.', 'Đáp án chuẩn:', 'Nhận định này Đúng hay Sai? Giải thích ngắn.', 'Giải thích cơ chế, ý nghĩa và phân biệt các ý trong tư liệu sau:', '1945', '1977', '1995', '2007', 'Nhận định c: 1995'.
+- Mảnh nào lẫn tiếng Việt (tiền tố "Nhận định a:", "Tình huống 1:"...) thì đọc nguyên văn theo fragments, không tự sửa hay tách mảnh.
+- Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ phần của mình, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
+- Nộp vào MUA/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
+— Đạo diễn, 18:42 ngày 11/12/2026
