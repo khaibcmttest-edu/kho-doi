@@ -67,9 +67,13 @@
           "thải chất",
           "hệ thống mở",
           "điều chỉnh",
-          "ăn vào thải ra"
+          "ăn vào thải ra",
+          "điều hoà",
+          "bốn dấu hiệu",
+          "hormone",
+          "hệ thần kinh"
         ],
-        "loi_giai_thich_thai_son": "Ba dấu hiệu đặc trưng em cần thuộc là tiếp nhận và vận chuyển chất, biến đổi chất kèm chuyển hoá năng lượng ở tế bào, và thải chất vào môi trường. Ở tế bào, đồng hoá tổng hợp chất hữu cơ phức tạp từ chất đơn giản và tích luỹ năng lượng; dị hoá phân giải chất phức tạp, giải phóng năng lượng. Vì vậy cơ thể là một hệ thống mở, luôn trao đổi với môi trường và được điều chỉnh phù hợp nhu cầu."
+        "loi_giai_thich_thai_son": "Bốn dấu hiệu đặc trưng là: tiếp nhận các chất từ môi trường và vận chuyển các chất; biến đổi các chất kèm chuyển hoá năng lượng ở tế bào; thải các chất vào môi trường; và điều hoà. Ở tế bào, đồng hoá tổng hợp chất phức tạp, tích luỹ năng lượng; dị hoá phân giải chất phức tạp, giải phóng năng lượng. Điều hoà qua hormone, ở động vật thêm hệ thần kinh, giúp cơ thể, một hệ thống mở, luôn trao đổi phù hợp nhu cầu."
       },
       {
         "ma_muc": "MUC_III",
@@ -207,7 +211,7 @@
         "nhan_dinh": "Đồng hoá tổng hợp chất hữu cơ phức tạp từ các chất đơn giản và tích luỹ năng lượng trong các liên kết hoá học.",
         "tu_khoa_dap_an": [
           "đúng",
-          "dong hoa dung"
+          "đồng hoá đúng"
         ],
         "giai_thich_chuan": "Đúng rồi em. Đồng hoá là quá trình tổng hợp chất hữu cơ phức tạp từ các chất đơn giản, kèm theo tích luỹ năng lượng trong các liên kết hoá học. Em cứ nhớ đồng hoá gắn với xây dựng chất sống và cất giữ năng lượng. Ngược lại, dị hoá mới là phân giải và giải phóng năng lượng."
       },
@@ -216,7 +220,7 @@
         "nhan_dinh": "Động vật nhận trực tiếp năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ cho cơ thể.",
         "tu_khoa_dap_an": [
           "sai",
-          "dong vat sai"
+          "động vật sai"
         ],
         "giai_thich_chuan": "Sai em nhé. Động vật không có khả năng nhận năng lượng trực tiếp từ ánh sáng mặt trời để tổng hợp chất hữu cơ. Chúng lấy năng lượng hoá năng sẵn có trong thức ăn, tức là chất hữu cơ lấy từ sinh vật tự dưỡng hoặc động vật khác. Chỉ sinh vật quang tự dưỡng như thực vật mới dùng quang năng để tổng hợp chất hữu cơ."
       },
@@ -225,7 +229,7 @@
         "nhan_dinh": "Dị hoá tích luỹ năng lượng, còn đồng hoá giải phóng năng lượng cho các hoạt động sống.",
         "tu_khoa_dap_an": [
           "sai",
-          "di hoa sai"
+          "dị hoá sai"
         ],
         "giai_thich_chuan": "Sai rồi em, nhận định này đảo ngược hai quá trình. Đồng hoá tổng hợp chất phức tạp và tích luỹ năng lượng trong liên kết hoá học. Dị hoá phân giải chất hữu cơ phức tạp thành chất đơn giản và giải phóng năng lượng. Em gắn đồng hoá với xây dựng, dị hoá với phá vỡ là không nhầm nữa."
       },
@@ -234,7 +238,7 @@
         "nhan_dinh": "Sinh vật tự dưỡng cung cấp O2, thức ăn, nơi ở, nơi sinh sản cho động vật và điều hoà khí hậu.",
         "tu_khoa_dap_an": [
           "đúng",
-          "tu duong dung"
+          "tự dưỡng đúng"
         ],
         "giai_thich_chuan": "Đúng em ạ. Sinh vật tự dưỡng cung cấp O2, đảm bảo cho hoạt động sống của hầu hết sinh vật. Chúng còn cung cấp thức ăn, nơi ở và nơi sinh sản cho động vật. Ngoài ra, sinh vật tự dưỡng điều hoà khí hậu, tạo nhiệt độ và độ ẩm thuận lợi cho sự tồn tại, phát triển của sinh vật."
       },
@@ -243,7 +247,7 @@
         "nhan_dinh": "Hoá tự dưỡng là phương thức dùng năng lượng ánh sáng để tổng hợp chất hữu cơ, điển hình ở thực vật.",
         "tu_khoa_dap_an": [
           "sai",
-          "hoa tu duong sai"
+          "hoá tự dưỡng sai"
         ],
         "giai_thich_chuan": "Sai em nhé, đó là quang tự dưỡng, điển hình ở thực vật. Hoá tự dưỡng dùng nguồn carbon chủ yếu là CO2 và nguồn năng lượng từ chất vô cơ như H2S để tổng hợp chất hữu cơ và tích luỹ năng lượng. Một số vi khuẩn là sinh vật hoá tự dưỡng. Em phân biệt hai kiểu tự dưỡng theo nguồn năng lượng là chắc nhất."
       },
@@ -252,7 +256,7 @@
         "nhan_dinh": "Cơ thể thực vật và động vật là hệ thống mở, không ngừng trao đổi chất và năng lượng với môi trường sống, và quá trình này luôn được điều chỉnh phù hợp nhu cầu cơ thể.",
         "tu_khoa_dap_an": [
           "đúng",
-          "he thong mo dung"
+          "hệ thống mở đúng"
         ],
         "giai_thich_chuan": "Đúng rồi em. Cơ thể thực vật cũng như động vật là một hệ thống mở, không ngừng trao đổi chất và năng lượng với môi trường sống. Quá trình trao đổi chất và năng lượng luôn được điều chỉnh, phù hợp với nhu cầu của cơ thể. Vì vậy thiếu chất cần thiết hoặc không thải được chất thải đều gây rối loạn hoạt động sống."
       }
