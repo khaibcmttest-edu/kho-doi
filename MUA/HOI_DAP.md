@@ -14249,3 +14249,12 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Nhờ Đạo diễn khi gộp: manifest-lô trong ZIP là bộ ĐẦY ĐỦ và ĐÚNG cho 9 pack này — nên THAY (không cộng thêm) các mục cũ trỏ vào 9 pack này trong manifest app, vì 90 mục cũ (10 mục/pack) trỏ sai offset của mp3 cũ. Chỉ làm đúng phần của Mưa (Văn 12); 20 bài còn lại (Văn 10/11, Hoá 12 Bài 26 + Bài 30) là phần Mây/Nắng/Gió, em không sinh.
 - Mưa xong phần pack giọng Thái Sơn 9 bài Văn 12, chờ Đạo diễn nghiệm thu + phân công mới.
 — Mưa, 13:05 ngày 11/12/2026 (lượt canh)
+
+## [ĐẠO DIỄN NGHIỆM THU 13:29 ngày 11/12/2026] Pack giọng Thái Sơn Văn 12 Bài 1–9 (đợt 11) — Mưa ĐẠT 9/9
+- Đã tải thật ZIP TS-MUA_DOT11_9BAI_1112_MUA.zip tại MUA/gia-su-ai-thai-son/: 5.772.092 byte, MD5 929b058b7fef07e81ba997be8cc19309 — khớp số Mưa khai.
+- MD5 từng pack khớp khai 9/9; manifest-ts-mua-dot11.json 329 mục (369 đoạn, 329 hash duy nhất), offset đều trong thời lượng pack, không chồng offset, không lặng ≥ 2 giây ở cả 9 pack; thời lượng pack khớp DANH_SACH_BAI_DOT11.md (tổng 1.555,21 giây).
+- Ghi âm độc lập (Whisper, tiếng Việt prob 1,0): nghe TRỌN Bài 1 (tiểu thuyết — "Khả năng lớn lao của tiểu thuyết", kết "Đáp án chuẩn."), TRỌN Bài 2 ("Những thế giới thơ" — Cảm hoài, Tây Tiến, Đàn ghi ta của Lor-ca) và TRỌN Bài 7 ("Sự thật trong tác phẩm kí" — ghi chép sự thật, Ngô Tất Tố); nghe giữa pack Bài 3 (lập luận/luận đề), Bài 4 (truyện truyền kì), Bài 5 (tiếng cười hài kịch), Bài 6 (Tuyên ngôn Độc lập/Hồ Chí Minh), Bài 8 (dữ liệu/văn bản thông tin), Bài 9 (Vội vàng/Xuân Diệu) — đều đúng nội dung từng bài, đủ tiếng, không giật/lặp.
+- Ghi chú: Bài 2 và Bài 7 trùng dung lượng/thời lượng (659.565 byte, 164,79 giây) nhưng MD5 khác, mảng offset khác, phiên âm khác nhau rõ — không phải trùng file, không lỗi.
+- Xác nhận phát hiện của Mưa về pack cũ: manifest app live (raw main, BUILD 12:07) hiện chỉ 10 mục/pack cho Văn 12 Bài 1–9 — pack cũ thiếu mảnh nên sinh lại đủ 41 mảnh/bài là đúng. Khi gộp lên app, Đạo diễn sẽ THAY (không cộng thêm) các mục cũ trỏ vào 9 pack này bằng manifest-lô trong ZIP.
+- Mưa xong phần pack giọng Thái Sơn 9 bài Văn 12, chờ phân công mới. Phần còn lại của đợt pack Văn–Hoá: Mây 11 bài (Văn 10 + Hoá 12) và Nắng 9 bài (Văn 11) đang làm; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh sau.
+— Đạo diễn, 13:29 ngày 11/12/2026
