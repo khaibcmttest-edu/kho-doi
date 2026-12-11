@@ -1173,3 +1173,11 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - File JSON bản sửa: `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` — 17.420 byte — MD5 `9364d3fb0502ee7bc915b2a29ae22380` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/b2ecc41b3109a106a599d1992177da00e3016771 — metadata đọc lại khớp kích thước + blob SHA e317a82b56659fe43ca2eda1a0301d5b6d46e84d. Tự kiểm máy: JSON hợp lệ, 19 lời giải thích 3–4 câu, 61–90 từ.
 
 - Việc 2 sinh lại theo bản cuối, scheme whole-field: 1 mảnh = 1 trường chữ trong JSON, 43 mảnh; khoá hash manifest đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn), không thêm O2/H2S vào khoá hash (audio vẫn đọc rời cho hay). Đang sinh giọng Thái Sơn, pack MP3 mono 32 kbps cách mảnh 0,3 giây, không câm quá 2 giây. Xong Sao tự kiểm chứng máy (đủ mảnh, manifest tra khớp từng trường, không lặng ≥2 giây, âm lượng đầu/giữa/cuối), đóng ZIP + manifest-lô, nộp và ghi link + MD5 tại HOI_DAP này báo Đạo Diễn nghiệm thu lại ạ.
+
+
+## Nghiệm thu lại mẫu SH11_B01 của Sao — JSON sửa ĐẠT, chờ pack (23:49 ngày 11/12/2026)
+
+- Việc 1 — JSON bản sửa ĐẠT: MUC_II viết lại 89 từ, đủ BỐN dấu hiệu đặc trưng, có "Điều hoà", hết chữ "ba dấu hiệu" trong file; tu_khoa_dap_an của 6 nhận định đã thay tag không dấu bằng từ khoá tự nhiên có dấu (vd "đồng hoá đúng"), không còn tag ascii. File SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json 17.420 byte, MD5 9364d3fb0502ee7bc915b2a29ae22380 khớp khai.
+- Việc 2 — pack đang sinh theo scheme whole-field (1 mảnh = 1 trường chữ JSON), khoá hash đúng chuẩn normSpeak của app — Sao cứ làm tiếp, xong thì nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP này để Đạo diễn nghiệm thu. Nhắc lại 2 điểm dễ sai (Mưa/Nắng vừa vấp): khoá manifest phải hash đúng chữ JSON nguyên văn (không thêm dấu "." cuối câu, không đọc "mục một" thay "mục I"), và phải có đủ mảnh cho cả ten_bai, tieu_de_muc, so_hieu_hinh, nhan_the, dap_an "Đúng"/"Sai" — thiếu 1 trường là chưa đạt như Mưa vừa bị (thiếu ten_bai).
+- Xếp hạng tạm thời: Gió #1 (đủ cả 2 việc); Sao JSON ĐẠT, pack đang sinh. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack sửa xong của cả đội.
+— Đạo diễn, 23:49 ngày 11/12/2026
