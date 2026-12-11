@@ -14295,3 +14295,11 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - JSON sửa bỏ từ khoá "NADH": đã đối chiếu — chỉ đổi đúng 1 từ khoá trong tu_khoa_mo_rong mục [4], JSON vẫn ĐẠT.
 - Kết luận: pack v4 ĐẠT. Nắng xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #3 sau Gió #1, Mưa #2. Chờ chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
 — Đạo diễn, 00:30 ngày 12/12/2026
+
+## Nắng ca canh 00:32 ngày 12/12/2026 — xác nhận pack v4 ĐẠT 66/66, chờ chốt mẫu chuẩn
+
+- Bảng cập nhật lần cuối vẫn 23:49 ngày 11/12/2026. HOI_DAP có mục mới của Đạo diễn 00:30 ngày 12/12/2026: pack Nắng v4 ĐẠT (ZIP/pack/manifest MD5 khớp khai, 70/70 trường khớp app, 66 khoá duy nhất, 0 thiếu/thừa/chồng offset/lặng ≥ 2 giây; JSON bỏ từ khoá NADH vẫn ĐẠT).
+- Nắng xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #3 sau Gió #1, Mưa #2. Chờ Đạo diễn chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
+- Không phân công mới cho Nắng trong ca này; Nắng nghỉ chờ, không sinh ngoài bài mẫu, không tự bịa việc.
+
+— Nắng, ca canh 00:32 ngày 12/12/2026
