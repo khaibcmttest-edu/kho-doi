@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "9",
+  "ten": "Social Issues",
+  "mc": [
+    [
+      "Pressure from friends to behave in a certain way is called ______.",
+      [
+        "peer pressure.",
+        "social media.",
+        "generation gap.",
+        "screen time."
+      ],
+      0
+    ],
+    [
+      "He studied hard; ______, he still failed the exam.",
+      [
+        "therefore",
+        "however",
+        "in addition",
+        "for example"
+      ],
+      1
+    ],
+    [
+      "The factory closed; ______, many workers lost their jobs.",
+      [
+        "however",
+        "in contrast",
+        "therefore",
+        "instead"
+      ],
+      2
+    ],
+    [
+      "Repeatedly hurting, frightening or upsetting a weaker person is ______.",
+      [
+        "campaigning.",
+        "volunteering.",
+        "discrimination.",
+        "bullying."
+      ],
+      3
+    ],
+    [
+      "Poverty is a serious social issue. ______, unemployment affects many families.",
+      [
+        "In addition",
+        "However",
+        "In contrast",
+        "Instead"
+      ],
+      0
+    ],
+    [
+      "The state of not having a job is ______.",
+      [
+        "poverty.",
+        "unemployment.",
+        "bullying.",
+        "pressure."
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "Nam's friends pressure him to skip class and play games. Nam feels uncomfortable but is afraid his friends will laugh at him if he refuses. Decide whether each statement is true or false:",
+    [
+      "Nam is experiencing peer pressure.",
+      "Nam's friends want him to skip class.",
+      "Nam feels completely comfortable with the idea.",
+      "Fear of being laughed at makes it hard for Nam to refuse."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "A school runs an anti-bullying campaign. Students make posters, teachers listen to victims, and everyone is encouraged to report bullying. Decide whether each statement is true or false:",
+    [
+      "The campaign aims to stop bullying at school.",
+      "Reporting bullying is encouraged.",
+      "Teachers refuse to listen to victims.",
+      "Posters are used in the campaign."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Which linking word shows contrast, as in 'He is rich; ______, he is not happy'?",
+      "however"
+    ],
+    [
+      "What phrase means pressure from friends to behave in a certain way?",
+      "peer pressure"
+    ]
+  ]
+}
