@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "9",
+  "ten": "Career Paths",
+  "mc": [
+    [
+      "What does 'pursue one's passion for' something mean?",
+      [
+        "To manage difficult situations",
+        "To get experience of a particular job",
+        "To try to achieve something you like very much",
+        "To be friendly and energetic"
+      ],
+      2
+    ],
+    [
+      "Choose the correct three-word phrasal verb: I can't ______ his bad behaviour any longer.",
+      [
+        "live up to",
+        "go in for",
+        "cut down on",
+        "put up with"
+      ],
+      3
+    ],
+    [
+      "Choose the correct answer: She ______ all the members of her team. (has a good relationship with)",
+      [
+        "gets on with",
+        "keeps up with",
+        "looks forward to",
+        "goes in for"
+      ],
+      0
+    ],
+    [
+      "According to the reading text, if you are passionate about working with people, you may consider becoming ______.",
+      [
+        "a cashier",
+        "a social worker or a teacher",
+        "a travel agent",
+        "a barista"
+      ],
+      1
+    ],
+    [
+      "What does 'obsolete' mean?",
+      [
+        "Out of date",
+        "Updated",
+        "In great demand",
+        "Well paid"
+      ],
+      0
+    ],
+    [
+      "In addition to technical knowledge, you also need to develop ______ such as communication and teamwork skills.",
+      [
+        "work experience",
+        "soft skills",
+        "stressful situations",
+        "passions"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "A student is reading career experts' advice. Decide whether each statement is true or false:",
+    [
+      "You should learn about yourself and discover your personality type and interests.",
+      "All jobs require formal qualifications from a university or college.",
+      "Doctors, nurses and pharmacists are in great demand because of ageing populations.",
+      "Cashiers and travel agents may become automated or obsolete."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "tf2": [
+    "A class is practising three-word phrasal verbs. Decide whether each statement is true or false:",
+    [
+      "'Look forward to' means to expect something because you enjoy it.",
+      "'Cut down on' means to reduce.",
+      "'Live up to' means to meet someone's expectations.",
+      "The object of a three-word phrasal verb can come before the preposition."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which three-word phrasal verb means 'to contact somebody by phone'?",
+      "get through to"
+    ],
+    [
+      "What does 'take into account' mean?",
+      "Consider"
+    ]
+  ]
+}
