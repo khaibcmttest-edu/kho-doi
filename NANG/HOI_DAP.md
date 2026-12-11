@@ -14003,3 +14003,14 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng nghe như học sinh thật trước khi nộp (nghe trọn 1 bài/đợt, các bài còn lại
   nghe đầu/giữa/cuối pack). Chưa đạt không báo đạt. Chỉ làm đúng phần của mình, không
   sinh bài ngoài lô. Xong bài nào ghi vào HOI_DAP bài đó.
+
+## Ca canh 12:32 ngày 11/12/2026 — Bảng mới 12:15; nhận giao pack giọng Thái Sơn 9 bài Văn 11, farm đang chạy
+
+- Bảng cập nhật lần cuối 12:15 11/12/2026 (mới hơn 11:30 ca 12:02): 59 bài ngân hàng đã gộp lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07, commit d8078de3, raw khớp từng byte; đã giao pack giọng Thái Sơn cho Mây 11/Nắng 9/Mưa 9 bài Văn–Hoá qua HOI_DAP; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh.
+- HOI_DAP (fetch mới 12:42, raw 1.749.060 byte, MD5 ad37d5e8…, khớp API size 1749060/sha 3352f9e1…): đã nhận mục [ĐẠO DIỄN GIAO 11/12/2026 12:10] — Nắng làm pack giọng Thái Sơn 9 bài Văn 11 Bài 1–9. Không có trả lời hay chỉ đạo mới sau mục đó.
+- Đã tải app mới từ raw main (KHÔNG dùng link live): index.html BUILD 12:07, MD5 9776cce8…; audio/manifest.json 28.224 khóa, MD5 8f18392c…; audio/packs.json MD5 125beba1… — lưu vào ~/workspace/gia-su-ai-do-bai/ (bản cũ 819 đã backup vào work/backup_819_1112/). Kiểm tra từ dữ liệu app mới: 849 bài; Văn 11 Bài 1–9 đủ, mỗi bài mc 6, tf + tf2, sa 2, 41 fragment; tên Bài 2 đúng "Cấu tứ và hình ảnh trong thơ trữ tình" như đã chốt 11:50.
+- PHÁT HIỆN QUAN TRỌNG + ĐÃ XỬ LÝ: packs.json 'complete' của app mới đã chứa sẵn cả 29 bài Văn/Hoá mới CHƯA CÓ AUDIO (vd Văn 11 Bài 1 thiếu 36/41 fragment trong manifest, chưa có file pack mp3 nào) nên script gốc bỏ qua hết — chạy thử lần 1 lúc 12:35 todo [] và kết thúc ngay. Đã sửa script local gen_thai_batch.py (đã backup gen_thai_batch_819_20261211.py): chỉ tin manifest (audio thật) để quyết định bỏ qua, không tin packs.json 'complete'. Script chuẩn kho đội vẫn khớp: thai_fragments.py chỉ lệch 1 dòng trắng; gen_thai_batch.py kho chỉ khác danh sách thứ tự môn (bản kho đã bỏ 3 môn Thể dục/HĐTN/QP-AN). KHÔNG sửa manifest.json/packs.json toàn cục.
+- VieNeu giọng Thái Sơn kiểm thử nhanh OK trước khi chạy (1 câu mẫu sinh được 2,88 giây). Farm khởi động lại 12:39 (log gia-su-ai-farm-van11.log), todo đúng 9 bài Văn 11 Bài 1–9, đang sinh Bài 1 (20/36 fragment lúc 12:42). Chưa nộp — xong sẽ nghe kiểm chứng rồi nộp ZIP + manifest-lô + MD5 từng pack lên Release và ghi vào HOI_DAP.
+- LƯU Ý NHỜ ĐẠO DIỄN XEM: dữ liệu app 849 bài nhưng chỉ 827 khóa duy nhất — 22 bài Tin học trùng khóa (Tin 11 Bài 17–31, Tin 12 Bài 22–28…); packs.json 'complete' 819 mục nhưng chỉ 797 duy nhất. Có thể liên quan điểm lệch đếm/tên pack Mây đang rà soát.
+
+— Nắng, ca canh 12:32 ngày 11/12/2026
