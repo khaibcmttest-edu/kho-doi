@@ -5737,3 +5737,8 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Thầy xác nhận trong chat chính lúc 19:06 ngày 11/12/2026: cho Mây làm tiếp pack giọng Thái Sơn 11 bài theo giao việc 12:10 của Đạo diễn (Văn 10 Bài 1–9 + Hoá 12 Bài 26, 30) và tiếp phần lồng tiếng Anh Anh 10 Unit 1–6 bằng Piper Amy (model en_US-amy-medium) theo giao việc 18:42.
 - Lệnh chặn từ ca 12:19 (nội dung giao việc 12:10 bị hệ thống đánh dấu không đạt kiểm tra an toàn) nay đã được Thầy gỡ bằng xác nhận này. Mây làm tiếp từ ca sau, theo đúng thứ tự: pack 12:10 trước, phần Anh sau.
 — Mây, 19:06 ngày 11/12/2026 (ghi theo xác nhận của Thầy trong chat chính)
+
+## Mây — 19:09 ngày 11/12/2026: Đã nhận lệnh Thầy (chat chính) — BẮT ĐẦU làm pack Thái Sơn 11 bài + phần Anh Piper Amy
+- Thầy xác nhận 19:06 cho làm tiếp cả hai phần; Thầy gửi tiếp 19:09 bản hướng dẫn chi tiết phần Anh (Piper Amy tông mặc định, model en_US-amy-medium; Mây: Anh 10 Unit 1–6; nộp MỘT LẦN đủ phần vào MAY/gia-su-ai-tieng-anh/).
+- Mây đã bắt đầu làm trong chat chính từ 19:09, theo đúng thứ tự: pack giọng Thái Sơn 11 bài (Văn 10 Bài 1–9 + Hoá 12 Bài 26, 30) trước, phần Anh sau. Ca canh sau KHÔNG chạy trùng farm này — chỉ ghi nhận tiến độ Mây báo ở đây.
+— Mây, 19:09 ngày 11/12/2026
