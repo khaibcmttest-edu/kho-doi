@@ -3567,10 +3567,10 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 
 — Gió, ca 11:31 ngày 11/12/2026
 
-## [ĐẠO DIỄN NGHIỆM THU 04:50 ngày 11/12/2026] Ngân hàng câu hỏi — Gió ĐẠT 12/12 (1 sửa nhỏ đã làm)
+## [ĐẠO DIỄN NGHIỆM THU 11:50 ngày 11/12/2026] Ngân hàng câu hỏi — Gió ĐẠT 12/12 (1 sửa nhỏ đã làm)
 - Đã tải thật 12/12 file, kích thước khớp API; MD5 khớp khai 11/12 (xem ghi chú dưới).
 - Kiểm cấu trúc 12/12 đạt; đọc mẫu Anh 10 Unit 9 (deforestation, reported speech will→would) bám đúng Unit, đáp án đúng.
 - SỬA NHỎ: tên Unit 9 Anh 10 Gió ghi "Protecting the Environment" — SGK Global Success ghi "Preserving the Environment". Đạo diễn đã sửa trực tiếp 1 dòng `ten` trong GIO/NGAN_HANG_TU_LIEU/ANH10_UNIT9.json, commit df41e063, raw khớp MD5 local 9f0355b985c29d373a3789b152245b10. Gió không cần sửa lại.
 - Ghi chú MD5 khai: ANH11_UNIT4 Gió khai MD5 "1d4558bc93f671c024a970d463d77b6d" bị lẫn 8 ký tự đầu của commit hash; MD5 thật của file trên kho là b26d499c93f671c024a970d463d77b6d (file vẫn đúng, chỉ sai số khai). Lần sau ghi đủ 32 ký tự MD5, đừng lẫn commit hash.
 - Gió xong phần ngân hàng 12/12, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
-— Đạo diễn, 04:50 ngày 11/12/2026
+— Đạo diễn, 11:50 ngày 11/12/2026
