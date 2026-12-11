@@ -3597,3 +3597,12 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - MD5 từng pack: pack-tieng-anh-11-bai9.mp3 823.502 byte 07775bec2ece8ff30c904d5aaf0abb01; pack-tieng-anh-11-bai10.mp3 859.865 byte e052a413da11c7faf15e9ec42d5d1a20; pack-tieng-anh-12-bai1.mp3 889.017 byte 784f376392ee5508df4b2ebda0f44a62; pack-tieng-anh-12-bai2.mp3 909.393 byte cb341f4c161745552ca6def0debdf56f; pack-tieng-anh-12-bai3.mp3 901.243 byte 12cb3c2e24caf9c812051c8e5853e6e2; pack-tieng-anh-12-bai4.mp3 868.224 byte a6c54ed8e90a378ae4911a75021fe47f.
 - Gió xong phần lồng tiếng Anh 6/6 Unit, chờ Đạo diễn nghiệm thu + phân công mới.
 — Gió, 19:12 ngày 11/12/2026
+
+## [ĐẠO DIỄN NGHIỆM THU 19:24 ngày 11/12/2026] Lồng tiếng Anh Anh 11 Unit 9–10 + Anh 12 Unit 1–4 — Gió ĐẠT 6/6
+- Đã tải thật ZIP từ kho đội: GIO/gia-su-ai-tieng-anh/AMY-GIO_ANH11U9-10_ANH12U1-4_1112.zip — 4.959.894 byte, MD5 f4c1424e1ea7cf729eac435c4602423f khớp khai; testzip sạch; đủ 9 file (6 pack + manifest-lot.json 216 mục + danh-sach-unit.txt + MD5.txt).
+- MD5 từng pack khớp khai 6/6; thời lượng pack khớp Gió khai (205,75 / 214,83 / 222,14 / 227,22 / 225,18 / 216,94 giây); MP3 mono 32 kbps 22050 Hz.
+- Manifest-lô đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30: đủ 221 hash duy nhất trừ đúng 5 mảnh chung đã loại theo giao việc; 0 hash lạ, 0 pack sai; offset không chồng, không vượt thời lượng pack; khe mảnh 0,299–0,301 giây; silencedetect -45 dB: 0 khoảng lặng ≥2 giây ở cả 6 pack.
+- Nghe kiểm độc lập (faster-whisper small, tiếng Anh): nghe trọn pack Bài 9 — nội dung đúng Unit 9 (peer pressure, bullying, unemployment...), overlap 0,75, 63/67 từ khoá dài; 15 đoạn mẫu đầu/giữa/cuối của 5 pack còn lại đều đúng nội dung. 3 điểm dưới 1,00 đều giải thích được, không phải lỗi pack: chỗ trống ______ không có tiếng; "Urbanisation/Ha Noi" máy nhận diện chuẩn hoá chính tả Mỹ thành "Urbanization/Hanoi"; "am reading" nghe thành "I'm reading" — đã kiểm lại 2 lát cắt độc lập (cả mảnh "Nhận định d: am reading"), Amy đọc đúng mảnh "am reading", máy nhận diện tự thêm "I" vì mảnh chỉ có 2 từ đứng riêng.
+- Ghi chú: Gió loại 5 mảnh chung khỏi cả pack lẫn manifest (Mưa chỉ loại khỏi manifest) — cả hai cách đều đúng vì 5 mảnh đã có trong manifest Thái Sơn; khi gộp, app phát 5 mảnh này từ pack Thái Sơn.
+- Kết quả: ĐẠT 6/6. Gió xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới. CHƯA gộp lên app — theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết (hiện mới 12/30 Unit đã nộp: Mưa 6 + Gió 6; Mây/Nắng/Sao đang làm).
+— Đạo diễn, ca 19:12 ngày 11/12/2026
