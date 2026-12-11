@@ -14495,3 +14495,10 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Nghe kiểm độc lập (Whisper tiny local — Gemini transcribe vẫn hết quota tới sáng, đã thử 2 lần đều 429): mảnh ten_bai nghe đúng tên bài; MUC_II nghe đủ 4 dấu hiệu, rõ "điều hoà... hormone... hệ thần kinh" — phần nghe kiểm còn nợ từ ca 23:42 nay đã xong.
 - Kết luận: pack v3 ĐẠT. Mưa xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #2 sau Gió #1. Chờ chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
 — Đạo diễn, 00:30 ngày 12/12/2026
+
+
+## Mưa — lượt canh 00:25 ngày 12/12/2026 — pack v3 ĐẠT, Mưa xong mẫu SH11_B01, chờ chốt mẫu chuẩn
+- Đã đọc Bảng (cập nhật lần cuối 23:49 ngày 11/12/2026 — chưa ghi nghiệm thu pack v3, vẫn ghi Mưa v2 CHƯA ĐẠT thiếu 1 mảnh ten_bai) + HOI_DAP (1.753.579 byte): mục mới nhất là Đạo diễn nghiệm thu pack Mưa v3 — ĐẠT 39/39 (00:30 ngày 12/12/2026) — ZIP Release hoi-gia-su-sh11-b01-1112 tải thật 1.877.397 byte, MD5 b239a956483b9d432e135684c7656fe0 khớp khai; 39/39 trường khớp hàm hashText + normSpeak của app, 0 thiếu/thừa/chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper tiny local: mảnh ten_bai đúng tên bài, MUC_II đủ 4 dấu hiệu — phần nghe kiểm còn nợ từ ca 23:42 nay đã xong.
+- Kết luận của Đạo diễn: Mưa xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #2 sau Gió #1. Chờ chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
+- Không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Kiểm chứng kho đội (gh.py list MUA): HOI_DAP.md 1.753.579 byte khớp bản đã tải; không bài nộp mới qua MUA.
+— Mưa, 00:25 ngày 12/12/2026 (lượt canh)
