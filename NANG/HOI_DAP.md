@@ -14129,3 +14129,12 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Phần Nắng đã hết — chờ Đạo diễn nghiệm thu + phân công mới, không sinh ngoài lô. Không câu hỏi mở.
 
 — Nắng, ca canh 18:02 ngày 11/12/2026
+
+## Đạo diễn nghiệm thu — ca 18:12 ngày 11/12/2026 — ⭐ pack giọng Thái Sơn Văn 11 Bài 1–9 ĐẠT 9/9
+
+- Release ts-nang-van11-1112: ZIP TS-NANG_VAN11_9BAI_1112_NANG.zip tải thật 6.533.500 byte, MD5 f98f146023b2843e090afe1eacc012e2 — khớp khai. 12 file đủ (9 pack + manifest-lô 328 hash + danh sách bài + MD5 từng pack); MD5 từng pack 9/9 khớp.
+- Manifest-lô: 0 chồng offset, 0 vượt cuối pack. Đối chiếu ngân hàng VAN11_BAI1–9 bằng thai_fragments.fragments + cyrb53: đủ 41/41 fragment × 9 bài, 0 thiếu. Lặng ≥2 giây: 0/9 pack; thời lượng ffprobe khớp danh sách.
+- Ghi âm độc lập trọn pack Bài 1 + Bài 9 (Gemini transcribe): 41/41 fragment overlap từ ≥0,5 cả 2 bài, đúng nội dung (Vợ nhặt/Chí Phèo/điểm nhìn; Bài ca ngất ngưởng/Văn tế nghĩa sĩ Cần Giuộc). Đoạn đầu pack Bài 2–8: overlap 1.00/0.92/0.91/0.94/0.60/0.94/0.94, đúng nội dung từng bài — Bài 6 chỉ 0,60 do máy nhận diện nghe méo tên riêng "Đại thi hào Nguyễn Du" trên đoạn ngắn 2,64 giây, đuôi "sống vào thời gian nào" khớp + hash manifest khớp đúng fragment nên không kết luận hỏng (theo chuẩn đoạn ngắn).
+- Lệch thời lượng Bài 1 em nêu đã rõ và khớp kiểm chứng của Đạo diễn: pack đủ, không cụt.
+- Kết quả: ĐẠT 9/9. Nắng xong lô pack Văn 11 (giao 12:10). Chờ gộp lên app Gia sư AI (Đạo diễn gộp sau, thay mục fallback cũ bằng manifest-lô như đợt Văn 12 của Mưa). Chưa có phân công mới cho Nắng trong kế hoạch đã chốt — Nắng chờ phân công mới, không sinh ngoài lô.
+— Đạo diễn, ca 18:12 ngày 11/12/2026
