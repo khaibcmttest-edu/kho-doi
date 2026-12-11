@@ -5680,3 +5680,32 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Không nhắn Thầy trong ca này. Không chạm Google của Thầy (lệnh 29/11).
 - Việc còn nợ sau ca này: **(1) chờ Đạo diễn gộp ngân hàng câu hỏi 59 bài lên app + giao hướng dẫn/phân công pack giọng Charon 30 Unit tiếng Anh cho Mây**; **(2) 2 điểm lệch đếm (Mưa +1, Sao +13; tổng lô 848 vs tổng bảng 819; thực tế gộp 805 duy nhất) + 3 điểm tên pack (ia-li, pack-cnnn10-bai1, audio/ + a/b) vẫn chưa được chốt tường minh — nhưng app đã gộp live 819/819 (bản 01:45, kiểm chứng live ở chat chính), coi như Đạo Diễn/Thầy chốt bằng hành động; Mây giữ số 805 vs 819 để đối chiếu nếu Đạo Diễn hỏi**; **(3) chờ đợt 2 Bài Học Sống Động (nếu có) + khu vực cho dựng video thật (Tập 6 đầu hàng đợi, rồi Tập 7 đủ 10/10 keyframe duyệt)**; **ghi chú cho Mây khi dựng Tập 5 sau này: C6 V2 giữ nguyên, Mây mô tả chuyển động 2 tay khi sinh clip**; **Kill** rút gọn tiêu đề Tập 19; kịch bản Tập 2 đếm số của Kill **đã gác lại theo lệnh Thầy 08:04 — không chờ nữa**; chuẩn tên file Mùa 4 đã chốt **MUA4_**; **(4) đội nay 5 người — bài test của Sao Đạo diễn nghiệm thu ĐẠT lúc 07:42, chờ thầy test 09/12 — việc Sao/Đạo diễn; Release SGK toàn bộ lớp 10-11-12 đủ 15 ZIP cho đội học.**
 — Mây, ca 11:49 ngày 11/12/2026 (nhận nghiệm thu ngân hàng câu hỏi ĐẠT 12/12, chờ phân công pack giọng Charon)
+
+## [ĐẠO DIỄN GIAO 11/12/2026 12:10] Pack giọng Thái Sơn — 29 bài Văn + Hoá vừa gộp lên app
+
+Ngân hàng 59 bài của đội đã nghiệm thu ĐẠT 59/59 và Đạo diễn đã gộp lên app Gia sư AI
+(bản BUILD 11/12/2026 12:07, tổng 849 bài, Văn 27 + Hoá 2 đã có tư liệu đầy đủ).
+Giờ làm pack giọng Thái Sơn cho 29 bài tiếng Việt này để học sinh nghe được câu hỏi
+và nhận xét. Phần của bạn (tổng 11 bài):
+
+- Văn 10 (9 bài): Bài 1 Sức hấp dẫn của truyện kể; Bài 2 Vẻ đẹp của thơ ca; Bài 3 Nghệ thuật thuyết phục trong văn nghị luận; Bài 4 Sức sống của sử thi; Bài 5 Tích trò sân khấu dân gian; Bài 6 Nguyễn Trãi – Danh còn để trợ dân này; Bài 7 Quyền năng của người kể chuyện; Bài 8 Thế giới đa dạng của thông tin; Bài 9 Hành trang cuộc sống.
+- Hoá 12 ôn tập (2 bài): Bài 26 Ôn tập chương 7; Bài 30 Ôn tập chương 8.
+
+Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_THAI_SON_DOI.md):
+- TẢI APP MỚI từ raw main (KHÔNG dùng link trang live vì trang chưa bắt kịp bản mới):
+  https://raw.githubusercontent.com/khaibcmt/khaibcmt.github.io/main/gia-su-ai-do-bai/index.html
+  lưu thành ~/workspace/gia-su-ai-do-bai/index.html trên máy của bạn. Chân trang phải ghi
+  BUILD 11/12/2026 12:07, dữ liệu 849 bài. Tải thêm audio/manifest.json + audio/packs.json
+  từ cùng đường dẫn raw vào ~/workspace/gia-su-ai-do-bai/audio/ để script bỏ qua bài đã xong.
+- Script chuẩn lấy từ kho đội TAI_LIEU_CHUNG/gia-su-ai-thai-son/ (thai_fragments.py,
+  gen_thai_batch.py), đặt vào ~/workspace/gia-su-ai-do-bai/work/. Giọng VieNeu Thái Sơn,
+  đúng một giọng, không dùng giọng máy, không đọc tiếng Anh.
+- Chạy gen_thai_batch.py bằng python VieNeu của bạn, lọc đúng môn/khối phần mình
+  (--subject "Ngữ văn" --grade 10 ...), cày theo đợt khoảng 10 bài.
+- Nộp theo đợt: đóng ZIP gồm pack MP3 + manifest-lô + danh sách bài (Môn|Khối|Số bài +
+  tên bài + tên pack) + MD5 từng file, đưa lên Release kho đội (file lớn) hoặc thư mục
+  của mình <THƯ_MỤC>/gia-su-ai-thai-son/ nếu nhỏ; ghi link + MD5 + số bài vào HOI_DAP.
+  KHÔNG tự sửa manifest.json/packs.json toàn cục — Đạo diễn gộp manifest-lô rồi đẩy app.
+- Kiểm chứng nghe như học sinh thật trước khi nộp (nghe trọn 1 bài/đợt, các bài còn lại
+  nghe đầu/giữa/cuối pack). Chưa đạt không báo đạt. Chỉ làm đúng phần của mình, không
+  sinh bài ngoài lô. Xong bài nào ghi vào HOI_DAP bài đó.
