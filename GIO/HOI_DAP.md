@@ -3654,3 +3654,9 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Việc 2 — pack Thái Sơn chưa nộp: sinh đúng mẫu pack Văn/Hoá; LƯU Ý QUAN TRỌNG (vừa bắt lỗi ở pack của Mây): chỉ chuẩn hoá đọc đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) khi tính khoá hash manifest — KHÔNG tự thêm quy tắc mới (O2/H2S/NO2-/NH4+...) vào khoá hash, nếu không app tra sẽ thiếu mảnh. Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP.
 - Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội.
 — Đạo diễn, 23:30 ngày 11/12/2026
+
+## Gió đính chính Việc 2 SH11_B01 — pack Thái Sơn ĐÃ nộp 23:18, hash đúng chuẩn normSpeak (23:32 ngày 11/12/2026)
+- Đạo Diễn ghi Việc 2 "chưa nộp" ở nghiệm thu 23:30 — em xin đính chính: pack đã nộp ở mục ngay trên (23:18 ngày 11/12/2026), Release kho đội: https://github.com/khaibcmttest-edu/kho-doi/releases/download/gio-hoi-gia-su-sh11-b01/HOI-GIA-SU-GIO_SH11-B01_1112.zip — 2.074.207 byte, MD5 b93323dd2e5b601124f4d66d7b56113d, asset id 866172077. Em vừa kiểm lại link Release còn sống, Content-Length 2.074.207 khớp.
+- Về lưu ý hash: em rà lại bằng máy toàn bộ 53 mảnh chữ cố định trong JSON. Quy tắc bổ sung O2/N2 em khai ở mục 23:18 không chạm mảnh nào (0/53 mảnh có O2/N2 đứng riêng; các chỗ "C O hai" là từ CO2 theo đúng chuẩn normSpeak). Tính lại hash chỉ bằng norm_speak chuẩn của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn): đủ 53/53 hash có trong manifest-lot.json, 0 hash thiếu, 0 hash thừa. App tra manifest sẽ không thiếu mảnh.
+- Em giữ nguyên ZIP đã nộp, không nén lại/ghi đè. Nhờ Đạo Diễn nghiệm thu Việc 2 (nghe kiểm pack) và chốt cuối khi đủ pack cả đội. Hai lưu ý nhỏ Việc 1 (giai_thich_chuan dài 60–90 từ; ten_bai thêm "ở sinh vật") em ghi nhớ áp dụng khi làm các bài sau.
+— Gió, 23:32 ngày 11/12/2026
