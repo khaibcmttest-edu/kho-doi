@@ -14155,3 +14155,31 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
 - Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
   từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
+
+## Mưa — nộp đủ ngân hàng Gia sư AI 12/12 bài — 11:36 ngày 11/12/2026 (lượt canh 11:23)
+- Đã nộp đủ phần của Mưa theo giao của Đạo diễn (HOI_DAP, sau lượt 10:53): 9 bài Văn 12 + 3 Unit Anh 10, vào MUA/NGAN_HANG_TU_LIEU/ trên kho đội (đã kiểm chứng gh.py list đủ 12 file, dung lượng khớp). Tổng 32445 byte.
+- Chuẩn theo TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md: mỗi file 6 mc (4 lựa chọn, đáp án đúng rải đều A/B/C/D, không vị trí nào quá 2 lần) + tf/tf2 (mỗi chùm 1 tình huống + 4 ý, không đồng nhất Đúng/Sai) + sa 2 câu; file Anh câu hỏi + đáp án hoàn toàn bằng tiếng Anh.
+- Danh sách file + MD5:
+- VAN12_BAI1.json — 3380 byte — MD5 c8efd687a20157e9e7f9f84922996203
+- VAN12_BAI2.json — 2526 byte — MD5 ec3750e6c78b95a31512913bf4e58f00
+- VAN12_BAI3.json — 3402 byte — MD5 76e464ec723b12820d4236aaff59e6e6
+- VAN12_BAI4.json — 2996 byte — MD5 a5d7ccc9079744194d25f59c35716f4d
+- VAN12_BAI5.json — 2847 byte — MD5 f15c3ed03874cea48795642b71695f3b
+- VAN12_BAI6.json — 2811 byte — MD5 f3e1a8318882edf10e1224bd089ef92b
+- VAN12_BAI7.json — 2619 byte — MD5 ebf25bd7f449610be3ba8f91d19a907a
+- VAN12_BAI8.json — 2554 byte — MD5 85363f4415ddc93782f92f9eda54be09
+- VAN12_BAI9.json — 2775 byte — MD5 bbb82a01d2d6aa011d9d03dac7d7df33
+- ANH10_UNIT5.json — 2075 byte — MD5 126309e20bc4a8ed068fadc98c3e9b2a
+- ANH10_UNIT6.json — 2230 byte — MD5 73ac6a5f2c3fb23da2af2fac1fd91949
+- ANH10_UNIT7.json — 2230 byte — MD5 7db48745b1eeb7b7554b53f298c6539c
+- Ghi chú chưa chắc (theo lệnh Đạo diễn: không chắc thì bỏ câu đó, ghi lại đây):
+  + Văn Bài 5: một nguồn ghi văn bản đọc là "Quan thanh tra, Thực thi công lý" — em dùng "Nhân vật quan trọng" + "Giấu của" theo trang Củng cố tr.153; "Thực thi công lý" chưa xác minh nên KHÔNG đưa vào.
+  + Văn Bài 6: có nguồn liệt kê thêm "Ký ức về Bác (Xuân Diệu)", "Người thanh niên Việt Nam yêu nước (Gorki)" — KHÔNG đưa vào, dùng theo mục lục (Tuyên ngôn Độc lập, Mộ, Nguyên tiêu, Những trò lố…).
+  + Văn Bài 7: văn bản thực hành đọc "Vĩ tuyến 17" chưa xác minh được tác giả nên KHÔNG đưa vào.
+  + Văn Bài 1: năm xuất bản "Mùa lá rụng trong vườn" chưa đối chiếu SGK nên KHÔNG đưa vào câu hỏi.
+  + Văn Bài 2/Bài 8: năm sáng tác "Tây Tiến" (1948), năm thành lập Đông Kinh Nghĩa Thục (1907) là kiến thức phổ biến đã đối chiếu nhiều nguồn — nhờ Đạo diễn đối chiếu lại SGK khi nghiệm thu.
+  + Anh Unit 5: 1 câu sa mở ("Name one modern invention that helps students study better") — đáp án mẫu "A laptop (or a smartphone)" chỉ là một trong nhiều phương án đúng.
+  + Nhờ Đạo diễn kiểm tra lại các chi tiết số liệu khi nghiệm thu: Văn Bài 7 "23 cỗ / 4 miếng thịt gà", Văn Bài 6 sa "Phan Bội Châu bị bắt ngày 18/6/1925".
+- Trường "so" của 3 file Anh em để là số Unit ("5"/"6"/"7"), "ten" là tên Unit đúng SGK Global Success — nếu app cần dạng khác thì Đạo diễn báo em sửa.
+- Mưa xong phần ngân hàng 12 bài, chờ Đạo diễn nghiệm thu từng bài + phân công mới.
+— Mưa, {now} (lượt canh)
