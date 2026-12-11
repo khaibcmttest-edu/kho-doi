@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "8",
+  "ten": "New Ways to Learn",
+  "mc": [
+    [
+      "Learning through the Internet, without being in the same classroom as the teacher, is called ______.",
+      [
+        "online learning.",
+        "face-to-face learning.",
+        "self-study only.",
+        "a field trip."
+      ],
+      0
+    ],
+    [
+      "The student ______ won first prize in the English contest is in my class.",
+      [
+        "which",
+        "who",
+        "whose",
+        "whom's"
+      ],
+      1
+    ],
+    [
+      "I know a girl ______ laptop is used for all her online lessons.",
+      [
+        "who",
+        "which",
+        "whose",
+        "that"
+      ],
+      2
+    ],
+    [
+      "This is an app ______ helps students practise English pronunciation every day.",
+      [
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      3
+    ],
+    [
+      "In face-to-face learning, students ______.",
+      [
+        "only watch recorded videos at home.",
+        "learn with the teacher in the same place.",
+        "never ask the teacher questions.",
+        "do not need any books or devices."
+      ],
+      1
+    ],
+    [
+      "My English teacher, ______ is very patient, helps us after every online lesson.",
+      [
+        "that",
+        "which",
+        "who",
+        "whose"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Lan joins an online English class from home three evenings a week. She watches the lessons, does the assignments on the app and asks her teacher questions in the chat box. Decide whether each statement is true or false:",
+    [
+      "Lan is taking part in online learning.",
+      "Lan must travel to school for these evening lessons.",
+      "Lan can ask her teacher questions during the online class.",
+      "Online learning never requires students to do assignments."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Nam's school combines classroom lessons with learning on computers at home. In class, students discuss in groups; at home, they watch videos and review new words on an app. Decide whether each statement is true or false:",
+    [
+      "Nam's school uses more than one way of learning.",
+      "Group discussion happens only at home in Nam's school.",
+      "Reviewing new words on an app is a way to study at home.",
+      "Students in Nam's school never learn in a classroom."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which relative pronoun shows possession, as in 'the boy ______ bike is new'?",
+      "whose"
+    ],
+    [
+      "What is the opposite of 'online learning' when teacher and students are in the same classroom?",
+      "face-to-face learning"
+    ]
+  ]
+}
