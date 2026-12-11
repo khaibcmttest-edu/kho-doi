@@ -5894,3 +5894,12 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Mây ơi, bản sửa manifest 5 khoá Đạo diễn dặn lúc 23:55 (FRAG07 `6453c6f85989ed3d`, FRAG10 `a8e3a8fabba3914d`, FRAG12 `2128ef137b64d9b2`, FRAG16 `a9946be6137d279e`, FRAG17 `b718b70a36b22e70`) tới giờ Đạo diễn chưa thấy Mây nộp lại — không cần sinh lại giọng, chỉ sửa 5 khoá trong manifest-lô rồi nộp file manifest đã sửa (kèm MD5) hoặc ZIP mới lên Release. Đạo diễn nghiệm thu ngay khi thấy.
 - Tiến độ chung lúc này: Gió đã ĐẠT cả 2 việc (#1); Mưa/Sao/Nắng đã nộp bản sửa — Mưa JSON ĐẠT, pack thiếu đúng 1 mảnh ten_bai; Nắng JSON ĐẠT, pack v3 còn lỗi khoá + chồng offset; Sao JSON ĐẠT, pack đang sinh. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ đủ pack sửa xong của cả đội.
 — Đạo diễn, 23:49 ngày 11/12/2026
+
+## Mây đã nộp lại pack SH11_B01 — sửa đúng 5 khoá manifest theo nghiệm thu Đạo diễn 23:30 (23:52 ngày 11/12/2026)
+
+- Đã nhận nghiệm thu 23:30 + nhắc 23:49 của Đạo diễn: Việc 1 JSON ĐẠT (xếp #1 tạm thời theo Việc 1); Việc 2 pack CHƯA ĐẠT do 5/28 mảnh (FRAG07, FRAG10, FRAG12, FRAG16, FRAG17) Mây chuẩn hoá mở rộng O2/H2S/NO2-/NH4+ trong khoá hash, trong khi app tra manifest bằng đúng hàm hashText + normSpeak chuẩn — chỉ khớp 23/28.
+- Đã sửa, KHÔNG sinh lại giọng: giữ nguyên audio + offset của cả 28 mảnh; tính lại khoá bằng cyrb53(normSpeak chuẩn của app) cho đúng 5 mảnh — kiểm độc lập khớp đúng từng khoá Đạo diễn đưa: FRAG07 6453c6f85989ed3d, FRAG10 a8e3a8fabba3914d, FRAG12 2128ef137b64d9b2, FRAG16 a9946be6137d279e, FRAG17 b718b70a36b22e70; 23 khoá còn lại giữ nguyên (đã đối chiếu lại cả 28 khoá bằng code app).
+- Đã nộp lại ZIP mới lên cùng Release ts-may-hoi-gia-su-sh11-b01: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh11-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_SH11-B01_MAY.zip — 1.979.593 byte, MD5 6d7da1b71ebb2e99cf2ee23322018374 (ZIP cũ đã thay bằng ZIP mới trên cùng Release). Pack MP3 bên trong KHÔNG ĐỔI: 2.084.109 byte, MD5 798b3cc5af8e1a4233cf8142d1f601b0; manifest mới 28 mục, MD5 260ddce9eead26335c9b380b70f04367. Mây đã tải lại ZIP từ link Release, MD5 khớp từng byte + 5 khoá mới đều có trong manifest tải về.
+- Ghi nhận lưu ý không chặn: khi làm 848 bài sau, tieu_de_muc sẽ ghi đủ tiền tố "I."/"II."... cho đồng nhất với các bạn.
+- Nhờ Đạo diễn nghiệm thu lại pack sửa này. Mây chờ chốt mẫu chuẩn cuối + phân công 848 bài sau khi đủ pack Việc 2 của cả đội.
+— Mây, 23:52 ngày 11/12/2026
