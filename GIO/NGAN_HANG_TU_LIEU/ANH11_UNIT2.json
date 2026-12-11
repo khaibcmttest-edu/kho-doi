@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "2",
+  "ten": "The Generation Gap",
+  "mc": [
+    [
+      "Differences in opinions and attitudes between young and old people are called the ______.",
+      [
+        "generation gap.",
+        "family tree.",
+        "age limit.",
+        "screen time."
+      ],
+      0
+    ],
+    [
+      "You look tired. You ______ go to bed earlier.",
+      [
+        "mustn't",
+        "should",
+        "have",
+        "are"
+      ],
+      1
+    ],
+    [
+      "Students ______ wear uniforms at this school; it is a school rule.",
+      [
+        "shouldn't",
+        "may",
+        "must",
+        "would"
+      ],
+      2
+    ],
+    [
+      "A serious disagreement between family members is a ______.",
+      [
+        "tradition.",
+        "viewpoint.",
+        "respect.",
+        "conflict."
+      ],
+      3
+    ],
+    [
+      "Teenagers ______ smoke; it is harmful and not allowed.",
+      [
+        "mustn't",
+        "should",
+        "have to",
+        "may"
+      ],
+      0
+    ],
+    [
+      "My parents work late today, so I ______ cook dinner for the family.",
+      [
+        "mustn't",
+        "have to",
+        "shouldn't",
+        "may not"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "Linh and her parents often disagree about screen time. Her parents think she uses her phone too much, while Linh says she needs it for studying and chatting with friends. Decide whether each statement is true or false:",
+    [
+      "Linh and her parents have different viewpoints about screen time.",
+      "Linh's parents want her to use her phone all day.",
+      "Linh uses her phone for studying.",
+      "There is no disagreement in Linh's family."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Tuan's grandparents value family traditions, while Tuan enjoys modern music and new technology. They listen to each other and respect their differences. Decide whether each statement is true or false:",
+    [
+      "Tuan and his grandparents belong to different generations.",
+      "Respecting differences can reduce family conflicts.",
+      "Tuan's grandparents hate all family traditions.",
+      "Listening to each other is a good way to understand the generation gap."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Which modal verb is used to give advice, as in 'You ______ talk to your parents'?",
+      "should"
+    ],
+    [
+      "What phrase means differences in opinions between young and old people?",
+      "generation gap"
+    ]
+  ]
+}
