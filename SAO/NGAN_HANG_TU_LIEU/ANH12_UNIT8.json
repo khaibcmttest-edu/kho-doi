@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "8",
+  "ten": "Wildlife Conservation",
+  "mc": [
+    [
+      "What does 'extinct' mean?",
+      [
+        "Not common or frequent",
+        "When a particular type of plant or animal stops existing",
+        "To continue to live despite danger",
+        "To protect the natural environment"
+      ],
+      1
+    ],
+    [
+      "Choose the correct answer: We can't release injured animals into the wild ______ they are treated and fully recovered.",
+      [
+        "than",
+        "as",
+        "unless",
+        "because of"
+      ],
+      2
+    ],
+    [
+      "Choose the correct answer: There are more endangered species today ______ there were 50 years ago.",
+      [
+        "as",
+        "unless",
+        "provided",
+        "than"
+      ],
+      3
+    ],
+    [
+      "According to the reading text, more than ______ volunteers participated in sea turtle conservation activities on Con Dao Island.",
+      [
+        "600",
+        "60",
+        "6,000",
+        "30"
+      ],
+      0
+    ],
+    [
+      "The exhibition 'Paint for wildlife' will include more than ______ paintings.",
+      [
+        "3",
+        "13",
+        "30",
+        "300"
+      ],
+      2
+    ],
+    [
+      "Wild animals need to live in their natural habitats in order to ______.",
+      [
+        "survive",
+        "become extinct",
+        "live in captivity",
+        "be hunted"
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "A student is reading wildlife conservation news. Decide whether each statement is true or false:",
+    [
+      "Volunteers made sure the sea turtles' spawning ground was safe.",
+      "Sea turtle populations have increased dramatically everywhere.",
+      "Local authorities are taking measures to restore the coral reef ecosystem in Nha Trang Bay.",
+      "Paintings at the wildlife exhibition will be sold to raise money for endangered species."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "tf2": [
+    "A class is learning vocabulary about conserving wildlife. Decide whether each statement is true or false:",
+    [
+      "Captivity is the situation in which an animal is kept somewhere and is not allowed to leave.",
+      "To conserve is to protect the natural environment.",
+      "A rare animal is very common and frequent.",
+      "Scientists estimate that every day around 150 species become extinct, according to the unit exercise."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Where will the 'Paint for wildlife' exhibition be held, according to the reading text?",
+      "Ha Noi"
+    ],
+    [
+      "What word means 'to continue to live or exist, usually despite difficulty or danger'?",
+      "survive"
+    ]
+  ]
+}
