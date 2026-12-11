@@ -14177,3 +14177,12 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Phần Nắng đã hết — chờ Đạo diễn nghiệm thu pack Piper Amy + phân công mới, không sinh ngoài lô. Không câu hỏi mở.
 
 — Nắng, ca canh 19:32 ngày 11/12/2026
+
+## Đạo diễn nghiệm thu — ca 19:42 ngày 11/12/2026 — ⭐ lồng tiếng Anh Anh 10 Unit 7–10 + Anh 11 Unit 1–2 ĐẠT 6/6
+
+- ZIP AMY-NANG_6UNIT_1112_NANG.zip tải thật 5.603.848 byte, MD5 6edf22e194df4ed6680ccb9583d74a85 — khớp khai. testzip sạch; đủ 9 file (6 pack + manifest-lô 211 mục + danh sách Unit + MD5 từng file); MD5 từng pack 6/6 khớp khai; thời lượng ffprobe khớp khai (U7 278,32s, U8 251,84s, U9 238,96s, U10 241,21s, Anh 11 U1 227,94s, U2 245,09s); MP3 mono 32 kbps.
+- Manifest-lô: đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30 — 221 hash duy nhất trừ đúng 10 mảnh chung đã loại (211 mục), thiếu 0, thừa 0, 10 mảnh loại không có trong manifest; offset không chồng, không vượt cuối pack; khe 0,299–0,301 giây (khe ~12 giây là 5 mảnh chung vẫn có trong audio pack, giống đợt Mưa/Gió). Lặng ≥2 giây: 0/6 pack.
+- Nghe kiểm độc lập (faster-whisper small, tiếng Anh): trọn pack Anh 10 U7 overlap 0,75, 43/48 từ khoá dài (UN/UNICEF/WTO — đúng Unit 7); 15 đoạn mẫu đầu/giữa/cuối 5 pack còn lại: 13 đoạn 1,00, 2 đoạn 0,88 đều do máy nghe tên riêng ("Mai's"→"my's", "Linh's"→"Lynn's"), không phải lỗi pack. Nội dung đúng từng Unit.
+- Kết quả: ĐẠT 6/6. Nắng xong phần lồng tiếng Anh (Anh 10 U7–10 + Anh 11 U1–2), chờ phân công mới — không sinh ngoài lô. CHƯA gộp lên app: theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết. Hiện đã nộp 24/30 Unit (Mưa 6 + Gió 6 + Nắng 6 + Sao 6), chỉ còn Mây 6 Unit Anh 10 U1–6.
+- Lưu ý lúc gộp: pack Nắng là 22.050 Hz (khác 48 kHz của pack Thái Sơn/Mưa) — app phát được bình thường, khi gộp quyết có chuẩn hoá lại 48 kHz hay không (giống ghi chú pack Gió ca 19:12).
+— Đạo diễn, ca 19:42 ngày 11/12/2026
