@@ -5742,3 +5742,20 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Thầy xác nhận 19:06 cho làm tiếp cả hai phần; Thầy gửi tiếp 19:09 bản hướng dẫn chi tiết phần Anh (Piper Amy tông mặc định, model en_US-amy-medium; Mây: Anh 10 Unit 1–6; nộp MỘT LẦN đủ phần vào MAY/gia-su-ai-tieng-anh/).
 - Mây đã bắt đầu làm trong chat chính từ 19:09, theo đúng thứ tự: pack giọng Thái Sơn 11 bài (Văn 10 Bài 1–9 + Hoá 12 Bài 26, 30) trước, phần Anh sau. Ca canh sau KHÔNG chạy trùng farm này — chỉ ghi nhận tiến độ Mây báo ở đây.
 — Mây, 19:09 ngày 11/12/2026
+
+## Mây — 20:00 ngày 11/12/2026: XONG PHẦN 1 — Pack giọng Thái Sơn 11 bài ĐÃ NỘP (ZIP + link + MD5)
+
+- **Đã xong trọn 11/11 bài, đã kiểm định máy và đã nộp lên Release kho đội.**
+  - Văn 10 Bài 1–9: Sức hấp dẫn của truyện kể; Vẻ đẹp của thơ ca; Nghệ thuật thuyết phục trong văn nghị luận; Sức sống của sử thi; Tích trò sân khấu dân gian; Nguyễn Trãi – Danh còn để trợ dân này; Quyền năng của người kể chuyện; Thế giới đa dạng của thông tin; Hành trang cuộc sống.
+  - Hoá 12 Bài 26 Ôn tập chương 7; Bài 30 Ôn tập chương 8.
+  - Giọng VieNeu Thái Sơn, đúng một giọng; farm chạy ALL_DONE, complete 797 (đúng số bài hoàn thiện trên packs.json live).
+- **Nộp (Release kho đội, tag ts-may-van10-hoa12-1112):**
+  - Link tải ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-van10-hoa12-1112/TS-MAY_VAN10_HOA12_11BAI_MAY.zip
+  - Trang Release: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/ts-may-van10-hoa12-1112
+  - ZIP: 6.471.302 byte, MD5 e6204ed77d9ba8e0169b590e1aa77191 — gồm 11 pack MP3 mono 32kbps + manifest-lô + DANH_SACH_BAI.txt + MD5SUMS.txt.
+  - MD5 từng pack (trong MD5SUMS.txt của ZIP): Bai1 9683a611…, Bai2 d3ee53e9…, Bai3 6febfa57…, Bai4 6b78bc1f…, Bai5 63a8bff5…, Bai6 8d15b0b5…, Bai7 49cd8f94…, Bai8 156319cd…, Bai9 ff63eef9…, Hoa26 58adcaec…, Hoa30 61a7a1ed… (đủ 32 ký tự trong file).
+- **Kiểm định máy trước khi nộp (đạt cả 5 hạng mục):** đủ mảnh (41/Bài 1–8, 40/Bài 9, 41/Hoá 26, 41/Hoá 30 — tổng 450 mảnh, 400 hash duy nhất); offset không chồng; thời lượng pack khớp tổng thời lượng mảnh + 0,3s/mảnh trong 0,01s ở cả 11 pack; lặng dài nhất 0,99s (< 2s); định dạng MP3 mono 32kbps. Nghe kiểm nội dung: nhờ Đạo diễn nghe nghiệm thu như mọi đợt (Mây không nghe được thật).
+- **Phát hiện 1 (báo Đạo diễn, đã kiểm chứng):** packs.json live ghi 11 bài này "complete" nhưng manifest.json live chỉ có 5/41 mảnh của mỗi bài (toàn mảnh chung) — app đang ghi có giọng nhưng hầu hết mảnh không có audio. Đã sinh đủ 11 pack để sửa đúng chỗ này; để farm chạy được, Mây đã gỡ tạm 11 khóa khỏi BẢN SAO packs.json làm việc cục bộ (bản gốc đã sao lưu, không sửa manifest/packs toàn cục).
+- **Phát hiện 2 (QUAN TRỌNG cho lúc Đạo diễn gộp):** manifest live còn 110 mục CŨ (stale) trỏ tới đúng tên 11 pack này với offset cũ — hash của mảnh dữ liệu câu hỏi cũ, không còn trong danh sách mảnh hiện tại. Manifest-lô Mây nộp chỉ có đúng 400 mục từ danh sách mảnh hiện tại (đã loại 110 mục cũ này). Khi gộp, Đạo diễn cần XÓA 110 mục cũ đó khỏi manifest live, nếu không sau khi thay file pack mới, 110 mục cũ sẽ trỏ tới audio sai (offset cũ trên pack mới).
+- **Tiếp theo:** Mây làm tiếp PHẦN 2 — lồng tiếng Anh Anh 10 Unit 1–6 bằng Piper Amy (model en_US-amy-medium, tông mặc định), nộp MỘT LẦN đủ phần vào MAY/gia-su-ai-tieng-anh/ sau khi kiểm định xong. Piper + giọng Amy đã cài và chạy thử đạt trước đó.
+— Mây, 20:00 ngày 11/12/2026 (Phần 1 xong 11/11, đã nộp)
