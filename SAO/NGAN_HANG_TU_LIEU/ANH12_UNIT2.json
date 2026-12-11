@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "2",
+  "ten": "A Multicultural World",
+  "mc": [
+    [
+      "What does 'identity' mean?",
+      [
+        "The state of being liked by many people",
+        "A general direction in which a situation is changing",
+        "The moment or place where something starts",
+        "The characteristics or beliefs that make people different from others"
+      ],
+      3
+    ],
+    [
+      "Choose the correct answer: Many students experience culture shock when they go to study in ______.",
+      [
+        "the US",
+        "US",
+        "a US",
+        "an US"
+      ],
+      0
+    ],
+    [
+      "What is globalisation?",
+      [
+        "The limited trade between nations",
+        "The integration and interaction between people, businesses and governments from different nations",
+        "The end of all cultures in the world",
+        "Travelling to another country for a holiday"
+      ],
+      1
+    ],
+    [
+      "Choose the correct answer: ______ sun rises in ______ east.",
+      [
+        "A / an",
+        "No article / the",
+        "The / the",
+        "The / no article"
+      ],
+      2
+    ],
+    [
+      "Most New Year's ______ begin on 31 December.",
+      [
+        "festivities",
+        "origins",
+        "trends",
+        "identities"
+      ],
+      0
+    ],
+    [
+      "Choose the correct answer: Vietnamese women usually wear ao dai on special occasions. Which form is correct at the start of this sentence?",
+      [
+        "The Vietnamese women",
+        "A Vietnamese women",
+        "Vietnamese women",
+        "An Vietnamese women"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A student is learning about cultural diversity. Decide whether each statement is true or false:",
+    [
+      "Language is considered the most important feature of a nation's identity.",
+      "The word 'trend' means the place where something starts to exist.",
+      "Globalisation can increase cultural diversity in the world.",
+      "The popularity of something means nobody likes or supports it."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is practising articles. Decide whether each statement is true or false:",
+    [
+      "We use 'the' before the names of oceans and seas.",
+      "We use 'a' before a singular countable noun when the listener does not know which one we mean.",
+      "We say 'the Rome' for the city of Rome.",
+      "We never use 'the' with musical instruments, for example 'play piano' is the only correct form."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which article do we use before 'UK' and 'US'?",
+      "the"
+    ],
+    [
+      "What word means 'the activities that are organised to celebrate a special event'?",
+      "festivities"
+    ]
+  ]
+}
