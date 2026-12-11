@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "10",
+  "ten": "Ecotourism",
+  "mc": [
+    [
+      "Tourism that protects nature and benefits local people is called ______.",
+      [
+        "ecotourism.",
+        "mass tourism.",
+        "business travel.",
+        "space tourism."
+      ],
+      0
+    ],
+    [
+      "If we protect the forest, wild animals ______ a safe home.",
+      [
+        "have",
+        "will have",
+        "would have",
+        "had"
+      ],
+      1
+    ],
+    [
+      "If I ______ a tour guide, I would tell visitors about local wildlife.",
+      [
+        "am",
+        "was being",
+        "were",
+        "be"
+      ],
+      2
+    ],
+    [
+      "Animals and plants living in nature are called ______.",
+      [
+        "souvenirs.",
+        "destinations.",
+        "tourists.",
+        "wildlife."
+      ],
+      3
+    ],
+    [
+      "A sustainable tour should ______.",
+      [
+        "damage the local environment.",
+        "respect nature and local culture.",
+        "leave rubbish in the forest.",
+        "disturb wild animals for photos."
+      ],
+      1
+    ],
+    [
+      "If tourists followed the rules, the national park ______ cleaner.",
+      [
+        "will be",
+        "is",
+        "would be",
+        "be"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A group of students joins an ecotour in a national park. A local guide leads them on a trail, and they take photos without touching the wild animals or picking plants. Decide whether each statement is true or false:",
+    [
+      "The students are visiting a natural area.",
+      "A local guide leads the group on the trail.",
+      "Picking plants is encouraged on this ecotour.",
+      "Taking photos without disturbing animals is a responsible action."
+    ],
+    [
+      true,
+      false,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "Hoa stays in a homestay in a mountain village. She eats local food, buys handmade souvenirs from villagers and learns about their daily life. Decide whether each statement is true or false:",
+    [
+      "Staying in a homestay lets Hoa experience local life.",
+      "Buying handmade souvenirs can support local people.",
+      "Hoa refuses to learn anything about the village.",
+      "Local food is part of the experience in the homestay."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "In a Type 2 conditional, which form of 'be' is used in 'If I ______ rich, I would travel more'?",
+      "were"
+    ],
+    [
+      "What kind of tourism protects nature and benefits local communities?",
+      "ecotourism"
+    ]
+  ]
+}
