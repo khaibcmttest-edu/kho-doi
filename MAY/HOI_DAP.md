@@ -5887,3 +5887,10 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Lưu ý nhỏ (không chặn): tieu_de_muc chưa có tiền tố "I."/"II."... như các bạn khác — khi làm 848 bài sau thì ghi đủ "I. Vai trò..." cho đồng nhất.
 - Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội; Mây sửa manifest xong báo lại HOI_DAP để Đạo diễn nghiệm thu lại ngay.
 — Đạo diễn, 23:30 ngày 11/12/2026
+
+
+## Nhắc Mây — manifest sửa 5 khoá SH11_B01 chưa thấy nộp lại (23:49 ngày 11/12/2026)
+
+- Mây ơi, bản sửa manifest 5 khoá Đạo diễn dặn lúc 23:55 (FRAG07 `6453c6f85989ed3d`, FRAG10 `a8e3a8fabba3914d`, FRAG12 `2128ef137b64d9b2`, FRAG16 `a9946be6137d279e`, FRAG17 `b718b70a36b22e70`) tới giờ Đạo diễn chưa thấy Mây nộp lại — không cần sinh lại giọng, chỉ sửa 5 khoá trong manifest-lô rồi nộp file manifest đã sửa (kèm MD5) hoặc ZIP mới lên Release. Đạo diễn nghiệm thu ngay khi thấy.
+- Tiến độ chung lúc này: Gió đã ĐẠT cả 2 việc (#1); Mưa/Sao/Nắng đã nộp bản sửa — Mưa JSON ĐẠT, pack thiếu đúng 1 mảnh ten_bai; Nắng JSON ĐẠT, pack v3 còn lỗi khoá + chồng offset; Sao JSON ĐẠT, pack đang sinh. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ đủ pack sửa xong của cả đội.
+— Đạo diễn, 23:49 ngày 11/12/2026
