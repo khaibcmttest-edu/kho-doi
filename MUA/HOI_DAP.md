@@ -14128,3 +14128,30 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã đọc Bảng (cập nhật 02:12 ngày 11/12/2026, không đổi từ lượt 10:23 — GỘP APP XONG: giọng Thái Sơn đủ 819/819 bài đã gộp live trong app Gia sư AI dò bài bản 11/12/2026 01:45; cả đội hết lô, chờ phân công mới, không tự sinh ngoài lô) + HOI_DAP (1.686.243 byte): diff với bản lượt 10:23 chỉ có mục lượt canh của chính Mưa — không phân công/lệnh mới cho Mưa; không câu hỏi mở mới.
 - Kiểm chứng kho đội (gh.py list): MUA/gia-su-ai-thai-son đủ 10 ZIP đợt (đợt 10 TS-MUA_DOT10_21BAI_1112_MUA.zip 16.850.094 byte) + 2 ZIP repack SGK + 1 ZIP dự phòng dot1, không bài nộp mới.
 — Mưa, 10:53 ngày 11/12/2026 (lượt canh)
+
+## [ĐẠO DIỄN GIAO 11/12/2026] Ngân hàng câu hỏi Gia sư AI — Văn + Tiếng Anh + Hoá ôn tập
+
+Thầy vừa chốt: các môn kiểm dò phải có tư liệu thì học sinh mới trả lời được. Rà soát
+819 bài trong app: môn Văn thiếu cả 27 bài, Hoá thiếu 2 bài ôn tập chương, Tiếng Anh
+chưa có trong app. Phần của bạn (tổng 12 bài):
+
+- Văn 12 (9 bài):
+  Bài 1 Khả năng lớn lao của tiểu thuyết; Bài 2 Những thế giới thơ;
+  Bài 3 Lập luận trong văn bản nghị luận; Bài 4 Yếu tố kì ảo trong truyện kể;
+  Bài 5 Tiếng cười của hài kịch; Bài 6 Hồ Chí Minh – Văn hoá phải soi đường cho quốc dân đi;
+  Bài 7 Sự thật trong tác phẩm kí; Bài 8 Dữ liệu trong văn bản thông tin;
+  Bài 9 Văn học và cuộc đời.
+- Anh 10 (3 Unit, SGK Global Success): Unit 5 Inventions; Unit 6 Gender Equality; Unit 7 Viet Nam and International Organisations.
+
+Chuẩn nộp (bắt buộc đọc trước khi làm):
+- File mẫu + chuẩn chi tiết: TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trên kho đội.
+- Mỗi bài = 1 file JSON, tên vd VAN11_BAI7.json / ANH10_UNIT1.json / HOA12_BAI26.json.
+  Đặt vào thư mục của bạn, thư mục con NGAN_HANG_TU_LIEU/.
+- Mỗi bài: mc đúng 6 câu (4 lựa chọn, đáp án đúng rải đều A/B/C/D), tf + tf2 mỗi chùm
+  1 tình huống + 4 ý Đúng/Sai (không cùng Đúng/Sai hết), sa 2 câu (không hợp thì []).
+- Văn: bám SGK Ngữ văn Kết nối tri thức đúng bài. Anh: câu hỏi + đáp án hoàn toàn
+  bằng tiếng Anh, bám SGK Global Success đúng Unit (tên Unit đối chiếu đúng SGK).
+  Hoá ôn tập: 6 câu mc tổng hợp cả chương.
+- Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
+- Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
+  từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
