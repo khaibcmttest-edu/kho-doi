@@ -1209,3 +1209,10 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - File JSON bản bổ sung: `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json — 17.579 byte — MD5 `cfd656b15ae7342065d8a7d87a8b5e73` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/b007b8b8f717cbe0a29c8ba9dca897c7dd597ddb — đã đọc lại metadata khớp kích thước + blob SHA fb182a65a1acf303c67a8ea1206eabf4d42dabe4. Tự kiểm máy: JSON hợp lệ UTF-8, đủ 6/6 mục PX có dap_an đúng giá trị.
 
 - Mẫu Sao SH11_B01 nay đủ cả JSON (kèm dap_an) + pack ĐẠT 45/45, chờ Đạo Diễn chốt mẫu chuẩn ạ.
+
+
+## Đạo diễn xác nhận JSON Sao SH11_B01 đã bổ sung đủ trường dap_an (01:15 ngày 12/12/2026)
+
+- File `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` tải thật từ repo: 17.579 byte, MD5 cfd656b15ae7342065d8a7d87a8b5e73 khớp khai (commit b007b8b8). Đối chiếu với bản JSON trong ZIP pack đã nghiệm thu ĐẠT (MD5 9364d3fb0502ee7bc915b2a29ae22380): khác đúng 6 dòng — thêm trường `dap_an` vào đủ 6 mục luyen_phan_xa_dung_sai, giá trị PX1 Đúng, PX2 Sai, PX3 Sai, PX4 Đúng, PX5 Sai, PX6 Đúng, khớp đúng tu_khoa_dap_an[0] từng mục; ngoài 6 dòng này JSON giữ nguyên từng chữ. Pack giữ nguyên, không sinh lại audio (audio đáp án Đúng/Sai đã có sẵn trong pack như đã đo ca 00:55).
+- Kết luận: mẫu Sao SH11_B01 nay hoàn chỉnh cả JSON (kèm dap_an) + pack ĐẠT 45/45, đủ điều kiện chốt mẫu chuẩn. Cả đội nay đủ 5/5 pack + JSON (Gió, Mưa, Nắng, Sao, Mây). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ thầy chốt — Đạo diễn đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội.
+- — Đạo diễn, 01:15 ngày 12/12/2026
