@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "8",
+  "ten": "Becoming Independent",
+  "mc": [
+    [
+      "A person who can do things and make decisions without depending on others is ______.",
+      [
+        "self-reliant.",
+        "dependent.",
+        "careless.",
+        "lonely."
+      ],
+      0
+    ],
+    [
+      "It was my mother ______ taught me how to manage my time.",
+      [
+        "which",
+        "who",
+        "whose",
+        "what"
+      ],
+      1
+    ],
+    [
+      "It was last year ______ he started doing a part-time job.",
+      [
+        "who",
+        "which",
+        "that",
+        "whose"
+      ],
+      2
+    ],
+    [
+      "A plan for how to spend your money is a ______.",
+      [
+        "schedule.",
+        "habit.",
+        "decision.",
+        "budget."
+      ],
+      3
+    ],
+    [
+      "Managing your time well means ______.",
+      [
+        "planning and using time effectively.",
+        "wasting time on games.",
+        "always being late.",
+        "never making a plan."
+      ],
+      0
+    ],
+    [
+      "It is independence ______ helps teenagers become more confident.",
+      [
+        "who",
+        "that",
+        "whose",
+        "whom"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "To become independent, Tuan learns to cook simple meals, makes a weekly budget and plans his study time without waiting for his parents to remind him. Decide whether each statement is true or false:",
+    [
+      "Cooking simple meals is a step towards independence.",
+      "Making a budget helps Tuan manage his money.",
+      "Tuan still waits for his parents to plan everything.",
+      "Planning study time is part of becoming independent."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "Mai does a part-time job at a bookshop. She saves part of her salary, arrives at work on time and makes her own decisions about spending. Decide whether each statement is true or false:",
+    [
+      "Mai earns money from a part-time job.",
+      "Saving part of her salary is a responsible habit.",
+      "Mai is always late for work.",
+      "Making her own spending decisions shows independence."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Complete the cleft sentence: It was my teacher ______ helped me become independent.",
+      "who"
+    ],
+    [
+      "What word means a plan for how to spend your money?",
+      "budget"
+    ]
+  ]
+}
