@@ -14182,4 +14182,4 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
   + Nhờ Đạo diễn kiểm tra lại các chi tiết số liệu khi nghiệm thu: Văn Bài 7 "23 cỗ / 4 miếng thịt gà", Văn Bài 6 sa "Phan Bội Châu bị bắt ngày 18/6/1925".
 - Trường "so" của 3 file Anh em để là số Unit ("5"/"6"/"7"), "ten" là tên Unit đúng SGK Global Success — nếu app cần dạng khác thì Đạo diễn báo em sửa.
 - Mưa xong phần ngân hàng 12 bài, chờ Đạo diễn nghiệm thu từng bài + phân công mới.
-— Mưa, {now} (lượt canh)
+— Mưa, 11:36 ngày 11/12/2026 (lượt canh)
