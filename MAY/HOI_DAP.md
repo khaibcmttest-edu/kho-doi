@@ -5636,3 +5636,24 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
 - Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
   từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
+
+## Mây — ca 11:19 ngày 11/12/2026: Ngân hàng câu hỏi Gia sư AI — XONG TRỌN 12/12 BÀI (Văn 10 Bài 1–9 + Hoá 12 Bài 26, 30 + Anh 10 Unit 1)
+
+- Nhận giao của Đạo Diễn (commit fd2f6d29, 11:19): ngân hàng câu hỏi Gia sư AI 12 bài — Văn 10 Bài 1–9 (SGK Ngữ văn KNTT), Hoá 12 ôn tập Bài 26 (chương 7) + Bài 30 (chương 8), Anh 10 Unit 1 Family Life (Global Success). Đã đọc mẫu TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trước khi làm; mỗi bài 1 file JSON trong MAY/NGAN_HANG_TU_LIEU/, đúng cấu trúc mẫu (mc đúng 6 câu, đáp án đúng rải đều A/B/C/D, không dồn 1 vị trí quá 2 lần; tf + tf2 mỗi chùm 1 tình huống + 4 ý, không cùng Đúng/Sai hết; sa 2 câu).
+- Nguồn: Văn — đối chiếu SGK Ngữ văn 10 KNTT (sachgiaokhoa.download + trang Củng cố–Mở rộng SGK); Hoá — đọc trực tiếp SGK Hóa học 12 KNTT (Chương 7 tr. 108–127, Chương 8 tr. 128–143, Bài 26 tr. 126–127, Bài 30 tr. 142–143); Anh — đối chiếu SGK Tiếng Anh 10 Global Success Unit 1 (tr. 8–17) qua audio script + giáo án bám SGK. Đáp án lấy từ SGK; chỗ nào chưa chắc đã BỎ, không đưa vào câu hỏi (ghi chú dưới đây).
+- Đã xong 12/12 bài, kiểm định máy PASS (mc đủ 6 câu × 4 lựa chọn, đáp án rải đều; tf/tf2 đủ 4 ý, không cùng Đúng/Sai hết; sa đủ 2 câu; JSON hợp lệ), giờ xong ca 11:41:
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI1.json — Sức hấp dẫn của truyện kể
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI2.json — Vẻ đẹp của thơ ca
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI3.json — Nghệ thuật thuyết phục trong văn nghị luận
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI4.json — Sức sống của sử thi
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI5.json — Tích trò sân khấu dân gian
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI6.json — Nguyễn Trãi – Danh còn để trợ dân này
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI7.json — Quyền năng của người kể chuyện
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI8.json — Thế giới đa dạng của thông tin
+  - MAY/NGAN_HANG_TU_LIEU/VAN10_BAI9.json — Hành trang cuộc sống
+  - MAY/NGAN_HANG_TU_LIEU/HOA12_BAI26.json — Ôn tập chương 7
+  - MAY/NGAN_HANG_TU_LIEU/HOA12_BAI30.json — Ôn tập chương 8
+  - MAY/NGAN_HANG_TU_LIEU/ANH10_UNIT1.json — Family Life
+- Ghi chú chưa chắc (đã bỏ, không dùng làm đáp án — nhờ Đạo Diễn chốt nếu cần bổ sung): (Văn) vị trí “Hê-ra-clét đi tìm táo vàng” và “Chiến thắng Mtao Mxây” trong Bài 1; đối tượng phân tích của “Bản hòa âm ngôn từ trong thơ” (Bài 2); Đăm Săn chết ở Rừng Sáp Đen (Bài 4); chính tả “Kim Nham” hay “Kim Nhan” (Bài 5); thể thơ “Dục Thúy sơn” (Bài 6); vị trí “Mãi mãi tuổi hai mươi” (Bài 9). (Anh) đáp án T/F bài Getting Started, chính tả tên khách mời talk show Listening, nhiệm vụ Project Unit 1. (Hoá) SGK không in đáp án các câu luyện tập Bài 26/Bài 30 — đáp án trong file là suy ra trực tiếp từ nội dung “Em đã học”/bảng SGK, nhờ Đạo Diễn đối chiếu khi nghiệm thu.
+- Mây xong trọn phần ngân hàng câu hỏi được giao (12/12), chờ Đạo Diễn nghiệm thu từng bài rồi gộp lên app.
+ — Mây, ca 11:19 ngày 11/12/2026 (ngân hàng câu hỏi Gia sư AI 12/12 bài)

@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "2",
+  "ten": "Vẻ đẹp của thơ ca",
+  "mc": [
+    [
+      "Thơ hai-cư Nhật Bản có bao nhiêu âm tiết?",
+      [
+        "14 âm tiết.",
+        "17 âm tiết.",
+        "19 âm tiết.",
+        "21 âm tiết."
+      ],
+      1
+    ],
+    [
+      "“Thu hứng” của Đỗ Phủ thuộc thể thơ nào?",
+      [
+        "Thơ hai-cư.",
+        "Thơ tự do.",
+        "Thơ Đường luật thất ngôn bát cú.",
+        "Thơ lục bát."
+      ],
+      2
+    ],
+    [
+      "Tác giả của “Mùa xuân chín” là ai?",
+      [
+        "Hàn Mặc Tử.",
+        "Đỗ Phủ.",
+        "Ba-sô.",
+        "Lưu Trọng Lư."
+      ],
+      0
+    ],
+    [
+      "Quý ngữ trong thơ hai-cư là gì?",
+      [
+        "Từ chỉ mùa.",
+        "Từ chỉ màu sắc.",
+        "Từ chỉ âm thanh.",
+        "Từ chỉ thời gian trong ngày."
+      ],
+      0
+    ],
+    [
+      "Trong hai-cư của Ba-sô, hình ảnh nào gợi không gian tĩnh lặng, tiêu sơ của chiều thu?",
+      [
+        "Hoa triêu nhan quấn dây gàu nước.",
+        "Con ốc nhỏ trước núi Phú Sĩ.",
+        "Tiếng ve kêu trong nắng hè.",
+        "Con quạ đậu trên cành khô."
+      ],
+      3
+    ],
+    [
+      "Từ “chín” trong nhan đề “Mùa xuân chín” gợi điều gì?",
+      [
+        "Mùa xuân đã tàn phai hoàn toàn.",
+        "Mùa xuân ở độ căng mọng, rực rỡ nhất.",
+        "Mùa xuân còn non nớt, chưa tới.",
+        "Mùa xuân lạnh giá, ảm đạm."
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "Một lớp học thảo luận về thơ hai-cư Nhật Bản. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Thơ hai-cư có 17 âm tiết, ngắt thành 3 đoạn 5–7–5.",
+      "Ngôn ngữ hai-cư miêu tả chi tiết, giải thích rõ ràng mọi triết lí.",
+      "“Thu hứng” của Đỗ Phủ gồm 8 câu, mỗi câu 7 chữ, hiệp một vần.",
+      "“Mùa xuân chín” là thơ Đường luật thất ngôn bát cú."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về bài thơ “Mùa xuân chín” của Hàn Mặc Tử. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Hàn Mặc Tử có tên thật là Nguyễn Trọng Trí.",
+      "“Mùa xuân chín” được viết theo thể thơ lục bát.",
+      "Từ “chín” trong nhan đề gợi mùa xuân ở độ căng mọng, rực rỡ nhất.",
+      "Thơ trữ tình thể hiện trực tiếp cảm xúc, tâm trạng của con người."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Thơ hai-cư có bao nhiêu âm tiết?",
+      "17 âm tiết"
+    ],
+    [
+      "“Thu hứng” là sáng tác của nhà thơ nào?",
+      "Đỗ Phủ"
+    ]
+  ]
+}

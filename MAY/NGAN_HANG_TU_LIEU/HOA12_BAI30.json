@@ -1,0 +1,108 @@
+{
+  "mon": "Hóa học",
+  "khoi": 12,
+  "so": "30",
+  "ten": "Ôn tập chương 8",
+  "mc": [
+    [
+      "Cấu hình electron của Fe²⁺ là gì?",
+      [
+        "1s²2s²2p⁶3s²3p⁶3d⁶4s².",
+        "1s²2s²2p⁶3s²3p⁶3d⁶.",
+        "1s²2s²2p⁶3s²3p⁶4s²3d⁶.",
+        "1s²2s²2p⁶3s²3p⁶3d⁴4s²."
+      ],
+      1
+    ],
+    [
+      "Dãy kim loại chuyển tiếp thứ nhất gồm bao nhiêu nguyên tố?",
+      [
+        "7 nguyên tố.",
+        "8 nguyên tố.",
+        "9 nguyên tố.",
+        "10 nguyên tố."
+      ],
+      2
+    ],
+    [
+      "Kim loại nào cứng nhất trong tất cả các kim loại?",
+      [
+        "Fe.",
+        "V.",
+        "Cr.",
+        "Cu."
+      ],
+      2
+    ],
+    [
+      "Khi thêm dung dịch NaOH vào dung dịch CuSO₄, kết tủa thu được có màu gì?",
+      [
+        "Nâu đỏ.",
+        "Xanh nhạt.",
+        "Trắng.",
+        "Vàng."
+      ],
+      1
+    ],
+    [
+      "Phức chất nào sau đây là thuốc thử Tollens dùng để phân biệt aldehyde với ketone?",
+      [
+        "[Cu(H₂O)₆]²⁺.",
+        "[Fe(CO)₅].",
+        "[Co(NH₃)₆]³⁺.",
+        "[Ag(NH₃)₂]⁺."
+      ],
+      3
+    ],
+    [
+      "Trong phức chất [Co(NH₃)₆]³⁺, nguyên tử trung tâm là gì?",
+      [
+        "Co³⁺.",
+        "NH₃.",
+        "H₂O.",
+        "OH⁻."
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "Một nhóm học sinh ôn tập về kim loại chuyển tiếp dãy thứ nhất. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Dãy kim loại chuyển tiếp thứ nhất gồm 9 nguyên tố từ Sc (Z = 21) đến Cu (Z = 29).",
+      "Tất cả các kim loại chuyển tiếp dãy thứ nhất đều là kim loại nhẹ.",
+      "Khi tạo ion Fe²⁺, nguyên tử Fe nhường electron ở phân lớp 4s trước.",
+      "Phức chất là hợp chất chỉ chứa nguyên tử trung tâm, không có phối tử."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về các phản ứng tạo phức chất của đồng(II). Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Thêm NH₃ dư vào kết tủa AgCl, kết tủa tan tạo phức [Ag(NH₃)₂]⁺.",
+      "Dung dịch CuSO₄ loãng thêm HCl đặc chuyển từ màu xanh sang màu vàng do tạo phức [CuCl₄]²⁻.",
+      "Phức chất của Mg²⁺ tạo nên hemoglobin trong máu.",
+      "Phản ứng [PtCl₄]²⁻ + 2NH₃ → [PtCl₂(NH₃)₂] + 2Cl⁻ là phản ứng thế phối tử."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Kim loại nào cứng nhất trong tất cả các kim loại?",
+      "Cr"
+    ],
+    [
+      "Trong phức chất [Zn(OH)₄]²⁻, phối tử là gì?",
+      "OH⁻"
+    ]
+  ]
+}

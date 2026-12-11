@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "7",
+  "ten": "Quyền năng của người kể chuyện",
+  "mc": [
+    [
+      "“Người cầm quyền khôi phục uy quyền” được trích từ tiểu thuyết nào của Vích-to Huy-gô?",
+      [
+        "Những người khốn khổ.",
+        "Nhà thờ Đức Bà Paris.",
+        "Chín mươi ba.",
+        "Tiếng cười của con người."
+      ],
+      0
+    ],
+    [
+      "Văn bản “Người cầm quyền khôi phục uy quyền” được kể theo ngôi thứ mấy?",
+      [
+        "Ngôi thứ nhất.",
+        "Ngôi thứ hai.",
+        "Ngôi thứ ba.",
+        "Ngôi thứ nhất số nhiều."
+      ],
+      2
+    ],
+    [
+      "Tác giả của “Dưới bóng hoàng lan” là ai?",
+      [
+        "Thạch Lam.",
+        "Nam Cao.",
+        "Nguyễn Công Hoan.",
+        "Tô Hoài."
+      ],
+      0
+    ],
+    [
+      "Trong “Dưới bóng hoàng lan”, điểm nhìn của truyện gắn với nhân vật nào?",
+      [
+        "Bà của Thanh.",
+        "Nga.",
+        "Thanh.",
+        "Người hàng xóm."
+      ],
+      2
+    ],
+    [
+      "Văn bản nào trong Bài 7 được kể ở ngôi thứ nhất?",
+      [
+        "“Người cầm quyền khôi phục uy quyền”.",
+        "“Một chuyện đùa nho nhỏ”.",
+        "“Dưới bóng hoàng lan”.",
+        "Cả ba văn bản."
+      ],
+      1
+    ],
+    [
+      "Người kể chuyện ngôi thứ ba toàn tri có đặc điểm gì?",
+      [
+        "Chỉ biết những gì nhân vật chính biết.",
+        "Luôn xưng “tôi” trong lời kể.",
+        "Không thể bình luận về nhân vật.",
+        "Biết hết mọi chuyện, kể cả nội tâm nhân vật."
+      ],
+      3
+    ]
+  ],
+  "tf": [
+    "Một lớp học so sánh người kể chuyện trong ba văn bản của Bài 7. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Người kể chuyện ngôi thứ nhất thường xưng “tôi”.",
+      "Người kể chuyện đồng nhất với tác giả ngoài đời.",
+      "“Dưới bóng hoàng lan” kể ở ngôi thứ ba với điểm nhìn hạn tri gắn với nhân vật Thanh.",
+      "Cả ba văn bản trong Bài 7 đều kể ở ngôi thứ nhất."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về nhân vật Giăng Van-giăng. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Giăng Van-giăng chịu 19 năm tù khổ sai vì lấy cắp bánh mì nuôi cháu.",
+      "Linh mục Mi-ri-en đã cảm hoá Giăng Van-giăng thành người tốt.",
+      "Trước khi Phăng-tin chết, Giăng Van-giăng nói năng quyết liệt, gay gắt với Gia-ve.",
+      "Chủ đề của đoạn trích là uy quyền của lòng nhân ái."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "“Người cầm quyền khôi phục uy quyền” được kể theo ngôi thứ mấy?",
+      "Ngôi thứ ba"
+    ],
+    [
+      "Tác giả của “Dưới bóng hoàng lan” là ai?",
+      "Thạch Lam"
+    ]
+  ]
+}

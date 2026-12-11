@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "9",
+  "ten": "Hành trang cuộc sống",
+  "mc": [
+    [
+      "Tác giả của “Về chính chúng ta” là ai?",
+      [
+        "Phan Văn Trường.",
+        "Các-lô Rô-ve-li.",
+        "Rô-bớt Phờ-rót.",
+        "Pê-tơ Vô-lơ-lê-ben."
+      ],
+      1
+    ],
+    [
+      "Theo Rô-ve-li, con người là gì đối với thế giới?",
+      [
+        "Chúa tể của tự nhiên.",
+        "Người quan sát đứng ngoài thế giới.",
+        "Một bộ phận hữu cơ của thế giới.",
+        "Kẻ chinh phục tự nhiên."
+      ],
+      2
+    ],
+    [
+      "“Con đường không chọn” là sáng tác của nhà thơ nào?",
+      [
+        "Rô-bớt Phờ-rót.",
+        "Các-lô Rô-ve-li.",
+        "Phan Văn Trường.",
+        "Nguyễn Văn Thạc."
+      ],
+      0
+    ],
+    [
+      "Trong “Con đường không chọn”, nhân vật trữ tình chọn lối rẽ nào?",
+      [
+        "Lối đông người đi, đường mòn rõ rệt.",
+        "Lối ít người đi, cỏ rậm, ít dấu chân.",
+        "Lối rẽ về phía thị trấn.",
+        "Lối rẽ dẫn ra khỏi rừng nhanh nhất."
+      ],
+      1
+    ],
+    [
+      "Theo “Một đời như kẻ tìm đường”, hạnh phúc bền vững lấy gốc từ đâu?",
+      [
+        "Sự giàu có và địa vị.",
+        "Sự may mắn trời cho.",
+        "Sự nổi tiếng được nhiều người biết đến.",
+        "Sự trải nghiệm, từ bi chấp nhận, tinh thần tích cực."
+      ],
+      3
+    ],
+    [
+      "Bài luận về bản thân khác văn bản nghị luận xã hội ở điểm nào?",
+      [
+        "Hướng vào tự bày tỏ, tự soi xét, chia sẻ trải nghiệm của chính người viết.",
+        "Không cần lập luận chặt chẽ.",
+        "Không dùng bằng chứng.",
+        "Viết bằng ngôn ngữ khách quan, khái quát."
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "Một lớp học thảo luận về bài luận về bản thân. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Bài luận về bản thân là một loại văn bản nghị luận, thể hiện quan điểm của người viết.",
+      "Bài luận về bản thân viết bằng ngôn ngữ khách quan, khái quát như nghị luận xã hội.",
+      "Trong “Về chính chúng ta”, điệp ngữ “Chúng ta…” được dùng xuyên suốt bài.",
+      "Theo Rô-ve-li, con người là chúa tể của tự nhiên."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về bài thơ “Con đường không chọn” và văn bản “Tính cách của cây”. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Nhân vật trữ tình trong “Con đường không chọn” đứng trước hai lối rẽ trong rừng lá vàng.",
+      "Hai lối rẽ trong bài thơ hoàn toàn khác nhau, một lối dễ đi, một lối rất khó đi.",
+      "Ba cây sồi trong “Tính cách của cây” rụng lá khác nhau vì điều kiện môi trường khác nhau.",
+      "Nhan đề “Con đường không chọn” nhấn mạnh con đường không được chọn vì tâm lí con người thường nuối tiếc điều mình đã không chọn."
+    ],
+    [
+      true,
+      false,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Tác giả của “Về chính chúng ta” là ai?",
+      "Các-lô Rô-ve-li"
+    ],
+    [
+      "Trong “Con đường không chọn”, nhân vật trữ tình chọn lối rẽ nào?",
+      "Lối ít người đi"
+    ]
+  ]
+}

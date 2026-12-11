@@ -1,0 +1,108 @@
+{
+  "mon": "Hóa học",
+  "khoi": 12,
+  "so": "26",
+  "ten": "Ôn tập chương 7",
+  "mc": [
+    [
+      "So với các kim loại khác cùng chu kì, kim loại nhóm IA có nhận định nào KHÔNG đúng?",
+      [
+        "Có tính khử mạnh nhất.",
+        "Có thế điện cực chuẩn âm nhất.",
+        "Có bán kính nguyên tử lớn nhất.",
+        "Có nhiều electron hóa trị nhất."
+      ],
+      3
+    ],
+    [
+      "Trong quá trình Solvay, khi làm lạnh dung dịch, muối nào tách ra khỏi dung dịch?",
+      [
+        "NaHCO₃.",
+        "NH₄Cl.",
+        "NaCl.",
+        "NH₄HCO₃."
+      ],
+      0
+    ],
+    [
+      "Độ tan của dãy muối sulfate từ MgSO₄ đến BaSO₄ biến đổi thế nào?",
+      [
+        "Tăng dần.",
+        "Giảm dần.",
+        "Không có quy luật.",
+        "Không đổi."
+      ],
+      1
+    ],
+    [
+      "Độ bền nhiệt của dãy muối carbonate từ MgCO₃ đến BaCO₃ biến đổi thế nào?",
+      [
+        "Tăng dần.",
+        "Giảm dần.",
+        "Không có quy luật.",
+        "Không đổi."
+      ],
+      0
+    ],
+    [
+      "Ion nào cho màu vàng khi thử bằng ngọn lửa?",
+      [
+        "Li⁺.",
+        "K⁺.",
+        "Na⁺.",
+        "Ca²⁺."
+      ],
+      2
+    ],
+    [
+      "Nguyên tắc làm mềm nước cứng là làm giảm nồng độ ion nào?",
+      [
+        "Sulfate và chloride.",
+        "Magnesium và calcium.",
+        "Nitrate và hydrogencarbonate.",
+        "Sodium và potassium."
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "Một nhóm học sinh ôn tập về nguyên tố nhóm IA và nhóm IIA. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Kim loại nhóm IA chỉ tồn tại trong tự nhiên ở dạng hợp chất.",
+      "Nhiệt độ nóng chảy của các kim loại kiềm tăng dần từ Li đến Cs.",
+      "Muối nitrate của kim loại nhóm IIA đều dễ tan trong nước.",
+      "Be phản ứng mạnh với nước ở điều kiện thường."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về phương pháp Solvay và nước cứng. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Trong phương pháp Solvay, CO₂ và NH₃ được quay vòng tái sử dụng.",
+      "Nước cứng tạm thời chứa anion HCO₃⁻.",
+      "Muối carbonate của kim loại nhóm IIA đều dễ tan trong nước.",
+      "Nung vôi CaCO₃ là quá trình tỏa nhiệt."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Ion Na⁺ cho màu gì khi thử bằng ngọn lửa?",
+      "Màu vàng"
+    ],
+    [
+      "Nung CaCO₃ thành CaO là quá trình tỏa nhiệt hay thu nhiệt?",
+      "Thu nhiệt"
+    ]
+  ]
+}

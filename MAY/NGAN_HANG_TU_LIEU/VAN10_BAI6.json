@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "6",
+  "ten": "Nguyễn Trãi – Danh còn để trợ dân này",
+  "mc": [
+    [
+      "Nguyễn Trãi có hiệu là gì?",
+      [
+        "Ức Trai.",
+        "Tao Đàn.",
+        "Trúc Lâm.",
+        "Đông A."
+      ],
+      0
+    ],
+    [
+      "Nguyễn Trãi dâng “Bình Ngô sách” cho ai?",
+      [
+        "Trần Hưng Đạo.",
+        "Lê Lợi.",
+        "Nguyễn Huệ.",
+        "Lê Thánh Tông."
+      ],
+      1
+    ],
+    [
+      "“Bình Ngô đại cáo” thuộc thể loại nào?",
+      [
+        "Thơ Nôm Đường luật.",
+        "Cáo (văn chính luận).",
+        "Truyền kì.",
+        "Sử thi."
+      ],
+      1
+    ],
+    [
+      "“Bảo kính cảnh giới – bài 43” là thơ chữ gì?",
+      [
+        "Thơ chữ Hán.",
+        "Thơ chữ Pháp.",
+        "Thơ chữ Nôm.",
+        "Thơ chữ Quốc ngữ hiện đại."
+      ],
+      2
+    ],
+    [
+      "Điển cố “Ngu cầm” ở cuối bài “Cảnh ngày hè” gợi ước nguyện gì?",
+      [
+        "Được sống ẩn dật nơi núi rừng.",
+        "Được trở lại làm quan to.",
+        "Được đi du ngoạn khắp thiên hạ.",
+        "Có vua anh minh, dân no đủ khắp nơi."
+      ],
+      3
+    ],
+    [
+      "Theo Nguyễn Trãi, tư tưởng nhân nghĩa trước hết là gì?",
+      [
+        "Giữ gìn lễ nghi, phép tắc của Nho giáo.",
+        "Mở rộng bờ cõi bằng chiến tranh.",
+        "Thương dân, lấy cuộc sống bình yên, no ấm của nhân dân làm mục tiêu cao nhất.",
+        "Tích lũy của cải cho triều đình."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Một nhóm học sinh tìm hiểu về tác gia Nguyễn Trãi. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Nguyễn Trãi là quân sư trụ cột của khởi nghĩa Lam Sơn.",
+      "“Bình Ngô đại cáo” là một bài thơ chữ Nôm.",
+      "Tư tưởng nhân nghĩa của Nguyễn Trãi lấy cuộc sống bình yên, no ấm của nhân dân làm mục tiêu cao nhất.",
+      "Nguyễn Trãi chỉ có đóng góp ở mảng văn chính luận, không làm thơ."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về bài thơ “Bảo kính cảnh giới – bài 43”. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "“Bảo kính cảnh giới – bài 43” thuộc phần vô đề của “Quốc âm thi tập”.",
+      "Bài 43 là thơ chữ Hán.",
+      "Sáu câu đầu bài 43 vẽ bức tranh ngày hè rực rỡ, sống động.",
+      "“Quốc âm thi tập” là đỉnh cao thơ quốc âm trung đại."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Nguyễn Trãi dâng “Bình Ngô sách” cho ai?",
+      "Lê Lợi"
+    ],
+    [
+      "“Bình Ngô đại cáo” thuộc thể loại văn nào?",
+      "Cáo"
+    ]
+  ]
+}

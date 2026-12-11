@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "5",
+  "ten": "Tích trò sân khấu dân gian",
+  "mc": [
+    [
+      "Chèo là loại hình kịch hát dân gian phổ biến ở vùng nào?",
+      [
+        "Đồng bằng Bắc Bộ.",
+        "Đồng bằng sông Cửu Long.",
+        "Miền núi phía Bắc.",
+        "Duyên hải miền Trung."
+      ],
+      0
+    ],
+    [
+      "“Xúy Vân giả dại” là trích đoạn của loại hình sân khấu nào?",
+      [
+        "Tuồng.",
+        "Chèo.",
+        "Cải lương.",
+        "Kịch nói."
+      ],
+      1
+    ],
+    [
+      "Con rối nước được đẽo gọt từ loại gỗ nào?",
+      [
+        "Gỗ lim.",
+        "Gỗ sung.",
+        "Gỗ trắc.",
+        "Gỗ mun."
+      ],
+      1
+    ],
+    [
+      "Trong vở “Nghêu, Sò, Ốc, Hến”, ai là người trộm nhà Trùm Sò?",
+      [
+        "Nghêu.",
+        "Sò.",
+        "Ốc.",
+        "Hến."
+      ],
+      2
+    ],
+    [
+      "Vì sao Xúy Vân giả dại?",
+      [
+        "Để được đi xem hội làng.",
+        "Để trốn việc nhà chồng.",
+        "Để được gặp Trần Phương công khai.",
+        "Để có cớ ly hôn với Kim Nhan."
+      ],
+      3
+    ],
+    [
+      "“Xưng danh” trong sân khấu dân gian là gì?",
+      [
+        "Nhân vật tự giới thiệu tên, lai lịch khi ra sân khấu.",
+        "Diễn viên chào khán giả trước khi diễn.",
+        "Người dẫn chuyện giới thiệu vở diễn.",
+        "Nhạc công xướng tên các làn điệu."
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "Một lớp học tìm hiểu về chèo và tuồng. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Chèo là loại hình kịch hát dân gian, diễn ở sân đình trong các lễ hội.",
+      "“Nghêu, Sò, Ốc, Hến” là tuồng cung đình ca ngợi vua tôi.",
+      "Tích chèo thường lấy từ truyện cổ tích, truyện Nôm, truyện cười.",
+      "Sân khấu chèo xưa cầu kì, lộng lẫy như sân khấu kịch hiện đại."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về múa rối nước và tuồng “Sơn Hậu”. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Con rối nước được điều khiển bằng hệ thống sào và dây gắn ở thân dưới.",
+      "Múa rối nước không cần âm nhạc phụ trợ.",
+      "“Hồn thiêng đưa đường” là trích đoạn tuồng cung đình “Sơn Hậu”.",
+      "Trong “Hồn thiêng đưa đường”, hồn Khương Linh Tá hoá thành ngọn đèn dẫn đường cho Đổng Kim Lân."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Con rối nước được chế tác từ gỗ gì?",
+      "Gỗ sung"
+    ],
+    [
+      "Chèo phổ biến ở vùng nào của nước ta?",
+      "Đồng bằng Bắc Bộ"
+    ]
+  ]
+}

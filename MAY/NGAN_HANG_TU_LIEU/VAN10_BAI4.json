@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "4",
+  "ten": "Sức sống của sử thi",
+  "mc": [
+    [
+      "Đoạn trích “Héc-tô từ biệt Ăng-đrô-mác” thuộc khúc ca nào của sử thi I-li-át?",
+      [
+        "Khúc ca I.",
+        "Khúc ca III.",
+        "Khúc ca VI.",
+        "Khúc ca VIII."
+      ],
+      2
+    ],
+    [
+      "Tác giả của sử thi I-li-át là ai?",
+      [
+        "Hô-me-rơ.",
+        "Véc-gin.",
+        "Sô-phốc-lơ.",
+        "Ơ-ri-pít."
+      ],
+      0
+    ],
+    [
+      "“Đăm Săn đi bắt Nữ thần Mặt Trời” là sử thi của dân tộc nào?",
+      [
+        "Dân tộc Kinh.",
+        "Dân tộc Ê-đê.",
+        "Dân tộc Tày.",
+        "Dân tộc Mường."
+      ],
+      1
+    ],
+    [
+      "Vì sao Héc-tô từ chối ở lại với vợ?",
+      [
+        "Vì sợ bị vợ trách mắng.",
+        "Vì ý thức danh dự và bổn phận bảo vệ thành Tơ-roa.",
+        "Vì muốn đi tìm kho báu.",
+        "Vì bị các vị thần ép buộc."
+      ],
+      1
+    ],
+    [
+      "Chi tiết nào cho thấy tình cảm của Héc-tô với con?",
+      [
+        "Héc-tô đội mũ chiến bế con lên cao.",
+        "Héc-tô trao con cho người hầu mang đi.",
+        "Héc-tô không dám nhìn mặt con.",
+        "Héc-tô tháo mũ chiến có mào xuống rồi mới bế con."
+      ],
+      3
+    ],
+    [
+      "Vì sao Nữ thần Mặt Trời từ chối theo Đăm Săn?",
+      [
+        "Vì nàng rời vị trí sẽ đảo lộn trật tự sống của thế giới.",
+        "Vì nàng sợ bị các vị thần khác trừng phạt.",
+        "Vì nàng không yêu Đăm Săn.",
+        "Vì nàng muốn ở lại cai quản mặt trời một mình."
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "Một lớp học so sánh hai đoạn trích sử thi trong Bài 4. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Sử thi là thể loại tự sự dài, ra đời từ thời cổ đại.",
+      "Nhân vật sử thi là người bình thường, không đại diện cho cộng đồng.",
+      "Lời kể sử thi thường trang trọng, thành kính, nhịp điệu chậm rãi.",
+      "Héc-tô ở lại với vợ vì nghe lời Ăng-đrô-mác van xin."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về sử thi Đăm Săn. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Đăm Săn là sử thi của dân tộc Ê-đê ở Tây Nguyên.",
+      "Nữ thần Mặt Trời có vẻ đẹp rực rỡ, quyền năng, tượng trưng cho sức mạnh tự nhiên.",
+      "Cả Héc-tô và Đăm Săn đều đặt bổn phận với cộng đồng lên trên tình riêng.",
+      "Sử thi chỉ kể về chiến tranh, không kể về chinh phục thiên nhiên."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "“Héc-tô từ biệt Ăng-đrô-mác” thuộc khúc ca thứ mấy của I-li-át?",
+      "Khúc ca VI"
+    ],
+    [
+      "Sử thi Đăm Săn là của dân tộc nào?",
+      "Dân tộc Ê-đê"
+    ]
+  ]
+}

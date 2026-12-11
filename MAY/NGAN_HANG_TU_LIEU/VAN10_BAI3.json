@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "3",
+  "ten": "Nghệ thuật thuyết phục trong văn nghị luận",
+  "mc": [
+    [
+      "“Hiền tài là nguyên khí của quốc gia” được trích từ bài văn bia soạn năm nào?",
+      [
+        "Năm 1469.",
+        "Năm 1484.",
+        "Năm 1499.",
+        "Năm 1418."
+      ],
+      1
+    ],
+    [
+      "Tác giả của “Hiền tài là nguyên khí của quốc gia” là ai?",
+      [
+        "Nguyễn Trãi.",
+        "Thân Nhân Trung.",
+        "Lê Thánh Tông.",
+        "Nguyễn Dữ."
+      ],
+      1
+    ],
+    [
+      "Luận đề của văn bản “Hiền tài là nguyên khí của quốc gia” nằm ở đâu?",
+      [
+        "Ở cuối văn bản.",
+        "Ở giữa văn bản.",
+        "Ngay câu mở đầu.",
+        "Trong phần kết luận."
+      ],
+      2
+    ],
+    [
+      "Theo Thân Nhân Trung, “nguyên khí” là gì?",
+      [
+        "Chất làm nên sự sống còn và phát triển của đất nước.",
+        "Kho báu của triều đình.",
+        "Đội quân tinh nhuệ của quốc gia.",
+        "Nguồn lợi từ ruộng đất."
+      ],
+      0
+    ],
+    [
+      "“Yêu và đồng cảm” là sáng tác của ai?",
+      [
+        "Lê Đạt.",
+        "Nguyễn Dữ.",
+        "Thân Nhân Trung.",
+        "Phong Tử Khải."
+      ],
+      3
+    ],
+    [
+      "Theo Lê Đạt trong “Chữ bầu lên nhà thơ”, nhà thơ cần điều gì nhất?",
+      [
+        "Tài năng bẩm sinh trời cho.",
+        "Sự may mắn trong sáng tác.",
+        "Sự lao động chữ, dùi mài ngôn ngữ.",
+        "Sự nổi tiếng từ khi còn trẻ."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Một nhóm học sinh chuẩn bị viết bài văn nghị luận thuyết phục. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Luận đề là vấn đề được bàn trong văn bản, thường lộ ở nhan đề hoặc câu mở đầu.",
+      "Lí lẽ và bằng chứng hợp lại được gọi là luận điểm.",
+      "Bằng chứng phải là sự việc, số liệu, tài liệu có thật.",
+      "Một văn bản nghị luận thuyết phục không cần hệ thống luận điểm chặt chẽ."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về văn bản “Hiền tài là nguyên khí của quốc gia”. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "“Hiền tài là nguyên khí của quốc gia” là một văn bia nhưng mang tính nghị luận mẫu mực.",
+      "Theo Thân Nhân Trung, hiền tài là người tài cao, học rộng, có đạo đức.",
+      "Việc dựng bia tiến sĩ nhằm để kẻ ác lấy đó làm răn, người thiện theo đó mà gắng.",
+      "Luận đề của văn bản nằm ở cuối văn bản."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "“Hiền tài là nguyên khí của quốc gia” được soạn năm nào?",
+      "1484"
+    ],
+    [
+      "Lí lẽ và bằng chứng hợp lại được gọi là gì?",
+      "Luận cứ"
+    ]
+  ]
+}

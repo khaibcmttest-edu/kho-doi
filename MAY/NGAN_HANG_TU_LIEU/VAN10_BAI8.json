@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "8",
+  "ten": "Thế giới đa dạng của thông tin",
+  "mc": [
+    [
+      "Tầng ozone nằm ở độ cao bao nhiêu?",
+      [
+        "5–10 km.",
+        "15–40 km.",
+        "50–80 km.",
+        "100–150 km."
+      ],
+      1
+    ],
+    [
+      "Nghị định thư Montreal được thông qua ngày nào?",
+      [
+        "16/9/1987.",
+        "16/9/1974.",
+        "16/9/1985.",
+        "16/9/1997."
+      ],
+      0
+    ],
+    [
+      "Khủng long tuyệt chủng cách đây bao nhiêu năm?",
+      [
+        "14 triệu năm.",
+        "65 triệu năm.",
+        "140 triệu năm.",
+        "3 tỉ năm."
+      ],
+      1
+    ],
+    [
+      "Theo “Sự sống và cái chết”, lịch sử sự sống phát triển theo hai hướng nào?",
+      [
+        "Dọc và ngang.",
+        "Trên và dưới.",
+        "Trong và ngoài.",
+        "Trước và sau."
+      ],
+      0
+    ],
+    [
+      "Chất nào được xem là “nghi phạm” phá huỷ tầng ozone?",
+      [
+        "CO₂.",
+        "CH₄.",
+        "SO₂.",
+        "CFC."
+      ],
+      3
+    ],
+    [
+      "Tác giả của “Nghệ thuật truyền thống của người Việt” là ai?",
+      [
+        "Trịnh Xuân Thuận.",
+        "Lê My.",
+        "Nguyễn Văn Huyên.",
+        "Phạm Thùy Dung."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Một lớp học đánh giá một văn bản thông tin. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Văn bản thông tin chủ yếu dùng để cung cấp thông tin, đảm bảo chính xác, khách quan.",
+      "Văn bản thông tin không được lồng ghép yếu tố miêu tả, tự sự hay biểu cảm.",
+      "Số liệu trong văn bản thông tin giúp thông tin cụ thể, chính xác hơn.",
+      "Nghệ thuật truyền thống của người Việt nhằm tái hiện chính xác, đầy đủ hiện thực."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về bản tin phục hồi tầng ozone. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Tầng ozone thuộc tầng bình lưu, như lớp “kem chống nắng” chắn tia UV.",
+      "Tia UV-B có thể gây cháy nắng và ung thư da.",
+      "Nghị định thư Montreal được thông qua năm 1985, ngay khi phát hiện lỗ thủng ozone.",
+      "Một nguyên tử Cl có thể phá huỷ hàng trăm nghìn phân tử ozone."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Tầng ozone nằm ở độ cao bao nhiêu?",
+      "15–40 km"
+    ],
+    [
+      "Nghị định thư Montreal được thông qua năm nào?",
+      "1987"
+    ]
+  ]
+}

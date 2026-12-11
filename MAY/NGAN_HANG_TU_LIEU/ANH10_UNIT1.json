@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "1",
+  "ten": "Family Life",
+  "mc": [
+    [
+      "What does a “breadwinner” do in a family?",
+      [
+        "Takes care of the house and family as the main job.",
+        "Earns money to support the family.",
+        "Does all the household chores.",
+        "Takes the children to school every day."
+      ],
+      1
+    ],
+    [
+      "Which is the correct collocation for washing clothes?",
+      [
+        "Do the laundry.",
+        "Make the laundry.",
+        "Take the laundry.",
+        "Have the laundry."
+      ],
+      0
+    ],
+    [
+      "Choose the correct sentence.",
+      [
+        "My mother cooks every day and she is cooking now.",
+        "My mother is cooking every day and she cooks now.",
+        "My mother cook every day.",
+        "My mother cooking every day."
+      ],
+      0
+    ],
+    [
+      "Which word has the /tr/ sound?",
+      [
+        "Bread.",
+        "Crash.",
+        "Train.",
+        "Cream."
+      ],
+      2
+    ],
+    [
+      "According to the Reading text, what is ONE benefit of children doing housework?",
+      [
+        "They have more time to play video games.",
+        "They never need to go to school.",
+        "They become professional cooks.",
+        "They learn to take responsibility."
+      ],
+      3
+    ],
+    [
+      "In Minh’s family, who does the heavy lifting?",
+      [
+        "His mum.",
+        "His sister.",
+        "His dad.",
+        "Minh."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Nam and Minh are talking about housework in their families. Decide whether each statement is True or False:",
+    [
+      "Nam is preparing dinner because his mum is working late today.",
+      "Nam’s sister Lan often helps with the cooking, but she is studying for her exams now.",
+      "Minh’s family divides the housework equally.",
+      "In Minh’s family, Minh does the laundry and his sister does the washing-up."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A student is talking about the Reading text “Benefits of doing housework”. Decide whether each statement is True or False:",
+    [
+      "Most people think housework is boring and is only the responsibility of wives and mothers.",
+      "Parents should not ask children to do housework because schools can teach all life skills.",
+      "Doing chores helps children develop gratitude to their parents.",
+      "Doing chores together helps strengthen family bonds."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Who does the heavy lifting in Minh’s family?",
+      "His dad"
+    ],
+    [
+      "In Joey’s family, how often do they clean the house together?",
+      "Every two weeks (on Saturday)"
+    ]
+  ]
+}

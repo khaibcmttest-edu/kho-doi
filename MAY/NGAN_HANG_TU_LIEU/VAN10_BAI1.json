@@ -1,0 +1,108 @@
+{
+  "mon": "Ngữ văn",
+  "khoi": 10,
+  "so": "1",
+  "ten": "Sức hấp dẫn của truyện kể",
+  "mc": [
+    [
+      "Thần thoại suy nguyên chủ yếu kể về điều gì?",
+      [
+        "Cuộc chinh phục thiên nhiên và sáng tạo văn hoá của con người.",
+        "Nguồn gốc của vũ trụ và muôn loài.",
+        "Cuộc chiến tranh giữa các bộ tộc.",
+        "Đời sống sinh hoạt hằng ngày của người xưa."
+      ],
+      1
+    ],
+    [
+      "Trong “Truyện về các vị thần sáng tạo thế giới”, Thần Trụ Trời đã dùng bộ phận nào của cơ thể để đội trời?",
+      [
+        "Đôi vai.",
+        "Đôi tay.",
+        "Cái đầu.",
+        "Đôi chân."
+      ],
+      2
+    ],
+    [
+      "Bảo bối của Thần Gió là gì?",
+      [
+        "Lưỡi búa đá.",
+        "Chiếc quạt màu nhiệm.",
+        "Cây gậy thần.",
+        "Chiếc gương thần."
+      ],
+      1
+    ],
+    [
+      "“Tản Viên từ Phán sự lục” là tác phẩm của ai?",
+      [
+        "Nguyễn Dữ.",
+        "Nguyễn Du.",
+        "Nguyễn Trãi.",
+        "Ngô Sĩ Liên."
+      ],
+      0
+    ],
+    [
+      "Vì sao Ngô Tử Văn đốt đền của Thổ công?",
+      [
+        "Vì muốn chiếm đền làm nhà ở.",
+        "Vì Thổ công không phù hộ cho dân làng.",
+        "Vì muốn thử phép thần linh.",
+        "Vì hồn tướng giặc họ Thôi chiếm đền làm yêu quái hại dân."
+      ],
+      3
+    ],
+    [
+      "Theo SGK, nhân vật chính của thần thoại thường là ai?",
+      [
+        "Người nông dân lao động.",
+        "Vua chúa và quan lại.",
+        "Thần hoặc người có nguồn gốc thần linh.",
+        "Những người anh hùng trong chiến tranh."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Một nhóm học sinh tìm hiểu về thần thoại Việt Nam trong Bài 1. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "Thần thoại là thể loại truyện kể ra đời sớm nhất, kể về thế giới thần linh.",
+      "Thần thoại suy nguyên kể về cuộc chinh phục thiên nhiên và sáng tạo văn hoá của con người.",
+      "Nhân vật chính trong thần thoại thường có năng lực siêu nhiên và hình dạng khổng lồ ngang tầm vũ trụ.",
+      "Thời gian trong thần thoại luôn được xác định cụ thể theo ngày, tháng, năm."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Một bạn học sinh trình bày về truyện “Tản Viên từ Phán sự lục”. Xét tính đúng/sai của mỗi ý sau:",
+    [
+      "“Tản Viên từ Phán sự lục” được trích từ “Truyền kì mạn lục” của Nguyễn Dữ.",
+      "Ngô Tử Văn đốt đền vì muốn chiếm đền làm nơi ở của mình.",
+      "Cuối mỗi truyện trong “Truyền kì mạn lục” thường có lời bình của tác giả.",
+      "Thổ công thật đã mách nước giúp Tử Văn thắng kiện ở âm phủ."
+    ],
+    [
+      true,
+      false,
+      true,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Chỗ Thần Trụ Trời đào đất đắp cột chống trời nay trở thành gì?",
+      "Biển cả"
+    ],
+    [
+      "Bảo bối của Thần Gió là gì?",
+      "Chiếc quạt màu nhiệm"
+    ]
+  ]
+}
