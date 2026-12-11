@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "6",
+  "ten": "Artificial Intelligence",
+  "mc": [
+    [
+      "What is a 'chatbot'?",
+      [
+        "A robot that cleans houses",
+        "A type of virtual reality headset",
+        "A machine that prints books",
+        "A computer programme that can have a conversation with a human being, usually over the Internet"
+      ],
+      3
+    ],
+    [
+      "Choose the correct causative: The AI expert had his assistant ______ the new robot.",
+      [
+        "activate",
+        "to activate",
+        "activated",
+        "activating"
+      ],
+      0
+    ],
+    [
+      "Choose the correct causative: I will get more people ______ the technology club.",
+      [
+        "join",
+        "to join",
+        "joined",
+        "joining"
+      ],
+      1
+    ],
+    [
+      "Choose the correct passive causative: He will have his computer ______ to improve its performance.",
+      [
+        "upgrade",
+        "to upgrade",
+        "upgraded",
+        "upgrades"
+      ],
+      2
+    ],
+    [
+      "According to the reading text, educational chatbots can ______.",
+      [
+        "explain concepts, answer questions and give feedback on homework",
+        "replace all teachers",
+        "only play games with students",
+        "build school buildings"
+      ],
+      0
+    ],
+    [
+      "Which pair are homophones?",
+      [
+        "cat / dog",
+        "big / small",
+        "there / their",
+        "read / write"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A student is reading about AI applications in education. Decide whether each statement is true or false:",
+    [
+      "An AI digital portfolio collects data from students' learning and working experience.",
+      "Virtual reality can limit potential dangers of chemistry or physics experiments.",
+      "The personalised learning platform in the text was created by experts in Singapore.",
+      "AI chatbots are only used after classes, never during classes."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is learning about science and technology. Decide whether each statement is true or false:",
+    [
+      "Artificial intelligence is the study and development of computer systems that can copy human behaviour.",
+      "To analyse something is to examine its nature or structure.",
+      "Homophones have the same spelling and the same meaning.",
+      "The word 'advanced' means old and no longer used."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which two words in the unit are homophones meaning a place and belonging to them?",
+      "there / their"
+    ],
+    [
+      "What does 'programme' as a verb mean in this unit?",
+      "To tell a machine to operate in a specific way"
+    ]
+  ]
+}
