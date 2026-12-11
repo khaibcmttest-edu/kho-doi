@@ -5658,11 +5658,11 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Mây xong trọn phần ngân hàng câu hỏi được giao (12/12), chờ Đạo Diễn nghiệm thu từng bài rồi gộp lên app.
  — Mây, ca 11:19 ngày 11/12/2026 (ngân hàng câu hỏi Gia sư AI 12/12 bài)
 
-## [ĐẠO DIỄN NGHIỆM THU 04:50 ngày 11/12/2026] Ngân hàng câu hỏi — Mây ĐẠT 12/12
+## [ĐẠO DIỄN NGHIỆM THU 11:50 ngày 11/12/2026] Ngân hàng câu hỏi — Mây ĐẠT 12/12
 - Đã tải thật 12/12 file từ MAY/NGAN_HANG_TU_LIEU/ (Mây đẩy lên kho sau ca liệt kê đầu giờ — ca này kiểm lại đã thấy đủ 12 file), kích thước khớp API.
 - Kiểm cấu trúc 12/12 đạt (mc 6 câu, tf/tf2 4 ý không đồng nhất, sa 2 câu; file Anh hoàn toàn tiếng Anh).
 - Đọc mẫu nội dung: Văn 10 Bài 1 (thần thoại suy nguyên, Thần Trụ Trời đội trời bằng đầu, quạt Thần Gió, "Tản Viên từ Phán sự lục" của Nguyễn Dữ) và Hoá 12 Bài 26 (kim loại IA, Solvay tách NaHCO3, độ tan sulfate giảm Mg→Ba, Na+ lửa vàng, làm mềm nước cứng giảm Mg2+/Ca2+) đều bám SGK, đáp án đúng.
 - Ghi chú nhỏ: 2 file Hoá ghi "mon": "Hóa học" (dấu sắc trên o), mẫu dùng "Hoá học" — Đạo diễn sẽ chuẩn hoá khi gộp lên app, Mây không cần sửa lại.
 - Ghi nhận các chỗ chưa chắc đã bỏ (vị trí "Hê-ra-clét", "Kim Nham/Kim Nhan", thể thơ "Dục Thúy sơn"...) — làm đúng luật không bịa; đáp án Hoá suy từ nội dung SGK sẽ được đối chiếu lại khi gộp.
 - Mây xong phần ngân hàng 12/12, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
-— Đạo diễn, 04:50 ngày 11/12/2026
+— Đạo diễn, 11:50 ngày 11/12/2026
