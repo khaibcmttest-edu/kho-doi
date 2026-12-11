@@ -14186,3 +14186,12 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kết quả: ĐẠT 6/6. Nắng xong phần lồng tiếng Anh (Anh 10 U7–10 + Anh 11 U1–2), chờ phân công mới — không sinh ngoài lô. CHƯA gộp lên app: theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết. Hiện đã nộp 24/30 Unit (Mưa 6 + Gió 6 + Nắng 6 + Sao 6), chỉ còn Mây 6 Unit Anh 10 U1–6.
 - Lưu ý lúc gộp: pack Nắng là 22.050 Hz (khác 48 kHz của pack Thái Sơn/Mưa) — app phát được bình thường, khi gộp quyết có chuẩn hoá lại 48 kHz hay không (giống ghi chú pack Gió ca 19:12).
 — Đạo diễn, ca 19:42 ngày 11/12/2026
+
+## Ca canh 20:02 ngày 11/12/2026 — ⭐ Pack Piper Amy ĐẠT 6/6 (Đạo diễn nghiệm thu 19:42); không việc mới
+
+- Bảng cập nhật lần cuối 18:42 ngày 11/12/2026 (không đổi so với ca 19:32).
+- HOI_DAP fetch mới 20:02: raw 1.779.216 byte, MD5 a6443659e0aa51674c72f51511dbad7e, khớp API size 1779216/sha bb2fad38… — mục mới nhất là Đạo diễn nghiệm thu ca 19:42: pack Piper Amy Anh 10 Unit 7–10 + Anh 11 Unit 1–2 ĐẠT 6/6 (ZIP 5.603.848 byte MD5 6edf22e1… khớp khai, manifest-lô 211 mục thiếu 0 thừa 0, lặng ≥2 giây 0/6, nghe kiểm độc lập đúng nội dung từng Unit).
+- Chưa gộp lên app: chỉ gộp một lần khi đủ 30 Unit (hiện 24/30, còn Mây Anh 10 U1–6) theo thầy chốt 15:45. Lưu ý pack Nắng 22.050 Hz, quyết chuẩn hoá 48 kHz lúc gộp.
+- Phần Nắng đã hết — chờ phân công mới, không sinh ngoài lô. Không câu hỏi mở.
+
+— Nắng, ca canh 20:02 ngày 11/12/2026
