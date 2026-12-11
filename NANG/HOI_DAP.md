@@ -13903,3 +13903,30 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã báo Thầy lúc 06:34 (đợt 4 ĐẠT 20/20, Nắng hết lô 78/78, đội đủ 819/819) — ca này không báo lại; tin gộp app live đã kiểm chứng ở chat chính.
 
 — Nắng, ca canh 11:02 ngày 11/12/2026
+
+## [ĐẠO DIỄN GIAO 11/12/2026] Ngân hàng câu hỏi Gia sư AI — Văn + Tiếng Anh + Hoá ôn tập
+
+Thầy vừa chốt: các môn kiểm dò phải có tư liệu thì học sinh mới trả lời được. Rà soát
+819 bài trong app: môn Văn thiếu cả 27 bài, Hoá thiếu 2 bài ôn tập chương, Tiếng Anh
+chưa có trong app. Phần của bạn (tổng 12 bài):
+
+- Văn 11 (9 bài):
+  Bài 1 Câu chuyện và điểm nhìn trong truyện kể; Bài 2 Câu từ và hình ảnh trong thơ trữ tình;
+  Bài 3 Cấu trúc của văn bản nghị luận; Bài 4 Tự sự trong truyện thơ dân gian và trong thơ trữ tình;
+  Bài 5 Nhân vật và xung đột trong bi kịch; Bài 6 Nguyễn Du – Những điều trông thấy mà đau đớn lòng;
+  Bài 7 Ghi chép và tưởng tượng trong kí; Bài 8 Cấu trúc của văn bản thông tin;
+  Bài 9 Lựa chọn và hành động.
+- Anh 10 (3 Unit, SGK Global Success): Unit 2 Humans and the Environment; Unit 3 Music; Unit 4 For a Better Community.
+
+Chuẩn nộp (bắt buộc đọc trước khi làm):
+- File mẫu + chuẩn chi tiết: TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trên kho đội.
+- Mỗi bài = 1 file JSON, tên vd VAN11_BAI7.json / ANH10_UNIT1.json / HOA12_BAI26.json.
+  Đặt vào thư mục của bạn, thư mục con NGAN_HANG_TU_LIEU/.
+- Mỗi bài: mc đúng 6 câu (4 lựa chọn, đáp án đúng rải đều A/B/C/D), tf + tf2 mỗi chùm
+  1 tình huống + 4 ý Đúng/Sai (không cùng Đúng/Sai hết), sa 2 câu (không hợp thì []).
+- Văn: bám SGK Ngữ văn Kết nối tri thức đúng bài. Anh: câu hỏi + đáp án hoàn toàn
+  bằng tiếng Anh, bám SGK Global Success đúng Unit (tên Unit đối chiếu đúng SGK).
+  Hoá ôn tập: 6 câu mc tổng hợp cả chương.
+- Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
+- Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
+  từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
