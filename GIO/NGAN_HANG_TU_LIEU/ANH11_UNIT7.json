@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "7",
+  "ten": "Education Options for School-Leavers",
+  "mc": [
+    [
+      "Training that teaches practical skills for a job is ______ training.",
+      [
+        "vocational",
+        "academic only",
+        "online only",
+        "physical"
+      ],
+      0
+    ],
+    [
+      "The money students pay for their education at a university is the ______.",
+      [
+        "scholarship.",
+        "tuition fee.",
+        "salary.",
+        "degree."
+      ],
+      1
+    ],
+    [
+      "______ school, she applied to a vocational college.",
+      [
+        "Finish",
+        "Finishes",
+        "Having finished",
+        "To finishes"
+      ],
+      2
+    ],
+    [
+      "Money given to a student to help pay for education is a ______.",
+      [
+        "tuition fee.",
+        "salary.",
+        "part-time job.",
+        "scholarship."
+      ],
+      3
+    ],
+    [
+      "A year taken between leaving school and starting university, often for travel or work, is a ______.",
+      [
+        "gap year.",
+        "school year.",
+        "leap year.",
+        "new year."
+      ],
+      0
+    ],
+    [
+      "He denied ______ in the exam.",
+      [
+        "cheat",
+        "having cheated",
+        "cheats",
+        "to cheating"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "After leaving school, Hoa chooses a university course, while Minh joins a vocational school to learn car repair. Both think carefully about their interests and future jobs. Decide whether each statement is true or false:",
+    [
+      "Hoa and Minh choose different education options.",
+      "Minh learns a practical skill at a vocational school.",
+      "University is the only option for school-leavers.",
+      "Thinking about interests is important when choosing a course."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "Lan receives a scholarship to study at university. She still works part-time at weekends to pay for books and daily expenses. Decide whether each statement is true or false:",
+    [
+      "The scholarship helps Lan pay for her education.",
+      "Lan works part-time at weekends.",
+      "Lan does not need money for books.",
+      "A scholarship is money given to support a student's education."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "What is the money students pay for education at a university called?",
+      "tuition fee"
+    ],
+    [
+      "Complete with a perfect participle: ______ the course, he got a job. (Finish)",
+      "Having finished"
+    ]
+  ]
+}
