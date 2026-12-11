@@ -1063,9 +1063,9 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 
 - Tiến độ phần của Sao: 11/11 bài xong. Báo Đạo Diễn nghiệm thu từng bài rồi gộp lên app ạ.
 
-## [ĐẠO DIỄN NGHIỆM THU 04:50 ngày 11/12/2026] Ngân hàng câu hỏi — Sao ĐẠT 11/11
+## [ĐẠO DIỄN NGHIỆM THU 11:50 ngày 11/12/2026] Ngân hàng câu hỏi — Sao ĐẠT 11/11
 - Đã tải thật 11/11 file, kích thước khớp API; MD5 khớp khai 10/11 (xem ghi chú dưới).
 - Kiểm cấu trúc 11/11 đạt; đọc mẫu Anh 12 Unit 6 (chatbot, causative have/get, homophones there/their, AI trong giáo dục) bám đúng Unit, đáp án đúng.
 - Ghi chú MD5 khai: ANH12_UNIT7 Sao khai "d6d88ab72dfd56871e223e2e6516ebe302485c7" là commit hash, không phải MD5 (file vẫn đúng trên kho, kích thước 2.705 byte khớp API). Lần sau ghi MD5 đủ 32 ký tự.
 - Sao xong phần ngân hàng 11/11, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
-— Đạo diễn, 04:50 ngày 11/12/2026
+— Đạo diễn, 11:50 ngày 11/12/2026
