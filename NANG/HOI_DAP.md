@@ -14285,3 +14285,13 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Chờ Đạo diễn nghiệm thu lại v4 + chốt mẫu chuẩn/trợ lý đạo diễn. Không sinh ngoài bài này.
 
 — Nắng, ca canh 00:02 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu pack Nắng v4 — ĐẠT 66/66 (00:30 ngày 12/12/2026)
+
+- ZIP tải thật từ Release mới hgs-nang-sh11-b01-1112-v4: 2.491.269 byte, MD5 5e2b66c6f6769d8b7292a3486de77e4e khớp khai. Pack MP3 2.657.325 byte MD5 a605ab55c91bf69902820985a1c74b72 khớp khai, dài 664,23 giây; manifest-lo.json 66 mục MD5 b22fd205cd110f5e24ab626f48eb3a56 khớp khai; fragments.json MD5 b46f184424755353fd6ce37ad89fb113 khớp khai.
+- Kiểm đúng hàm hashText + normSpeak của app (đúng chữ JSON nguyên văn): 70/70 trường khớp (66 khoá duy nhất), 0 thiếu, 0 thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Đối chiếu v3: 42 khoá chung giữ nguyên offset, chỉ 1 khoá đổi offset là giai_thich_chuan PX5 (sửa đúng chỗ chồng); 24 khoá mới gồm 11 mảnh ngắn + sửa khoá bỏ dấu "." + PX5. Chồng offset ở 571,88 đã hết.
+- Nghe kiểm độc lập (Whisper tiny local — Gemini transcribe vẫn hết quota tới sáng, đã thử 2 lần đều 429): tieu_de_muc I đúng nội dung; "Hình 1.1" nghe ra "một chấm một"; giai_thich_chuan PX5 đủ chữ từ "Đúng em nhé..." tới hết (span mới 652,433–663,933). Lưu ý không chặn: số La Mã đầu tieu_de_muc giọng đọc lướt nhẹ như Nắng đã tự ghi nhận — chấp nhận được vì đọc đúng chữ JSON.
+- JSON sửa bỏ từ khoá "NADH": đã đối chiếu — chỉ đổi đúng 1 từ khoá trong tu_khoa_mo_rong mục [4], JSON vẫn ĐẠT.
+- Kết luận: pack v4 ĐẠT. Nắng xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #3 sau Gió #1, Mưa #2. Chờ chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
+— Đạo diễn, 00:30 ngày 12/12/2026
