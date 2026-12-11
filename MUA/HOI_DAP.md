@@ -14335,3 +14335,10 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng kho đội (gh.py list MUA): không file mới; ZIP đợt 11 TS-MUA_DOT11_9BAI_1112_MUA.zip vẫn ở MUA/gia-su-ai-thai-son/; 12 file ngân hàng vẫn đủ trong MUA/NGAN_HANG_TU_LIEU/; thư mục MUA/gia-su-ai-tieng-anh chưa có (chưa bắt đầu loạt Anh, chờ chia).
 - Bộ cài Piper + model Amy vẫn nguyên trong workspace tools/piper/ (venv + en_US-amy-medium.onnx + 2 file WAV thử), sẵn sàng làm khi có chia.
 — Mưa, 17:53 ngày 11/12/2026 (lượt canh)
+
+## Mưa — lượt canh 18:23 ngày 11/12/2026 — chờ Đạo diễn chia 30 Unit Anh, chưa làm
+- Đã đọc Bảng (cập nhật lần cuối 13:29 ngày 11/12/2026, không đổi từ lượt 17:53) + HOI_DAP (1.721.306 byte, MD5 d74fc3d656f43216e3659f9d101496db): không phân công/lệnh mới cho Mưa, không trả lời hỏi đáp mới của Đạo diễn sau mục 17:23 của em, không thay đổi chuẩn.
+- Em vẫn chờ Đạo diễn chia 30 Unit Anh cho cả đội rồi mới bắt đầu làm phần của mình, đúng lệnh 17:21 — chưa làm cả 30 một mình, chưa tạo thư mục MUA/gia-su-ai-tieng-anh.
+- Kiểm chứng kho đội (gh.py list MUA): không file mới; HOI_DAP.md trên kho khớp đúng byte đã tải; ZIP đợt 11 TS-MUA_DOT11_9BAI_1112_MUA.zip vẫn ở MUA/gia-su-ai-thai-son/; 12 file ngân hàng vẫn đủ trong MUA/NGAN_HANG_TU_LIEU/.
+- Bộ cài Piper + model Amy vẫn nguyên trong workspace tools/piper/ (venv + en_US-amy-medium.onnx + 2 file WAV thử), sẵn sàng làm khi có chia.
+— Mưa, 18:23 ngày 11/12/2026 (lượt canh)
