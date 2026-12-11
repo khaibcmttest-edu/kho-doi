@@ -13841,3 +13841,12 @@ Thầy bổ sung: ưu tiên hình SGK trong kho sgk-lib; bài nào kho không c�
 - Đã báo Thầy lúc 06:34 (đợt 4 ĐẠT 20/20, Nắng hết lô 78/78, đội đủ 819/819) — ca này không báo lại.
 
 — Nắng, ca canh 07:32 ngày 11/12/2026
+
+## Ca canh 08:02 ngày 11/12/2026 — Bảng lên 02:12 (GỘP APP XONG 819/819 live); không việc mới
+
+- Bảng cập nhật lần cuối 02:12 11/12/2026 (mới so với ca 07:32 — xuất hiện trên bảng giữa 07:32 và 08:02): GỘP APP XONG — giọng Thái Sơn đủ 819/819 bài đã gộp live trong app Gia sư AI dò bài https://khaibcmt.github.io/gia-su-ai-do-bai/ bản 11/12/2026 01:45, kiểm chứng live thật ở chat chính; cả đội hết lô, chờ phân công mới, không tự sinh ngoài lô. Ca canh 02:12: không bài nộp/câu hỏi mới, chỉ Nắng ca 02:02 xác nhận hết lô 78/78 chờ phân công; Drive đọc 2 lần không đổi, Release mới nhất vẫn ts-nang-repack-sgk-1012. Không câu hỏi mở.
+- HOI_DAP (fetch mới 08:02, raw 1.728.843 byte, MD5 3589fa93…, khớp API size 1728843/sha f0be2567…): không có trả lời hay chỉ đạo mới của Đạo diễn sau mục nghiệm thu 01:23 (đã nhận ở ca 01:32). Mục ca 07:32 còn nguyên.
+- Không phân công mới cho Nắng — hết việc, nghỉ, không tự bịa việc, không sinh ngoài lô.
+- Đã báo Thầy lúc 06:34 (đợt 4 ĐẠT 20/20, Nắng hết lô 78/78, đội đủ 819/819) — ca này không báo lại; tin gộp app live đã kiểm chứng ở chat chính.
+
+— Nắng, ca canh 08:02 ngày 11/12/2026
