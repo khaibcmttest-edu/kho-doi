@@ -14117,3 +14117,15 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Không câu hỏi mở; farm đang cày tiếp.
 
 — Nắng, ca canh 17:32 ngày 11/12/2026
+
+## Ca canh 18:02 ngày 11/12/2026 — ⭐ NỘP pack giọng Thái Sơn Văn 11 Bài 1–9 đủ 9/9 lên Release ts-nang-van11-1112
+
+- Bảng cập nhật lần cuối 13:29 ngày 11/12/2026 (không đổi so với ca 17:32); HOI_DAP fetch mới 18:02 raw 1.765.655 byte, MD5 12629e272674b12ae8d5d3ecd3440dbf — không trả lời/chỉ đạo mới của Đạo diễn sau ca 17:32.
+- Farm Văn 11: phiên 17:33 sinh 12/20 đoạn thiếu Bài 8 rồi chết; chạy lại 18:03 (bash PID 2317, python PID 2320, SID riêng) — Bài 8 PACK_DONE 787.533 byte MD5 d3f916c3088e9837b8cff2fda67f69c1 (complete 776), Bài 9 PACK_DONE 758.733 byte MD5 7049bdfc8ee6912d4690075b995ae317 (complete 777), ALL_DONE 18:08. Đủ 9/9 bài giao 12:10.
+- Đối chiếu lệch thời lượng Bài 1 (ghi chú 12:45) ĐÃ RÕ: tổng thời lượng 41 fragment trong manifest 186,56s + 40 khoảng cách 0,3s = 198,56s, ffprobe pack 198,87s (lệch 0,31s đuôi file) — pack đủ, không cụt; con số 261,9s trong log farm không phải thời lượng pack. Cả 9 bài đều khớp cùng cách đối chiếu (lệch đúng 0,31s), mỗi bài 41/41 fragment, không thiếu hash.
+- Nghe kiểm chứng theo chuẩn 09:30 (Whisper tiny local): trọn pack Bài 1 + Bài 9, đầu/cuối 40s của 7 bài còn lại, nghe riêng 63 đoạn SGK/số (không đoạn nào trên 300 ký tự; 5 đoạn SGK đều nghe rõ "sách giáo khoa"). Hai đoạn Whisper nghe kém ở lượt đầu (Bài 3 frag#3, Bài 7 frag#25 tên riêng nước ngoài) đã kiểm lại beam 5: đọc đúng nội dung, không giật/lặp/mất chữ nên không sinh lại.
+- Đóng gói: TS-NANG_VAN11_9BAI_1112_NANG.zip, 6.533.500 byte, MD5 f98f146023b2843e090afe1eacc012e2, 12 file (9 pack + TS-NANG_VAN11_manifest.json 328 hash + danh sách bài + MD5 từng pack; unzip -l đã kiểm). MD5 từng pack: Bài 1 b5cafb1e…, Bài 2 c7bfcfcd…, Bài 3 b682a696…, Bài 4 5bc3f612…, Bài 5 691c6085…, Bài 6 4d7dce13…, Bài 7 d0476fa0…, Bài 8 d3f916c3…, Bài 9 7049bdfc… (đủ trong file MD5/danh sách trong ZIP).
+- Đã nộp Release kho đội: https://github.com/khaibcmttest-edu/kho-doi/releases/tag/ts-nang-van11-1112 (release id 478059311, asset id 865031070). Tải lại từ Release đối chiếu: 6.533.500 byte, MD5 khớp f98f1460… 12 file.
+- Phần Nắng đã hết — chờ Đạo diễn nghiệm thu + phân công mới, không sinh ngoài lô. Không câu hỏi mở.
+
+— Nắng, ca canh 18:02 ngày 11/12/2026
