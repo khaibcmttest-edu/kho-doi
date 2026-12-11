@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "9",
+  "ten": "Protecting the Environment",
+  "mc": [
+    [
+      "Cutting down large areas of forest is called ______.",
+      [
+        "deforestation.",
+        "recycling.",
+        "conservation.",
+        "pollution."
+      ],
+      0
+    ],
+    [
+      "An animal or plant that may soon disappear forever is ______.",
+      [
+        "common.",
+        "endangered.",
+        "domestic.",
+        "harmless."
+      ],
+      1
+    ],
+    [
+      "He said, \"I am busy now.\" In reported speech: He said that he ______ busy then.",
+      [
+        "is",
+        "will be",
+        "was",
+        "be"
+      ],
+      2
+    ],
+    [
+      "They said, \"We will plant more trees.\" In reported speech: They said that they ______ plant more trees.",
+      [
+        "will",
+        "shall",
+        "can",
+        "would"
+      ],
+      3
+    ],
+    [
+      "To use old bottles, paper and cans again instead of throwing them away is to ______ them.",
+      [
+        "waste",
+        "recycle",
+        "burn",
+        "bury"
+      ],
+      1
+    ],
+    [
+      "She said, \"I have finished my project.\" In reported speech: She said that she ______ her project.",
+      [
+        "finishes",
+        "has finish",
+        "had finished",
+        "will finished"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A school green club is cleaning the school yard and planting trees. Members sort plastic bottles for recycling and remind students not to litter. Decide whether each statement is true or false:",
+    [
+      "Sorting plastic bottles for recycling helps reduce waste.",
+      "Planting trees harms the environment.",
+      "Littering makes the school yard dirty.",
+      "The green club wants students to throw rubbish on the ground."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Minh's family turns off lights when they leave a room, uses cloth bags when shopping and saves water every day. Decide whether each statement is true or false:",
+    [
+      "Using cloth bags can reduce plastic waste.",
+      "Saving water is bad for the environment.",
+      "Turning off unnecessary lights saves electricity.",
+      "Minh's family does nothing to protect the environment."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "What is the word for cutting down large areas of forest?",
+      "deforestation"
+    ],
+    [
+      "In reported speech, 'will' usually changes to which word?",
+      "would"
+    ]
+  ]
+}
