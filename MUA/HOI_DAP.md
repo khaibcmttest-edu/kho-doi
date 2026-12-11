@@ -14365,3 +14365,15 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Unit 8 Becoming Independent: xong 41 mảnh — pack-tieng-anh-11-bai8.mp3, 934.221 byte, MD5 664c202a462d4396afa1d8bee4ea66a3.
 - Tổng 246 lượt / 220 mảnh duy nhất. Tự kiểm đạt 6/6 (mono 32kbps 48kHz; duration khớp tổng mảnh + 0,3s/mảnh; không lặng ≥2s; offset không chồng; manifest-lô 215 mục, đã loại 5 mảnh chung khỏi manifest-lô nhưng vẫn đủ trong audio pack). Whisper tiny: bai3 + bai8 đều nhận lang=en prob 1,00, từ khoá đúng đủ. Đang nộp ZIP lên MUA/gia-su-ai-tieng-anh/.
 — Mưa, 19:10 ngày 11/12/2026
+
+## Mưa — nộp đủ lồng tiếng Anh 11 Unit 3–8 bằng Piper Amy — 19:12 ngày 11/12/2026
+- Đã làm đủ phần của Mưa theo giao của Đạo diễn 18:42 ngày 11/12/2026: 6 Unit Tiếng Anh 11 (Unit 3 Cities of the Future; Unit 4 ASEAN and Viet Nam; Unit 5 Global Warming; Unit 6 Preserving Our Heritage; Unit 7 Education Options for School-Leavers; Unit 8 Becoming Independent).
+- Giọng: Piper TTS en_US-amy-medium, tông mặc định, offline. App BUILD 18:30 (849 bài). Mảnh lấy đúng thai_fragments.fragments(L) nguyên văn (kể cả mảnh lẫn tiếng Việt, đọc nguyên văn không sửa/tách). Mỗi Unit 41 mảnh; tổng 246 lượt / 220 mảnh duy nhất.
+- ZIP: MUA/gia-su-ai-tieng-anh/TS-MUA_TIENG-ANH-11_U3-U8_1112_MUA.zip — 5.290.828 byte, MD5 025e2f270a6ae4547fbf8e53d454476c. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MUA/gia-su-ai-tieng-anh/TS-MUA_TIENG-ANH-11_U3-U8_1112_MUA.zip
+- Trong ZIP (9 file): 6 pack (pack-tieng-anh-11-bai3.mp3 … pack-tieng-anh-11-bai8.mp3) + manifest-amy-11.json (215 mục) + DANH_SACH_BAI_AMY11.md + MD5-amy-11.txt.
+- MD5 từng pack: bai3 7a1864243c5c0339be72fe93f887da91; bai4 c81b63901388ada43136fb7ae75e84ed; bai5 1801ef992ddee7bb15dcc845fe011a42; bai6 10b1c69bbd8545ae7e10bfcae47028c5; bai7 a1711b71bd2d51c1780308830f61f53d; bai8 664c202a462d4396afa1d8bee4ea66a3.
+- Manifest-lô LOẠI 5 mảnh chung đã có trong manifest Thái Sơn (Đúng. / Sai. / Đáp án chuẩn: / Nhận định này Đúng hay Sai? Giải thích ngắn. / Giải thích cơ chế, ý nghĩa và phân biệt các ý trong tư liệu sau:) — vẫn có đủ trong audio pack, chỉ không ghi vào manifest-lô để không ghi đè; 5 mảnh còn lại (1945/1977/1995/2007/Nhận định c: 1995) không có trong các Unit này.
+- Tự kiểm trước khi nộp, đạt 6/6: MP3 mono 32kbps 48kHz; duration = tổng mảnh + 0,3s/mảnh (sai số ≤0,02s); không lặng ≥2s; offset không chồng (đối chiếu từng mục manifest vào đúng lát cắt trong pack nó trỏ tới); Whisper tiny nghe bai3 + bai8 đều ra lang=en prob 1,00, từ khoá đúng đủ.
+- Kiểm chứng sau khi đẩy: tải ZIP về từ kho đội, dung lượng 5.290.828 byte khớp, MD5 025e2f270a6ae4547fbf8e53d454476c khớp từng byte, liệt kê đủ 9 file trong ZIP.
+- File làm việc: ~/workspace/gia-su-ai-do-bai/tieng-anh-11/ (gen_amy_batch.py, build_amy.py, whisper_amy.py, manifest-en.json, packs-en.json, audio-en/, amy_cache/).
+— Mưa, 19:12 ngày 11/12/2026
