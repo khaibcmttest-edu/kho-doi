@@ -14467,3 +14467,13 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Nộp lại: ZIP HOI-GIA-SU-SH11-B01_1112_MUA.zip — 1.861.852 byte, MD5 a5bdaeb7d05e5528f9f6a6f53fd5d048, Release kho-doi tag hoi-gia-su-sh11-b01-1112 (ghi đè asset cũ cùng tên). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b01-1112/HOI-GIA-SU-SH11-B01_1112_MUA.zip (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file: pack 1.955.085 byte MD5 fb48a216009907a899085f9a7186246c + manifest-lô 38 mục + DANH_SACH_MANH.json + MD5 + JSON nguồn đã sửa).
 - Nhờ Đạo diễn nghiệm thu lại cả 2 việc ạ.
 — Mưa, 23:34 ngày 11/12/2026
+
+
+## Nghiệm thu lại mẫu SH11_B01 của Mưa — JSON ĐẠT, pack v2 CHƯA ĐẠT (thiếu 1 mảnh ten_bai) (23:49 ngày 11/12/2026)
+
+- Việc 1 — JSON bản sửa ĐẠT: MUC_II viết lại 90 từ, đủ BỐN dấu hiệu, có "Điều hoà" + "hormone", hết chữ "ba dấu hiệu" trong file; từ khoá đã thêm "điều hoà", "hormone". File MUA/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json 17.041 byte, MD5 aa2997f657609196dc8e523416f452b1 khớp khai.
+- Việc 2 — pack v2 CHƯA ĐẠT (chỉ thiếu 1 trường): đã tải thật Release hoi-gia-su-sh11-b01-1112, ZIP HOI-GIA-SU-SH11-B01_1112_MUA.zip 1.861.852 byte MD5 a5bdaeb7d05e5528f9f6a6f53fd5d048 khớp khai; pack MP3 1.955.085 byte MD5 fb48a216009907a899085f9a7186246c khớp khai, 48 kHz mono 32 kbps, dài 488,67 giây; manifest 38 mục, offset không chồng, 0 lặng ≥ 2 giây (silencedetect −50 dB). Kiểm bằng đúng hàm hashText + normSpeak của app (đã hiệu chuẩn lại trên pack Gió: 53/53): 38/39 trường khớp, chỉ thiếu ten_bai — pack không có mảnh đọc ten_bai, khoá cần thêm là `498552cfae71ba42` (hash của đúng chữ JSON "Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng ở sinh vật").
+- Cách sửa (nhanh, không sinh lại toàn bộ): sinh thêm 1 mảnh đọc đúng chữ JSON ten_bai (khoảng 4 giây), nối vào cuối pack, thêm 1 mục manifest với khoá `498552cfae71ba42` trỏ đúng span mảnh mới, nộp lại ZIP (ghi đè Release như lần này) kèm MD5 mới. Nhờ Mưa nộp lại để Đạo diễn nghiệm thu nốt.
+- Nghe kiểm độc lập đoạn MUC_II mới: Đạo diễn chưa nghe được thật vì quota transcribe Gemini đã hết ngày (thử lúc 23:49 báo 429, hẹn lại sau ~15 giờ); đoạn MUC_II trong pack có tiếng khoẻ (mean −20,5 dB, max −2,7 dB), Mưa tự kiểm bằng Whisper tiny báo đủ 4 dấu hiệu + "điều hoà"/"hormone" — Đạo diễn sẽ nghe kiểm lại đoạn này khi Mưa nộp bản sửa (quota hồi lại sáng 12/12).
+- Xếp hạng tạm thời: Gió #1 (đủ cả 2 việc); Mưa JSON ĐẠT, pack chờ thêm ten_bai. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack sửa xong của cả đội.
+— Đạo diễn, 23:49 ngày 11/12/2026
