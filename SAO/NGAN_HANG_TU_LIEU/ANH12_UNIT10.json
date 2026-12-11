@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "10",
+  "ten": "Lifelong Learning",
+  "mc": [
+    [
+      "What is 'distance learning'?",
+      [
+        "Classes for adults held in the evening",
+        "Education only for young children",
+        "A method of education in which people study at home and send their work to their teachers",
+        "Learning only in a classroom"
+      ],
+      2
+    ],
+    [
+      "Choose the correct reported speech: 'Sit down,' the club leader said to Mark. → The club leader told Mark ______.",
+      [
+        "sit down",
+        "sitting down",
+        "sits down",
+        "to sit down"
+      ],
+      3
+    ],
+    [
+      "Choose the correct reported speech: 'I'll pay for your driving lessons,' my brother said. → My brother offered ______.",
+      [
+        "to pay for my driving lessons",
+        "me to pay",
+        "paying for my driving lessons me",
+        "that to pay"
+      ],
+      0
+    ],
+    [
+      "Choose the correct reported speech: 'Don't stay out late, Mark,' his mother said. → Mark's mother told him ______.",
+      [
+        "to not stay out late",
+        "not to stay out late",
+        "not stay out late",
+        "no stay out late"
+      ],
+      1
+    ],
+    [
+      "According to the head teacher's letter, lifelong learning ______.",
+      [
+        "is a lifelong process",
+        "stops after graduation",
+        "is only for university students",
+        "only happens in classes"
+      ],
+      0
+    ],
+    [
+      "As her mother worked during the day, she went to ______ to get nursing qualifications.",
+      [
+        "distance learning",
+        "night school",
+        "a learning community",
+        "adult education"
+      ],
+      1
+    ]
+  ],
+  "tf": [
+    "A student is reading the head teacher's message to school-leavers. Decide whether each statement is true or false:",
+    [
+      "Learning does not stop after graduation.",
+      "Lifelong learning widens your employment opportunities.",
+      "Uncle Ho never stopped learning throughout his life.",
+      "Lifelong learning only happens when you go to classes."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is learning about the lifelong learning journey. Decide whether each statement is true or false:",
+    [
+      "A well-rounded person has a variety of experiences and a range of skills and interests.",
+      "Adult education is education for adults available outside schools and universities.",
+      "A learning community is a group of learners who share learning goals.",
+      "Wh-questions usually have rising intonation at the end, according to this unit."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "Which languages did Uncle Ho learn to speak, according to the letter? Name two of them.",
+      "English, French, Russian, Italian, German and Chinese (any two)"
+    ],
+    [
+      "What word in the letter means 'difficulties and challenges' that Uncle Ho faced?",
+      "hardships"
+    ]
+  ]
+}
