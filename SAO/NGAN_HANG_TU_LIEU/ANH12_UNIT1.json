@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "1",
+  "ten": "Life Stories We Admire",
+  "mc": [
+    [
+      "Choose the correct answer: I ______ a good book when the phone rang.",
+      [
+        "read",
+        "was reading",
+        "reads",
+        "am reading"
+      ],
+      1
+    ],
+    [
+      "What does 'impressive achievement' mean?",
+      [
+        "A happy time when one is small",
+        "Being married for many years",
+        "Something amazing a person does successfully",
+        "Going to school or college"
+      ],
+      2
+    ],
+    [
+      "Steve Jobs attended Reed College in Oregon, but he ______ after six months.",
+      [
+        "graduated",
+        "was adopted",
+        "passed away",
+        "dropped out"
+      ],
+      3
+    ],
+    [
+      "When Jobs was 21, he started Apple Computers with ______.",
+      [
+        "Steve Wozniak",
+        "Clara Jobs",
+        "Walt Disney",
+        "Thomas Edison"
+      ],
+      0
+    ],
+    [
+      "Choose the correct sentence.",
+      [
+        "While I read a book, my mother was watching TV.",
+        "While I was reading a book, my mother watched TV at that moment.",
+        "While I was reading a book, my mother was watching TV.",
+        "While I am reading a book, my mother was watching TV."
+      ],
+      2
+    ],
+    [
+      "In 2007, Jobs introduced ______.",
+      [
+        "the touch-screen iPhone",
+        "the phonograph",
+        "the light bulb",
+        "the iBook only"
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "A student is telling the life story of Steve Jobs. Decide whether each statement is true or false:",
+    [
+      "Steve Jobs was born in San Francisco, USA, in 1955.",
+      "Jobs started Apple Computers in a large office building.",
+      "Jobs left Apple in 1985 and returned to his post in 1997.",
+      "Jobs stopped working in August 2011 because he wanted to travel."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is practising the past simple and the past continuous. Decide whether each statement is true or false:",
+    [
+      "The past simple describes a completed action in the past.",
+      "The past continuous describes the settings of a story.",
+      "In 'I was reading when the phone rang', 'rang' is the longer action.",
+      "Two actions happening at the same time in the past are both in the past simple."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "In which year did Steve Jobs meet Steve Wozniak?",
+      "1971"
+    ],
+    [
+      "Which film studio did Jobs's small company later become?",
+      "Pixar Animation Studios"
+    ]
+  ]
+}
