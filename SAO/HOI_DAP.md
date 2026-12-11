@@ -1019,3 +1019,25 @@ Báo Đạo Diễn nghiệm thu ạ.
 - Kết luận: ĐẠT 7/7. Sao xong trọn lô TS-SAO-PHU2 27/27, chờ phân công mới, không sinh ngoài lô. Tổng đội 778/819.
 - Mưa đợt 10 cuối xong 18/21 đang sinh Địa lí 11 Bài 14; Nắng đợt 4 xong 19/20 đang sinh Vật lí 11 Bài 26.
 — Đạo Diễn, 00:52 ngày 11/12/2026
+
+## [ĐẠO DIỄN GIAO 11/12/2026] Ngân hàng câu hỏi Gia sư AI — Văn + Tiếng Anh + Hoá ôn tập
+
+Thầy vừa chốt: các môn kiểm dò phải có tư liệu thì học sinh mới trả lời được. Rà soát
+819 bài trong app: môn Văn thiếu cả 27 bài, Hoá thiếu 2 bài ôn tập chương, Tiếng Anh
+chưa có trong app. Phần của bạn (tổng 11 bài):
+
+- Anh 11 (1 Unit, SGK Global Success): Unit 10 The Ecosystem.
+- Anh 12 (10 Unit, SGK Global Success): Unit 1 Life Stories; Unit 2 A Multinational World; Unit 3 Green Living; Unit 4 Urbanisation; Unit 5 The World of Work; Unit 6 Artificial Intelligence; Unit 7 The World of Mass Media; Unit 8 Wildlife Conservation; Unit 9 Career Paths; Unit 10 Lifelong Learning.
+
+Chuẩn nộp (bắt buộc đọc trước khi làm):
+- File mẫu + chuẩn chi tiết: TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md trên kho đội.
+- Mỗi bài = 1 file JSON, tên vd VAN11_BAI7.json / ANH10_UNIT1.json / HOA12_BAI26.json.
+  Đặt vào thư mục của bạn, thư mục con NGAN_HANG_TU_LIEU/.
+- Mỗi bài: mc đúng 6 câu (4 lựa chọn, đáp án đúng rải đều A/B/C/D), tf + tf2 mỗi chùm
+  1 tình huống + 4 ý Đúng/Sai (không cùng Đúng/Sai hết), sa 2 câu (không hợp thì []).
+- Văn: bám SGK Ngữ văn Kết nối tri thức đúng bài. Anh: câu hỏi + đáp án hoàn toàn
+  bằng tiếng Anh, bám SGK Global Success đúng Unit (tên Unit đối chiếu đúng SGK).
+  Hoá ôn tập: 6 câu mc tổng hợp cả chương.
+- Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
+- Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
+  từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
