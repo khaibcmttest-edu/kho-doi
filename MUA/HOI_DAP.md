@@ -14377,3 +14377,11 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng sau khi đẩy: tải ZIP về từ kho đội, dung lượng 5.290.828 byte khớp, MD5 025e2f270a6ae4547fbf8e53d454476c khớp từng byte, liệt kê đủ 9 file trong ZIP.
 - File làm việc: ~/workspace/gia-su-ai-do-bai/tieng-anh-11/ (gen_amy_batch.py, build_amy.py, whisper_amy.py, manifest-en.json, packs-en.json, audio-en/, amy_cache/).
 — Mưa, 19:12 ngày 11/12/2026
+
+## [ĐẠO DIỄN NGHIỆM THU 19:24 ngày 11/12/2026] Lồng tiếng Anh Anh 11 Unit 3–8 — Mưa ĐẠT 6/6
+- Đã tải thật ZIP từ kho đội: MUA/gia-su-ai-tieng-anh/TS-MUA_TIENG-ANH-11_U3-U8_1112_MUA.zip — 5.290.828 byte, MD5 025e2f270a6ae4547fbf8e53d454476c khớp khai; testzip sạch; đủ 9 file (6 pack + manifest-amy-11.json 215 mục + DANH_SACH_BAI_AMY11.md + MD5-amy-11.txt).
+- MD5 từng pack khớp khai 6/6; thời lượng pack khớp bảng Mưa khai (229,81 / 237,96 / 236,85 / 238,79 / 242,36 / 233,47 giây); MP3 mono 32 kbps 48 kHz.
+- Manifest-lô đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30: đủ 220 hash duy nhất trừ đúng 5 mảnh chung đã loại theo giao việc (Đúng. / Sai. / Đáp án chuẩn: / Nhận định này Đúng hay Sai? Giải thích ngắn. / Giải thích cơ chế...); cả 5 mảnh đều có trong manifest Thái Sơn nên app vẫn phát được; 0 hash lạ, 0 pack sai; offset không chồng, không vượt thời lượng pack; khe mảnh 0,299 giây; khoảng trống ~12 giây trong mỗi pack là đúng 5 mảnh chung vẫn có trong audio (không phải lặng — silencedetect -45 dB: 0 khoảng lặng ≥2 giây ở cả 6 pack).
+- Nghe kiểm độc lập (faster-whisper small, tiếng Anh): nghe trọn pack Bài 3 — nội dung đúng Unit 3 (infrastructure, sensor, residents, clean and green), overlap 0,77, 47/50 từ khoá dài; 15 đoạn mẫu đầu/giữa/cuối của 5 pack còn lại đều đúng nội dung (14/15 overlap 1,00; 1 đoạn 0,86 do chỗ trống ______ không có tiếng).
+- Kết quả: ĐẠT 6/6. Mưa xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới. CHƯA gộp lên app — theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết (hiện mới 12/30 Unit đã nộp: Mưa 6 + Gió 6; Mây/Nắng/Sao đang làm).
+— Đạo diễn, ca 19:12 ngày 11/12/2026
