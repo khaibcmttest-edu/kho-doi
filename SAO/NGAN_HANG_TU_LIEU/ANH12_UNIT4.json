@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "4",
+  "ten": "Urbanisation",
+  "mc": [
+    [
+      "What does 'afford' mean?",
+      [
+        "To look for something or somebody",
+        "To have enough money to buy or do something",
+        "To become larger in size or number",
+        "Houses and flats that people live in"
+      ],
+      1
+    ],
+    [
+      "Choose the correct answer: This is the second time I ______ this city.",
+      [
+        "visit",
+        "visited yesterday",
+        "have visited",
+        "am visit"
+      ],
+      2
+    ],
+    [
+      "Choose the correct double comparative: Towns are getting ______.",
+      [
+        "big and big",
+        "more big and more big",
+        "biggest and biggest",
+        "bigger and bigger"
+      ],
+      3
+    ],
+    [
+      "According to the reading text, in 1954 Ha Noi had a population of about ______.",
+      [
+        "530,000 residents",
+        "8 million people",
+        "3,000 residents",
+        "152,000 residents"
+      ],
+      0
+    ],
+    [
+      "The Ha Noi Metro opened to the public in ______.",
+      [
+        "1991",
+        "1954",
+        "2021",
+        "2030"
+      ],
+      2
+    ],
+    [
+      "Choose the correct sentence: The bigger the city gets, ______.",
+      [
+        "the more crowded it becomes",
+        "more crowded it becomes",
+        "the crowded it becomes",
+        "it becomes the more crowded than"
+      ],
+      0
+    ]
+  ],
+  "tf": [
+    "A student is reading 'Ha Noi Then and Now'. Decide whether each statement is true or false:",
+    [
+      "Trams began service in Ha Noi in 1901.",
+      "In the past, most residents travelled by private car.",
+      "Today Ha Noi has a population of over 8 million people.",
+      "Urbanisation has created no new problems for Ha Noi."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is talking about urban life. Decide whether each statement is true or false:",
+    [
+      "Higher unemployment can result in increasing crime rates in big cities.",
+      "There is a shortage of affordable housing in big cities.",
+      "Many people leave the countryside to seek better opportunities in big cities.",
+      "The word 'housing' means the number of people not having a job."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "What word means 'the number of people not having a job'?",
+      "unemployment"
+    ],
+    [
+      "By which year is the Ha Noi Metro expected to include more lines, according to the reading text?",
+      "2030"
+    ]
+  ]
+}
