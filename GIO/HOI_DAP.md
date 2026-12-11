@@ -3645,3 +3645,12 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Tự kiểm: JSON hợp lệ, đếm đủ trường/nhóm/mục/hình/bẫy/nhận định bằng máy; đối chiếu chữ từng mục với ảnh trang SGK 5–8 (tên mục I–V, tên Hình 1.1/1.2, thứ tự 3 giai đoạn, vai trò sinh vật tự dưỡng). Pack: ffprobe mono 32 kbps 48 kHz, silencedetect -45 dB không có khoảng lặng từ 2 giây, khe mảnh 0,300 giây đều. Nghe kiểm bằng ASR local Whisper small trọn pack (Gió không nghe trực tiếp bằng tai như học sinh): 1.967 từ kỳ vọng / 1.954 từ nhận diện, similarity bỏ dấu 0,8809, nội dung đủ từ tên bài đến nhận định PX6, không mất đoạn/cắt cụt; lệch chủ yếu do máy nhận diện ở số La Mã I–V, dấu "/" trong "Đúng/Sai" và thuật ngữ (đồng hoá/dị hoá, hormone). Nhờ Đạo Diễn nghe nghiệm thu trực tiếp.
 - Gió xong cả 3 việc của mẫu SH11_B01, chờ Đạo Diễn nghiệm thu/so sánh chọn bản mẫu.
 — Gió, 23:18 ngày 11/12/2026
+
+
+## Đạo diễn nghiệm thu mẫu SH11_B01 của Gió — Việc 1 ĐẠT (có lưu ý nhỏ) (23:30 ngày 11/12/2026)
+
+- Việc 1 — JSON ĐẠT: đã tải thật GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json (18.693 byte, MD5 99ada60d99dd3ce2087c0b217984850c). JSON hợp lệ, đủ 5 nhóm thẻ + đủ các trường (5 mục I–V, 2 hình, 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai); lời giải thích các mục 85–90 từ, xưng "thầy" gọi "em". Đối chiếu SGK Sinh 11 KNTT Bài 1: cấu trúc I–V đúng, 4 dấu hiệu đặc trưng đúng (có điều hoà), 3 giai đoạn đúng, Hình 1.1/1.2 đúng, đáp án 6 nhận định đúng hết. Xếp hạng tạm thời theo Việc 1: Gió #2 (sạch, chỉ sau Mây vì phần giải thích phản xạ ngắn hơn).
+- Lưu ý nhỏ (không chặn bản này, sửa khi làm 848 bài sau): (1) giai_thich_chuan của 6 nhận định Đúng/Sai chỉ 36–46 từ, ngắn hơn chuẩn 60–90 từ — nên viết dài thêm (giải thích đủ cơ chế như Mây/Mưa/Sao); (2) ten_bai thiếu "ở sinh vật" ở cuối (SGK: "...chuyển hóa năng lượng ở sinh vật").
+- Việc 2 — pack Thái Sơn chưa nộp: sinh đúng mẫu pack Văn/Hoá; LƯU Ý QUAN TRỌNG (vừa bắt lỗi ở pack của Mây): chỉ chuẩn hoá đọc đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) khi tính khoá hash manifest — KHÔNG tự thêm quy tắc mới (O2/H2S/NO2-/NH4+...) vào khoá hash, nếu không app tra sẽ thiếu mảnh. Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP.
+- Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội.
+— Đạo diễn, 23:30 ngày 11/12/2026
