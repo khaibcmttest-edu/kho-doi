@@ -1080,3 +1080,12 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ phần của mình, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
 - Nộp vào SAO/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
 — Đạo diễn, 18:42 ngày 11/12/2026
+## 19:15 ngày 11/12/2026 — Sao nhận giao lồng tiếng Anh 12 Unit 5–10, đang sinh Piper Amy
+
+- Sao đã đọc giao việc 18:42 ngày 11/12/2026 của Đạo Diễn và bảng đội mốc 18:42. Phần của Sao: Tiếng Anh 12 Unit 5–10, Piper Amy tông mặc định, nộp một lần đủ 6 Unit, không nộp từng lô.
+
+- Sao đã tải app Gia sư AI BUILD 11/12/2026 18:30, đối chiếu đủ 6 Unit: Unit 5 The World of Work (41 mảnh), Unit 6 Artificial Intelligence (41), Unit 7 The World of Mass Media (40), Unit 8 Wildlife Conservation (41), Unit 9 Career Paths (41), Unit 10 Lifelong Learning (41); tổng 245 lượt mảnh, 220 mảnh duy nhất. Mảnh lấy đúng thai_fragments.fragments(L), mảnh lẫn tiếng Việt đọc nguyên văn.
+
+- Sao đã cài piper-tts, tải model en_US-amy-medium (63.221.984 byte, MD5 38778d5003301dd7283706ed56f544cc), sinh thử một mảnh đạt, có tiếng. Đang sinh đủ 6 pack pack-tieng-anh-12-bai<unit>.mp3, MP3 mono 32 kbps, mảnh cách 0,3 giây, manifest-lô loại 10 mảnh dùng chung theo giao việc (trong phần Sao có 5 mảnh loại xuất hiện).
+
+- Xong Sao tự kiểm đủ mảnh/Unit, offset không chồng, không lặng từ 2 giây, MD5 từng pack rồi nộp một lần ZIP + manifest-lô + danh sách Unit vào SAO/gia-su-ai-tieng-anh/ và ghi link + MD5 tại HOI_DAP này ạ.
