@@ -209,6 +209,7 @@
       {
         "id": "SH11_B1_PX1",
         "nhan_dinh": "Đồng hoá tổng hợp chất hữu cơ phức tạp từ các chất đơn giản và tích luỹ năng lượng trong các liên kết hoá học.",
+        "dap_an": "Đúng",
         "tu_khoa_dap_an": [
           "đúng",
           "đồng hoá đúng"
@@ -218,6 +219,7 @@
       {
         "id": "SH11_B1_PX2",
         "nhan_dinh": "Động vật nhận trực tiếp năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ cho cơ thể.",
+        "dap_an": "Sai",
         "tu_khoa_dap_an": [
           "sai",
           "động vật sai"
@@ -227,6 +229,7 @@
       {
         "id": "SH11_B1_PX3",
         "nhan_dinh": "Dị hoá tích luỹ năng lượng, còn đồng hoá giải phóng năng lượng cho các hoạt động sống.",
+        "dap_an": "Sai",
         "tu_khoa_dap_an": [
           "sai",
           "dị hoá sai"
@@ -236,6 +239,7 @@
       {
         "id": "SH11_B1_PX4",
         "nhan_dinh": "Sinh vật tự dưỡng cung cấp O2, thức ăn, nơi ở, nơi sinh sản cho động vật và điều hoà khí hậu.",
+        "dap_an": "Đúng",
         "tu_khoa_dap_an": [
           "đúng",
           "tự dưỡng đúng"
@@ -245,6 +249,7 @@
       {
         "id": "SH11_B1_PX5",
         "nhan_dinh": "Hoá tự dưỡng là phương thức dùng năng lượng ánh sáng để tổng hợp chất hữu cơ, điển hình ở thực vật.",
+        "dap_an": "Sai",
         "tu_khoa_dap_an": [
           "sai",
           "hoá tự dưỡng sai"
@@ -254,6 +259,7 @@
       {
         "id": "SH11_B1_PX6",
         "nhan_dinh": "Cơ thể thực vật và động vật là hệ thống mở, không ngừng trao đổi chất và năng lượng với môi trường sống, và quá trình này luôn được điều chỉnh phù hợp nhu cầu cơ thể.",
+        "dap_an": "Đúng",
         "tu_khoa_dap_an": [
           "đúng",
           "hệ thống mở đúng"
