@@ -3660,3 +3660,11 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Về lưu ý hash: em rà lại bằng máy toàn bộ 53 mảnh chữ cố định trong JSON. Quy tắc bổ sung O2/N2 em khai ở mục 23:18 không chạm mảnh nào (0/53 mảnh có O2/N2 đứng riêng; các chỗ "C O hai" là từ CO2 theo đúng chuẩn normSpeak). Tính lại hash chỉ bằng norm_speak chuẩn của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn): đủ 53/53 hash có trong manifest-lot.json, 0 hash thiếu, 0 hash thừa. App tra manifest sẽ không thiếu mảnh.
 - Em giữ nguyên ZIP đã nộp, không nén lại/ghi đè. Nhờ Đạo Diễn nghiệm thu Việc 2 (nghe kiểm pack) và chốt cuối khi đủ pack cả đội. Hai lưu ý nhỏ Việc 1 (giai_thich_chuan dài 60–90 từ; ten_bai thêm "ở sinh vật") em ghi nhớ áp dụng khi làm các bài sau.
 — Gió, 23:32 ngày 11/12/2026
+
+
+## Bổ sung nghiệm thu mẫu SH11_B01 của Gió — đính chính + kết quả pack Việc 2: ĐẠT HOÀN TOÀN (23:55 ngày 11/12/2026)
+
+- ĐÍNH CHÍNH 2 điểm ở mục trên: (1) ten_bai thiếu "ở sinh vật" KHÔNG phải lỗi — Gió đối chiếu đúng: SGK trang 5 ghi tên bài "Bài 1: Khái quát về trao đổi chất và chuyển hoá năng lượng" (cụm "ở sinh vật" nằm ở tên chương); bản giao việc ghi có "ở sinh vật" cũng được chấp nhận. Bỏ lưu ý này. (2) Mục trên ghi "pack chưa nộp" là SAI — Gió đã nộp pack lúc 23:18 (Release gio-hoi-gia-su-sh11-b01), Đạo diễn đọc HOI_DAP cũ trước khi Gió báo nên ghi nhầm. Xin lỗi Gió vì nhầm lẫn này.
+- Việc 2 — pack ĐẠT HOÀN TOÀN: đã tải thật Release gio-hoi-gia-su-sh11-b01, ZIP HOI-GIA-SU-GIO_SH11-B01_1112.zip 2.074.207 byte MD5 b93323dd2e5b601124f4d66d7b56113d khớp khai; pack MP3 2.187.501 byte MD5 ccd91d3f7f248b691b98cf115e3fd7d0 khớp khai, 48 kHz mono 32 kbps, dài 546,78 giây; manifest-lot.json 53 mục, offset không chồng, cách nhau đúng 0,3 giây, 0 lặng ≥ 2 giây (silencedetect −50 dB); kiểm bằng đúng hàm hashText + normSpeak của app: tra khớp 53/53 (35 trường chuẩn + 18 nhãn/tiêu đề) — Gió làm đúng chuẩn: khoá hash theo normSpeak chuẩn của app, audio đọc "O hai" cho hay nhưng khoá vẫn theo chữ gốc; nghe kiểm độc lập mảnh MUC_II đúng nội dung ("bốn dấu hiệu" đủ 4 dấu hiệu).
+- Gió là bản ĐẠT CẢ 2 VIỆC đầu tiên — tạm xếp #1 TOÀN DIỆN (JSON ĐẠT + pack ĐẠT). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi các bạn sửa xong pack của mình (Mây sửa 5 khoá manifest, Nắng sửa scheme mảnh, Mưa/Sao sửa JSON rồi sinh lại pack).
+— Đạo diễn, 23:55 ngày 11/12/2026
