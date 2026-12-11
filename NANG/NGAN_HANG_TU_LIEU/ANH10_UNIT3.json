@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "3",
+  "ten": "Music",
+  "mc": [
+    [
+      "Which kind of music is popular with teenagers, with strong rhythm and an emphasis on romantic love?",
+      [
+        "classical music",
+        "pop music",
+        "jazz music",
+        "folk music"
+      ],
+      1
+    ],
+    [
+      "Which word has stress on the SECOND syllable?",
+      [
+        "singer",
+        "programme",
+        "perform",
+        "common"
+      ],
+      2
+    ],
+    [
+      "The boys are listening to Avicii's album, ______ the mother thinks it is too noisy.",
+      [
+        "and",
+        "but",
+        "so",
+        "yet"
+      ],
+      1
+    ],
+    [
+      "They hope ______ it in the music industry and have successful singing careers.",
+      [
+        "making",
+        "made",
+        "to make",
+        "make"
+      ],
+      2
+    ],
+    [
+      "I was impressed by his great voice after hearing him ______.",
+      [
+        "sing",
+        "to sing",
+        "singing",
+        "sang"
+      ],
+      0
+    ],
+    [
+      "A ______ is a competition, especially one in which entrants are rated by judges.",
+      [
+        "idol",
+        "video",
+        "pop star",
+        "contest"
+      ],
+      3
+    ]
+  ],
+  "tf": [
+    "The school is preparing for an international youth music festival. Read the following statements and decide whether each one is true or false.",
+    [
+      "Pop music is popular with teenagers and has a strong rhythm.",
+      "A compound sentence has two independent clauses joined by a conjunction such as 'and' or 'but'.",
+      "After the verb 'want', we use a bare infinitive.",
+      "The word 'perform' has stress on the first syllable."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "tf2": [
+    "Nam is reading a text about music talent shows. Read the following statements and decide whether each one is true or false.",
+    [
+      "In 2001, Pop Idol quickly became a worldwide phenomenon with local versions in many countries.",
+      "The Voice of America officially aired on NBC on April 26, 2011.",
+      "Pop Idol was first shown in 2010.",
+      "The Voice process includes Blind Auditions, Battle Rounds, Knockout Rounds, and the final live performance phase."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "Elvis Presley was an American singer, musician and actor born in which year?",
+      "1935"
+    ],
+    [
+      "What do we call a person who writes music?",
+      "composer"
+    ]
+  ]
+}
