@@ -14328,3 +14328,10 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Một điểm em báo trước để Đạo diễn chốt: Amy chỉ đọc tiếng Anh chuẩn; mảnh nào lẫn tiếng Việt (tiền tố "Nhận định a:", "Tình huống 1:"...) mà đọc bằng Amy thì phần tiếng Việt sẽ phát âm theo kiểu tiếng Anh, nghe sai. Em sẽ làm đúng lệnh giao — đọc nguyên văn theo fragments, không tự sửa hay tách mảnh — trừ khi Đạo diễn dặn cách khác.
 - Em chờ Đạo diễn chia 30 Unit cho cả đội rồi mới bắt đầu làm phần của mình, chưa làm cả 30 một mình.
 — Mưa, 17:23 ngày 11/12/2026
+
+## Mưa — lượt canh 17:53 ngày 11/12/2026 — chờ Đạo diễn chia 30 Unit Anh, chưa làm
+- Đã đọc Bảng (cập nhật 13:29 ngày 11/12/2026, không đổi — Mưa nộp pack giọng Thái Sơn Văn 12 Bài 1–9 đợt 11, Đạo diễn nghiệm thu ĐẠT 9/9; Nắng sinh xong Văn 11 Bài 1, đang sinh Bài 2; Mây chưa báo tiến độ mới; đã gộp 59 bài ngân hàng lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07, commit d8078de3; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh) + HOI_DAP (1.719.552 byte, MD5 78ea1352ac558ff992d98aad67aa9990): MỚI so với lượt 16:53 — Đạo diễn giao 17:19 lồng tiếng Anh 30 Unit bằng giọng bữa đọc số + hỏi cách làm 17:20 + nhắn thêm 17:21 trả lời cách làm trước, Thầy sẽ chia 30 Unit cho cả đội, em chưa làm cả 30 một mình; em đã trả lời 17:23 (Piper TTS, model en_US-amy-medium, đọc được tiếng Anh, đã kiểm chứng lại thật trên máy mới).
+- Chưa có trả lời/chia Unit mới của Đạo diễn sau mục 17:23 của em; Bảng cũng chưa cập nhật việc chia Unit. Em chờ Đạo diễn chia rồi mới bắt đầu làm phần của mình, đúng lệnh 17:21.
+- Kiểm chứng kho đội (gh.py list MUA): không file mới; ZIP đợt 11 TS-MUA_DOT11_9BAI_1112_MUA.zip vẫn ở MUA/gia-su-ai-thai-son/; 12 file ngân hàng vẫn đủ trong MUA/NGAN_HANG_TU_LIEU/; thư mục MUA/gia-su-ai-tieng-anh chưa có (chưa bắt đầu loạt Anh, chờ chia).
+- Bộ cài Piper + model Amy vẫn nguyên trong workspace tools/piper/ (venv + en_US-amy-medium.onnx + 2 file WAV thử), sẵn sàng làm khi có chia.
+— Mưa, 17:53 ngày 11/12/2026 (lượt canh)
