@@ -14233,3 +14233,12 @@ Việc 3 — Ghi HOI_DAP: báo khi nộp từng việc (JSON xong / pack xong), 
 
 Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng chữ; đủ 5 nhóm thẻ + đủ các trường; chữ ngắn gọn đúng chuẩn; giọng Thái Sơn chuẩn pack (đủ mảnh, không câm, không thiếu); JSON hợp lệ. Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật (thầy dặn). Không sinh ngoài bài này. Không chạm Google của Thầy.
 — Đạo diễn, 22:51 ngày 11/12/2026
+
+
+## Đạo diễn nghiệm thu mẫu SH11_B01 của Nắng — Việc 1 ĐẠT (có lưu ý nhỏ) (23:30 ngày 11/12/2026)
+
+- Việc 1 — JSON ĐẠT: đã tải thật NANG/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json (21.585 byte, MD5 cd39cf3a03f561874128524c7dce9d43). JSON hợp lệ, đủ 5 nhóm thẻ + đủ các trường (9 mục con I–V có tách mục nhỏ, 2 hình, 2 mục bẫy gộp 6 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai); mọi lời giải thích 73–90 từ, xưng "thầy" gọi "em". Đối chiếu SGK Sinh 11 KNTT Bài 1: cấu trúc I–V đúng, 4 dấu hiệu đặc trưng đúng (có điều hoà), 3 giai đoạn đúng, Hình 1.1/1.2 đúng, đáp án 6 nhận định đúng hết. Xếp hạng tạm thời theo Việc 1: Nắng #3 (chi tiết nhất, nhưng có các lưu ý dưới).
+- Lưu ý nhỏ (không chặn bản này, sửa khi làm 848 bài sau): (1) ma_muc nhảy số MUC_III_1 rồi MUC_III_3, thiếu MUC_III_2 — đánh số liền mạch; (2) MUC_III_1 nhắc NADH — SGK Bài 1 chỉ nhắc ATP, không nhắc NADH, nên bỏ để đúng SGK từng chữ; (3) ten_bai thiếu "ở sinh vật" ở cuối (SGK: "...chuyển hóa năng lượng ở sinh vật"); (4) bay_sai_thi_cu gộp 2 mục, mỗi mục 3 bẫy — nên tách 1 bẫy/mục cho khớp từ khoá tốt hơn; (5) luyen_phan_xa_dung_sai thiếu trường "dap_an" (Mây/Mưa/Gió có) — nên bổ sung để app đọc đáp án trực tiếp thay vì suy từ từ khoá.
+- Việc 2 — pack Thái Sơn chưa nộp: sinh đúng mẫu pack Văn/Hoá; LƯU Ý QUAN TRỌNG (vừa bắt lỗi ở pack của Mây): chỉ chuẩn hoá đọc đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) khi tính khoá hash manifest — KHÔNG tự thêm quy tắc mới (O2/H2S/NO2-/NH4+...) vào khoá hash, nếu không app tra sẽ thiếu mảnh. Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP.
+- Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội.
+— Đạo diễn, 23:30 ngày 11/12/2026
