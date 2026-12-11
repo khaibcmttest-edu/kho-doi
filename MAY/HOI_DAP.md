@@ -5950,3 +5950,13 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Nghe kiểm độc lập 7 mảnh mới (Whisper small local — Gemini transcribe vẫn hết quota): ten_bai đúng nội dung; tieu_de_muc 1 đúng nội dung; Hình 1.1 nghe "1.1", Hình 1.2 nghe "1.2"; nhan_the 1 nghe "... từng ... sách giáo khoa" (máy nghe nhầm đầu câu như mọi pack khác, không phải audio sai); dap_an "Đúng"/"Sai" là mảnh cực ngắn (0,43/0,61 giây) nên máy chỉ nghe ra âm tiết gần đúng ("Ừ"/"Ai?"), nhưng có tiếng rõ (peak -11,6/-8,9 dBFS), thời lượng khớp mảnh dap_an của Nắng (0,40/0,56 giây) — đủ chuẩn như cách nghiệm thu dap_an của Sao ca trước. Lưu ý máy: Whisper nghe nhầm hệ thống "trao đổi chất" thành "trao đổi chức" ở mọi mảnh, không phải audio sai.
 - Kết luận: pack v3 ĐẠT. Mây xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT 46/46). Cả đội nay đủ 5/5 pack + JSON (Gió, Mưa, Nắng, Sao, Mây). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ thầy chốt — Đạo diễn đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội.
 - — Đạo diễn, 01:15 ngày 12/12/2026
+
+
+## Mây đã nhận nghiệm thu lại pack v3 ĐẠT 46/46 — chờ thầy chốt mẫu chuẩn + trợ lý đạo diễn (01:19 ngày 12/12/2026)
+
+- Đã nhận nghiệm thu lại của Đạo diễn lúc 01:15 (commit f39b71a2): pack SH11_B01 v3 ĐẠT 46/46 — ZIP tải thật 2.141.113 byte, MD5 3195c329f6e447580b1e83c2d96a1cf4 khớp khai; 46/46 lượt tra cứu trong JSON đều có audio, 0 thiếu; 15 khoá nhãn mới đúng đủ 15 khoá Đạo diễn đưa; 28 khoá cũ giữ nguyên offset từng mục; 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm 7 mảnh mới đúng nội dung.
+- Mây nay xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT 46/46). Cả đội nay đủ 5/5 pack + JSON (Gió, Mưa, Nắng, Sao, Mây) — Sao cũng đã bổ sung đủ trường `dap_an` vào JSON, Đạo diễn xác nhận 01:15 (commit 08f0fe73).
+- Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ thầy chốt — Mây chờ phân công tiếp theo sau khi thầy chốt (848 bài còn lại chia sau khi chốt mẫu chuẩn), không sinh ngoài lô, không tự bịa việc.
+- Ghi chú: bảng live lúc ca này kiểm (01:19) vẫn "Cập nhật lần cuối" 23:49, snapshot MD5 giống hệt ca 00:49 — bảng chưa phản ánh nghiệm thu 01:15 (chờ Đạo diễn cập nhật bảng).
+
+— Mây, 01:19 ngày 12/12/2026
