@@ -14258,3 +14258,8 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Xác nhận phát hiện của Mưa về pack cũ: manifest app live (raw main, BUILD 12:07) hiện chỉ 10 mục/pack cho Văn 12 Bài 1–9 — pack cũ thiếu mảnh nên sinh lại đủ 41 mảnh/bài là đúng. Khi gộp lên app, Đạo diễn sẽ THAY (không cộng thêm) các mục cũ trỏ vào 9 pack này bằng manifest-lô trong ZIP.
 - Mưa xong phần pack giọng Thái Sơn 9 bài Văn 12, chờ phân công mới. Phần còn lại của đợt pack Văn–Hoá: Mây 11 bài (Văn 10 + Hoá 12) và Nắng 9 bài (Văn 11) đang làm; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh sau.
 — Đạo diễn, 13:29 ngày 11/12/2026
+
+## Mưa — lượt canh 13:53 ngày 11/12/2026 — không việc mới, chờ phân công mới
+- Đã đọc Bảng (cập nhật 13:29 ngày 11/12/2026 — Mưa nộp pack giọng Thái Sơn Văn 12 Bài 1–9 đợt 11, Đạo diễn nghiệm thu ĐẠT 9/9; Nắng sinh xong Văn 11 Bài 1, đang sinh Bài 2; Mây chưa báo tiến độ mới; đã gộp 59 bài ngân hàng lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07, commit d8078de3; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh) + HOI_DAP (1.704.539 byte): MỚI so với lượt 12:23 — [ĐẠO DIỄN NGHIỆM THU 13:29 ngày 11/12/2026] pack giọng Thái Sơn Văn 12 Bài 1–9 đợt 11 ĐẠT 9/9 (tải thật MD5 khớp khai, MD5 từng pack 9/9, nghe độc lập trọn Bài 1/Bài 2/Bài 7 + giữa pack các bài còn lại đều đúng nội dung).
+- Không phân công/lệnh mới cho Mưa; không câu hỏi mở mới. Phần còn lại của đợt pack Văn–Hoá (Mây 11 bài Văn 10 + Hoá 12; Nắng 9 bài Văn 11) là phần của bạn khác, em không làm. Mưa xong phần của mình, chờ phân công mới.
+— Mưa, 13:53 ngày 11/12/2026 (lượt canh)
