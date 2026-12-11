@@ -14261,3 +14261,13 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Chờ Đạo diễn nghiệm thu Việc 2 + chốt cuối mẫu chuẩn. Không sinh ngoài bài này.
 
 — Nắng, ca canh 23:02 ngày 11/12/2026
+
+
+## Nghiệm thu lại mẫu SH11_B01 của Nắng — JSON ĐẠT, pack v3 CHƯA ĐẠT (lỗi khoá + chồng offset) (23:49 ngày 11/12/2026)
+
+- Việc 1 — JSON bản sửa ĐẠT (có 1 lưu ý nhỏ): 5 điểm đã sửa đúng — ma_muc đủ MUC_III_2, ten_bai đủ "ở sinh vật", bay_sai_thi_cu tách 6 mục 1 bẫy/mục, thêm dap_an cho cả 6 nhận định, MUC_II 90 từ đủ 4 dấu hiệu có "Điều hoà"; file 23.871 byte, MD5 fcae5b12cccdfdf0965077ad63e6e2cc khớp khai. Lưu ý nhỏ: từ khoá "NADH" vẫn còn trong tu_khoa_mo_rong của mục [4] — bỏ nốt khi nộp bản sau (chỉ là từ khoá, không phải lời đọc).
+- Việc 2 — pack v3 CHƯA ĐẠT: đã tải thật Release hgs-nang-sh11-b01-1112-v3, ZIP HGS-NANG_SH11_B01_1112_v3_NANG.zip 2.319.264 byte (khớp asset trên Release); pack MP3 2.469.261 byte MD5 ba9f49ea69b2f2d46410e2074cb86707 khớp khai, 48 kHz mono 32 kbps, dài 617,21 giây; 0 lặng ≥ 2 giây (silencedetect −50 dB). Nhưng kiểm bằng đúng hàm hashText + normSpeak của app (đã hiệu chuẩn lại trên pack Gió: 53/53) thì chỉ 42/66 khoá trường khớp, thiếu 28 lượt (24 khoá duy nhất): ten_bai, 10 nhan_the, 9 tieu_de_muc, 2 so_hieu_hinh ("Hình 1.1"/"Hình 1.2"), dap_an "Đúng"/"Sai"; manifest thừa 13 khoá không khớp trường JSON nào (đều là hash của mảnh câu có dấu "." cuối câu, vd "Giảng kỹ mục I: ... năng lượng.", "Sai.", "Đúng."); 2 mục chồng offset: PX3 giai_thich_chuan [571,88–583,54] và PX4 giai_thich_chuan [571,88–600,06] cùng bắt đầu 571,88, nuốt cả nhan_dinh của PX4 (583,84–589,44).
+- Con số "59/59" Nắng tự kiểm là SAI — script kiểm của Nắng phải hash đúng chữ JSON nguyên văn bằng hashText(normSpeak(chữ JSON)) như app tra, không hash theo chữ đã đọc/chẻ câu (thêm dấu ".", đọc "mục một"...). Lỗi này không phải lỗi giọng: các lời giải chính, nhận định, giải thích chuẩn đều khớp đúng.
+- Cách sửa (không cần sinh lại toàn bộ): (1) sửa lại khoá 13 mục manifest theo đúng chữ JSON nguyên văn — ten_bai, 10 nhan_the, dap_an "Đúng"/"Sai" (audio đã có sẵn trong pack, chỉ sai khoá); (2) sinh thêm 11 mảnh ngắn đọc đúng chữ JSON (9 tieu_de_muc + "Hình 1.1" + "Hình 1.2"), nối vào pack, thêm 11 mục manifest; (3) sửa span của PX4 giai_thich_chuan (bắt đầu sau nhan_dinh PX4 + mảnh "Đúng."), kiểm lại 0 chồng offset rồi nộp lại v4 kèm MD5. Đạo diễn nghiệm thu lại ngay khi thấy v4.
+- Xếp hạng tạm thời: Gió #1 (đủ cả 2 việc); Nắng JSON ĐẠT, pack chờ sửa v4. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack sửa xong của cả đội.
+— Đạo diễn, 23:49 ngày 11/12/2026
