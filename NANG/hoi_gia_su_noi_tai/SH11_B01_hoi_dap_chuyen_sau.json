@@ -3,7 +3,7 @@
   "mon": "Sinh học",
   "khoi": 11,
   "so_bai": 1,
-  "ten_bai": "Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng",
+  "ten_bai": "Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng ở sinh vật",
   "nguon": "SGK Sinh học 11 Kết nối tri thức với cuộc sống, Bài 1, trang 5-8",
   "tom_tat_sgk": "Thầy tóm tắt nhé em: trao đổi chất và chuyển hoá năng lượng giúp sinh vật tồn tại và phát triển. Sinh vật tiếp nhận, vận chuyển các chất từ môi trường, biến đổi chúng ở tế bào qua đồng hoá và dị hoá, rồi thải chất thải ra môi trường. Năng lượng trong sinh giới đi qua ba giai đoạn tổng hợp, phân giải và huy động. Phương thức trao đổi chất gồm tự dưỡng và dị dưỡng.",
   "hoi_dap_chuyen_sau": {
@@ -153,10 +153,10 @@
           "NADH",
           "hô hấp lấy O2 thải CO2"
         ],
-        "loi_giai_thich_thai_son": "Ở giai đoạn tổng hợp, chất diệp lục của cây xanh thu nhận quang năng để tạo chất hữu cơ, còn động vật không nhận trực tiếp năng lượng ánh sáng mà lấy hoá năng sẵn có trong thức ăn. Ở giai đoạn phân giải, hô hấp biến đổi carbohydrate, lipid, protein thành phân tử nhỏ hơn. Năng lượng tích luỹ trong liên kết hoá học chuyển sang ATP, NADH, dạng dễ chuyển đổi và sử dụng em nhé."
+        "loi_giai_thich_thai_son": "Ở giai đoạn tổng hợp, chất diệp lục của cây xanh thu nhận quang năng để tạo chất hữu cơ, còn động vật không nhận trực tiếp năng lượng ánh sáng mà lấy hoá năng sẵn có trong thức ăn. Ở giai đoạn phân giải, hô hấp biến đổi carbohydrate, lipid, protein thành phân tử nhỏ hơn. Năng lượng tích luỹ trong liên kết hoá học chuyển sang ATP, dạng dễ chuyển đổi và sử dụng em nhé."
       },
       {
-        "ma_muc": "MUC_III_3",
+        "ma_muc": "MUC_III_2",
         "tieu_de_muc": "Giai đoạn huy động năng lượng",
         "tu_khoa_mo_rong": [
           "huy động năng lượng",
@@ -241,24 +241,52 @@
     "bay_sai_thi_cu": [
       {
         "tu_khoa_mo_rong": [
-          "bẫy",
-          "hay sai",
-          "nhầm lẫn",
-          "lỗi thường gặp",
-          "đồng hoá dị hoá ngược",
-          "tự dưỡng dị dưỡng nhầm"
+          "bẫy đồng hoá dị hoá",
+          "đảo ngược đồng hoá",
+          "đồng hoá tích luỹ hay giải phóng"
         ],
-        "loi_giai_thich_thai_son": "Ba bẫy hay gặp nhất em nhé: một, đảo ngược đồng hoá và dị hoá, nhớ đồng hoá tích luỹ năng lượng, dị hoá giải phóng năng lượng. Hai, nói động vật tổng hợp chất hữu cơ từ ánh sáng, sai vì động vật lấy hoá năng trong thức ăn. Ba, quên dấu hiệu điều hoà và thải chất, vì dấu hiệu đặc trưng gồm cả tiếp nhận, vận chuyển, biến đổi, thải chất và điều hoà."
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là đảo ngược đồng hoá và dị hoá em nhé. Đồng hoá tổng hợp chất hữu cơ phức tạp từ chất đơn giản và tích luỹ năng lượng trong liên kết hoá học. Dị hoá ngược lại, phân giải chất hữu cơ phức tạp thành chất đơn giản và giải phóng năng lượng. Đề hay tráo hai chiều này để lừa em."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy động vật ánh sáng",
+          "động vật tổng hợp chất hữu cơ",
+          "hoá năng thức ăn"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nói động vật tổng hợp chất hữu cơ từ ánh sáng mặt trời em nhé. Động vật không có khả năng nhận năng lượng trực tiếp từ ánh sáng, chúng lấy hoá năng sẵn có trong thức ăn. Chỉ cây xanh có chất diệp lục mới thu quang năng để tổng hợp chất hữu cơ từ CO2 và nước."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy dấu hiệu đặc trưng",
+          "quên điều hoà",
+          "thiếu thải chất",
+          "bốn dấu hiệu"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là kể thiếu dấu hiệu đặc trưng em nhé. Dấu hiệu gồm tiếp nhận và vận chuyển các chất, biến đổi các chất kèm chuyển hoá năng lượng ở tế bào, thải các chất vào môi trường và điều hoà. Nhiều bạn quên điều hoà, nhưng quá trình này luôn được điều chỉnh phù hợp nhu cầu cơ thể qua hormone."
       },
       {
         "tu_khoa_mo_rong": [
           "bẫy ATP",
-          "ATP tích luỹ hay giải phóng",
-          "nhiệt năng",
-          "hô hấp chỉ lấy O2",
-          "quang tự dưỡng hoá tự dưỡng"
+          "ATP tích luỹ lâu dài",
+          "ATP giai đoạn nào"
         ],
-        "loi_giai_thich_thai_son": "Thêm ba bẫy nữa nhé em: ATP thuộc giai đoạn phân giải tạo ra và huy động để dùng, không phải nơi tích luỹ lâu dài như chất hữu cơ. Hô hấp không chỉ là lấy O2, thải CO2, mà là biến đổi vật chất kèm biến đổi năng lượng trong tế bào. Hoá tự dưỡng vẫn là tự dưỡng dù không dùng ánh sáng, vì nguồn năng lượng lấy từ chất vô cơ."
+        "loi_giai_thich_thai_son": "Bẫy thứ tư là nhầm vai trò của ATP em nhé. Năng lượng tích luỹ lâu dài nằm trong các liên kết hoá học của chất hữu cơ ở giai đoạn tổng hợp. ATP được tạo ra ở giai đoạn phân giải và huy động ngay cho hoạt động sống ở giai đoạn huy động, không phải nơi dự trữ lâu dài."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy hô hấp",
+          "hô hấp chỉ lấy O2 thải CO2",
+          "bản chất hô hấp tế bào"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ năm là nghĩ hô hấp chỉ là lấy O2 và thải CO2 em nhé. Nhìn bề ngoài đúng là vậy, nhưng thực chất hô hấp là những phản ứng biến đổi vật chất kèm biến đổi năng lượng trong tế bào. Hô hấp biến đổi carbohydrate, lipid, protein thành phân tử nhỏ hơn và chuyển năng lượng sang ATP."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy hoá tự dưỡng",
+          "hoá tự dưỡng không dùng ánh sáng",
+          "vi khuẩn hoá tự dưỡng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ sáu là cho rằng hoá tự dưỡng không phải tự dưỡng vì không dùng ánh sáng em nhé. Tự dưỡng gồm quang tự dưỡng và hoá tự dưỡng. Hoá tự dưỡng dùng nguồn carbon chủ yếu là CO2 và năng lượng từ chất vô cơ như H2S, NO2-, NH4+ để tổng hợp chất hữu cơ, ví dụ một số vi khuẩn."
       }
     ],
     "lien_he_thuc_tien": [
@@ -289,6 +317,7 @@
     "luyen_phan_xa_dung_sai": [
       {
         "id": "SH11_B1_PX1",
+        "dap_an": "Sai",
         "nhan_dinh": "Đồng hoá phân giải chất hữu cơ phức tạp thành chất đơn giản và giải phóng năng lượng.",
         "tu_khoa_dap_an": [
           "sai",
@@ -299,6 +328,7 @@
       },
       {
         "id": "SH11_B1_PX2",
+        "dap_an": "Sai",
         "nhan_dinh": "Động vật nhận trực tiếp năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ.",
         "tu_khoa_dap_an": [
           "sai",
@@ -309,6 +339,7 @@
       },
       {
         "id": "SH11_B1_PX3",
+        "dap_an": "Sai",
         "nhan_dinh": "Hoá tự dưỡng không phải là tự dưỡng vì sinh vật không sử dụng năng lượng ánh sáng.",
         "tu_khoa_dap_an": [
           "sai",
@@ -319,6 +350,7 @@
       },
       {
         "id": "SH11_B1_PX4",
+        "dap_an": "Đúng",
         "nhan_dinh": "Trao đổi chất ở cấp tế bào là cơ sở cho trao đổi chất và chuyển hoá năng lượng của cơ thể.",
         "tu_khoa_dap_an": [
           "đúng",
@@ -328,6 +360,7 @@
       },
       {
         "id": "SH11_B1_PX5",
+        "dap_an": "Đúng",
         "nhan_dinh": "Trong chuyển hoá năng lượng ở sinh giới, năng lượng cuối cùng đều chuyển thành nhiệt năng toả ra môi trường.",
         "tu_khoa_dap_an": [
           "đúng",
@@ -338,6 +371,7 @@
       },
       {
         "id": "SH11_B1_PX6",
+        "dap_an": "Sai",
         "nhan_dinh": "Dấu hiệu đặc trưng của trao đổi chất chỉ gồm tiếp nhận các chất và thải các chất.",
         "tu_khoa_dap_an": [
           "sai",
