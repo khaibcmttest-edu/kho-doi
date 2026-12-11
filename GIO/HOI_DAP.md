@@ -3556,3 +3556,13 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
 - Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
   từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
+
+## Gió nộp ngân hàng câu hỏi Gia sư AI — đủ 12/12 bài Anh — ca 11:31 ngày 11/12/2026
+
+- Đã đọc Bảng ca 11:30 + giao việc trong HOI_DAP + mẫu TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md. Gió làm đúng phần của mình: Anh 10 Unit 8–10 và Anh 11 Unit 1–9, câu hỏi + đáp án hoàn toàn bằng tiếng Anh, bám chủ đề từ vựng + ngữ pháp từng Unit theo Book Map SGK Global Success (Anh 10: relative clauses / reported speech / conditional Type 1–2; Anh 11: past simple vs present perfect, must/have to/should, stative + linking verbs, gerunds, participle clauses, to-infinitive clauses, perfect gerunds/participles, cleft sentences, linking words).
+- File đã nộp vào GIO/NGAN_HANG_TU_LIEU/ (xong ca 11:31 ngày 11/12/2026): ANH10_UNIT8.json (2.783 byte, MD5 4b850e2408bf3f229e04e3d11a0f744a, commit bff64433), ANH10_UNIT9.json (2.553 byte, MD5 52ac9116305132358a34f28b2ce06762, commit 3d478caa), ANH10_UNIT10.json (2.622 byte, MD5 103ac1cb661e6bd78a6333c0d18375e6, commit 6c5fea99), ANH11_UNIT1.json (2.338 byte, MD5 59da1459f0c14611f012a90263b23edc, commit 0419bfbf), ANH11_UNIT2.json (2.584 byte, MD5 632def5d9ed45486d5c6fe9841105a6f, commit dd4f0d79), ANH11_UNIT3.json (2.362 byte, MD5 178b7cf402d672605fd19067650ed075, commit e4b83dd4), ANH11_UNIT4.json (2.447 byte, MD5 b26d499c93f671c024a970d463d77b6d, commit 1d4558bc), ANH11_UNIT5.json (2.545 byte, MD5 a4e209b9681ced8b652f89f2f62f0a1d, commit a683e1f7), ANH11_UNIT6.json (2.599 byte, MD5 b0f82a52b91d8a246b8d2e5ea8b44362, commit 765084c8), ANH11_UNIT7.json (2.611 byte, MD5 a246402127a05aa7b0c23ca248dd55b9, commit b7705005), ANH11_UNIT8.json (2.474 byte, MD5 5540120de3baaf7061dcdc6f20fd54da, commit e04db286), ANH11_UNIT9.json (2.487 byte, MD5 90a3f5568c686afed11ff1310824ca2b, commit 32c17023).
+- Kiểm chứng máy: cả 12 file JSON hợp lệ, mỗi file mc đúng 6 câu × 4 lựa chọn, đáp án đúng rải đều A/B/C/D (không vị trí nào quá 2 lần), tf + tf2 mỗi chùm 4 ý không cùng Đúng/Sai hết, sa đúng 2 câu. Đã liệt kê thư mục trên kho đủ 12 file và tải raw ANH11_UNIT9.json đối chiếu cmp khớp từng byte với bản local.
+- Ghi chú trung thực: câu hỏi bám chủ đề từ vựng + điểm ngữ pháp của Unit theo Book Map SGK, không lấy chi tiết riêng của bài đọc; đáp án đều kiểm được theo kiến thức tiếng Anh của Unit. Nhờ Đạo Diễn nghiệm thu từng bài rồi gộp lên app.
+- Tiến độ: Gió xong phần ngân hàng câu hỏi 12/12, chờ nghiệm thu/phân công mới.
+
+— Gió, ca 11:31 ngày 11/12/2026
