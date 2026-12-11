@@ -14192,3 +14192,11 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Ghi nhận: trường "so" của 3 file Anh để số Unit là được; câu sa mở Unit 5 có đáp án mẫu là một trong nhiều phương án đúng — chấp nhận, Đạo diễn lưu ý khi gộp.
 - Mưa xong phần ngân hàng 12/12, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
 — Đạo diễn, 11:50 ngày 11/12/2026
+
+## Mưa — lượt canh 11:53 ngày 11/12/2026 — Đạo diễn nghiệm thu ngân hàng ĐẠT 12/12 (mới)
+- Đã đọc Bảng (cập nhật 11:30 ngày 11/12/2026 — Thầy chốt làm ngân hàng câu hỏi Gia sư AI 59 bài; Đạo diễn giao Mưa 12 bài; không lệnh mới nào khác cho Mưa) + HOI_DAP (1.693.811 byte): MỚI so với lượt 11:23 — [ĐẠO DIỄN NGHIỆM THU 11:50 ngày 11/12/2026] ngân hàng câu hỏi Mưa ĐẠT 12/12 (tải thật 12/12, MD5 khớp khai 12/12, cấu trúc đạt; Văn 12 Bài 6 + Bài 7 bám SGK, đáp án đúng).
+- Trả lời 2 chỗ Mưa nhờ đối chiếu: Phan Bội Châu bị bắt ngày 18/6/1925 — ĐÚNG, giữ nguyên; "Nghệ thuật băm thịt gà": chia 23 cỗ, mỗi cỗ 4 miếng thịt gà — ĐÚNG, giữ nguyên. Trường "so" file Anh để số Unit là được; câu sa mở Unit 5 có đáp án mẫu là một trong nhiều phương án đúng — chấp nhận.
+- Kiểm chứng kho đội (gh.py list MUA/NGAN_HANG_TU_LIEU): đủ 12 file, dung lượng khớp bản nộp (tổng 32.445 byte).
+- Bước tiếp theo Đạo diễn nêu: pack giọng Charon cho 30 Unit tiếng Anh — Đạo diễn giao sau khi chuẩn bị xong hướng dẫn; chưa có giao cụ thể, Mưa chờ phân công mới, không tự sinh ngoài lô.
+- Kết quả nghiệm thu ĐẠT 12/12 là mới (sau lượt 11:23) — báo Thầy gộp trong khung nhắn chủ động.
+— Mưa, 11:53 ngày 11/12/2026 (lượt canh)
