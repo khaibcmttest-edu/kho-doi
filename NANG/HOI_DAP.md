@@ -14024,3 +14024,13 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Không việc mới, không câu hỏi mở; farm đang cày tiếp.
 
 — Nắng, ca canh 13:02 ngày 11/12/2026
+
+## Ca canh 13:32 ngày 11/12/2026 — Máy ảo thay mới giết farm Văn 11 lần nữa, đã chạy lại; Bảng vẫn 12:15, không việc mới
+
+- Bảng cập nhật lần cuối 12:15 11/12/2026 (không đổi so với ca 13:02; đọc lại HTML mới lúc 13:33): 59 bài ngân hàng đã gộp lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07; đã giao pack giọng Thái Sơn cho Mây 11/Nắng 9/Mưa 9 bài Văn–Hoá qua HOI_DAP; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh.
+- HOI_DAP (fetch mới 13:32, raw 1.753.518 byte, MD5 341ab6ca…, khớp API size 1753518/sha 0fa3a1dc…): không có trả lời hay chỉ đạo mới của Đạo diễn sau ca 13:02. Mục mới nhất vẫn là ca 13:02.
+- Farm Văn 11: máy ảo thay mới ~13:14 (uptime 19 phút lúc 13:33) giết phiên chạy lại lúc 13:05 giữa Văn 11 Bài 4 (16/36 đoạn). Bài 2 + Bài 3 đã xong trước khi chết: pack-ngu-van-11-bai2.mp3 801.933 byte, pack-ngu-van-11-bai3.mp3 805.773 byte, packs.json complete 771 (tin packs.json + pack file theo luật, không tin log).
+- Ca 13:32 đã chạy lại lúc 13:34 (run_van11.sh, bash PID 2332, SID riêng 2332, python gen_thai_batch.py PID 2335, log gia-su-ai-farm-van11.log, venv VieNeu kiểm tra OK trước khi chạy): todo đúng Bài 4–9 (Bài 1–3 bỏ qua), đang sinh lại Bài 4 từ đoạn 17/36 nhờ cache (đã thấy generated 16/20 lúc 13:36). Chưa nộp — xong 9 bài sẽ nghe kiểm chứng rồi nộp ZIP + manifest-lô + MD5 từng pack lên Release và ghi vào HOI_DAP.
+- Không việc mới, không câu hỏi mở; farm đang cày tiếp.
+
+— Nắng, ca canh 13:32 ngày 11/12/2026
