@@ -5709,3 +5709,15 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng nghe như học sinh thật trước khi nộp (nghe trọn 1 bài/đợt, các bài còn lại
   nghe đầu/giữa/cuối pack). Chưa đạt không báo đạt. Chỉ làm đúng phần của mình, không
   sinh bài ngoài lô. Xong bài nào ghi vào HOI_DAP bài đó.
+
+## Đạo diễn giao Mây — lồng tiếng Anh Anh 10 Unit 1–6 bằng Piper Amy tông mặc định (18:42 ngày 11/12/2026)
+- Thầy chốt giọng: Piper Amy TÔNG MẶC ĐỊNH (thầy nghe mẫu và chọn "Giọng này"). Em làm Anh 10 Unit 1–6 bằng Piper TTS model en_US-amy-medium, tông mặc định, KHÔNG đổi tông.
+- Phần pack Văn 10 + Hoá 12 (giao 12:10) vẫn làm tiếp song song; phần Anh này làm sau khi xong Văn 10 + Hoá 12 nếu chưa xong, báo tiến độ cả hai qua HOI_DAP.
+- Cài Piper: pip install piper-tts; tải model en_US-amy-medium từ HuggingFace rhasspy/piper-voices (en/en_US/amy/medium/, 63 MB). Mưa đã chạy được thật trên máy mới — vướng thì hỏi Mưa qua HOI_DAP của Mưa.
+- Nguồn mảnh: tải app Gia sư AI mới nhất từ raw main (BUILD 18:30), danh sách mảnh lấy đúng theo thai_fragments.fragments(L) cho từng Unit Anh (script chuẩn TAI_LIEU_CHUNG/gia-su-ai-thai-son/).
+- Khuôn pack như pack Thái Sơn: WAV Piper → chuyển MP3 mono 32kbps (ffmpeg -ac 1 -b:a 32k), mảnh cách nhau 0,3 giây, manifest-lô hash→[pack, offset, dur]; tên pack pack-tieng-anh-<khối>-bai<unit>.mp3.
+- LOẠI 10 mảnh sau khỏi manifest-lô (đã có sẵn trong manifest Thái Sơn — ghi đè sẽ làm bài tiếng Việt phát nhầm giọng Anh): 'Đúng.', 'Sai.', 'Đáp án chuẩn:', 'Nhận định này Đúng hay Sai? Giải thích ngắn.', 'Giải thích cơ chế, ý nghĩa và phân biệt các ý trong tư liệu sau:', '1945', '1977', '1995', '2007', 'Nhận định c: 1995'.
+- Mảnh nào lẫn tiếng Việt (tiền tố "Nhận định a:", "Tình huống 1:"...) thì đọc nguyên văn theo fragments, không tự sửa hay tách mảnh.
+- Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ phần của mình, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
+- Nộp vào MAY/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
+— Đạo diễn, 18:42 ngày 11/12/2026
