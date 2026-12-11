@@ -1,0 +1,352 @@
+{
+  "ma_bai": "SH11_B01",
+  "mon": "Sinh học",
+  "khoi": 11,
+  "so_bai": 1,
+  "ten_bai": "Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng",
+  "nguon": "SGK Sinh học 11 Kết nối tri thức với cuộc sống, Bài 1, trang 5-8",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: trao đổi chất và chuyển hoá năng lượng giúp sinh vật tồn tại và phát triển. Sinh vật tiếp nhận, vận chuyển các chất từ môi trường, biến đổi chúng ở tế bào qua đồng hoá và dị hoá, rồi thải chất thải ra môi trường. Năng lượng trong sinh giới đi qua ba giai đoạn tổng hợp, phân giải và huy động. Phương thức trao đổi chất gồm tự dưỡng và dị dưỡng.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Vai trò của trao đổi chất và chuyển hoá năng lượng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục I về vai trò của trao đổi chất và chuyển hoá năng lượng đối với sinh vật giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Các dấu hiệu đặc trưng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục II về các dấu hiệu đặc trưng của trao đổi chất và chuyển hoá năng lượng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_muc_sgk",
+        "nhan_the": "Giảng kỹ mục III: Ba giai đoạn chuyển hoá năng lượng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục III về ba giai đoạn chuyển hoá năng lượng trong sinh giới giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_muc_sgk",
+        "nhan_the": "Giảng kỹ mục IV: Quan hệ ở cấp tế bào và cơ thể",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục IV về mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào và cơ thể giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_muc_sgk",
+        "nhan_the": "Giảng kỹ mục V: Tự dưỡng và dị dưỡng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục V, phân biệt tự dưỡng và dị dưỡng giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_hinh",
+        "nhan_the": "Giải thích sơ đồ Hình 1.1",
+        "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ Hình 1.1 về chuyển hoá năng lượng trong sinh giới giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_hinh",
+        "nhan_the": "Giải thích sơ đồ Hình 1.2",
+        "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ Hình 1.2 về mối quan hệ trao đổi chất ở cấp tế bào và cơ thể giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Đố em 1 nhận định Đúng/Sai",
+        "cau_hoi_kich_hoat": "Đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "I. Vai trò của trao đổi chất và chuyển hoá năng lượng đối với sinh vật",
+        "tu_khoa_mo_rong": [
+          "vai trò",
+          "tồn tại",
+          "phát triển",
+          "vì sao cần trao đổi chất",
+          "không trao đổi chất thì sao",
+          "chất thải ứ đọng",
+          "chất độc",
+          "tử vong",
+          "tạo chất sống",
+          "tích luỹ năng lượng",
+          "giải phóng năng lượng",
+          "vận động sinh sản cảm ứng"
+        ],
+        "loi_giai_thich_thai_son": "Em nhớ nhé: sinh vật không thể tồn tại và phát triển nếu không trao đổi chất và chuyển hoá năng lượng. Sinh vật lấy chất từ môi trường để tạo chất sống, hình thành tế bào, cơ quan, cơ thể, đồng thời tích luỹ và giải phóng năng lượng cho vận động, sinh sản, cảm ứng, sinh trưởng. Chất thải, chất độc hoặc chất dư thừa phải được thải ra, nếu ứ đọng sẽ gây rối loạn, thậm chí tử vong."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "II. Các dấu hiệu đặc trưng của trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+        "tu_khoa_mo_rong": [
+          "dấu hiệu đặc trưng",
+          "tiếp nhận các chất",
+          "vận chuyển các chất",
+          "biến đổi các chất",
+          "thải các chất",
+          "điều hoà",
+          "hormone",
+          "hệ thần kinh",
+          "đồng hoá",
+          "dị hoá",
+          "hệ tiêu hoá",
+          "hệ hô hấp",
+          "hệ tuần hoàn"
+        ],
+        "loi_giai_thich_thai_son": "Mục này có bốn dấu hiệu em nhé: tiếp nhận và vận chuyển các chất, biến đổi các chất kèm chuyển hoá năng lượng ở tế bào, thải các chất vào môi trường, và điều hoà. Thực vật lấy khoáng, nước, CO2 và ánh sáng; động vật lấy thức ăn nhờ hệ tiêu hoá, O2 nhờ hệ hô hấp, rồi hệ tuần hoàn vận chuyển đến tế bào. Quá trình này được điều chỉnh phù hợp nhu cầu cơ thể qua hormone, ở động vật còn có hệ thần kinh."
+      },
+      {
+        "ma_muc": "MUC_II_2",
+        "tieu_de_muc": "Đồng hoá và dị hoá ở tế bào",
+        "tu_khoa_mo_rong": [
+          "đồng hoá là gì",
+          "dị hoá là gì",
+          "phân biệt đồng hoá dị hoá",
+          "tổng hợp chất hữu cơ phức tạp",
+          "phân giải chất hữu cơ",
+          "tích luỹ năng lượng liên kết hoá học",
+          "giải phóng năng lượng"
+        ],
+        "loi_giai_thich_thai_son": "Em phân biệt thế này nhé: đồng hoá là tổng hợp chất hữu cơ phức tạp từ các chất đơn giản, kèm tích luỹ năng lượng trong các liên kết hoá học. Ngược lại, dị hoá phân giải chất hữu cơ phức tạp thành chất đơn giản, kèm giải phóng năng lượng từ các liên kết hoá học. Hai quá trình này diễn ra ở tế bào và gắn liền với chuyển hoá năng lượng."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "III. Các giai đoạn chuyển hoá năng lượng trong sinh giới",
+        "tu_khoa_mo_rong": [
+          "ba giai đoạn",
+          "giai đoạn tổng hợp",
+          "giai đoạn phân giải",
+          "giai đoạn huy động",
+          "năng lượng ánh sáng",
+          "quang năng",
+          "hoá năng",
+          "ATP",
+          "hô hấp tế bào",
+          "nhiệt năng"
+        ],
+        "loi_giai_thich_thai_son": "Chuyển hoá năng lượng trong sinh giới gồm ba giai đoạn em nhé: tổng hợp, phân giải và huy động năng lượng. Đầu tiên, cây xanh thu quang năng, tổng hợp chất hữu cơ từ CO2 và nước, tích luỹ hoá năng trong liên kết hoá học. Sau đó hô hấp phân giải chất hữu cơ, chuyển năng lượng sang dạng dễ dùng như ATP. Cuối cùng ATP được huy động cho hoạt động sống, và năng lượng cuối cùng thành nhiệt toả ra môi trường."
+      },
+      {
+        "ma_muc": "MUC_III_1",
+        "tieu_de_muc": "Giai đoạn tổng hợp và giai đoạn phân giải",
+        "tu_khoa_mo_rong": [
+          "chất diệp lục",
+          "động vật không nhận năng lượng ánh sáng",
+          "năng lượng trong thức ăn",
+          "thế năng",
+          "động năng",
+          "carbohydrate lipid protein",
+          "NADH",
+          "hô hấp lấy O2 thải CO2"
+        ],
+        "loi_giai_thich_thai_son": "Ở giai đoạn tổng hợp, chất diệp lục của cây xanh thu nhận quang năng để tạo chất hữu cơ, còn động vật không nhận trực tiếp năng lượng ánh sáng mà lấy hoá năng sẵn có trong thức ăn. Ở giai đoạn phân giải, hô hấp biến đổi carbohydrate, lipid, protein thành phân tử nhỏ hơn. Năng lượng tích luỹ trong liên kết hoá học chuyển sang ATP, NADH, dạng dễ chuyển đổi và sử dụng em nhé."
+      },
+      {
+        "ma_muc": "MUC_III_3",
+        "tieu_de_muc": "Giai đoạn huy động năng lượng",
+        "tu_khoa_mo_rong": [
+          "huy động năng lượng",
+          "ATP dùng làm gì",
+          "liên kết phosphate",
+          "phá vỡ liên kết ATP",
+          "năng lượng cho hoạt động sống",
+          "nhiệt toả ra môi trường"
+        ],
+        "loi_giai_thich_thai_son": "Giai đoạn huy động là lúc năng lượng từ hô hấp tế bào, chủ yếu là ATP, được dùng cho tổng hợp chất sống, vận động, sinh sản, cảm ứng, sinh trưởng và phát triển em nhé. Khi các liên kết giữa các gốc phosphate trong ATP bị phá vỡ, năng lượng được giải phóng. Cuối cùng, các dạng năng lượng khác nhau đều chuyển thành nhiệt năng và toả ra môi trường."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "IV. Mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào và cơ thể",
+        "tu_khoa_mo_rong": [
+          "cấp tế bào",
+          "cấp cơ thể",
+          "quan hệ tế bào cơ thể",
+          "cơ sở trao đổi chất cơ thể",
+          "chất dinh dưỡng đến tế bào",
+          "chất thải dị hoá",
+          "liên quan chặt chẽ"
+        ],
+        "loi_giai_thich_thai_son": "Em hình dung thế này: chất dinh dưỡng cơ thể lấy vào được chuyển tới tế bào, tại đó đồng hoá tổng hợp chất hữu cơ xây dựng cơ thể và dự trữ năng lượng. Một phần chất hữu cơ được phân giải, giải phóng năng lượng cho hoạt động sống của tế bào và cơ thể, chất thải từ dị hoá được thải ra ngoài. Trao đổi chất ở cấp tế bào là cơ sở cho trao đổi chất của cơ thể, hai cấp liên quan chặt chẽ."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "V. Các phương thức trao đổi chất và chuyển hoá năng lượng",
+        "tu_khoa_mo_rong": [
+          "phương thức trao đổi chất",
+          "tự dưỡng",
+          "dị dưỡng",
+          "quang tự dưỡng",
+          "hoá tự dưỡng",
+          "sinh vật tự dưỡng điển hình",
+          "sinh vật dị dưỡng điển hình",
+          "vai trò sinh vật tự dưỡng"
+        ],
+        "loi_giai_thich_thai_son": "Phương thức trao đổi chất ở sinh vật là tự dưỡng hoặc dị dưỡng em nhé. Tự dưỡng gồm quang tự dưỡng, như thực vật dùng chất vô cơ, nước, CO2 và ánh sáng tạo chất hữu cơ, và hoá tự dưỡng, như một số vi khuẩn dùng nguồn carbon và năng lượng từ chất vô cơ. Dị dưỡng là lấy chất hữu cơ trực tiếp từ sinh vật tự dưỡng hoặc động vật khác, động vật là ví dụ điển hình."
+      },
+      {
+        "ma_muc": "MUC_V_1",
+        "tieu_de_muc": "Vai trò của sinh vật tự dưỡng trong sinh giới",
+        "tu_khoa_mo_rong": [
+          "vai trò tự dưỡng",
+          "cung cấp O2",
+          "cung cấp thức ăn nơi ở",
+          "điều hoà khí hậu",
+          "nhiệt độ độ ẩm",
+          "thực vật quan trọng vì sao"
+        ],
+        "loi_giai_thich_thai_son": "Sinh vật tự dưỡng có vai trò rất lớn trong sinh giới em nhé. Chúng cung cấp O2 đảm bảo hoạt động sống của hầu hết sinh vật, đồng thời cung cấp thức ăn, nơi ở và nơi sinh sản cho động vật. Chúng còn điều hoà khí hậu, tạo nhiệt độ và độ ẩm thuận lợi cho sự tồn tại, phát triển của sinh vật. Thiếu cây xanh, động vật mất cả nguồn thức ăn lẫn oxygen để thở."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 1.1",
+        "tieu_de_hinh": "Sơ đồ chuyển hoá năng lượng trong sinh giới",
+        "tu_khoa_mo_rong": [
+          "hình 1.1",
+          "sơ đồ chuyển hoá năng lượng",
+          "mũi tên nhiệt",
+          "năng lượng ánh sáng xuống ATP",
+          "ba giai đoạn sơ đồ"
+        ],
+        "loi_giai_thich_thai_son": "Em đọc Hình 1.1 từ trên xuống nhé: năng lượng ánh sáng qua giai đoạn tổng hợp thành năng lượng hoá học tích luỹ trong chất hữu cơ. Tiếp theo, giai đoạn phân giải chuyển thành năng lượng tích luỹ trong ATP. Rồi giai đoạn huy động dùng ATP cho các hoạt động sống. Ở mỗi giai đoạn đều có mũi tên nhiệt toả ra, cho thấy một phần năng lượng mất đi dưới dạng nhiệt."
+      },
+      {
+        "so_hieu_hinh": "Hình 1.2",
+        "tieu_de_hinh": "Mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào và cơ thể",
+        "tu_khoa_mo_rong": [
+          "hình 1.2",
+          "sơ đồ tế bào cơ thể",
+          "chất cần thiết đã hấp thu",
+          "chất thải thực vật động vật",
+          "mũi tên đồng hoá dị hoá",
+          "phân nước tiểu CO2"
+        ],
+        "loi_giai_thich_thai_son": "Ở Hình 1.2, em theo chiều mũi tên nhé: chất cần thiết từ môi trường, như nước, khoáng, CO2, O2 ở thực vật hay thức ăn, nước, O2 ở động vật, được hấp thu vào cơ thể rồi đến tế bào. Trong tế bào, đồng hoá tổng hợp chất và tích luỹ năng lượng, dị hoá phân giải chất và giải phóng năng lượng, hai quá trình qua lại với nhau. Chất thải cuối cùng được cơ thể thải ra môi trường."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy",
+          "hay sai",
+          "nhầm lẫn",
+          "lỗi thường gặp",
+          "đồng hoá dị hoá ngược",
+          "tự dưỡng dị dưỡng nhầm"
+        ],
+        "loi_giai_thich_thai_son": "Ba bẫy hay gặp nhất em nhé: một, đảo ngược đồng hoá và dị hoá, nhớ đồng hoá tích luỹ năng lượng, dị hoá giải phóng năng lượng. Hai, nói động vật tổng hợp chất hữu cơ từ ánh sáng, sai vì động vật lấy hoá năng trong thức ăn. Ba, quên dấu hiệu điều hoà và thải chất, vì dấu hiệu đặc trưng gồm cả tiếp nhận, vận chuyển, biến đổi, thải chất và điều hoà."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy ATP",
+          "ATP tích luỹ hay giải phóng",
+          "nhiệt năng",
+          "hô hấp chỉ lấy O2",
+          "quang tự dưỡng hoá tự dưỡng"
+        ],
+        "loi_giai_thich_thai_son": "Thêm ba bẫy nữa nhé em: ATP thuộc giai đoạn phân giải tạo ra và huy động để dùng, không phải nơi tích luỹ lâu dài như chất hữu cơ. Hô hấp không chỉ là lấy O2, thải CO2, mà là biến đổi vật chất kèm biến đổi năng lượng trong tế bào. Hoá tự dưỡng vẫn là tự dưỡng dù không dùng ánh sáng, vì nguồn năng lượng lấy từ chất vô cơ."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ thực tiễn",
+          "ứng dụng thực tế",
+          "đời sống",
+          "ăn uống",
+          "tập thể dục",
+          "trồng cây",
+          "bảo vệ cây xanh",
+          "rối loạn trao đổi chất"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ đời sống nhé em: em ăn uống đủ chất và uống đủ nước là giúp cơ thể tiếp nhận nguyên liệu cho đồng hoá, vận động và học tập là huy động năng lượng từ ATP. Nếu ăn quá thừa hoặc chất thải không thải được, cơ thể dễ rối loạn hoạt động sống. Trồng và bảo vệ cây xanh cũng là giữ nguồn O2, thức ăn và điều hoà khí hậu cho con người."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "môi trường sống",
+          "chất thải ra môi trường",
+          "ô nhiễm",
+          "sinh vật và môi trường",
+          "trao đổi chất rối loạn"
+        ],
+        "loi_giai_thich_thai_son": "Em thấy không, cơ thể và môi trường luôn trao đổi hai chiều: lấy chất cần thiết vào và thải chất thải ra. Nếu môi trường ô nhiễm, nguồn nước, thức ăn và không khí kém chất lượng thì trao đổi chất bị rối loạn. Ngược lại, chất thải của con người thải ra quá nhiều cũng làm hại môi trường sống của chính mình và các sinh vật khác."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "SH11_B1_PX1",
+        "nhan_dinh": "Đồng hoá phân giải chất hữu cơ phức tạp thành chất đơn giản và giải phóng năng lượng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "dị hoá"
+        ],
+        "giai_thich_chuan": "Chưa chính xác em nhé, đó là dị hoá. Đồng hoá tổng hợp chất hữu cơ phức tạp từ chất đơn giản và tích luỹ năng lượng trong liên kết hoá học, còn dị hoá mới phân giải và giải phóng năng lượng."
+      },
+      {
+        "id": "SH11_B1_PX2",
+        "nhan_dinh": "Động vật nhận trực tiếp năng lượng ánh sáng mặt trời để tổng hợp chất hữu cơ.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "thức ăn"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Động vật không có khả năng nhận năng lượng trực tiếp từ ánh sáng mặt trời để tổng hợp chất hữu cơ, chúng lấy hoá năng sẵn có trong thức ăn, nên động vật là sinh vật dị dưỡng điển hình."
+      },
+      {
+        "id": "SH11_B1_PX3",
+        "nhan_dinh": "Hoá tự dưỡng không phải là tự dưỡng vì sinh vật không sử dụng năng lượng ánh sáng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "vẫn là tự dưỡng"
+        ],
+        "giai_thich_chuan": "Chưa đúng em nhé. Tự dưỡng gồm quang tự dưỡng và hoá tự dưỡng; hoá tự dưỡng dùng nguồn carbon chủ yếu là CO2 và năng lượng từ chất vô cơ như H2S, NO2-, NH4+ để tổng hợp chất hữu cơ, ví dụ một số vi khuẩn."
+      },
+      {
+        "id": "SH11_B1_PX4",
+        "nhan_dinh": "Trao đổi chất ở cấp tế bào là cơ sở cho trao đổi chất và chuyển hoá năng lượng của cơ thể.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Chất dinh dưỡng được chuyển tới tế bào để đồng hoá và dị hoá, năng lượng giải phóng phục vụ tế bào và cơ thể, chất thải được thải ra môi trường, nên cấp tế bào là cơ sở của cấp cơ thể."
+      },
+      {
+        "id": "SH11_B1_PX5",
+        "nhan_dinh": "Trong chuyển hoá năng lượng ở sinh giới, năng lượng cuối cùng đều chuyển thành nhiệt năng toả ra môi trường.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "nhiệt"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sau giai đoạn huy động, các dạng năng lượng khác nhau cuối cùng đều chuyển thành nhiệt năng và toả ra môi trường, đúng như các mũi tên nhiệt trong Hình 1.1 của sách giáo khoa."
+      },
+      {
+        "id": "SH11_B1_PX6",
+        "nhan_dinh": "Dấu hiệu đặc trưng của trao đổi chất chỉ gồm tiếp nhận các chất và thải các chất.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "thiếu",
+          "điều hoà",
+          "biến đổi"
+        ],
+        "giai_thich_chuan": "Sai vì còn thiếu em nhé. Dấu hiệu đặc trưng gồm tiếp nhận và vận chuyển các chất, biến đổi các chất kèm chuyển hoá năng lượng ở tế bào, thải các chất vào môi trường và điều hoà phù hợp nhu cầu cơ thể."
+      }
+    ]
+  }
+}
