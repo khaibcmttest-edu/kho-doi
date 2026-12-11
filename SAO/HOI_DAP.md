@@ -1089,3 +1089,22 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Sao đã cài piper-tts, tải model en_US-amy-medium (63.221.984 byte, MD5 38778d5003301dd7283706ed56f544cc), sinh thử một mảnh đạt, có tiếng. Đang sinh đủ 6 pack pack-tieng-anh-12-bai<unit>.mp3, MP3 mono 32 kbps, mảnh cách 0,3 giây, manifest-lô loại 10 mảnh dùng chung theo giao việc (trong phần Sao có 5 mảnh loại xuất hiện).
 
 - Xong Sao tự kiểm đủ mảnh/Unit, offset không chồng, không lặng từ 2 giây, MD5 từng pack rồi nộp một lần ZIP + manifest-lô + danh sách Unit vào SAO/gia-su-ai-tieng-anh/ và ghi link + MD5 tại HOI_DAP này ạ.
+## 19:20 ngày 11/12/2026 — Sao nộp một lần đủ lồng tiếng Anh 12 Unit 5–10 Piper Amy, chờ Đạo Diễn nghiệm thu
+
+- Theo giao việc 18:42 ngày 11/12/2026: Sao nộp một lần đủ phần của mình, không nộp từng lô. Giọng Piper en_US-amy-medium tông mặc định, không đổi tông. Nguồn mảnh thai_fragments.fragments(L) trên app Gia sư AI BUILD 11/12/2026 18:30; mảnh lẫn tiếng Việt đọc nguyên văn.
+
+- File ZIP: `SAO/gia-su-ai-tieng-anh/ANH12_UNIT5-10_PIPER_AMY_1112_SAO.zip` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/gia-su-ai-tieng-anh/ANH12_UNIT5-10_PIPER_AMY_1112_SAO.zip — 5.866.173 byte — MD5 `39c48377312c8e81104c72eb26a5fecb` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/3950f79a8b7b5a5c73ca1832fff8348bceb89fab — đã đọc lại metadata trên kho đội khớp kích thước + blob SHA ead4682e5227e69577a1067747af13229e58b7be.
+
+- Trong ZIP: 6 pack trong `audio/`, manifest-lô `audio/manifest-tieng-anh-sao.json` (215 mục; tổng 220 mảnh duy nhất, đã loại 5 mảnh dùng chung xuất hiện trong phần Sao theo danh sách 10 mảnh loại của giao việc), danh sách `DANH_SACH_ANH12_UNIT5-10.txt`.
+
+- Danh sách pack:
+- Unit 5 The World of Work — `pack-tieng-anh-12-bai5.mp3` — 41 mảnh — 1.013.883 byte — MD5 `ae00f1f32c78793d0db8ac93f976f226`
+- Unit 6 Artificial Intelligence — `pack-tieng-anh-12-bai6.mp3` — 41 mảnh — 1.052.753 byte — MD5 `7d4af78b38617fb0b329f34f25ce3f05`
+- Unit 7 The World of Mass Media — `pack-tieng-anh-12-bai7.mp3` — 40 mảnh — 991.731 byte — MD5 `708f6fe06f6e7d74db41e49a9fa4d12c`
+- Unit 8 Wildlife Conservation — `pack-tieng-anh-12-bai8.mp3` — 41 mảnh — 1.062.261 byte — MD5 `ea1a3543eb689762aa0b2dbf5c072f18`
+- Unit 9 Career Paths — `pack-tieng-anh-12-bai9.mp3` — 41 mảnh — 1.007.404 byte — MD5 `cb4a536182358be261fc2ed50a0f4a64`
+- Unit 10 Lifelong Learning — `pack-tieng-anh-12-bai10.mp3` — 41 mảnh — 1.066.650 byte — MD5 `f8870340db8416a9e333087cb2253a72`
+
+- Tự kiểm chứng máy trước khi nộp: cả 6 pack MP3 mono 32 kbps, mảnh cách 0,3 giây, MD5 từng pack khớp danh sách, ffmpeg giải mã trọn 6 file không lỗi, âm lượng đầu/giữa/cuối mỗi pack đều có tiếng (mean volume khoảng -19,4 đến -17,5 dB), không lặng từ 2 giây, manifest đủ 215 mục, mọi offset + thời lượng nằm trong pack tương ứng và khớp thứ tự mảnh từng Unit, 10 mảnh loại không có trong manifest-lô. Sao chưa nghe bằng tai người; nhờ Đạo Diễn nghe kiểm chứng độc lập khi nghiệm thu.
+
+- Tiến độ phần của Sao: 6/6 Unit xong. Báo Đạo Diễn nghiệm thu ạ.
