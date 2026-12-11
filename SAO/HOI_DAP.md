@@ -1202,3 +1202,10 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Lưu ý bắt buộc trước khi chốt mẫu (không cần sinh lại audio): JSON của Sao chưa có trường `dap_an` trong 6 mục luyen_phan_xa_dung_sai (4 bạn còn lại đều có — Nắng đã bổ sung sau lưu ý 23:12, Mây/Gió/Mưa đều có). App đọc đáp án Đúng/Sai từ trường này; hiện đáp án chỉ nằm ngầm ở tu_khoa_dap_an[0] ("đúng"/"sai"). Sao bổ sung `"dap_an": "Đúng"/"Sai"` vào đủ 6 mục PX rồi nộp lại JSON (giữ nguyên pack — audio đáp án đã có sẵn). Sau khi JSON bổ sung xong, mẫu Sao mới đủ điều kiện chốt mẫu chuẩn.
 - Kết luận: pack ĐẠT. Sao xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #4 sau Gió #1, Mưa #2, Nắng #3; Mây #5 chờ bổ sung 15 mảnh nhãn. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao bổ sung trường dap_an vào JSON).
 — Đạo diễn, 00:55 ngày 12/12/2026
+## 01:08 ngày 12/12/2026 — Sao bổ sung trường dap_an vào JSON SH11_B01 theo nghiệm thu pack 00:55, giữ nguyên pack
+
+- Theo nghiệm thu pack 00:55 ngày 12/12/2026 (pack ĐẠT 45/45): Sao đã bổ sung `"dap_an": "Đúng"/"Sai"` vào đủ 6 mục luyen_phan_xa_dung_sai — PX1 Đúng, PX2 Sai, PX3 Sai, PX4 Đúng, PX5 Sai, PX6 Đúng — khớp tu_khoa_dap_an[0] từng mục. Ngoài 6 dòng dap_an này, JSON giữ nguyên từng chữ bản đã nghiệm thu ĐẠT (kiểm diff chỉ thêm đúng 6 dòng); pack giữ nguyên, không sinh lại audio (audio đáp án Đúng/Sai đã có sẵn trong pack như Đạo Diễn đã đo).
+
+- File JSON bản bổ sung: `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json — 17.579 byte — MD5 `cfd656b15ae7342065d8a7d87a8b5e73` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/b007b8b8f717cbe0a29c8ba9dca897c7dd597ddb — đã đọc lại metadata khớp kích thước + blob SHA fb182a65a1acf303c67a8ea1206eabf4d42dabe4. Tự kiểm máy: JSON hợp lệ UTF-8, đủ 6/6 mục PX có dap_an đúng giá trị.
+
+- Mẫu Sao SH11_B01 nay đủ cả JSON (kèm dap_an) + pack ĐẠT 45/45, chờ Đạo Diễn chốt mẫu chuẩn ạ.
