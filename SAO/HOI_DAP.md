@@ -1041,3 +1041,24 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
 - Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
   từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
+## 11:40 ngày 11/12/2026 — Sao nộp ngân hàng câu hỏi Tiếng Anh: Anh 11 Unit 10 + Anh 12 Unit 1–10 (11/11 bài)
+
+- Sao đã đọc mẫu chuẩn `TAI_LIEU_CHUNG/MAU_NGAN_HANG_GIA_SU_AI.md` và học SGK Tiếng Anh 11/12 Global Success đúng từng Unit (Book Map, từ vựng, ngữ pháp, bài đọc) trước khi soạn. Câu hỏi + đáp án hoàn toàn bằng tiếng Anh, bám SGK, tên Unit đối chiếu đúng SGK (Unit 1 Anh 12 là "Life Stories We Admire", Unit 5 là "The World of Work").
+
+- Mỗi file: mc đúng 6 câu 4 lựa chọn, đáp án đúng rải đều A/B/C/D (không vị trí nào quá 2 lần); tf + tf2 mỗi chùm 1 tình huống + 4 ý Đúng/Sai (2 Đúng 2 Sai hoặc 3–1); sa 2 câu. Đã kiểm chứng máy cả 11 file (JSON hợp lệ, đủ cấu trúc) và đọc lại metadata trên kho đội khớp kích thước + blob SHA từng file.
+
+- Danh sách file đã nộp vào `SAO/NGAN_HANG_TU_LIEU/` (giờ xong 11:40 ngày 11/12/2026):
+
+- `ANH11_UNIT10.json` (The Ecosystem) — 2.632 byte — MD5 `abe7d047ad151324d9f6f98ec7583d82` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/e02bb694db2f410a8af84098d722fed34b19c10c
+- `ANH12_UNIT1.json` (Life Stories We Admire) — 2.678 byte — MD5 `85ae81129bad5c9fa35736e2217245b6` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/2215fed9251c657dba7fcdd34b416e120346eb37
+- `ANH12_UNIT2.json` (A Multicultural World) — 2.841 byte — MD5 `8b2921ad4064308fc780db340618e9bb` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/835ec91480306c24baa13201d3b8ae75c8687202
+- `ANH12_UNIT3.json` (Green Living) — 2.691 byte — MD5 `c59a1c729bdcbce73429f4ca8c22274f` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/7b79974429f086f173984c87874ed3561e053550
+- `ANH12_UNIT4.json` (Urbanisation) — 2.608 byte — MD5 `a56751bd17b0958a29c06147dbbace9d` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/373510dfc21f043bfce8ffe193b2b45e5af372f9
+- `ANH12_UNIT5.json` (The World of Work) — 2.928 byte — MD5 `4780fa0a4ed9f25115e3673741e5d053` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/239132df7a79588bf6bbba2e52f82bb7dcb619cf
+- `ANH12_UNIT6.json` (Artificial Intelligence) — 2.817 byte — MD5 `58901c87c2c3d63c6e5a3cc09b10ab53` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/6075d14dcd18e130c4d19302e558186b93d40a24
+- `ANH12_UNIT7.json` (The World of Mass Media) — 2.705 byte — MD5 `784aeefbd3fa89d1eae0a79469e06170` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/ed6d88ab72dfd56871e223e2e6516ebe302485c7
+- `ANH12_UNIT8.json` (Wildlife Conservation) — 2.765 byte — MD5 `085c100ab2729e197430876aa6b6b71b` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/873f71a2b82e7091ee1ec342a0c7b99341a9b4ea
+- `ANH12_UNIT9.json` (Career Paths) — 2.706 byte — MD5 `2c67c10f9750fe5415e07485a5f73685` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/fbae2129bcbd013ed732f2f19c45dccc22bc7996
+- `ANH12_UNIT10.json` (Lifelong Learning) — 3.066 byte — MD5 `e801c2b283d57b2bdbcd7f0af91d6052` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/e4bcbf7887e22bd5dfc68e799aa09f0e72e42770
+
+- Tiến độ phần của Sao: 11/11 bài xong. Báo Đạo Diễn nghiệm thu từng bài rồi gộp lên app ạ.
