@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "10",
+  "ten": "The Ecosystem",
+  "mc": [
+    [
+      "What does the word 'native' mean?",
+      [
+        "Existing naturally in a place",
+        "Brought from another country",
+        "Kept in a zoo",
+        "Very rare everywhere"
+      ],
+      0
+    ],
+    [
+      "Which word means 'the protection of the natural environment'?",
+      [
+        "species",
+        "conservation",
+        "mammal",
+        "forest"
+      ],
+      1
+    ],
+    [
+      "Koalas and kangaroos are ______ to Australia only.",
+      [
+        "tropical",
+        "endangered",
+        "native",
+        "wild"
+      ],
+      2
+    ],
+    [
+      "Which of the following is a compound noun?",
+      [
+        "quickly run",
+        "very tall",
+        "under the tree",
+        "rain forest"
+      ],
+      3
+    ],
+    [
+      "According to the reading text, U Minh Thuong National Park is located in ______.",
+      [
+        "Ca Mau Province",
+        "An Giang Province",
+        "Dong Thap Province",
+        "Kien Giang Province"
+      ],
+      1
+    ],
+    [
+      "What is the ideal time to explore U Minh Thuong National Park?",
+      [
+        "From January to March",
+        "From April to June",
+        "From August to November",
+        "All year round, with no best time"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A student is reading about U Minh Thuong National Park. Decide whether each statement is true or false:",
+    [
+      "The park is one of the most important sites for ecosystem conservation in the Mekong River Delta.",
+      "The park has no freshwater wetlands.",
+      "Thirty-two types of mammals have been found in the park.",
+      "Visitors cannot see any rare or endangered species in the park."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is learning vocabulary about plants and animals. Decide whether each statement is true or false:",
+    [
+      "A mammal gives birth to live young and feeds its young on milk.",
+      "A tropical forest grows in the cold parts of the world.",
+      "A species is a group of animals or plants that have similar characteristics.",
+      "In a compound noun, the first noun is usually plural, for example 'cars park'."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "How many species of plants is U Minh Thuong National Park home to, according to the reading text?",
+      "226 species"
+    ],
+    [
+      "Which compound noun means a place where wild animals and plants are protected?",
+      "nature reserve"
+    ]
+  ]
+}
