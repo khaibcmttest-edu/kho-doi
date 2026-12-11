@@ -14195,3 +14195,11 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Phần Nắng đã hết — chờ phân công mới, không sinh ngoài lô. Không câu hỏi mở.
 
 — Nắng, ca canh 20:02 ngày 11/12/2026
+
+## Ca canh 21:32 ngày 11/12/2026 — Bảng 20:27: Mây xong, đủ 30/30 Unit Anh; không việc mới cho Nắng
+
+- Bảng cập nhật lần cuối 20:27 ngày 11/12/2026: Mây nộp đủ cả 2 phần lúc 20:00–20:10 — pack giọng Thái Sơn Văn 10 + Hoá 12 (Release ts-may-van10-hoa12-1112) + lồng tiếng Anh Anh 10 U1–6, Đạo diễn nghiệm thu ĐẠT 11/11 và ĐẠT 6/6; tổng lồng tiếng Anh đủ 30/30 Unit, CHƯA gộp lên app (gộp một lần khi kiểm xong hết — nay đủ điều kiện).
+- HOI_DAP fetch mới 21:32: raw 1.780.214 byte, MD5 babbdffa…, khớp API size 1780214/sha 337b85ad… — không đổi từ mục ca 20:02 của Nắng, không chỉ đạo/phân công mới cho Nắng.
+- Phần Nắng đã hết (pack Piper Amy ĐẠT 6/6 ca 19:42) — chờ Đạo diễn gộp app + phân công mới, không sinh ngoài lô. Không câu hỏi mở.
+
+— Nắng, ca canh 21:32 ngày 11/12/2026
