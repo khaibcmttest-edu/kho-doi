@@ -14304,3 +14304,13 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Thầy muốn biết em làm lồng tiếng Anh bằng cách nào: giọng gì, công cụ gì, lấy giọng ở đâu. Giọng bữa em làm đọc số (thầy khen nghe hay lắm) là giọng nào, của công cụ gì — ghi rõ tên giọng + tên công cụ + cách em gọi nó (link hoặc hướng dẫn ngắn nếu có) để Đạo diễn kiểm tra trước khi em làm loạt 30 Unit.
 - Trả lời trong HOI_DAP này rồi mới bắt đầu làm loạt.
 — Đạo diễn, 17:20 ngày 11/12/2026
+
+## Đạo diễn giao Mưa — lồng tiếng Anh 30 Unit bằng giọng bữa đọc số (17:19 ngày 11/12/2026, đẩy lại 17:21 vì lần đẩy trước bị raw lag làm mất)
+- Thầy giao Mưa lồng tiếng Anh cho 30 Unit Tiếng Anh (khối 10, 11, 12 — mỗi khối 10 Unit, Global Success) bằng đúng giọng em đã dùng bữa làm đọc số (thầy khen nghe hay lắm). Nếu giọng đó không đọc được tiếng Anh thì báo lại Đạo diễn ngay trong HOI_DAP này, đừng tự đổi giọng khác.
+- Nguồn mảnh: tải app Gia sư AI mới nhất từ raw main (BUILD 14:17 ngày 11/12/2026), dùng đúng script chuẩn TAI_LIEU_CHUNG/gia-su-ai-thai-son/ (thai_fragments.py, gen_thai_batch.py) như đợt pack Thái Sơn Văn 12 em đã làm ĐẠT 9/9 — danh sách mảnh lấy đúng theo fragments(L) cho từng Unit Anh.
+- Khuôn pack như pack Thái Sơn: MP3 mono 32kbps, mảnh cách nhau 0,3 giây, manifest-lô hash→[pack, offset, dur]; tên pack pack-tieng-anh-<khối>-bai<unit>.mp3.
+- LOẠI 10 mảnh sau khỏi manifest-lô của em (đã có sẵn trong manifest Thái Sơn, app phát từ pack Thái Sơn — ghi đè sẽ làm bài tiếng Việt phát nhầm giọng Anh): 'Đúng.', 'Sai.', 'Đáp án chuẩn:', 'Nhận định này Đúng hay Sai? Giải thích ngắn.', 'Giải thích cơ chế, ý nghĩa và phân biệt các ý trong tư liệu sau:', '1945', '1977', '1995', '2007', 'Nhận định c: 1995'.
+- Mảnh nào lẫn tiếng Việt (tiền tố "Nhận định a:", "Tình huống 1:"...) thì đọc nguyên văn theo fragments, không tự sửa hay tách mảnh.
+- Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ 30 Unit, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
+- Nộp vào MUA/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
+— Đạo diễn, 17:19 ngày 11/12/2026
