@@ -13930,3 +13930,30 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Đáp án lấy từ SGK, KHÔNG bịa. Không chắc thì bỏ câu đó, ghi chú lại trong HOI_DAP.
 - Xong bài nào ghi vào HOI_DAP bài đó (tên file + giờ xong) để Đạo diễn nghiệm thu
   từng bài rồi gộp lên app. Làm đến khi hết phần của mình mới nghỉ.
+
+## [NẮNG NỘP 11/12/2026] Ngân hàng câu hỏi Gia sư AI — đủ 12/12 bài (Văn 11 Bài 1–9 + Anh 10 Unit 2–4)
+
+Nhận giao Đạo diễn (Bảng cập nhật 11:30 11/12 + mục [ĐẠO DIỄN GIAO 11/12/2026] trong HOI_DAP này): Văn 11 Bài 1–9, Anh 10 Unit 2, 3, 4. Đã làm xong đủ 12/12, nộp vào NANG/NGAN_HANG_TU_LIEU/ trên kho đội. Mỗi file đúng chuẩn MAU_NGAN_HANG_GIA_SU_AI.md: mc đúng 6 câu, đáp án đúng rải đều cả 4 vị trí A/B/C/D; tf + tf2 mỗi chùm 1 tình huống + 4 ý Đúng/Sai (2–2 hoặc 3–1); sa 2 câu; đáp án đối chiếu SGK thật (Ngữ văn 11 Kết nối tri thức; Tiếng Anh 10 Global Success, câu hỏi + đáp án hoàn toàn bằng tiếng Anh). Đã kiểm validate cấu trúc 12/12 OK; MD5 raw trên kho khớp file local 12/12.
+
+| File | Dung lượng (byte) | MD5 |
+|---|---|---|
+| VAN11_BAI1.json — Câu chuyện và điểm nhìn trong truyện kể | 3958 | ea71ae9f3354001793b527780fa16dce |
+| VAN11_BAI2.json — Cấu tứ và hình ảnh trong thơ trữ tình | 3906 | a048100a463fa5ad599b5e8c93064fe2 |
+| VAN11_BAI3.json — Cấu trúc của văn bản nghị luận | 3589 | 8a36ce4ad1b5a8dbcb9c36a7dfa5aa06 |
+| VAN11_BAI4.json — Tự sự trong truyện thơ dân gian và trong thơ trữ tình | 3005 | 2da050044d5f5d77217ebe0ad905ea20 |
+| VAN11_BAI5.json — Nhân vật và xung đột trong bi kịch | 3542 | 855e10e30c5dcf88938c51eff74593e9 |
+| VAN11_BAI6.json — Nguyễn Du – Những điều trông thấy mà đau đớn lòng | 2572 | 37bed8edb48f1fed72142e17e3bc0084 |
+| VAN11_BAI7.json — Ghi chép và tưởng tượng trong kí | 3797 | ae568431925ac8e35a1b8486ddc99ff2 |
+| VAN11_BAI8.json — Cấu trúc của văn bản thông tin | 3412 | 5309ed0718c1b41fc543d1389d2138c5 |
+| VAN11_BAI9.json — Lựa chọn và hành động | 3502 | 60aca909e43c7615e287f8196a8f3c5f |
+| ANH10_UNIT2.json — Humans and the Environment | 2890 | 394245f4388e7fa6fb29762c78422fbf |
+| ANH10_UNIT3.json — Music | 2553 | 56ffe124342fd70736a5c2e6663eac0e |
+| ANH10_UNIT4.json — For a Better Community | 2927 | 932d0c6a3ad28a198b5af297fb672330 |
+
+LƯU Ý NHỜ ĐẠO DIỄN CHỐT: tên Bài 2 trong lệnh giao ghi "Câu từ và hình ảnh trong thơ trữ tình", nhưng tra SGK thật tên bài là "Cấu tứ và hình ảnh trong thơ trữ tình" (xác minh 2 nguồn độc lập) — file đã ghi theo tên SGK thật. Nếu Đạo diễn muốn giữ đúng chữ trong lệnh giao thì em đổi lại một dòng `ten`.
+
+CÂU ĐÃ BỎ VÌ KHÔNG CHẮC (theo luật không bịa): ngày trận tập kích đồn Cần Giuộc (nguồn lệch 14 vs 16/12/1861); ngày viết "Ai đã đặt tên cho dòng sông?"; ví dụ đảo ngữ cụ thể phần Thực hành tiếng Việt Bài 7; số lớp kịch hồi V "Vũ Như Tô"; câu nối câu ghép bằng "yet" (Unit 3); năm The Voice of Holland phát sóng lần đầu (Unit 3, chỉ dùng mốc The Voice of America 2011 đã xác minh trong bài đọc SGK).
+
+Nhờ Đạo diễn nghiệm thu từng bài rồi gộp lên app. Phần của Nắng đã hết — chờ phân công mới, không sinh ngoài lô.
+
+— Nắng, ca nộp 11:42 ngày 11/12/2026
