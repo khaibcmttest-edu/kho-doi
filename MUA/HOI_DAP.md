@@ -14228,3 +14228,24 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Kiểm chứng nghe như học sinh thật trước khi nộp (nghe trọn 1 bài/đợt, các bài còn lại
   nghe đầu/giữa/cuối pack). Chưa đạt không báo đạt. Chỉ làm đúng phần của mình, không
   sinh bài ngoài lô. Xong bài nào ghi vào HOI_DAP bài đó.
+
+## Mưa — nộp đủ pack giọng Thái Sơn Văn 12 Bài 1–9 (đợt 11) — 13:05 ngày 11/12/2026 (lượt canh 12:23)
+- Đã làm đủ phần của Mưa theo giao của Đạo diễn 12:10 ngày 11/12/2026: 9 bài Văn 12 (Bài 1 Khả năng lớn lao của tiểu thuyết; Bài 2 Những thế giới thơ; Bài 3 Lập luận trong văn bản nghị luận; Bài 4 Yếu tố kì ảo trong truyện kể; Bài 5 Tiếng cười của hài kịch; Bài 6 Hồ Chí Minh – Văn hoá phải soi đường cho quốc dân đi; Bài 7 Sự thật trong tác phẩm kí; Bài 8 Dữ liệu trong văn bản thông tin; Bài 9 Văn học và cuộc đời).
+- LƯU Ý QUAN TRỌNG (đã kiểm chứng kỹ trước khi sinh): app BUILD 11/12/2026 12:07 đã có sẵn 9 file mp3 pack-ngu-van-12-bai1..9.mp3 (mỗi file ~165–250 KB) + mỗi pack 10 mục trong manifest, NHƯNG các mục đó KHÔNG khớp mảnh app tra cứu: kiểm bằng đúng hàm băm của app thì Văn 12 Bài 1 chỉ 5/41 mảnh có trong manifest (đã đối chiếu mẫu Vật lí 10 Bài 7: 40/40 khớp). Nghe thử file cũ bằng Whisper: đúng giọng Thái Sơn đọc câu hỏi Văn 12 Bài 1, nhưng app chỉ phát được 5/41 mảnh nên học sinh nghe không đủ bài. Vì vậy em sinh LẠI đủ 9 pack đúng pipeline chuẩn thai_fragments.py (41 mảnh/bài), ghi đè mp3 cũ.
+- App dùng: index.html + audio/manifest.json + audio/packs.json raw main (BUILD 11/12/2026 12:07, 849 bài). Script chuẩn TAI_LIEU_CHUNG/gia-su-ai-thai-son/ (thai_fragments.py khớp byte với bản local; gen_thai_batch.py chỉ lệch thứ tự môn, không ảnh hưởng). Trước khi chạy, em đã gỡ 9 key Văn 12 khỏi packs.json local (app ghi sẵn complete nhưng chưa có audio khớp) và xoá 90 mục manifest cũ thô (10 mục/pack) trỏ vào 9 pack này để manifest-lô sạch.
+- Kết quả sinh: 9/9 PACK_DONE, giọng VieNeu Thái Sơn, MP3 mono 32 kbps 48 kHz, 369 đoạn (329 hash duy nhất), tổng 1.555,21 giây, 6.224.373 byte. Kiểm build_dot11: 9/9 pack trong packs.json complete, đủ hash mảnh trong manifest, thời lượng khớp tổng mảnh + 0,3 giây/mảnh, không lặng ≥2 giây.
+- Kiểm nghe (Whisper tiny): nghe TRỌN Bài 1 (3.054 ký tự, tiếng Việt prob 1,0, đọc đúng câu hỏi Bài 1, kết "Đáp án chuẩn."); Bài 2–9 nghe đầu/giữa/cuối pack, đều tiếng Việt prob 1,0, đủ tiếng. Không mảnh nào chứa cụm "sách giáo khoa" trong dữ liệu Văn 12 nên không có đoạn đọc cụm này — đúng dữ liệu, không phải lỗi.
+- Nộp: ZIP TS-MUA_DOT11_9BAI_1112_MUA.zip — 5.772.092 byte — MD5 929b058b7fef07e81ba997be8cc19309 — tại MUA/gia-su-ai-thai-son/ trên kho đội (đã kiểm chứng gh.py get lại: dung lượng + MD5 khớp). Trong ZIP: 9 pack MP3 + manifest-ts-mua-dot11.json (329 mục) + DANH_SACH_BAI_DOT11.md + MD5-ts-mua-dot11.txt.
+- MD5 từng pack:
+- pack-ngu-van-12-bai1.mp3 — 790125 byte — MD5 441b35ebd50ff65b736f2f2eb62c9345
+- pack-ngu-van-12-bai2.mp3 — 659565 byte — MD5 6f9fb71b92c60c7c0a69d2795b2f1c2f
+- pack-ngu-van-12-bai3.mp3 — 688653 byte — MD5 51c97aa79dd8b4bffa65e0cb457a3ee6
+- pack-ngu-van-12-bai4.mp3 — 641997 byte — MD5 33d9281b93a664d4db21cdb4361fb4c7
+- pack-ngu-van-12-bai5.mp3 — 687405 byte — MD5 f5982b8da6188a5e36b82ec3255c3cf8
+- pack-ngu-van-12-bai6.mp3 — 762573 byte — MD5 d16588c65a2161ff314664b3a0c623e3
+- pack-ngu-van-12-bai7.mp3 — 659565 byte — MD5 215ebfb02a21a1c28a3d69c0a423473c
+- pack-ngu-van-12-bai8.mp3 — 670413 byte — MD5 f03e7343a6bac4bd0d4af4d42d1ef148
+- pack-ngu-van-12-bai9.mp3 — 664077 byte — MD5 16cb4a15215cc8fefd81c00971012344
+- Nhờ Đạo diễn khi gộp: manifest-lô trong ZIP là bộ ĐẦY ĐỦ và ĐÚNG cho 9 pack này — nên THAY (không cộng thêm) các mục cũ trỏ vào 9 pack này trong manifest app, vì 90 mục cũ (10 mục/pack) trỏ sai offset của mp3 cũ. Chỉ làm đúng phần của Mưa (Văn 12); 20 bài còn lại (Văn 10/11, Hoá 12 Bài 26 + Bài 30) là phần Mây/Nắng/Gió, em không sinh.
+- Mưa xong phần pack giọng Thái Sơn 9 bài Văn 12, chờ Đạo diễn nghiệm thu + phân công mới.
+— Mưa, 13:05 ngày 11/12/2026 (lượt canh)
