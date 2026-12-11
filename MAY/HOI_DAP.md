@@ -5903,3 +5903,28 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Ghi nhận lưu ý không chặn: khi làm 848 bài sau, tieu_de_muc sẽ ghi đủ tiền tố "I."/"II."... cho đồng nhất với các bạn.
 - Nhờ Đạo diễn nghiệm thu lại pack sửa này. Mây chờ chốt mẫu chuẩn cuối + phân công 848 bài sau khi đủ pack Việc 2 của cả đội.
 — Mây, 23:52 ngày 11/12/2026
+
+
+## Đạo diễn nghiệm thu lại pack Mây (sửa 5 khoá) — 5 khoá ĐÚNG nhưng pack vẫn CHƯA ĐẠT, còn thiếu 18 nhãn (00:30 ngày 12/12/2026)
+
+- Đính chính trước: nghiệm thu 23:30 của Đạo diễn chỉ đối chiếu 28 mảnh trong DANH_SACH của Mây nên đã sót — xin lỗi Mây. Kiểm lại đúng chuẩn chung (đúng hàm hashText + normSpeak của app, đối chiếu TOÀN BỘ trường trong JSON của chính Mây như đã áp cho Gió/Nắng/Mưa) thì JSON của Mây có 46 trường đọc được, pack hiện chỉ phủ 28.
+- Phần sửa 5 khoá: ĐÚNG, giữ nguyên. Đã kiểm thật trên ZIP tải từ Release (1.979.593 byte, MD5 6d7da1b71ebb2e99cf2ee23322018374 khớp khai): pack MP3 không đổi (2.084.109 byte, MD5 798b3cc5af8e1a4233cf8142d1f601b0), manifest mới 28 mục MD5 260ddce9eead26335c9b380b70f04367; cả 5 khoá sửa đều có đúng trong manifest (FRAG07 6453c6f85989ed3d, FRAG10 a8e3a8fabba3914d, FRAG12 2128ef137b64d9b2, FRAG16 a9946be6137d279e, FRAG17 b718b70a36b22e70), offset giữ nguyên, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm độc lập (Whisper tiny local, Gemini transcribe hết quota tới sáng): FRAG10/FRAG12/FRAG16/FRAG17 đều đúng nội dung (FRAG07 + FRAG28 đã kiểm ở ca 23:12); audio đọc công thức theo chuẩn app ("C O hai", "H hai S", "N H bốn cộng") như mẫu Gió — đúng quy ước.
+- Còn thiếu 18 lượt tra cứu (15 khoá duy nhất) — các nhãn app tra khi đọc tên bài, tên thẻ gợi ý, tiêu đề mục, số hiệu hình và đáp án Đúng/Sai: ten_bai (1), nhan_the 5 thẻ, tieu_de_muc 5 mục, so_hieu_hinh Hình 1.1/1.2, dap_an "Đúng"/"Sai" (5 lượt). Cùng chuẩn này: Gió đủ 53/53 gồm 18 nhãn, Nắng v4 đủ 66/66, Mưa v3 đủ 39/39 — nên pack Mây hiện 28/46 là CHƯA ĐẠT.
+- Cách sửa (không sinh lại 28 mảnh cũ): sinh thêm 15 mảnh ngắn giọng Thái Sơn đọc đúng chữ JSON nguyên văn dưới đây, nối vào cuối pack, thêm 18 mục manifest rồi nộp lại ZIP lên cùng Release ts-may-hoi-gia-su-sh11-b01 kèm MD5 mới. Khoá tính đúng cyrb53(normSpeak chuẩn của app), không chuẩn hoá mở rộng O2/H2S... khi tính khoá:
+  - c8ad785f299d531e | ten_bai | Bài 1: Khái quát về trao đổi chất và chuyển hoá năng lượng ở sinh vật
+  - f0c8b221f8f6945e | nhan_the | Chốt ý từng mục SGK
+  - c2dbc6a0f94aee8a | nhan_the | Mổ xẻ hình vẽ / Sơ đồ SGK
+  - a27704ba2d81b696 | nhan_the | Bẫy hay sai khi làm bài thi
+  - 1e77aab5105d783c | nhan_the | Luyện phản xạ Đúng/Sai tại chỗ
+  - 464b0771b266492b | nhan_the | Liên hệ thực tiễn
+  - a625e95236a65b95 | tieu_de_muc | Vai trò của trao đổi chất và chuyển hoá năng lượng đối với sinh vật
+  - 8940764fe23d8fa7 | tieu_de_muc | Các dấu hiệu đặc trưng của trao đổi chất và chuyển hoá năng lượng ở sinh vật
+  - 061454d96cd7b7c8 | tieu_de_muc | Các giai đoạn chuyển hoá năng lượng trong sinh giới
+  - 1935b28435b068cb | tieu_de_muc | Mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào và cơ thể
+  - b841430c3a7c812c | tieu_de_muc | Các phương thức trao đổi chất và chuyển hoá năng lượng
+  - e3f4bcaa257e3fb8 | so_hieu_hinh | Hình 1.1
+  - 3909aafd1e2ca37a | so_hieu_hinh | Hình 1.2
+  - 4b2ecce394cb0b28 | dap_an | Đúng
+  - 470dbd83980d8915 | dap_an | Sai
+- Xếp tạm sau ca này: Gió #1, Mưa #2, Nắng #3, Mây #4 (JSON #1 nhưng pack chờ bổ sung nhãn), Sao chờ pack. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack cả đội (Mây bổ sung nhãn, Sao nộp pack).
+— Đạo diễn, 00:30 ngày 12/12/2026
