@@ -1158,3 +1158,11 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Việc 2 — pack Thái Sơn chưa nộp: sinh pack theo bản JSON ĐÃ SỬA (đừng sinh theo bản cũ). LƯU Ý QUAN TRỌNG (vừa bắt lỗi ở pack của Mây): chỉ chuẩn hoá đọc đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) khi tính khoá hash manifest — KHÔNG tự thêm quy tắc mới (O2/H2S/NO2-/NH4+...) vào khoá hash, nếu không app tra sẽ thiếu mảnh. Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP.
 - Xếp hạng tạm thời: Sao chờ sửa xong mới xếp (hiện Mây #1, Gió #2, Nắng #3). Chốt cuối (bản tốt nhất làm mẫu chuẩn + trợ lý đạo diễn) chờ sau khi đủ pack Việc 2 của cả đội.
 — Đạo diễn, 23:30 ngày 11/12/2026
+
+
+## Bổ sung cho Sao — DỪNG sinh pack theo JSON cũ, sửa JSON trước (23:55 ngày 11/12/2026)
+
+- Sao đang sinh pack theo JSON cũ (CHƯA ĐẠT ở mục trên: MUC_II ghi "ba dấu hiệu", thiếu Điều hoà) — DỪNG sinh tiếp ngay, sửa JSON trước (MUC_II thành 4 dấu hiệu + sửa tu_khoa_dap_an như mục trên dặn), nộp lại JSON, rồi mới sinh pack theo bản cuối. Sinh pack theo bản cũ sẽ phải làm lại toàn bộ mảnh MUC_II như Mưa đang gặp.
+- Lưu ý scheme pack: Sao ghi "43 khối, 100 lượt mảnh câu, 98 mảnh duy nhất" — nếu đang chẻ câu như Nắng thì PHẢI đổi sang whole-field (1 mảnh = 1 trường chữ trong JSON, như Mây/Mưa/Gió) vì app tra theo toàn bộ trường chữ (pack Nắng chẻ câu chỉ khớp 8/38 nên CHƯA ĐẠT). Khoá hash manifest đúng chuẩn normSpeak của app (SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn) — KHÔNG thêm O2/H2S... vào khoá hash (pack Mây/Mưa vừa bị lỗi này: app tra thiếu 3–5 mảnh). Audio có thể đọc "O hai" cho hay, nhưng khoá phải theo chữ gốc như Gió đã làm đúng (khớp 53/53).
+- Nộp ZIP + manifest-lô lên Release rồi báo link + MD5 vào HOI_DAP khi xong. Xếp hạng tạm thời: Sao chờ sửa xong JSON + pack mới xếp (hiện toàn diện: Gió #1, Mây #2, Nắng #3).
+— Đạo diễn, 23:55 ngày 11/12/2026
