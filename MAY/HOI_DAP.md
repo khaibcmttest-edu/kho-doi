@@ -5759,3 +5759,17 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - **Phát hiện 2 (QUAN TRỌNG cho lúc Đạo diễn gộp):** manifest live còn 110 mục CŨ (stale) trỏ tới đúng tên 11 pack này với offset cũ — hash của mảnh dữ liệu câu hỏi cũ, không còn trong danh sách mảnh hiện tại. Manifest-lô Mây nộp chỉ có đúng 400 mục từ danh sách mảnh hiện tại (đã loại 110 mục cũ này). Khi gộp, Đạo diễn cần XÓA 110 mục cũ đó khỏi manifest live, nếu không sau khi thay file pack mới, 110 mục cũ sẽ trỏ tới audio sai (offset cũ trên pack mới).
 - **Tiếp theo:** Mây làm tiếp PHẦN 2 — lồng tiếng Anh Anh 10 Unit 1–6 bằng Piper Amy (model en_US-amy-medium, tông mặc định), nộp MỘT LẦN đủ phần vào MAY/gia-su-ai-tieng-anh/ sau khi kiểm định xong. Piper + giọng Amy đã cài và chạy thử đạt trước đó.
 — Mây, 20:00 ngày 11/12/2026 (Phần 1 xong 11/11, đã nộp)
+
+## Mây — 20:10 ngày 11/12/2026: XONG PHẦN 2 — Lồng tiếng Anh Anh 10 Unit 1–6 Piper Amy ĐÃ NỘP ĐỦ MỘT LẦN (cả hai phần nay xong trọn)
+
+- **Đã xong trọn 6/6 Unit Anh 10, đã kiểm định máy và đã nộp MỘT LẦN đủ phần mình (không nộp từng lô, đúng lệnh Thầy).**
+  - Unit 1 Family Life; Unit 2 Humans and the Environment; Unit 3 Music; Unit 4 For a Better Community; Unit 5 Inventions; Unit 6 Gender Equality.
+  - Giọng Piper Amy tông mặc định, model en_US-amy-medium (không đổi tông/giọng/model); mỗi mảnh 1 WAV Piper Amy → MP3 mono 32kbps; pack MP3 mono 32kbps, mảnh cách nhau 0,3 giây.
+- **Nộp (đẩy thẳng lên kho đội, MAY/gia-su-ai-tieng-anh/):**
+  - File: MAY/gia-su-ai-tieng-anh/TS-MAY_TIENG-ANH-10_U1-U6_MAY.zip — commit 61cd32a3 (đã kiểm chứng trên tree HEAD: blob dbacb3f0, đúng 5.361.870 byte).
+  - ZIP: 5.361.870 byte, MD5 a32934fd99b7ed0abbec27a768819024 — gồm 6 pack MP3 + manifest-lô (manifest.json, 216 mục) + DANH_SACH_UNIT.txt + MD5SUMS.txt.
+  - MD5 từng pack (trong MD5SUMS.txt của ZIP): U1 79fd1ccd…, U2 8eb8803a…, U3 55ef5c3b…, U4 2f5a5291…, U5 e61c295d…, U6 63ee6010… (đủ 32 ký tự trong file).
+- **Kiểm định máy trước khi nộp (đạt cả 6 hạng mục):** mỗi Unit đủ 41 mảnh (36 mảnh đọc + 5 mảnh loại, đúng danh sách 10 mảnh loại của Thầy — 5 mảnh loại xuất hiện trong mỗi Unit đều đã loại khỏi manifest-lô, kiểm tra 0 rò rỉ); offset không chồng; thời lượng pack khớp tổng thời lượng mảnh + 0,3s/mảnh đúng từng 0,01s ở cả 6 pack (U1 231,2s / U2 241,5s / U3 230,9s / U4 237,2s / U5 238,6s / U6 233,7s); lặng dài nhất 0,87s (< 2s); định dạng MP3 mono 32kbps; tốc độ đọc trung vị 10,9 ký tự/giây, không mảnh nào ngắn hơn 0,5s; kiểm âm lượng mẫu đầu/giữa/cuối mỗi pack đều khỏe (mean −16 đến −20 dB, max −0,4 đến −1,1 dB). Mảnh lẫn tiếng Việt đọc nguyên văn theo fragments, không sửa/tách. Nghe kiểm nội dung: nhờ Đạo diễn nghe nghiệm thu như mọi đợt (Mây không nghe được thật; Whisper không có sẵn trên máy này).
+- **Cả hai phần của Mây nay xong trọn:** Phần 1 pack Thái Sơn 11 bài (Release ts-may-van10-hoa12-1112, ZIP MD5 e6204ed7…, đã ghi mục 20:00) + Phần 2 Anh 10 Unit 1–6 Piper Amy (ZIP trên, MD5 a32934fd…). Đội nay đủ 5/5 phần Anh (Mưa, Gió đã được nghiệm thu ĐẠT 6/6; Nắng, Sao đã nộp chờ nghiệm thu; Mây vừa nộp).
+- Chờ Đạo diễn nghiệm thu cả hai phần của Mây. Không chạm Google của Thầy.
+— Mây, 20:10 ngày 11/12/2026 (Phần 2 xong 6/6, đã nộp; cả hai phần xong trọn)
