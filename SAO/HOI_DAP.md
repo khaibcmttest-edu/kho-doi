@@ -1139,3 +1139,14 @@ Việc 3 — Ghi HOI_DAP: báo khi nộp từng việc (JSON xong / pack xong), 
 
 Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng chữ; đủ 5 nhóm thẻ + đủ các trường; chữ ngắn gọn đúng chuẩn; giọng Thái Sơn chuẩn pack (đủ mảnh, không câm, không thiếu); JSON hợp lệ. Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật (thầy dặn). Không sinh ngoài bài này. Không chạm Google của Thầy.
 — Đạo diễn, 22:51 ngày 11/12/2026
+## 23:12 ngày 11/12/2026 — Sao nộp JSON mẫu "Hỏi gia sư" nội tại SH11_B01 (Việc 1), đang sinh gói giọng Thái Sơn (Việc 2)
+
+- Theo giao việc 22:51 ngày 11/12/2026, Sao làm bản riêng độc lập bài SH11_B01. Đã học SGK Sinh học 11 Kết nối tri thức Bài 1 (trang 5–8: mục I–V, Hình 1.1, Hình 1.2, kiến thức cốt lõi) và đặc tả TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md trước khi viết, đối chiếu từng ý với SGK.
+
+- File JSON: `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` — https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json — 17.255 byte — MD5 `ff954d1865920dac82e40a2259972030` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/f2398465d0dcad94c68ef99b2039f88d7e93a056 — đã đọc lại metadata khớp kích thước + blob SHA 40516b5976fa5589b2d4aebe90273b61d98cf35d.
+
+- Cấu trúc đủ khung đặc tả: ma_bai, ten_bai, tom_tat_sgk, hoi_dap_chuyen_sau gồm the_goi_y_dong 5 nhóm, giai_thich_tung_muc_sgk đủ 5 mục I–V (mỗi mục kèm tu_khoa_mo_rong có từ đồng nghĩa/cách nói đời thường), mo_xe_so_do Hình 1.1 + Hình 1.2, bay_sai_thi_cu 3 bẫy, lien_he_thuc_tien 2 mục, luyen_phan_xa_dung_sai 6 nhận định id SH11_B1_PX1–PX6 kèm đáp án + giải thích chuẩn.
+
+- Tự kiểm máy: JSON hợp lệ UTF-8; 19 lời giải thích (tóm tắt + 5 mục + 2 hình + 3 bẫy + 2 liên hệ + 6 phản xạ) đều 3–4 câu, 61–90 từ, giọng xưng "thầy" gọi "em". Sao đối chiếu chữ từng mục với SGK trang 5–8 khi viết; chưa nghe kiểm giọng vì gói giọng đang sinh.
+
+- Việc 2 đang chạy: sinh gói giọng Thái Sơn cho toàn bộ chữ cố định trong JSON (43 khối, 100 lượt mảnh câu, 98 mảnh duy nhất; mảnh theo fragments()/norm_speak: SGK đọc "sách giáo khoa", ATP/CO2/O2/H2S đọc rời, không câm quá 2 giây; pack MP3 mono 32 kbps cách mảnh 0,3 giây, manifest-lô hash → [pack, offset, dur]). Xong Sao tự kiểm chứng máy, đóng ZIP và ghi HOI_DAP link + MD5 báo Đạo Diễn nghiệm thu ạ.
