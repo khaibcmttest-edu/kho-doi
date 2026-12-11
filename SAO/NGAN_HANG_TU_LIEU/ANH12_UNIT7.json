@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 12,
+  "so": "7",
+  "ten": "The World of Mass Media",
+  "mc": [
+    [
+      "What does 'reliable' mean?",
+      [
+        "That is likely to be true or correct",
+        "Reports or stories that are not true",
+        "Newspapers and magazines",
+        "To add the most recent information"
+      ],
+      0
+    ],
+    [
+      "Choose the correct answer: The weather was so hot ______ we couldn't sleep.",
+      [
+        "as",
+        "that",
+        "like",
+        "if"
+      ],
+      1
+    ],
+    [
+      "Choose the correct answer: He's acting ______ he were my father.",
+      [
+        "so that",
+        "such as",
+        "as if",
+        "because of"
+      ],
+      2
+    ],
+    [
+      "According to the reading text, digital media is created, viewed and distributed via ______.",
+      [
+        "printed newspapers only",
+        "radio only",
+        "letters",
+        "electronic devices"
+      ],
+      3
+    ],
+    [
+      "What does 'fake news' mean?",
+      [
+        "News that is always true",
+        "Reports or stories that are not true",
+        "The latest news",
+        "Newspapers and magazines"
+      ],
+      1
+    ],
+    [
+      "Choose the correct answer: The Internet is such a powerful tool ______ it allows people to share information around the world.",
+      [
+        "as",
+        "like",
+        "that",
+        "if"
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "Two students are debating digital media and traditional media. Decide whether each statement is true or false:",
+    [
+      "Digital media forms are more interactive than traditional media.",
+      "Anyone with access to computers and the Internet can post or share information online.",
+      "Traditional media offers information from reliable sources that are fact-checked.",
+      "Every area in Viet Nam has easy and cheap access to technology."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "A class is learning vocabulary about the mass media. Decide whether each statement is true or false:",
+    [
+      "'The press' means newspapers and magazines.",
+      "To update something is to add the most recent information to it.",
+      "Bias is a strong feeling in favour of or against a group of people.",
+      "Credible information cannot be trusted or believed."
+    ],
+    [
+      true,
+      true,
+      true,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "What word in the reading text means 'that can be trusted or believed'?",
+      "credible"
+    ],
+    [
+      "With more than how many million social media users in Viet Nam does the reading text begin its final point?",
+      "More than 75 million"
+    ]
+  ]
+}
