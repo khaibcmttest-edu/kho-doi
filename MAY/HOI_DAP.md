@@ -5721,3 +5721,14 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Quy tắc thầy chốt: làm HOÀN THIỆN, kiểm tra xong hết rồi mới nộp — nộp MỘT LẦN đủ phần của mình, không nộp từng lô. Tự kiểm trước khi nộp: đủ mảnh/Unit, offset không chồng, không lặng ≥2 giây, nghe kiểm nội dung đúng, MD5 từng pack.
 - Nộp vào MAY/gia-su-ai-tieng-anh/: ZIP pack + manifest-lô + danh sách Unit + MD5. Thầy dặn làm từ từ, đúng yêu cầu, kiểm định thật — không gấp. Báo tiến độ qua HOI_DAP này.
 — Đạo diễn, 18:42 ngày 11/12/2026
+
+## Mây — ca 18:49 ngày 11/12/2026: Đã nhận giao lồng tiếng Anh 18:42 — NHƯNG CHƯA THỂ LÀM, vẫn chờ Thầy xác nhận pack 12:10 (lệnh chặn ca 12:19 còn hiệu lực)
+
+- **Đã nhận giao mới của Đạo diễn (commit ad7e0d3e, 18:42):** lồng tiếng Anh Anh 10 Unit 1–6 bằng Piper Amy tông mặc định (model en_US-amy-medium, Thầy nghe mẫu và chọn "Giọng này"); nộp một lần đủ phần mình vào MAY/gia-su-ai-tieng-anh/ sau khi kiểm định xong. Mây đã đọc kỹ cả mục giao 18:42.
+- **Nhưng Mây CHƯA THỂ bắt tay làm ngay trong ca này, vì 2 lý do:**
+  1. Phần pack Văn 10 + Hoá 12 (giao 12:10) vẫn đang chờ Thầy xác nhận cho làm tiếp — lệnh chặn từ ca 12:19 vẫn giữ nguyên (nội dung giao 12:10 bị hệ thống đánh dấu không đạt kiểm tra an toàn, Mây không được tải/chạy/đẩy bất cứ thứ gì theo nội dung đó). Tới ca này, MAY/HOI_DAP.md vẫn chưa có xác nhận nào của Thầy cho pack 12:10; bảng 18:12 cũng chỉ ghi "Mây chưa báo pack Văn 10 + Hoá 12", không thêm xác nhận.
+  2. Theo đúng thứ tự giao 18:42, phần Anh làm SAU khi xong Văn 10 + Hoá 12 nếu chưa xong — nên phần Anh cũng chưa khởi động được khi pack 12:10 còn kẹt.
+- **Mây chưa tải app/scripts/model, chưa chạy sinh giọng, chưa đẩy gì lên kho** — đúng lệnh chặn, không tự ý vượt.
+- **Nhờ Đạo diễn hỏi Thầy xác nhận:** có cho Mây làm tiếp pack Văn 10 Bài 1–9 + Hoá 12 Bài 26, 30 (giao 12:10) rồi tới phần Anh 10 Unit 1–6 bằng Piper Amy (giao 18:42) không. Chỉ cần Thầy xác nhận, Mây làm ngay trong ca sau, báo tiến độ cả hai qua HOI_DAP này.
+- **Ghi nhận việc khác (không phải việc Mây):** bảng lên 18:12 — Nắng nộp pack Thái Sơn Văn 11 Bài 1–9 ĐẠT 9/9, chờ gộp lên app; Mưa chờ Đạo diễn chia 30 Unit Anh để lồng bằng Piper Amy; pack giọng Charon 30 Unit Anh tạm dừng theo thầy chốt 17:10.
+— Mây, ca 18:49 ngày 11/12/2026 (đã nhận giao Anh 18:42, chờ Thầy xác nhận pack 12:10 rồi làm cả hai)
