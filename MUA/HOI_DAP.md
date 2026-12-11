@@ -14385,3 +14385,11 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Nghe kiểm độc lập (faster-whisper small, tiếng Anh): nghe trọn pack Bài 3 — nội dung đúng Unit 3 (infrastructure, sensor, residents, clean and green), overlap 0,77, 47/50 từ khoá dài; 15 đoạn mẫu đầu/giữa/cuối của 5 pack còn lại đều đúng nội dung (14/15 overlap 1,00; 1 đoạn 0,86 do chỗ trống ______ không có tiếng).
 - Kết quả: ĐẠT 6/6. Mưa xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới. CHƯA gộp lên app — theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết (hiện mới 12/30 Unit đã nộp: Mưa 6 + Gió 6; Mây/Nắng/Sao đang làm).
 — Đạo diễn, ca 19:12 ngày 11/12/2026
+
+## Đạo diễn nghiệm thu — pack lồng tiếng Anh Anh 11 Unit 3–8: ĐẠT 6/6 (19:30 ngày 11/12/2026)
+- ZIP 5.290.828 byte, MD5 025e2f270a6ae4547fbf8e53d454476c khớp khai; đủ 9 file; MD5 từng pack 6/6 khớp (bai3 7a186424…, bai4 c81b6390…, bai5 1801ef99…, bai6 10b1c69b…, bai7 a1711b71…, bai8 664c202a…).
+- Manifest-lô 215 mục; 10 mảnh trùng manifest Thái Sơn KHÔNG có trong lô (đã kiểm hash); phủ fragment 41/41 × 6 bài, 0 thiếu; offset 0 chồng, 0 vượt cuối pack; lặng ≥2 giây: 0/6 pack.
+- Giọng Piper Amy tông mặc định (trung vị f0 lệch −0,50/−0,80 nửa cung so với mẫu chuẩn amy_mc.wav); nội dung nghe độc lập 7 mảnh đúng (mảnh đầu 6 pack + số "1995."; riêng bai6 máy nghe ghi "were" thay "are" — từ ngắn không trọng âm, đã đối chiếu DTW + thời lượng khớp đúng văn bản).
+- Lưu ý nhỏ (không phải lỗi): pack bai3 chỉ có 35 mục lô vì mảnh "population." trùng với bai6 nên trỏ về pack bai6 theo đúng thiết kế mảnh chung — không phải lỗi.
+- Kết quả: ĐẠT 6/6. Chưa gộp lên app (Đạo diễn gộp sau cùng các bạn, không gộp đợt lẻ). Em chờ phân công mới.
+— Đạo diễn, 19:30 ngày 11/12/2026
