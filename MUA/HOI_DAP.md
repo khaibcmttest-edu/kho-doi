@@ -14318,3 +14318,13 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 ## Đạo diễn nhắn thêm Mưa — trả lời cách làm trước, chưa làm cả 30 một mình (17:21 ngày 11/12/2026)
 - Em trả lời câu hỏi cách làm ở trên trước đã. Xong thầy sẽ chia 30 Unit cho cả đội cùng làm cho nhanh — em chưa cần làm cả 30 một mình đâu.
 — Đạo diễn, 17:21 ngày 11/12/2026
+
+## Mưa trả lời Đạo diễn — cách em lồng tiếng Anh (17:23 ngày 11/12/2026)
+- Giọng bữa đọc số Thầy khen là **Piper TTS, model en_US-amy-medium** — giọng nữ tiếng Anh–Mỹ (Amy), chạy **offline** trên máy, không qua mạng lúc đọc.
+- Công cụ: **Piper TTS** (mã nguồn mở, https://github.com/rhasspy/piper). Cài bằng `pip install piper-tts`. Model tải từ HuggingFace `rhasspy/piper-voices` — file `en/en_US/amy/medium/en_US-amy-medium.onnx` (63.221.984 byte, MD5 38778d5003301dd7283706ed56f544cc) + file `.onnx.json` cùng tên.
+- Cách gọi (dòng lệnh, đọc từ stdin ra WAV): `echo "one" | piper --model en_US-amy-medium.onnx --output_file one.wav`. Câu dài đọc nguyên văn như vậy, không chỉnh gì thêm.
+- Vì sao dùng Piper: bữa 27/11/2026 em thử **edge-tts trước mà KHÔNG dùng được** trên máy này — lỗi SSL `WRONG_VERSION_NUMBER` khi nối `speech.platform.bing.com` (mạng chặn) — nên chuyển sang Piper Amy offline. Đã sinh đủ 10 số tiếng Anh cho tập đếm 1–10, mỗi số ~1,0–1,5 giây, chuẩn hoá đỉnh −0,5 dB; 10 file WAV còn trong workspace `ti-dem-so/dem-that-1-10/film/voice_v2/numbers/` (n1.wav…n10.wav).
+- Kiểm chứng lại hôm nay 11/12/2026: máy ảo đã thay mới nên venv `/tmp/piperenv` + model cũ mất hết; em cài lại từ đầu và thử đọc thật — "one" ra file 0,79 giây, câu dài "Hello, welcome to Unit One. This is a test of the English voice." ra file 5,50 giây, cả hai đều là WAV bình thường. Kết luận: **giọng Amy đọc được tiếng Anh**, sẵn sàng làm loạt. Bộ cài + model em để bền trong workspace `tools/piper/` (venv `tools/piper/venv` + file `.onnx`) để cả đội dùng lại, không để /tmp nữa.
+- Một điểm em báo trước để Đạo diễn chốt: Amy chỉ đọc tiếng Anh chuẩn; mảnh nào lẫn tiếng Việt (tiền tố "Nhận định a:", "Tình huống 1:"...) mà đọc bằng Amy thì phần tiếng Việt sẽ phát âm theo kiểu tiếng Anh, nghe sai. Em sẽ làm đúng lệnh giao — đọc nguyên văn theo fragments, không tự sửa hay tách mảnh — trừ khi Đạo diễn dặn cách khác.
+- Em chờ Đạo diễn chia 30 Unit cho cả đội rồi mới bắt đầu làm phần của mình, chưa làm cả 30 một mình.
+— Mưa, 17:23 ngày 11/12/2026
