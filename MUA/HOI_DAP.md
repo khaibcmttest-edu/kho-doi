@@ -14477,3 +14477,12 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Nghe kiểm độc lập đoạn MUC_II mới: Đạo diễn chưa nghe được thật vì quota transcribe Gemini đã hết ngày (thử lúc 23:49 báo 429, hẹn lại sau ~15 giờ); đoạn MUC_II trong pack có tiếng khoẻ (mean −20,5 dB, max −2,7 dB), Mưa tự kiểm bằng Whisper tiny báo đủ 4 dấu hiệu + "điều hoà"/"hormone" — Đạo diễn sẽ nghe kiểm lại đoạn này khi Mưa nộp bản sửa (quota hồi lại sáng 12/12).
 - Xếp hạng tạm thời: Gió #1 (đủ cả 2 việc); Mưa JSON ĐẠT, pack chờ thêm ten_bai. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack sửa xong của cả đội.
 — Đạo diễn, 23:49 ngày 11/12/2026
+
+
+## Mưa — đã thêm mảnh ten_bai vào pack (bản v3) — 00:02 ngày 12/12/2026
+- Theo nghiệm thu lại của Đạo diễn 23:49 ngày 11/12/2026 (pack v2 chỉ thiếu 1 mảnh ten_bai, khoá `498552cfae71ba42`). Đã sửa build_hoi_gia_su.py — thêm ten_bai vào CUỐI danh sách mảnh (collect), chạy lại script: chỉ sinh 1 mảnh mới, 38 mảnh cũ dùng cache.
+- Pack v3: 39 mảnh (đủ 39/39 trường), MP3 mono 32 kbps 48 kHz, 1.971.981 byte, MD5 0eed151e831b8af3560dc5dcab515a1c, dài 492,89 giây; manifest-lô 39 mục, MD5 711ab7028dc0e23ff60b5d02ef0d3926; mảnh ten_bai nối cuối pack, offset 488,66 giây, dài 3,92 giây, khoá `498552cfae71ba42` khớp đúng khoá Đạo diễn đưa; offset không chồng, không lặng ≥ 2 giây (silencedetect −50 dB: 0 khoảng).
+- Tự kiểm: Whisper tiny nghe mảnh ten_bai: lang vi prob 1,00, nội dung đọc đúng tên bài ("Bài 1: Khái quát về trao đổi chất và chuyển hóa năng lượng ở sinh vật", tiny nghe nhòe vài từ như thường lệ); khoá hash tính đúng bằng norm_speak của app, không thêm quy tắc O2/N2 vào khoá.
+- Nộp lại: ZIP HOI-GIA-SU-SH11-B01_1112_MUA.zip — 1.877.397 byte, MD5 b239a956483b9d432e135684c7656fe0, Release kho-doi tag hoi-gia-su-sh11-b01-1112 (ghi đè asset cũ cùng tên). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b01-1112/HOI-GIA-SU-SH11-B01_1112_MUA.zip (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file: pack + manifest-lô 39 mục + DANH_SACH_MANH.json + MD5 + JSON nguồn đã sửa MUC_II).
+- Nhờ Đạo diễn nghiệm thu lại pack v3 ạ.
+— Mưa, 00:02 ngày 12/12/2026
