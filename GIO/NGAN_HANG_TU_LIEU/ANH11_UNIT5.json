@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 11,
+  "so": "5",
+  "ten": "Global Warming",
+  "mc": [
+    [
+      "Which of the following is a greenhouse gas?",
+      [
+        "Oxygen.",
+        "Carbon dioxide.",
+        "Nitrogen.",
+        "Hydrogen."
+      ],
+      1
+    ],
+    [
+      "The release of gas or smoke into the air is called an ______.",
+      [
+        "emission.",
+        "temperature.",
+        "climate.",
+        "energy."
+      ],
+      0
+    ],
+    [
+      "______ near the coast, they are worried about rising sea levels.",
+      [
+        "Live",
+        "Lives",
+        "Living",
+        "Lived"
+      ],
+      2
+    ],
+    [
+      "______ many years ago, the factory still produces a lot of black carbon.",
+      [
+        "Build",
+        "Building",
+        "Builds",
+        "Built"
+      ],
+      3
+    ],
+    [
+      "Coal, oil and natural gas are ______.",
+      [
+        "renewable energy.",
+        "fossil fuels.",
+        "greenhouse effects.",
+        "carbon footprints."
+      ],
+      1
+    ],
+    [
+      "To slow down global warming, we should reduce carbon ______.",
+      [
+        "temperatures.",
+        "climates.",
+        "emissions.",
+        "weathers."
+      ],
+      2
+    ]
+  ],
+  "tf": [
+    "A class makes a leaflet to persuade people to reduce black carbon emissions. The leaflet suggests using public transport, saving electricity and planting more trees. Decide whether each statement is true or false:",
+    [
+      "The leaflet aims to reduce black carbon emissions.",
+      "Using public transport is suggested in the leaflet.",
+      "Planting trees makes global warming worse.",
+      "Saving electricity can help reduce emissions."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "tf2": [
+    "Farmers in a village are learning farming methods that harm the environment less, such as using less chemical fertiliser and saving water. Decide whether each statement is true or false:",
+    [
+      "The farmers are learning more environmentally friendly methods.",
+      "Using less chemical fertiliser can reduce environmental impact.",
+      "Saving water is harmful to farming in every case.",
+      "Farming activities can affect the environment."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "What is the full name of the gas CO2?",
+      "carbon dioxide"
+    ],
+    [
+      "Complete the participle clause: ______ in a hot city, she feels the effects of global warming. (Live)",
+      "Living"
+    ]
+  ]
+}
