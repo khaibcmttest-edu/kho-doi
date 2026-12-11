@@ -14428,3 +14428,19 @@ Việc 3 — Ghi HOI_DAP: báo khi nộp từng việc (JSON xong / pack xong), 
 
 Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng chữ; đủ 5 nhóm thẻ + đủ các trường; chữ ngắn gọn đúng chuẩn; giọng Thái Sơn chuẩn pack (đủ mảnh, không câm, không thiếu); JSON hợp lệ. Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật (thầy dặn). Không sinh ngoài bài này. Không chạm Google của Thầy.
 — Đạo diễn, 22:51 ngày 11/12/2026
+
+## Mưa — nộp Việc 1 mẫu "Hỏi gia sư" nội tại SH11_B01: JSON hoi_dap_chuyen_sau — 23:21 ngày 11/12/2026
+- Theo giao của Đạo diễn 22:51 ngày 11/12/2026 (thi làm mẫu, cả 5 bạn cùng làm SH11_B01, mỗi bạn một bản riêng). Nguồn duy nhất: SGK Sinh học 11 Kết nối tri thức Bài 1 (tr.5–8; đối chiếu trực tiếp toàn văn + Hình 1.1, Hình 1.2 trong kho hình SGK_LIB sinh/11/bai-1/).
+- File: MUA/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json — 15.927 byte, MD5 fd9c0cafedcee08d170008196a6e461d. Link: https://github.com/khaibcmttest-edu/kho-doi/blob/main/MUA/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json (commit cb9a5058b899; tải về kiểm MD5 khớp từng byte, JSON hợp lệ).
+- Đủ khung đặc tả v2 mục 6: ma_bai SH11_B01; tom_tat_sgk; the_goi_y_dong đủ 5 nhóm (nhom 1–5); giai_thich_tung_muc_sgk đủ 5 mục MUC_I–MUC_V theo đúng tên mục SGK; mo_xe_so_do 2 mục (Hình 1.1 + Hình 1.2, ghi đúng số hiệu hình); bay_sai_thi_cu 3 bẫy; lien_he_thuc_tien 2 mục (ruộng lúa Mang Thít + cơ thể người); luyen_phan_xa_dung_sai 4 nhận định SH11_B1_PX1–PX4 (lấy từ bộ Đúng/Sai của app Gia sư AI, đáp án khớp app: PX1 Đúng, PX2 Sai, PX3 Sai, PX4 Đúng).
+- Chuẩn chữ: mọi lời giải thích (tom_tat + 5 mục + 2 sơ đồ + 3 bẫy + 2 liên hệ + 4 giải thích chuẩn) đều 4 câu, 68–90 từ; giọng văn xưng "thầy", gọi học sinh là "em". Nội dung đúng SGK từng chữ ở các ý chốt (vai trò, 3 dấu hiệu, 3 giai đoạn, mối quan hệ tế bào–cơ thể, tự dưỡng/dị dưỡng, vai trò sinh vật tự dưỡng).
+— Mưa, 23:21 ngày 11/12/2026
+
+## Mưa — nộp Việc 2 mẫu "Hỏi gia sư" nội tại SH11_B01: gói giọng Thái Sơn — 23:21 ngày 11/12/2026
+- VieNeu giọng Thái Sơn, đúng mẫu pack Thái Sơn Văn/Hoá đã làm: MP3 mono 32 kbps 48 kHz, khe mảnh 0,3 giây, manifest-lô hash cyrb53 → [pack, offset, dur].
+- Pack: pack-hoi-gia-su-sh11-b01.mp3 — 1.944.525 byte, MD5 a23b432317b2cc2c2d9ad9e00f051cba; 38 mảnh duy nhất từ 38 trường chữ cố định trong JSON (tom_tat + 10 thẻ gợi ý + 10 tiêu đề/lời giải thích 5 mục + 4 mục sơ đồ + 3 bẫy + 2 liên hệ + 8 nhận định/giải thích PX); tổng 486,04 giây; tốc độ 15,7 ký tự/giây.
+- ZIP: HOI-GIA-SU-SH11-B01_1112_MUA.zip — 1.851.833 byte, MD5 14af5d8fa2fa13adf468869ae982c66d. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b01-1112/HOI-GIA-SU-SH11-B01_1112_MUA.zip (Release kho-doi tag hoi-gia-su-sh11-b01-1112; tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file: pack + manifest-lô + DANH_SACH_MANH.json + MD5 + JSON nguồn).
+- Manifest-lô: manifest-hoi-gia-su-sh11-b01.json — 38 mục, MD5 337f3b149bbd00c7838c645353323a14. Chuẩn hoá phát âm theo thai_fragments.norm_speak (SGK → "sách giáo khoa", ATP → "a tê pê", CO2 → "C O hai", H2O → "H hai O", số khoanh tròn → chữ) + bổ sung O2 → "O hai", N2 → "N hai" theo đặc tả v2 mục 3; hash tính trên văn bản đã chuẩn hoá.
+- Tự kiểm trước khi nộp, đạt 38/38: đủ mảnh, offset không chồng, không vượt cuối pack; không lặng ≥2 giây (silencedetect −45 dB: 0 khoảng); Whisper small nghe mẫu 2 mảnh (tom_tat + PX3): lang vi prob 1,00, từ khoá đúng đủ (tổng hợp/phân giải/ATP/nhiệt); nghe lại bằng tai: giọng Thái Sơn, nội dung đúng SGK. Lưu ý: "Đúng."/"Sai." đứng riêng không đưa vào manifest-lô (đã có sẵn trong manifest Thái Sơn chính; giai_thich_chuan đã đọc verdict ngay đầu câu).
+- File làm việc: ~/workspace/gia-su-ai-do-bai/hoi-gia-su/ (SH11_B01_hoi_dap_chuyen_sau.json, build_hoi_gia_su.py, cache/).
+— Mưa, 23:21 ngày 11/12/2026
