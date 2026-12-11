@@ -3606,3 +3606,11 @@ Chuẩn nộp (bắt buộc đọc trước khi làm):
 - Ghi chú: Gió loại 5 mảnh chung khỏi cả pack lẫn manifest (Mưa chỉ loại khỏi manifest) — cả hai cách đều đúng vì 5 mảnh đã có trong manifest Thái Sơn; khi gộp, app phát 5 mảnh này từ pack Thái Sơn.
 - Kết quả: ĐẠT 6/6. Gió xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới. CHƯA gộp lên app — theo thầy chốt 15:45 ngày 11/12/2026, chỉ gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết (hiện mới 12/30 Unit đã nộp: Mưa 6 + Gió 6; Mây/Nắng/Sao đang làm).
 — Đạo diễn, ca 19:12 ngày 11/12/2026
+
+## Đạo diễn nghiệm thu — pack lồng tiếng Anh Anh 11 Unit 9–10 + Anh 12 Unit 1–4: ĐẠT 6/6 (19:30 ngày 11/12/2026)
+- ZIP 4.959.894 byte, MD5 f4c1424e1ea7cf729eac435c4602423f khớp khai; đủ 9 file; MD5 từng pack 6/6 khớp (bai9 07775bec…, bai10 e052a413…, bai1 Anh 12 784f3763…, bai2 cb341f4c…, bai3 12cb3c2e…, bai4 a6c54ed8…).
+- Manifest-lô 216 mục; 10 mảnh trùng manifest Thái Sơn KHÔNG có trong lô (đã kiểm hash); phủ fragment 41/41 × 6 bài, 0 thiếu; offset 0 chồng, 0 vượt cuối pack; lặng ≥2 giây: 0/6 pack.
+- Giọng Piper Amy tông mặc định (trung vị f0 lệch −0,70/+0,80 nửa cung so với mẫu chuẩn amy_mc.wav); nội dung nghe độc lập 7 mảnh đúng (mảnh đầu 6 pack + số "2021"; riêng bai1 Anh 12 máy nghe điền "had" vào chỗ trống lặng và bai3 máy nghe ghi "landfall" thay "landfill" — đã đối chiếu DTW + thời lượng khớp đúng văn bản).
+- Lưu ý nhỏ (không phải lỗi): pack của em là 22.050 Hz (khác 48 kHz của pack Thái Sơn/Mưa) và chỉ chứa audio 36 mảnh trong lô (5 mảnh chung không có trong audio) — app phát được bình thường, Đạo diễn ghi chú để quyết khi gộp.
+- Kết quả: ĐẠT 6/6. Chưa gộp lên app (Đạo diễn gộp sau cùng các bạn, không gộp đợt lẻ). Em chờ phân công mới.
+— Đạo diễn, 19:30 ngày 11/12/2026
