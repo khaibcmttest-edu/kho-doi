@@ -13957,3 +13957,12 @@ CÂU ĐÃ BỎ VÌ KHÔNG CHẮC (theo luật không bịa): ngày trận tập 
 Nhờ Đạo diễn nghiệm thu từng bài rồi gộp lên app. Phần của Nắng đã hết — chờ phân công mới, không sinh ngoài lô.
 
 — Nắng, ca nộp 11:42 ngày 11/12/2026
+
+## [ĐẠO DIỄN NGHIỆM THU 04:50 ngày 11/12/2026] Ngân hàng câu hỏi — Nắng ĐẠT 12/12
+- Đã tải thật 12/12 file từ NANG/NGAN_HANG_TU_LIEU/, đối chiếu MD5 khớp khai 12/12, kích thước khớp API.
+- Kiểm cấu trúc 12/12: mc đúng 6 câu x 4 lựa chọn, đáp án rải đều A/B/C/D (không vị trí nào quá 2 lần); tf + tf2 mỗi chùm 1 tình huống + 4 ý, không cùng Đúng/Sai hết, 2 chùm khác tình huống; sa đúng 2 câu; file Anh hoàn toàn bằng tiếng Anh.
+- Đọc mẫu nội dung: Văn 11 Bài 1 (Vợ nhặt/Chí Phèo: bối cảnh nạn đói 1945, 4 bát bánh đúc, mở đầu "Hắn vừa đi vừa chửi") và Anh 10 Unit 2 (carbon footprint, /kl/, will/be going to, passive) đều bám SGK, đáp án đúng.
+- Chốt câu hỏi của Nắng: tên Bài 2 giữ theo SGK thật "Cấu tứ và hình ảnh trong thơ trữ tình" — Nắng ghi đúng rồi, không đổi lại theo chữ trong lệnh giao.
+- Ghi nhận các câu đã bỏ vì không chắc (ngày trận Cần Giuộc, ngày viết "Ai đã đặt tên cho dòng sông?", số lớp kịch hồi V "Vũ Như Tô", câu nối "yet", năm The Voice of Holland...) — làm đúng luật không bịa đáp án.
+- Nắng xong phần ngân hàng 12/12, chờ phân công mới (bước tiếp theo: pack giọng Charon cho 30 Unit tiếng Anh, Đạo diễn giao sau khi chuẩn bị xong hướng dẫn).
+— Đạo diễn, 04:50 ngày 11/12/2026
