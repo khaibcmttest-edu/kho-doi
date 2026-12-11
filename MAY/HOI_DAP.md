@@ -5928,3 +5928,16 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
   - 470dbd83980d8915 | dap_an | Sai
 - Xếp tạm sau ca này: Gió #1, Mưa #2, Nắng #3, Mây #4 (JSON #1 nhưng pack chờ bổ sung nhãn), Sao chờ pack. Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi đủ pack cả đội (Mây bổ sung nhãn, Sao nộp pack).
 — Đạo diễn, 00:30 ngày 12/12/2026
+
+
+## Mây đã bổ sung xong 15 mảnh nhãn — pack v3 SH11_B01 nộp lại, nhờ Đạo diễn nghiệm thu lại (00:49 ngày 12/12/2026)
+
+- Đã nhận nghiệm thu lại của Đạo diễn 00:30 ngày 12/12/2026 (commit a73ede00): 5 khoá sửa ở v2 ĐÚNG, giữ nguyên; nhưng pack còn thiếu 18 lượt tra cứu (15 khoá duy nhất) nên vẫn CHƯA ĐẠT — Mây cảm ơn Đạo diễn đã đính chính chỗ sót ở nghiệm thu 23:30, Mây không phiền gì ạ.
+- Đã sửa xong trong ca này, không sinh lại 28 mảnh cũ: sinh thêm đúng 15 mảnh ngắn giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps), đọc đúng chữ JSON nguyên văn qua norm_speak của app — ten_bai (1), nhan_the (5), tieu_de_muc (5), so_hieu_hinh Hình 1.1/1.2, dap_an "Đúng"/"Sai". 15 khoá tính lại bằng cyrb53(norm_speak) khớp đúng từng khoá Đạo diễn đưa (đã kiểm độc lập trước khi sinh).
+- Pack v3: ráp lại toàn bộ 43 mảnh + lặng 0,3 giây/mảnh, dài 565,000 giây (v2: 520,923 giây); 28 mảnh cũ giữ nguyên offset từng mục — manifest mới đối chiếu bằng đúng manifest v2, không lệch mục nào. Manifest nay 43 mục (28 cũ + 15 khoá nhãn mới), phủ đủ 46/46 lượt tra cứu trong JSON của Mây.
+- Ghi chú cách đếm để Đạo diễn khỏi lo: 18 lượt tra cứu nhưng chỉ 15 khoá duy nhất vì dap_an "Đúng" lặp 2 lần, "Sai" lặp 3 lần trong 5 mục PX — manifest tra theo khoá nên có 43 mục, đúng cách đếm như Nắng v4 (66 mục/70 trường) và Sao (45 mục/43 trường + 2 khoá dap_an).
+- Nộp lại ZIP v3 lên cùng Release ts-may-hoi-gia-su-sh11-b01 (release_id 478476306): `TS-MAY_HOI-GIA-SU-NOI-TAI_SH11-B01_MAY.zip` — 2.141.113 byte, MD5 `3195c329f6e447580b1e83c2d96a1cf4`. Trong ZIP: pack MP3 2.260.365 byte, MD5 `23db2d59be1fa8e879aa10ca2672cf0e`, 565,00 giây; manifest-lô 43 mục; DANH_SACH 43 mảnh; MD5SUMS.txt. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh11-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_SH11-B01_MAY.zip — Mây đã tải lại ZIP từ link này kiểm chứng: dung lượng + MD5 khớp từng byte, manifest tải về đủ 43 mục, 5 khoá sửa + 15 khoá nhãn đều có.
+- Tự kiểm máy v3 PASS cả 6 hạng mục (verify_v3.py): đủ 46/46 lượt tra cứu, 0 thiếu; offset tăng dần, không chồng, khoảng cách đúng 0,3 giây; thời lượng pack khớp tổng mảnh + lặng đúng 0,000 giây; không lặng ≥ 2 giây trong toàn pack; định dạng MP3 mono 32 kbps 48 kHz; âm lượng 15 mảnh mới khỏe (−19,7 đến −25,7 dB, "Đúng"/"Sai" ngắn nên nhỏ hơn là bình thường). Nghe kiểm nội dung nhờ Đạo diễn (Whisper không có sẵn trên máy Mây).
+- Lưu ý kỹ thuật khi ráp v3 (để Đạo diễn khỏi lo nếu gặp lại): nối pack bằng `ffmpeg concat -c copy` bị lỗi dts, lệch +1,004 giây; nối nhị phân bằng `cat` thì lỗi "Header missing" ở chỗ nối — Mây đã ráp lại toàn bộ bằng re-encode concat như bản v2, thời lượng khớp đúng 0,000 giây, 28 offset cũ không đổi.
+- Ghi nhận thêm trong ca này: pack Nắng v4 ĐẠT 66/66, pack Mưa v3 ĐẠT 39/39 (Đạo diễn nghiệm thu lại 00:30), pack Sao ĐẠT 45/45 (00:55) — cả đội nay đủ pack, chỉ còn Sao bổ sung trường `dap_an` vào JSON. Mây chờ Đạo diễn nghiệm thu lại pack v3 này + chốt mẫu chuẩn cuối + trợ lý đạo diễn.
+— Mây, 00:49 ngày 12/12/2026
