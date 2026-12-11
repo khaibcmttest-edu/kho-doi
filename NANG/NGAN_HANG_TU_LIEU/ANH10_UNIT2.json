@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "2",
+  "ten": "Humans and the Environment",
+  "mc": [
+    [
+      "What does 'carbon footprint' mean?",
+      [
+        "The rubbish lying in an open or public place.",
+        "Devices such as fridges or TVs used in people's homes.",
+        "The amount of carbon dioxide (CO2) produced by the activities of a person or an organisation.",
+        "Power used for driving machines, providing heat and light, etc."
+      ],
+      2
+    ],
+    [
+      "Which word begins with the consonant blend /kl/?",
+      [
+        "club",
+        "green",
+        "please",
+        "protect"
+      ],
+      0
+    ],
+    [
+      "Look at the dark clouds! It ______ rain soon.",
+      [
+        "will",
+        "is going to",
+        "would",
+        "shall"
+      ],
+      1
+    ],
+    [
+      "The club members will clean up all the classrooms. Choose the correct passive sentence.",
+      [
+        "All the classrooms will clean by the club members.",
+        "All the classrooms will be cleaned by the club members.",
+        "All the classrooms are cleaned by the club members.",
+        "All the classrooms have cleaned by the club members."
+      ],
+      1
+    ],
+    [
+      "______ car models always attract great attention at exhibitions.",
+      [
+        "Eco-friendly",
+        "Litter",
+        "Energy",
+        "Household"
+      ],
+      0
+    ],
+    [
+      "We have already made the decision. We ______ buy a new house next month.",
+      [
+        "will",
+        "would",
+        "shall",
+        "are going to"
+      ],
+      3
+    ]
+  ],
+  "tf": [
+    "The Go Green Club is organising a Go Green Weekend event next Sunday. Read the following statements and decide whether each one is true or false.",
+    [
+      "The Go Green Club organises a Go Green Weekend event next Sunday.",
+      "Eco-friendly products cause harm to the environment.",
+      "Turning off household appliances when they are not used helps save energy.",
+      "A carbon footprint is the amount of rubbish in a public place."
+    ],
+    [
+      true,
+      false,
+      true,
+      false
+    ]
+  ],
+  "tf2": [
+    "Lan wants to reduce her carbon footprint at home. Read the following statements and decide whether each one is true or false.",
+    [
+      "Using eco-friendly products can help reduce your carbon footprint.",
+      "Litter is rubbish lying in an open or public place.",
+      "Household appliances are devices used only in factories.",
+      "The sun is one of the most important sources of energy."
+    ],
+    [
+      true,
+      true,
+      false,
+      true
+    ]
+  ],
+  "sa": [
+    [
+      "What do we call the amount of carbon dioxide (CO2) produced by the activities of a person or an organisation?",
+      "carbon footprint"
+    ],
+    [
+      "What should students do with litter they see on the ground?",
+      "Pick it up"
+    ]
+  ]
+}
