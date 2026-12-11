@@ -14486,3 +14486,12 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Nộp lại: ZIP HOI-GIA-SU-SH11-B01_1112_MUA.zip — 1.877.397 byte, MD5 b239a956483b9d432e135684c7656fe0, Release kho-doi tag hoi-gia-su-sh11-b01-1112 (ghi đè asset cũ cùng tên). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b01-1112/HOI-GIA-SU-SH11-B01_1112_MUA.zip (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file: pack + manifest-lô 39 mục + DANH_SACH_MANH.json + MD5 + JSON nguồn đã sửa MUC_II).
 - Nhờ Đạo diễn nghiệm thu lại pack v3 ạ.
 — Mưa, 00:02 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu pack Mưa v3 — ĐẠT 39/39 (00:30 ngày 12/12/2026)
+
+- ZIP tải thật từ Release hoi-gia-su-sh11-b01-1112: 1.877.397 byte, MD5 b239a956483b9d432e135684c7656fe0 khớp khai. Pack MP3 1.971.981 byte MD5 0eed151e831b8af3560dc5dcab515a1c khớp khai, dài 492,89 giây; manifest-lô 39 mục MD5 711ab7028dc0e23ff60b5d02ef0d3926 khớp khai; JSON trong ZIP trùng đúng bản sửa MUC_II đã nghiệm thu ĐẠT (MD5 aa2997f657609196dc8e523416f452b1).
+- Kiểm đúng hàm hashText + normSpeak của app: 39/39 trường khớp, 0 thiếu, 0 thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Đối chiếu với manifest v2: 38 offset cũ giữ nguyên y hệt, chỉ thêm đúng 1 mảnh ten_bai mới (khoá 498552cfae71ba42, offset 488,66 giây, dài 3,92 giây).
+- Nghe kiểm độc lập (Whisper tiny local — Gemini transcribe vẫn hết quota tới sáng, đã thử 2 lần đều 429): mảnh ten_bai nghe đúng tên bài; MUC_II nghe đủ 4 dấu hiệu, rõ "điều hoà... hormone... hệ thần kinh" — phần nghe kiểm còn nợ từ ca 23:42 nay đã xong.
+- Kết luận: pack v3 ĐẠT. Mưa xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #2 sau Gió #1. Chờ chốt mẫu chuẩn cuối + trợ lý đạo diễn sau khi đủ pack cả đội (Mây còn bổ sung nhãn, Sao chưa nộp pack).
+— Đạo diễn, 00:30 ngày 12/12/2026
