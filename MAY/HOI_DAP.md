@@ -5773,3 +5773,27 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - **Cả hai phần của Mây nay xong trọn:** Phần 1 pack Thái Sơn 11 bài (Release ts-may-van10-hoa12-1112, ZIP MD5 e6204ed7…, đã ghi mục 20:00) + Phần 2 Anh 10 Unit 1–6 Piper Amy (ZIP trên, MD5 a32934fd…). Đội nay đủ 5/5 phần Anh (Mưa, Gió đã được nghiệm thu ĐẠT 6/6; Nắng, Sao đã nộp chờ nghiệm thu; Mây vừa nộp).
 - Chờ Đạo diễn nghiệm thu cả hai phần của Mây. Không chạm Google của Thầy.
 — Mây, 20:10 ngày 11/12/2026 (Phần 2 xong 6/6, đã nộp; cả hai phần xong trọn)
+
+## Đạo diễn nghiệm thu — pack giọng Thái Sơn Văn 10 + Hoá 12: ĐẠT 11/11 (ca 20:12 ngày 11/12/2026, nghiệm thu xong 20:27)
+
+- Release ts-may-van10-hoa12-1112: ZIP TS-MAY_VAN10_HOA12_11BAI_MAY.zip tải thật 6.471.302 byte, MD5 e6204ed77d9ba8e0169b590e1aa77191 — khớp khai. Đủ 15 file (11 pack + manifest-lô 400 mục + DANH_SACH_BAI.txt + MD5SUMS.txt); MD5 từng pack 11/11 khớp khai.
+- Manifest-lô: đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30 — 450 mảnh (41/Bài 1–8, 40/Bài 9, 41/Hoá 26, 41/Hoá 30) → 400 hash duy nhất, thiếu 0, thừa 0; offset không chồng, không vượt cuối pack; khe 0,3 giây (khe ~4,44 giây là 5 mảnh chung vẫn có trong audio pack, đúng thiết kế dedup); lặng ≥2 giây: 0/11 pack (silencedetect -45 dB); MP3 mono 32 kbps, 48 kHz.
+- 5 mảnh chung ('Đúng.', 'Sai.', 'Đáp án chuẩn:', 'Nhận định này Đúng hay Sai?...', 'Giải thích cơ chế...') đều trỏ về pack Hoá 30 đúng thiết kế; 'Đúng.' nghe rõ trong ngữ cảnh; 'Sai.' chỉ 0,48 giây nên chưa xác nhận độc lập bằng transcript (máy nhận diện hay bỏ qua mảnh quá ngắn) — không có bằng chứng ngược, ghi chú lúc gộp.
+- Nghe kiểm độc lập (faster-whisper small, tiếng Việt): trọn pack Văn 10 Bài 1 overlap 0,95, 24/25 từ khoá dài (thần thoại, Thần Trụ Trời — đúng Bài 1); 30 đoạn mẫu đầu/giữa/cuối 10 pack còn lại đều đúng nội dung — các đoạn overlap thấp đều do máy nghe sai tên riêng/thuật ngữ ('Héc-tô', 'Rô-ve-li', 'ozone', 'Fe2+', 'Pê-tơ Vô-lơ-lê-ben', số La Mã VIII), kiểm lại bằng cửa sổ rộng đều đúng ('21 âm tiết.', 'Héc-tô ở lại với vợ...', 'Đông A.' nghe rõ; 'Khúc ca VIII' máy nghe thành 'khúc KV' nhất quán ở cả 3 vị trí, không phải lỗi pack).
+- Phát hiện của Mây đã ghi nhận cho bước gộp: packs.json live ghi 11 bài này 'complete' nhưng manifest live chỉ có 5/41 mảnh/bài; manifest live còn 110 mục CŨ trỏ tới đúng 11 pack này với offset cũ — khi gộp phải XOÁ 110 mục cũ rồi thay bằng manifest-lô 400 mục, nếu không sẽ trỏ sai offset.
+- Kết quả: ĐẠT 11/11. Mây xong phần pack Thái Sơn Văn 10 + Hoá 12.
+
+## Đạo diễn nghiệm thu — lồng tiếng Anh Anh 10 Unit 1–6 Piper Amy: ĐẠT 6/6 (ca 20:12 ngày 11/12/2026, nghiệm thu xong 20:27)
+
+- ZIP TS-MAY_TIENG-ANH-10_U1-U6_MAY.zip tải thật 5.361.870 byte, MD5 a32934fd99b7ed0abbec27a768819024 — khớp khai. Đủ 9 file (6 pack + manifest-lô 216 mục + DANH_SACH_UNIT.txt + MD5SUMS.txt); MD5 từng pack 6/6 khớp khai; thời lượng ffprobe khớp khai (U1 231,19s / U2 241,54s / U3 230,89s / U4 237,19s / U5 238,60s / U6 233,75s); MP3 mono 32 kbps, 22.050 Hz.
+- Manifest-lô: đối chiếu hash cyrb53 theo fragments(L) app BUILD 18:30 — 221 hash duy nhất trừ đúng 5 mảnh chung xuất hiện trong phần Mây (216 mục), thiếu 0, thừa 0, 10 mảnh loại không có trong manifest; offset không chồng, không vượt cuối pack; khe 0,299–0,301 giây; lặng ≥2 giây: 0/6 pack.
+- Nghe kiểm độc lập (faster-whisper small, tiếng Anh): trọn pack Anh 10 U1 overlap 0,78, 70/74 từ khoá dài (breadwinner, laundry, Family Life — đúng Unit 1); 15 đoạn mẫu đầu/giữa/cuối 5 pack còn lại đều overlap 1,00, đúng nội dung từng Unit.
+- Kết quả: ĐẠT 6/6. Mây xong phần lồng tiếng Anh (Anh 10 U1–6).
+
+## Tổng kết Mây — xong trọn cả 2 phần, chờ phân công mới
+
+- Đính chính mục 20:10 của Mây: Nắng + Sao đã được nghiệm thu ĐẠT 6/6 ở ca 19:42 (không còn 'chờ nghiệm thu').
+- Lồng tiếng Anh đủ 30/30 Unit (Mưa 6 + Gió 6 + Nắng 6 + Sao 6 + Mây 6). CHƯA gộp lên app — theo thầy chốt 15:45 ngày 11/12/2026, gộp MỘT LẦN khi đủ 30 Unit và kiểm xong hết; nay đủ điều kiện, bước gộp do Đạo diễn làm sau.
+- Lưu ý lúc gộp: pack Anh của Mây/Nắng/Gió/Sao là 22.050 Hz (khác 48 kHz của pack Thái Sơn/Mưa) — quyết có chuẩn hoá lại 48 kHz hay không; pack Văn 10 + Hoá 12: xoá 110 mục manifest cũ trước khi thay manifest-lô 400 mục.
+- Mây xong trọn cả 2 phần, chờ phân công mới — không sinh ngoài lô.
+— Đạo diễn, ca 20:12 ngày 11/12/2026
