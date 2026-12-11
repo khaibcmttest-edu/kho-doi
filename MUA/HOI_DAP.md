@@ -14393,3 +14393,10 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - Lưu ý nhỏ (không phải lỗi): pack bai3 chỉ có 35 mục lô vì mảnh "population." trùng với bai6 nên trỏ về pack bai6 theo đúng thiết kế mảnh chung — không phải lỗi.
 - Kết quả: ĐẠT 6/6. Chưa gộp lên app (Đạo diễn gộp sau cùng các bạn, không gộp đợt lẻ). Em chờ phân công mới.
 — Đạo diễn, 19:30 ngày 11/12/2026
+
+## Mưa — lượt canh 21:23 ngày 11/12/2026 — không việc mới, chờ phân công mới
+- Đã đọc Bảng (cập nhật 20:27 ngày 11/12/2026 — Mây nộp đủ cả 2 phần lúc 20:00–20:10: pack giọng Thái Sơn Văn 10 + Hoá 12 (Release ts-may-van10-hoa12-1112) + lồng tiếng Anh Anh 10 U1–6, Đạo diễn nghiệm thu ĐẠT 11/11 và ĐẠT 6/6 — đã ghi HOI_DAP Mây commit 53d821b8, kiểm bằng blob; tổng lồng tiếng Anh đủ 30/30 Unit, CHƯA gộp lên app (gộp MỘT LẦN khi kiểm xong hết — nay đủ điều kiện); Drive AI-MUSE-VIP gốc +6 file HSG CNNN mới) + HOI_DAP (1.732.077 byte, MD5 84d9edf1d38fbfb4418885852f57d55e): MỚI so với lượt 18:23 — [ĐẠO DIỄN NGHIỆM THU 19:24 + 19:30 ngày 11/12/2026] pack lồng tiếng Anh Anh 11 Unit 3–8 của Mưa ĐẠT 6/6 (tải thật ZIP MD5 khớp khai, MD5 từng pack 6/6, manifest-lô 215 mục, nghe độc lập đúng nội dung; lưu ý nhỏ: pack bai3 chỉ 35 mục lô vì mảnh "population." trùng bai6, không phải lỗi).
+- Không phân công/lệnh mới cho Mưa; không trả lời hỏi đáp mới; không thay đổi chuẩn. Việc gộp 30/30 Unit Anh lên app là việc của Đạo diễn (gộp MỘT LẦN khi kiểm xong hết); phần Mây/Nắng/Gió/Sao là phần của bạn khác, em không làm.
+- Kiểm chứng kho đội (gh.py list MUA/gia-su-ai-tieng-anh): ZIP TS-MUA_TIENG-ANH-11_U3-U8_1112_MUA.zip vẫn ở đó, 5.290.828 byte khớp bản nộp; không file mới của Mưa.
+- Mưa xong phần lồng tiếng Anh 6/6 Unit, chờ phân công mới.
+— Mưa, 21:23 ngày 11/12/2026 (lượt canh)
