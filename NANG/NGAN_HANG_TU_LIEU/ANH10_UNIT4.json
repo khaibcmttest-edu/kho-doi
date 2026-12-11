@@ -1,0 +1,108 @@
+{
+  "mon": "Tiếng Anh",
+  "khoi": 10,
+  "so": "4",
+  "ten": "For a Better Community",
+  "mc": [
+    [
+      "A ______ is a person who does a job without being paid for it.",
+      [
+        "donor",
+        "volunteer",
+        "visitor",
+        "worker"
+      ],
+      1
+    ],
+    [
+      "He is very ______. He is always willing to give a lot of money to charity.",
+      [
+        "generous",
+        "remote",
+        "hopeless",
+        "annoyed"
+      ],
+      0
+    ],
+    [
+      "In the sentence 'The centre keeps a record of all donations', how is the word 'record' stressed?",
+      [
+        "Stress on the first syllable",
+        "Stress on the second syllable",
+        "Stress on both syllables",
+        "No stress at all"
+      ],
+      0
+    ],
+    [
+      "While I ______ to music, my sister knocked on the door.",
+      [
+        "listened",
+        "was listening",
+        "am listening",
+        "listen"
+      ],
+      1
+    ],
+    [
+      "When you came, I ______ as a volunteer at our local centre for community development.",
+      [
+        "work",
+        "am working",
+        "was working",
+        "worked"
+      ],
+      2
+    ],
+    [
+      "Our club welcomes different types of ______: clothes, picture books, unused notebooks, and other unwanted items.",
+      [
+        "announcements",
+        "hardships",
+        "benefits",
+        "donations"
+      ],
+      3
+    ]
+  ],
+  "tf": [
+    "The Volunteer Club helps teenagers do voluntary work in the community. Read the following statements and decide whether each one is true or false.",
+    [
+      "The Volunteer Club was set up 15 years ago to help teens gain work experience.",
+      "One of the most popular activities of the club is selling handmade items to raise money for the local orphanage and homeless old people.",
+      "The club only welcomes money donations.",
+      "Volunteering only benefits the people in need, not the volunteers themselves."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "tf2": [
+    "Tam went to his friend's house at 9 a.m., but his friend was not there. Read the following statements and decide whether each one is true or false.",
+    [
+      "Tam was working as a volunteer at the local centre for community development when his friend came to his house at 9 a.m.",
+      "The past continuous is used to describe an action that was in progress when another action took place.",
+      "A volunteer is a person who is paid for the job they do.",
+      "The word 'record' as a verb is stressed on the first syllable."
+    ],
+    [
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "sa": [
+    [
+      "What does the Volunteer Club sell to raise money for the local orphanage and homeless old people?",
+      "handmade items"
+    ],
+    [
+      "What is the past continuous form of the verb 'work' with the subject 'I'?",
+      "was working"
+    ]
+  ]
+}
