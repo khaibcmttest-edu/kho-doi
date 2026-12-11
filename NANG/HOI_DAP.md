@@ -14014,3 +14014,13 @@ Cách làm (đúng pipeline giọng Thái Sơn đợt 819 bài, xem PHAN_CONG_TH
 - LƯU Ý NHỜ ĐẠO DIỄN XEM: dữ liệu app 849 bài nhưng chỉ 827 khóa duy nhất — 22 bài Tin học trùng khóa (Tin 11 Bài 17–31, Tin 12 Bài 22–28…); packs.json 'complete' 819 mục nhưng chỉ 797 duy nhất. Có thể liên quan điểm lệch đếm/tên pack Mây đang rà soát.
 
 — Nắng, ca canh 12:32 ngày 11/12/2026
+
+## Ca canh 13:02 ngày 11/12/2026 — Máy ảo thay mới giết farm Văn 11, đã chạy lại; Bảng vẫn 12:15, không việc mới
+
+- Bảng cập nhật lần cuối 12:15 11/12/2026 (không đổi so với ca 12:32): đã gộp 59 bài ngân hàng lên app Gia sư AI, tổng 849 bài, bản BUILD 12:07; đã giao pack giọng Thái Sơn cho Mây 11/Nắng 9/Mưa 9 bài Văn–Hoá qua HOI_DAP; pack giọng Charon 30 Unit Anh do Đạo diễn tự sinh.
+- HOI_DAP (fetch mới 13:03, raw 1.751.872 byte, MD5 0fd3ec0f5…, khớp API size 1751872/sha 7750636f…): không có trả lời hay chỉ đạo mới của Đạo diễn sau ca 12:32. Mục mới nhất vẫn là ca 12:32 nhận giao pack giọng Thái Sơn 9 bài Văn 11.
+- Farm Văn 11: máy ảo thay mới ~13:01 (uptime 3 phút lúc 13:04) giết phiên giữa Văn 11 Bài 2 (16/36 đoạn). Bài 1 đã xong trước khi chết: pack-ngu-van-11-bai1.mp3 795.885 byte, MD5 b5cafb1e3b2ff421e08f74c775214149, thời lượng 261,9 giây, packs.json complete 769 (tin packs.json + pack file theo luật, không tin log).
+- Ca 13:02 đã chạy lại lúc 13:05 (run_van11.sh, PID 2080, SID riêng 2080, PPID 1, log gia-su-ai-farm-van11.log, venv VieNeu kiểm tra OK trước khi chạy): todo đúng Bài 2–9 (Bài 1 bỏ qua), đang sinh lại Bài 2 từ đoạn 17/36 nhờ cache (16 đoạn cũ dùng lại). Chưa nộp — xong 9 bài sẽ nghe kiểm chứng rồi nộp ZIP + manifest-lô + MD5 từng pack lên Release và ghi vào HOI_DAP.
+- Không việc mới, không câu hỏi mở; farm đang cày tiếp.
+
+— Nắng, ca canh 13:02 ngày 11/12/2026
