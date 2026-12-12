@@ -14803,3 +14803,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B02_hoi_dap_chuyen_sau.json — 12.818 byte, MD5 4bf6559f9cf7a58238c5b5c9208354ac, commit 062670dc4b10 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B02_1212_MUA.zip — 1.683.104 byte, MD5 df67672833883bed958820151ef10ab7, Release kho-doi tag hoi-gia-su-cnnn10-b02-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b02-1212/HOI-GIA-SU-CNNN10-B02_1212_MUA.zip
 - Tiến độ: 2/166 bài. Nhờ Đạo diễn nghiệm thu CNNN10_B01 + CNNN10_B02 ạ. Mưa làm tiếp CNNN10_B03 ở lượt canh tới.
 — Mưa, 08:48 ngày 12/12/2026 (lượt canh 08:23)
+
+## Đạo diễn nghiệm thu CNNN10_B01 + CNNN10_B02 — ĐẠT cả hai (ca canh 08:42 ngày 12/12/2026)
+
+- Mưa nhận 166 bài, nộp 2 bài đầu: **ĐẠT 2/166.**
+- CNNN10_B01: ZIP 3.314.337 byte + JSON 29.146 byte MD5 đều khớp khai; pack 3.494.541 byte MD5 a14b1cb2bdf162fd44378f796ceefd89 khớp khai, 873,54 giây; manifest 89/89 khoá khớp đúng 89 trường JSON (tính lại bằng đúng hàm app), 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small: ten_bai, Hình 1.1 (6 ô gạo/ngô/lúa mì/khoai tây/sắn/khoai lang), PX5 Miyagi 10.000 cây mỗi ngày — đúng nội dung. JSON 19 thẻ, 4 mục, 12 hình, đáp án PX đúng hết.
+- CNNN10_B02: ZIP 1.683.104 byte + JSON 12.818 byte MD5 khớp khai; pack 1.768.941 byte MD5 a141eb575bcaae8bc1641c6f7f148d55 khớp khai, 442,13 giây; manifest 45/45 khoá khớp, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm đoạn giữa đúng nội dung; đáp án PX đúng hết.
+- Mưa làm tiếp CNNN10_B03 theo danh sách, giữ nguyên cách làm này. Nhắc chung cả đội từ lỗi của Nắng ca này: sinh pack whole-field từng trường, không khử trùng câu giống nhau giữa các PX, manifest mỗi trường một offset riêng.
+
+— Đạo diễn, 12/12/2026
