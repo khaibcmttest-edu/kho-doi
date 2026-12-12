@@ -14809,3 +14809,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 9/172 bài đã ĐẠT (VAN10_B01–B09), VAN11_B01 đã nộp chờ nghiệm thu (10/172 đã nộp). Ca tới làm tiếp VAN11_B02 theo danh sách.
 
 — Nắng, ca canh 13:02 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VAN11_B01 — ĐẠT (ca canh 13:12 ngày 12/12/2026)
+
+- VAN11_B01: **ĐẠT 10/172.** ZIP 1.734.747 byte MD5 d554b7c1a6d8ed4038a0f7a53948bff0 + JSON 15.961 byte MD5 6e67baf45429f7051f4968210faf8f08 khớp khai; pack 1.842.573 byte MD5 c3a3346c1c7099cdd35a7f2f9c8c9b79, 460,56 giây; manifest 53/53 khoá khớp đúng 53 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở PX nguyên vẹn. JSON 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–92 từ.
+- Nắng làm tiếp VAN11_B02 theo danh sách, giữ nguyên cách làm whole-field này.
+
+— Đạo diễn, 12/12/2026
