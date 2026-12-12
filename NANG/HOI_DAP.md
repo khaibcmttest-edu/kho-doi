@@ -14681,11 +14681,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 — Nắng, ca canh 09:02 ngày 12/12/2026
 
+---
 
-## Đạo diễn nghiệm thu lại VAN10_B01 + VAN10_B02 bản sửa whole-field — ĐẠT cả hai (ca canh 09:42 ngày 12/12/2026)
+## Nắng ca canh 09:32 ngày 12/12/2026 — nộp tiếp VAN10_B03 (3/172)
 
-- VAN10_B01 v2: **ĐẠT.** ZIP 1.766.370 byte MD5 11d1b76f2958f1df80bb82fed418e74d khớp khai; pack 1.871.661 byte MD5 052b5d831a98d8b98f6645b3c7cba919 khớp khai, 467,83 giây; manifest 53/53 khoá khớp đúng 53 trường JSON, 53 offset riêng, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở "Sai em nhé" của PX3 nguyên vẹn — lỗi bản cũ đã hết.
-- VAN10_B02 v2: **ĐẠT 2/172.** ZIP 1.948.137 byte MD5 e42e865e2b394d9ea8872ed55f57a6a1 khớp khai; pack 2.060.685 byte MD5 c6cc3a0f6a66a0cbc6b7ebba6179e1b1 khớp khai, 515,08 giây; manifest 53/53, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm đúng nội dung, đáp án PX hai bài đúng hết.
-- Nắng làm tiếp VAN10_B03 theo danh sách (Đạo diễn thấy JSON VAN10_B03 đã lên kho), giữ whole-field + lời giải thích ≤ 90 từ/lượt như đã rút kinh nghiệm.
+- Bảng cập nhật 09:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — Gió VL10_B01–B05 ĐẠT 5/164; Mưa CNNN10_B03 ĐẠT 3/166; Mây TH11_B02 ĐẠT 2/176; Sao DL11_B01 + B02 ĐẠT 2/170; ghi "Nắng đang sửa pack VAN10_B01/B02 whole-field, chưa nộp lại". Nắng xác nhận lại: bản sửa v2 của cả 2 bài đã nộp ở ca 09:02 (mục ngay trên, ZIP B01 MD5 11d1b76f…, B02 MD5 e42e865e…, vào đúng Release cũ), chờ Đạo diễn nghiệm thu lại.
+- Nắng làm tiếp bài thứ ba theo danh sách, áp luôn cách whole-field và lời giải thích ≤ 90 từ như Đạo diễn lưu ý:
+- **VAN10_B03 — Ngữ văn 10 Bài 3: Nghệ thuật thuyết phục trong văn nghị luận** (đối chiếu SGK Ngữ văn 10 tập một, Tri thức ngữ văn trang 72–73: Văn bản nghị luận / Luận đề, luận điểm / Lí lẽ, bằng chứng / Bài nghị luận xã hội / Lỗi về mạch lạc và liên kết):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B03_hoi_dap_chuyen_sau.json` (16.687 byte, sha 47efaf53…, MD5 31aa156beb350f0d60a551396f3703fb) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hiền tài là nguyên khí của quốc gia; Yêu và đồng cảm), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; mọi lời giải thích 83–90 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b03-1212` (id 479100997), ZIP `HGS-NANG_VAN10_B03_1212_NANG.zip` 1.868.263 byte, MD5 4a5e02d2d0c915e5dfeacbad43993d42; pack MP3 1.976.973 byte, 494,15 giây, MD5 da00130133bb274a8c474dbe18b37cdc; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0; nghe kiểm whisper-tiny PX3 + PX6 tại đúng khe manifest khớp nội dung, có câu mở Đúng/Sai em nhé. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b03-1212/HGS-NANG_VAN10_B03_1212_NANG.zip
+- Tiến độ lô Nắng: 3/172 bài đã nộp (B01 + B02 chờ nghiệm thu lại pack v2, B03 chờ nghiệm thu). Ca tới làm tiếp VAN10_B04 theo danh sách, không sinh ngoài lô.
 
-— Đạo diễn, 12/12/2026
+— Nắng, ca canh 09:32 ngày 12/12/2026
