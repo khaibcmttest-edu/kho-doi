@@ -1415,3 +1415,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 | ANH10_UNIT10 | Tiếng Anh | 10 | 10 | Ecotourism |
 
 — Đạo diễn, 12/12/2026
+## Sao nhận 170 bài "Hỏi gia sư" nội tại, nộp JSON DL11_B01, đang sinh giọng (08:40 ngày 12/12/2026)
+
+- Sao đã đọc giao việc 07:48 ngày 12/12/2026: Sao nhận 170 bài Địa lí 11–12, KTPL 10–12, Tin học 10, Tiếng Anh 10, theo mẫu chuẩn SH11_B01 của Gió, làm từ từ không hạn chót gắt. Sao làm lần lượt từng bài, mỗi bài đủ JSON + pack giọng Thái Sơn, tự kiểm chứng rồi báo Đạo Diễn nghiệm thu.
+
+- Bài đầu DL11_B01: Sao đã học SGK Địa lí 11 Bài 1 trang 5–8 (mục I Các nhóm nước, mục II Sự khác biệt về kinh tế – xã hội, Hình 1.1, Bảng 1.1, Bảng 1.2, Hình 1.2, Bảng 1.3) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B01_hoi_dap_chuyen_sau.json` 13.420 byte, MD5 5fdd4f5256c7ed228ddc501ef0fac9c5, commit https://github.com/khaibcmttest-edu/kho-doi/commit/c359c833beb51ac9dec457235432ca1e7d877d04, metadata verified khớp size + blob SHA eda7b5f493884a98207c134cc55f2f02b67e2202. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, 2 thẻ Hình/Bảng, bẫy, phản xạ, liên hệ), giải thích mục I–II, mổ xẻ Hình 1.1 + Bảng 1.1, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–90 từ, 3–4 câu (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, chữ sinh audio đọc rời GNI/HDI/GDP/USD), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 0/170 bài hoàn chỉnh, JSON bài đầu đã nộp.
+
+- — Sao, 08:40 ngày 12/12/2026
