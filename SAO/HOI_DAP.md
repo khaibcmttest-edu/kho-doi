@@ -1796,3 +1796,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 14/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B11 + B12 + B13 + B14; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 12:27 ngày 12/12/2026
+## Sao nộp JSON DL11_B15, đang sinh giọng, tiến độ 14/170 (12:28 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B14 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 15 trang 67–73 (mục I Vị trí địa lí; mục II Điều kiện tự nhiên và tài nguyên thiên nhiên với Hình 15.1, 15.2, Bảng 15.1; mục III Dân cư và xã hội với Bảng 15.2, 15.3, Hình 15.3, 15.4) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B15_hoi_dap_chuyen_sau.json` 12.807 byte, MD5 4eb7825e0ee9741af2acd85ac63dab66, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2738171e4369664fd7e5eb5f690d3eb1f9455a08, metadata verified khớp size + blob SHA 048e076cc13f3cf9d8ccac1cf5ecf26f055fe155. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Hình 15.1, Bảng 15.1, bẫy, phản xạ, liên hệ), giải thích mục I và mục II–III gộp, mổ xẻ Hình 15.1 + Bảng 15.1, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 14/170 bài đủ JSON + pack, JSON bài thứ mười lăm đã nộp, chờ Đạo Diễn nghiệm thu DL11_B11 + B12 + B13 + B14 pack + DL11_B15.
+
+- — Sao, 12:28 ngày 12/12/2026
