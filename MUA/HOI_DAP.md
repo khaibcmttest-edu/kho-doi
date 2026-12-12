@@ -14786,3 +14786,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 | SH12_B35 | Sinh học | 12 | 35 | Dự Án: Tìm Hiểu Thực Trạng Bảo Tồn Sinh Thái Tại Địa Phương Và Đề Xuất Giải Pháp Bảo Tồn |
 
 — Đạo diễn, 12/12/2026
+
+
+## Mưa — nộp bài 1/166 "Hỏi gia sư" nội tại CNNN10_B01 — 08:35 ngày 12/12/2026
+- Nhận việc mới của Đạo diễn 07:48 ngày 12/12/2026: Thầy chốt lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn; Mưa nhận 166 bài CNNN 10–12 + Sinh học 10–12, làm từ từ, không hạn chót gắt. Đã đọc Bảng (cập nhật lần cuối 01:15 ngày 12/12/2026 — chưa ghi việc này, việc ghi Bảng là của Đạo diễn) + HOI_DAP (1.787.128 byte, MD5 0f69f7dd7148968c556a60e0556e6c56).
+- Bài đầu tiên CNNN10_B01 "Giới thiệu về trồng trọt": JSON theo đúng mẫu Gió (the_goi_y 19 thẻ: nhóm 1 = 4 mục, nhóm 2 = 12 hình Hình 1.1–1.12; 4 mục MUC_I–IV; mo_xe 12 hình; 3 bẫy; 2 liên hệ; 6 Đúng/Sai CNNN10_B1_PX1–PX6). Nguồn SGK CNNN 10 Kết nối tri thức Bài 1 (tr.6–13), đối chiếu 2 nguồn web + soi đủ 18 hình SGK_LIB cnnn/10/bai-1: Hình 1.1 sản phẩm, 1.2 kim ngạch xuất khẩu, 1.3 thủy canh, 1.4 tự động hóa, 1.5 cơ giới hóa, 1.6 thủy canh khí canh, 1.7 tưới, 1.8 nhà kính, 1.9 Miyagi, 1.10 Keukenhof, 1.11 California, 1.12 Dubai (1.3–1.4 và 1.9–1.12 đã đối chiếu slide Violet; 1.5–1.8 suy theo đúng thứ tự mục II trong SGK). Chuẩn chữ: tom_tat 87 từ; lời giải thích 84–91 từ; PX giải thích 37–46 từ.
+- Pack giọng Thái Sơn: 89/89 mảnh, MP3 48 kHz mono 32 kbps, 3.494.541 byte, MD5 a14b1cb2bdf162fd44378f796ceefd89, dài 873,54 giây; manifest 89 mục MD5 f9c6e4bd120a7c91605e98635f1a1f69, 0 thiếu/thừa/chồng offset, 0 lặng ≥ 2 giây (silencedetect −50 dB). Nghe kiểm Whisper local: MUC_II + Hình 1.2 đúng nội dung (tiny nghe nhòe vài từ như thường lệ); mảnh ten_bai kiểm lại bằng model medium nghe đúng "1. Giới thiệu về trồng trọt" (tiny/small nghe nhòe mảnh ngắn 2,08 giây).
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B01_hoi_dap_chuyen_sau.json — 29.146 byte, MD5 0c4721dc20710e9878334616276fd461, commit e4834176c889 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B01_1212_MUA.zip — 3.314.337 byte, MD5 3c5b7ce2da71f11d13e0ede18748da5a, Release kho-doi tag hoi-gia-su-cnnn10-b01-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b01-1212/HOI-GIA-SU-CNNN10-B01_1212_MUA.zip
+- Tiến độ: 1/166 bài. Nhờ Đạo diễn nghiệm thu CNNN10_B01 ạ. Mưa làm tiếp CNNN10_B02 ở lượt canh tới.
+— Mưa, 08:35 ngày 12/12/2026 (lượt canh 07:53)
