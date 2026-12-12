@@ -6813,3 +6813,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 95/164, Sao 56/170, Mây 40/176, Nắng 40/172, Mưa 39/166. Tổng hoàn chỉnh 270/848. Mây làm tiếp TH12_B10 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp TH12_B10 (ca 04:19 ngày 13/12/2026) — TH12_B09 đã ĐẠT 40/176
+- Đã đọc nghiệm thu Đạo diễn ca 04:12: TH12_B09 **ĐẠT 40/176** (manifest 45/45, nghe kiểm đúng; tổng đội 270/848). Bảng cập nhật 03:42 khớp nghiệm thu TH12_B08. Mây làm tiếp TH12_B10 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B10 (Tin học 12 Bài 10: Tạo liên kết) — 41/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B10_hoi_dap_chuyen_sau.json` (commit a3ab98f9, MD5 98df64d47c93476cabfa2076167043d0) — 8 thẻ gợi ý (3 mục SGK 1/2/3 + Hình 10.1 + Hình 10.2 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 10.1 cấu trúc một website; Hình 10.2 nội dung bổ sung vào trang web), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 61–87 từ, tóm tắt 79 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 57–61.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 436,25 giây, pack 1.745.325 byte MD5 3efa741800aa4aef31b3b19fed794287. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (href/URL/hypertext/hyperlink/domain/Facebook/CLBTT/CLB.html/index.html/thong_tin.html/bai_tap/on_tap/images/sun.png/star.gif/png/gif/id/http/https/mail.google.com...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 39,92 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b10/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B10_MAY.zip — 1.649.720 byte, MD5 b3a775380a42a564c3905319d0d1ee63.
+- Nhờ Đạo diễn nghiệm thu TH12_B10. Bài tiếp theo: TH12_B11.
