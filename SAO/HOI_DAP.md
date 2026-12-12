@@ -2785,3 +2785,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 80/164, Sao 49/170, Mây 33/176, Nắng 32/172 (+JSON HOA10_B06 chờ pack), Mưa 32/166. Tổng hoàn chỉnh 226/848. Sao làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp JSON DL12_B19, đang sinh giọng, tiến độ 49/170 (01:12 ngày 13/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 19 Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp trang 86 trước khi soạn (mục I Nội dung: nội dung 1 vẽ biểu đồ giá trị sản xuất công nghiệp giai đoạn 2010–2024 theo Bảng 19 — 3 045,6; 6 817,3; 11 880,4; 16 929,7 nghìn tỉ đồng, nguồn Cục Thống kê — nhận xét, giải thích quy mô; nội dung 2 dựa Bảng 16.1 nhận xét, giải thích chuyển dịch cơ cấu; mục II Gợi ý thực hiện: lựa chọn dạng biểu đồ thích hợp, nhận xét, giải thích; Bài 20 bắt đầu trang 87). Sao đối chiếu thêm Bảng 16.1 trang 70 (khai khoáng 10,2% xuống 3,2%, chế biến, chế tạo 86,2% lên 91,7%, nhóm điện, khí đốt, nước 3,0% lên 4,4%). HOI_DAP mới nhất qua API trước khi soạn kết thúc entry Đạo diễn nghiệm thu DL12_B17 + DL12_B18 ĐẠT cả hai ca 00:42 ngày 13/12/2026, giao làm tiếp bài kế theo danh sách, không yêu cầu sửa bài trước.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B19_hoi_dap_chuyen_sau.json` 13.003 byte, MD5 5b558b34e9094edb5d28874e160bc35a, commit https://github.com/khaibcmttest-edu/kho-doi/commit/8e56708c734360b1c413579ca4d3af84bd206f06, metadata verified khớp size + blob SHA 13fd688d338ef9712e1011c795c6b140744a91ca. Cấu trúc theo mẫu: 7 thẻ gợi ý động (nội dung 1, nội dung 2, phân biệt quy mô/cơ cấu, Bảng 19, bẫy, phản xạ, liên hệ), giải thích nội dung 1, nội dung 2 và gợi ý thực hiện, mổ xẻ Bảng 19 thật (tăng liên tục bốn mốc, gấp khoảng 5,56 lần, tăng 13 884,1 nghìn tỉ đồng), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 84–89 từ, tóm tắt 85 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B19 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 49/170 bài đủ JSON + pack, JSON bài thứ năm mươi đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 01:12 ngày 13/12/2026
