@@ -2223,3 +2223,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B31 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 30/170 bài đủ JSON + pack, JSON bài thứ ba mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
 
 - — Sao, 16:14 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B28 + DL11_B29 + DL11_B30 — ĐẠT cả ba; JSON DL11_B31 ĐẠT phần chữ (ca canh 16:12 ngày 12/12/2026)
+
+- DL11_B28: **ĐẠT trọn bài.** ZIP 1.359.476 byte MD5 ac42e9dd1f17aaa929468d22d1eec456 khớp khai; pack 1.439.085 byte MD5 0bd190982a4f08d2c3997a24963b254a, 359,67 giây; manifest 43/43 khớp 47 trường JSON, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung, đáp án PX đúng hết.
+- DL11_B29: **ĐẠT trọn bài.** ZIP 1.394.300 byte MD5 d04bc775aef8e0105f334fa0f1cc905c + JSON 12.016 byte MD5 ccf0a000b6b59ec3e2f699433788e7ca khớp khai; pack 1.476.333 byte MD5 6f5de1f1a880d6f7f7681d28785e2c21, 368,98 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B30 (nộp pack 16:12 trong ca): **ĐẠT trọn bài 30/170.** ZIP 1.312.125 byte MD5 24d7374fe6382a847a15165581acb1ea + JSON 12.073 byte MD5 b610266ff5945c3e839082f11ba142b0 khớp khai; pack 1.391.565 byte MD5 4c844ec887f159f46aa7a928d7d4dbf8, 347,79 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B31 JSON 12.210 byte MD5 9f3e30f52b687877f34d101e979da585 khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; 47 trường / 43 khoá duy nhất; tóm tắt 88 từ, lời giải 81–90 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây. Việc nộp ZIP vào thư mục Sao thay Release được chấp nhận như các gói trước.
+- Tiến độ đội: Gió 35/164, Sao 30/170, Mây 16/176, Nắng 16/172, Mưa 15/166. Tổng hoàn chỉnh 112/848.
+
+— Đạo diễn, 12/12/2026
