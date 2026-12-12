@@ -1,0 +1,659 @@
+{
+ "ma_bai": "CNNN10_B21",
+ "ten_bai": "Bài 21: Chế biến sản phẩm trồng trọt",
+ "tom_tat_sgk": "Bài 21 giới thiệu chế biến sản phẩm trồng trọt, gồm mục đích, các phương pháp thông thường và ứng dụng công nghệ cao. Chế biến giúp duy trì, nâng cao chất lượng, làm tăng giá trị, tạo sản phẩm đa dạng, kéo dài thời gian sử dụng và nâng cao thu nhập, phục vụ xuất khẩu. Các phương pháp thông thường là sấy khô, nghiền bột mịn hay tinh bột và muối chua. Công nghệ cao gồm sấy lạnh, xử lí bằng áp suất cao và chiên chân không.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Mở đầu: Tại sao phải chế biến sản phẩm trồng trọt",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I: Mục đích của việc chế biến sản phẩm trồng trọt",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ về mục đích chế biến sản phẩm trồng trọt giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Một số phương pháp chế biến thông thường — sấy khô, nghiền bột, muối chua",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ về các phương pháp chế biến thông thường giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục III: Công nghệ sấy lạnh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ về công nghệ sấy lạnh giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục III: Công nghệ xử lí bằng áp suất cao và chiên chân không",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ về xử lí bằng áp suất cao và chiên chân không giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục IV: Thực hành chế biến xirô từ quả + Luyện tập và Vận dụng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ về thực hành làm xirô và phần luyện tập giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.1: Một số sản phẩm trồng trọt sau chế biến (Mở đầu)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.1 về sản phẩm sau chế biến giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.2: Máy sấy lạnh (mục III)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.2 về máy sấy lạnh giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.3: Hệ thống xử lí bằng áp suất cao (mục III)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.3 về hệ thống xử lí bằng áp suất cao giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.4: Hệ thống máy chiên chân không (mục III)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.4 về hệ thống máy chiên chân không giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.5: Một số loại quả dùng làm xirô (mục IV)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.5 về các loại quả dùng làm xirô giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.6: Một số loại quả đã qua sơ chế để làm xirô (mục IV)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.6 về quả đã qua sơ chế giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.7: Quả được xếp trong lọ (mục IV)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.7 về cách xếp quả trong lọ giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 21.8: Quả tiết ra nước tạo thành xirô (mục IV)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 21.8 về quả tiết nước thành xirô giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Tại sao phải chế biến sản phẩm trồng trọt",
+    "loi_giai_thich_thai_son": "Thầy giảng phần mở đầu nhé. Bài này mở đầu bằng hai câu hỏi: tại sao phải chế biến sản phẩm trồng trọt và có những phương pháp nào trong chế biến sản phẩm trồng trọt. Hình 21.1 cho em thấy ba sản phẩm sau chế biến: quả sấy khô, tinh bột nghệ và dưa chuột muối chua. Muốn trả lời, em cần nắm bốn vai trò của chế biến ở mục một và sáu phương pháp: ba phương pháp thông thường và ba công nghệ cao mà bài trình bày.",
+    "tu_khoa_mo_rong": [
+     "Mở đầu",
+     "tại sao phải chế biến sản phẩm trồng trọt",
+     "các phương pháp chế biến",
+     "Hình 21.1",
+     "sản phẩm trồng trọt sau chế biến",
+     "quả sấy khô",
+     "tinh bột nghệ",
+     "dưa chuột muối chua",
+     "bốn vai trò",
+     "sáu phương pháp",
+     "phương pháp thông thường",
+     "công nghệ cao",
+     "tr.106"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I. Mục đích của việc chế biến sản phẩm trồng trọt",
+    "loi_giai_thich_thai_son": "Thầy giảng mục một nhé. Chế biến sản phẩm trồng trọt là quá trình biến đổi sản phẩm trồng trọt thành thực phẩm phù hợp mục đích sử dụng và thị hiếu người tiêu dùng. Chế biến có bốn mục đích: duy trì, nâng cao chất lượng, làm tăng giá trị cho sản phẩm; tạo ra sản phẩm đa dạng, đáp ứng nhu cầu người tiêu dùng; tăng thời gian sử dụng, thuận lợi cho bảo quản; nâng cao thu nhập cho người trồng trọt và phục vụ xuất khẩu.",
+    "tu_khoa_mo_rong": [
+     "mục I",
+     "mục đích của việc chế biến",
+     "quá trình công nghệ",
+     "biến đổi sản phẩm trồng trọt",
+     "thực phẩm",
+     "mục đích sử dụng",
+     "thị hiếu người tiêu dùng",
+     "duy trì chất lượng",
+     "nâng cao chất lượng",
+     "tăng giá trị",
+     "sản phẩm đa dạng",
+     "tăng thời gian sử dụng",
+     "thuận lợi cho bảo quản",
+     "nâng cao thu nhập",
+     "phục vụ xuất khẩu",
+     "tr.106"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "II. Một số phương pháp chế biến thông thường",
+    "loi_giai_thich_thai_son": "Thầy giảng mục hai nhé. Ba phương pháp thông thường là: Sấy khô: rau, củ, quả sau thu hoạch được sấy khô, đơn giản mà hiệu quả kinh tế cao, như mít sấy, chuối sấy, khoai lang sấy. Nghiền bột mịn hay tinh bột: củ, hạt được nghiền thành bột mịn và làm tinh bột theo quy trình nhất định, như tinh bột nghệ, tinh bột sắn, tinh bột gạo. Muối chua: nhờ vi sinh vật lên men, giúp sản phẩm giữ được lâu hơn và hương vị ngon hơn.",
+    "tu_khoa_mo_rong": [
+     "mục II",
+     "phương pháp chế biến thông thường",
+     "sấy khô",
+     "lò sấy",
+     "đơn giản",
+     "hiệu quả kinh tế cao",
+     "mít sấy",
+     "chuối sấy",
+     "khoai lang sấy",
+     "nghiền bột mịn",
+     "tinh bột",
+     "tinh bột nghệ",
+     "tinh bột sắn",
+     "tinh bột gạo",
+     "quy trình nhất định",
+     "muối chua",
+     "lên men",
+     "vi sinh vật",
+     "giữ lâu hơn",
+     "hương vị ngon hơn",
+     "Hình 21.1",
+     "tr.106",
+     "tr.107"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "III.1. Công nghệ sấy lạnh",
+    "loi_giai_thich_thai_son": "Thầy giảng công nghệ sấy lạnh nhé. Sấy lạnh là sấy bằng không khí rất khô ở nhiệt độ thấp hơn sấy thông thường, nhiệt độ sấy từ mười độ đến sáu mươi lăm độ, độ ẩm dưới mười phần trăm. Phương pháp này dùng cho sản phẩm trồng trọt, nhất là các loại hoa quả. Ưu điểm: giữ nguyên màu sắc, mùi vị, hình dạng; dinh dưỡng thất thoát không đáng kể và bảo quản được lâu. Nhược điểm: chi phí đầu tư lớn, phạm vi ứng dụng hẹp.",
+    "tu_khoa_mo_rong": [
+     "mục III",
+     "công nghệ sấy lạnh",
+     "sấy lạnh",
+     "không khí rất khô",
+     "nhiệt độ thấp",
+     "10-65 độ C",
+     "độ ẩm dưới 10%",
+     "sấy thông thường",
+     "hoa quả",
+     "giữ nguyên màu sắc",
+     "giữ nguyên mùi vị",
+     "dinh dưỡng thất thoát không đáng kể",
+     "giữ nguyên hình dạng",
+     "bảo quản lâu",
+     "chi phí đầu tư lớn",
+     "phạm vi ứng dụng hẹp",
+     "Hình 21.2",
+     "máy sấy lạnh",
+     "tr.107",
+     "tr.108"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "III.2. Công nghệ xử lí bằng áp suất cao + III.3. Công nghệ chiên chân không",
+    "loi_giai_thich_thai_son": "Thầy giảng hai công nghệ nhé. Xử lí bằng áp suất cao dùng nước tinh khiết, áp suất cao, nhiệt độ từ bốn độ đến mười độ, làm bất hoạt vi khuẩn, virus, nấm để tăng an toàn, kéo dài thời hạn sử dụng, giữ hương vị, dinh dưỡng mà không cần phụ gia hay hóa chất. Nhược điểm: chi phí rất cao, vẫn cần giữ lạnh, hiệu quả không cao đối với rau. Chiên chân không là chiên trong chân không, dùng hầu hết trái cây, rau, củ, quả.",
+    "tu_khoa_mo_rong": [
+     "mục III",
+     "công nghệ xử lí bằng áp suất cao",
+     "áp suất cao",
+     "nước tinh khiết",
+     "4-10 độ C",
+     "bất hoạt vi khuẩn",
+     "virus",
+     "nấm",
+     "tăng tính an toàn",
+     "kéo dài thời hạn sử dụng",
+     "giữ nguyên hương vị",
+     "giá trị dinh dưỡng",
+     "không cần chất phụ gia",
+     "không cần chất bảo quản",
+     "chi phí rất cao",
+     "cần giữ lạnh",
+     "hiệu quả không cao đối với rau",
+     "công nghệ chiên chân không",
+     "chiên chân không",
+     "môi trường chân không",
+     "dứa",
+     "dâu tây",
+     "dưa chuột",
+     "Hình 21.3",
+     "Hình 21.4",
+     "tr.108",
+     "tr.109"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "IV. Thực hành chế biến xirô từ quả + Luyện tập và Vận dụng",
+    "loi_giai_thich_thai_son": "Thầy giảng thực hành xirô nhé. Bước một, chọn quả tươi ngon, loại quả giập, bỏ cuống, rửa sạch; quả cần sơ chế thì gọt vỏ, xắt lát. Bước hai, xếp vào lọ thủy tinh, một lớp quả một lớp đường, phủ kín lớp trên cùng rồi đậy kín lọ. Bước ba, sau hai mươi đến ba mươi ngày, nước quả thành xirô, gạn vào lọ sạch khác. Luyện tập: phân tích vai trò chế biến, mô tả phương pháp ở gia đình, địa phương, so sánh ba công nghệ.",
+    "tu_khoa_mo_rong": [
+     "mục IV",
+     "thực hành chế biến xirô từ quả",
+     "xirô",
+     "chọn quả tươi ngon",
+     "loại quả giập",
+     "sâu bệnh",
+     "bỏ cuống",
+     "rửa sạch",
+     "để ráo",
+     "gọt vỏ",
+     "xắt lát",
+     "lọ thủy tinh",
+     "một lớp quả một lớp đường",
+     "phủ kín đường",
+     "đậy lọ thật kín",
+     "20-30 ngày",
+     "nước quả chiết ra",
+     "gạn dịch chiết",
+     "Hình 21.5",
+     "Hình 21.6",
+     "Hình 21.7",
+     "Hình 21.8",
+     "quả mơ",
+     "quả dâu",
+     "quả quất",
+     "quả tắc",
+     "quả chanh đào",
+     "quả sấu",
+     "Luyện tập",
+     "Vận dụng",
+     "tr.109",
+     "tr.110",
+     "tr.111"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 21.1: Một số sản phẩm trồng trọt sau chế biến (Mở đầu)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.1 cùng em nhé. Hình chụp ba sản phẩm sau chế biến ở phần mở đầu. Ảnh a, quả sấy khô: lọ thủy tinh chứa lát quả sấy nhiều màu. Ảnh b, tinh bột nghệ: củ nghệ, lát nghệ và đống bột nghệ vàng. Ảnh c, dưa chuột muối chua: nhiều lọ thủy tinh chứa dưa chuột ngâm vàng óng. Ba ảnh minh họa đúng ba phương pháp thông thường: sấy khô cho quả sấy, nghiền bột cho tinh bột nghệ và muối chua cho dưa chuột.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.1",
+     "sản phẩm trồng trọt sau chế biến",
+     "quả sấy khô",
+     "lọ thủy tinh",
+     "tinh bột nghệ",
+     "củ nghệ",
+     "bột nghệ vàng",
+     "dưa chuột muối chua",
+     "sấy khô",
+     "nghiền bột",
+     "muối chua",
+     "phương pháp thông thường",
+     "Mở đầu"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.2: Máy sấy lạnh (mục III)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.2 cùng em nhé. Hình chụp một máy sấy lạnh ở mục ba. Máy là tủ kim loại sáng bóng, cửa bên phải đang mở, bên trong có ba tầng khay lưới để xếp sản phẩm cần sấy. Phía dưới là hộp điều khiển với nút bấm và màn hình hiển thị. Buồng sấy chứa không khí rất khô ở nhiệt độ thấp, từ mười độ đến sáu mươi lăm độ, giúp hoa quả sấy xong vẫn giữ nguyên màu sắc, mùi vị và hình dạng ban đầu.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.2",
+     "máy sấy lạnh",
+     "sấy lạnh",
+     "tủ kim loại",
+     "cửa",
+     "buồng sấy",
+     "khay lưới",
+     "hộp điều khiển",
+     "nút bấm",
+     "màn hình hiển thị",
+     "không khí rất khô",
+     "10-65 độ C",
+     "giữ nguyên màu sắc",
+     "giữ nguyên mùi vị",
+     "giữ nguyên hình dạng",
+     "hoa quả",
+     "mục III"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.3: Hệ thống xử lí bằng áp suất cao (mục III)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.3 cùng em nhé. Hình chụp hệ thống xử lí bằng áp suất cao ở mục ba. Đây là một dây chuyền máy móc công nghiệp bằng thép không gỉ, dài và kín, có băng tải đưa sản phẩm vào trong, tủ điều khiển đặt bên trái. Hệ thống dùng nước tinh khiết ở áp suất cao và nhiệt độ khoảng từ bốn độ đến mười độ để làm bất hoạt vi khuẩn, virus, nấm trong sản phẩm mà không cần chất phụ gia hay chất bảo quản.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.3",
+     "hệ thống xử lí bằng áp suất cao",
+     "áp suất cao",
+     "dây chuyền công nghiệp",
+     "thép không gỉ",
+     "băng tải",
+     "tủ điều khiển",
+     "nước tinh khiết",
+     "4-10 độ C",
+     "bất hoạt vi khuẩn",
+     "virus",
+     "nấm",
+     "không cần chất phụ gia",
+     "không cần chất bảo quản",
+     "mục III"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.4: Hệ thống máy chiên chân không (mục III)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.4 cùng em nhé. Hình chụp hệ thống máy chiên chân không ở mục ba. Bên phải là thân máy lớn bằng thép không gỉ với bồn chứa và tháp phía trên, bên trái là tủ điều khiển có màn hình. Ảnh tròn góc trái cho thấy sản phẩm sau chiên: những lát rau, củ, quả sấy khô nhiều màu, giòn và đẹp mắt. Chiên trong môi trường chân không ở nhiệt độ thấp giúp sản phẩm giữ được màu sắc, mùi thơm và giá trị dinh dưỡng.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.4",
+     "hệ thống máy chiên chân không",
+     "chiên chân không",
+     "thép không gỉ",
+     "bồn chứa",
+     "tủ điều khiển",
+     "màn hình",
+     "sản phẩm sau chiên",
+     "rau, củ, quả sấy khô",
+     "giòn",
+     "môi trường chân không",
+     "nhiệt độ thấp",
+     "giữ màu sắc",
+     "mùi thơm",
+     "giá trị dinh dưỡng",
+     "mục III"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.5: Một số loại quả dùng làm xirô (mục IV)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.5 cùng em nhé. Hình chụp ba loại quả dùng làm xirô ở mục bốn. Ảnh a, quả mơ: những quả mơ vàng tròn xếp trong rổ nhựa trắng. Ảnh b, quả dâu: rổ dâu chín đỏ tím, mọng nước. Ảnh c, quả quất, còn gọi là quả tắc: những quả quất xanh tròn, vỏ bóng. Ba loại quả này đều có vị chua, nhiều nước, rất hợp để làm xirô: sau khi xếp lớp với đường, quả sẽ tiết nước tạo thành xirô thơm ngon.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.5",
+     "loại quả dùng làm xirô",
+     "xirô",
+     "quả mơ",
+     "quả dâu",
+     "quả quất",
+     "quả tắc",
+     "rổ nhựa",
+     "vị chua",
+     "nhiều nước",
+     "xếp lớp với đường",
+     "tiết nước",
+     "mục IV"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.6: Một số loại quả đã qua sơ chế để làm xirô (mục IV)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.6 cùng em nhé. Hình chụp hai loại quả đã qua sơ chế để làm xirô ở mục bốn. Ảnh a, quả chanh đào: những lát chanh đào mỏng, ruột hồng đỏ, xếp đầy trong bát trắng. Ảnh b, quả sấu: những quả sấu xanh đã gọt vỏ, tròn căng, xếp trong rổ. Sơ chế là bước đầu của thực hành: chọn quả tươi ngon, bỏ cuống, rửa sạch, để ráo, quả nào cần thì gọt vỏ, xắt lát trước khi xếp vào lọ thủy tinh.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.6",
+     "loại quả đã qua sơ chế",
+     "sơ chế",
+     "quả chanh đào",
+     "lát chanh đào",
+     "ruột hồng đỏ",
+     "quả sấu",
+     "gọt vỏ",
+     "chọn quả tươi ngon",
+     "bỏ cuống",
+     "rửa sạch",
+     "để ráo",
+     "xắt lát",
+     "lọ thủy tinh",
+     "mục IV"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.7: Quả được xếp trong lọ (mục IV)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.7 cùng em nhé. Hình chụp hai lọ thủy tinh đang xếp quả làm xirô ở mục bốn. Quả vàng xếp thành từng lớp đều nhau, xen kẽ với lớp đường trắng phủ kín, đường trắng bám đầy quanh quả. Đây đúng là bước hai của thực hành: xếp vào lọ thủy tinh, cứ một lớp quả một lớp đường, chú ý dành một phần đường phủ kín lớp quả trên cùng nhằm hạn chế vi sinh vật xâm nhập, sau đó đậy lọ thật kín lại.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.7",
+     "quả được xếp trong lọ",
+     "lọ thủy tinh",
+     "xếp lớp",
+     "một lớp quả một lớp đường",
+     "đường trắng",
+     "phủ kín",
+     "hạn chế vi sinh vật",
+     "đậy lọ thật kín",
+     "bước hai",
+     "thực hành",
+     "mục IV"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 21.8: Quả tiết ra nước tạo thành xirô (mục IV)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 21.8 cùng em nhé. Hình chụp hai lọ thủy tinh sau khi quả đã tiết nước tạo thành xirô ở mục bốn. Quả vàng ngâm ngập trong nước quả màu vàng nâu trong veo, đường đã tan hết hoàn toàn, miệng lọ được bịt kín bằng túi ni lông và dây chun. Sau hai mươi đến ba mươi ngày, nước quả được chiết ra tạo thành xirô, em gạn dịch chiết vào lọ thủy tinh sạch khác để tiện sử dụng hằng ngày và bảo quản lâu hơn.",
+    "tu_khoa_mo_rong": [
+     "Hình 21.8",
+     "quả tiết ra nước tạo thành xirô",
+     "xirô",
+     "lọ thủy tinh",
+     "nước quả",
+     "đường tan hết",
+     "bịt kín",
+     "túi ni lông",
+     "20-30 ngày",
+     "chiết ra",
+     "gạn dịch chiết",
+     "lọ thủy tinh sạch",
+     "bảo quản lâu hơn",
+     "mục IV"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy thứ nhất nhé. Nhiều bạn nghe tên sấy lạnh thì tưởng sấy ở nhiệt độ rất thấp, hoặc tưởng sấy lạnh giống sấy khô thông thường. Thực ra sấy lạnh dùng không khí rất khô ở dải nhiệt độ từ mười độ đến sáu mươi lăm độ, độ ẩm không khí dưới mười phần trăm, thấp hơn nhiệt độ sấy thông thường nhưng không phải nhiệt độ đông lạnh. Nhờ vậy sản phẩm giữ nguyên hoàn toàn màu sắc, mùi vị và dinh dưỡng, em nhớ kĩ nhé.",
+    "tu_khoa_mo_rong": [
+     "nhầm nhiệt độ sấy lạnh",
+     "sấy lạnh",
+     "nhiệt độ rất thấp",
+     "đông lạnh",
+     "không khí rất khô",
+     "10-65 độ C",
+     "độ ẩm dưới 10%",
+     "nhiệt độ sấy thông thường",
+     "giữ nguyên màu sắc",
+     "giữ nguyên mùi vị",
+     "dinh dưỡng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy thứ hai nhé. Nhiều bạn tưởng xử lí bằng áp suất cao là đun nóng ở nhiệt độ cao, hoặc tưởng phải thêm chất phụ gia, chất bảo quản. Thực ra phương pháp này dùng nước tinh khiết, áp suất cao, nhiệt độ khoảng từ bốn độ đến mười độ, làm bất hoạt vi khuẩn, virus, nấm mà không cần phụ gia, bảo quản hay hóa chất. Đây là điểm khác biệt lớn và rõ rệt nhất của công nghệ này, em nhớ kĩ nhé khi làm bài.",
+    "tu_khoa_mo_rong": [
+     "nhầm áp suất cao dùng nhiệt",
+     "áp suất cao",
+     "đun nóng",
+     "nhiệt độ cao",
+     "chất phụ gia",
+     "chất bảo quản",
+     "hóa chất",
+     "nước tinh khiết",
+     "4-10 độ C",
+     "bất hoạt vi khuẩn",
+     "virus",
+     "nấm",
+     "không cần chất phụ gia"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy thứ ba nhé. Nhiều bạn làm xirô thì xếp quả và đường tùy tiện, hoặc tưởng vài ngày là có xirô uống ngay. Thực ra phải xếp đúng một lớp quả một lớp đường, phủ kín đường lớp quả trên cùng để hạn chế vi sinh vật, đậy lọ thật kín, rồi chờ hai mươi đến ba mươi ngày nước quả mới thành xirô. Vội vàng mở lọ sớm sẽ làm xirô chưa đủ ngọt thơm, rất dễ nhiễm khuẩn và hỏng cả mẻ, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "nhầm cách làm xirô",
+     "xirô",
+     "xếp quả và đường tùy tiện",
+     "một lớp quả một lớp đường",
+     "phủ kín đường",
+     "hạn chế vi sinh vật",
+     "đậy lọ thật kín",
+     "20-30 ngày",
+     "nước quả chiết ra",
+     "mở lọ sớm",
+     "nhiễm khuẩn",
+     "thực hành tr.110"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ nhà em nhé. Mùa hè, nhà em thường ngâm sấu, mơ hoặc quất với đường để làm xirô pha nước uống, đúng như thực hành: một lớp quả một lớp đường, phủ kín đường lớp trên cùng, đậy kín lọ rồi chờ hai mươi đến ba mươi ngày. Dưa chuột, cà pháo nhà em muối chua cũng nhờ vi sinh vật lên men. Em thử quan sát xem gia đình mình đang dùng phương pháp chế biến nào, rồi kể lại cho cả lớp nghe nhé.",
+    "tu_khoa_mo_rong": [
+     "ngâm sấu",
+     "ngâm mơ",
+     "ngâm quất",
+     "xirô pha nước uống",
+     "một lớp quả một lớp đường",
+     "phủ kín đường",
+     "đậy kín lọ",
+     "20-30 ngày",
+     "dưa chuột muối chua",
+     "cà pháo",
+     "lên men",
+     "vi sinh vật",
+     "gia đình",
+     "thực hành tr.110"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ đi chợ cùng mẹ nhé. Ở chợ, em sẽ thấy mít sấy, chuối sấy, khoai lang sấy bày bán, đó là sản phẩm của phương pháp sấy khô; tinh bột nghệ, tinh bột sắn là sản phẩm của phương pháp nghiền bột. Vải thiều sấy khô giúp người trồng bán được lâu sau mùa vụ, tăng thu nhập. Em để ý xem món nào làm bằng công nghệ cao như sấy lạnh, chiên chân không thì thường giòn, giữ màu đẹp và giá cao hơn nhé.",
+    "tu_khoa_mo_rong": [
+     "đi chợ",
+     "mít sấy",
+     "chuối sấy",
+     "khoai lang sấy",
+     "sấy khô",
+     "tinh bột nghệ",
+     "tinh bột sắn",
+     "nghiền bột",
+     "vải thiều sấy khô",
+     "tăng thu nhập",
+     "sấy lạnh",
+     "chiên chân không",
+     "giòn",
+     "giữ màu đẹp",
+     "giá cao hơn",
+     "Vận dụng tr.111"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN10_B21_PX1",
+    "nhan_dinh": "Chế biến sản phẩm trồng trọt giúp duy trì, nâng cao chất lượng và làm tăng giá trị cho sản phẩm trồng trọt.",
+    "giai_thich_chuan": "Đúng em nhé. Chế biến giúp duy trì, nâng cao chất lượng, làm tăng giá trị nông sản. Chế biến còn tạo sản phẩm rất đa dạng, kéo dài thời gian sử dụng, tiện bảo quản và nâng cao thu nhập cho người trồng trọt.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "chế biến",
+     "duy trì chất lượng",
+     "nâng cao chất lượng",
+     "tăng giá trị",
+     "sản phẩm đa dạng",
+     "tăng thời gian sử dụng",
+     "thuận lợi cho bảo quản",
+     "nâng cao thu nhập",
+     "mục I"
+    ]
+   },
+   {
+    "id": "CNNN10_B21_PX2",
+    "nhan_dinh": "Sấy khô là phương pháp chế biến phức tạp, tốn kém, chỉ phù hợp với quy mô chế biến lớn.",
+    "giai_thich_chuan": "Sai em nhé. Sấy khô là cách chế biến đơn giản nhưng mang lại hiệu quả kinh tế khá cao. Sau thu hoạch, rau, củ, quả được sấy khô tại lò sấy, như mít sấy, chuối sấy, khoai lang sấy, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không chính xác",
+     "sấy khô",
+     "đơn giản",
+     "hiệu quả kinh tế cao",
+     "lò sấy",
+     "mít sấy",
+     "chuối sấy",
+     "khoai lang sấy",
+     "phức tạp",
+     "tốn kém",
+     "quy mô lớn"
+    ]
+   },
+   {
+    "id": "CNNN10_B21_PX3",
+    "nhan_dinh": "Sấy lạnh dùng không khí rất khô ở nhiệt độ thấp, giúp sản phẩm giữ nguyên màu sắc, mùi vị và thành phần dinh dưỡng.",
+    "giai_thich_chuan": "Đúng em nhé. Sấy lạnh dùng không khí rất khô, nhiệt độ từ mười độ đến sáu mươi lăm độ, độ ẩm dưới mười phần trăm. Nhờ nhiệt độ thấp, sản phẩm giữ nguyên màu sắc, mùi vị và dinh dưỡng ít thất thoát.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "sấy lạnh",
+     "không khí rất khô",
+     "nhiệt độ thấp",
+     "10-65 độ C",
+     "độ ẩm dưới 10%",
+     "giữ nguyên màu sắc",
+     "giữ nguyên mùi vị",
+     "dinh dưỡng thất thoát không đáng kể"
+    ]
+   },
+   {
+    "id": "CNNN10_B21_PX4",
+    "nhan_dinh": "Xử lí bằng áp suất cao cần thêm chất phụ gia và chất bảo quản thì sản phẩm mới an toàn.",
+    "giai_thich_chuan": "Sai em nhé. Xử lí bằng áp suất cao dùng nước tinh khiết ở áp suất cao, nhiệt độ khoảng từ bốn độ đến mười độ, làm bất hoạt vi khuẩn, virus, nấm mà không cần chất phụ gia, chất bảo quản hay hóa chất.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không chính xác",
+     "áp suất cao",
+     "chất phụ gia",
+     "chất bảo quản",
+     "hóa chất",
+     "nước tinh khiết",
+     "4-10 độ C",
+     "bất hoạt vi khuẩn",
+     "virus",
+     "nấm",
+     "không cần chất phụ gia"
+    ]
+   },
+   {
+    "id": "CNNN10_B21_PX5",
+    "nhan_dinh": "Khi làm xirô, xếp một lớp quả một lớp đường, phủ kín đường lên lớp quả trên cùng rồi đậy lọ thật kín.",
+    "giai_thich_chuan": "Đúng em nhé. Xếp vào lọ thủy tinh, cứ một lớp quả một lớp đường, dành một phần đường phủ kín lớp quả trên cùng nhằm hạn chế vi sinh vật, sau đó đậy lọ thật kín rồi chờ nước quả chiết ra thành xirô.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "xirô",
+     "một lớp quả một lớp đường",
+     "phủ kín đường",
+     "lớp quả trên cùng",
+     "hạn chế vi sinh vật",
+     "đậy lọ thật kín",
+     "lọ thủy tinh",
+     "nước quả chiết ra",
+     "thực hành"
+    ]
+   },
+   {
+    "id": "CNNN10_B21_PX6",
+    "nhan_dinh": "Chiên chân không chỉ dùng cho một số ít loại quả và cần chiên ở nhiệt độ rất cao.",
+    "giai_thich_chuan": "Sai em nhé. Chiên chân không dùng cho hầu hết trái cây, rau, củ, quả, kể cả dứa, dâu tây, dưa chuột mà công nghệ truyền thống không làm được, và chiên trong môi trường chân không ở nhiệt độ thấp, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không chính xác",
+     "chiên chân không",
+     "hầu hết trái cây",
+     "rau, củ, quả",
+     "dứa",
+     "dâu tây",
+     "dưa chuột",
+     "môi trường chân không",
+     "nhiệt độ thấp",
+     "số ít loại quả",
+     "nhiệt độ rất cao"
+    ]
+   }
+  ]
+ }
+}
