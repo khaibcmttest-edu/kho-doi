@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA10_B19",
+  "ten_bai": "Tốc độ phản ứng",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: tốc độ phản ứng đặc trưng sự nhanh chậm, tính bằng thay đổi lượng chất trong một đơn vị thời gian; tốc độ trung bình chia biến thiên nồng độ cho khoảng thời gian, nhớ hệ số tỉ lượng và dấu trừ với chất đầu. Nồng độ, áp suất khí, nhiệt độ, diện tích bề mặt và chất xúc tác đều làm tăng tốc độ khi tăng, vì va chạm hiệu quả giữa các hạt nhiều hơn, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Khái niệm tốc độ phản ứng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm tốc độ phản ứng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tốc độ trung bình của phản ứng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tốc độ trung bình của phản ứng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Nồng độ và áp suất ảnh hưởng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ảnh hưởng nồng độ và áp suất giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Nhiệt độ và diện tích bề mặt",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệt độ và diện tích bề mặt giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Chất xúc tác và năng lượng hoạt hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chất xúc tác và năng lượng hoạt hoá giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 19.1 phân huỷ H2O2",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng 19.1 phân huỷ H2O2 giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 19.5 năng lượng hoạt hoá",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 19.5 năng lượng hoạt hoá giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Khái niệm tốc độ phản ứng hoá học",
+        "tu_khoa_mo_rong": [
+          "chất đầu giảm sản phẩm tăng",
+          "thay đổi lượng chất một đơn vị thời gian",
+          "than cháy nhanh sắt gỉ chậm",
+          "tinh bột lên men rượu chậm"
+        ],
+        "loi_giai_thich_thai_son": "Khi phản ứng hoá học xảy ra, lượng chất đầu giảm dần theo thời gian, lượng chất sản phẩm tăng dần, em nhé. Tốc độ phản ứng xác định bằng sự thay đổi lượng chất đầu hoặc chất sản phẩm trong một đơn vị thời gian: giây, phút, giờ hay ngày. Lượng chất biểu diễn bằng số mol, nồng độ mol, khối lượng hoặc thể tích. Than cháy nhanh, sắt bị gỉ và tinh bột lên men rượu chậm, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Tốc độ trung bình của phản ứng",
+        "tu_khoa_mo_rong": [
+          "đa số tốc độ giảm dần theo thời gian",
+          "dấu trừ chất đầu giá trị dương",
+          "chia hệ số tỉ lượng a b c d",
+          "tốc độ tức thời khoảng vô cùng ngắn"
+        ],
+        "loi_giai_thich_thai_son": "Đa số phản ứng có tốc độ giảm dần theo thời gian nên dùng tốc độ trung bình trong một khoảng thời gian, em nhé. Với phản ứng tổng quát aA cộng bB tạo cC cộng dD, tốc độ trung bình bằng trừ một phần a nhân biến thiên nồng độ A chia biến thiên thời gian, tương tự chất B; với sản phẩm C, D không đặt dấu trừ mà chia hệ số c, d. Khoảng vô cùng ngắn gọi là tốc độ tức thời, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Ảnh hưởng của nồng độ và áp suất",
+        "tu_khoa_mo_rong": [
+          "nồng độ tăng va chạm hiệu quả tăng",
+          "hằng số tốc độ k chỉ phụ thuộc nhiệt độ",
+          "phản ứng đơn giản số mũ hệ số",
+          "nén khí tăng nồng độ tăng tốc độ"
+        ],
+        "loi_giai_thich_thai_son": "Thông thường nồng độ chất tham gia tăng thì tốc độ phản ứng tăng, em nhé, vì số va chạm và va chạm hiệu quả giữa các hạt tăng. Ở nhiệt độ không đổi, tốc độ tỉ lệ thuận tích nồng độ với số mũ thích hợp; phản ứng đơn giản một giai đoạn, số mũ là hệ số tỉ lượng. Hằng số tốc độ k chỉ phụ thuộc nhiệt độ. Nén hỗn hợp khí làm nồng độ mỗi khí tăng nên tốc độ tăng, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Ảnh hưởng của nhiệt độ và diện tích bề mặt",
+        "tu_khoa_mo_rong": [
+          "tăng mười độ C tốc độ hai đến bốn lần",
+          "hệ số nhiệt độ Van't Hoff gamma",
+          "đập nhỏ đá vôi diện tích lớn hơn",
+          "hạt càng nhỏ bề mặt càng lớn"
+        ],
+        "loi_giai_thich_thai_son": "Khi tăng nhiệt độ, các hạt chuyển động nhanh hơn, động năng cao hơn, số va chạm hiệu quả tăng nên tốc độ phản ứng tăng, em nhé. Thực nghiệm: tăng mười độ C, tốc độ thường tăng hai đến bốn lần; tỉ số đó gọi là hệ số nhiệt độ Van't Hoff, gamma càng lớn ảnh hưởng càng mạnh. Tăng diện tích bề mặt tiếp xúc, như đập nhỏ đá vôi, cũng làm va chạm hiệu quả tăng, tốc độ tăng, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Ảnh hưởng của chất xúc tác",
+        "tu_khoa_mo_rong": [
+          "năng lượng hoạt hoá tối thiểu",
+          "xúc tác nhiều giai đoạn thấp hơn",
+          "MnO2 phân huỷ H2O2 thoát khí nhanh",
+          "khối lượng bản chất xúc tác không đổi"
+        ],
+        "loi_giai_thich_thai_son": "Năng lượng hoạt hoá là năng lượng tối thiểu cần cung cấp để va chạm giữa các hạt gây ra phản ứng, em nhé. Khi có xúc tác, phản ứng qua nhiều giai đoạn, mỗi giai đoạn có năng lượng hoạt hoá thấp hơn không xúc tác, nên nhiều hạt đủ năng lượng, tốc độ tăng. Thêm MnO2 vào H2O2, khí oxygen thoát nhanh hơn hẳn. Sau phản ứng, khối lượng và bản chất hoá học của xúc tác không đổi, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 19.1 Phân huỷ H2O2 theo thời gian",
+        "tu_khoa_mo_rong": [
+          "bảng mười chín một nồng độ H2O2",
+          "một phẩy không không không xuống không phẩy hai năm mươi",
+          "không đến ba giờ không phẩy không chín tám",
+          "tốc độ giảm dần theo thời gian"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười chín một đo nồng độ H2O2 phân huỷ, em nhé: không giờ một phẩy không không không, ba giờ không phẩy bảy không bảy, sáu giờ không phẩy năm không không, chín giờ không phẩy ba năm bốn, mười hai giờ không phẩy hai năm mươi mol trên lít. Từ không đến ba giờ, tốc độ trung bình bằng trừ không phẩy bảy không bảy trừ một, tất cả chia ba, xấp xỉ không phẩy không chín tám mol trên lít giờ. Càng về sau tốc độ càng giảm, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 19.5 Năng lượng hoạt hoá có xúc tác",
+        "tu_khoa_mo_rong": [
+          "hình mười chín năm đường cong năng lượng",
+          "không xúc tác năng lượng hoạt hoá A",
+          "có xúc tác hai giai đoạn B C",
+          "đỉnh thấp hơn nhiều hạt vượt qua"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười chín năm vẽ năng lượng theo tiến trình phản ứng, em nhé. Đường không xúc tác phải vượt một đỉnh cao, năng lượng hoạt hoá là A. Đường có xúc tác đi qua hai giai đoạn với năng lượng hoạt hoá B và C, đều thấp hơn A nhiều. Đỉnh thấp hơn nên số hạt có đủ năng lượng hoạt hoá nhiều hơn, va chạm hiệu quả nhiều hơn, tốc độ phản ứng tăng, mà xúc tác không bị biến đổi về lượng và chất, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy bảng mười chín một ba khoảng tiếp theo",
+          "ba đến sáu giờ không phẩy không sáu chín",
+          "sáu đến chín giờ không phẩy không bốn chín",
+          "chín đến mười hai giờ không phẩy không ba năm"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là quên dấu trừ và chia sai khoảng thời gian, em nhé. Từ ba đến sáu giờ: trừ không phẩy năm không không trừ không phẩy bảy không bảy, chia ba, bằng không phẩy không sáu chín. Sáu đến chín giờ bằng không phẩy không bốn chín, chín đến mười hai giờ bằng không phẩy không ba năm mol trên lít giờ. Tốc độ giảm dần vì nồng độ H2O2 giảm dần theo thời gian, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu ba X Y hằng số tốc độ",
+          "v bằng k nhân Cx nhân Cy",
+          "ban đầu một phẩy năm nhân mười mũ trừ bảy",
+          "hết nửa X năm nhân mười mũ trừ tám"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là giữ nguyên nồng độ Y khi X đã hết một nửa, em nhé. Câu ba: v bằng k nhân nồng độ X nhân nồng độ Y. Ban đầu hai phẩy năm nhân mười mũ trừ bốn nhân không phẩy không hai nhân không phẩy không ba, bằng một phẩy năm nhân mười mũ trừ bảy mol trên lít giây. Hết nửa X thì X còn không phẩy không một, Y còn không phẩy không hai, tốc độ bằng năm nhân mười mũ trừ tám, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu tám hệ số Van't Hoff",
+          "hai mươi độ không phẩy không năm ba mươi độ không phẩy mười lăm",
+          "gamma bằng ba",
+          "bốn mươi độ không phẩy bốn mươi lăm"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là cộng thêm thay vì nhân hệ số nhiệt độ, em nhé. Câu tám: ở hai mươi độ C tốc độ không phẩy không năm, ba mươi độ C không phẩy mười lăm mol trên lít phút, nên gamma bằng không phẩy mười lăm chia không phẩy không năm, bằng ba. Giả thiết gamma không đổi, ở bốn mươi độ C tốc độ bằng không phẩy mười lăm nhân ba, bằng không phẩy bốn mươi lăm mol trên lít phút, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "đèn xì oxygen acetylene cháy nhanh",
+          "tủ lạnh bảo quản thức ăn chậm lại",
+          "bình dưa muối nồng độ muối",
+          "hình mười chín bảy ứng dụng"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười chín bảy cho ba ứng dụng quen thuộc, em nhé. Đèn xì đốt acetylene bằng oxygen nguyên chất cháy nhanh, nhiệt độ cao hơn đốt bằng oxygen trong không khí, đó là tăng nồng độ. Tủ lạnh hạ nhiệt độ làm phản ứng phân huỷ thức ăn chậm lại. Bình dưa muối dùng nồng độ muối cao, rau lên men chua vừa phải mà không hỏng nhanh. Đổi yếu tố nào là đổi tốc độ theo hướng mong muốn, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "sản xuất nitric acid NH3 oxygen",
+          "tăng nồng độ áp suất nhiệt độ xúc tác",
+          "công nghiệp nhiệt độ cao xúc tác",
+          "thúc đẩy hoặc kìm hãm phản ứng"
+        ],
+        "loi_giai_thich_thai_son": "Câu mười một tạo NO từ NH3 trong sản xuất nitric acid, em nhé: bốn NH3 cộng năm O2 tạo bốn NO cộng sáu H2O, đều là chất khí. Muốn tăng tốc độ, ta tăng nồng độ NH3 và oxygen, tăng áp suất, tăng nhiệt độ và dùng chất xúc tác. Nhiều phản ứng công nghiệp tiến hành ở nhiệt độ cao và dùng xúc tác cũng vì vậy: thúc đẩy phản ứng có lợi, kìm hãm phản ứng bất lợi, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA10_B19_PX1",
+        "nhan_dinh": "Tốc độ trung bình của phản ứng được tính bằng sự thay đổi lượng chất trong một đơn vị thời gian.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "một đơn vị thời gian"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là định nghĩa tốc độ phản ứng trong sách."
+      },
+      {
+        "id": "HOA10_B19_PX2",
+        "nhan_dinh": "Khi nồng độ chất tham gia tăng, tốc độ phản ứng giảm.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "nồng độ tăng tốc độ tăng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nồng độ tăng làm va chạm hiệu quả tăng, tốc độ tăng."
+      },
+      {
+        "id": "HOA10_B19_PX3",
+        "nhan_dinh": "Hằng số tốc độ k phụ thuộc vào nồng độ chất phản ứng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "chỉ phụ thuộc nhiệt độ"
+        ],
+        "giai_thich_chuan": "Sai em nhé. k đặc trưng mỗi phản ứng và chỉ phụ thuộc nhiệt độ."
+      },
+      {
+        "id": "HOA10_B19_PX4",
+        "nhan_dinh": "Tăng áp suất không ảnh hưởng tốc độ phản ứng không có chất khí tham gia.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "không có chất khí"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Áp suất chỉ tác động qua nồng độ chất khí."
+      },
+      {
+        "id": "HOA10_B19_PX5",
+        "nhan_dinh": "Tăng nhiệt độ lên 10 °C, tốc độ phản ứng thường tăng từ 2 đến 4 lần.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "hai đến bốn lần"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là hệ số nhiệt độ Van't Hoff thường gặp."
+      },
+      {
+        "id": "HOA10_B19_PX6",
+        "nhan_dinh": "Sau phản ứng, khối lượng và bản chất hoá học của chất xúc tác bị biến đổi.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "xúc tác không đổi"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Xúc tác không đổi lượng và chất sau phản ứng."
+      }
+    ]
+  }
+}
