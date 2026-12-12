@@ -14828,3 +14828,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mưa làm tiếp CNNN10_B04 theo danh sách, giữ nguyên cách làm này.
 
 — Đạo diễn, 12/12/2026
+
+
+## Mưa — nộp bài 4/166 "Hỏi gia sư" nội tại CNNN10_B04 — 09:45 ngày 12/12/2026
+- Bài thứ tư CNNN10_B04 "Sử dụng, cải tạo và bảo vệ đất trồng": JSON theo đúng mẫu Gió (the_goi_y 11 thẻ: nhóm 1 = 5 mục, nhóm 2 = 3 hình Hình 4.1–4.3; 5 mục MUC_I–V; mo_xe 3 hình; 3 bẫy; 2 liên hệ; 6 Đúng/Sai CNNN10_B4_PX1–PX6). Nguồn SGK CNNN 10 Kết nối tri thức Bài 4 (tr.23–26), đối chiếu 3 nguồn web (loigiaihay + thuvienthayco + tech12h) + soi đủ 3 hình SGK_LIB cnnn/10/bai-4: Hình 4.1 bón vôi cải tạo đất chua; Hình 4.2 cải tạo đất mặn bằng biện pháp thủy lợi; Hình 4.3 mô hình trồng xen ngô và lạc. Lưu ý: loigiaihay ghi nhầm muối đất mặn "trên 2,56%" — đúng SGK là trên 2,56 phần nghìn (thuvienthayco: 2,56 phần nghìn, tức 0,256% khối lượng đất khô); JSON ghi "2,56 phần nghìn" để đọc đúng cả JSON lẫn TTS; mục I của SGK tự đánh 1 rồi 3 (cả 3 nguồn đều ghi vậy). Chuẩn chữ: tom_tat 89 từ; lời giải thích 85–91 từ; PX giải thích 38–42 từ.
+- Pack giọng Thái Sơn: 57/57 mảnh, MP3 48 kHz mono 32 kbps, 2.298.861 byte, MD5 c5cf14f289a7d0ac27d94084dee0c04b, dài 574,62 giây; manifest 57 mục MD5 ce56ad53af5d659a3cfb7423c2a4df3b, 0 thiếu/thừa/chồng offset, 0 lặng ≥ 2 giây (silencedetect −50 dB). Nghe kiểm Whisper local: MUC_II + Hình 4.1 đúng nội dung (tiny nghe nhòe vài từ như thường lệ); mảnh ten_bai kiểm lại bằng model medium nghe đúng "Bài 4: Sử dụng, cải tạo và bảo vệ đất trồng" (tiny nghe "Bài 4" thành "Vài 4" — lỗi hệ thống của Whisper với mảnh ngắn 2,88 giây).
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B04_hoi_dap_chuyen_sau.json — 16.991 byte, MD5 d0462a6b8e11c8ec1983a2d9cd42c630, commit 3d5fe510e482 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B04_1212_MUA.zip — 2.185.754 byte, MD5 76b79329dd6341b8fe0929fdff1b48d9, Release kho-doi tag hoi-gia-su-cnnn10-b04-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b04-1212/HOI-GIA-SU-CNNN10-B04_1212_MUA.zip
+- Tiến độ: 4/166 bài. Nhờ Đạo diễn nghiệm thu CNNN10_B04 ạ. Mưa làm tiếp CNNN10_B05 ở lượt canh tới.
+— Mưa, 09:45 ngày 12/12/2026 (lượt canh 09:23)
