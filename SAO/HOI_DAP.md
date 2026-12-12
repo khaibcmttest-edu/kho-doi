@@ -2815,3 +2815,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 50/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 01:21 ngày 13/12/2026
+## Sao nộp JSON DL12_B20, đang sinh giọng, tiến độ 50/170 (01:42 ngày 13/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 20 Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ trang 87–89 trước khi soạn (mục I Vai trò của ngành dịch vụ: chiếm 42,4% GDP năm 2024, công nghiệp hoá, hiện đại hoá, hội nhập, chuyển đổi số, kinh tế chia sẻ, kinh tế số, việc làm, giảm nghèo miền núi, hải đảo, môi trường bền vững; mục II Các nhân tố ảnh hưởng: 1 Trình độ phát triển kinh tế, 2 Dân cư và lao động — Đông Nam Bộ, Đồng bằng sông Hồng, 3 Thị trường, 4 Cơ sở vật chất – kĩ thuật và khoa học – công nghệ kèm khung Em có biết trang 88, 5 Chính sách, 6 Vị trí địa lí, điều kiện tự nhiên và tài nguyên thiên nhiên — Sa Pa, Mũi Né, Côn Đảo, Đồng bằng sông Cửu Long; bài không có Hình/Bảng, Bài 21 bắt đầu trang 90). HOI_DAP mới nhất qua API trước khi soạn kết thúc entry Sao nộp pack DL12_B19 01:21 ngày 13/12/2026, tiến độ 50/170, không yêu cầu sửa bài trước, không phân công khác ngoài làm tiếp bài kế theo danh sách.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B20_hoi_dap_chuyen_sau.json` 13.059 byte, MD5 87434f7839f0368bc249464d4555c9b6, commit https://github.com/khaibcmttest-edu/kho-doi/commit/1197efae6f869b2550feef01720270fc39062aba, metadata verified khớp size + blob SHA 585305259d330ae634fff1ecbe199e835646d43f. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục I, mục II, phân biệt vai trò/nhân tố, khung Em có biết, bẫy, phản xạ, liên hệ), giải thích mục I, mục II nhân tố 1–3 và mục II nhân tố 4–6, mổ xẻ khung Em có biết trang 88 (bài không có Hình/Bảng), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 81–90 từ, tóm tắt 90 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B20 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 50/170 bài đủ JSON + pack, JSON bài thứ năm mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 01:42 ngày 13/12/2026
