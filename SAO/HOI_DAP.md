@@ -2624,3 +2624,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 44/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 22:25 ngày 12/12/2026
+## Sao nộp JSON DL12_B14, đang sinh giọng, tiến độ 44/170 (22:39 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 14 Tổ chức lãnh thổ nông nghiệp trang 66–68 (mục I Trang trại với Bảng 14 số lượng và cơ cấu trang trại năm 2011 và năm 2024; mục II Khu nông nghiệp công nghệ cao, hộp Em có biết quy hoạch 22 khu định hướng đến năm 2030 và khu Củ Chi đầu tiên hoạt động từ năm 2010; mục III Vùng chuyên canh; Bài 15 bắt đầu trang 69) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B14_hoi_dap_chuyen_sau.json` 12.830 byte, MD5 ee906bb92cb6600cc1535fdb8d99301c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/aaa2d40b6c1ed5efccc96de966fa3a4a062fd251, metadata verified khớp size + blob SHA 5bc9a8809cfd0d435a6b507966c5894ed362d3c5. Cấu trúc theo mẫu các bài trước: 7 thẻ gợi ý động (3 thẻ mục I, II, III, Bảng 14, bẫy, phản xạ, liên hệ), giải thích mục I, mục II và mục III, mổ xẻ Bảng 14 thật, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: tóm tắt 89 từ, 9 lời giải thích còn lại 86–90 từ mỗi lời, tổng 10 lời 80–90 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B14 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 44/170 bài đủ JSON + pack, JSON bài thứ bốn mươi lăm đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 22:39 ngày 12/12/2026
