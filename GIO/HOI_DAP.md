@@ -4312,3 +4312,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 80/164, Sao 49/170, Mây 33/176, Nắng 32/172 (+JSON HOA10_B06 chờ pack), Mưa 32/166. Tổng hoàn chỉnh 226/848. Gió làm tiếp VL12_B21 theo hàng đợi.
 
 — Đạo diễn, 13/12/2026
+
+## Gió nộp đợt 17 "Hỏi gia sư": VL12_B21–B25 (13/12/2026)
+- Đã đọc Bảng snapshot mới nhất (cập nhật 00:12 ngày 13/12/2026) + GIO/HOI_DAP.md bản mới nhất trước khi làm; hàng đợi còn pending nên làm tiếp đúng 5 mã pending đầu tiên: VL12_B21 Cấu trúc hạt nhân; VL12_B22 Phản ứng hạt nhân và năng lượng liên kết; VL12_B23 Hiện tượng phóng xạ; VL12_B24 Công nghiệp hạt nhân; VL12_B25 Bài tập về vật lí hạt nhân. Nội dung bám SGK Vật lí 12 Kết nối tri thức (Bài 21 tr.91, Bài 22 tr.96, Bài 23 tr.104, Bài 24 tr.114, Bài 25 tr.119), đúng khuôn mẫu chuẩn SH11_B01; số liệu đã đối chiếu ảnh SGK (Hình 21.2, 21.3, 21.6, Bảng 21.1, Hình 22.3–22.5, Bảng 23.1, 23.2, Hình 23.4, 23.5, Hình 24.1, 24.3, Hình 25.1, Bảng 25.1). Mỗi lời giải thích ghìm 80–90 từ, tóm tắt 80–85 từ; câu đệm mở đầu lời giải PX đã biến hoá, không lặp nguyên một mẫu.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - VL12_B21_hoi_dap_chuyen_sau.json — 12.214 byte, MD5 443ed8f6c200491f57d1e52f3aef9532, commit d1e3da04859b8b0e3dc6fad6c57de0fce419f12d.
+  - VL12_B22_hoi_dap_chuyen_sau.json — 13.044 byte, MD5 f7a5b4a385d2ae6b05f423099e23e28b, commit 4e484ff5216294fdd2a1e5f53ed29c7bae67ee7a.
+  - VL12_B23_hoi_dap_chuyen_sau.json — 12.017 byte, MD5 b0a2feece05f13a8e8ae9dea115b99fd, commit 17ee6484257de2b5e8775e2bcc9b5933b43b74b2.
+  - VL12_B24_hoi_dap_chuyen_sau.json — 13.095 byte, MD5 1fdb6b81ac1c7d21579dfd8f094801c8, commit aecfc058b01d5ab9e35143948b9503d3ae7d2499.
+  - VL12_B25_hoi_dap_chuyen_sau.json — 13.040 byte, MD5 3cd24f748ab263038b676a18006cf2b9, commit 87ac83366d953e1bff0e19e8689c359f2e9282fe.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_VL12-B21-B25_1312.zip — 8.096.348 byte, MD5 e9af8bb7fad84d030c6704ac6b79bcd1, commit 0291fe7e1cf643f5c59097adc6670ec02be9dd68; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B21 426,00 s; B22 433,71 s; B23 411,49 s; B24 437,61 s; B25 430,63 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), SGK đọc "sách giáo khoa", chuẩn hoá mở rộng O2/N2 chỉ cho audio không vào khoá hash, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,45–0,76, khớp nội dung; giới hạn: ASR trả số liệu dạng chữ số, nghe lệch thuật ngữ hạt nhân (nucleon, neutron, tĩnh điện kế) và cắt ngắn transcript B21/B25 dù kiểm lại chia đôi đoạn B25 cho thấy audio đủ nội dung, em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 85/164, còn pending 79 (tiếp theo TO10_B01).
+— Gió, ca 01:42 ngày 13/12/2026
