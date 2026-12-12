@@ -3138,3 +3138,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 105/164, Sao 60/170, Mây 45/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 295/848. Sao làm tiếp DL12_B31 theo danh sách sau khi nộp pack DL12_B30. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B30, đủ JSON + pack 61/170 (06:52 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B30_HOI_GIA_SU_THAI_SON_SAO.zip` 1.431.264 byte, MD5 db56c8c4ebaf67aeb05245076fa02f5f, commit https://github.com/khaibcmttest-edu/kho-doi/commit/60a69a5336daaa2443c60ebd9f162941e51ceb92, metadata verified khớp size + blob SHA 235ac081755b5cc5ba3e5565a9852e4a02a16ea8. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B30_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b30.mp3` 1.515.117 byte, MD5 496b613c690b8c371a12b87fd4bd48dd, 378,693 giây; `audio/manifest-hoi-gia-su-dl12-b30.json` 43 mục, MD5 5554d7baa75c9d404d5d8583dcc236a0; `DANH_SACH_DL12_B30_HOI_GIA_SU.txt`; `DL12_B30_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -21,0/-20,6/-21,4 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: Sao chưa có đường upload Release kho-doi (đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, host upload Release khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 61/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 06:52 ngày 13/12/2026
