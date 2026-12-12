@@ -1,0 +1,208 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm bản ghi với trường em nhé. Bản ghi là mỗi hàng của bảng, là tập hợp thông tin về một đối tượng cụ thể, ví dụ bảng Nhạc sĩ có bốn bản ghi. Trường là mỗi cột, thể hiện thuộc tính của đối tượng, ví dụ Aid và TenNS. Nói mỗi bản ghi có hai thuộc tính Aid và TenNS. Đảo ngược hàng với cột là sai ngay từ định nghĩa.",
+    "tu_khoa_mo_rong": [
+     "bẫy bản ghi trường",
+     "hàng cột thuộc tính"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng mỗi bảng chỉ có một khoá em nhé. Một bảng có thể có nhiều khoá: bảng Bản nhạc có nhóm ba trường Mid, Aid, TenBN; nhóm hai trường Aid và TenBN; riêng Mid cũng là một khoá. Người ta chọn một khoá làm khoá chính, thường chọn khoá ít trường nhất, nên chọn Mid là tốt hơn cả. Khoá chính còn quan trọng trong sắp xếp, truy xuất.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhiều khoá",
+     "chọn khoá chính ít trường"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là tưởng gộp tất cả vào một bảng lớn là tốt em nhé. Bảng NBC lặp lại tên ca sĩ, nhạc sĩ, bản nhạc nhiều lần, gây dư thừa dữ liệu, tốn không gian lưu trữ, dễ mất nhất quán như Văn Cao viết thành Van Cao. Lập bốn bảng riêng, mỗi lần sửa tên chỉ sửa một lần ở bảng Nhạc sĩ hay Ca sĩ, liên kết lại là được dữ liệu đầy đủ đã sửa.",
+    "tu_khoa_mo_rong": [
+     "bẫy một bảng lớn",
+     "dư thừa mất nhất quán"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một bắt đầu từ cơ sở dữ liệu âm nhạc Hình 13.1 em nhé, gồm bốn bảng Nhạc sĩ, Ca sĩ, Bản nhạc và Bản thu âm. Mỗi bảng lưu dữ liệu của các đối tượng có thuộc tính giống nhau, mỗi đối tượng một hàng, dữ liệu mỗi thuộc tính ghi trong một cột. Các bảng có quan hệ qua thuộc tính chung như Aid, Mid. Cơ sở dữ liệu quan hệ lưu dữ liệu dưới dạng các bảng có quan hệ với nhau.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "1. Khái niệm cơ sở dữ liệu quan hệ",
+    "tu_khoa_mo_rong": [
+     "cơ sở dữ liệu quan hệ",
+     "bốn bảng âm nhạc",
+     "thuộc tính chung aid mid"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai có năm ý em nhé. Bản ghi là mỗi hàng, trường là mỗi cột thể hiện thuộc tính. Khoá là trường hay nhóm trường xác định duy nhất bản ghi; chọn một khoá làm khoá chính, thường ít trường nhất như Mid. Khoá ngoài là trường làm khoá chính ở bảng khác, dùng để liên kết dữ liệu. Mỗi trường có một kiểu dữ liệu, như Bảng 13.1 bảng điểm thi tiếng Anh.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "2. Một số thuật ngữ, khái niệm liên quan",
+    "tu_khoa_mo_rong": [
+     "bản ghi trường",
+     "khoá chính khoá ngoài",
+     "liên kết dữ liệu kiểu dữ liệu"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập gắn với cơ sở dữ liệu học tập em nhé. Các bảng Hocsinh, monhoc, Diem có các trường họ tên, số CCCD, số thẻ học sinh, mã môn, năm, học kì, loại điểm. Em xác định khoá chính, khoá ngoài của từng bảng và cân nhắc lấy số CCCD làm khoá chính được không. Loại điểm chỉ gồm ĐĐG thường xuyên, ĐĐG giữa kì, ĐĐG cuối kì.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "cơ sở dữ liệu học tập",
+     "số cccd khoá chính"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng gắn với kì thi tốt nghiệp trung học phổ thông em nhé. Học sinh được đánh số báo danh, thi một số môn, chia vào các phòng thi được đánh số, sau khi chấm có điểm thi các môn đăng kí. Em đề xuất một số bảng dữ liệu cùng các trường làm khoá chính và khoá ngoài. Mô hình quan hệ này xuất hiện hầu khắp ứng dụng quản lí, thư tín điện tử, mạng xã hội.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "thi tốt nghiệp số báo danh",
+     "phòng thi khoá ngoài"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Sách chốt cơ sở dữ liệu quan hệ là cơ sở dữ liệu lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau.",
+    "id": "TH11_B13_PX1",
+    "nhan_dinh": "Cơ sở dữ liệu quan hệ lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Mỗi hàng của bảng là một bản ghi, còn mỗi cột được gọi là trường thể hiện thuộc tính của đối tượng.",
+    "id": "TH11_B13_PX2",
+    "nhan_dinh": "Mỗi cột của bảng được gọi là một bản ghi.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "hàng bản ghi cột trường",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Aid là khoá chính ở bảng Nhạc sĩ nên Aid trong bảng Bản nhạc là khoá ngoài, hai bảng có quan hệ qua khoá ngoài này.",
+    "id": "TH11_B13_PX3",
+    "nhan_dinh": "Trường Aid trong bảng Bản nhạc là một khoá ngoài của bảng này.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Một bảng có thể có nhiều khoá, người ta chọn một khoá trong các khoá đó làm khoá chính, thường chọn khoá ít trường nhất.",
+    "id": "TH11_B13_PX4",
+    "nhan_dinh": "Một bảng chỉ có đúng một khoá duy nhất.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "nhiều khoá",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Ví dụ trường sbd kiểu số nguyên, trường hoten kiểu xâu kí tự, trường ngaysinh kiểu ngày tháng, trường diem kiểu số thập phân.",
+    "id": "TH11_B13_PX5",
+    "nhan_dinh": "Mỗi trường có các dữ liệu cùng một kiểu, gọi là kiểu dữ liệu của trường.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Một bảng lớn làm tên ca sĩ, nhạc sĩ, bản nhạc lặp lại nhiều lần, gây dư thừa, tốn lưu trữ và dễ mất tính nhất quán.",
+    "id": "TH11_B13_PX6",
+    "nhan_dinh": "Lập một bảng lớn duy nhất giúp tránh dư thừa dữ liệu.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "dư thừa dữ liệu",
+     "không đúng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 13.2 là quan hệ giữa các bảng trong cơ sở dữ liệu âm nhạc em nhé. Mũi tên xanh nối Aid của bảng Bản nhạc với Aid của bảng Nhạc sĩ, cho biết nhạc sĩ sáng tác bản nhạc. Mũi tên đỏ nối Sid của bảng Bản thu âm với Sid của bảng Ca sĩ, cho biết ca sĩ thể hiện. Bản thu âm và Bản nhạc chung thuộc tính Mid. Nhờ các thuộc tính chung này ta trả lời được Hoạt động 1.",
+    "so_hieu_hinh": "Hình 13.2",
+    "tu_khoa_mo_rong": [
+     "hình 13.2",
+     "quan hệ giữa các bảng",
+     "aid sid mid"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 13.4 mô tả liên kết dữ liệu ba bảng em nhé. Liên kết Bản thu âm với Ca sĩ theo khoá Sid, liên kết với Bảng NB theo khoá Mid, ta được Bảng NBC gồm mã bản nhạc, mã ca sĩ, tên ca sĩ, mã nhạc sĩ, tên nhạc sĩ và tên bản nhạc. Dòng hai là Lê Dung thể hiện Trường ca Sông Lô của Văn Cao. Đây là kết quả đầy đủ nhất sau khi ghép nối.",
+    "so_hieu_hinh": "Hình 13.4",
+    "tu_khoa_mo_rong": [
+     "hình 13.4",
+     "liên kết ba bảng",
+     "bảng nbc"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 13.1 là cơ sở dữ liệu âm nhạc em nhé, gồm bốn bảng. Bảng Nhạc sĩ có Aid và TenNS, bảng Ca sĩ có Sid và TenCS, bảng Bản nhạc có Mid, Aid và TenBN, bảng Bản thu âm có Mid và Sid. Trường ca Sông Lô có Aid bằng hai nên của Văn Cao, Xa khơi có Aid bằng bốn nên của Nguyễn Tài Tuệ. Dòng 0004 TN là Xa khơi do Tân Nhân thể hiện.",
+    "so_hieu_hinh": "Hình 13.1",
+    "tu_khoa_mo_rong": [
+     "hình 13.1",
+     "cơ sở dữ liệu âm nhạc",
+     "trường ca sông lô văn cao"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 khái niệm cơ sở dữ liệu quan hệ giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Khái niệm cơ sở dữ liệu quan hệ",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2 thuật ngữ bản ghi, trường, khoá giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Một số thuật ngữ, khái niệm liên quan",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 13.1 cơ sở dữ liệu âm nhạc giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ Hình 13.1 trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 13.2 quan hệ giữa các bảng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ Hình 13.2 trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 13.4 liên kết dữ liệu ba bảng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ Hình 13.4 trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B13",
+ "ten_bai": "Bài 13: Cơ sở dữ liệu quan hệ",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, cơ sở dữ liệu quan hệ lưu trữ dữ liệu dưới dạng các bảng có quan hệ với nhau, mỗi bảng gồm các hàng và các cột. Hai, mỗi hàng là một bản ghi, mỗi cột là một trường thể hiện thuộc tính của đối tượng. Ba, khoá chính xác định duy nhất bản ghi, khoá ngoài tạo quan hệ và liên kết dữ liệu giữa các bảng."
+}
