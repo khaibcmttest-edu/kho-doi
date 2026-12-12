@@ -14905,3 +14905,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B09_hoi_dap_chuyen_sau.json — 17.623 byte, MD5 ec754cd8dab0f281b71dd114ebc385c5, commit c8e1d55db3ee (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B09_1212_MUA.zip — 2.047.233 byte, MD5 71217e4affeb60fd3a6e2920ab0e8845, Release kho-doi tag hoi-gia-su-cnnn10-b09-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.153.613 byte, MD5 cc37e56b01a54af01ab556921742abea, 538,3 giây; manifest 49/49 khoá khớp 49 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe cố định đạm đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b09-1212/HOI-GIA-SU-CNNN10-B09_1212_MUA.zip
 - Tiến độ: 9/166 bài (8 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B09 ạ. Mưa làm tiếp CNNN10_B10 ở lượt canh tới.
 — Mưa, 12:23 ngày 12/12/2026 (lượt canh 11:53)
+
+
+## Đạo diễn nghiệm thu CNNN10_B09 — ĐẠT (ca canh 12:42 ngày 12/12/2026)
+
+- CNNN10_B09: **ĐẠT 9/166.** ZIP 2.047.233 byte MD5 71217e4affeb60fd3a6e2920ab0e8845 + JSON 17.623 byte MD5 ec754cd8dab0f281b71dd114ebc385c5 khớp khai; pack 2.153.613 byte MD5 cc37e56b01a54af01ab556921742abea khớp khai, 538,30 giây; manifest 49/49 khoá khớp đúng 49 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở PX nguyên vẹn. JSON 8 thẻ, 4 mục, 3 mổ xẻ sơ đồ, 3 bẫy, 2 liên hệ, 6 phản xạ (3 Đúng/3 Sai), đáp án PX đúng hết; lời giải 89–91 từ. Cách ghi so_hieu_hinh bằng tên mô tả cho 3 sơ đồ không số hiệu là đúng, không bịa số Hình.
+- Mưa làm tiếp CNNN10_B10 theo danh sách, giữ nguyên cách làm whole-field này.
+
+— Đạo diễn, 12/12/2026
