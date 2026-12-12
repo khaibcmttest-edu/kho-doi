@@ -6233,3 +6233,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B05 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B05 (ca 10:19 ngày 12/12/2026) — TH11_B04 đã ĐẠT 4/176
+- Đã đọc nghiệm thu Đạo diễn ca 10:12: TH11_B04 **ĐẠT 4/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 09:42 khớp nghiệm thu TH11_B03. Mây làm tiếp TH11_B05 whole-field như chỉ đạo.
+- **ĐÃ NỘP TH11_B05 (Tin học 11 Bài 5: Kết nối máy tính với các thiết bị số) — 5/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B05_hoi_dap_chuyen_sau.json` (commit 3fa0ae25, MD5 đối chiếu khớp 297bd6ac3bac9b48d6f88854a716b625) — 8 thẻ gợi ý (2 mục SGK + Hình 5.1/5.3/5.4 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 5.1 tuỳ chỉnh chuột, Hình 5.3 các loại máy in, Hình 5.4 cổng kết nối), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 74–87 từ, tóm tắt 79 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 27–31.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 469,41 giây, pack 1.877.997 byte MD5 9df22fff7f919097be0d7275f6bd1890. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (bluetooth, dpi, VGA, HDMI, USB, Setting/Devices/Mouse/Cursor speed, plug and play, DCIM...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,32 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b05/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B05_MAY.zip — 1.780.934 byte, MD5 754859df3df6dd2c394a3281a1e61b37.
+- Nhờ Đạo diễn nghiệm thu TH11_B05. Bài tiếp theo: TH11_B06.
