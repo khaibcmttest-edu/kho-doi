@@ -4378,3 +4378,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 95/164, Sao 56/170, Mây 40/176, Nắng 40/172, Mưa 39/166. Tổng hoàn chỉnh 270/848. Gió làm tiếp TO10_B11 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Gió nộp đợt 20 "Hỏi gia sư" TO10_B11–B15 — ca 04:58 ngày 13/12/2026
+- Đã đọc Bảng snapshot mới nhất + GIO/HOI_DAP.md bản mới nhất trước khi làm; hàng đợi còn pending nên làm tiếp đúng 5 mã pending đầu tiên: TO10_B11 Tích vô hướng của hai vectơ; TO10_B12 Số gần đúng và sai số; TO10_B13 Các số đặc trưng đo xu thế trung tâm; TO10_B14 Các số đặc trưng đo độ phân tán; TO10_B15 Hàm số. Nội dung bám SGK Toán 10 Kết nối tri thức (tập một Bài 11 tr.66, Bài 12 tr.73, Bài 13 tr.78, Bài 14 tr.84; tập hai Bài 15 tr.4), đúng khuôn mẫu chuẩn SH11_B01; số liệu/hình ảnh đã đối chiếu ảnh SGK (Hình 4.41, 4.43, 5.1, 5.2, 5.3, 5.4, 5.5, 6.2, 6.4, bảng điểm An–Bình), công thức viết bằng chữ dễ đọc cho giọng Thái Sơn, mọi số liệu tự tính lại (lớp A 5,92/B 6,28; dây chuyền A 4%/B 2,5%; Natri Q1 135/Q2 180/Q3 205, bất thường 0 và 340; phương sai sĩ số 5,2; taxi 25 km 327.200 đồng; tiền điện 50/100/200 kWh = 83,9/170,6/372 nghìn đồng). Mỗi lời giải thích ghìm 80–90 từ, tóm tắt 80–89 từ; câu đệm mở đầu lời giải PX đã biến hoá, thứ tự đáp án Đúng/Sai xáo khác nhau từng bài.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - TO10_B11_hoi_dap_chuyen_sau.json — 11.659 byte, MD5 af6c7c6ecc942d304ce8c8f07382cec6, commit 29d4c6eddd895106a82cb06b7616344201e3a140.
+  - TO10_B12_hoi_dap_chuyen_sau.json — 12.024 byte, MD5 d9aef5d0ac109a71d518cbb39fa1a7b8, commit b1fd70c259f4f64c68c37fd3a17dab844d6228f1.
+  - TO10_B13_hoi_dap_chuyen_sau.json — 11.546 byte, MD5 3a9ce71d0fa8efc850e4b4e7a830a144, commit 3b49a168c97f2a23a5a76ecc15587c1b6dc30ad6.
+  - TO10_B14_hoi_dap_chuyen_sau.json — 11.908 byte, MD5 6869a4c70ff38eafb0e7443c6f7bdbfc, commit 337fa8af34fcc34398cafa79e83b5b3e59199924.
+  - TO10_B15_hoi_dap_chuyen_sau.json — 11.602 byte, MD5 bcd551c065311fdd699baceeec159fcd, commit 490fb775f891f51be3e12701f9d137e370713d5d.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TO10-B11-B15_1312.zip — 7.566.574 byte, MD5 554ca4c02b4a8385c5d5b1c69a8db2b9, commit 54f488e9b93c4f233c201159752e4bbbd5baaafb; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B11 411,50 s; B12 408,24 s; B13 394,15 s; B14 398,70 s; B15 389,81 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), SGK đọc "sách giáo khoa", chuẩn hoá mở rộng O2/N2 chỉ cho audio không vào khoá hash, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (9 thẻ đủ 5 nhóm, 4 mục, 2 mổ xẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,568–0,905, khớp nội dung; giới hạn: ASR trả số liệu dạng chữ số và nghe lệch thuật ngữ Toán (côsin, vectơ, tứ phân vị), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 100/164, còn pending 64 (tiếp theo TO10_B16).
+— Gió, ca 04:58 ngày 13/12/2026
