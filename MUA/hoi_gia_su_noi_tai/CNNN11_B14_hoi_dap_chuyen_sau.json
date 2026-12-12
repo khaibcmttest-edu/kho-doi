@@ -1,0 +1,497 @@
+{
+ "ma_bai": "CNNN11_B14",
+ "ten_bai": "Bài 14: Một số bệnh phổ biến ở trâu, bò và biện pháp phòng, trị bệnh",
+ "tom_tat_sgk": "Bài mười bốn giúp em nhận biết hai bệnh phổ biến ở trâu, bò là bệnh lở mồm, long móng và bệnh tụ huyết trùng. Em học đặc điểm, nguyên nhân gây bệnh và biện pháp phòng, trị từng bệnh, cùng cách đọc Hình mười bốn chấm một về triệu chứng lở mồm, long móng. Em còn học cách so sánh biện pháp phòng, trị hai bệnh, cách phát hiện trâu, bò bệnh, cách ly, báo thú y và liên hệ biện pháp phòng bệnh ở gia đình, địa phương.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Hai bệnh phổ biến ở trâu, bò là những bệnh nào, nguyên nhân và cách phòng, trị ra sao",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.1: Đặc điểm và nguyên nhân gây bệnh lở mồm, long móng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ đặc điểm và nguyên nhân gây bệnh lở mồm, long móng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.2: Biện pháp phòng, trị bệnh lở mồm, long móng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ biện pháp phòng, trị bệnh lở mồm, long móng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II.1: Đặc điểm và nguyên nhân gây bệnh tụ huyết trùng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ đặc điểm và nguyên nhân gây bệnh tụ huyết trùng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II.2: Biện pháp phòng, trị bệnh tụ huyết trùng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ biện pháp phòng, trị bệnh tụ huyết trùng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Luyện tập và Vận dụng: So sánh hai bệnh và phòng bệnh an toàn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập, vận dụng của bài này giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 14.1: Một số triệu chứng của bệnh lở mồm, long móng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình mười bốn chấm một về triệu chứng lở mồm, long móng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 14.1 bản đánh số: Một số triệu chứng của bệnh lở mồm, long móng ở trâu, bò",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình mười bốn chấm một bản đánh số giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích ảnh: Người mặc đồ bảo hộ phun thuốc sát trùng chuồng bò sữa",
+    "cau_hoi_kich_hoat": "Thầy giải thích ảnh phun thuốc sát trùng chuồng bò giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích bảng: So sánh biện pháp phòng, trị hai bệnh lở mồm, long móng và tụ huyết trùng",
+    "cau_hoi_kich_hoat": "Thầy giải thích bảng so sánh biện pháp phòng, trị hai bệnh giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Hai bệnh phổ biến ở trâu, bò là những bệnh nào, nguyên nhân và cách phòng, trị ra sao",
+    "loi_giai_thich_thai_son": "Thầy giảng phần mở đầu nhé. Bài này hỏi có những bệnh phổ biến nào ở trâu, bò, nguyên nhân nào gây ra các bệnh đó và biện pháp nào phòng, trị bệnh hiệu quả. Hai bệnh phổ biến ở trâu, bò là bệnh lở mồm, long móng và bệnh tụ huyết trùng. Mỗi bệnh có nguyên nhân và cách lây khác nhau, nhưng đều gây hại cho đàn trâu, bò, làm giảm năng suất chăn nuôi, em cần học để phòng bệnh ngay từ đầu thật tốt, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Mở đầu",
+     "bệnh phổ biến ở trâu, bò",
+     "bệnh lở mồm, long móng",
+     "bệnh tụ huyết trùng",
+     "nguyên nhân",
+     "cách lây",
+     "biện pháp phòng, trị",
+     "năng suất chăn nuôi",
+     "tr.71",
+     "tiết 37-39",
+     "tuần 19",
+     "Học kì 2",
+     "Chương IV"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I.1 Đặc điểm và nguyên nhân gây bệnh lở mồm, long móng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy giảng bệnh lở mồm, long móng ở trâu, bò nhé. Bệnh là bệnh truyền nhiễm cấp tính, lây lan nhanh, mạnh, rộng ở các loài động vật guốc chẵn, thời gian ủ bệnh từ hai đến bảy ngày. Trâu, bò bệnh sốt đột ngột, viêm mụn nước rồi lở loét ở miệng, vú, vùng móng chân, nước bọt chảy nhiều như Hình mười bốn chấm một. Nguyên nhân gây bệnh là do virus lở mồm, long móng có vật chất di truyền là RNA thuộc họ Picornaviridae, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bệnh lở mồm, long móng",
+     "truyền nhiễm cấp tính",
+     "lây lan nhanh",
+     "lây lan mạnh",
+     "lây lan rộng",
+     "động vật guốc chẵn",
+     "thời gian ủ bệnh",
+     "2-7 ngày",
+     "sốt đột ngột",
+     "viêm mụn nước",
+     "lở loét",
+     "nước bọt chảy nhiều",
+     "Hình 14.1",
+     "virus lở mồm, long móng",
+     "RNA",
+     "Picornaviridae",
+     "type A",
+     "type O",
+     "Asia1",
+     "mục I.1",
+     "tr.71"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "I.2 Biện pháp phòng, trị bệnh lở mồm, long móng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy giảng biện pháp phòng, trị bệnh lở mồm, long móng nhé. Để phòng bệnh, em kiểm dịch ở biên giới, cấm mua bán, xuất nhập trâu, bò trong vùng có dịch, khai báo đầy đủ, kịp thời khi có dịch hay nghi có dịch. Em vệ sinh, tiêu độc chuồng trại đúng quy trình, cách ly triệt để gia súc bị bệnh và tiêm vaccine đầy đủ theo khuyến cáo của cơ quan thú y. Bệnh chưa có thuốc đặc trị nên tiêm vaccine là quan trọng nhất, em nhé.",
+    "tu_khoa_mo_rong": [
+     "biện pháp phòng, trị",
+     "bệnh lở mồm, long móng",
+     "kiểm dịch ở biên giới",
+     "cấm mua bán",
+     "vùng có dịch",
+     "khai báo",
+     "vệ sinh",
+     "tiêu độc chuồng trại",
+     "cách ly triệt để",
+     "tiêm vaccine đầy đủ",
+     "cơ quan thú y",
+     "chưa có thuốc đặc trị",
+     "quan trọng nhất",
+     "mục I.2",
+     "tr.72"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "II.1 Đặc điểm và nguyên nhân gây bệnh tụ huyết trùng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy giảng bệnh tụ huyết trùng ở trâu, bò nhé. Bệnh là bệnh truyền nhiễm cấp tính ở trâu, bò, gây tụ huyết từng mảng và xuất huyết ở một số vùng như niêm mạc mắt, miệng, mũi, da. Vì bệnh lây lan nhanh trong đàn nên em phải quan sát trâu, bò mỗi ngày để phát hiện sớm con bệnh, cách ly ngay và báo thú y địa phương. Nguyên nhân gây bệnh là do vi khuẩn Gram âm có tên là Pasteurella multocida gây ra, em nhớ kĩ nhé.",
+    "tu_khoa_mo_rong": [
+     "bệnh tụ huyết trùng",
+     "truyền nhiễm cấp tính",
+     "tụ huyết từng mảng",
+     "xuất huyết",
+     "niêm mạc mắt",
+     "niêm mạc miệng",
+     "niêm mạc mũi",
+     "da",
+     "phát hiện sớm",
+     "cách ly",
+     "báo thú y",
+     "vi khuẩn",
+     "Gram âm",
+     "Pasteurella multocida",
+     "mục II.1",
+     "tr.72",
+     "tr.73"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "II.2 Biện pháp phòng, trị bệnh tụ huyết trùng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy giảng biện pháp phòng, trị bệnh tụ huyết trùng nhé. Để phòng bệnh, em cho trâu, bò ăn, uống đầy đủ, khoa học, chăm sóc, sử dụng và khai thác hợp lí để tăng sức đề kháng. Em giữ chuồng trại, bãi chăn thả khô thoáng, lưu thông khí, vệ sinh sát trùng định kì và tiêm vaccine đầy đủ theo quy định. Khi phát hiện gia súc bệnh, em báo ngay cho thú y địa phương, phát hiện sớm và điều trị bằng thuốc kháng sinh, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "biện pháp phòng, trị",
+     "bệnh tụ huyết trùng",
+     "ăn, uống đầy đủ",
+     "khoa học",
+     "chăm sóc hợp lí",
+     "tăng sức đề kháng",
+     "bổ sung sản phẩm tăng sức đề kháng",
+     "chuồng trại khô thoáng",
+     "bãi chăn thả",
+     "lưu thông khí",
+     "vệ sinh sát trùng định kì",
+     "tiêm vaccine đầy đủ",
+     "báo thú y",
+     "phát hiện sớm",
+     "kháng sinh",
+     "trợ tim",
+     "trợ sức",
+     "long não",
+     "cafein",
+     "vitamin",
+     "mục II.2",
+     "tr.73"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Luyện tập và Vận dụng: So sánh hai bệnh và phòng bệnh an toàn ở địa phương",
+    "loi_giai_thich_thai_son": "Thầy giảng phần luyện tập, vận dụng nhé. Luyện tập một yêu cầu em nêu đặc điểm và nguyên nhân của hai bệnh lở mồm, long móng và tụ huyết trùng. Luyện tập hai yêu cầu em so sánh biện pháp phòng, trị hai bệnh rồi liên hệ thực tiễn ở gia đình, địa phương. Phần vận dụng yêu cầu em đề xuất biện pháp phòng bệnh an toàn cho người, vật nuôi và môi trường trong chăn nuôi trâu, bò ở địa phương em, em nhớ thật kĩ nhé.",
+    "tu_khoa_mo_rong": [
+     "Luyện tập",
+     "Vận dụng",
+     "so sánh",
+     "bảng so sánh",
+     "đặc điểm",
+     "nguyên nhân",
+     "biện pháp phòng, trị",
+     "liên hệ thực tiễn",
+     "gia đình",
+     "địa phương",
+     "phòng bệnh an toàn",
+     "người",
+     "vật nuôi",
+     "môi trường",
+     "tr.73"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 14.1: Một số triệu chứng của bệnh lở mồm, long móng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình mười bốn chấm một cùng em nhé. Hình ghép hai ảnh triệu chứng của bệnh lở mồm, long móng ở trâu, bò: ảnh a chụp mõm trâu, bò chảy nước mũi, nước bọt, ảnh b chụp móng chân bị nứt, long móng. Hai triệu chứng này cho thấy bệnh gây lở loét ở miệng và làm long móng chân, trâu, bò bệnh kém ăn, đi lại khó khăn. Khi thấy trâu, bò có dấu hiệu này, em cách ly ngay và báo thú y, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 14.1",
+     "triệu chứng",
+     "bệnh lở mồm, long móng",
+     "chảy nước mũi",
+     "chảy nước bọt",
+     "móng bị nứt",
+     "long móng",
+     "lở loét",
+     "kém ăn",
+     "đi lại khó khăn",
+     "cách ly",
+     "báo thú y",
+     "tr.71",
+     "tr.72"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 14.1 bản đánh số 1–2: Một số triệu chứng của bệnh lở mồm, long móng ở trâu, bò",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình mười bốn chấm một bản đánh số cùng em nhé. Đây là cùng một hình với bản đầy đủ, nhưng hai ảnh triệu chứng được đánh số một và hai trong khoanh tròn đỏ ở góc dưới mỗi ảnh thay cho chữ cái a và b. Số một là ảnh mõm trâu, bò chảy nước mũi, nước bọt, số hai là ảnh móng chân bị nứt, long móng. Em đối chiếu số một, số hai với ảnh a, ảnh b để nhớ đúng từng triệu chứng, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 14.1",
+     "bản đánh số",
+     "triệu chứng",
+     "bệnh lở mồm, long móng",
+     "chảy nước mũi",
+     "chảy nước bọt",
+     "móng bị nứt",
+     "long móng",
+     "tr.71",
+     "tr.72"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Ảnh: Người mặc đồ bảo hộ phun thuốc sát trùng chuồng bò sữa",
+    "loi_giai_thich_thai_son": "Thầy đọc ảnh phun thuốc sát trùng chuồng bò cùng em nhé. Ảnh chụp một người mặc đồ bảo hộ màu xanh, đội mũ, đeo khẩu trang, đang phun thuốc sát trùng trong chuồng nuôi bò sữa có nhiều dãy bò đứng hai bên. Đây là hình ảnh biện pháp vệ sinh, tiêu độc chuồng trại đúng quy trình để phòng bệnh lở mồm, long móng và bệnh tụ huyết trùng, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "phun thuốc sát trùng",
+     "đồ bảo hộ",
+     "khẩu trang",
+     "chuồng nuôi bò sữa",
+     "vệ sinh",
+     "tiêu độc chuồng trại",
+     "phòng bệnh",
+     "bệnh lở mồm, long móng",
+     "bệnh tụ huyết trùng",
+     "tr.72"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Bảng: So sánh biện pháp phòng, trị bệnh lở mồm, long móng và bệnh tụ huyết trùng",
+    "loi_giai_thich_thai_son": "Thầy đọc bảng so sánh biện pháp phòng, trị hai bệnh cùng em nhé. Điểm giống nhau là cả hai bệnh đều phòng bằng cách giữ chuồng trại khô thoáng, vệ sinh sát trùng định kì và tiêm vaccine đầy đủ. Điểm khác là bệnh lở mồm, long móng chưa có thuốc đặc trị, phải kiểm dịch ở biên giới và cấm mua bán trong vùng dịch, còn bệnh tụ huyết trùng trị bằng kháng sinh kết hợp thuốc trợ tim, trợ sức, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bảng so sánh",
+     "biện pháp phòng, trị",
+     "bệnh lở mồm, long móng",
+     "bệnh tụ huyết trùng",
+     "chuồng trại khô thoáng",
+     "vệ sinh sát trùng định kì",
+     "tiêm vaccine đầy đủ",
+     "chưa có thuốc đặc trị",
+     "kiểm dịch ở biên giới",
+     "cấm mua bán",
+     "vùng dịch",
+     "kháng sinh",
+     "trợ tim",
+     "trợ sức",
+     "Luyện tập 2",
+     "tr.73"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn khi làm bài hay lẫn nguyên nhân gây hai bệnh với nhau. Em nhớ chắc: bệnh lở mồm, long móng do virus lở mồm, long móng có vật chất di truyền là RNA thuộc họ Picornaviridae gây ra, còn bệnh tụ huyết trùng do vi khuẩn Gram âm Pasteurella multocida gây ra. Nhớ kĩ cặp virus và vi khuẩn này, em sẽ không bị lừa khi gặp câu hỏi về nguyên nhân gây bệnh, em nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy lẫn nguyên nhân",
+     "virus",
+     "vi khuẩn",
+     "bệnh lở mồm, long móng",
+     "RNA",
+     "Picornaviridae",
+     "bệnh tụ huyết trùng",
+     "Gram âm",
+     "Pasteurella multocida",
+     "mục I",
+     "mục II"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn khi làm bài tưởng cả hai bệnh đều đã có thuốc chữa như bệnh tụ huyết trùng. Em nhớ chắc: bệnh lở mồm, long móng chưa có thuốc điều trị đặc hiệu, khi trâu, bò bệnh chỉ điều trị tích cực, cách ly triệt để và tiêm vaccine phòng bệnh mới là chính. Chỉ bệnh tụ huyết trùng mới dùng kháng sinh kết hợp thuốc trợ tim, trợ sức để điều trị, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy tưởng có thuốc chữa",
+     "bệnh lở mồm, long móng",
+     "chưa có thuốc điều trị",
+     "điều trị tích cực",
+     "cách ly triệt để",
+     "tiêm vaccine",
+     "bệnh tụ huyết trùng",
+     "kháng sinh",
+     "trợ tim",
+     "trợ sức",
+     "Luyện tập 2",
+     "tr.73"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn khi làm bài tưởng bệnh lở mồm, long móng chỉ hại trâu, bò nên chủ quan. Em nhớ chắc: bệnh lây lan rất nhanh, mạnh, rộng ở các loài động vật guốc chẵn như trâu, bò, lợn, dê, cừu, nên khi có dịch phải kiểm dịch ở biên giới, cấm mua bán trong vùng dịch và khai báo đầy đủ, kịp thời khi có dịch hay nghi có dịch, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy chủ quan với lở mồm, long móng",
+     "bệnh lở mồm, long móng",
+     "lây lan nhanh",
+     "lây lan mạnh",
+     "lây lan rộng",
+     "động vật guốc chẵn",
+     "kiểm dịch ở biên giới",
+     "cấm mua bán",
+     "vùng dịch",
+     "khai báo",
+     "mục I",
+     "tr.72"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ ở gia đình em nhé. Nhà em nuôi trâu, bò thì nhớ quan sát đàn trâu, bò mỗi ngày, khi thấy trâu, bò sốt, chảy nhiều nước bọt, có mụn nước ở miệng hay móng chân thì cách ly ngay và báo thú y, không tự mua thuốc về chữa. Em còn nhớ vệ sinh chuồng trại, khử trùng định kì và tiêm phòng vaccine đầy đủ cho đàn trâu, bò theo lịch của thú y, em nhé.",
+    "tu_khoa_mo_rong": [
+     "gia đình",
+     "nuôi trâu, bò",
+     "quan sát đàn trâu, bò",
+     "sốt",
+     "chảy nước bọt",
+     "mụn nước",
+     "cách ly",
+     "báo thú y",
+     "không tự mua thuốc",
+     "vệ sinh chuồng trại",
+     "khử trùng",
+     "tiêm phòng vaccine",
+     "mục I",
+     "mục II"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ ở địa phương em nhé. Khi địa phương có dịch lở mồm, long móng, người chăn nuôi phải cấm mua bán, vận chuyển trâu, bò trong vùng có dịch, khai báo kịp thời khi có dịch, chôn sâu gia súc chết giữa hai lớp vôi rồi lấp đất kĩ. Người dân nhớ phun thuốc sát trùng chuồng trại đều đặn và tiêm vaccine đầy đủ cho đàn trâu, bò để phòng bệnh, em nhé.",
+    "tu_khoa_mo_rong": [
+     "địa phương",
+     "dịch lở mồm, long móng",
+     "cấm mua bán",
+     "vận chuyển",
+     "vùng có dịch",
+     "khai báo",
+     "chôn sâu",
+     "hai lớp vôi",
+     "phun thuốc sát trùng",
+     "tiêm vaccine đầy đủ",
+     "Mở đầu",
+     "tr.71",
+     "tr.72"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN11_B14_PX1",
+    "nhan_dinh": "Hai bệnh phổ biến ở trâu, bò trong bài này là bệnh lở mồm, long móng và bệnh tụ huyết trùng.",
+    "giai_thich_chuan": "Đúng em nhé. Hai bệnh phổ biến ở trâu, bò là bệnh lở mồm, long móng và bệnh tụ huyết trùng, mỗi bệnh có đặc điểm, nguyên nhân và biện pháp phòng, trị riêng trong sách giáo khoa, em nhớ thật kĩ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "hai bệnh phổ biến",
+     "bệnh lở mồm, long móng",
+     "bệnh tụ huyết trùng",
+     "Mở đầu",
+     "tr.71"
+    ]
+   },
+   {
+    "id": "CNNN11_B14_PX2",
+    "nhan_dinh": "Bệnh lở mồm, long móng ở trâu, bò do vi khuẩn Gram âm Pasteurella multocida gây ra.",
+    "giai_thich_chuan": "Sai em nhé. Bệnh lở mồm, long móng do virus lở mồm, long móng gây ra, virus có vật chất di truyền là RNA, chứ không phải do vi khuẩn gây ra. Vi khuẩn Pasteurella multocida gây bệnh tụ huyết trùng, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "bệnh lở mồm, long móng",
+     "virus lở mồm, long móng",
+     "RNA",
+     "Pasteurella multocida",
+     "bệnh tụ huyết trùng",
+     "mục I",
+     "mục II"
+    ]
+   },
+   {
+    "id": "CNNN11_B14_PX3",
+    "nhan_dinh": "Trâu, bò mắc bệnh lở mồm, long móng có triệu chứng chảy nước mũi, nước bọt và móng bị nứt, như Hình 14.1 trong sách giáo khoa.",
+    "giai_thich_chuan": "Đúng em nhé. Hình mười bốn chấm một cho thấy trâu, bò bệnh lở mồm, long móng chảy nước mũi, nước bọt và móng bị nứt. Khi thấy trâu, bò có dấu hiệu này, em cách ly ngay và báo thú y, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "bệnh lở mồm, long móng",
+     "chảy nước mũi",
+     "chảy nước bọt",
+     "móng bị nứt",
+     "Hình 14.1",
+     "cách ly",
+     "báo thú y",
+     "mục I"
+    ]
+   },
+   {
+    "id": "CNNN11_B14_PX4",
+    "nhan_dinh": "Bệnh lở mồm, long móng đã có thuốc đặc trị nên người chăn nuôi không cần tiêm phòng vaccine.",
+    "giai_thich_chuan": "Sai em nhé. Bệnh lở mồm, long móng chưa có thuốc đặc trị, phòng bệnh bằng vệ sinh chuồng trại và tiêm vaccine đầy đủ mới là chính, em nhớ tiêm vaccine cho trâu, bò theo lịch của thú y, em nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "bệnh lở mồm, long móng",
+     "chưa có thuốc đặc trị",
+     "phòng bệnh là chính",
+     "vệ sinh chuồng trại",
+     "tiêm vaccine",
+     "mục I"
+    ]
+   },
+   {
+    "id": "CNNN11_B14_PX5",
+    "nhan_dinh": "Để phòng bệnh tụ huyết trùng, tiêm vaccine đầy đủ và giữ chuồng trại khô thoáng giúp tăng sức đề kháng cho trâu, bò.",
+    "giai_thich_chuan": "Đúng em nhé. Để phòng bệnh tụ huyết trùng, em cho trâu, bò ăn, uống đầy đủ, khoa học, giữ chuồng trại khô thoáng và tiêm vaccine đầy đủ để tăng sức đề kháng cho trâu, bò, phòng bệnh hiệu quả, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "bệnh tụ huyết trùng",
+     "tiêm vaccine",
+     "tiêm vaccine đầy đủ",
+     "chuồng trại khô thoáng",
+     "tăng sức đề kháng",
+     "mục II",
+     "tr.73"
+    ]
+   },
+   {
+    "id": "CNNN11_B14_PX6",
+    "nhan_dinh": "Khi phát hiện trâu, bò có dấu hiệu bệnh, người chăn nuôi nên tự mua thuốc về chữa ngay mà không cần báo thú y.",
+    "giai_thich_chuan": "Sai em nhé. Khi phát hiện trâu, bò có dấu hiệu bệnh, người chăn nuôi phải cách ly con bệnh khỏi đàn và báo thú y địa phương để được hướng dẫn xử lí, tuyệt đối không tự mua thuốc về chữa, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "phát hiện trâu, bò bệnh",
+     "cách ly",
+     "báo thú y",
+     "hướng dẫn xử lí",
+     "không tự mua thuốc",
+     "Vận dụng",
+     "tr.73"
+    ]
+   }
+  ]
+ }
+}
