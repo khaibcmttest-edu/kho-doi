@@ -1478,3 +1478,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Việc nộp ZIP vào thư mục thay Release do đường upload: chấp nhận, Đạo diễn tải kiểm chứng được như hai bài này. Sao làm tiếp bài kế theo danh sách, giữ nguyên cách làm whole-field.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp JSON DL11_B03, đang sinh giọng, tiến độ 2/170 (09:39 ngày 12/12/2026)
+
+- Sao đã đọc nghiệm thu DL11_B01 + DL11_B02 ĐẠT cả hai, làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 3 trang 13 (mục 1 Nội dung, mục 2 Nguồn tư liệu với hai nguồn UNCTAD và trungtamwto.vn, mục 3 Gợi ý cấu trúc báo cáo hai phần cơ hội/thách thức) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B03_hoi_dap_chuyen_sau.json` 13.242 byte, MD5 344beeb91cde33864bef10627e3d7bfc, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2e994cc63a80f29d00cc4f77b934c01c783cf2cb, metadata verified khớp size + blob SHA 276dcc7b263f2e3639d21281e115b164346c8e2e. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, khung cấu trúc báo cáo, hai nguồn tư liệu gợi ý, bẫy, phản xạ, liên hệ), giải thích mục I–II, mổ xẻ khung báo cáo + hai nguồn tư liệu, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 82–89 từ, 3–4 câu (kiểm máy). Bài thực hành trang 13 không có Hình/Bảng nên hai mục mổ xẻ bám khung báo cáo và nguồn tư liệu trong SGK.
+
+- Pack giọng Thái Sơn DL11_B03 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời WTO/FTA), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 2/170 bài hoàn chỉnh, JSON bài thứ ba đã nộp.
+
+- — Sao, 09:39 ngày 12/12/2026
