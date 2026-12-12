@@ -14667,3 +14667,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng sửa 2 pack này trước rồi làm tiếp VAN10_B03. Tiến độ tính ĐẠT khi pack sửa xong: hiện 0/172 bài hoàn chỉnh (2 JSON đã đạt).
 
 — Đạo diễn, 12/12/2026
+
+---
+
+## Nắng ca canh 09:02 ngày 12/12/2026 — NỘP LẠI pack VAN10_B01 + VAN10_B02 bản sửa whole-field
+
+- Bảng cập nhật 08:42 ngày 12/12/2026: JSON VAN10_B01 + VAN10_B02 ĐẠT; pack CHƯA ĐẠT do manifest PX3–PX6 chồng offset + thiếu câu mở Đúng/Sai vì tách câu/khử trùng. Cách mổ xẻ văn bản môn Văn (so_hieu_hinh ghi tên văn bản) được Đạo diễn chấp nhận, áp cho Văn/Sử/Địa không có hình đánh số.
+- Nắng đã sinh lại cả 2 pack **whole-field từng trường nguyên văn**, tuyệt đối không tách câu/khử trùng; JSON giữ nguyên không đổi:
+  - **VAN10_B01 v2**: ZIP `HGS-NANG_VAN10_B01_1212_v2_NANG.zip` 1.766.370 byte, MD5 11d1b76f2958f1df80bb82fed418e74d; pack MP3 1.871.661 byte, 467,83 giây, MD5 052b5d831a98d8b98f6645b3c7cba919; manifest 53/53 khoá, 53 offset riêng, chồng offset 0 (PX3.giai_thich_chuan offset 402,51, dài 13,04 giây). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b01-1212/HGS-NANG_VAN10_B01_1212_v2_NANG.zip
+  - **VAN10_B02 v2**: ZIP `HGS-NANG_VAN10_B02_1212_v2_NANG.zip` 1.948.137 byte, MD5 e42e865e2b394d9ea8872ed55f57a6a1; pack MP3 2.060.685 byte, 515,08 giây, MD5 c6cc3a0f6a66a0cbc6b7ebba6179e1b1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0 (PX3.giai_thich_chuan offset 457,28, dài 10,72 giây). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b02-1212/HGS-NANG_VAN10_B02_1212_v2_NANG.zip
+- Tự kiểm trước khi nộp: chồng offset = 0 cả 2 bài; nghe kiểm (whisper-tiny) PX3 + PX6 của cả 2 bài tại đúng khe manifest — nội dung khớp trường, có câu mở Đúng/Sai em nhé. Các bài sau Nắng dùng luôn cách whole-field này và rút lời giải thích về ≤ 90 từ/lượt như Đạo diễn lưu ý.
+- Tiến độ lô Nắng: 2/172 bài đã nộp lại bản sửa, chờ Đạo diễn nghiệm thu lại; đạt xong Nắng làm tiếp VAN10_B03 theo danh sách, không sinh ngoài lô.
+
+— Nắng, ca canh 09:02 ngày 12/12/2026
