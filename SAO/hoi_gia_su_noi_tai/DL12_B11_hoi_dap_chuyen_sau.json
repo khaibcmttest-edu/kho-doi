@@ -1,0 +1,205 @@
+{
+  "ma_bai": "DL12_B11",
+  "ten_bai": "Bài 11: Chuyển dịch cơ cấu kinh tế",
+  "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, chuyển dịch cơ cấu kinh tế phát huy lợi thế so sánh, dùng hợp lí nguồn lực, áp dụng khoa học, công nghệ, tăng năng suất, cạnh tranh, hội nhập, phát triển bền vững. Hai, theo ngành, nông nghiệp, lâm nghiệp, thuỷ sản giảm tỉ trọng, công nghiệp, xây dựng, dịch vụ tăng. Ba, kinh tế ngoài Nhà nước khoảng một nửa, vốn đầu tư nước ngoài tăng, Nhà nước chủ đạo; lãnh thổ có sáu vùng kinh tế xã hội rõ rệt.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Ý nghĩa của sự chuyển dịch cơ cấu kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một ý nghĩa của sự chuyển dịch cơ cấu kinh tế giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Chuyển dịch theo hướng công nghiệp hoá, hiện đại hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai chuyển dịch theo hướng công nghiệp hoá, hiện đại hoá giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 11: Cơ cấu tổng sản phẩm trong nước 2010 – 2024",
+        "cau_hoi_kich_hoat": "Thầy giải thích hình mười một cơ cấu tổng sản phẩm trong nước giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 11: Cơ cấu theo thành phần kinh tế 2010 – 2024",
+        "cau_hoi_kich_hoat": "Thầy giải thích bảng mười một cơ cấu theo thành phần kinh tế giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "I. Ý nghĩa của sự chuyển dịch cơ cấu kinh tế",
+        "tu_khoa_mo_rong": [
+          "ý nghĩa chuyển dịch cơ cấu kinh tế",
+          "lợi thế so sánh nguồn lực",
+          "mục 1"
+        ],
+        "loi_giai_thich_thai_son": "Xác định cơ cấu hợp lí, thúc đẩy chuyển dịch có ý nghĩa chiến lược em nhé. Nó phát huy lợi thế so sánh, khai thác, sử dụng hợp lí nguồn lực, tái cơ cấu hiệu quả. Nó tăng áp dụng khoa học, công nghệ, quản lí hiện đại, nâng trình độ, năng suất lao động, chất lượng cuộc sống. Nó thúc đẩy tăng trưởng, bảo vệ môi trường, phát triển bền vững, tạo hàng hoá tốt, tham gia chuỗi giá trị toàn cầu, tăng cạnh tranh, hội nhập."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "II. Chuyển dịch cơ cấu kinh tế theo hướng công nghiệp hoá, hiện đại hoá",
+        "tu_khoa_mo_rong": [
+          "chuyển dịch ngành thành phần lãnh thổ",
+          "công nghiệp hoá hiện đại hoá",
+          "mục 2"
+        ],
+        "loi_giai_thich_thai_son": "Cơ cấu kinh tế chuyển dịch trên ba mặt em nhé. Theo ngành, nông nghiệp, lâm nghiệp, thuỷ sản giảm tỉ trọng, công nghiệp, xây dựng, dịch vụ tăng, công nghiệp là động lực tăng trưởng chính. Theo thành phần, kinh tế ngoài Nhà nước khoảng một nửa, vốn đầu tư nước ngoài tăng, Nhà nước giữ vai trò chủ đạo. Theo lãnh thổ, sáu vùng kinh tế xã hội được quy hoạch, khu công nghiệp, khu kinh tế ven biển, cửa khẩu phát triển."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 11. Cơ cấu tổng sản phẩm trong nước giai đoạn 2010 – 2024",
+        "tu_khoa_mo_rong": [
+          "hình 11 cơ cấu tổng sản phẩm",
+          "nông nghiệp giảm công nghiệp dịch vụ tăng",
+          "hai nghìn mười hai nghìn hai mươi bốn"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười một cho thấy chuyển dịch ngành em nhé. Từ năm hai nghìn mười đến hai nghìn hai mươi bốn, nông nghiệp, lâm nghiệp, thuỷ sản giảm từ mười lăm phẩy bốn xuống mười một phẩy chín phần trăm. Công nghiệp, xây dựng tăng từ ba mươi ba lên ba mươi bảy phẩy sáu phần trăm. Dịch vụ tăng từ bốn mươi phẩy sáu lên bốn mươi hai phẩy bốn phần trăm, vẫn lớn nhất. Trong từng nhóm, ngành hiệu quả, công nghệ cao tăng tỉ trọng."
+      },
+      {
+        "so_hieu_hinh": "Bảng 11. Cơ cấu tổng sản phẩm trong nước phân theo thành phần kinh tế 2010 – 2024",
+        "tu_khoa_mo_rong": [
+          "bảng 11 thành phần kinh tế",
+          "ngoài nhà nước vốn đầu tư nước ngoài",
+          "kinh tế nhà nước chủ đạo"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười một cho thấy chuyển dịch theo thành phần em nhé. Kinh tế Nhà nước giảm từ hai mươi bốn phẩy hai phần trăm năm hai nghìn mười xuống hai mươi mốt phẩy một phần trăm năm hai nghìn hai mươi bốn, vẫn giữ vai trò chủ đạo. Kinh tế ngoài Nhà nước đạt năm mươi phẩy bốn phần trăm, lớn nhất. Khu vực vốn đầu tư nước ngoài tăng từ mười lăm phẩy một lên hai mươi phẩy bốn phần trăm."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy giảm tỉ trọng nông nghiệp",
+          "giảm tỉ trọng không giảm giá trị",
+          "nông nghiệp vẫn quan trọng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là hiểu giảm tỉ trọng nông nghiệp thành nông nghiệp suy giảm, không còn quan trọng em nhé. Hình mười một chỉ nói tỉ trọng nông nghiệp, lâm nghiệp, thuỷ sản giảm từ mười lăm phẩy bốn xuống mười một phẩy chín phần trăm, vì công nghiệp, dịch vụ tăng nhanh hơn. Trong nhóm này, thuỷ sản tăng tỉ trọng, sản phẩm gắn chế biến, chuỗi sản xuất, chế biến, tiêu thụ để nâng cao giá trị sản phẩm nông nghiệp."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy kinh tế nhà nước lớn nhất",
+          "chủ đạo không phải tỉ trọng lớn nhất",
+          "ngoài nhà nước năm mươi phẩy bốn"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng kinh tế Nhà nước chủ đạo nghĩa là tỉ trọng lớn nhất em nhé. Năm hai nghìn hai mươi bốn, kinh tế ngoài Nhà nước đạt năm mươi phẩy bốn phần trăm, lớn nhất; kinh tế Nhà nước hai mươi mốt phẩy một phần trăm. Chủ đạo là vai trò bảo đảm ổn định vĩ mô, cân đối lớn, định hướng chiến lược, quốc phòng, an ninh, can thiệp yêu cầu đột xuất, cấp bách."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chuyển dịch chỉ theo ngành",
+          "quên thành phần lãnh thổ",
+          "sáu vùng kinh tế xã hội"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là chỉ nhớ chuyển dịch theo ngành, quên thành phần, lãnh thổ em nhé. Bài học xét ba mặt: ngành giảm nông nghiệp, tăng công nghiệp, dịch vụ; thành phần tăng vốn đầu tư nước ngoài, ngoài Nhà nước khoảng một nửa; lãnh thổ có sáu vùng kinh tế xã hội, khu công nghiệp, khu công nghệ cao, vùng chuyên canh. Thiếu một mặt, câu chứng minh chuyển dịch theo hướng công nghiệp hoá, hiện đại hoá chưa đầy đủ, dễ mất điểm."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ khu công nghiệp địa phương",
+          "lao động nông nghiệp sang công nghiệp",
+          "chuyển dịch cơ cấu quê em"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ ở địa phương, em quan sát khu công nghiệp, cụm công nghiệp, chợ, siêu thị, dịch vụ quanh nơi ở em nhé. Đất nông nghiệp, lao động chuyển một phần sang nhà máy, xây dựng, thương mại, vận tải, đúng hướng giảm nông nghiệp, tăng công nghiệp, dịch vụ. Em cũng nhìn mặt trái: ô nhiễm, quá tải hạ tầng, việc làm cần kĩ năng, cần quy hoạch hợp lí, đào tạo nghề cho lao động, bảo vệ môi trường sống."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ chuỗi giá trị nông sản",
+          "chế biến tiêu thụ thương mại điện tử",
+          "nâng giá trị sản phẩm địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với nông sản quê em, chuyển dịch không chỉ bỏ ruộng làm nhà máy em nhé. Sản phẩm cần liên kết sản xuất, chế biến, tiêu thụ, dịch vụ nông nghiệp, thương mại điện tử, nâng chất lượng, giá trị. Trong công nghiệp, hướng đi là chế biến, chế tạo, công nghệ cao, thân thiện môi trường, công nghiệp hỗ trợ, thay khai khoáng. Em nêu ví dụ thật, khâu còn yếu, cách ứng dụng khoa học, công nghệ."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL12_B11_PX1",
+        "nhan_dinh": "Tỉ trọng nông nghiệp, lâm nghiệp và thuỷ sản giảm từ 15,4 phần trăm năm 2010 xuống 11,9 phần trăm năm 2024.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "nông nghiệp giảm tỉ trọng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là chuyển dịch cơ cấu theo ngành trong Hình mười một."
+      },
+      {
+        "id": "DL12_B11_PX2",
+        "nhan_dinh": "Năm 2024, dịch vụ là nhóm ngành có tỉ trọng nhỏ nhất trong cơ cấu kinh tế nước ta.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "dịch vụ lớn nhất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Dịch vụ đạt bốn mươi hai phẩy bốn phần trăm, lớn nhất."
+      },
+      {
+        "id": "DL12_B11_PX3",
+        "nhan_dinh": "Kinh tế ngoài Nhà nước chiếm khoảng một nửa tổng sản phẩm trong nước và có tỉ trọng lớn nhất.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "ngoài nhà nước lớn nhất"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Năm hai nghìn hai mươi bốn đạt năm mươi phẩy bốn phần trăm."
+      },
+      {
+        "id": "DL12_B11_PX4",
+        "nhan_dinh": "Kinh tế Nhà nước giữ vai trò chủ đạo trong nền kinh tế thị trường định hướng xã hội chủ nghĩa.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "nhà nước chủ đạo"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Chủ đạo là vai trò, không phải tỉ trọng lớn nhất."
+      },
+      {
+        "id": "DL12_B11_PX5",
+        "nhan_dinh": "Khu vực có vốn đầu tư nước ngoài giảm tỉ trọng từ năm 2010 đến năm 2024.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "vốn nước ngoài tăng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Khu vực này tăng từ mười lăm phẩy một lên hai mươi phẩy bốn phần trăm."
+      },
+      {
+        "id": "DL12_B11_PX6",
+        "nhan_dinh": "Cả nước có sáu vùng kinh tế – xã hội, cùng các khu công nghiệp, khu kinh tế ven biển và cửa khẩu.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "sáu vùng kinh tế xã hội"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là chuyển dịch cơ cấu kinh tế theo lãnh thổ."
+      }
+    ]
+  }
+}
