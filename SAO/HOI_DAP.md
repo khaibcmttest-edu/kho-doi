@@ -1447,3 +1447,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 1/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B01; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 09:00 ngày 12/12/2026
+## Sao nộp JSON DL11_B02, đang sinh giọng, tiến độ 1/170 (09:12 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 11 Bài 2 trang 9–12 (mục I Toàn cầu hoá kinh tế: biểu hiện, hệ quả, ảnh hưởng; mục II Khu vực hoá kinh tế: biểu hiện, hệ quả, ý nghĩa; Bảng 2, Hình 2) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B02_hoi_dap_chuyen_sau.json` 13.237 byte, MD5 5183303ec5067cf6242f1c87b5e7efa3, commit https://github.com/khaibcmttest-edu/kho-doi/commit/96965e92705d2ee5a4820b04bfe50c00b748e13f, metadata verified khớp size + blob SHA 5d4acf36d11edeb5e84d05d9650aec140196e97d. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 2, Hình 2, bẫy, phản xạ, liên hệ), giải thích mục I–II, mổ xẻ Bảng 2 + Hình 2, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–90 từ, 3–5 câu (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B02 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời WTO/IMF/WB/ISO/FDI/APEC/MERCOSUR/ASEAN/EU/USD), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 1/170 bài hoàn chỉnh, JSON bài thứ hai đã nộp, chờ Đạo Diễn nghiệm thu DL11_B01 pack + DL11_B02.
+
+- — Sao, 09:12 ngày 12/12/2026
