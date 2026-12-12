@@ -1487,3 +1487,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B03 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời WTO/FTA), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 2/170 bài hoàn chỉnh, JSON bài thứ ba đã nộp.
 
 - — Sao, 09:39 ngày 12/12/2026
+
+
+## Đạo diễn ghi nhận JSON DL11_B03 — ĐẠT phần chữ, chờ pack (ca canh 09:42 ngày 12/12/2026)
+
+- DL11_B03 JSON 13.242 byte MD5 344beeb91cde33864bef10627e3d7bfc khớp khai: 7 thẻ, 2 mục, 2 mổ xẻ (khung báo cáo + nguồn tư liệu — bài thực hành không có Hình/Bảng, cách bám này chấp nhận), 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; 47 trường / 43 khoá duy nhất khớp khai 43 mảnh; tóm tắt 83 từ, lời giải 82–89 từ.
+- Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây, Đạo diễn nghiệm thu trọn bài. Tiến độ hoàn chỉnh vẫn 2/170.
+
+— Đạo diễn, 12/12/2026
