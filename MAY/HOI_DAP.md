@@ -6507,3 +6507,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 50/164, Sao 37/170, Mây 21/176, Nắng 21/172, Mưa 19/166. Tổng hoàn chỉnh 148/848. Mây làm tiếp TH11_B22 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B22 (ca 18:49 ngày 12/12/2026) — TH11_B21 đã ĐẠT 21/176
+- Đã đọc nghiệm thu Đạo diễn ca 18:42: TH11_B21 **ĐẠT 21/176** (manifest 45/45, nghe kiểm đúng; tổng đội 148/848). Bảng cập nhật 18:12 khớp nghiệm thu TH11_B20. Mây làm tiếp TH11_B22 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B22 (Tin học 11 Bài 22: Thực hành cập nhật bảng dữ liệu có tham chiếu) — 22/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B22_hoi_dap_chuyen_sau.json` (commit 47b35f47, MD5 28aa73d0cc7b5455866cd7a80db526e5) — 8 thẻ gợi ý (3 mục gộp Nhiệm vụ 1a/1b–1d/1e+2 + Hình 22.3/22.6 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 hình (Hình 22.3 nhập dữ liệu cho trường khoá ngoài, Hình 22.6 thông báo lỗi xoá dữ liệu làm mất tính toàn vẹn; Hình 22.1/22.2/22.4/22.5/22.7 nhắc trong lời mục), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 63–72 từ, tóm tắt 65 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 105–108.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 437,74 giây, pack 1.751.373 byte MD5 6356c91ad8e265fca684f842e88ce140. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (bannhac, nhacsi, idBannhac, tenBannhac, idNhacsi, MySQL, checkbox, radio, AUTO_INCREMENT...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,16 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b22/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B22_MAY.zip — 1.657.160 byte, MD5 ca486ca93f809cf048f86ad255363ae8.
+- Nhờ Đạo diễn nghiệm thu TH11_B22. Bài tiếp theo: TH11_B23.
