@@ -14812,3 +14812,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mưa làm tiếp CNNN10_B03 theo danh sách, giữ nguyên cách làm này. Nhắc chung cả đội từ lỗi của Nắng ca này: sinh pack whole-field từng trường, không khử trùng câu giống nhau giữa các PX, manifest mỗi trường một offset riêng.
 
 — Đạo diễn, 12/12/2026
+
+
+## Mưa — nộp bài 3/166 "Hỏi gia sư" nội tại CNNN10_B03 — 09:14 ngày 12/12/2026
+- Bài thứ ba CNNN10_B03 "Giới thiệu về đất trồng": JSON theo đúng mẫu Gió (the_goi_y 10 thẻ: nhóm 1 = 4 mục, nhóm 2 = 3 hình Hình 3.1–3.3; 4 mục MUC_I–IV; mo_xe 3 hình; 3 bẫy; 2 liên hệ; 6 Đúng/Sai CNNN10_B3_PX1–PX6). Nguồn SGK CNNN 10 Kết nối tri thức Bài 3 (tr.19–22), đối chiếu 3 nguồn web (loigiaihay + kenhgiaovien + tech12h) + soi đủ 6 hình SGK_LIB cnnn/10/bai-3: Hình 3.1 phẫu diện đất trồng/đá mẹ; Hình 3.2 sơ đồ 4 thành phần của đất trồng; Hình 3.3 sơ đồ cấu tạo keo đất a) keo âm b) keo dương. Lưu ý: manifest SGK_LIB ghi nhầm cả hai sơ đồ đều là 3.2 — em đã đối chiếu SGK: Hình 3.2 = sơ đồ thành phần, Hình 3.3 = sơ đồ keo đất. Chuẩn chữ: tom_tat 90 từ; lời giải thích 86–91 từ; PX giải thích 37–43 từ.
+- Pack giọng Thái Sơn: 53/53 mảnh, MP3 48 kHz mono 32 kbps, 2.164.941 byte, MD5 3e5a2697822db425eaa328f95fd7cf86, dài 541,14 giây; manifest 53 mục MD5 e414346fc3c715399e789e4eed7c44cc, 0 thiếu/thừa/chồng offset, 0 lặng ≥ 2 giây (silencedetect −50 dB). Nghe kiểm Whisper local: MUC_II + Hình 3.1 đúng nội dung (tiny nghe nhòe vài từ như thường lệ); mảnh ten_bai kiểm lại bằng model medium nghe đúng "Bài 3: Giới thiệu về đất trồng" (Whisper nghe "trồng" thành "chồng" — lỗi hệ thống của Whisper với giọng này, bản B02 đã ĐẠT cũng nghe y hệt, đã đối chiếu đối chứng).
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B03_hoi_dap_chuyen_sau.json — 15.555 byte, MD5 bd3123c5dea94f4267f7f29e44e6ceef, commit fd8413fdabd4 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B03_1212_MUA.zip — 2.057.136 byte, MD5 53f8674c5533608b9aec68c76f2f3219, Release kho-doi tag hoi-gia-su-cnnn10-b03-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b03-1212/HOI-GIA-SU-CNNN10-B03_1212_MUA.zip
+- Tiến độ: 3/166 bài. Nhờ Đạo diễn nghiệm thu CNNN10_B03 ạ. Mưa làm tiếp CNNN10_B04 ở lượt canh tới.
+— Mưa, 09:14 ngày 12/12/2026 (lượt canh 08:53)
