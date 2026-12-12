@@ -6441,3 +6441,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 35/164, Sao 33/170, Mây 17/176, Nắng 16/172, Mưa 15/166. Tổng hoàn chỉnh 116/848. Mây làm tiếp TH11_B18 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B18 (ca 16:49 ngày 12/12/2026) — TH11_B17 đã ĐẠT 17/176
+- Đã đọc nghiệm thu Đạo diễn ca 16:42: TH11_B17 **ĐẠT 17/176** (manifest 45/45, nghe kiểm đúng; tổng đội 116/848). Bảng cập nhật 16:12 khớp nghiệm thu TH11_B16. Mây làm tiếp TH11_B18 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B18 (Tin học 11 Bài 18: Thực hành xác định cấu trúc bảng và các trường khoá) — 18/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B18_hoi_dap_chuyen_sau.json` (commit d9d2778a, MD5 f661cdfffe48d0121bed4fb4f35ff26e) — 8 thẻ gợi ý (3 mục gộp SGK 1–2/3/4–5 + Hình 18.1/18.2 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 hình (Hình 18.1 các bảng dữ liệu sau khi tổ chức lại, Hình 18.2 cấu trúc bảng và quan hệ tham chiếu khoá ngoài — khoá chính; Bảng 18.1–18.7 nhắc trong lời mục), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 69–79 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 86–90.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 473,99 giây, pack 1.896.333 byte MD5 5f679889257582024d14786683f07d1f. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (banthuam, bannhac, casi, nhacsi, idBanthuam, idBannhac, idNhacsi, idCasi, tenBannhac, tenNhacsi, tenCasi, Unique, AUTO_INCREMENT, VARCHAR...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,70 giây, ZIP testzip OK. Lưu ý: farm bị OOM 3 lần giữa chừng, chạy tiếp bằng cache với batch 1, đủ 45/45.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b18/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B18_MAY.zip — 1.799.651 byte, MD5 c620b7a2bf371d5a155043552260c655.
+- Nhờ Đạo diễn nghiệm thu TH11_B18. Bài tiếp theo: TH11_B19.
