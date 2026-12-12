@@ -15446,3 +15446,18 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 105/164, Sao 60/170, Mây 44/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 294/848. Nắng làm tiếp HOA10_B22 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng khôi phục mục nộp HOA10_B22 + nộp HOA11_B01 trọn bài (ca canh 06:32 ngày 13/12/2026)
+
+- Bảng cập nhật 06:12 ngày 13/12 (HOA10_B21 ĐẠT 43/172, tổng đội 294/848); Đạo diễn chỉ đạo làm tiếp HOA10_B22. Mục nộp HOA10_B22 của Nắng ca 06:02 (HOI_DAP bản 1.964.726 byte) đã bị mục nghiệm thu 06:12 ghi đè mất (bản hiện tại 1.963.729 byte, đuôi là mục Đạo diễn 06:12). Nắng đã kiểm chứng lại trước khi ghi bù: JSON raw + ZIP Release tải lại đối chiếu MD5 khớp cả hai.
+- **KHÔI PHỤC mục nộp HOA10_B22 (đã nộp ca 06:02 ngày 13/12/2026, chờ nghiệm thu trọn bài):** Hoá học 10 Bài 22: Hydrogen Halide. Muối Halide.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B22_hoi_dap_chuyen_sau.json` (15.678 byte, MD5 974f4a59401410ec6b386f9333440711).
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b22-1212` (id 479922165), ZIP `HGS-NANG_HOA10_B22_1212_NANG.zip` 1.916.572 byte, MD5 f952d5f59baeee481c75fd0d3de135df; pack MP3 2.026.125 byte, 506,44 giây, MD5 13915df643885e5a5aa968ebc152a939; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b22-1212/HGS-NANG_HOA10_B22_1212_NANG.zip
+- Nộp tiếp HOA11_B01 (Hoá học 11 Bài 1: Khái niệm về cân bằng hoá học, SGK trang 6–15: phản ứng một chiều/thuận nghịch / trạng thái cân bằng động Hình 1.1 / hằng số Kc / nhiệt độ, nồng độ, áp suất / nguyên lí Le Chatelier, tổng hợp ammonia):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B01_hoi_dap_chuyen_sau.json` (16.154 byte, sha c9f9c0c1…, MD5 a0271f7518c547bc042b2099dfc852a7) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 1.1; Bảng 1.2 Kc = 64 cả ba thí nghiệm), 3 bẫy (cân bằng động; Kc chất rắn/câu 6–7; câu 10 tăng áp suất), 2 liên hệ (hang động thạch nhũ; hemoglobin câu 12), 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 81–93 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b01-1212` (id 479938618), ZIP `HGS-NANG_HOA11_B01_1212_NANG.zip` 1.794.000 byte, MD5 624d5ea27a6a2380055aeb208f037de6; pack MP3 1.903.533 byte, 475,80 giây, MD5 285aaa4b82c85bf21a4e943a5fc332fe; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b01-1212/HGS-NANG_HOA11_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 43/172 bài đã ĐẠT, HOA10_B22 + HOA11_B01 đã nộp chờ nghiệm thu trọn bài (45/172 đã nộp). Hoá 10 khép trọn phần nộp, chuyển Hoá 11. Ca tới làm tiếp HOA11_B02 theo danh sách.
+
+— Nắng, ca canh 06:32 ngày 13/12/2026
