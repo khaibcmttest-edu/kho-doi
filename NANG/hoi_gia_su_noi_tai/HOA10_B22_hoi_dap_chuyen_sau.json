@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA10_B22",
+  "ten_bai": "Hydrogen Halide. Muối Halide",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: phân tử hydrogen halide HX có một liên kết cộng hoá trị phân cực, độ dài liên kết tăng, năng lượng liên kết giảm từ HF đến HI. HF sôi cao bất thường do liên kết hydrogen, từ HCl đến HI nhiệt độ sôi tăng do tương tác van der Waals. Tính acid tăng từ HF yếu đến HI rất mạnh, tính khử ion halide tăng từ chloride đến iodide, muối ăn rất quan trọng, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Hydrogen halide",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hydrogen halide giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Hydrohalic acid",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hydrohalic acid giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Ứng dụng HF và HCl",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ứng dụng của HF và HCl giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Muối halide tính tan",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ muối halide và tính tan giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tính khử ion halide muối ăn",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tính khử ion halide và muối ăn giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 22.1 đặc điểm HX",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng 22.1 đặc điểm hydrogen halide giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 22.2 nhiệt độ sôi HX",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng 22.2 nhiệt độ sôi giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Hydrogen halide cấu tạo và tính chất vật lí",
+        "tu_khoa_mo_rong": [
+          "liên kết cộng hoá trị phân cực H X",
+          "AO s hydrogen AO p halogen liên kết sigma",
+          "thể khí tan tốt nước hydrohalic acid",
+          "HF sôi cao bất thường liên kết hydrogen"
+        ],
+        "loi_giai_thich_thai_son": "Phân tử hydrogen halide HX gồm một liên kết cộng hoá trị và là phân tử phân cực, em nhé. Liên kết hình thành do AO s của hydrogen xen phủ AO p của halogen tạo liên kết sigma. Ở điều kiện thường hydrogen halide tồn tại ở thể khí, tan tốt trong nước tạo dung dịch hydrohalic acid tương ứng. Riêng HF lỏng sôi cao bất thường vì phân tử phân cực mạnh, tạo liên kết hydrogen giữa các phân tử, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Hydrohalic acid tính acid và tính khử",
+        "tu_khoa_mo_rong": [
+          "tính acid tăng HF yếu HI rất mạnh",
+          "HCl kim loại Zn H2 Cu không phản ứng",
+          "HCl NaHCO3 CO2 mạnh hơn carbonic",
+          "tính khử KMnO4 HCl tạo Cl2"
+        ],
+        "loi_giai_thich_thai_son": "Trong dãy hydrohalic acid, tính acid tăng từ hydrofluoric acid yếu đến hydroiodic acid rất mạnh, em nhé. Dung dịch HCl loãng tác dụng Zn giải phóng hydrogen, còn Cu không phản ứng; HCl tác dụng NaHCO3 tạo CO2, chứng tỏ HCl mạnh hơn carbonic acid. Ngoài tính acid, hydrohalic acid còn có tính khử, ví dụ HCl tác dụng KMnO4 tạo Cl2, trong đó chlorine tăng số oxi hoá từ trừ một lên không, thể hiện rõ tính khử của ion chloride, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Ứng dụng hydrogen fluoride và hydrogen chloride",
+        "tu_khoa_mo_rong": [
+          "HF sản xuất teflon chống dính",
+          "HF ăn mòn thuỷ tinh SiO2 SiF4",
+          "HCl loại bỏ gỉ sét thép Pickling",
+          "HCl PAC PVC mạ điện pin"
+        ],
+        "loi_giai_thich_thai_son": "Hydrogen fluoride dùng sản xuất teflon có hệ số ma sát nhỏ, bền nhiệt, làm chất chống dính nồi chảo, em nhé. Hydrofluoric acid còn ăn mòn thuỷ tinh vô cơ do SiO2 tác dụng HF tạo SiF4 và nước; hỗn hợp KF.3HF dùng điện phân nóng chảy sản xuất fluorine. Hydrochloric acid phổ biến loại bỏ gỉ sét sắt thép, sản xuất PAC xử lí nước, nickel chloride mạ điện, zinc chloride làm pin, vinyl chloride sản xuất PVC, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Muối halide tính tan và nhận biết",
+        "tu_khoa_mo_rong": [
+          "hầu hết muối halide dễ tan nước",
+          "AgCl AgBr AgI không tan",
+          "PbCl2 PbBr2 ít tan",
+          "AgNO3 nhận biết ion halide"
+        ],
+        "loi_giai_thich_thai_son": "Hầu hết muối halide đều dễ tan trong nước, trừ một số muối không tan như silver chloride, silver bromide, silver iodide và một số muối ít tan như lead chloride, lead bromide, em nhé. Tính chất này dùng nhận biết ion halide bằng dung dịch silver nitrate: NaF không kết tủa, NaCl cho AgCl trắng, NaBr cho AgBr vàng nhạt, NaI cho AgI vàng đậm. Nhớ đúng màu kết tủa là phân biệt được cả bốn ion, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Tính khử ion halide và muối ăn",
+        "tu_khoa_mo_rong": [
+          "NaBr khử sulfuric acid đặc SO2",
+          "NaI khử sulfuric acid đặc H2S",
+          "tính khử Cl trừ Br trừ I trừ tăng",
+          "muối ăn điện giải thần kinh bảo quản"
+        ],
+        "loi_giai_thich_thai_son": "Sodium bromide khử được sulfuric acid đặc thành sulfur dioxide, còn sodium iodide khử được sulfuric acid đặc thành hydrogen sulfide, em nhé. Trong cùng điều kiện NaCl chỉ xảy ra phản ứng trao đổi tạo hydrogen chloride, nên tính khử ion halide tăng dần chloride, bromide, iodide. Muối ăn cân bằng điện giải, truyền dẫn xung thần kinh, bảo quản thực phẩm, làm nước muối sinh lí, là nguyên liệu quan trọng sản xuất xút, chlorine, nước Javel trong công nghiệp hoá chất, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 22.1 Một số đặc điểm hydrogen halide",
+        "tu_khoa_mo_rong": [
+          "bảng hai mươi hai một HF HCl HBr HI",
+          "độ dài liên kết chín mươi hai đến một trăm sáu mươi",
+          "năng lượng liên kết năm trăm sáu mươi chín đến hai trăm chín mươi chín",
+          "liên kết dài ra yếu đi dần"
+        ],
+        "loi_giai_thich_thai_son": "Bảng hai mươi hai một cho xu hướng rất rõ, em nhé. Độ dài liên kết tăng từ chín mươi hai pm ở HF, một trăm hai mươi bảy ở HCl, một trăm bốn mươi mốt ở HBr, tới một trăm sáu mươi pm ở HI. Năng lượng liên kết giảm ngược lại từ năm trăm sáu mươi chín, bốn trăm ba mươi hai, ba trăm sáu mươi sáu, xuống hai trăm chín mươi chín kilojoule trên mol. Liên kết càng dài càng yếu, phù hợp tính acid tăng dần, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Bảng 22.2 Nhiệt độ sôi hydrogen halide",
+        "tu_khoa_mo_rong": [
+          "bảng hai mươi hai hai nhiệt độ sôi HX",
+          "HF cộng mười chín phẩy năm bất thường",
+          "HCl trừ tám mươi bốn phẩy chín HI trừ ba mươi lăm phẩy tám",
+          "van der Waals khối lượng phân tử tăng"
+        ],
+        "loi_giai_thich_thai_son": "Bảng hai mươi hai hai: HF sôi ở cộng mười chín phẩy năm độ C, cao bất thường, em nhé. HCl sôi trừ tám mươi bốn phẩy chín, HBr trừ sáu mươi sáu phẩy bảy, HI trừ ba mươi lăm phẩy tám độ C, tức tăng dần từ HCl đến HI. HF cao do liên kết hydrogen giữa các phân tử; còn HCl đến HI tăng do lực tương tác van der Waals và khối lượng phân tử đều tăng, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhiệt độ sôi HF HCl HI",
+          "HF cao nhất liên kết hydrogen",
+          "HCl thấp nhất van der Waals",
+          "không tăng đều HF đến HI"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nói nhiệt độ sôi tăng đều từ HF đến HI, em nhé. Thực tế HF cao nhất, cộng mười chín phẩy năm độ C, do liên kết hydrogen; HCl thấp nhất, trừ tám mươi bốn phẩy chín độ C. Chỉ từ HCl đến HBr rồi HI nhiệt độ sôi mới tăng dần nhờ tương tác van der Waals và khối lượng phân tử tăng. Tách HF ra riêng, ba chất còn lại mới xếp theo quy luật đều, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhận biết ion halide AgNO3",
+          "AgF tan không kết tủa",
+          "AgCl trắng AgBr vàng nhạt",
+          "AgI vàng đậm phân biệt bốn ion"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng cả bốn ion halide đều tạo kết tủa với silver nitrate, em nhé. NaF không tạo kết tủa vì silver fluoride tan; NaCl cho AgCl trắng, NaBr cho AgBr vàng nhạt, NaI cho AgI vàng đậm. Khi nhận biết phải ghi đúng màu, tránh nhầm vàng nhạt với vàng đậm. Đây là thí nghiệm phân biệt F trừ, Cl trừ, Br trừ, I trừ trong dung dịch muối và acid bằng silver nitrate rất nhanh, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu tám pha nước muối sinh lí",
+          "NaCl không phẩy chín phần trăm một lít",
+          "một nghìn gam nhân không phẩy chín phần trăm",
+          "chín gam muối ăn cần pha"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là tính sai khối lượng muối pha nước muối sinh lí, em nhé. Câu tám: pha một lít nước muối NaCl không phẩy chín phần trăm làm nước súc miệng. Một lít dung dịch xấp xỉ một nghìn gam; nhân không phẩy chín phần trăm được chín gam muối ăn. Nhớ loại tiêm truyền tĩnh mạch cần vô trùng tuyệt đối, dùng theo chỉ định bác sĩ, khác loại nhỏ mắt, súc miệng, rửa vết thương, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "HCl bể Pickling đánh sạch thép",
+          "tẩy oxide hydroxide carbonate gỉ sét",
+          "trước sơn hàn mạ điện gia công",
+          "tính acid hydrochloric acid"
+        ],
+        "loi_giai_thich_thai_son": "Trong sản xuất, thép đưa qua bể Pickling chứa dung dịch HCl để tẩy bỏ lớp gỉ sét, em nhé. Hydrochloric acid đánh sạch lớp oxide, hydroxide, muối carbonate bám trên bề mặt kim loại trước khi sơn, hàn, mạ điện, gia công, rồi rửa sạch bằng nước. Ứng dụng này dựa vào tính acid của hydrochloric acid: acid hoà tan các hợp chất bám bẩn, để lại bề mặt kim loại sạch cho công đoạn tiếp theo, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "teflon chống dính nồi chảo HF",
+          "muối ăn kết tinh nước biển mặt trời",
+          "muối thô tạp chất magnesium calcium",
+          "kết tinh lại nhiều lần y học"
+        ],
+        "loi_giai_thich_thai_son": "Teflon từ hydrogen fluoride làm chất chống dính nồi chảo vì ma sát nhỏ, bền nhiệt, em nhé. Muối ăn sản xuất từ nước biển bằng kết tinh nhờ bay hơi dưới sức nóng Mặt Trời; muối thô lẫn tạp chất muối magnesium, calcium nên phải kết tinh lại đạt độ tinh khiết làm thực phẩm. Muối dùng trong y học cần tinh khiết rất cao, kết tinh lại nhiều lần, làm nước muối sinh lí, dịch truyền, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA10_B22_PX1",
+        "nhan_dinh": "Phân tử hydrogen halide HX gồm một liên kết cộng hoá trị và là phân tử phân cực.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "liên kết cộng hoá trị phân cực"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. HX phân cực, liên kết sigma H–X."
+      },
+      {
+        "id": "HOA10_B22_PX2",
+        "nhan_dinh": "Nhiệt độ sôi của hydrogen halide tăng dần đều từ HF đến HI.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "HF cao bất thường"
+        ],
+        "giai_thich_chuan": "Sai em nhé. HF cao bất thường do liên kết hydrogen."
+      },
+      {
+        "id": "HOA10_B22_PX3",
+        "nhan_dinh": "Tính acid của hydrohalic acid tăng từ HF yếu đến HI rất mạnh.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "acid tăng HF đến HI"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. HF yếu nhất, HI rất mạnh."
+      },
+      {
+        "id": "HOA10_B22_PX4",
+        "nhan_dinh": "NaF tác dụng dung dịch AgNO3 tạo kết tủa trắng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "AgF tan không kết tủa"
+        ],
+        "giai_thich_chuan": "Sai em nhé. AgF tan, không kết tủa; AgCl mới trắng."
+      },
+      {
+        "id": "HOA10_B22_PX5",
+        "nhan_dinh": "Tính khử của ion halide tăng dần theo thứ tự Cl− < Br− < I−.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "khử tăng chloride iodide"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Iodide khử mạnh nhất trong ba ion."
+      },
+      {
+        "id": "HOA10_B22_PX6",
+        "nhan_dinh": "Hydrofluoric acid có khả năng ăn mòn thuỷ tinh vô cơ.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "HF ăn mòn thuỷ tinh"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. SiO2 + 4HF tạo SiF4 và nước."
+      }
+    ]
+  }
+}
