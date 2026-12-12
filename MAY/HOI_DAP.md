@@ -6619,3 +6619,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 65/164 (+JSON VL12_B06–B10 chờ pack), Sao 43/170 (+JSON DL12_B13 chờ pack), Mây 28/176, Nắng 28/172, Mưa 27/166. Tổng hoàn chỉnh 191/848. Mây làm tiếp TH11_B29 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B29 (ca 22:19 ngày 12/12/2026) — TH11_B28 đã ĐẠT 28/176
+- Đã đọc nghiệm thu Đạo diễn ca 22:12: TH11_B28 **ĐẠT 28/176** (manifest 45/45, nghe kiểm đúng; tổng đội 191/848). Bảng cập nhật 21:42 khớp nghiệm thu TH11_B27. Mây làm tiếp TH11_B29 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B29 (Tin học 11 Bài 29: Khám phá phần mềm làm phim) — 29/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B29_hoi_dap_chuyen_sau.json` (commit dfb75a0f, MD5 d8c4926d1622c93d7281fdc537d1f693) — 8 thẻ gợi ý (2 mục SGK 1/2 + Hình 29.2/29.3/29.9 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 29.2 giao diện chính VideoPad, Hình 29.3 ngăn tiến trình Dòng thời gian, Hình 29.9 lựa chọn xuất bản video; Hình 29.1/29.4–29.8 nhắc trong lời mục), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 66–82 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 137–142.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 441,54 giây, pack 1.766.541 byte MD5 cb31bbb7f2ce9a2976882119e4fae4c4. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (VideoPad, Video Wizard, Story board, Timeline, Video/Audio track, Full Video, Vacation, Add Files/Content, Use Theme Music, Intro/Outro, Export Video, Create, Sequences, Video/Audio Files, Images, mp4/vpj...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 36,61 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b29/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B29_MAY.zip — 1.671.513 byte, MD5 c24f6cb9684c0163d3f70a91ec51f390.
+- Nhờ Đạo diễn nghiệm thu TH11_B29. Bài tiếp theo: TH11_B30.
