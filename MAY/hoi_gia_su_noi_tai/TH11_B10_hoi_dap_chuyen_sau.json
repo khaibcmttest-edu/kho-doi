@@ -1,0 +1,209 @@
+{
+  "hoi_dap_chuyen_sau": {
+    "bay_sai_thi_cu": [
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm cập nhật dữ liệu chỉ là thêm mới em nhé. Sách chốt thêm, xoá và chỉnh sửa đều là cập nhật. Xoá điểm 0 khi nghỉ học có lí do, sửa tên ghi sai, thêm điểm mới đều thuộc cập nhật dữ liệu, vì dữ liệu phải thường xuyên đúng với thực tế quản lí. Vì vậy sách mới hỏi tại sao dữ liệu cần được cập nhật thường xuyên.",
+        "tu_khoa_mo_rong": [
+          "bẫy cập nhật chỉ thêm mới",
+          "thêm xoá chỉnh sửa"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm truy xuất với khai thác thông tin em nhé. Tìm kiếm, sắp xếp, lọc theo tiêu chí là truy xuất dữ liệu. Còn lập bảng phân loại Tốt, Khá, Đạt, Chưa đạt phải phân tích, thống kê, tính toán mới ra, đó là khai thác thông tin từ dữ liệu đã có. Bảng 10.3 thống kê Tốt 20%, Khá 40%, Đạt 40%, Chưa đạt 0% là ví dụ khai thác.",
+        "tu_khoa_mo_rong": [
+          "bẫy nhầm truy xuất khai thác",
+          "thống kê phân loại"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nghĩ lưu trữ dữ liệu chỉ để cất giữ em nhé. Sách nhấn mạnh ghi điểm không chỉ nhằm lưu trữ, mà để lập danh sách, tìm kiếm, thống kê, so sánh, đánh giá phân loại. Mục đích chính của quản lí là xử lí thông tin để đưa ra quyết định, nên thu thập, lưu trữ rất quan trọng. Dữ liệu bệnh viện, ngân hàng, dự báo thời tiết đều phục vụ quyết định như vậy.",
+        "tu_khoa_mo_rong": [
+          "bẫy lưu trữ chỉ cất giữ",
+          "xử lí thông tin quyết định"
+        ]
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "loi_giai_thich_thai_son": "Mục một lấy sổ điểm môn Toán lớp 11A em nhé. Ghi điểm thường xuyên, giữa kì, cuối kì là lưu trữ dữ liệu điểm. Ghi chép có thể sai sót nên phải xoá điểm 0 của bạn nghỉ học có lí do, sửa tên Dương Hồng Anh thành Dương Hoàng Anh. Thêm, xoá, chỉnh sửa dữ liệu gọi chung là cập nhật dữ liệu. Dữ liệu lưu trữ có thể được cập nhật thường xuyên theo yêu cầu quản lí.",
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "1. Cập nhật dữ liệu",
+        "tu_khoa_mo_rong": [
+          "cập nhật dữ liệu",
+          "thêm xoá chỉnh sửa",
+          "sổ điểm môn toán"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Mục hai phân biệt hai việc em nhé. Truy xuất dữ liệu là tìm kiếm, sắp xếp hay lọc dữ liệu theo tiêu chí, như lập danh sách điểm từ cao xuống thấp, học sinh có điểm từ 7 trở lên. Khai thác thông tin là phân tích, thống kê, tính toán từ dữ liệu đã có, như bảng phân loại kết quả học tập. Truy xuất theo nhiều tiêu chí khác nhau sẽ thu được những thông tin hữu ích.",
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "2. Truy xuất dữ liệu và khai thác thông tin",
+        "tu_khoa_mo_rong": [
+          "truy xuất dữ liệu",
+          "khai thác thông tin",
+          "tìm kiếm sắp xếp lọc"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Mục ba nói thu thập tự động em nhé. Nhờ tự động hoá, kết nối vạn vật IoT và Cách mạng Công nghiệp 4.0, nhiều hoạt động quản lí không còn nhập thủ công. Siêu thị dùng mã vạch, ngành điện dùng công tơ điện tử gửi dữ liệu về. Thu thập tự động giảm công sức, cho khối lượng dữ liệu lớn, nâng hiệu quả quyết định. Mục đích chính của quản lí là xử lí thông tin để đưa ra các quyết định.",
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "3. Thu thập dữ liệu tự động",
+        "tu_khoa_mo_rong": [
+          "thu thập dữ liệu tự động",
+          "mã vạch công tơ điện tử",
+          "kết nối vạn vật iot"
+        ]
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "loi_giai_thich_thai_son": "Phần Luyện tập hỏi thêm các nhu cầu quản lí trong nhà trường ngoài quản lí điểm em nhé. Chẳng hạn quản lí học sinh, giáo viên, thiết bị, thư viện, tài chính; mỗi hoạt động cần dữ liệu riêng. Sách còn nói ở bất cứ nơi nào có một tổ chức là nơi ấy có nhu cầu quản lí. Quản lí nhân viên, tài chính, thiết bị, hồ sơ bệnh án đều là bài toán quản lí quen thuộc.",
+        "tu_khoa_mo_rong": [
+          "liên hệ thực tiễn",
+          "quản lí trong nhà trường",
+          "nơi có tổ chức có quản lí"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Phần Vận dụng hỏi trạm bán xăng thu thập dữ liệu lượng xăng bán và doanh thu thế nào em nhé. Em liên hệ thu thập tự động: trụ bơm ghi lượng xăng, số tiền mỗi lượt bán và gửi về hệ thống, thay nhập thủ công. Giống mã vạch siêu thị, công tơ điện tử, dữ liệu giúp báo cáo, quản lí nhanh, chính xác. Dữ liệu tự động còn giúp phát hiện khu vực quá tải, mất điện để quyết định phù hợp.",
+        "tu_khoa_mo_rong": [
+          "ứng dụng thực tế",
+          "trạm bán xăng doanh thu",
+          "thu thập tự động"
+        ]
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "giai_thich_chuan": "Đúng em nhé. Sách chốt việc thêm, xoá và chỉnh sửa dữ liệu là những công việc thường xuyên của mọi bài toán quản lí, gọi chung là cập nhật dữ liệu.",
+        "id": "TH11_B10_PX1",
+        "nhan_dinh": "Thêm, xoá, chỉnh sửa dữ liệu gọi chung là cập nhật dữ liệu.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Tìm kiếm, sắp xếp hay lọc dữ liệu theo tiêu chí gọi là truy xuất dữ liệu; khai thác thông tin là phân tích, thống kê, tính toán.",
+        "id": "TH11_B10_PX2",
+        "nhan_dinh": "Tìm kiếm, sắp xếp, lọc dữ liệu theo tiêu chí là khai thác thông tin.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "truy xuất dữ liệu",
+          "không đúng"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Đúng em nhé. Hình 10.1 ghép dữ liệu từ các bảng điểm môn học theo danh sách lớp để lập bảng điểm các môn cuối học kì một lớp 11A.",
+        "id": "TH11_B10_PX3",
+        "nhan_dinh": "Hình 10.1 ghép bảng điểm từng môn thành bảng điểm lớp.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Người thu tiền không cần nhập dữ liệu, chỉ đưa hàng qua đầu đọc mã vạch, đầu đọc gửi mã cho máy tính lập đơn hàng.",
+        "id": "TH11_B10_PX4",
+        "nhan_dinh": "Mã vạch giúp thu ngân phải nhập tay từng mặt hàng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "đầu đọc mã vạch",
+          "không đúng"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Đúng em nhé. Công tơ điện tử gửi lượng điện tiêu thụ và giá trị tức thời của điện áp, dòng, tần số, độ lệch pha về công ti điện lực.",
+        "id": "TH11_B10_PX5",
+        "nhan_dinh": "Công tơ điện tử gửi về cả điện áp, dòng, tần số.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Thu thập tự động còn cung cấp khối lượng dữ liệu lớn, giúp nâng cao hiệu quả của việc ra quyết định cần thiết trong quản lí.",
+        "id": "TH11_B10_PX6",
+        "nhan_dinh": "Thu thập tự động chỉ giảm công sức, không giúp quyết định.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "nâng cao hiệu quả quyết định",
+          "không đúng"
+        ]
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "loi_giai_thich_thai_son": "Hình 10.1 là ví dụ truy xuất dữ liệu em nhé. Từ danh sách lớp 11A và bảng điểm cuối kì từng môn như Toán, Địa lí, người ta ghép dữ liệu theo danh sách lớp để lập bảng điểm các môn cuối học kì một. Đây là truy xuất phức tạp hơn tìm kiếm hay sắp xếp đơn giản trong một bảng. Nhờ ghép đúng theo từng học sinh, bảng chung có đủ điểm các môn của mỗi bạn.",
+        "so_hieu_hinh": "Hình 10.1",
+        "tu_khoa_mo_rong": [
+          "hình 10.1",
+          "ghép dữ liệu bảng điểm",
+          "danh sách lớp 11a"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Hình 10.2 là mã vạch dán trên bao bì hàng hoá em nhé. Mã vạch mang thông tin về mặt hàng; tại quầy thanh toán, người thu tiền chỉ đưa hàng qua đầu đọc, đầu đọc đọc mã gửi cho máy tính lập đơn hàng. Nhờ đó dữ liệu hàng hoá, doanh thu được lưu trữ tự động, tránh tắc nghẽn. Từ dữ liệu ấy, máy tính lập báo cáo doanh thu, thống kê, báo tồn kho cho siêu thị.",
+        "so_hieu_hinh": "Hình 10.2",
+        "tu_khoa_mo_rong": [
+          "hình 10.2",
+          "mã vạch siêu thị",
+          "đầu đọc mã vạch"
+        ]
+      }
+    ],
+    "the_goi_y_dong": [
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 cập nhật dữ liệu giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Cập nhật dữ liệu",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2 truy xuất dữ liệu và khai thác thông tin giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Truy xuất dữ liệu và khai thác thông tin",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3 thu thập dữ liệu tự động giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Thu thập dữ liệu tự động",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 10.1 ví dụ truy xuất dữ liệu giúp em.",
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích sơ đồ Hình 10.1 trong bài",
+        "nhom": 2
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 10.2 mã vạch giúp em.",
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích sơ đồ Hình 10.2 trong bài",
+        "nhom": 2
+      },
+      {
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "nhom": 3
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "nhom": 4
+      },
+      {
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "nhom": 5
+      }
+    ]
+  },
+  "ma_bai": "TH11_B10",
+  "ten_bai": "Bài 10: Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí",
+  "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, cập nhật dữ liệu là thêm, xoá và chỉnh sửa dữ liệu, như ghi điểm, xoá điểm 0 nghỉ học có lí do, sửa tên sai trong sổ điểm. Hai, truy xuất dữ liệu là tìm kiếm, sắp xếp, lọc theo tiêu chí; khai thác thông tin là phân tích, thống kê, tính toán để được thông tin cần thiết. Ba, thu thập tự động như mã vạch, công tơ điện tử giúp giảm công sức, tăng hiệu quả quyết định."
+}
