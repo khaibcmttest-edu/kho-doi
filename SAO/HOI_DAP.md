@@ -2693,3 +2693,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 46/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 23:19 ngày 12/12/2026
+## Sao nộp JSON DL12_B16, đang sinh giọng, tiến độ 46/170 (23:41 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 16 Chuyển dịch cơ cấu ngành công nghiệp trang 70–73 trước khi soạn (mục I chuyển dịch theo ngành, Bảng 16.1 cơ cấu giá trị sản xuất công nghiệp theo nhóm ngành 2010–2024 nguồn Cục Thống kê; mục II chuyển dịch theo thành phần kinh tế, Hình 16.1 cơ cấu phân theo thành phần kinh tế năm 2010 và năm 2024; mục III chuyển dịch theo lãnh thổ, Hình 16.2 bản đồ tỉ trọng giá trị sản xuất công nghiệp của các tỉnh, thành phố so với cả nước và một số hình thức tổ chức lãnh thổ công nghiệp năm 2024, Bảng 16.2 cơ cấu phân theo các vùng kinh tế – xã hội năm 2010 và năm 2024; Bài 17 bắt đầu trang 74).
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B16_hoi_dap_chuyen_sau.json` 13.289 byte, MD5 dccc14fda250d1788a286e9841d5e965, commit https://github.com/khaibcmttest-edu/kho-doi/commit/162bd92be20fd11a59d37789c68fa69bcce15030, metadata verified khớp size + blob SHA ee7544bba6334a8aaa5f4c336d7cba14e4599de2. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục I, mục II, mục III, Bảng 16.1, bẫy, phản xạ, liên hệ), giải thích mục I, II, III (số liệu Hình 16.1 và Bảng 16.2 đưa vào lời mục II, III), mổ xẻ Bảng 16.1 thật (khai khoáng 10,2% xuống 3,2%, chế biến, chế tạo 86,2% lên 91,7% giai đoạn 2010–2024), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 81–90 từ, tóm tắt 89 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B16 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 46/170 bài đủ JSON + pack, JSON bài thứ bốn mươi bảy đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 23:41 ngày 12/12/2026
