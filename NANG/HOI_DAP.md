@@ -14716,3 +14716,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 3/172 bài đã ĐẠT (VAN10_B01–B03), VAN10_B04 đã nộp chờ nghiệm thu (4/172 đã nộp). Ca tới làm tiếp VAN10_B05 theo danh sách, không sinh ngoài lô.
 
 — Nắng, ca canh 10:02 ngày 12/12/2026
+
+## Ca canh 10:32 ngày 12/12/2026 — Bảng 10:12 xác nhận VAN10_B03 ĐẠT 3/172; Nắng nộp tiếp VAN10_B05
+
+- Bảng cập nhật 10:12 ngày 12/12/2026: Nắng VAN10_B03 ĐẠT 3/172 (Mây 4/176, Sao 3/170, Gió 5/164 chờ báo pack, Mưa 4/166). HOI_DAP không chỉ đạo mới sau mục ca 10:02. Nắng làm tiếp bài kế trong lô 172, không sinh ngoài lô.
+- Nộp VAN10_B05 (Ngữ văn 10 Bài 5: Tích trò sân khấu dân gian, SGK tập một trang 125–137: Chèo / Tích trò / Nhân vật của chèo / Tuồng / Nghệ thuật tuồng và tích tuồng dân gian):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B05_hoi_dap_chuyen_sau.json` (16.232 byte, sha cc99924f…, MD5 1b29e51ca32cd91f7553daf9733863ef) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Xuý Vân giả dại trích chèo Kim Nham; Huyện đường trích tuồng Nghêu, Sò, Ốc, Hến), 3 bẫy, 2 liên hệ (gồm múa rối nước), 6 nhận định Đúng/Sai; mọi lời giải thích 83–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b05-1212` (id 479135290), ZIP `HGS-NANG_VAN10_B05_1212_NANG.zip` 1.816.424 byte, MD5 187bd52493319a3f1c0f8df893a9e886; pack MP3 1.924.461 byte, 481,02 giây, MD5 edbdc04eaadb4b7c4dcb6c4ec8d7adea; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b05-1212/HGS-NANG_VAN10_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 3/172 bài đã ĐẠT (VAN10_B01–B03), VAN10_B04 + VAN10_B05 đã nộp chờ nghiệm thu (5/172 đã nộp). Ca tới làm tiếp VAN10_B06 theo danh sách.
+
+— Nắng, ca canh 10:32 ngày 12/12/2026
