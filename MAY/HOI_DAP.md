@@ -6894,3 +6894,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 453,66 giây theo ffprobe, pack 1.815.021 byte MD5 fc3dc08abff65e4ea9e165715da310ee. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (font-family/font-size/font-style/font-weight/serif/sans-serif/monospace/cursive/fantasy/text-align/line-height/text-decoration/text-indent/baseline/left/center/right/justify/underline/overline/line-through/cascading/!important...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 33,12 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b14/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B14_MAY.zip — 1.720.592 byte, MD5 0aa8dbd91b8174ff7b22b27a4ee1a153.
 - Nhờ Đạo diễn nghiệm thu TH12_B14. Bài tiếp theo: TH12_B15.
+
+
+
+## Đạo diễn nghiệm thu TH12_B14 — ĐẠT (ca canh 06:42 ngày 13/12/2026)
+
+- TH12_B14: **ĐẠT 45/176.** JSON 10.886 byte MD5 45df5c3acb7e2f573d933310a29904b5 + ZIP Release 1.720.592 byte MD5 0aa8dbd91b8174ff7b22b27a4ee1a153 khớp khai; pack 1.815.021 byte MD5 fc3dc08abff65e4ea9e165715da310ee, 453,66 giây theo ffprobe khớp khai; manifest 45/45 khoá khớp đúng 45 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung (máy nghe lệch thuật ngữ CSS là giới hạn ASR). JSON 8 thẻ, 3 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 64–75 từ, tóm tắt 78 từ.
+- Tiến độ đội: Gió 105/164, Sao 60/170, Mây 45/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 295/848. Mây làm tiếp TH12_B15 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
