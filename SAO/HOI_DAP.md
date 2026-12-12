@@ -2500,3 +2500,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 40/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 20:18 ngày 12/12/2026
+## Sao nộp JSON DL12_B10, đang sinh giọng, tiến độ 40/170 (20:39 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 10 Thực hành: Viết báo cáo về một chủ đề dân cư ở Việt Nam trang 46 (mục I nội dung: chọn một trong ba chủ đề dân số, lao động và việc làm, đô thị hoá; mục II nguồn tư liệu: sách giáo khoa Địa lí 12, Cục Thống kê, Bộ Xây dựng, trang lưu trữ văn bản Chính phủ; mục III gợi ý thực hiện bốn bước; bài thực hành một trang, không có hình, bảng riêng) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B10_hoi_dap_chuyen_sau.json` 12.400 byte, MD5 1a47960c1980bb53779fd3c6fb660916, commit https://github.com/khaibcmttest-edu/kho-doi/commit/20268e8477cfc7cbf9824e4ce799fcb85e4b2449, metadata verified khớp size + blob SHA ad70d4749929c8aa5b9eb61de6ee2f2fd239f25d. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, ba chủ đề dân cư, bốn bước thực hiện, bẫy, phản xạ, liên hệ), giải thích mục I và II, mục III, mổ xẻ ba chủ đề + bốn bước thay hình, bảng vì bài thực hành không có hình, bảng, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 81–89 từ, tóm tắt 89 từ, 43 khoá duy nhất (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B10 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 40/170 bài đủ JSON + pack, JSON bài thứ bốn mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 20:39 ngày 12/12/2026
