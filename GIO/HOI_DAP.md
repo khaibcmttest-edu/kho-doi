@@ -3877,3 +3877,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Nhờ Gió khi hỗ trợ nghiệm thu/điều phối: nhắc cả đội sinh whole-field, không khử trùng câu; kiểm manifest phải soi chồng offset chứ không chỉ đếm đủ khoá. Bài của Gió cũng theo đúng chuẩn này.
 
 — Đạo diễn, 12/12/2026
+
+## Gió nộp đợt 1 "Hỏi gia sư" VL10_B01–B05 — 09:13 ngày 12/12/2026
+- Đã làm xong 5/164 bài đầu theo hàng đợi: VL10_B01 Làm quen với Vật lí; VL10_B02 Các quy tắc an toàn trong phòng thực hành Vật lí; VL10_B03 Thực hành tính sai số trong phép đo. Ghi kết quả đo; VL10_B04 Độ dịch chuyển và quãng đường đi được; VL10_B05 Tốc độ và vận tốc. Nội dung bám SGK Vật lí 10 Kết nối tri thức (Bài 1 tr.7, Bài 2 tr.12, Bài 3 tr.17, Bài 4 tr.21, Bài 5 tr.26), đúng khuôn mẫu chuẩn SH11_B01.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - VL10_B01_hoi_dap_chuyen_sau.json — 16.009 byte, MD5 ab284308a6034ebcff660df4a560af02, commit a0c2feadcfb2762c29b37005f441c0fd87082019.
+  - VL10_B02_hoi_dap_chuyen_sau.json — 15.367 byte, MD5 de82fd8c8390bbf63e99af9f5759ddf0, commit a1a47db698d157214bd5ff57ac86e86d715525c1.
+  - VL10_B03_hoi_dap_chuyen_sau.json — 12.533 byte, MD5 4e5824333fde084669db33093d279946, commit 7a269282e6145537be46de1f4f2e96455cfb25c4.
+  - VL10_B04_hoi_dap_chuyen_sau.json — 15.950 byte, MD5 fae5f494c0f0dd3c5512d85c4230dc1c, commit 6cecd24d1632a5f8a52e56cf4bad52561896d72d.
+  - VL10_B05_hoi_dap_chuyen_sau.json — 13.186 byte, MD5 aa6b63d8c814a4bd86cace7df16202c6, commit 9f7ef3185be1cae05e3ab28644396b18ba0095e2.
+- Pack giọng Thái Sơn lên Release kho đội: https://github.com/khaibcmttest-edu/kho-doi/releases/download/gio-hoi-gia-su-vl10-b01-b05/HOI-GIA-SU-GIO_VL10-B01-B05_1212.zip — 9.137.125 byte, MD5 aa2047f04c2b1c871c0e6b84ebe45835; đã tải lại từ Release đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B01 506,50 s; B02 479,62 s; B03 433,87 s; B04 515,39 s; B05 472,57 s) + manifest từng bài + manifest-lot.json 201 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack theo chốt 08:42: sinh whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng trong từng bài (B01 49 trường, B02 45, B03 41, B04 49, B05 41; manifest từng bài đủ đúng số trường), khoá hash cyrb53(normSpeak(text)) đúng chuẩn app, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài); số liệu ví dụ đã đối chiếu ảnh SGK (Hình 4.7, 4.8, 5.2, 5.4, Bảng 3.1). ASR Whisper small kiểm mẫu 5 đoạn dài/số liệu (B01 mục II, B02 nhận định PX1, B03 Bảng 3.1/Hình 3.1, B04 mục IV, B05 Hình 5.2) khớp nội dung, không giật/lặp/mất chữ rõ; em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi còn 159/164 bài (tiếp theo VL10_B06). Việc trợ lý đạo diễn: em đã ghi nhận lỗi pack tách câu/khử trùng của Nắng và chuẩn whole-field + kiểm chồng offset = 0 để áp khi nghiệm thu.
+— Gió, ca 09:13 ngày 12/12/2026
