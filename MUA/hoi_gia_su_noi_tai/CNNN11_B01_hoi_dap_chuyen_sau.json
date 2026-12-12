@@ -1,0 +1,548 @@
+{
+ "ma_bai": "CNNN11_B01",
+ "ten_bai": "Bài 1: Vai trò và triển vọng của chăn nuôi",
+ "tom_tat_sgk": "Bài một giới thiệu vai trò và triển vọng của chăn nuôi. Em học ba vai trò: cung cấp thực phẩm giàu đạm, nguyên liệu cho chế biến và xuất khẩu, sức kéo và phân bón cho trồng trọt. Bài nêu các thành tựu công nghệ cao như cấy truyền phôi, cho ăn thông minh, vắt sữa tự động và xử lí chất thải bằng biogas. Cuối bài, em tìm hiểu triển vọng chăn nuôi đến năm hai nghìn ba mươi và yêu cầu đối với người lao động.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Chăn nuôi trong đời sống con người",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I: Vai trò của chăn nuôi",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ ba vai trò của chăn nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Thành tựu trong công tác giống và nuôi dưỡng, chăm sóc vật nuôi",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ thành tựu về giống và nuôi dưỡng, chăm sóc giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Thành tựu trong xử lí chất thải và bảo vệ môi trường",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ thành tựu xử lí chất thải bằng biogas giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục III: Triển vọng của chăn nuôi trong bối cảnh cách mạng công nghiệp 4.0",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ triển vọng của chăn nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục IV: Yêu cầu cơ bản đối với người lao động trong chăn nuôi",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ yêu cầu với người lao động chăn nuôi giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 1.1: Một số vai trò của chăn nuôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 1.1 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 1.2: Bò mẹ cho phôi và các bê con được tạo ra nhờ công nghệ cấy truyền phôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 1.2 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 1.3: Một số ứng dụng công nghệ cao trong nuôi dưỡng, chăm sóc vật nuôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 1.3 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 1.4: Sơ đồ ứng dụng công nghệ biogas trong xử lí chất thải chăn nuôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 1.4 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Bảng 1.1: Mục tiêu sản lượng thịt, trứng, sữa bình quân đầu người của Việt Nam đến năm 2030",
+    "cau_hoi_kich_hoat": "Thầy giải thích Bảng 1.1 giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Chăn nuôi trong đời sống con người",
+    "loi_giai_thich_thai_son": "Thầy giảng phần mở đầu nhé. Thịt, trứng, sữa trên mâm cơm nhà em đều là sản phẩm của chăn nuôi. Chăn nuôi gắn bó với đời sống con người từ rất lâu và cung cấp nguyên liệu cho nhiều nhà máy chế biến. Chuồng trại hiện đại có cảm biến, máy cho ăn tự động và robot vắt sữa. Bài này giúp em hiểu chăn nuôi có vai trò gì, công nghệ cao đã thay đổi nghề chăn nuôi ra sao và tương lai của nghề này, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Mở đầu",
+     "chăn nuôi trong đời sống",
+     "thịt",
+     "trứng",
+     "sữa",
+     "mâm cơm",
+     "sản phẩm của chăn nuôi",
+     "nhà máy chế biến",
+     "chuồng trại hiện đại",
+     "cảm biến",
+     "máy cho ăn tự động",
+     "robot vắt sữa",
+     "vai trò",
+     "công nghệ cao",
+     "tương lai",
+     "tr.7"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I. Vai trò của chăn nuôi",
+    "loi_giai_thich_thai_son": "Thầy giảng ba vai trò của chăn nuôi nhé. Thứ nhất, chăn nuôi cung cấp nguồn thực phẩm giàu đạm như thịt, trứng, sữa cho bữa ăn hằng ngày của con người. Thứ hai, chăn nuôi cung cấp nguyên liệu cho công nghiệp chế biến và xuất khẩu. Thứ ba, chăn nuôi cung cấp sức kéo cho trồng trọt và phân bón hữu cơ từ phân chuồng ủ hoai. Ba vai trò này làm chăn nuôi trở thành ngành không thể thiếu của nền kinh tế nông nghiệp, em nhé.",
+    "tu_khoa_mo_rong": [
+     "vai trò của chăn nuôi",
+     "thực phẩm giàu đạm",
+     "thịt",
+     "trứng",
+     "sữa",
+     "bữa ăn hằng ngày",
+     "nguyên liệu",
+     "công nghiệp chế biến",
+     "xuất khẩu",
+     "sức kéo",
+     "trồng trọt",
+     "phân bón hữu cơ",
+     "phân chuồng ủ hoai",
+     "kinh tế nông nghiệp",
+     "Hình 1.1",
+     "tr.7"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "II. Thành tựu trong công tác giống và nuôi dưỡng, chăm sóc vật nuôi",
+    "loi_giai_thich_thai_son": "Thầy giảng hai nhóm thành tựu công nghệ cao nhé. Về giống vật nuôi, có cấy truyền phôi giúp tăng nhanh đàn bò chất lượng cao; thụ tinh nhân tạo giúp giảm số vật nuôi đực giống và nâng cao chất lượng giống; công nghệ gen phát hiện sớm giới tính phôi để chủ động chọn giống. Về nuôi dưỡng, chăm sóc, cảm biến, in-tơ-nét kết nối vạn vật và tự động hoá giúp cho ăn, tắm chải, thu trứng, vắt sữa chính xác và hiệu quả hơn, em nhé.",
+    "tu_khoa_mo_rong": [
+     "thành tựu",
+     "công nghệ cao",
+     "công tác giống",
+     "cấy truyền phôi",
+     "thụ tinh nhân tạo",
+     "công nghệ gen",
+     "giới tính phôi",
+     "chủ động chọn giống",
+     "nuôi dưỡng",
+     "chăm sóc",
+     "cảm biến",
+     "IoT",
+     "in-tơ-nét kết nối vạn vật",
+     "ICT",
+     "tự động hoá",
+     "cho ăn thông minh",
+     "tắm chải tự động",
+     "thu trứng tự động",
+     "vắt sữa tự động",
+     "Hình 1.2",
+     "Hình 1.3",
+     "tr.8",
+     "tr.9"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "II. Thành tựu trong xử lí chất thải và bảo vệ môi trường",
+    "loi_giai_thich_thai_son": "Thầy giảng thành tựu xử lí chất thải nhé. Chất thải chăn nuôi không xử lí tốt sẽ gây ô nhiễm môi trường và ảnh hưởng sức khoẻ con người. Công nghệ cao giúp xử lí hiệu quả như công nghệ vi sinh, đệm lót sinh học và công nghệ biogas. Phân thải được đưa vào hầm biogas, khí tạo ra chạy máy phát điện, còn bã thải làm phân bón. Nhờ vậy, chăn nuôi vừa sạch môi trường vừa mang lại hiệu quả kinh tế cao, em nhé.",
+    "tu_khoa_mo_rong": [
+     "xử lí chất thải",
+     "bảo vệ môi trường",
+     "ô nhiễm môi trường",
+     "sức khoẻ con người",
+     "công nghệ vi sinh",
+     "đệm lót sinh học",
+     "chế phẩm vi sinh",
+     "công nghệ biogas",
+     "hầm biogas",
+     "máy phát điện",
+     "bã thải",
+     "phân bón",
+     "hiệu quả kinh tế",
+     "Hình 1.4",
+     "tr.10"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "III. Triển vọng của chăn nuôi trong bối cảnh cách mạng công nghiệp 4.0",
+    "loi_giai_thich_thai_son": "Thầy giảng triển vọng của chăn nuôi nhé. Thứ nhất, mức tiêu thụ thịt, trứng, sữa của nước ta còn thấp nên chăn nuôi sẽ phát triển để đáp ứng nhu cầu tăng cao. Thứ hai, nhu cầu thực phẩm động vật sẽ tăng bảy mươi phần trăm trong ba đến năm thập kỉ tới nên chăn nuôi có cơ hội xuất khẩu. Thứ ba, khoa học công nghệ sẽ công nghiệp hoá hầu hết các khâu. Thứ tư, Nhà nước có nhiều chính sách hỗ trợ, em nhé.",
+    "tu_khoa_mo_rong": [
+     "triển vọng",
+     "cách mạng công nghiệp 4.0",
+     "CMCN 4.0",
+     "mức tiêu thụ",
+     "thịt",
+     "trứng",
+     "sữa",
+     "nhu cầu tăng cao",
+     "thực phẩm động vật",
+     "70%",
+     "3–5 thập kỉ",
+     "xuất khẩu",
+     "công nghiệp hoá",
+     "chính sách hỗ trợ",
+     "Nhà nước",
+     "Quyết định 1520/QĐ-TTg",
+     "Chiến lược 2021–2030",
+     "tầm nhìn 2045",
+     "Bảng 1.1",
+     "tr.10",
+     "tr.11"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "IV. Yêu cầu cơ bản đối với người lao động trong chăn nuôi",
+    "loi_giai_thich_thai_son": "Thầy giảng yêu cầu với người lao động nhé. Người làm nghề chăn nuôi cần sức khoẻ tốt, chăm chỉ, trách nhiệm cao, có kiến thức, kĩ năng chăn nuôi, an toàn lao động, bảo vệ môi trường và đam mê, yêu thích vật nuôi. Em thử tự đánh giá xem mình có phù hợp với nghề chăn nuôi không, rồi vận dụng bài này để phân tích thực trạng chăn nuôi ở địa phương và đề xuất giải pháp phát triển theo hướng công nghệ cao, em nhé.",
+    "tu_khoa_mo_rong": [
+     "yêu cầu",
+     "người lao động",
+     "sức khoẻ tốt",
+     "chăm chỉ",
+     "trách nhiệm cao",
+     "kiến thức",
+     "kĩ năng chăn nuôi",
+     "an toàn lao động",
+     "bảo vệ môi trường",
+     "đam mê",
+     "yêu thích vật nuôi",
+     "phù hợp với nghề chăn nuôi",
+     "thực trạng chăn nuôi",
+     "địa phương",
+     "Luyện tập",
+     "Vận dụng",
+     "tr.12"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 1.1: Một số vai trò của chăn nuôi",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 1.1 cùng em nhé. Hình này gồm bốn ảnh nhỏ, mỗi ảnh minh hoạ một vai trò của chăn nuôi. Ảnh a chụp thịt xẻ treo trong nhà máy giết mổ, là nguyên liệu cho chế biến. Ảnh b chụp thịt, trứng, sữa trên bàn ăn của gia đình, là thực phẩm giàu đạm cho con người. Ảnh c chụp da thuộc, là nguyên liệu làm đồ da cho công nghiệp. Ảnh d chụp đống phân đã ủ hoai, là phân bón cho trồng trọt, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 1.1",
+     "vai trò của chăn nuôi",
+     "thịt xẻ",
+     "nhà máy giết mổ",
+     "nguyên liệu cho chế biến",
+     "thịt",
+     "trứng",
+     "sữa",
+     "bàn ăn",
+     "thực phẩm giàu đạm",
+     "da thuộc",
+     "nguyên liệu cho công nghiệp",
+     "đồ da",
+     "phân ủ hoai",
+     "phân bón",
+     "trồng trọt",
+     "tr.7"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 1.2: Bò mẹ cho phôi và các bê con được tạo ra nhờ công nghệ cấy truyền phôi",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 1.2 cùng em nhé. Hình này chụp bò mẹ cho phôi cùng các bê con trên đồng cỏ xanh, minh hoạ thành tựu cấy truyền phôi trong công tác giống vật nuôi. Người ta lấy phôi từ bò mẹ cao sản rồi cấy sang những con bò cái khác để chúng sinh bê con. Nhờ vậy, đàn bò sữa hoặc bò thịt chất lượng cao tăng lên rất nhanh trong thời gian ngắn. Đây là công nghệ giống rất hiện đại của chăn nuôi ngày nay, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 1.2",
+     "bò mẹ cho phôi",
+     "bê con",
+     "đồng cỏ",
+     "cấy truyền phôi",
+     "công tác giống",
+     "bò mẹ cao sản",
+     "bò cái khác",
+     "đàn bò sữa",
+     "bò thịt",
+     "chất lượng cao",
+     "tr.8"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 1.3: Một số ứng dụng công nghệ cao trong nuôi dưỡng, chăm sóc vật nuôi",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 1.3 cùng em nhé. Hình này gồm bốn ảnh minh hoạ các ứng dụng công nghệ cao trong nuôi dưỡng, chăm sóc vật nuôi. Ảnh a là công nghệ cho ăn thông minh, lợn ăn tại máng tự động. Ảnh b là công nghệ tắm chải tự động cho bò bằng chổi xoay. Ảnh c là công nghệ thu gom trứng gà tự động bằng băng chuyền. Ảnh d là công nghệ vắt sữa bò tự động bằng máy vắt sữa hiện đại cho bò, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 1.3",
+     "công nghệ cao",
+     "nuôi dưỡng",
+     "chăm sóc",
+     "cho ăn thông minh",
+     "máng tự động",
+     "tắm chải tự động",
+     "chổi xoay",
+     "thu gom trứng gà tự động",
+     "băng chuyền",
+     "vắt sữa bò tự động",
+     "máy vắt sữa",
+     "tr.8",
+     "tr.9"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 1.4: Sơ đồ ứng dụng công nghệ biogas trong xử lí chất thải chăn nuôi",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình 1.4 cùng em nhé. Hình này là sơ đồ ứng dụng công nghệ biogas trong xử lí chất thải chăn nuôi. Phân thải của bò được đưa vào hầm biogas, khí tạo ra đi qua bồn khí trung gian rồi tới máy phát điện. Bã thải sau xử lí làm phân bón cho đồng cỏ, còn khí thải các-bon-níc quay lại đồng cỏ. Nhờ sơ đồ này, chất thải chăn nuôi được xử lí rất sạch, giảm ô nhiễm và tạo thêm điện năng, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 1.4",
+     "sơ đồ",
+     "công nghệ biogas",
+     "xử lí chất thải",
+     "phân thải",
+     "hầm biogas",
+     "bồn khí trung gian",
+     "máy phát điện",
+     "bã thải",
+     "phân bón",
+     "đồng cỏ",
+     "khí thải CO2",
+     "tr.10"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Bảng 1.1: Mục tiêu sản lượng thịt, trứng, sữa bình quân đầu người của Việt Nam đến năm 2030",
+    "loi_giai_thich_thai_son": "Thầy đọc Bảng 1.1 nhé. Bảng này nêu mục tiêu thịt, trứng, sữa bình quân đầu người. Năm hai nghìn hai mươi lăm: thịt xẻ năm mươi đến năm mươi lăm ki-lô-gam, trứng một trăm tám mươi đến một trăm chín mươi quả, sữa tươi mười sáu đến mười tám ki-lô-gam. Năm hai nghìn ba mươi: thịt xẻ năm mươi tám đến sáu mươi hai ki-lô-gam, trứng hai trăm hai mươi đến hai trăm hai mươi lăm quả, sữa tươi hai mươi bốn đến hai mươi sáu ki-lô-gam, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Bảng 1.1",
+     "mục tiêu",
+     "sản lượng",
+     "thịt xẻ",
+     "trứng",
+     "sữa tươi",
+     "bình quân đầu người",
+     "năm 2025",
+     "50–55 kg",
+     "180–190 quả",
+     "16–18 kg",
+     "năm 2030",
+     "58–62 kg",
+     "220–225 quả",
+     "24–26 kg",
+     "tr.10",
+     "tr.11"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn chọn nhầm đáp án C ở câu Luyện tập ba vì tưởng chăn nuôi cung cấp lương thực cho xuất khẩu. Em nhớ chắc: cung cấp lương thực là vai trò của trồng trọt, không phải chăn nuôi. Chăn nuôi cung cấp thực phẩm giàu đạm, nguyên liệu cho chế biến và xuất khẩu, sức kéo và phân bón cho trồng trọt. Khi gặp câu hỏi vai trò của chăn nuôi, em đối chiếu đúng ba vai trò trong sách rồi chọn, em nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy chọn nhầm đáp án C",
+     "Luyện tập 3",
+     "cung cấp lương thực cho xuất khẩu",
+     "trồng trọt",
+     "thực phẩm giàu đạm",
+     "nguyên liệu cho chế biến",
+     "xuất khẩu",
+     "sức kéo",
+     "phân bón",
+     "ba vai trò",
+     "tr.12"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn đọc Hình 1.1 rồi gán nhầm ảnh a là thực phẩm và ảnh c là thực phẩm. Em nhớ chắc trong sách: ảnh a chụp thịt xẻ treo trong nhà máy giết mổ nên là nguyên liệu cho chế biến, ảnh b chụp thịt, trứng, sữa trên bàn ăn mới là thực phẩm giàu đạm cho con người. Ảnh c chụp da thuộc là nguyên liệu cho công nghiệp, ảnh d chụp đống phân ủ là phân bón cho trồng trọt, em nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy gán nhầm Hình 1.1",
+     "ảnh a",
+     "thịt xẻ",
+     "nhà máy giết mổ",
+     "nguyên liệu cho chế biến",
+     "ảnh b",
+     "thịt",
+     "trứng",
+     "sữa",
+     "bàn ăn",
+     "thực phẩm giàu đạm",
+     "ảnh c",
+     "da thuộc",
+     "nguyên liệu cho công nghiệp",
+     "ảnh d",
+     "phân ủ",
+     "phân bón",
+     "Hình 1.1",
+     "tr.7"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn nhầm cấy truyền phôi với thụ tinh nhân tạo vì cả hai đều liên quan đến giống. Em nhớ chắc: thụ tinh nhân tạo là thụ tinh bằng tinh trùng bảo quản, giúp giảm số vật nuôi đực giống. Cấy truyền phôi là lấy phôi từ bò mẹ cao sản rồi cấy sang bò cái khác để tăng nhanh đàn bò chất lượng cao. Công nghệ gen thì phát hiện sớm giới tính của phôi để chủ động chọn giống, em nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhầm cấy truyền phôi với thụ tinh nhân tạo",
+     "thụ tinh nhân tạo",
+     "tinh trùng bảo quản",
+     "giảm vật nuôi đực giống",
+     "cấy truyền phôi",
+     "bò mẹ cao sản",
+     "bò cái khác",
+     "tăng nhanh đàn bò",
+     "công nghệ gen",
+     "giới tính phôi",
+     "chủ động chọn giống",
+     "tr.8"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ ở địa phương em nhé. Nhiều hộ chăn nuôi quanh nhà em vẫn nuôi nhỏ lẻ, chuồng trại đơn sơ, phân thải xả ra mương gây mùi hôi và ô nhiễm nguồn nước. Em hãy đề xuất với gia đình làm hầm biogas nhỏ để xử lí phân thải, vừa có khí đốt nấu ăn, vừa có phân bón cho vườn rau. Có điều kiện, em gợi ý thêm máy cho ăn tự động và cảm biến theo dõi sức khoẻ vật nuôi, em nhé.",
+    "tu_khoa_mo_rong": [
+     "địa phương",
+     "nuôi nhỏ lẻ",
+     "chuồng trại đơn sơ",
+     "phân thải",
+     "mương",
+     "mùi hôi",
+     "ô nhiễm nguồn nước",
+     "hầm biogas",
+     "khí đốt",
+     "phân bón",
+     "vườn rau",
+     "máy cho ăn tự động",
+     "cảm biến",
+     "sức khoẻ vật nuôi",
+     "Vận dụng",
+     "tr.12"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ về nghề nghiệp nhé. Sau bài này, em thử tự hỏi mình có phù hợp với nghề chăn nuôi không: em có yêu thích vật nuôi, có chăm chỉ, có chịu được mùi chuồng trại và có sẵn sàng học thêm kiến thức, kĩ năng chăn nuôi không. Nếu em yêu thích, em có thể theo học ngành chăn nuôi, thú y hoặc công nghệ sinh học để làm việc trong trang trại công nghệ cao, nơi máy móc hỗ trợ con người, em nhé.",
+    "tu_khoa_mo_rong": [
+     "nghề nghiệp",
+     "phù hợp với nghề chăn nuôi",
+     "yêu thích vật nuôi",
+     "chăm chỉ",
+     "mùi chuồng trại",
+     "kiến thức",
+     "kĩ năng chăn nuôi",
+     "ngành chăn nuôi",
+     "thú y",
+     "công nghệ sinh học",
+     "trang trại công nghệ cao",
+     "máy móc",
+     "tr.12"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN11_B01_PX1",
+    "nhan_dinh": "Chăn nuôi cung cấp nguồn thực phẩm giàu protein như thịt, trứng, sữa cho con người.",
+    "giai_thich_chuan": "Đúng em nhé. Sách nêu vai trò thứ nhất của chăn nuôi là cung cấp thực phẩm giàu đạm như thịt, trứng, sữa cho con người. Em nhớ đây là vai trò quan trọng nhất, thường được hỏi đầu tiên trong bài nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "thực phẩm giàu đạm",
+     "protein",
+     "thịt",
+     "trứng",
+     "sữa",
+     "vai trò thứ nhất",
+     "mục I"
+    ]
+   },
+   {
+    "id": "CNNN11_B01_PX2",
+    "nhan_dinh": "Thụ tinh bằng tinh trùng bảo quản trong môi trường nhân tạo chính là công nghệ cấy truyền phôi.",
+    "giai_thich_chuan": "Sai em nhé. Thụ tinh bằng tinh trùng bảo quản là thụ tinh nhân tạo, không phải cấy truyền phôi. Cấy truyền phôi là lấy phôi từ bò mẹ cao sản rồi cấy sang bò cái khác, em nhớ phân biệt hai công nghệ này.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "thụ tinh nhân tạo",
+     "tinh trùng bảo quản",
+     "cấy truyền phôi",
+     "bò mẹ cao sản",
+     "bò cái khác",
+     "phân biệt",
+     "mục II.1"
+    ]
+   },
+   {
+    "id": "CNNN11_B01_PX3",
+    "nhan_dinh": "Hình 1.3 gồm bốn ứng dụng công nghệ cao: cho ăn thông minh, tắm chải tự động cho bò, thu gom trứng gà tự động và vắt sữa bò tự động.",
+    "giai_thich_chuan": "Đúng em nhé. Hình một chấm ba gồm bốn ứng dụng công nghệ cao: cho ăn thông minh, tắm chải tự động, thu trứng tự động và vắt sữa tự động. Bốn công nghệ này giúp nuôi dưỡng, chăm sóc vật nuôi hiệu quả hơn.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Hình 1.3",
+     "cho ăn thông minh",
+     "tắm chải tự động",
+     "thu trứng tự động",
+     "vắt sữa tự động",
+     "chăm sóc vật nuôi"
+    ]
+   },
+   {
+    "id": "CNNN11_B01_PX4",
+    "nhan_dinh": "Đến năm 2030, mục tiêu thịt xẻ bình quân đầu người của Việt Nam là 50–55 kg.",
+    "giai_thich_chuan": "Sai em nhé. Năm hai nghìn hai mươi lăm, thịt xẻ chỉ đạt năm mươi đến năm mươi lăm ki-lô-gam. Mục tiêu năm hai nghìn ba mươi mới là năm mươi tám đến sáu mươi hai ki-lô-gam theo Bảng một chấm một, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "năm 2025",
+     "50–55 kg",
+     "năm 2030",
+     "58–62 kg",
+     "Bảng 1.1",
+     "mục tiêu"
+    ]
+   },
+   {
+    "id": "CNNN11_B01_PX5",
+    "nhan_dinh": "Công nghệ biogas xử lí phân thải chăn nuôi, tạo khí đốt chạy máy phát điện và bã thải làm phân bón.",
+    "giai_thich_chuan": "Đúng em nhé. Công nghệ biogas đưa phân thải vào hầm biogas, khí tạo ra chạy máy phát điện, bã thải làm phân bón. Nhờ vậy, chất thải chăn nuôi được xử lí sạch, giảm ô nhiễm, tăng hiệu quả kinh tế, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "công nghệ biogas",
+     "phân thải",
+     "hầm biogas",
+     "máy phát điện",
+     "bã thải",
+     "phân bón",
+     "giảm ô nhiễm",
+     "Hình 1.4"
+    ]
+   },
+   {
+    "id": "CNNN11_B01_PX6",
+    "nhan_dinh": "Người lao động chăn nuôi chỉ cần sức khoẻ tốt, không cần kiến thức, kĩ năng về chăn nuôi.",
+    "giai_thich_chuan": "Sai em nhé. Sách nêu người lao động chăn nuôi cần sức khoẻ tốt, chăm chỉ, trách nhiệm, kiến thức và kĩ năng chăn nuôi, an toàn lao động và bảo vệ môi trường. Chỉ khoẻ thôi thì chưa đủ làm nghề này.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "sức khoẻ tốt",
+     "chăm chỉ",
+     "trách nhiệm",
+     "kiến thức",
+     "kĩ năng chăn nuôi",
+     "an toàn lao động",
+     "bảo vệ môi trường",
+     "mục IV"
+    ]
+   }
+  ]
+ }
+}
