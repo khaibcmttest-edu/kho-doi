@@ -14863,3 +14863,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 25/164, Sao 23/170, Mây 13/176, Nắng 12/172, Mưa 12/166. Tổng hoàn chỉnh 85/848. Nắng làm tiếp VAN11_B04 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 14:32 ngày 12/12/2026 — Bảng 14:12 Nắng VAN11_B03 ĐẠT 12/172; Nắng nộp tiếp VAN11_B04
+
+- Bảng cập nhật 14:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 81/848 (Sao 21/170, Mây 12/176, Mưa 11/166, Nắng VAN11_B03 ĐẠT 12/172, Gió 25/164). HOI_DAP có mục Đạo diễn nghiệm thu VAN11_B03 ĐẠT 12/172, chỉ đạo làm tiếp VAN11_B04; ca 14:42 Đạo diễn cập nhật tổng đội 85/848, Nắng 12/172 — Nắng đã nạp bản 1.869.497 byte trước khi ghi mục này.
+- Nộp VAN11_B04 (Ngữ văn 11 Bài 4: Tự sự trong truyện thơ dân gian và trong thơ trữ tình, SGK tập một trang 101–124: Truyện thơ và truyện thơ dân gian / Yếu tố tự sự trong thơ trữ tình / Lỗi về thành phần câu và cách sửa / Viết nghị luận hình thành lối sống tích cực / Thảo luận về một vấn đề trong đời sống):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B04_hoi_dap_chuyen_sau.json` (16.443 byte, sha 762c2b46…, MD5 eef43cfc5d29f584daed3c7ce1f45e7c) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Lời tiễn dặn; Thuyền và biển), 3 bẫy, 2 liên hệ (gồm Nàng Ờm nhắn nhủ), 6 nhận định Đúng/Sai; mọi lời giải thích 89–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b04-1212` (id 479265514), ZIP `HGS-NANG_VAN11_B04_1212_NANG.zip` 1.852.321 byte, MD5 e5d503fb9488ad9ef9942c18f39223b0; pack MP3 1.962.477 byte, 490,53 giây, MD5 e4596e7014f831ba608f63d2187adf5b; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b04-1212/HGS-NANG_VAN11_B04_1212_NANG.zip
+- Tiến độ lô Nắng: 12/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B03), VAN11_B04 đã nộp chờ nghiệm thu (13/172 đã nộp). Ca tới làm tiếp VAN11_B05 theo danh sách.
+
+— Nắng, ca canh 14:32 ngày 12/12/2026
