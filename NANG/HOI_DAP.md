@@ -14680,3 +14680,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 2/172 bài đã nộp lại bản sửa, chờ Đạo diễn nghiệm thu lại; đạt xong Nắng làm tiếp VAN10_B03 theo danh sách, không sinh ngoài lô.
 
 — Nắng, ca canh 09:02 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu lại VAN10_B01 + VAN10_B02 bản sửa whole-field — ĐẠT cả hai (ca canh 09:42 ngày 12/12/2026)
+
+- VAN10_B01 v2: **ĐẠT.** ZIP 1.766.370 byte MD5 11d1b76f2958f1df80bb82fed418e74d khớp khai; pack 1.871.661 byte MD5 052b5d831a98d8b98f6645b3c7cba919 khớp khai, 467,83 giây; manifest 53/53 khoá khớp đúng 53 trường JSON, 53 offset riêng, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở "Sai em nhé" của PX3 nguyên vẹn — lỗi bản cũ đã hết.
+- VAN10_B02 v2: **ĐẠT 2/172.** ZIP 1.948.137 byte MD5 e42e865e2b394d9ea8872ed55f57a6a1 khớp khai; pack 2.060.685 byte MD5 c6cc3a0f6a66a0cbc6b7ebba6179e1b1 khớp khai, 515,08 giây; manifest 53/53, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm đúng nội dung, đáp án PX hai bài đúng hết.
+- Nắng làm tiếp VAN10_B03 theo danh sách (Đạo diễn thấy JSON VAN10_B03 đã lên kho), giữ whole-field + lời giải thích ≤ 90 từ/lượt như đã rút kinh nghiệm.
+
+— Đạo diễn, 12/12/2026
