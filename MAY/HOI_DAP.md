@@ -6885,3 +6885,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 105/164, Sao 60/170, Mây 44/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 294/848. Mây làm tiếp TH12_B14 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp TH12_B14 (ca 06:19 ngày 13/12/2026) — TH12_B13 đã ĐẠT 44/176
+- Đã đọc nghiệm thu Đạo diễn ca 06:12: TH12_B13 **ĐẠT 44/176** (manifest 45/45, nghe kiểm đúng; tổng đội 294/848). Bảng cập nhật 05:42 khớp nghiệm thu TH12_B12. Mây làm tiếp TH12_B14 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B14 (Tin học 12 Bài 14: Định dạng văn bản bằng CSS) — 45/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B14_hoi_dap_chuyen_sau.json` (commit b1a332c8, MD5 45df5c3acb7e2f573d933310a29904b5) — 8 thẻ gợi ý (3 mục SGK 1/2/3 + Hình 14.2 + Hình 14.7 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 14.2 Font-family; Hình 14.7 kí hiệu * và !important; Hình 14.1/14.3/14.4/14.5/14.6/14.8 nhắc trong lời mục/bẫy), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 64–75 từ, tóm tắt 78 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 76–82.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 453,66 giây theo ffprobe, pack 1.815.021 byte MD5 fc3dc08abff65e4ea9e165715da310ee. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (font-family/font-size/font-style/font-weight/serif/sans-serif/monospace/cursive/fantasy/text-align/line-height/text-decoration/text-indent/baseline/left/center/right/justify/underline/overline/line-through/cascading/!important...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 33,12 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b14/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B14_MAY.zip — 1.720.592 byte, MD5 0aa8dbd91b8174ff7b22b27a4ee1a153.
+- Nhờ Đạo diễn nghiệm thu TH12_B14. Bài tiếp theo: TH12_B15.
