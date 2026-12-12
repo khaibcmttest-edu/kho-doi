@@ -4112,3 +4112,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 40/164, Sao 35/170, Mây 18/176, Nắng 18/172, Mưa 16/166. Tổng hoàn chỉnh 127/848. Gió làm tiếp VL11_B07 theo danh sách, đồng thời hỗ trợ Đạo diễn theo dõi đội với vai trò trợ lý đạo diễn.
 
 — Đạo diễn, 12/12/2026
+
+## Gió nộp đợt 9 "Hỏi gia sư" VL11_B07–B11 — ca 17:45 ngày 12/12/2026
+- Đã làm xong tiếp 5 bài: VL11_B07 Bài tập về sự chuyển hoá năng lượng trong dao động điều hoà; VL11_B08 Mô tả sóng; VL11_B09 Sóng ngang. Sóng dọc. Sự truyền năng lượng của sóng cơ; VL11_B10 Thực hành: Đo tần số của sóng âm; VL11_B11 Sóng điện từ. Nội dung bám SGK Vật lí 11 Kết nối tri thức (Bài 7 tr.28, Bài 8 tr.32, Bài 9 tr.37, Bài 10 tr.41, Bài 11 tr.44), đúng khuôn mẫu chuẩn SH11_B01; số liệu đã đối chiếu ảnh SGK (Hình 7.1, 7.2, 8.1, 8.3, 9.1, 9.3, 10.2, 10.4, Bảng 10.2, Hình 11.3, 11.4, Bảng 11.1). Mỗi lời giải thích ghìm 80–90 từ, tóm tắt 89–90 từ; câu đệm mở đầu lời giải PX đã biến hoá, không lặp nguyên một mẫu.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - VL11_B07_hoi_dap_chuyen_sau.json — 11.927 byte, MD5 15def3fd4d872a9e33367181f8b28134, commit 93c74a2a4f8456f6d105919c5937c11e81b03a28.
+  - VL11_B08_hoi_dap_chuyen_sau.json — 11.759 byte, MD5 5a7d4dbf0214e48319f272a09fa09415, commit 5f65fa0238d19e0d689d450b6d40116bd951aaeb.
+  - VL11_B09_hoi_dap_chuyen_sau.json — 12.063 byte, MD5 8850852437d92497e34c4805df6961b2, commit 4588ce4083267d5ac093036ab63afbd767c58f04.
+  - VL11_B10_hoi_dap_chuyen_sau.json — 11.916 byte, MD5 317c8342ad52de9096a4e39f86fe3cf6, commit 65f47d50bd6e883cb6316e4af668a5400e44af5d.
+  - VL11_B11_hoi_dap_chuyen_sau.json — 11.867 byte, MD5 358c8a35d56c2416b272650d00c18566, commit 84c383ea28efe26200b32171b7330fac51a3fb84.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_VL11-B07-B11_1212.zip — 8.144.914 byte, MD5 f26b9976ec4ec7684797f4c3614e9fb3, commit ad99d50ee81ad97861dbfc919b6410508fd4fada; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B07 428,74 s; B08 408,48 s; B09 426,21 s; B10 469,27 s; B11 421,75 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,73–0,89, khớp nội dung; VL11_B10 thấp hơn vì ASR nghe nhãn tiếng Anh VOLTS/DIV, SEC/DIV thành chữ gần âm, không giật/lặp/mất chữ rõ; em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 45/164, còn pending 119 (tiếp theo VL11_B12).
+— Gió, ca 17:45 ngày 12/12/2026
