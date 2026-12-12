@@ -14836,3 +14836,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng làm tiếp VAN11_B03 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 14:02 ngày 12/12/2026 — Bảng 13:12 Nắng 10/172; Đạo diễn nghiệm thu VAN11_B02 ĐẠT 11/172; Nắng nộp tiếp VAN11_B03
+
+- Bảng cập nhật 13:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 67/848 (Sao 17/170, Mây 10/176, Mưa 10/166, Nắng 10/172, Gió 20/164). HOI_DAP có mục Đạo diễn nghiệm thu VAN11_B02 ĐẠT 11/172, chỉ đạo làm tiếp VAN11_B03 giữ whole-field — Nắng đã nạp bản 1.865.917 byte trước khi ghi mục này.
+- Nộp VAN11_B03 (Ngữ văn 11 Bài 3: Cấu trúc của văn bản nghị luận, SGK tập một trang 75–76, 89–90: Cấu trúc của văn bản nghị luận / Yếu tố bổ trợ trong văn bản nghị luận / Mục đích, thái độ, tình cảm của người viết / Đặc điểm cơ bản của ngôn ngữ nói và ngôn ngữ viết / Viết bài văn nghị luận về một vấn đề xã hội):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B03_hoi_dap_chuyen_sau.json` (16.253 byte, sha 39d5cf1d…, MD5 0ccab6788a9dd7d78c84fb813b551174) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Cầu hiền chiếu; Tôi có một ước mơ), 3 bẫy, 2 liên hệ (gồm Tiếp xúc với tác phẩm), 6 nhận định Đúng/Sai; mọi lời giải thích 89–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b03-1212` (id 479248303), ZIP `HGS-NANG_VAN11_B03_1212_NANG.zip` 1.811.981 byte, MD5 169df3e1c3c6178642dc9ecdfcc2ce93; pack MP3 1.920.813 byte, 480,11 giây, MD5 9606704c6bfa181059c7a0610d11bf57; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b03-1212/HGS-NANG_VAN11_B03_1212_NANG.zip
+- Tiến độ lô Nắng: 11/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B02), VAN11_B03 đã nộp chờ nghiệm thu (12/172 đã nộp). Ca tới làm tiếp VAN11_B04 theo danh sách.
+
+— Nắng, ca canh 14:02 ngày 12/12/2026
