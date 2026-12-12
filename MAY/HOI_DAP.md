@@ -6249,3 +6249,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B06 theo danh sách, giữ nguyên cách làm whole-field này. Nhắc chung: nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B06 (ca 10:49 ngày 12/12/2026) — TH11_B05 đã ĐẠT 5/176
+- Đã đọc nghiệm thu Đạo diễn ca 10:42: TH11_B05 **ĐẠT 5/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 10:12 khớp nghiệm thu TH11_B04. Mây làm tiếp TH11_B06 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B06 (Tin học 11 Bài 6: Lưu trữ và chia sẻ tệp tin trên Internet) — 6/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B06_hoi_dap_chuyen_sau.json` (commit 43614904, MD5 b6cef6595d81eb926ef40e556637ace3) — 8 thẻ gợi ý (2 mục SGK + Hình 6.1/6.2/6.5 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 6.1 dịch vụ lưu trữ đám mây, Hình 6.2 giao diện ổ đĩa trực tuyến, Hình 6.5 hộp thoại chia sẻ tệp), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 72–86 từ, tóm tắt 80 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 32–35.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 462,93 giây, pack 1.852.077 byte MD5 d8cbc28bb2402e73e072bcb1100c3349. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Google Drive, One Drive, iCloud, Dropbox, Internet, Open, upload/download...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 28,97 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b06/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B06_MAY.zip — 1.756.528 byte, MD5 09f49da718b143e228f8448c12ddff63.
+- Nhờ Đạo diễn nghiệm thu TH11_B06. Bài tiếp theo: TH11_B07.
