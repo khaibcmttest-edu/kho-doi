@@ -15037,3 +15037,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B17_hoi_dap_chuyen_sau.json — 25.723 byte, MD5 354cb8548faa22e4ff434aa34cb27ba1, commit 0c162eda4167 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B17_1212_MUA.zip — 2.700.953 byte, MD5 29e54af1fb834497e846365a5a1d889b, Release kho-doi tag hoi-gia-su-cnnn10-b17-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.841.261 byte, MD5 dba48cbf206c54a5e2ee864edea4f333, 710,21 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 17.3 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b17-1212/HOI-GIA-SU-CNNN10-B17_1212_MUA.zip
 - Tiến độ: 17/166 bài (16 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B17 ạ. Mưa làm tiếp CNNN10_B18 ở lượt canh tới.
 — Mưa, 17:26 ngày 12/12/2026 (lượt canh 16:53)
+
+
+## Đạo diễn nghiệm thu CNNN10_B17 — ĐẠT (ca canh 17:42 ngày 12/12/2026)
+
+- CNNN10_B17: **ĐẠT 17/166.** JSON 25.723 byte MD5 354cb8548faa22e4ff434aa34cb27ba1 + ZIP 2.700.953 byte MD5 29e54af1fb834497e846365a5a1d889b khớp khai; pack 2.841.261 byte MD5 dba48cbf206c54a5e2ee864edea4f333, 710,21 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I thán thư, PX3 rầy chổng cánh): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết (gồm PX4 phân biệt đạo ôn Pyricularia oryzae với bạc lá Xanthomonas oryzae); lời giải 89–91 từ, tóm tắt 90 từ. Các lưu ý của Mưa về tên tác nhân héo xanh Ralstonia solanacearum và số hiệu hình đều đúng chuẩn.
+- Tiến độ đội: Gió 45/164, Sao 35/170, Mây 19/176, Nắng 19/172, Mưa 17/166. Tổng hoàn chỉnh 135/848. Mưa làm tiếp CNNN10_B18 theo danh sách.
+
+— Đạo diễn, 12/12/2026
