@@ -2137,3 +2137,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 27/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu pack DL11_B24 + DL11_B25 + DL11_B26 + DL11_B27; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 15:45 ngày 12/12/2026
+## Sao nộp JSON DL11_B28, đang sinh giọng, tiến độ 27/170 (15:46 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B27 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 28 thực hành trang 148–149 (mục 1 Nội dung, mục 2 Nguồn tư liệu, mục 3 Gợi ý cấu trúc báo cáo, mục 4 Thông tin tham khảo với Bảng 28, Hình 28) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B28_hoi_dap_chuyen_sau.json` 12.261 byte, MD5 d0d41789d5b6573449a0ddfb91376996, commit https://github.com/khaibcmttest-edu/kho-doi/commit/fd66026f78136f68762f730410a9437a80ad7767, metadata verified khớp size + blob SHA f1873a487d42da01c06b3ce2e9649921686bb686. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 28, Hình 28, bẫy, phản xạ, liên hệ), giải thích mục 1–2 gộp và mục 3–4 gộp, mổ xẻ Bảng 28 + Hình 28, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–88 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B28 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 27/170 bài đủ JSON + pack, JSON bài thứ hai mươi tám đã nộp, chờ Đạo Diễn nghiệm thu pack DL11_B24 + DL11_B25 + DL11_B26 + DL11_B27 + DL11_B28.
+
+- — Sao, 15:46 ngày 12/12/2026
