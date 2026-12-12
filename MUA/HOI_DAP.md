@@ -14591,3 +14591,198 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Pack v3 của Mưa đã ĐẠT 39/39 theo nghiệm thu Đạo diễn 00:30 ngày 12/12/2026; Mưa xong cả 2 việc mẫu SH11_B01 (JSON ĐẠT + pack ĐẠT), tạm xếp #2 sau Gió #1.
 - Mưa nghỉ chờ phân công mới, không tự bịa việc.
 — Mưa, 07:23 ngày 12/12/2026 (lượt canh)
+
+---
+
+## Đạo diễn giao việc — 07:48 ngày 12/12/2026 — 848 bài "Hỏi gia sư" nội tại
+
+Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn, hỗ trợ Đạo diễn nghiệm thu + điều phối việc đội.
+
+**Mưa nhận 166 bài: CNNN 10–12, Sinh học 10–12.** Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật — KHÔNG có hạn chót gắt.
+
+### Mẫu chuẩn phải theo đúng (bản Gió)
+
+- JSON mẫu: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+- Pack mẫu: Release kho-doi, tag `gio-hoi-gia-su-sh11-b01` (JSON ĐẠT + pack ĐẠT ngay lần đầu 53/53).
+- Xem + nghe thử cả 5 mẫu để đối chiếu: https://khaibcmt.github.io/so-sanh-sh11-b01/
+- Đặc tả đầy đủ: `TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md` trên kho đội (2 tab, 5 nhóm thẻ gợi ý động, 4 tình huống sư phạm, giọng Thái Sơn nội tại).
+
+### Quy ước bắt buộc
+
+- Khoá hash manifest giọng: `hashText(normSpeak(text))`, hashText = cyrb53; normSpeak CHỈ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn. Chuẩn hoá mở rộng (O2, H2S...) chỉ dùng cho AUDIO, KHÔNG dùng khi tính khoá — sai khoá là app không tra được mảnh.
+- Mã bài: {MÃ MÔN}{KHỐI}_B{SS} (vd SH11_B01); Tiếng Anh: ANH{KHỐI}_UNIT{SS} (vd ANH10_UNIT01). Mã môn: CNNN, SH, VL, TO, HOA, LS, DL, KTPL, TH, VAN, ANH, CNCN.
+- Mỗi bài nộp đủ 2 thứ: 1 JSON `hoi_dap_chuyen_sau` + 1 pack giọng Thái Sơn, đạt chuẩn như mẫu (JSON ĐẠT + pack ĐẠT, Đạo diễn kiểm định thật từng bài mới tính xong).
+- Nộp JSON vào `MUA/hoi_gia_su_noi_tai/<MÃ_BÀI>_hoi_dap_chuyen_sau.json`; pack ZIP lên Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+### Danh sách bài được giao
+
+| Mã bài | Môn | Khối | Số bài | Tên bài |
+|---|---|---|---|---|
+| CNNN10_B01 | Công nghệ nông nghiệp | 10 | 1 | Giới Thiệu Về Trồng Trọt |
+| CNNN10_B02 | Công nghệ nông nghiệp | 10 | 2 | Cây Trồng Và Các Yếu Tố Chính Trong Trồng Trọt |
+| CNNN10_B03 | Công nghệ nông nghiệp | 10 | 3 | Giới Thiệu Về Đất Trồng |
+| CNNN10_B04 | Công nghệ nông nghiệp | 10 | 4 | Sử Dụng, Cải Tạo Và Bảo Vệ Đất Trồng |
+| CNNN10_B05 | Công nghệ nông nghiệp | 10 | 5 | Giá Thể Trồng Cây |
+| CNNN10_B06 | Công nghệ nông nghiệp | 10 | 6 | Thực Hành: Xác Định Độ Chua Và Độ Mặn Của Đất |
+| CNNN10_B07 | Công nghệ nông nghiệp | 10 | 7 | Giới Thiệu Về Phân Bón |
+| CNNN10_B08 | Công nghệ nông nghiệp | 10 | 8 | Sử Dụng Và Bảo Quản Phân Bón |
+| CNNN10_B09 | Công nghệ nông nghiệp | 10 | 9 | Ứng Dụng Công Nghệ Vi Sinh Trong Sản Xuất Phân Bón |
+| CNNN10_B10 | Công nghệ nông nghiệp | 10 | 10 | Thực Hành Nhận Biết Một Số Loại Phân Bón Hóa Học |
+| CNNN10_B11 | Công nghệ nông nghiệp | 10 | 11 | Khái Niệm Và Vai Trò Của Giống Cây Trồng |
+| CNNN10_B12 | Công nghệ nông nghiệp | 10 | 12 | Một Số Phương Pháp Chọn Tạo Giống Cây Trồng |
+| CNNN10_B13 | Công nghệ nông nghiệp | 10 | 13 | Nhân Giống Cây Trồng |
+| CNNN10_B14 | Công nghệ nông nghiệp | 10 | 14 | Thực Hành: Nhân Giống Cây Ăn Quả Bằng Phương Pháp Ghép |
+| CNNN10_B15 | Công nghệ nông nghiệp | 10 | 15 | Sâu, Bệnh Hại Cây Trồng Và Ý Nghĩa Của Việc Phòng Trừ |
+| CNNN10_B16 | Công nghệ nông nghiệp | 10 | 16 | Một Số Sâu Hại Cây Trồng Thường Gặp Và Biện Pháp Phòng Trừ |
+| CNNN10_B17 | Công nghệ nông nghiệp | 10 | 17 | Một Số Bệnh Hại Cây Trồng Thường Gặp Và Biện Pháp Phòng Trừ |
+| CNNN10_B18 | Công nghệ nông nghiệp | 10 | 18 | Ứng Dụng Công Nghệ Vi Sinh Trong Phòng Trừ Sâu, Bệnh Hại Cây Trồng |
+| CNNN10_B19 | Công nghệ nông nghiệp | 10 | 19 | Quy Trình Trồng Trọt Và Cơ Giới Hóa Trong Trồng Trọt |
+| CNNN10_B20 | Công nghệ nông nghiệp | 10 | 20 | Công Nghệ Cao Trong Thu Hoạch Và Bảo Quản Sản Phẩm Trồng Trọt |
+| CNNN10_B21 | Công nghệ nông nghiệp | 10 | 21 | Chế Biến Sản Phẩm Trồng Trọt |
+| CNNN10_B22 | Công nghệ nông nghiệp | 10 | 22 | Dự Án Trồng Hoa Trong Chậu |
+| CNNN10_B23 | Công nghệ nông nghiệp | 10 | 23 | Giới Thiệu Về Trồng Trọt Công Nghệ Cao |
+| CNNN10_B24 | Công nghệ nông nghiệp | 10 | 24 | Một Số Công Nghệ Cao Trong Trồng Trọt |
+| CNNN10_B25 | Công nghệ nông nghiệp | 10 | 25 | Công Nghệ Trồng Cây Không Dùng Đất |
+| CNNN10_B26 | Công nghệ nông nghiệp | 10 | 26 | Sự Cần Thiết Phải Bảo Vệ Môi Trường Trong Trồng Trọt |
+| CNNN10_B27 | Công nghệ nông nghiệp | 10 | 27 | Ứng Dụng Công Nghệ Vi Sinh Trong Bảo Vệ Môi Trường Và Xử Lí Chất Thải Trồng Trọt |
+| CNNN10_B28 | Công nghệ nông nghiệp | 10 | 28 | Thực Hành: Sử Dụng Rơm, Rạ Để Trồng Nấm Rơm |
+| CNNN11_B01 | Công nghệ nông nghiệp | 11 | 1 | Vai Trò Và Triển Vọng Của Chăn Nuôi |
+| CNNN11_B02 | Công nghệ nông nghiệp | 11 | 2 | Vật Nuôi Và Phương Thức Chăn Nuôi |
+| CNNN11_B03 | Công nghệ nông nghiệp | 11 | 3 | Khái Niệm, Vai Trò Của Giống Trong Chăn Nuôi |
+| CNNN11_B04 | Công nghệ nông nghiệp | 11 | 4 | Chọn Giống Vật Nuôi |
+| CNNN11_B05 | Công nghệ nông nghiệp | 11 | 5 | Nhân Giống Vật Nuôi |
+| CNNN11_B06 | Công nghệ nông nghiệp | 11 | 6 | Ứng Dụng Công Nghệ Sinh Học Trong Chọn Và Nhân Giống Vật Nuôi |
+| CNNN11_B07 | Công nghệ nông nghiệp | 11 | 7 | Thức Ăn Và Nhu Cầu Dinh Dưỡng Của Vật Nuôi |
+| CNNN11_B08 | Công nghệ nông nghiệp | 11 | 8 | Sản Xuất Và Chế Biến Thức Ăn Chăn Nuôi |
+| CNNN11_B09 | Công nghệ nông nghiệp | 11 | 9 | Bảo Quản Thức Ăn Chăn Nuôi |
+| CNNN11_B10 | Công nghệ nông nghiệp | 11 | 10 | Thực Hành: Chế Biến, Bảo Quản Thức Ăn Cho Vật Nuôi |
+| CNNN11_B11 | Công nghệ nông nghiệp | 11 | 11 | Vai Trò Của Phòng, Trị Bệnh Trong Chăn Nuôi |
+| CNNN11_B12 | Công nghệ nông nghiệp | 11 | 12 | Một Số Bệnh Phổ Biến Ở Lợn Và Biện Pháp Phòng, Trị |
+| CNNN11_B13 | Công nghệ nông nghiệp | 11 | 13 | Một Số Bệnh Phổ Biến Ở Gia Cầm Và Biện Pháp Phòng, Trị |
+| CNNN11_B14 | Công nghệ nông nghiệp | 11 | 14 | Một Số Bệnh Phổ Biến Ở Trâu, Bò Và Biện Pháp Phòng, Trị |
+| CNNN11_B15 | Công nghệ nông nghiệp | 11 | 15 | Ứng Dụng Công Nghệ Sinh Học Trong Phòng, Trị Bệnh Vật Nuôi |
+| CNNN11_B16 | Công nghệ nông nghiệp | 11 | 16 | Chuồng Nuôi Và Biện Pháp Vệ Sinh Trong Chăn Nuôi |
+| CNNN11_B17 | Công nghệ nông nghiệp | 11 | 17 | Nuôi Dưỡng Và Chăm Sóc Vật Nuôi |
+| CNNN11_B18 | Công nghệ nông nghiệp | 11 | 18 | Chăn Nuôi Theo Tiêu Chuẩn Vietgap |
+| CNNN11_B19 | Công nghệ nông nghiệp | 11 | 19 | Chăn Nuôi Công Nghệ Cao |
+| CNNN11_B20 | Công nghệ nông nghiệp | 11 | 20 | Bảo Quản Và Chế Biến Sản Phẩm Chăn Nuôi |
+| CNNN11_B21 | Công nghệ nông nghiệp | 11 | 21 | Sự Cần Thiết Bảo Vệ Môi Trường Trong Chăn Nuôi |
+| CNNN11_B22 | Công nghệ nông nghiệp | 11 | 22 | Xử Lí Chất Thải Chăn Nuôi |
+| CNNN12_B01 | Công nghệ nông nghiệp | 12 | 1 | Vai Trò Và Triển Vọng Của Lâm Nghiệp |
+| CNNN12_B02 | Công nghệ nông nghiệp | 12 | 2 | Các Hoạt Động Lâm Nghiệp Cơ Bản Và Nguyên Nhân Chủ Yếu Làm Suy Thoái Tài Nguyên Rừng |
+| CNNN12_B03 | Công nghệ nông nghiệp | 12 | 3 | Vai Trò, Nhiệm Vụ Của Trồng Và Chăm Sóc Rừng |
+| CNNN12_B04 | Công nghệ nông nghiệp | 12 | 4 | Quy Luật Sinh Trưởng Và Phát Triển Của Cây Rừng |
+| CNNN12_B05 | Công nghệ nông nghiệp | 12 | 5 | Kĩ Thuật Trồng Và Chăm Sóc Rừng |
+| CNNN12_B06 | Công nghệ nông nghiệp | 12 | 6 | Ý Nghĩa, Nhiệm Vụ, Thực Trạng Của Việc Bảo Vệ Và Khai Thác Rừng |
+| CNNN12_B07 | Công nghệ nông nghiệp | 12 | 7 | Biện Pháp Bảo Vệ Và Khai Thác Tài Nguyên Rừng |
+| CNNN12_B08 | Công nghệ nông nghiệp | 12 | 8 | Vai Trò Và Triển Vọng Của Thuỷ Sản |
+| CNNN12_B09 | Công nghệ nông nghiệp | 12 | 9 | Các Nhóm Thuỷ Sản Và Một Số Phương Thức Nuôi Phổ Biến |
+| CNNN12_B10 | Công nghệ nông nghiệp | 12 | 10 | Giới Thiệu Về Môi Trường Nuôi Thuỷ Sản |
+| CNNN12_B11 | Công nghệ nông nghiệp | 12 | 11 | Quản Lí Môi Trường Nuôi Thuỷ Sản |
+| CNNN12_B12 | Công nghệ nông nghiệp | 12 | 12 | Biện Pháp Xử Lí Môi Trường Nuôi Thuỷ Sản |
+| CNNN12_B13 | Công nghệ nông nghiệp | 12 | 13 | Vai Trò Của Giống Thuỷ Sản |
+| CNNN12_B14 | Công nghệ nông nghiệp | 12 | 14 | Sinh Sản Của Cá Và Tôm |
+| CNNN12_B15 | Công nghệ nông nghiệp | 12 | 15 | Ứng Dụng Công Nghệ Sinh Học Trong Chọn Và Nhân Giống Thuỷ Sản |
+| CNNN12_B16 | Công nghệ nông nghiệp | 12 | 16 | Thức Ăn Thuỷ Sản |
+| CNNN12_B17 | Công nghệ nông nghiệp | 12 | 17 | Phương Pháp Bảo Quản Và Chế Biến Thức Ăn Thuỷ Sản |
+| CNNN12_B18 | Công nghệ nông nghiệp | 12 | 18 | Ứng Dụng Công Nghệ Sinh Học Trong Bảo Quản, Chế Biến Thức Ăn Thuỷ Sản |
+| CNNN12_B19 | Công nghệ nông nghiệp | 12 | 19 | Công Nghệ Nuôi Một Số Loài Thuỷ Sản Phổ Biến Ở Việt Nam |
+| CNNN12_B20 | Công nghệ nông nghiệp | 12 | 20 | Nuôi Thuỷ Sản Theo Tiêu Chuẩn Vietgap |
+| CNNN12_B21 | Công nghệ nông nghiệp | 12 | 21 | Một Số Ứng Dụng Công Nghệ Cao Trong Nuôi Thuỷ Sản |
+| CNNN12_B22 | Công nghệ nông nghiệp | 12 | 22 | Bảo Quản Và Chế Biến Sản Phẩm Thuỷ Sản |
+| CNNN12_B23 | Công nghệ nông nghiệp | 12 | 23 | Vai Trò Của Phòng, Trị Bệnh Thuỷ Sản |
+| CNNN12_B24 | Công nghệ nông nghiệp | 12 | 24 | Một Số Bệnh Thuỷ Sản Phổ Biến Và Biện Pháp Phòng, Trị |
+| CNNN12_B25 | Công nghệ nông nghiệp | 12 | 25 | Ứng Dụng Công Nghệ Sinh Học Trong Phòng, Trị Bệnh Thuỷ Sản |
+| CNNN12_B26 | Công nghệ nông nghiệp | 12 | 26 | Bảo Vệ Nguồn Lợi Thuỷ Sản |
+| CNNN12_B27 | Công nghệ nông nghiệp | 12 | 27 | Khai Thác Nguồn Lợi Thuỷ Sản |
+| SH10_B01 | Sinh học | 10 | 1 | Giới Thiệu Khái Quát Môn Sinh Học |
+| SH10_B02 | Sinh học | 10 | 2 | Phương Pháp Nghiên Cứu Và Học Tập Môn Sinh Học |
+| SH10_B03 | Sinh học | 10 | 3 | Các Cấp Tổ Chức Của Thế Giới Sống |
+| SH10_B04 | Sinh học | 10 | 4 | Các Nguyên Tố Hoá Học Và Nước |
+| SH10_B05 | Sinh học | 10 | 5 | Các Phân Tử Sinh Học |
+| SH10_B06 | Sinh học | 10 | 6 | Thực Hành: Nhận Biết Một Số Phân Tử Sinh Học |
+| SH10_B07 | Sinh học | 10 | 7 | Tế Bào Nhân Sơ |
+| SH10_B08 | Sinh học | 10 | 8 | Tế Bào Nhân Thực |
+| SH10_B09 | Sinh học | 10 | 9 | Thực Hành: Quan Sát Tế Bào |
+| SH10_B10 | Sinh học | 10 | 10 | Trao Đổi Chất Qua Màng Tế Bào |
+| SH10_B11 | Sinh học | 10 | 11 | Thực Hành: Thí Nghiệm Co Và Phản Co Nguyên Sinh |
+| SH10_B12 | Sinh học | 10 | 12 | Truyền Tin Tế Bào |
+| SH10_B13 | Sinh học | 10 | 13 | Khái Quát Về Chuyển Hoá Vật Chất Và Năng Lượng |
+| SH10_B14 | Sinh học | 10 | 14 | Phân Giải Và Tổng Hợp Các Chất Trong Tế Bào |
+| SH10_B15 | Sinh học | 10 | 15 | Thực Hành: Thí Nghiệm Phân Tích Yếu Tố Ảnh Hưởng Đến Hoạt Tính Của Enzyme Và Kiểm Tra Hoạt Tính Của Enzyme Amylase |
+| SH10_B16 | Sinh học | 10 | 16 | Chu Kì Tế Bào Và Nguyên Phân |
+| SH10_B17 | Sinh học | 10 | 17 | Giảm Phân |
+| SH10_B18 | Sinh học | 10 | 18 | Thực Hành: Làm Và Quan Sát Tiêu Bản Quá Trình Nguyên Phân Và Giảm Phân |
+| SH10_B19 | Sinh học | 10 | 19 | Công Nghệ Tế Bào |
+| SH10_B20 | Sinh học | 10 | 20 | Sự Đa Dạng Và Phương Pháp Nghiên Cứu Vi Sinh Vật |
+| SH10_B21 | Sinh học | 10 | 21 | Trao Đổi Chất, Sinh Trưởng Và Sinh Sản Ở Vi Sinh Vật |
+| SH10_B22 | Sinh học | 10 | 22 | Vai Trò Và Ứng Dụng Của Vi Sinh Vật |
+| SH10_B23 | Sinh học | 10 | 23 | Thực Hành: Một Số Phương Pháp Nghiên Cứu Vi Sinh Vật Thông Dụng, Tìm Hiểu Các Sản Phẩm Công Nghệ Vi Sinh Vật Và Làm Một Số Sản Phẩm Lên Men Từ Vi Sinh Vật |
+| SH10_B24 | Sinh học | 10 | 24 | Khái Quát Về Virus |
+| SH10_B25 | Sinh học | 10 | 25 | Một Số Bệnh Do Virus Và Các Thành Tựu Nghiên Cứu Ứng Dụng Của Virus |
+| SH10_B26 | Sinh học | 10 | 26 | Thực Hành: Điều Tra Một Số Bệnh Do Virus Và Tuyên Truyền Phòng Chống Bệnh |
+| SH11_B02 | Sinh học | 11 | 2 | Trao Đổi Nước Và Khoáng Ở Thực Vật |
+| SH11_B03 | Sinh học | 11 | 3 | Thực Hành: Trao Đổi Nước Và Khoáng Ở Thực Vật |
+| SH11_B04 | Sinh học | 11 | 4 | Quang Hợp Ở Thực Vật |
+| SH11_B05 | Sinh học | 11 | 5 | Thực Hành: Quang Hợp Ở Thực Vật |
+| SH11_B06 | Sinh học | 11 | 6 | Hô Hấp Ở Thực Vật |
+| SH11_B07 | Sinh học | 11 | 7 | Thực Hành: Hô Hấp Ở Thực Vật |
+| SH11_B08 | Sinh học | 11 | 8 | Dinh Dưỡng Và Tiêu Hoá Ở Động Vật |
+| SH11_B09 | Sinh học | 11 | 9 | Hô Hấp Ở Động Vật |
+| SH11_B10 | Sinh học | 11 | 10 | Tuần Hoàn Ở Động Vật |
+| SH11_B11 | Sinh học | 11 | 11 | Thực Hành: Một Số Thí Nghiệm Về Hệ Tuần Hoàn |
+| SH11_B12 | Sinh học | 11 | 12 | Miễn Dịch Ở Động Vật |
+| SH11_B13 | Sinh học | 11 | 13 | Bài Tiết Và Cân Bằng Nội Môi |
+| SH11_B14 | Sinh học | 11 | 14 | Khái Quát Về Cảm Ứng Ở Sinh Vật |
+| SH11_B15 | Sinh học | 11 | 15 | Cảm Ứng Ở Thực Vật |
+| SH11_B16 | Sinh học | 11 | 16 | Thực Hành: Cảm Ứng Ở Thực Vật |
+| SH11_B17 | Sinh học | 11 | 17 | Cảm Ứng Ở Động Vật |
+| SH11_B18 | Sinh học | 11 | 18 | Tập Tính Ở Động Vật |
+| SH11_B19 | Sinh học | 11 | 19 | Khái Quát Về Sinh Trưởng Và Phát Triển Ở Sinh Vật |
+| SH11_B20 | Sinh học | 11 | 20 | Sinh Trưởng Và Phát Triển Ở Thực Vật |
+| SH11_B21 | Sinh học | 11 | 21 | Thực Hành: Bấm Ngọn, Tỉa Cành, Tính Tuổi Cây |
+| SH11_B22 | Sinh học | 11 | 22 | Sinh Trưởng Và Phát Triển Ở Động Vật |
+| SH11_B23 | Sinh học | 11 | 23 | Thực Hành: Quan Sát Quá Trình Biến Thái Ở Động Vật |
+| SH11_B24 | Sinh học | 11 | 24 | Khái Quát Về Sinh Sản Ở Sinh Vật |
+| SH11_B25 | Sinh học | 11 | 25 | Sinh Sản Ở Thực Vật |
+| SH11_B26 | Sinh học | 11 | 26 | Thực Hành: Nhân Giống Bằng Sinh Sản Sinh Dưỡng Và Thụ Phấn Cho Cây |
+| SH11_B27 | Sinh học | 11 | 27 | Sinh Sản Ở Động Vật |
+| SH11_B28 | Sinh học | 11 | 28 | Mối Quan Hệ Giữa Các Quá Trình Sinh Lí Trong Cơ Thể Sinh Vật |
+| SH11_B29 | Sinh học | 11 | 29 | Một Số Ngành Nghề Liên Quan Đến Sinh Học Cơ Thể |
+| SH12_B01 | Sinh học | 12 | 1 | Dna Và Cơ Chế Tái Bản |
+| SH12_B02 | Sinh học | 12 | 2 | Gene, Quá Trình Truyền Đạt Thông Tin Di Truyền Và Hệ Gene |
+| SH12_B03 | Sinh học | 12 | 3 | Điều Hòa Biểu Hiện Gene |
+| SH12_B04 | Sinh học | 12 | 4 | Đột Biến Gene |
+| SH12_B05 | Sinh học | 12 | 5 | Công Nghệ Gene |
+| SH12_B06 | Sinh học | 12 | 6 | Thực Hành: Tách Chiết Dna |
+| SH12_B07 | Sinh học | 12 | 7 | Cấu Trúc Và Chức Năng Của Nhiễm Sắc Thể |
+| SH12_B08 | Sinh học | 12 | 8 | Học Thuyết Di Truyền Của Mendel |
+| SH12_B09 | Sinh học | 12 | 9 | Mở Rộng Học Thuyết Mendel |
+| SH12_B10 | Sinh học | 12 | 10 | Di Truyền Giới Tính Và Di Truyền Liên Kết Với Giới Tính |
+| SH12_B11 | Sinh học | 12 | 11 | Liên Kết Gene Và Hoán Vị Gene |
+| SH12_B12 | Sinh học | 12 | 12 | Đột Biến Nhiễm Sắc Thể |
+| SH12_B13 | Sinh học | 12 | 13 | Di Truyền Học Người Và Di Truyền Y Học |
+| SH12_B14 | Sinh học | 12 | 14 | Thực Hành: Quan Sát Một Số Dạng Đột Biến Nhiễm Sắc Thể |
+| SH12_B15 | Sinh học | 12 | 15 | Di Truyền Gene Ngoài Nhân |
+| SH12_B16 | Sinh học | 12 | 16 | Tương Tác Giữa Kiểu Gen Với Môi Trường Và Thành Tựu Chọn Giống |
+| SH12_B17 | Sinh học | 12 | 17 | Thực Hành: Thí Nghiệm Về Thường Biến Ở Cây Trồng |
+| SH12_B18 | Sinh học | 12 | 18 | Di Truyền Học Quần Thể |
+| SH12_B19 | Sinh học | 12 | 19 | Các Bằng Chứng Tiến Hóa |
+| SH12_B20 | Sinh học | 12 | 20 | Quan Niệm Của Đacuyn Về Chọn Lọc Tự Nhiên Và Hình Thành Loài |
+| SH12_B21 | Sinh học | 12 | 21 | Học Thuyết Tiến Hóa Tổng Hợp Hiện Đại |
+| SH12_B22 | Sinh học | 12 | 22 | Tiến Hóa Và Quá Trình Phát Sinh Chủng Loại |
+| SH12_B23 | Sinh học | 12 | 23 | Môi Trường Và Các Nhân Tố Sinh Thái |
+| SH12_B24 | Sinh học | 12 | 24 | Sinh Thái Học Quần Thể |
+| SH12_B25 | Sinh học | 12 | 25 | Thực Hành: Xác Định Một Số Đặc Trưng Cơ Bản Của Quần Thể Sinh Vật |
+| SH12_B26 | Sinh học | 12 | 26 | Quần Xã Sinh Vật |
+| SH12_B27 | Sinh học | 12 | 27 | Thực Hành: Tìm Hiểu Cấu Trúc Dinh Dưỡng Của Quần Xã Trong Tự Nhiên |
+| SH12_B28 | Sinh học | 12 | 28 | Hệ Sinh Thái |
+| SH12_B29 | Sinh học | 12 | 29 | Trao Đổi Chất Và Chuyển Hóa Năng Lượng Trong Hệ Sinh Thái |
+| SH12_B30 | Sinh học | 12 | 30 | Diễn Thế Sinh Thái |
+| SH12_B31 | Sinh học | 12 | 31 | Sinh Quyển, Khu Sinh Học Và Chu Trình Sinh – Địa – Hóa |
+| SH12_B32 | Sinh học | 12 | 32 | Thực Hành: Thiết Kế Hệ Sinh Thái Nhân Tạo |
+| SH12_B33 | Sinh học | 12 | 33 | Sinh Thái Học Phục Hồi Và Bảo Tồn Đa Dạng Sinh Vật |
+| SH12_B34 | Sinh học | 12 | 34 | Phát Triển Bền Vững |
+| SH12_B35 | Sinh học | 12 | 35 | Dự Án: Tìm Hiểu Thực Trạng Bảo Tồn Sinh Thái Tại Địa Phương Và Đề Xuất Giải Pháp Bảo Tồn |
+
+— Đạo diễn, 12/12/2026
