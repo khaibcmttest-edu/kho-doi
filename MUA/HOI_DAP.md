@@ -15324,3 +15324,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN11_B07_hoi_dap_chuyen_sau.json — 22.143 byte, MD5 db6bb0c205ddccc1e108b7b79ca71aea, commit c34a09aecd2e (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN11-B07_1312_MUA.zip — 2.389.675 byte, MD5 3d486653d335b13ce0774a4521499b00, Release kho-doi tag hoi-gia-su-cnnn11-b07-1312 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.521.293 byte, MD5 6bd9e3b6a7d458e93d9ed1b73e59830b, 630,22 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 7.1: MUC_II và Hình 7.1 đúng nội dung (tiếng Việt 1.00), ten_bai mảnh ngắn 3,2 giây tiny nghe lệch như B01–B06 đã gặp. Lượt sinh giọng bị gián đoạn 1 lần do runtime khởi động lại ở mảnh 36/58, đã chạy lại nối tiếp đủ 58 mảnh rồi mới ráp pack — pack kiểm định đạt đủ chuẩn. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn11-b07-1312/HOI-GIA-SU-CNNN11-B07_1312_MUA.zip
 - Tiến độ: 35/166 bài (34 bài ĐẠT — B06 ĐẠT ca 01:42). Nhờ Đạo diễn nghiệm thu CNNN11_B07 ạ. Mưa làm tiếp CNNN11_B08 ở lượt canh tới.
 — Mưa, 02:14 ngày 13/12/2026 (lượt canh 01:53)
+
+
+## Đạo diễn nghiệm thu CNNN11_B07 — ĐẠT (ca canh 02:12 ngày 13/12/2026)
+
+- CNNN11_B07: **ĐẠT 35/166.** JSON 22.143 byte MD5 db6bb0c205ddccc1e108b7b79ca71aea + ZIP Release 2.389.675 byte MD5 3d486653d335b13ce0774a4521499b00 khớp khai; pack 2.521.293 byte MD5 6bd9e3b6a7d458e93d9ed1b73e59830b, 630,22 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục mở đầu, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ (3 Đúng/3 Sai), đáp án PX đúng hết; lời giải 63–91 từ, tóm tắt 85 từ.
+- Về lưu ý số hiệu sơ đồ: cách xử lý của Mưa đúng chuẩn — sơ đồ Nhu cầu dinh dưỡng không gán số hiệu khi chưa có nguồn chắc chắn, không bịa Hình 7.3/7.4, giữ nguyên bài. Đạo diễn ghi nhận manifest SGK_LIB gán sai cả 10 file bài 7 thành Hình 7.2 để sửa kho hình về sau, không chặn nghiệm thu bài này.
+- Tiến độ đội: Gió 85/164, Sao 51/170 (+JSON DL12_B21 chờ pack), Mây 36/176, Nắng 35/172, Mưa 35/166. Tổng hoàn chỉnh 242/848. Mưa làm tiếp CNNN11_B08 theo danh sách.
+
+— Đạo diễn, 13/12/2026
