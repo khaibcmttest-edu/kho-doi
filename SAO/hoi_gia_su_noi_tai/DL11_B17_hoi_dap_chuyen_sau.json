@@ -1,0 +1,205 @@
+{
+  "ma_bai": "DL11_B17",
+  "ten_bai": "Bài 17: Thực hành: Viết báo cáo về vấn đề dầu khí của khu vực Tây Nam Á",
+  "tom_tat_sgk": "Em nhớ ba ý chính của bài nhé. Một, báo cáo gồm hai phần: đặc điểm tài nguyên dầu mỏ, khí tự nhiên và việc khai thác dầu khí ở Tây Nam Á. Hai, năm hai nghìn hai mươi trữ lượng dầu mỏ là một trăm mười ba phẩy hai tỉ tấn, khí tự nhiên bảy mươi lăm phẩy tám nghìn tỉ mét khối. Ba, dầu khí là hàng hoá chiến lược nhưng khai thác, vận chuyển tiềm ẩn nguy cơ tràn dầu.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1 và 2: Nội dung, nguồn tư liệu",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một và hai nội dung, nguồn tư liệu bài thực hành dầu khí Tây Nam Á giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3 và 4: Cấu trúc báo cáo, thông tin tham khảo",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục ba và bốn cấu trúc báo cáo, thông tin tham khảo giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 17: Trữ lượng, sản xuất dầu khí Tây Nam Á",
+        "cau_hoi_kich_hoat": "Thầy giải thích Bảng 17 trữ lượng và tình hình sản xuất dầu mỏ, khí tự nhiên Tây Nam Á giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích thông tin tham khảo OPEC, GCC trang 80",
+        "cau_hoi_kich_hoat": "Thầy giải thích thông tin tham khảo về OPEC, GCC và nguy cơ tràn dầu trang tám mươi giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1_2",
+        "tieu_de_muc": "1. Nội dung và 2. Nguồn tư liệu",
+        "tu_khoa_mo_rong": [
+          "nội dung nguồn tư liệu dầu khí Tây Nam Á",
+          "đặc điểm tài nguyên dầu mỏ khí tự nhiên",
+          "mục 1 mục 2"
+        ],
+        "loi_giai_thich_thai_son": "Bài thực hành yêu cầu viết báo cáo về hai nội dung em nhé. Một là đặc điểm tài nguyên dầu mỏ và khí tự nhiên của khu vực Tây Nam Á. Hai là việc khai thác dầu mỏ và khí tự nhiên của khu vực. Nguồn tư liệu gồm thông tin thu thập trên internet về tài nguyên, khai thác dầu mỏ ở Tây Nam Á, cùng sách, báo, tạp chí có nội dung liên quan. Cần ghi rõ nguồn số liệu."
+      },
+      {
+        "ma_muc": "MUC_3_4",
+        "tieu_de_muc": "3. Gợi ý cấu trúc báo cáo và 4. Thông tin tham khảo",
+        "tu_khoa_mo_rong": [
+          "cấu trúc báo cáo vấn đề dầu khí",
+          "trữ lượng phân bố sản lượng xuất khẩu",
+          "mục 3 mục 4"
+        ],
+        "loi_giai_thich_thai_son": "Khung báo cáo có hai phần chính em nhé. Phần một đặc điểm tài nguyên dầu mỏ, khí tự nhiên gồm trữ lượng và phân bố. Phần hai việc khai thác gồm sản lượng khai thác, phân bố và xuất khẩu. Mục thông tin tham khảo cho Bảng mười bảy năm hai nghìn hai mươi cùng tư liệu về lịch sử phát hiện dầu mỏ, OPEC, GCC và nguy cơ tràn dầu. Bám khung này, báo cáo sẽ đủ ý, mạch lạc."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 17",
+        "tu_khoa_mo_rong": [
+          "bảng 17",
+          "trữ lượng dầu mỏ 113,2 tỉ tấn",
+          "sản lượng xuất khẩu dầu khí 2020"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười bảy cho số liệu năm hai nghìn hai mươi, nguồn Tập đoàn BP em nhé. Dầu mỏ trữ lượng một trăm mười ba phẩy hai tỉ tấn, khai thác một nghìn hai trăm chín mươi bảy phẩy ba triệu tấn, xuất khẩu tám trăm bảy mươi bốn phẩy chín triệu tấn. Khí tự nhiên trữ lượng bảy mươi lăm phẩy tám nghìn tỉ mét khối, khai thác sáu trăm tám mươi sáu phẩy sáu tỉ, xuất khẩu một trăm ba mươi bốn phẩy sáu tỉ mét khối."
+      },
+      {
+        "so_hieu_hinh": "Thông tin tham khảo trang 80",
+        "tu_khoa_mo_rong": [
+          "OPEC thành lập 1960",
+          "GCC hội đồng hợp tác vùng vịnh 1981",
+          "nguy cơ tràn dầu hoóc-mút"
+        ],
+        "loi_giai_thich_thai_son": "Dầu mỏ Tây Nam Á phát hiện đầu tiên năm một nghìn chín trăm lẻ tám ở I-ran em nhé. Năm một nghìn chín trăm sáu mươi, I-ran, I-rắc, A-rập Xê-út, Cô-oét lập OPEC để điều phối chính sách bán xăng dầu, kiểm soát giá dầu thế giới. Năm một nghìn chín trăm tám mươi mốt, GCC gồm sáu nước bán đảo A-ráp ra đời. Khai thác, vận chuyển dầu qua Biển Đỏ, kênh Xuy-ê, vịnh Péc-xích, eo Hoóc-mút tiềm ẩn nguy cơ tràn dầu."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy trữ lượng khai thác xuất khẩu dầu mỏ",
+          "113,2 tỉ tấn 1297,3 triệu tấn",
+          "bảng 17 đơn vị"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm trữ lượng với sản lượng khai thác, xuất khẩu trong Bảng mười bảy em nhé. Trữ lượng dầu mỏ là một trăm mười ba phẩy hai tỉ tấn; sản lượng khai thác một nghìn hai trăm chín mươi bảy phẩy ba triệu tấn; xuất khẩu tám trăm bảy mươi bốn phẩy chín triệu tấn. Trữ lượng tính bằng tỉ tấn, sản lượng bằng triệu tấn. Xuất khẩu nhỏ hơn khai thác vì một phần dùng trong khu vực."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy OPEC GCC năm thành lập",
+          "OPEC 1960 GCC 1981",
+          "thành viên sáng lập OPEC"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là đổi năm thành lập và thành viên của OPEC với GCC em nhé. OPEC thành lập năm một nghìn chín trăm sáu mươi bởi I-ran, I-rắc, A-rập Xê-út, Cô-oét; Ca-ta, Các Tiểu vương quốc A-rập Thống nhất gia nhập năm một nghìn chín trăm sáu mươi mốt và sáu mươi bảy. GCC ra đời năm một nghìn chín trăm tám mươi mốt gồm sáu quốc gia ở bán đảo A-ráp, không có I-ran và I-rắc em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy xuất khẩu khí tự nhiên lớn hơn dầu mỏ",
+          "khí tự nhiên xuất khẩu 134,6 tỉ mét khối",
+          "tỉ lệ xuất khẩu dầu khí"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là cho rằng khí tự nhiên xuất khẩu gần hết sản lượng khai thác như dầu mỏ em nhé. Năm hai nghìn hai mươi, dầu mỏ xuất khẩu tám trăm bảy mươi bốn phẩy chín trên một nghìn hai trăm chín mươi bảy phẩy ba triệu tấn khai thác, khoảng hai phần ba. Khí tự nhiên chỉ xuất khẩu một trăm ba mươi bốn phẩy sáu trên sáu trăm tám mươi sáu phẩy sáu tỉ mét khối, khoảng một phần năm, phần lớn dùng trong khu vực."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ giá dầu xăng dầu Việt Nam",
+          "dầu khí hàng hoá chiến lược",
+          "nguồn cung ổn định"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với giá xăng dầu ở Việt Nam em nhé. Dầu mỏ là hàng hoá chiến lược, các quốc gia dùng nhiều hình thức để đảm bảo nguồn cung ổn định. Khi OPEC điều chỉnh hạn ngạch sản xuất hoặc Tây Nam Á bất ổn, giá dầu thế giới biến động, kéo theo giá xăng dầu, chi phí vận tải, sản xuất trong nước. Vì vậy theo dõi vấn đề dầu khí Tây Nam Á giúp hiểu biến động kinh tế toàn cầu."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tràn dầu ô nhiễm biển",
+          "eo biển hoóc-mút kênh xuy-ê",
+          "bảo vệ môi trường biển"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với bảo vệ môi trường biển em nhé. Tàu chở dầu vượt biển có nguy cơ gây ô nhiễm cao, nhất là ở tuyến thuỷ hẹp, nông như Biển Đỏ, kênh Xuy-ê, vịnh Péc-xích, eo biển Hoóc-mút, dễ va chạm hoặc mắc cạn gây tràn dầu. Sự cố tràn dầu làm chết sinh vật biển, ảnh hưởng ngư nghiệp, du lịch ven biển. Khai thác dầu khí phải đi cùng phòng ngừa, ứng phó sự cố môi trường."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL11_B17_PX1",
+        "nhan_dinh": "Trữ lượng dầu mỏ Tây Nam Á năm 2020 là 113,2 tỉ tấn.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "trữ lượng dầu mỏ 113,2 tỉ tấn"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Số liệu Bảng mười bảy, nguồn Tập đoàn dầu khí BP năm hai nghìn hai mươi hai."
+      },
+      {
+        "id": "DL11_B17_PX2",
+        "nhan_dinh": "OPEC được thành lập năm 1960 bởi I-ran, I-rắc, A-rập Xê-út và Cô-oét.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "OPEC 1960 bốn nước sáng lập"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. OPEC điều phối chính sách bán xăng dầu, kiểm soát giá dầu thế giới."
+      },
+      {
+        "id": "DL11_B17_PX3",
+        "nhan_dinh": "GCC gồm sáu quốc gia bán đảo A-ráp, trong đó có I-ran và I-rắc.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "GCC không có I-ran I-rắc"
+        ],
+        "giai_thich_chuan": "Sai em nhé. GCC gồm A-rập Xê-út, Các Tiểu vương quốc A-rập Thống nhất, Ba-ranh, Cô-oét, Ô-man, Ca-ta."
+      },
+      {
+        "id": "DL11_B17_PX4",
+        "nhan_dinh": "Sản lượng xuất khẩu dầu mỏ Tây Nam Á năm 2020 là 874,9 triệu tấn.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "xuất khẩu dầu mỏ 874,9 triệu tấn"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sản lượng khai thác cùng năm là một nghìn hai trăm chín mươi bảy phẩy ba triệu tấn."
+      },
+      {
+        "id": "DL11_B17_PX5",
+        "nhan_dinh": "Dầu mỏ ở Tây Nam Á được phát hiện đầu tiên năm 1908 ở I-ran.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "phát hiện dầu mỏ 1908 I-ran"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sau đó dầu mỏ được phát hiện ở nhiều nơi khác trong khu vực."
+      },
+      {
+        "id": "DL11_B17_PX6",
+        "nhan_dinh": "Khí tự nhiên Tây Nam Á năm 2020 xuất khẩu gần hết sản lượng khai thác.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "khí xuất khẩu khoảng một phần năm"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Khai thác sáu trăm tám mươi sáu phẩy sáu tỉ, xuất khẩu chỉ một trăm ba mươi bốn phẩy sáu tỉ mét khối."
+      }
+    ]
+  }
+}
