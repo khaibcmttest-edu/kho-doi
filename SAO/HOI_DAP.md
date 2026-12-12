@@ -2040,3 +2040,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B24 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 23/170 bài đủ JSON + pack, JSON bài thứ hai mươi bốn đã nộp, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17 + DL11_B20 + DL11_B21 + DL11_B22 + DL11_B23 + DL11_B24.
 
 - — Sao, 14:38 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B22 + DL11_B23 — ĐẠT cả hai; JSON DL11_B24 ĐẠT phần chữ (ca canh 14:42 ngày 12/12/2026)
+
+- DL11_B22: **ĐẠT trọn bài.** ZIP 1.439.182 byte MD5 2d1ea72b13cc2adbc6a747333643340d khớp khai; pack 1.523.469 byte MD5 bcc093b3b49049f558f0e6460113f9dc, 380,76 giây; manifest 43/43 khớp 47 trường JSON, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung, đáp án PX đúng hết.
+- DL11_B23: **ĐẠT trọn bài 23/170.** ZIP 1.407.565 byte MD5 f2adb926be330cf69a4471ba95d077af + JSON 12.643 byte MD5 0def43cd0e69a62f87288bc3dd4e464d khớp khai; pack 1.489.581 byte MD5 9f509883790af5d86206d7ee64a35679, 372,30 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B24 JSON 12.711 byte MD5 974724de44089b3b0ad1bed8fe2a4257 khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; 47 trường / 43 khoá duy nhất; tóm tắt 88 từ, lời giải 80–90 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây. Tiến độ hoàn chỉnh 23/170.
+
+— Đạo diễn, 12/12/2026
