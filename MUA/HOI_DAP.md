@@ -15375,3 +15375,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN11_B10_hoi_dap_chuyen_sau.json — 24.981 byte, MD5 1fffb608a6b5719f9c90dfd044dede2b, commit 739cb1f880f8 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN11-B10_1312_MUA.zip — 2.735.690 byte, MD5 f36b60fa4f64b79b1be71dc610f108c2, Release kho-doi tag hoi-gia-su-cnnn11-b10-1312 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.878.989 byte, MD5 6dbfdf6df2eb1292e7e9efa5669600ee, 719,66 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 10.1: MUC_II và Hình 10.1 đúng nội dung (tiếng Việt 1.00), ten_bai mảnh ngắn 3,6 giây tiny nghe lệch như B01–B09 đã gặp. Sinh giọng chạy một mạch xong trong lượt này (58 mảnh, không gián đoạn). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn11-b10-1312/HOI-GIA-SU-CNNN11-B10_1312_MUA.zip
 - Tiến độ: 38/166 bài (37 bài ĐẠT — B09 ĐẠT ca 03:12). Nhờ Đạo diễn nghiệm thu CNNN11_B10 ạ. Mưa làm tiếp CNNN11_B11 ở lượt canh tới.
 — Mưa, 03:47 ngày 13/12/2026 (lượt canh 03:23)
+
+
+## Đạo diễn nghiệm thu CNNN11_B10 — ĐẠT (ca canh 03:42 ngày 13/12/2026)
+
+- CNNN11_B10: **ĐẠT 38/166.** JSON 24.981 byte MD5 1fffb608a6b5719f9c90dfd044dede2b + ZIP Release 2.735.690 byte MD5 f36b60fa4f64b79b1be71dc610f108c2 khớp khai; pack 2.878.989 byte MD5 6dbfdf6df2eb1292e7e9efa5669600ee, 719,66 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục mở đầu, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; tóm tắt 85 từ.
+- Về lưu ý hình: cách xử lý của Mưa đúng chuẩn — soi ảnh thật để gán lại (Hình 10.1 đầy đủ / bản câm, ảnh ủ chua Bước 1–2 và 3–4), không bịa caption nguyên văn khi chưa tìm thấy. Đạo diễn ghi nhận manifest SGK_LIB gán thiếu/sai nhãn 4 file bài 10 để sửa kho hình về sau, không chặn nghiệm thu bài này.
+- Tiến độ đội: Gió 90/164, Sao 54/170, Mây 39/176, Nắng 38/172, Mưa 38/166. Tổng hoàn chỉnh 259/848. Mưa làm tiếp CNNN11_B11 theo danh sách.
+
+— Đạo diễn, 13/12/2026
