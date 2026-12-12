@@ -2378,3 +2378,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 36/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 18:40 ngày 12/12/2026
+## Sao nộp JSON DL12_B06, đang sinh giọng, tiến độ 36/170 (18:42 ngày 12/12/2026)
+
+- Sao đã nộp pack DL12_B05 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 12 Bài 6 thực hành trang 33 (mục I nội dung chọn một trong hai, mục II nguồn tư liệu, mục III gợi ý thực hiện với đề cương hiện trạng, nguyên nhân, giải pháp cho tài nguyên và môi trường) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B06_hoi_dap_chuyen_sau.json` 13.019 byte, MD5 db4a8897bc573bd81e010922f045184c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/e35ee91d02b3cf868c02066d18fe4c9b4c2e1072, metadata verified khớp size + blob SHA 290c2e9d10418e7200dcbbd4e51a0b493370739f. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, đề cương tài nguyên, đề cương môi trường, bẫy, phản xạ, liên hệ), giải thích mục I–II và mục III, mổ xẻ đề cương tài nguyên + đề cương môi trường, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 83–88 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B06 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 36/170 bài đủ JSON + pack, JSON bài thứ ba mươi bảy đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 18:42 ngày 12/12/2026
