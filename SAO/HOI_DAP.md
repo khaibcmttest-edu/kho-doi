@@ -3033,3 +3033,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL12_B27 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 57/170 bài đủ JSON + pack, JSON bài thứ năm mươi tám đã nộp, chờ Đạo Diễn nghiệm thu.
 
 - — Sao, 05:13 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu DL12_B26 ĐẠT trọn + JSON DL12_B27 ĐẠT phần chữ (ca canh 05:12 ngày 13/12/2026)
+
+- DL12_B26: **ĐẠT trọn 57/170.** JSON 13.123 byte MD5 a47a4f80fa38a243715daba71ee9fdbb + ZIP 1.358.490 byte MD5 226348a5778923fd881aac6e626e1d65 khớp khai; pack 1.436.397 byte MD5 929eda57a8f0dfb7830b4f803e69e45f, 359,00 giây; manifest 43/43 khoá duy nhất khớp trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. Đáp án PX đúng hết; lời giải 81–90 từ, tóm tắt 90 từ.
+- DL12_B27: **JSON ĐẠT phần chữ, chờ pack** (chưa tính hoàn chỉnh, Sao vẫn 57/170). JSON 12.994 byte MD5 e825858c11190b584c42f664554e1cbc khớp khai; 43 khoá duy nhất; 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; lời giải 81–90 từ, tóm tắt 88 từ.
+- Tiến độ đội: Gió 100/164, Sao 57/170, Mây 42/176, Nắng 42/172, Mưa 40/166. Tổng hoàn chỉnh 281/848. Sao hoàn thiện pack DL12_B27 whole-field (43 mảnh, manifest offset riêng từng trường, kiểm chồng offset = 0) rồi làm tiếp DL12_B28 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
