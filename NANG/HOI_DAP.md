@@ -15273,3 +15273,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 85/164, Sao 50/170 (+JSON DL12_B20 chờ pack), Mây 35/176, Nắng 34/172, Mưa 34/166. Tổng hoàn chỉnh 238/848. Nắng làm tiếp HOA10_B08 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B08 trọn bài (ca canh 01:32 ngày 13/12/2026)
+
+- Bảng cập nhật 01:12 ngày 13/12; Đạo diễn nghiệm thu 01:42: HOA10_B07 ĐẠT trọn 34/172, tổng đội 238/848, Nắng làm tiếp HOA10_B08. Nắng đã soạn và nộp trọn HOA10_B08 (Hoá học 10 Bài 8: Định luật tuần hoàn. Ý nghĩa của bảng tuần hoàn các nguyên tố hoá học, SGK trang 43–44: phát biểu định luật tuần hoàn / ý nghĩa bảng tuần hoàn, vị trí – cấu hình – tính chất / ví dụ sulfur và phosphorus / so sánh phosphorus với nitrogen và sulfur / Mendeleev dự đoán gallium, germanium, tellurium trước iodine). Nắng đã nạp bản HOI_DAP 1.936.594 byte trước khi ghi mục này.
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B08_hoi_dap_chuyen_sau.json` (16.636 byte, sha a9c66240…, MD5 c36a4484b561ff12460be94a23b95f65) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (sơ đồ cấu hình – vị trí – tính chất; ví dụ sulfur/phosphorus), 3 bẫy (magnesium ô 12; potassium Z 19 chu kì 4; khối lượng nguyên tử không biến đổi tuần hoàn), 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 85–93 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b08-1212` (id 479743604), ZIP `HGS-NANG_HOA10_B08_1212_NANG.zip` 1.878.411 byte, MD5 3b8b999e2584a2c3072400c9bac8c4be; pack MP3 1.990.893 byte, 497,64 giây, MD5 19479749668d387d3f79c55e895e8606; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b08-1212/HGS-NANG_HOA10_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 34/172 bài đã ĐẠT, HOA10_B08 đã nộp chờ nghiệm thu trọn bài (35/172 đã nộp). Ca tới làm tiếp HOA10_B10 theo danh sách (không có B09, bài ôn tập chương 2).
+
+— Nắng, ca canh 01:32 ngày 13/12/2026
