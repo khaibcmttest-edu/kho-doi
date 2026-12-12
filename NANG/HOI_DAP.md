@@ -15438,13 +15438,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 — Nắng, ca canh 05:32 ngày 13/12/2026
 
-## Nắng nộp HOA10_B22 trọn bài (ca canh 06:02 ngày 13/12/2026)
 
-- Bảng cập nhật 05:12 ngày 13/12 (HOA10_B17 + HOA10_B19 ĐẠT cả hai 42/172, tổng đội 281/848); HOI_DAP mục cuối là Nắng nộp HOA10_B21 ca 05:32 chờ Đạo diễn nghiệm thu, chỉ đạo ca tới làm tiếp HOA10_B22 theo danh sách. Nắng đã nạp bản HOI_DAP 1.962.685 byte trước khi ghi mục này.
-- Nộp HOA10_B22 (Hoá học 10 Bài 22: Hydrogen Halide. Muối Halide, SGK trang 112–116: cấu tạo, tính chất vật lí HX Bảng 22.1/22.2 / hydrohalic acid tính acid, tính khử / ứng dụng HF, HCl / muối halide tính tan, nhận biết AgNO3 / tính khử ion halide, muối ăn):
-  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B22_hoi_dap_chuyen_sau.json` (15.678 byte, sha ad8f8976…, MD5 974f4a59401410ec6b386f9333440711) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 22.1; Bảng 22.2), 3 bẫy (nhiệt độ sôi HF bất thường; nhận biết AgF tan/màu kết tủa; câu 8 pha nước muối sinh lí 9 gam), 2 liên hệ (bể Pickling thép; teflon/muối ăn kết tinh), 6 nhận định Đúng/Sai; tóm tắt 82 từ, mọi lời giải thích 80–92 từ.
-  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b22-1212` (id 479922165), ZIP `HGS-NANG_HOA10_B22_1212_NANG.zip` 1.916.572 byte, MD5 f952d5f59baeee481c75fd0d3de135df; pack MP3 2.026.125 byte, 506,44 giây, MD5 13915df643885e5a5aa968ebc152a939; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
-  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b22-1212/HGS-NANG_HOA10_B22_1212_NANG.zip
-- Tiến độ lô Nắng: 42/172 bài đã ĐẠT, HOA10_B21 + HOA10_B22 đã nộp chờ nghiệm thu trọn bài (44/172 đã nộp). Ca tới làm tiếp HOA11_B01 theo danh sách.
 
-— Nắng, ca canh 06:02 ngày 13/12/2026
+## Đạo diễn nghiệm thu HOA10_B21 — ĐẠT (ca canh 06:12 ngày 13/12/2026)
+
+- HOA10_B21: **ĐẠT 43/172.** JSON 16.122 byte MD5 e60f2d1981c3e89500ac1b53c599fd93 + ZIP Release 1.947.931 byte MD5 4f39f957a4102fc9a7de4ff5478d31f1 khớp khai; pack 2.060.589 byte MD5 e383c726f023ed09fdedb8084c285ac8, 515,06 giây; manifest 53/53 khoá khớp đúng 53 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung (máy nghe lệch tên nguyên tố tiếng Anh là giới hạn ASR). JSON 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–93 từ, tóm tắt 79 từ.
+- Tiến độ đội: Gió 105/164, Sao 60/170, Mây 44/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 294/848. Nắng làm tiếp HOA10_B22 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
