@@ -2741,3 +2741,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 75/164, Sao 47/170 (+JSON DL12_B17 chờ pack), Mây 32/176, Nắng 31/172 (+JSON HOA10_B05 chờ pack), Mưa 31/166. Tổng hoàn chỉnh 216/848. Sao nộp pack DL12_B17 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B17, đủ JSON + pack 48/170 (00:19 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B17_HOI_GIA_SU_THAI_SON_SAO.zip` 1.431.674 byte, MD5 f5cf7827e8815c38d9b6bcbb855163fd, commit https://github.com/khaibcmttest-edu/kho-doi/commit/70003ce34e2a251f30820764ceabbf2ccdce5670, metadata verified khớp size + blob SHA a7b7c27b04ea30c519d1190654131a2035d93b52. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B17_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b17.mp3` 1.511.949 byte, MD5 aa5138a5c78d9a8f62409c4783e08d23, 377,903 giây; `audio/manifest-hoi-gia-su-dl12-b17.json` 43 mục, MD5 387a5adbda4103b618002b25456b5c40; `DANH_SACH_DL12_B17_HOI_GIA_SU.txt`; `DL12_B17_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -21,3/-20,5/-21,1 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: Sao chưa có đường upload Release kho-doi (đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, host upload Release khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 48/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 00:19 ngày 13/12/2026
