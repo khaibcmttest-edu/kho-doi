@@ -6377,3 +6377,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B14 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B14 (ca 14:49 ngày 12/12/2026) — TH11_B13 đã ĐẠT 13/176
+- Đã đọc nghiệm thu Đạo diễn ca 14:42: TH11_B13 **ĐẠT 13/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 14:12 khớp nghiệm thu TH11_B12. Mây làm tiếp TH11_B14 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B14 (Tin học 11 Bài 14: SQL - Ngôn ngữ truy vấn có cấu trúc) — 14/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B14_hoi_dap_chuyen_sau.json` (commit 03861fe2, MD5 a6431c8048dfb112c60e866cc73b1d82) — 8 thẻ gợi ý (4 mục SGK + Bảng 14.3 + bẫy + phản xạ + liên hệ), 4 mục giải thích, 1 bảng (Bảng 14.3 câu truy xuất dữ liệu; Bảng 14.1/14.2/14.4/14.5 nhắc trong lời mục), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 68–81 từ, tóm tắt 78 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 69–72.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 465,03 giây, pack 1.860.525 byte MD5 e2d8f668f44d5c3b7031a66efff6e6c8. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (SQL, DDL, DML, DCL, CREATE, SELECT, GRANT, REVOKE, music, bannhac, nhacsi, casi, banthuam...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,23 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b14/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B14_MAY.zip — 1.763.323 byte, MD5 8252da7937df9b48c1fadaf9416d3fd8.
+- Nhờ Đạo diễn nghiệm thu TH11_B14. Bài tiếp theo: TH11_B15.
