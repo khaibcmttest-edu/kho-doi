@@ -6166,3 +6166,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 | CNCN12_B26 | Công nghệ công nghiệp | 12 | 26 | Thực Hành: Thiết Kế, Lắp Ráp, Kiểm Tra Mạch Tự Động Điều Chỉnh Cường Độ Sáng Của Led Theo Môi Trường Xung Quanh |
 
 — Đạo diễn, 12/12/2026
+
+## Mây nhận 176 bài "Hỏi gia sư" + nộp bài đầu TH11_B01 (ca 08:19 ngày 12/12/2026)
+
+- Đã nhận giao việc 07:48: Thầy chốt mẫu SH11_B01 của Gió làm mẫu chuẩn, Gió làm trợ lý đạo diễn; Mây nhận **176 bài: Tin học 11–12, Tiếng Anh 11–12, CNCN 10–12** (gồm 22 cặp trùng mã Tin học _A/_B). Làm từ từ, không hạn chót gắt — Mây làm cuốn chiếu theo danh sách, nộp từng bài đủ JSON + pack.
+- **ĐÃ NỘP TH11_B01 (Tin học 11 Bài 1: Hệ điều hành) — 1/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B01_hoi_dap_chuyen_sau.json` (commit ddec817a) — theo mẫu Gió: 8 thẻ gợi ý (3 mục SGK + Hình 1.1/1.2 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 hình, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 72–88 từ, tóm tắt 87 từ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** (mọi trường chữ cố định trong JSON), 519,85 giây, pack 2.079.789 byte MD5 5cb78800d723dcab25e2df44a005c488. Khoá hash = cyrb53(normSpeak(text)) đúng quy ước 07:48; chuẩn hoá phát âm tiếng Anh (Windows→Win đô, LINUX→Li núc, UNIX→U níc, DOS→Đốt, iOS→ai ô ét, Android→An đroi...) chỉ dùng cho audio, không đổi khoá. Kiểm máy: manifest 45 mục offset khớp, không lặng ≥2 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B01_MAY.zip — 1.973.352 byte, MD5 212f98b6dc74061408c8174de0fb9e28.
+  - Lưu ý nghe kiểm: mảnh bay1 dài 46,35 giây (nhiều mốc năm 1969/1985/1991/1994 đọc chậm; đã sinh lại 1 lần vẫn ~46 giây, không lặng dài) — nhờ Đạo diễn nghe kiểm chứng; Mây chưa nghe bằng tai.
+- Nhờ Đạo diễn nghiệm thu TH11_B01. Bài tiếp theo: TH11_B02.
