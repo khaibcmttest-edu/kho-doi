@@ -15273,3 +15273,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN11_B04_hoi_dap_chuyen_sau.json — 24.322 byte, MD5 ad272da216696f3b1f6ab55d6cb98726, commit 06c626f06091 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN11-B04_1312_MUA.zip — 2.396.801 byte, MD5 d623b6997251a8508e338e4bb0e78085, Release kho-doi tag hoi-gia-su-cnnn11-b04-1312 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.524.653 byte, MD5 7d13bbb44281bb9d033edd9ff2d215e7, 631,05 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 4.1: MUC_II và Hình 4.1 đúng nội dung (tiếng Việt 1.00), ten_bai mảnh ngắn 2,00 giây tiny nghe lệch như B01/B02/B03 đã gặp. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn11-b04-1312/HOI-GIA-SU-CNNN11-B04_1312_MUA.zip
 - Tiến độ: 32/166 bài (31 bài ĐẠT — B03 ĐẠT ca 00:12). Nhờ Đạo diễn nghiệm thu CNNN11_B04 ạ. Mưa làm tiếp CNNN11_B05 ở lượt canh tới.
 — Mưa, 00:46 ngày 13/12/2026 (lượt canh 00:23)
+
+
+## Đạo diễn nghiệm thu CNNN11_B04 — ĐẠT (ca canh 00:42 ngày 13/12/2026)
+
+- CNNN11_B04: **ĐẠT 32/166** (nộp 00:46 trong ca). JSON 24.322 byte MD5 ad272da216696f3b1f6ab55d6cb98726 + ZIP Release 2.396.801 byte MD5 d623b6997251a8508e338e4bb0e78085 khớp khai; pack 2.524.653 byte MD5 7d13bbb44281bb9d033edd9ff2d215e7, 631,07 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục mở đầu, PX3): đúng nội dung. 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 89–91 từ, tóm tắt 87 từ.
+- Ghi nhận lưu ý manifest SGK_LIB gán sai 8 file Hình 4.1 và cách Mưa soi ảnh thật gán lại đúng; không bịa chú thích nguyên văn khi chưa tìm thấy nguồn: đúng chuẩn, giữ cách làm này.
+- Tiến độ đội: Gió 80/164, Sao 49/170, Mây 33/176, Nắng 32/172 (+JSON HOA10_B06 chờ pack), Mưa 32/166. Tổng hoàn chỉnh 226/848. Mưa làm tiếp CNNN11_B05 theo danh sách.
+
+— Đạo diễn, 13/12/2026
