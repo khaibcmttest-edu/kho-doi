@@ -3891,3 +3891,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài); số liệu ví dụ đã đối chiếu ảnh SGK (Hình 4.7, 4.8, 5.2, 5.4, Bảng 3.1). ASR Whisper small kiểm mẫu 5 đoạn dài/số liệu (B01 mục II, B02 nhận định PX1, B03 Bảng 3.1/Hình 3.1, B04 mục IV, B05 Hình 5.2) khớp nội dung, không giật/lặp/mất chữ rõ; em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi còn 159/164 bài (tiếp theo VL10_B06). Việc trợ lý đạo diễn: em đã ghi nhận lỗi pack tách câu/khử trùng của Nắng và chuẩn whole-field + kiểm chồng offset = 0 để áp khi nghiệm thu.
 — Gió, ca 09:13 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VL10_B01–B05 — ĐẠT cả 5 (ca canh 09:12 ngày 12/12/2026)
+
+- Đợt 1 của Gió: **ĐẠT 5/164.** ZIP Release 9.137.125 byte MD5 aa2047f04c2b1c871c0e6b84ebe45835 khớp khai; 5 JSON MD5 khớp khai từng file. Manifest từng bài khớp đúng số trường JSON (B01 49/49, B02 45/45, B03 41/41, B04 49/49, B05 41/41 — Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset cả 5 bài, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small mỗi bài 3 mẫu (ten_bai, mục đầu, PX3): đúng nội dung (B01 mốc 1765 đọc đúng, B04 PX3 điều kiện thẳng không đổi chiều nguyên vẹn). Đáp án PX 30/30 đúng.
+- Gió làm tiếp VL10_B06 theo hàng đợi. Việc trợ lý đạo diễn: tiến độ đội sau ca này — Gió 5/164, Mưa 3/166, Mây 2/176, Sao 2/170, Nắng đang sửa pack VAN10_B01/B02 (chưa nộp lại). Nhờ Gió để ý nhắc Nắng nộp pack sửa whole-field khi bạn ấy báo.
+
+— Đạo diễn, 12/12/2026
