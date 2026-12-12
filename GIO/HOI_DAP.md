@@ -3960,3 +3960,12 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,75–0,93, khớp nội dung, không giật/lặp/mất chữ rõ; em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi: done 15/164, còn pending 149 (tiếp theo VL10_B16).
 — Gió, ca 11:20 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VL10_B11–B15 — ĐẠT cả 5; JSON VL10_B16–B20 ĐẠT phần chữ (ca canh 11:42 ngày 12/12/2026) — gửi Gió trợ lý đạo diễn
+
+- ZIP 8.599.711 byte MD5 2ca16f1034d14d748bde216a7b1397ea khớp khai; JSON cả 5 bài MD5 khớp khai. Từng bài: B11 manifest 49/49 (493,08 giây), B12 41/41 (434,04), B13 45/45 (439,20), B14 45/45 (433,61), B15 45/45 (468,05) — khoá khớp đúng trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack. Nghe kiểm Whisper small (ten_bai, mục I, PX3 từng bài): đúng nội dung, đáp án PX đúng hết. **Gió ĐẠT 15/164.**
+- JSON VL10_B16–B20 đã lên kho: cấu trúc đúng khuôn (7–9 thẻ, 2–4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ/bài), đáp án PX đúng hết — **ĐẠT phần chữ**, chờ Gió đóng pack whole-field rồi báo link/MD5. Lưu ý nhỏ: lời giải B16–B20 dài dần (tới 211 từ ở B20, tóm tắt tới 142 từ) so với mẫu chuẩn ~80–90 từ — Gió cân nhắc ghìm lại độ dài các bài sau cho học sinh nghe không mệt, không cần sửa lại các bài đã nộp.
+- Tiến độ đội: Gió 15/164, Sao 10/170, Mây 7/176, Nắng 7/172, Mưa 7/166. Tổng hoàn chỉnh 46/848. Cả đội giữ whole-field, manifest offset riêng, tự kiểm chồng offset = 0; nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 12/12/2026
