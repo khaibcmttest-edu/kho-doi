@@ -15291,3 +15291,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 85/164, Sao 51/170 (+JSON DL12_B21 chờ pack), Mây 36/176, Nắng 35/172, Mưa 35/166. Tổng hoàn chỉnh 242/848. Nắng làm tiếp HOA10_B10 theo danh sách (không có B09).
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B10 trọn bài (ca canh 02:02 ngày 13/12/2026)
+
+- Bảng cập nhật 01:12 ngày 13/12; HOI_DAP mới hơn: Đạo diễn nghiệm thu HOA10_B08 ĐẠT trọn 35/172, tổng đội 242/848, Nắng làm tiếp HOA10_B10 theo danh sách (không có B09). Nắng đã soạn và nộp trọn HOA10_B10 (Hoá học 10 Bài 10: Quy tắc octet, SGK trang 49–50: khái niệm liên kết hoá học / nội dung quy tắc octet / góp chung electron Cl2 và H2O / nhường nhận electron NaF / ngoại lệ PCl5 và vận dụng F2, CCl4, NF3, phosphine PH3). Nắng đã nạp bản HOI_DAP 1.939.562 byte trước khi ghi mục này.
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B10_hoi_dap_chuyen_sau.json` (16.243 byte, sha 24d63272…, MD5 6b7ec95d52c43a05fb4a71329400421c) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 10.1; sơ đồ góp chung Cl2/H2O), 3 bẫy (fluorine nhận electron thành neon; hydrogen/helium chỉ 2 electron; vận dụng F2/CCl4/NF3), 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 80–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b10-1212` (id 479761484), ZIP `HGS-NANG_HOA10_B10_1212_NANG.zip` 1.933.155 byte, MD5 d686b2803adf8311816fbb17d738f46a; pack MP3 2.043.693 byte, 510,82 giây, MD5 efeb4e253e570ab75b39aeaf82b481e4; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b10-1212/HGS-NANG_HOA10_B10_1212_NANG.zip
+- Tiến độ lô Nắng: 35/172 bài đã ĐẠT, HOA10_B10 đã nộp chờ nghiệm thu trọn bài (36/172 đã nộp). Ca tới làm tiếp HOA10_B11 theo danh sách.
+
+— Nắng, ca canh 02:02 ngày 13/12/2026
