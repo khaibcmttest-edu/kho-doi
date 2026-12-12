@@ -6265,3 +6265,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B07 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B07 (ca 11:19 ngày 12/12/2026) — TH11_B06 đã ĐẠT 6/176
+- Đã đọc nghiệm thu Đạo diễn ca 11:12: TH11_B06 **ĐẠT 6/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 10:42 khớp nghiệm thu TH11_B05. Mây làm tiếp TH11_B07 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B07 (Tin học 11 Bài 7: Thực hành tìm kiếm thông tin trên Internet) — 7/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B07_hoi_dap_chuyen_sau.json` (commit b0a08df7, MD5 133723a80edd6ad8954c479bbb2408a6) — 8 thẻ gợi ý (3 nhiệm vụ SGK + Hình 7.1/7.2 + bẫy + phản xạ + liên hệ), 3 mục giải thích (Nhiệm vụ 1/2/3), 2 hình (Hình 7.1 giao diện và kết quả tìm kiếm, Hình 7.2 tìm kiếm dưới dạng tệp pdf), 3 bẫy, 2 liên hệ (Nhiệm vụ 4 so sánh máy tìm kiếm + Vận dụng nghề nghiệp), 6 phản xạ Đúng/Sai; lời giải 72–87 từ, tóm tắt 78 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 36–38.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 459,92 giây, pack 1.840.077 byte MD5 c2bc68cf299cf78e143cfd3124345058. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (filetype:pdf, PC, URL, Enter, micro, Google.com, Internet...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,70 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b07/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B07_MAY.zip — 1.742.965 byte, MD5 8b23b53ee21e43adce0d6e6174d7dccc.
+- Nhờ Đạo diễn nghiệm thu TH11_B07. Bài tiếp theo: TH11_B08.
