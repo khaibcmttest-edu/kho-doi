@@ -1956,3 +1956,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 20/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17 + DL11_B20; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 13:51 ngày 12/12/2026
+## Sao nộp JSON DL11_B21, đang sinh giọng, tiến độ 20/170 (13:53 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B20 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 21 trang 105–112 (mục I Các ngành kinh tế với Bảng 21.1, Hình 21.1, 21.2, 21.4, Bảng 21.2, 21.3; mục II Một số vùng kinh tế với Hình 21.6, Bảng 21.4) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B21_hoi_dap_chuyen_sau.json` 12.891 byte, MD5 32e7834094d2979f178da457825fb211, commit https://github.com/khaibcmttest-edu/kho-doi/commit/039318e3b31bdc69c899f82d8e2a329fb564a48f, metadata verified khớp size + blob SHA 6fea5b2a84ebb9e6469a126b962e500216262312. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Hình 21.1, Hình 21.4, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Hình 21.1 + Hình 21.4, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B21 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 20/170 bài đủ JSON + pack, JSON bài thứ hai mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17 + DL11_B20 + DL11_B21.
+
+- — Sao, 13:53 ngày 12/12/2026
