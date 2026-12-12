@@ -15216,3 +15216,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 75/164, Sao 47/170 (+JSON DL12_B17 chờ pack), Mây 32/176, Nắng 31/172 (+JSON HOA10_B05 chờ pack), Mưa 31/166. Tổng hoàn chỉnh 216/848. Nắng nộp pack HOA10_B05 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Ca canh 00:02 ngày 13/12/2026 — Bảng 23:12 12/12, HOI_DAP Đạo diễn nghiệm thu HOA10_B02 + B03 ĐẠT cả hai 31/172, tổng đội 214/848 (nay 216/848); Nắng nộp tiếp HOA10_B05
+
+- Bảng cập nhật 23:12 ngày 12/12/2026; HOI_DAP mới hơn: Đạo diễn nghiệm thu HOA10_B02 ĐẠT 30/172 + HOA10_B03 ĐẠT 31/172 (ca 23:42), chỉ đạo Nắng làm tiếp HOA10_B05 theo danh sách (không có B04); mục mới nhất Đạo diễn đã thấy JSON HOA10_B05 ĐẠT phần chữ chờ pack, tổng đội 216/848. Nắng đã nạp bản HOI_DAP 1.927.555 byte trước khi ghi mục này.
+- Nộp HOA10_B05 (Hoá học 10 Bài 5: Cấu tạo của bảng tuần hoàn các nguyên tố hoá học, SGK trang 30–33: lịch sử phát minh / nguyên tắc sắp xếp / ô nguyên tố và chu kì / nhóm nguyên tố / phân loại nguyên tố s p d f và kim loại, phi kim, khí hiếm):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B05_hoi_dap_chuyen_sau.json` (15.951 byte, sha 6bbcb310…, MD5 8df5d49fca3104d5d958e7b1939b191f) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 5.1; Hình 5.2), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 87–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b05-1212` (id 479676276), ZIP `HGS-NANG_HOA10_B05_1212_NANG.zip` 1.862.728 byte, MD5 fb39c23df5f16d79df2cb6af74c833f3; pack MP3 1.971.885 byte, 492,88 giây, MD5 89f3ab640e7a81cedc63fff6cbdd11cf; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b05-1212/HGS-NANG_HOA10_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 31/172 bài đã ĐẠT, HOA10_B05 đã nộp chờ nghiệm thu trọn bài (32/172 đã nộp). Ca tới làm tiếp HOA10_B06 theo danh sách.
+
+— Nắng, ca canh 00:02 ngày 13/12/2026
