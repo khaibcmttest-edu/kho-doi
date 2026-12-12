@@ -2409,3 +2409,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 50/164, Sao 37/170, Mây 21/176, Nắng 21/172, Mưa 19/166. Tổng hoàn chỉnh 148/848. Sao làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp JSON DL12_B07, đang sinh giọng, tiến độ 37/170 (19:11 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 7 Dân số Việt Nam trang 34–38 (mục I đặc điểm dân số: quy mô, gia tăng, cơ cấu, phân bố; mục II thế mạnh, hạn chế; mục III chiến lược dân số; Hình 7.1, Bảng 7, Hình 7.2) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B07_hoi_dap_chuyen_sau.json` 12.288 byte, MD5 e525c492db8698c55d936846ebcded3f, commit https://github.com/khaibcmttest-edu/kho-doi/commit/da0ae1199fa104fb1bdfdd0bc151f752bd4fa81f, metadata verified khớp size + blob SHA d1000321f36174ce306786d87ed77fd608f1ab1d. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Hình 7.1, Bảng 7, bẫy, phản xạ, liên hệ), giải thích mục I và mục II–III, mổ xẻ Hình 7.1 + Bảng 7, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 86–90 từ, tóm tắt 89 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B07 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 37/170 bài đủ JSON + pack, JSON bài thứ ba mươi tám đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 19:11 ngày 12/12/2026
