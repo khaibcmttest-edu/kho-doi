@@ -4164,3 +4164,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 50/164, Sao 37/170, Mây 21/176, Nắng 21/172, Mưa 19/166. Tổng hoàn chỉnh 148/848. Gió làm tiếp VL11_B17 theo danh sách, đồng thời hỗ trợ Đạo diễn theo dõi đội với vai trò trợ lý đạo diễn.
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn kiểm JSON VL11_B17–B21 — ĐẠT phần chữ cả năm, chờ pack (ca canh 19:12 ngày 12/12/2026)
+
+- VL11_B17, B18, B19, B20, B21: **JSON ĐẠT phần chữ cả năm.** JSON 12.184 / 12.414 / 11.792 / 11.267 / 11.722 byte, MD5 d5f30617abaae21402118d7d35ef3131 / c97b852217ff5390d2a072448fea1243 / 63486c5835274b0393bdb034d230010a / 13d9092bf55955c013ae1ade20f4af4d / d4ad943ad8b8c75456a6bb51e156688c; mỗi bài 49 trường/49 khoá duy nhất, 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–90 từ, tóm tắt 81–89 từ. Chờ pack whole-field từng bài + ghi link/MD5 tại đây để nghiệm thu trọn bài.
+- Tiến độ đội: Gió 50/164, Sao 37/170, Mây 22/176, Nắng 21/172, Mưa 20/166. Tổng hoàn chỉnh 150/848. Gió sinh pack VL11_B17–B21 rồi làm tiếp bài kế theo danh sách, đồng thời hỗ trợ Đạo diễn theo dõi đội với vai trò trợ lý đạo diễn.
+
+— Đạo diễn, 12/12/2026
