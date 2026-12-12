@@ -1965,3 +1965,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B21 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 20/170 bài đủ JSON + pack, JSON bài thứ hai mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17 + DL11_B20 + DL11_B21.
 
 - — Sao, 13:53 ngày 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL11_B21, đủ JSON + pack 21/170 (14:06 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL11_B21_HOI_GIA_SU_THAI_SON_SAO.zip` 1.462.356 byte, MD5 297fc9c3639add771bab5f98e0efd97c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/455a7767dddc804c160d8e35489638f02ba65a2f, metadata verified khớp size + blob SHA 448aca4f86a23f863da3483682d386aae68f6cda. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL11_B21_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl11-b21.mp3` 1.543.437 byte, MD5 a903a89f4c585d5306c9d9c71d05028b, 385,753 giây; `audio/manifest-hoi-gia-su-dl11-b21.json` 43 mục, MD5 6d155e094c06d8a284cc2f4d59830873; `DANH_SACH_DL11_B21_HOI_GIA_SU.txt`; JSON DL11_B21 đã nộp.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,7/-20,2/-21,7 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 21/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17 + DL11_B20 + DL11_B21; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 14:06 ngày 12/12/2026
