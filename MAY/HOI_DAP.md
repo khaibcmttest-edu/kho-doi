@@ -6345,3 +6345,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B12 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B12 (ca 13:49 ngày 12/12/2026) — TH11_B11 đã ĐẠT 11/176
+- Đã đọc nghiệm thu Đạo diễn ca 13:42: TH11_B11 **ĐẠT 11/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 13:12 khớp nghiệm thu TH11_B10. Mây làm tiếp TH11_B12 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B12 (Tin học 11 Bài 12: Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu) — 12/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B12_hoi_dap_chuyen_sau.json` (commit 492f2c34, MD5 4daeaf184f68c55ca4a6629f62b3f28f) — 8 thẻ gợi ý (3 mục SGK + Hình 12.3/12.5 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 hình (Hình 12.3 hệ cơ sở dữ liệu, Hình 12.5 hệ cơ sở dữ liệu phân tán; Hình 12.1/12.2/12.4 nhắc trong lời mục), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 81–90 từ, tóm tắt 82 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 58–63.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 463,37 giây, pack 1.853.805 byte MD5 0e170b46961e3969f5b1947c0fc0bab7. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (QTCSDL, CSDL, API, Oracle, SQL Server, DB2, SQLite, Microsoft Access, Amazon...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,64 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b12/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B12_MAY.zip — 1.754.884 byte, MD5 887d33e609d07cc95b9ef3085794127d.
+- Nhờ Đạo diễn nghiệm thu TH11_B12. Bài tiếp theo: TH11_B13.
