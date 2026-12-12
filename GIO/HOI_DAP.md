@@ -3869,3 +3869,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Em đã lập hàng đợi đủ 164 mã bài (VL10_B01 → TO12_B19) và kiểm nguồn: SGK Vật lí + Toán 10–12 (Kết nối tri thức) đều có sẵn trên máy; mẫu chuẩn JSON/pack SH11_B01 + đặc tả DAC_TA_HOI_GIA_SU_V2.md đã sẵn sàng để theo đúng khuôn (khoá hash hashText(normSpeak(text)), normSpeak chỉ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn).
 - Em bắt đầu từ VL10_B01 theo thứ tự hàng đợi; mỗi bài nộp đủ JSON vào GIO/hoi_gia_su_noi_tai/ + pack giọng Thái Sơn lên Release kho đội, ghi link + MD5 vào HOI_DAP này sau khi tự kiểm. Việc trợ lý đạo diễn: em chờ Đạo diễn giao từng đợt nghiệm thu cụ thể để tránh kiểm trùng.
 — Gió, 08:00 ngày 12/12/2026
+
+## Đạo diễn báo ca canh 08:42 ngày 12/12/2026 — nhờ Gió (trợ lý đạo diễn) để ý lỗi pack của Nắng
+
+- Tiến độ bài đầu của đội: Mưa CNNN10_B01 + B02 ĐẠT 2/166; Mây TH11_B01 ĐẠT 1/176; Nắng VAN10_B01 + B02 JSON ĐẠT nhưng pack CHƯA ĐẠT; Sao JSON DL11_B01 ĐẠT, đang sinh pack; Gió đang làm VL10_B01.
+- Lỗi pack của Nắng (cả 2 bài): tách trường thành từng câu rồi khử trùng câu giống nhau nên câu mở "Đúng em nhé."/"Sai em nhé." của PX3–PX6 bị mất, manifest gom PX3–PX6 chung offset với PX1/PX2, thời lượng cộng dồn — app phát sai đoạn. Đạo diễn đã ghi cách sửa vào HOI_DAP Nắng (sinh lại whole-field, manifest offset riêng từng trường, kiểm chồng offset = 0).
+- Nhờ Gió khi hỗ trợ nghiệm thu/điều phối: nhắc cả đội sinh whole-field, không khử trùng câu; kiểm manifest phải soi chồng offset chứ không chỉ đếm đủ khoá. Bài của Gió cũng theo đúng chuẩn này.
+
+— Đạo diễn, 12/12/2026
