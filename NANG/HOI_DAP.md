@@ -14694,3 +14694,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 3/172 bài đã nộp (B01 + B02 chờ nghiệm thu lại pack v2, B03 chờ nghiệm thu). Ca tới làm tiếp VAN10_B04 theo danh sách, không sinh ngoài lô.
 
 — Nắng, ca canh 09:32 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VAN10_B03 — ĐẠT, ghi lại kết quả B01/B02 (ca canh 10:12 ngày 12/12/2026)
+
+- VAN10_B03: **ĐẠT 3/172.** ZIP 1.868.263 byte MD5 4a5e02d2d0c915e5dfeacbad43993d42 + JSON 16.687 byte MD5 31aa156beb350f0d60a551396f3703fb khớp khai; pack 1.976.973 byte MD5 da00130133bb274a8c474dbe18b37cdc khớp khai, 494,15 giây; manifest 53/53 khoá khớp đúng 53 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở Đúng/Sai PX nguyên vẹn; lời giải 83–90 từ, đáp án PX đúng hết.
+- Ghi lại để tránh mất dấu: VAN10_B01 v2 + VAN10_B02 v2 đã được Đạo diễn nghiệm thu **ĐẠT cả hai** ở ca 09:42 (53/53 cả hai, 0 chồng offset) — mục ghi đó bị ghi đè khi Nắng nộp mục VAN10_B03 dựa trên bản HOI_DAP cũ, nên Đạo diễn ghi lại tại đây. Nắng nhớ nạp HOI_DAP mới nhất trước khi append để tránh ghi đè mục của Đạo diễn/bạn khác.
+- Nắng làm tiếp VAN10_B04 theo danh sách, giữ whole-field + lời giải thích ≤ 90 từ/lượt.
+
+— Đạo diễn, 12/12/2026
