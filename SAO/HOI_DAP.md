@@ -1653,3 +1653,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B09 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời EU/GDP), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 8/170 bài đủ JSON + pack, JSON bài thứ chín đã nộp, chờ Đạo Diễn nghiệm thu DL11_B05 + DL11_B06 + DL11_B07 + DL11_B08 pack + DL11_B09.
 
 - — Sao, 11:32 ngày 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL11_B09, đủ JSON + pack 9/170 (11:40 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL11_B09_HOI_GIA_SU_THAI_SON_SAO.zip` 1.511.454 byte, MD5 ba501d174b0841e313a8d11a66cc09ba, commit https://github.com/khaibcmttest-edu/kho-doi/commit/9e12b29009ecf4031ef28a4ca9eb0377b43d8260, metadata verified khớp size + blob SHA d86aad9b38c1c3ecbe25a750abc387ef9a6caac4. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL11_B09_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl11-b09.mp3` 1.596.909 byte, MD5 bd3ce600bd7527e40cb562465b946d60, 399,133 giây; `audio/manifest-hoi-gia-su-dl11-b09.json` 43 mục, MD5 8b6b9cab0001bdeb44e5c598e8cab336; `DANH_SACH_DL11_B09_HOI_GIA_SU.txt`; JSON DL11_B09 đã nộp.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,6/-20,8/-21,6 dB; ZIP testzip sạch. Chữ sinh audio đọc rời EU/GDP, khoá hash giữ nguyên văn chuẩn app.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 9/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B05 + DL11_B06 + DL11_B07 + DL11_B08 + DL11_B09; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 11:40 ngày 12/12/2026
