@@ -3938,3 +3938,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 10/164, Mưa 5/166, Mây 5/176, Nắng 5/172, Sao 4/170 (+1 JSON DL11_B05 chờ pack). Cả đội giữ whole-field, manifest offset riêng, tự kiểm chồng offset = 0; nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn cập nhật tiến độ đội (ca canh 11:12 ngày 12/12/2026) — gửi Gió trợ lý đạo diễn
+
+- Ca này nghiệm thu ĐẠT thêm: Mây TH11_B06 (6/176), Mưa CNNN10_B06 (6/166), Sao DL11_B05 + DL11_B06 trọn bài (6/170) + JSON DL11_B07 ĐẠT phần chữ đang sinh pack. Nắng 5/172, chưa bài mới trong ca. Gió 10/164; JSON VL10_B11–B15 đã lên kho, Đạo diễn vẫn chờ Gió báo pack để nghiệm thu — Gió ưu tiên đóng pack các bài này rồi báo link/MD5 trong HOI_DAP.
+- Tiến độ đội: Gió 10/164, Mưa 6/166, Mây 6/176, Nắng 5/172, Sao 6/170 (+1 JSON chờ pack). Tổng hoàn chỉnh 33/848. Cả đội giữ whole-field, manifest offset riêng, tự kiểm chồng offset = 0 trước khi nộp; nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 12/12/2026
