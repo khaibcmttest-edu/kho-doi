@@ -5960,3 +5960,209 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Ghi chú: bảng live lúc ca này kiểm (01:19) vẫn "Cập nhật lần cuối" 23:49, snapshot MD5 giống hệt ca 00:49 — bảng chưa phản ánh nghiệm thu 01:15 (chờ Đạo diễn cập nhật bảng).
 
 — Mây, 01:19 ngày 12/12/2026
+
+---
+
+## Đạo diễn giao việc — 07:48 ngày 12/12/2026 — 848 bài "Hỏi gia sư" nội tại
+
+Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn, hỗ trợ Đạo diễn nghiệm thu + điều phối việc đội.
+
+**Mây nhận 176 bài: Tin học 11–12, Tiếng Anh 11–12, CNCN 10–12.** Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật — KHÔNG có hạn chót gắt.
+
+### Mẫu chuẩn phải theo đúng (bản Gió)
+
+- JSON mẫu: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+- Pack mẫu: Release kho-doi, tag `gio-hoi-gia-su-sh11-b01` (JSON ĐẠT + pack ĐẠT ngay lần đầu 53/53).
+- Xem + nghe thử cả 5 mẫu để đối chiếu: https://khaibcmt.github.io/so-sanh-sh11-b01/
+- Đặc tả đầy đủ: `TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md` trên kho đội (2 tab, 5 nhóm thẻ gợi ý động, 4 tình huống sư phạm, giọng Thái Sơn nội tại).
+
+### Quy ước bắt buộc
+
+- Khoá hash manifest giọng: `hashText(normSpeak(text))`, hashText = cyrb53; normSpeak CHỈ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn. Chuẩn hoá mở rộng (O2, H2S...) chỉ dùng cho AUDIO, KHÔNG dùng khi tính khoá — sai khoá là app không tra được mảnh.
+- Mã bài: {MÃ MÔN}{KHỐI}_B{SS} (vd SH11_B01); Tiếng Anh: ANH{KHỐI}_UNIT{SS} (vd ANH10_UNIT01). Mã môn: CNNN, SH, VL, TO, HOA, LS, DL, KTPL, TH, VAN, ANH, CNCN.
+- Mỗi bài nộp đủ 2 thứ: 1 JSON `hoi_dap_chuyen_sau` + 1 pack giọng Thái Sơn, đạt chuẩn như mẫu (JSON ĐẠT + pack ĐẠT, Đạo diễn kiểm định thật từng bài mới tính xong).
+- Nộp JSON vào `MAY/hoi_gia_su_noi_tai/<MÃ_BÀI>_hoi_dap_chuyen_sau.json`; pack ZIP lên Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+- Lưu ý 22 cặp trùng mã Tin học (Tin 11 Bài 17–31, Tin 12 Bài 22–28): mỗi bài có 2 bản (2 nhánh KHMT / Ứng dụng, app hiện chỉ thấy bản đầu). Hai bản đánh `_A` (bản đầu) và `_B` (bản sau), phân biệt bằng câu hỏi trắc nghiệm đầu tiên ghi kèm trong danh sách dưới; cả 2 bản đều phải làm JSON + pack.
+
+### Danh sách bài được giao
+
+| Mã bài | Môn | Khối | Số bài | Tên bài |
+|---|---|---|---|---|
+| TH11_B01 | Tin học | 11 | 1 | Bài 1 |
+| TH11_B02 | Tin học | 11 | 2 | Bài 2 |
+| TH11_B03 | Tin học | 11 | 3 | Bài 3 |
+| TH11_B04 | Tin học | 11 | 4 | Bài 4 |
+| TH11_B05 | Tin học | 11 | 5 | Bài 5 |
+| TH11_B06 | Tin học | 11 | 6 | Bài 6 |
+| TH11_B07 | Tin học | 11 | 7 | Bài 7 |
+| TH11_B08 | Tin học | 11 | 8 | Bài 8 |
+| TH11_B09 | Tin học | 11 | 9 | Bài 9 |
+| TH11_B10 | Tin học | 11 | 10 | Bài 10 |
+| TH11_B11 | Tin học | 11 | 11 | Bài 11 |
+| TH11_B12 | Tin học | 11 | 12 | Bài 12 |
+| TH11_B13 | Tin học | 11 | 13 | Bài 13 |
+| TH11_B14 | Tin học | 11 | 14 | Bài 14 |
+| TH11_B15 | Tin học | 11 | 15 | Bài 15 |
+| TH11_B16 | Tin học | 11 | 16 | Bài 16 |
+| TH11_B17_A | Tin học | 11 | 17 | Bài 17 (trùng mã — câu đầu: Cho dãy số A = [1, 4, 7, 8, 3, 9, 10] và cần tìm kiếm phần tử có giá trị bằng 9.) |
+| TH11_B17_B | Tin học | 11 | 17 | Bài 17 (trùng mã — câu đầu: Trong số các hệ quản trị cơ sở dữ liệu được dùng phổ biến nhất hiện nay, hệ nào ) |
+| TH11_B18_A | Tin học | 11 | 18 | Bài 18 (trùng mã — câu đầu: Để mở tệp văn bản và ghi dữ liệu từ đầu, lệnh open() dùng tham số nào sau đây?) |
+| TH11_B18_B | Tin học | 11 | 18 | Bài 18 (trùng mã — câu đầu: Trường nào là khoá chính của bảng banthuam trong cơ sở dữ liệu website âm nhạc?) |
+| TH11_B19_A | Tin học | 11 | 19 | Bài 19 (trùng mã — câu đầu: Áp dụng thuật toán sắp xếp chèn cho dãy A = [5, 3, 9, 7, 2], sau vòng lặp thứ nh) |
+| TH11_B19_B | Tin học | 11 | 19 | Bài 19 (trùng mã — câu đầu: Để tạo lập cơ sở dữ liệu mới trong HeidiSQL, thao tác đầu tiên là gì?) |
+| TH11_B20_A | Tin học | 11 | 20 | Bài 20 (trùng mã — câu đầu: Áp dụng thuật toán sắp xếp chèn cho dãy số lượng các mặt hàng trong kho A = [5, ) |
+| TH11_B20_B | Tin học | 11 | 20 | Bài 20 (trùng mã — câu đầu: Bảng bannhac được tạo lập trong bài học có cấu trúc nào sau đây?) |
+| TH11_B21_A | Tin học | 11 | 21 | Bài 21 (trùng mã — câu đầu: Kiểm thử chương trình bằng các bộ dữ liệu kiểm thử có thể làm được điều gì sau đ) |
+| TH11_B21_B | Tin học | 11 | 21 | Bài 21 (trùng mã — câu đầu: Để thêm một hàng dữ liệu mới vào bảng nhacsi trong HeidiSQL, có thể dùng cách nà) |
+| TH11_B22_A | Tin học | 11 | 22 | Bài 22 (trùng mã — câu đầu: Chương trình 1 ở Hình 24.2 có hàm thời gian T1(n) bằng) |
+| TH11_B22_B | Tin học | 11 | 22 | Bài 22 (trùng mã — câu đầu: Khi thêm mới một bản nhạc vào bảng bannhac, trường nào KHÔNG cần nhập dữ liệu?) |
+| TH11_B23_A | Tin học | 11 | 23 | Bài 23 (trùng mã — câu đầu: Thuật toán tìm kiếm tuần tự có hàm thời gian trong trường hợp tối nhất là T(n) =) |
+| TH11_B23_B | Tin học | 11 | 23 | Bài 23 (trùng mã — câu đầu: Để lấy tên bản nhạc và tên nhạc sĩ từ hai bảng bannhac, nhacsi, câu truy vấn đún) |
+| TH11_B24_A | Tin học | 11 | 24 | Bài 24 (trùng mã — câu đầu: Phương pháp làm mịn dần trong thiết kế chương trình là quá trình nào sau đây?) |
+| TH11_B24_B | Tin học | 11 | 24 | Bài 24 (trùng mã — câu đầu: Để sao lưu cơ sở dữ liệu mymusic trong HeidiSQL, cần chọn thẻ nào rồi chọn lệnh ) |
+| TH11_B25_A | Tin học | 11 | 25 | Bài 25 (trùng mã — câu đầu: Khi thiết kế chương trình theo phương pháp làm mịn dần, việc đầu tiên cần làm là) |
+| TH11_B25_B | Tin học | 11 | 25 | Bài 25 (trùng mã — câu đầu: Để xử lí một bức ảnh thiếu sáng em sử dụng những phần mềm nào sau đây?) |
+| TH11_B26_A | Tin học | 11 | 26 | Bài 26 (trùng mã — câu đầu: Chương trình quản lí cửa hàng bán thực phẩm trong SGK được thiết kế gồm bao nhiê) |
+| TH11_B26_B | Tin học | 11 | 26 | Bài 26 (trùng mã — câu đầu: Công cụ nào sau đây dùng để điều chỉnh độ sáng và độ tương phản của lớp hoặc vùn) |
+| TH11_B27_A | Tin học | 11 | 27 | Bài 27 (trùng mã — câu đầu: Chương trình tính điểm tổng hợp của vận động viên trong SGK được chia thành bao ) |
+| TH11_B27_B | Tin học | 11 | 27 | Bài 27 (trùng mã — câu đầu: Lớp ảnh (Layer) có vai trò gì trong chỉnh sửa ảnh?) |
+| TH11_B28_A | Tin học | 11 | 28 | Bài 28 (trùng mã — câu đầu: Cho dãy số A = [1, 3, 5, 7, 9, 11]. Giá trị trung bình của dãy số A là bao nhiêu) |
+| TH11_B28_B | Tin học | 11 | 28 | Bài 28 (trùng mã — câu đầu: Để mở một hay nhiều tệp làm lớp ảnh mới trong GIMP, em chọn lệnh nào?) |
+| TH11_B29_A | Tin học | 11 | 29 | Bài 29 (trùng mã — câu đầu: Cho dãy điểm marks = [8, 9, 7, 10]. Điểm trung bình của dãy điểm này là bao nhiê) |
+| TH11_B29_B | Tin học | 11 | 29 | Bài 29 (trùng mã — câu đầu: Thành phần nào của giao diện phần mềm VideoPad chứa các tệp ảnh, tệp video clip,) |
+| TH11_B30_A | Tin học | 11 | 30 | Bài 30 (trùng mã — câu đầu: Thư viện chương trình là gì?) |
+| TH11_B30_B | Tin học | 11 | 30 | Bài 30 (trùng mã — câu đầu: Để thay thế ảnh số 5 trong phim bằng ảnh mới, em thực hiện thao tác nào sau đây?) |
+| TH11_B31_A | Tin học | 11 | 31 | Bài 31 (trùng mã — câu đầu: Trong thư viện hinh_tron ở Nhiệm vụ 1, hàm nào dùng để tính chu vi hình tròn?) |
+| TH11_B31_B | Tin học | 11 | 31 | Bài 31 (trùng mã — câu đầu: Theo SGK, trước khi tạo đoạn phim hoạt hình, em cần làm gì đầu tiên?) |
+| TH12_B01 | Tin học | 12 | 1 | Bài 1 |
+| TH12_B02 | Tin học | 12 | 2 | Bài 2 |
+| TH12_B03 | Tin học | 12 | 3 | Bài 3 |
+| TH12_B04 | Tin học | 12 | 4 | Bài 4 |
+| TH12_B05 | Tin học | 12 | 5 | Bài 5 |
+| TH12_B06 | Tin học | 12 | 6 | Bài 6 |
+| TH12_B07 | Tin học | 12 | 7 | Bài 7 |
+| TH12_B08 | Tin học | 12 | 8 | Bài 8 |
+| TH12_B09 | Tin học | 12 | 9 | Bài 9 |
+| TH12_B10 | Tin học | 12 | 10 | Bài 10 |
+| TH12_B11 | Tin học | 12 | 11 | Bài 11 |
+| TH12_B12 | Tin học | 12 | 12 | Bài 12 |
+| TH12_B13 | Tin học | 12 | 13 | Bài 13 |
+| TH12_B14 | Tin học | 12 | 14 | Bài 14 |
+| TH12_B15 | Tin học | 12 | 15 | Bài 15 |
+| TH12_B16 | Tin học | 12 | 16 | Bài 16 |
+| TH12_B17 | Tin học | 12 | 17 | Bài 17 |
+| TH12_B18 | Tin học | 12 | 18 | Bài 18 |
+| TH12_B19 | Tin học | 12 | 19 | Bài 19 |
+| TH12_B20 | Tin học | 12 | 20 | Bài 20 |
+| TH12_B21 | Tin học | 12 | 21 | Bài 21 |
+| TH12_B22_A | Tin học | 12 | 22 | Bài 22 (trùng mã — câu đầu: Theo SGK, server là gì?) |
+| TH12_B22_B | Tin học | 12 | 22 | Bài 22 (trùng mã — câu đầu: Cổng kết nối nào sau đây thường được dùng để kết nối máy tính với ti vi hoặc máy) |
+| TH12_B23_A | Tin học | 12 | 23 | Bài 23 (trùng mã — câu đầu: Đường truyền (hay kênh truyền) là gì?) |
+| TH12_B23_B | Tin học | 12 | 23 | Bài 23 (trùng mã — câu đầu: Một trang web đầy đủ nhất có cấu trúc gồm mấy phần chính?) |
+| TH12_B24_A | Tin học | 12 | 24 | Bài 24 (trùng mã — câu đầu: Theo SGK, yếu tố nào có ảnh hưởng quyết định đến thiết kế mạng?) |
+| TH12_B24_B | Tin học | 12 | 24 | Bài 24 (trùng mã — câu đầu: Để vào giao diện tạo trang web mới của Google Sites, tại thanh địa chỉ của trình) |
+| TH12_B25_A | Tin học | 12 | 25 | Bài 25 (trùng mã — câu đầu: Chọn phương án đúng. Học máy là: (SGK tr. 136)) |
+| TH12_B25_B | Tin học | 12 | 25 | Bài 25 (trùng mã — câu đầu: Trong giao diện tạo phần thân trang web, ba bảng chọn Chèn, Trang, Giao diện nằm) |
+| TH12_B26_A | Tin học | 12 | 26 | Bài 26 (trùng mã — câu đầu: Chọn phương án đúng. Khoa học dữ liệu là:) |
+| TH12_B26_B | Tin học | 12 | 26 | Bài 26 (trùng mã — câu đầu: Các trang web được mở từ bảng chọn của trang chủ được gọi là gì?) |
+| TH12_B27_A | Tin học | 12 | 27 | Bài 27 (trùng mã — câu đầu: Theo SGK, máy tính có vai trò như thế nào đối với quy trình Khoa học dữ liệu?) |
+| TH12_B27_B | Tin học | 12 | 27 | Bài 27 (trùng mã — câu đầu: Việc tạo biểu mẫu (form) trên trang web để lấy ý kiến phản hồi của người dùng về) |
+| TH12_B28_A | Tin học | 12 | 28 | Bài 28 (trùng mã — câu đầu: Theo SGK, để bổ sung cột phân loại dữ liệu từ dữ liệu đã có trong bài học, công ) |
+| TH12_B28_B | Tin học | 12 | 28 | Bài 28 (trùng mã — câu đầu: Sản phẩm của Bài 28 phải có ít nhất bao nhiêu bài viết ngắn gọn?) |
+| TH12_B29 | Tin học | 12 | 29 | Bài 29 |
+| TH12_B30 | Tin học | 12 | 30 | Bài 30 |
+| ANH11_UNIT01 | Tiếng Anh | 11 | 1 | A Long and Healthy Life |
+| ANH11_UNIT02 | Tiếng Anh | 11 | 2 | The Generation Gap |
+| ANH11_UNIT03 | Tiếng Anh | 11 | 3 | Cities of the Future |
+| ANH11_UNIT04 | Tiếng Anh | 11 | 4 | ASEAN and Viet Nam |
+| ANH11_UNIT05 | Tiếng Anh | 11 | 5 | Global Warming |
+| ANH11_UNIT06 | Tiếng Anh | 11 | 6 | Preserving Our Heritage |
+| ANH11_UNIT07 | Tiếng Anh | 11 | 7 | Education Options for School-Leavers |
+| ANH11_UNIT08 | Tiếng Anh | 11 | 8 | Becoming Independent |
+| ANH11_UNIT09 | Tiếng Anh | 11 | 9 | Social Issues |
+| ANH11_UNIT10 | Tiếng Anh | 11 | 10 | The Ecosystem |
+| ANH12_UNIT01 | Tiếng Anh | 12 | 1 | Life Stories We Admire |
+| ANH12_UNIT02 | Tiếng Anh | 12 | 2 | A Multicultural World |
+| ANH12_UNIT03 | Tiếng Anh | 12 | 3 | Green Living |
+| ANH12_UNIT04 | Tiếng Anh | 12 | 4 | Urbanisation |
+| ANH12_UNIT05 | Tiếng Anh | 12 | 5 | The World of Work |
+| ANH12_UNIT06 | Tiếng Anh | 12 | 6 | Artificial Intelligence |
+| ANH12_UNIT07 | Tiếng Anh | 12 | 7 | The World of Mass Media |
+| ANH12_UNIT08 | Tiếng Anh | 12 | 8 | Wildlife Conservation |
+| ANH12_UNIT09 | Tiếng Anh | 12 | 9 | Career Paths |
+| ANH12_UNIT10 | Tiếng Anh | 12 | 10 | Lifelong Learning |
+| CNCN10_B01 | Công nghệ công nghiệp | 10 | 1 | Công Nghệ Và Đời Sống |
+| CNCN10_B02 | Công nghệ công nghiệp | 10 | 2 | Hệ Thống Kĩ Thuật |
+| CNCN10_B03 | Công nghệ công nghiệp | 10 | 3 | Công Nghệ Phổ Biến |
+| CNCN10_B04 | Công nghệ công nghiệp | 10 | 4 | Một Số Công Nghệ Mới |
+| CNCN10_B05 | Công nghệ công nghiệp | 10 | 5 | Đánh Giá Công Nghệ |
+| CNCN10_B06 | Công nghệ công nghiệp | 10 | 6 | Cách Mạng Công Nghiệp |
+| CNCN10_B07 | Công nghệ công nghiệp | 10 | 7 | Ngành Nghề Kĩ Thuật, Công Nghệ |
+| CNCN10_B08 | Công nghệ công nghiệp | 10 | 8 | Bản Vẽ Kĩ Thuật Và Tiêu Chuẩn Trình Bày Bản Vẽ Kĩ Thuật |
+| CNCN10_B09 | Công nghệ công nghiệp | 10 | 9 | Hình Chiếu Vuông Góc |
+| CNCN10_B10 | Công nghệ công nghiệp | 10 | 10 | Hình Cắt Và Mặt Cắt |
+| CNCN10_B11 | Công nghệ công nghiệp | 10 | 11 | Hình Chiếu Trục Đo |
+| CNCN10_B12 | Công nghệ công nghiệp | 10 | 12 | Hình Chiếu Phối Cảnh |
+| CNCN10_B13 | Công nghệ công nghiệp | 10 | 13 | Biểu Diễn Quy Ước Ren |
+| CNCN10_B14 | Công nghệ công nghiệp | 10 | 14 | Bản Vẽ Cơ Khí |
+| CNCN10_B15 | Công nghệ công nghiệp | 10 | 15 | Bản Vẽ Xây Dựng |
+| CNCN10_B16 | Công nghệ công nghiệp | 10 | 16 | Vẽ Kĩ Thuật Với Sự Trợ Giúp Của Máy Tính |
+| CNCN10_B17 | Công nghệ công nghiệp | 10 | 17 | Khái Quát Về Thiết Kế Kĩ Thuật |
+| CNCN10_B18 | Công nghệ công nghiệp | 10 | 18 | Quy Trình Thiết Kế Kĩ Thuật |
+| CNCN10_B19 | Công nghệ công nghiệp | 10 | 19 | Những Yếu Tố Ảnh Hưởng Đến Thiết Kế Kĩ Thuật |
+| CNCN10_B20 | Công nghệ công nghiệp | 10 | 20 | Nguyên Tắc Thiết Kế Kĩ Thuật |
+| CNCN10_B21 | Công nghệ công nghiệp | 10 | 21 | Phương Pháp, Phương Tiện Hỗ Trợ Thiết Kế Kĩ Thuật |
+| CNCN10_B22 | Công nghệ công nghiệp | 10 | 22 | Dự Án: Thiết Kế Sản Phẩm Đơn Giản |
+| CNCN11_B01 | Công nghệ công nghiệp | 11 | 1 | Khái Quát Về Cơ Khí Chế Tạo |
+| CNCN11_B02 | Công nghệ công nghiệp | 11 | 2 | Ngành Nghề Trong Lĩnh Vực Cơ Khí Chế Tạo |
+| CNCN11_B03 | Công nghệ công nghiệp | 11 | 3 | Tổng Quan Về Vật Liệu Cơ Khí |
+| CNCN11_B04 | Công nghệ công nghiệp | 11 | 4 | Vật Liệu Kim Loại Và Hợp Kim |
+| CNCN11_B05 | Công nghệ công nghiệp | 11 | 5 | Vật Liệu Phi Kim Loại |
+| CNCN11_B06 | Công nghệ công nghiệp | 11 | 6 | Vật Liệu Mới |
+| CNCN11_B07 | Công nghệ công nghiệp | 11 | 7 | Khái Quát Về Gia Công Cơ Khí |
+| CNCN11_B08 | Công nghệ công nghiệp | 11 | 8 | Một Số Phương Pháp Gia Công Cơ Khí |
+| CNCN11_B09 | Công nghệ công nghiệp | 11 | 9 | Quy Trình Công Nghệ Gia Công Chi Tiết |
+| CNCN11_B10 | Công nghệ công nghiệp | 11 | 10 | Dự Án: Chế Tạo Sản Phẩm Bằng Phương Pháp Gia Công Cắt Gọt |
+| CNCN11_B11 | Công nghệ công nghiệp | 11 | 11 | Quá Trình Sản Xuất Cơ Khí |
+| CNCN11_B12 | Công nghệ công nghiệp | 11 | 12 | Dây Chuyền Sản Xuất Tự Động Với Sự Tham Gia Của Robot |
+| CNCN11_B13 | Công nghệ công nghiệp | 11 | 13 | Tự Động Hoá Quá Trình Sản Xuất Dưới Tác Động Của Cách Mạng Công Nghiệp Lần Thứ 4 |
+| CNCN11_B14 | Công nghệ công nghiệp | 11 | 14 | An Toàn Lao Động Và Bảo Vệ Môi Trường Trong Sản Xuất Cơ Khí |
+| CNCN11_B15 | Công nghệ công nghiệp | 11 | 15 | Khái Quát Về Cơ Khí Động Lực |
+| CNCN11_B16 | Công nghệ công nghiệp | 11 | 16 | Ngành Nghề Trong Lĩnh Vực Cơ Khí Động Lực |
+| CNCN11_B17 | Công nghệ công nghiệp | 11 | 17 | Đại Cương Về Động Cơ Đốt Trong |
+| CNCN11_B18 | Công nghệ công nghiệp | 11 | 18 | Nguyên Lí Làm Việc Của Động Cơ Đốt Trong |
+| CNCN11_B19 | Công nghệ công nghiệp | 11 | 19 | Các Cơ Cấu Trong Động Cơ Đốt Trong |
+| CNCN11_B20 | Công nghệ công nghiệp | 11 | 20 | Các Hệ Thống Trong Động Cơ Đốt Trong |
+| CNCN11_B21 | Công nghệ công nghiệp | 11 | 21 | Khái Quát Chung Về Ô Tô |
+| CNCN11_B22 | Công nghệ công nghiệp | 11 | 22 | Hệ Thống Truyền Lực |
+| CNCN11_B23 | Công nghệ công nghiệp | 11 | 23 | Bánh Xe Và Hệ Thống Treo |
+| CNCN11_B24 | Công nghệ công nghiệp | 11 | 24 | Hệ Thống Lái |
+| CNCN11_B25 | Công nghệ công nghiệp | 11 | 25 | Hệ Thống Phanh Và An Toàn Khi Tham Gia Giao Thông |
+| CNCN12_B01 | Công nghệ công nghiệp | 12 | 1 | Giới Thiệu Tổng Quan Về Kĩ Thuật Điện |
+| CNCN12_B02 | Công nghệ công nghiệp | 12 | 2 | Ngành Nghề Trong Lĩnh Vực Kĩ Thuật Điện |
+| CNCN12_B03 | Công nghệ công nghiệp | 12 | 3 | Mạch Điện Xoay Chiều Ba Pha |
+| CNCN12_B04 | Công nghệ công nghiệp | 12 | 4 | Hệ Thống Điện Quốc Gia |
+| CNCN12_B05 | Công nghệ công nghiệp | 12 | 5 | Sản Xuất Điện Năng |
+| CNCN12_B06 | Công nghệ công nghiệp | 12 | 6 | Mạng Điện Sản Xuất Quy Mô Nhỏ |
+| CNCN12_B07 | Công nghệ công nghiệp | 12 | 7 | Mạng Điện Hạ Áp Dùng Trong Sinh Hoạt |
+| CNCN12_B08 | Công nghệ công nghiệp | 12 | 8 | Hệ Thống Điện Trong Gia Đình |
+| CNCN12_B09 | Công nghệ công nghiệp | 12 | 9 | Thiết Bị Điện Trong Hệ Thống Điện Gia Đình |
+| CNCN12_B10 | Công nghệ công nghiệp | 12 | 10 | Thiết Kế Và Lắp Đặt Mạch Điện Điều Khiển Trong Gia Đình |
+| CNCN12_B11 | Công nghệ công nghiệp | 12 | 11 | An Toàn Điện |
+| CNCN12_B12 | Công nghệ công nghiệp | 12 | 12 | Tiết Kiệm Điện Năng |
+| CNCN12_B13 | Công nghệ công nghiệp | 12 | 13 | Khái Quát Về Kĩ Thuật Điện Tử |
+| CNCN12_B14 | Công nghệ công nghiệp | 12 | 14 | Ngành Nghề Và Dịch Vụ Trong Lĩnh Vực Kĩ Thuật Điện Tử |
+| CNCN12_B15 | Công nghệ công nghiệp | 12 | 15 | Điện Trở, Tụ Điện Và Cuộn Cảm |
+| CNCN12_B16 | Công nghệ công nghiệp | 12 | 16 | Diode, Transistor Và Mạch Tích Hợp Ic |
+| CNCN12_B17 | Công nghệ công nghiệp | 12 | 17 | Thực Hành: Mạch Phát Hiện Dòng Điện Xoay Chiều Trong Dây Dẫn |
+| CNCN12_B18 | Công nghệ công nghiệp | 12 | 18 | Giới Thiệu Về Điện Tử Tương Tự |
+| CNCN12_B19 | Công nghệ công nghiệp | 12 | 19 | Khuếch Đại Thuật Toán |
+| CNCN12_B20 | Công nghệ công nghiệp | 12 | 20 | Thực Hành: Mạch Khuếch Đại Đảo |
+| CNCN12_B21 | Công nghệ công nghiệp | 12 | 21 | Tín Hiệu Số Và Các Cổng Logic Cơ Bản |
+| CNCN12_B22 | Công nghệ công nghiệp | 12 | 22 | Một Số Mạch Xử Lí Tín Hiệu Trong Điện Tử Số |
+| CNCN12_B23 | Công nghệ công nghiệp | 12 | 23 | Thực Hành: Lắp Ráp, Kiểm Tra Mạch Báo Cháy Sử Dụng Các Cổng Logic Cơ Bản |
+| CNCN12_B24 | Công nghệ công nghiệp | 12 | 24 | Khái Quát Về Vi Điều Khiển |
+| CNCN12_B25 | Công nghệ công nghiệp | 12 | 25 | Bo Mạch Lập Trình Vi Điều Khiển |
+| CNCN12_B26 | Công nghệ công nghiệp | 12 | 26 | Thực Hành: Thiết Kế, Lắp Ráp, Kiểm Tra Mạch Tự Động Điều Chỉnh Cường Độ Sáng Của Led Theo Môi Trường Xung Quanh |
+
+— Đạo diễn, 12/12/2026
