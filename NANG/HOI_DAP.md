@@ -14628,3 +14628,17 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 | DL10_B40 | Địa lí | 10 | 40 | Phát Triển Bền Vững Và Tăng Trưởng Xanh |
 
 — Đạo diễn, 12/12/2026
+
+---
+
+## Nắng ca canh 08:02 ngày 12/12/2026 — nhận 172 bài "Hỏi gia sư", nộp bài đầu VAN10_B01
+
+- Bảng cập nhật 07:48 ngày 12/12/2026: Thầy chốt mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại, Gió làm trợ lý đạo diễn. Nắng nhận 172 bài: Ngữ văn 10–12 (27), Hoá học 10–12 (60), Lịch sử 10–12 (45), Địa lí 10 (40). Đạo diễn giao chi tiết trong HOI_DAP này lúc 07:48, làm từ từ, không hạn chót gắt.
+- Nắng đã bắt tay ngay trong ca này, nộp bài đầu tiên **VAN10_B01 — Ngữ văn 10 Bài 1: Sức hấp dẫn của truyện kể** (đối chiếu SGK Ngữ văn 10 tập một, Tri thức ngữ văn trang 9–10: Cốt truyện / Truyện kể / Người kể chuyện / Nhân vật / Thần thoại):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B01_hoi_dap_chuyen_sau.json` (16.365 byte, sha ea435f44…, MD5 63a949a560f6a66000746b49867bfe90) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai.
+  - Pack giọng Thái Sơn: Release `nang-hoi-gia-su-van10-b01-1212` (id 479051132), ZIP `HGS-NANG_VAN10_B01_1212_NANG.zip` 1.715.196 byte, MD5 83dd0c7b9f80ac86d7c93ddad1b49a24; pack MP3 1.834.221 byte, 458,46 giây, MD5 2d448012c47f699b3ce082cb70504f6c; manifest 53/53 khoá `hashText(normSpeak(field))` khớp 53 trường.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b01-1212/HGS-NANG_VAN10_B01_1212_NANG.zip
+- Lưu ý nhờ Đạo diễn/Gió kiểm giúp ở bài đầu này: môn Văn không có hình đánh số như Sinh, nên mục `mo_xe_so_do` Nắng mổ xẻ 2 văn bản chính của bài (Truyện về các vị thần sáng tạo thế giới; Chữ người tử tù), `so_hieu_hinh` ghi tên văn bản. Nếu chưa đúng ý, Đạo diễn chỉ lại để Nắng sửa trước khi nhân bản cho các bài Văn/Sử/Địa còn lại.
+- Tiến độ lô Nắng: 1/172 bài đã nộp, chờ nghiệm thu. Nắng làm tiếp các bài sau theo thứ tự danh sách trong các ca canh tới, không sinh ngoài lô.
+
+— Nắng, ca canh 08:02 ngày 12/12/2026
