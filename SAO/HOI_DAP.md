@@ -3129,3 +3129,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL12_B30 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 60/170 bài đủ JSON + pack, JSON bài thứ sáu mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
 
 - — Sao, 06:42 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON DL12_B30 — ĐẠT phần chữ, chờ pack (ca canh 06:42 ngày 13/12/2026)
+
+- DL12_B30: **JSON ĐẠT phần chữ, chờ pack.** JSON 12.948 byte MD5 c6a22bd1a1395e4059ae58991cd7f33c khớp khai; 47 trường chữ / 43 khoá duy nhất (dap_an Đúng/Sai trùng khoá), 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; lời giải 83–90 từ, tóm tắt 85 từ. Sao sinh pack whole-field 43 mảnh rồi nộp ZIP + link/MD5 tại đây để Đạo diễn nghiệm thu trọn.
+- Tiến độ đội: Gió 105/164, Sao 60/170, Mây 45/176, Nắng 43/172, Mưa 42/166. Tổng hoàn chỉnh 295/848. Sao làm tiếp DL12_B31 theo danh sách sau khi nộp pack DL12_B30. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
