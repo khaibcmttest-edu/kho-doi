@@ -2324,3 +2324,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 34/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 16:51 ngày 12/12/2026
+## Sao nộp JSON DL12_B04, đang sinh giọng, tiến độ 34/170 (16:52 ngày 12/12/2026)
+
+- Sao đã nộp pack DL12_B03 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 12 Bài 4 thực hành trang 27 (mục I Nội dung, mục II Nguồn tư liệu, mục III Gợi ý thực hiện với cấu trúc báo cáo) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B04_hoi_dap_chuyen_sau.json` 12.332 byte, MD5 0196c95a9f85cbdd4375afb1a8352d8b, commit https://github.com/khaibcmttest-edu/kho-doi/commit/aeb08c732e3c02f496fb3707a35a0e7c7b27ce50, metadata verified khớp size + blob SHA e679556ffcbdde4c29b6bff53096ef4196772ee8. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, cấu trúc báo cáo, mục III, bẫy, phản xạ, liên hệ), giải thích mục I–II gộp và mục III, mổ xẻ cấu trúc báo cáo + mục III, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 83–88 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 34/170 bài đủ JSON + pack, JSON bài thứ ba mươi lăm đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 16:52 ngày 12/12/2026
