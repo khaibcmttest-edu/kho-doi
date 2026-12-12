@@ -1,0 +1,202 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhập tuỳ ý giá trị khoá ngoài em nhé. idNhacsi trong bannhac đã khai báo tham chiếu idNhacsi của nhacsi, giá trị hợp lệ chỉ lấy từ các giá trị có trong bảng nhacsi. HeidiSQL hỗ trợ bằng hộp danh sách mã kèm tên nhạc sĩ khi nháy đúp ô idNhacsi; còn idBannhac tự động tăng nên không nhập tay.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhập tuỳ ý khoá ngoài",
+     "giá trị hợp lệ bảng tham chiếu"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng xoá được mọi dòng ở bảng nhacsi em nhé. Khi bannhac đã có dữ liệu tham chiếu, MySQL kiểm tra và ngăn xoá dòng nhacsi mà idNhacsi đã có trong bannhac, như Văn Cao mã hai. Chọn OK xác nhận vẫn báo lỗi mất tính toàn vẹn; muốn xoá phải xử lí các bản nhạc tham chiếu trước.",
+    "tu_khoa_mo_rong": [
+     "bẫy xoá dòng được tham chiếu",
+     "lỗi mất tính toàn vẹn"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là tưởng hệ quản trị ngăn được mọi lỗi em nhé. Nó chỉ ngăn lỗi theo lôgic đã khai báo như tham chiếu khoá ngoài, không ngăn lỗi nội dung: chọn Phan Nhân hay Đỗ Nhuận cho Hà Nội niềm tin và hi vọng không sai lôgic. Nhập sai tên bản nhạc, tên người sẽ lan ra mọi danh sách kết xuất liên quan.",
+    "tu_khoa_mo_rong": [
+     "bẫy hệ quản trị ngăn mọi lỗi",
+     "lỗi nội dung tự cẩn thận"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một a thêm dữ liệu vào bảng bannhac em nhé. Chọn bannhac, chọn thẻ Dữ liệu, bảng có idBannhac, tenBannhac, idNhacsi nhưng chưa có dữ liệu, Hình 22.1. idBannhac kiểu INT, AUTO_INCREMENT nên không nhập; nháy đúp ô tenBannhac nhập tên bản nhạc, Hình 22.2. idNhacsi là khoá ngoài tham chiếu bảng nhacsi, nháy đúp ô idNhacsi chọn tên nhạc sĩ trong hộp danh sách, Hình 22.3.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Nhiệm vụ 1a. Thêm mới dữ liệu vào bảng bannhac",
+    "tu_khoa_mo_rong": [
+     "thêm mới dữ liệu bannhac",
+     "khoá ngoài idNhacsi hộp danh sách"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục b, c, d sửa và xoá dữ liệu em nhé. Sửa như Bài 21, nháy đúp ô muốn sửa, ví dụ sửa idNhacsi ở dòng số hai, Hình 22.4. Xoá dòng bannhac cũng như Bài 21. Nhưng không tuỳ tiện xoá dòng nhacsi đã được bannhac tham chiếu: MySQL ngăn chặn, ví dụ Văn Cao mã hai có bản Trường ca sông Lô, Tiến về Hà Nội, Hình 22.5 và 22.6.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Nhiệm vụ 1b, 1c, 1d. Sửa chữa, xoá dữ liệu có tham chiếu",
+    "tu_khoa_mo_rong": [
+     "sửa xoá dữ liệu tham chiếu",
+     "MySQL ngăn chặn xoá nhạc sĩ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục e và Nhiệm vụ hai em nhé. Truy xuất bannhac như nhacsi Bài 21: giảm dần theo idBannhac, theo tên bản nhạc, lấy danh sách bản nhạc của Văn Cao. Nhiệm vụ hai tìm hiểu ứng dụng Quản lí dữ liệu âm nhạc, Hình 22.7: nhập tên, chọn nhạc sĩ, chọn Nhập; tìm bằng nút Tìm; sửa bằng phím radio; xoá bằng checkbox rồi chọn Xoá.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ 1e và 2. Truy xuất dữ liệu, giao diện Quản lí dữ liệu âm nhạc",
+    "tu_khoa_mo_rong": [
+     "truy xuất dữ liệu bannhac",
+     "giao diện quản lí dữ liệu âm nhạc"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập yêu cầu cập nhật dữ liệu vào bảng banthuam và truy xuất banthuam theo các tiêu chí khác nhau em nhé. Em áp dụng thao tác bảng có tham chiếu: mã tự động tăng không nhập, nhập trường tên, chọn giá trị khoá ngoài từ hộp danh sách của bảng tham chiếu, sửa bằng nháy đúp, xoá có xác nhận và kiểm tra toàn vẹn.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "cập nhật truy xuất bảng banthuam"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng yêu cầu thực hành cập nhật và truy xuất bảng Phường/Xã trong cơ sở dữ liệu quản lí danh sách phường, xã, tỉnh, thành phố em nhé. Mỗi phường, xã tham chiếu tỉnh, thành phố của nó, nên khi nhập phải chọn đúng tỉnh, thành phố từ danh sách, và không xoá tỉnh, thành phố còn phường, xã tham chiếu.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "bảng phường xã tham chiếu tỉnh"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Giá trị hợp lệ chỉ lấy từ bảng nhacsi.",
+    "id": "TH11_B22_PX1",
+    "nhan_dinh": "Trường idNhacsi trong bảng bannhac là khoá ngoài tham chiếu đến khoá chính idNhacsi của bảng nhacsi.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. idBannhac kiểu INT, AUTO_INCREMENT tự động điền.",
+    "id": "TH11_B22_PX2",
+    "nhan_dinh": "Khi thêm bản nhạc, phải nhập tay giá trị cho trường idBannhac.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "tự động",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Hộp danh sách hiện mã kèm tên nhạc sĩ.",
+    "id": "TH11_B22_PX3",
+    "nhan_dinh": "Nháy đúp ô idNhacsi trong bảng bannhac sẽ hiện hộp danh sách tên nhạc sĩ để chọn.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. MySQL ngăn chặn để giữ tính toàn vẹn dữ liệu.",
+    "id": "TH11_B22_PX4",
+    "nhan_dinh": "Có thể tuỳ tiện xoá dòng nhạc sĩ Văn Cao ở bảng nhacsi dù bản nhạc của ông đang có trong bảng bannhac.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "ngăn chặn",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Nó chỉ ngăn lỗi theo lôgic đã khai báo.",
+    "id": "TH11_B22_PX5",
+    "nhan_dinh": "Hệ quản trị cơ sở dữ liệu ngăn chặn được cả lỗi chọn sai tên nhạc sĩ sáng tác một bản nhạc.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "lôgic",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Sửa thì nháy phím radio trên dòng đó.",
+    "id": "TH11_B22_PX6",
+    "nhan_dinh": "Trong giao diện Quản lí danh sách các bản nhạc, muốn xoá bản nhạc thì tích checkbox đầu dòng rồi chọn Xoá.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 22.3 nhập khoá ngoài em nhé. Bản nhạc Du kích sông Thao đã nhập ở tenBannhac, ô idNhacsi mở hộp danh sách gồm mã kèm tên: ba Hoàng Việt, bốn Nguyễn Tài Tuệ, năm Nguyễn Văn Thương, bảy Phan Huỳnh Điểu, sáu Phan Nhân, hai Văn Cao, một Đỗ Nhuận đang chọn. Giá trị hợp lệ chỉ lấy từ idNhacsi có trong bảng nhacsi, đảm bảo tính nhất quán dữ liệu.",
+    "so_hieu_hinh": "Hình 22.3. Nhập dữ liệu cho trường khoá ngoài",
+    "tu_khoa_mo_rong": [
+     "hình 22.3 khoá ngoài",
+     "hộp danh sách nhạc sĩ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 22.6 là lỗi xoá dữ liệu mất toàn vẹn em nhé. Hình 22.5 hỏi xác nhận xoá một dòng, chọn OK thì hộp lỗi xuất hiện, báo không xoá hay cập nhật được dòng cha vì ràng buộc khoá ngoài của bảng bannhac tham chiếu nhacsi. Lưu ý: hệ quản trị chỉ ngăn lỗi theo lôgic đã khai báo, chọn sai nhạc sĩ sáng tác vẫn phải tự cẩn thận.",
+    "so_hieu_hinh": "Hình 22.6. Thông báo lỗi xoá dữ liệu làm mất tính toàn vẹn dữ liệu",
+    "tu_khoa_mo_rong": [
+     "hình 22.6 lỗi toàn vẹn",
+     "không xoá dòng cha tham chiếu"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ thêm mới dữ liệu vào bảng bản nhạc giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1a: Thêm mới dữ liệu vào bảng bannhac",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ sửa, xoá dữ liệu có tham chiếu giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1b, 1c, 1d: Sửa, xoá dữ liệu có tham chiếu",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ truy xuất và giao diện ứng dụng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1e và 2: Truy xuất, giao diện ứng dụng",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 22.3 nhập dữ liệu khoá ngoài giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 22.3 nhập dữ liệu cho trường khoá ngoài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 22.6 thông báo lỗi xoá dữ liệu giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 22.6 thông báo lỗi xoá dữ liệu",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B22",
+ "ten_bai": "Bài 22: Thực hành cập nhật bảng dữ liệu có tham chiếu",
+ "tom_tat_sgk": "Em nhớ bốn ý chính nhé. Một, bảng bannhac có khoá ngoài idNhacsi tham chiếu khoá chính của bảng nhacsi. Hai, thêm bản nhạc chỉ nhập tenBannhac, chọn nhạc sĩ trong hộp danh sách. Ba, không xoá được nhạc sĩ đang được bản nhạc tham chiếu, MySQL ngăn chặn để giữ toàn vẹn. Bốn, giao diện ứng dụng tích hợp nhập, sửa, xoá, tìm kiếm."
+}
