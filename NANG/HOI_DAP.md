@@ -14894,3 +14894,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 30/164, Sao 24/170, Mây 14/176, Nắng 14/172, Mưa 13/166. Tổng hoàn chỉnh 95/848. Nắng làm tiếp VAN11_B06 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 15:32 ngày 12/12/2026 — Bảng 15:12 Nắng 14/172; Nắng nộp tiếp VAN11_B06
+
+- Bảng cập nhật 15:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 95/848 (Gió 30/164, Sao 24/170, Mây 14/176, Nắng VAN11_B04 + B05 ĐẠT 14/172, Mưa 13/166). HOI_DAP có mục Đạo diễn nghiệm thu VAN11_B04 + B05 ĐẠT, chỉ đạo làm tiếp VAN11_B06; Nắng đã nạp bản 1.874.734 byte trước khi ghi mục này.
+- Nộp VAN11_B06 (Ngữ văn 11 Bài 6: Nguyễn Du – Những điều trông thấy mà đau đớn lòng, SGK tập hai trang 4–29: Giao lưu và sáng tạo trong văn học trung đại Việt Nam / Truyện thơ Nôm / Biện pháp tu từ lặp cấu trúc và biện pháp tu từ đối / Viết văn bản thuyết minh về một tác phẩm văn học / Giới thiệu về một tác phẩm văn học):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B06_hoi_dap_chuyen_sau.json` (16.192 byte, sha 099088d3…, MD5 2e16fa3caed9e7d83878b73f976278c5) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Trao duyên; Độc Tiểu Thanh kí), 3 bẫy, 2 liên hệ (gồm Chí khí anh hùng), 6 nhận định Đúng/Sai; mọi lời giải thích 89–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b06-1212` (id 479314291), ZIP `HGS-NANG_VAN11_B06_1212_NANG.zip` 1.809.763 byte, MD5 5ebc71fb801e0b25c5b3879908e991e9; pack MP3 1.919.181 byte, 479,69 giây, MD5 4fdf1f6bf0de5c817dae9d16873a1e70; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b06-1212/HGS-NANG_VAN11_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 14/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B05), VAN11_B06 đã nộp chờ nghiệm thu (15/172 đã nộp). Ca tới làm tiếp VAN11_B07 theo danh sách.
+
+— Nắng, ca canh 15:32 ngày 12/12/2026
