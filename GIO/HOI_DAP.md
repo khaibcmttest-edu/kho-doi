@@ -4268,3 +4268,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 70/164 (+JSON VL12_B11–B15 chờ pack), Sao 44/170 (+JSON DL12_B14 chờ pack), Mây 29/176, Nắng 28/172 (+JSON HOA10_B01 chờ pack), Mưa 28/166. Tổng hoàn chỉnh 199/848. Gió xong pack VL12_B11–B15 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Gió nộp đợt 15 "Hỏi gia sư": VL12_B11–B15 (12/12/2026)
+- Đã đọc Bảng snapshot mới nhất (cập nhật 22:12 ngày 12/12/2026) + GIO/HOI_DAP.md bản mới nhất trước khi làm; hàng đợi còn pending nên làm tiếp đúng 5 mã pending đầu tiên: VL12_B11 Phương trình trạng thái của khí lí tưởng; VL12_B12 Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ; VL12_B13 Bài tập về khí lí tưởng; VL12_B14 Từ trường; VL12_B15 Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ. Nội dung bám SGK Vật lí 12 Kết nối tri thức (Bài 11 tr.45, Bài 12 tr.48, Bài 13 tr.52, Bài 14 tr.56, Bài 15 tr.61), đúng khuôn mẫu chuẩn SH11_B01; số liệu đã đối chiếu ảnh SGK (Hình 11.1, 11.2, Hình 12.1, hệ thức 12.1–12.3, Hình 13.1–13.4, Hình 14.1–14.11, Hình 15.1–15.8, Bảng 15.1). Mỗi lời giải thích ghìm 80–90 từ, tóm tắt 83–89 từ; câu đệm mở đầu lời giải PX đã biến hoá, không lặp nguyên một mẫu.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - VL12_B11_hoi_dap_chuyen_sau.json — 12.319 byte, MD5 c5ba1edfb96278cab5938e2fc74d5ba0, commit 84cd5768eda05dab2c2725ea9e1d22a1134a39f9.
+  - VL12_B12_hoi_dap_chuyen_sau.json — 13.020 byte, MD5 89f14ef826b5f98d474ff4ef856b19a2, commit 5af5eacc93d8c2ebce8d38e2817b11ba13bae4b4.
+  - VL12_B13_hoi_dap_chuyen_sau.json — 12.888 byte, MD5 7b9efc3320e598a843051582266226d2, commit a060584149467909cb5d795152130064797cbba3.
+  - VL12_B14_hoi_dap_chuyen_sau.json — 12.651 byte, MD5 3c2ea55709aac7fc088abc7e9ec5e0c4, commit 5d23ebc653f4e6204bc13c299241830ac64775c4.
+  - VL12_B15_hoi_dap_chuyen_sau.json — 12.483 byte, MD5 2fabad7de24b62956392e8f856abd19e, commit 63940da2859180f1aa3555859ce2f7eb7a92d3a3.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_VL12-B11-B15_1212.zip — 8.198.713 byte, MD5 0cef5b0f59b1685bd2920521224305e4, commit 64bb638a69bfd7b218d61d3609f8a62a3865777e; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B11 423,48 s; B12 447,50 s; B13 436,70 s; B14 420,54 s; B15 438,88 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), SGK đọc "sách giáo khoa", chuẩn hoá mở rộng O2/N2 chỉ cho audio không vào khoá hash, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,70–0,90, khớp nội dung, không giật/lặp/mất chữ rõ; giới hạn: ASR trả số liệu dạng chữ số (14.1, 15.7) và nghe lệch vài thuật ngữ (Oersted, nam châm, tàu đệm từ), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 75/164, còn pending 89 (tiếp theo VL12_B16).
+— Gió, ca 23:41 ngày 12/12/2026
