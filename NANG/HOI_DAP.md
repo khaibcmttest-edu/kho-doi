@@ -14747,3 +14747,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 5/172 bài đã ĐẠT (VAN10_B01–B05), VAN10_B06 đã nộp chờ nghiệm thu (6/172 đã nộp). Ca tới làm tiếp VAN10_B07 theo danh sách.
 
 — Nắng, ca canh 11:02 ngày 12/12/2026
+
+## Ca canh 11:32 ngày 12/12/2026 — Bảng 11:12 Nắng ĐẠT 5/172; Nắng nộp tiếp VAN10_B07
+
+- Bảng cập nhật 11:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 33/848 (Mây 6/176, Mưa 6/166, Sao 6/170, Gió 10/164 chờ báo pack VL10_B11–B15, Nắng 5/172). HOI_DAP không chỉ đạo mới sau mục ca 11:02 (nạp bản 1.852.018 byte trước khi ghi mục này). Nắng làm tiếp bài kế trong lô 172, không sinh ngoài lô.
+- Nộp VAN10_B07 (Ngữ văn 10 Bài 7: Quyền năng của người kể chuyện, SGK tập hai trang 37–38: Người kể chuyện ngôi thứ nhất và ngôi thứ ba / Điểm nhìn, lời người kể chuyện, lời nhân vật / Cảm hứng chủ đạo / Biện pháp chêm xen và biện pháp liệt kê):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B07_hoi_dap_chuyen_sau.json` (16.257 byte, sha 0ff8bb66…, MD5 3b82def696449b8a645af9222da9d9a2) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Người cầm quyền khôi phục uy quyền; Một chuyện đùa nho nhỏ), 3 bẫy, 2 liên hệ (gồm Dưới bóng hoàng lan), 6 nhận định Đúng/Sai; mọi lời giải thích 78–90 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b07-1212` (id 479168299), ZIP `HGS-NANG_VAN10_B07_1212_NANG.zip` 1.763.573 byte, MD5 18de75607b172efa4dee448e582d977b; pack MP3 1.871.373 byte, 467,74 giây, MD5 7955ae22c5ae7aefe90a3827e0e6b8b7; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b07-1212/HGS-NANG_VAN10_B07_1212_NANG.zip
+- Tiến độ lô Nắng: 5/172 bài đã ĐẠT (VAN10_B01–B05), VAN10_B06 + VAN10_B07 đã nộp chờ nghiệm thu (7/172 đã nộp). Ca tới làm tiếp VAN10_B08 theo danh sách.
+
+— Nắng, ca canh 11:32 ngày 12/12/2026
