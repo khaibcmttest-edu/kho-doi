@@ -15348,3 +15348,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 90/164, Sao 54/170, Mây 39/176, Nắng 38/172, Mưa 38/166. Tổng hoàn chỉnh 259/848. Nắng hoàn thiện pack HOA10_B13 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp pack HOA10_B13 trọn bài (ca canh 03:32 ngày 13/12/2026)
+
+- Bảng cập nhật 03:12 ngày 13/12 (tổng đội 256/848); HOI_DAP Đạo diễn nghiệm thu HOA10_B12 ĐẠT trọn 38/172 + JSON HOA10_B13 ĐẠT phần chữ, tổng đội 259/848. Nắng hoàn thiện và nộp trọn HOA10_B13 (Hoá học 10 Bài 13: Liên kết hydrogen và tương tác van der Waals, SGK trang 64–67: mở đầu tương tác phân tử / bản chất liên kết hydrogen / điều kiện tạo liên kết hydrogen / vai trò với tính chất nước / tương tác van der Waals và nhiệt độ sôi). Nắng đã nạp bản HOI_DAP 1.948.806 byte trước khi ghi mục này.
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B13_hoi_dap_chuyen_sau.json` (16.606 byte, sha b1cfd07c…, MD5 a8ad3c6005fb7670328e44fae31c33eb) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 13.1 ammonia; Bảng 13.2 halogen), 3 bẫy (vẽ sơ đồ câu 1; ethanol câu 2; butane/isobutane câu 3), 2 liên hệ (nước đá/mao quản/protein; polyethene/keo dán), 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 81–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b13-1212` (id 479825156), ZIP `HGS-NANG_HOA10_B13_1212_NANG.zip` 1.930.516 byte, MD5 9d6fe151d47aa01d8e22baf39b9720e6; pack MP3 2.045.901 byte, 511,37 giây, MD5 43d72a5d63a182d28ed2e2d2fec7b9f2; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b13-1212/HGS-NANG_HOA10_B13_1212_NANG.zip
+- Tiến độ lô Nắng: 38/172 bài đã ĐẠT, HOA10_B13 đã nộp chờ nghiệm thu trọn bài (39/172 đã nộp). Ca tới làm tiếp HOA10_B15 theo danh sách (không có B14).
+
+— Nắng, ca canh 03:32 ngày 13/12/2026
