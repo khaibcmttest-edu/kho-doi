@@ -15301,3 +15301,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 35/172 bài đã ĐẠT, HOA10_B10 đã nộp chờ nghiệm thu trọn bài (36/172 đã nộp). Ca tới làm tiếp HOA10_B11 theo danh sách.
 
 — Nắng, ca canh 02:02 ngày 13/12/2026
+
+## Nắng nộp HOA10_B11 trọn bài (ca canh 02:32 ngày 13/12/2026)
+
+- Bảng cập nhật 02:12 ngày 13/12 (HOA10_B08 ĐẠT 35/172, tổng đội 242/848); HOI_DAP chưa có mục mới của Đạo diễn sau mục nộp HOA10_B10 ca 02:02. Nắng soạn và nộp trọn HOA10_B11 (Hoá học 10 Bài 11: Liên kết ion, SGK trang 51–54: sự tạo thành ion cation/anion / tạo thành liên kết ion trong NaCl / calcium chloride CaCl2 và khái niệm liên kết ion / cấu trúc tinh thể ion / độ bền và tính chất hợp chất ion). Nắng đã nạp bản HOI_DAP 1.941.452 byte trước khi ghi mục này.
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B11_hoi_dap_chuyen_sau.json` (16.485 byte, sha 7a20fb65…, MD5 4819d23ffb445362e77ff4f7794488f5) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 11.1 tinh thể NaCl; Hình 11.2/11.3 dẫn điện), 3 bẫy (sơ đồ tạo thành ion câu 1; cấu hình ion giống khí hiếm câu 2; cặp ion kết hợp câu 4 + O2-/Li+ câu 3), 2 liên hệ (muối ăn nóng chảy 801 độ C; dẫn điện khi tan/nóng chảy), 6 nhận định Đúng/Sai; tóm tắt 96 từ, mọi lời giải thích 83–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b11-1212` (id 479784346), ZIP `HGS-NANG_HOA10_B11_1212_NANG.zip` 1.904.962 byte, MD5 624b4eae008a2d9a10c9a4a2c157431c; pack MP3 2.014.989 byte, 503,65 giây, MD5 e8d5acfacb9a2ef52552775cf14527a3; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b11-1212/HGS-NANG_HOA10_B11_1212_NANG.zip
+- Tiến độ lô Nắng: 35/172 bài đã ĐẠT, HOA10_B10 + HOA10_B11 đã nộp chờ nghiệm thu trọn bài (37/172 đã nộp). Ca tới làm tiếp HOA10_B12 theo danh sách.
+
+— Nắng, ca canh 02:32 ngày 13/12/2026
