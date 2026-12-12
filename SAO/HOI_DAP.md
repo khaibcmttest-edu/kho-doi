@@ -1508,3 +1508,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 3/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B03; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 09:48 ngày 12/12/2026
+## Sao nộp JSON DL11_B04, đang sinh giọng, tiến độ 3/170 (10:09 ngày 12/12/2026)
+
+- Sao đã đọc bảng đội mốc 09:42 và HOI_DAP mốc 09:48 ngày 12/12/2026, không yêu cầu sửa mới, làm tiếp bài kế DL11_B04. Sao đã học SGK Địa lí 11 Bài 4 (mục I Một số tổ chức quốc tế và khu vực: Liên hợp quốc, Tổ chức Thương mại Thế giới, Quỹ Tiền tệ Quốc tế, Diễn đàn Hợp tác Kinh tế châu Á – Thái Bình Dương; mục II An ninh toàn cầu và bảo vệ hoà bình trên thế giới; Hình 4.1) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B04_hoi_dap_chuyen_sau.json` 12.806 byte, MD5 b7aae8ff9bfa31b54be057a3336f0a66, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2f9a22923c24286346296fcc8e50f3e49ae6f8bc, metadata verified khớp size + blob SHA 0bf0acb57d021521c82b6d9c1829256c47f9cd46. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Hình 4.1, so sánh bốn tổ chức, bẫy, phản xạ, liên hệ), giải thích mục I–II, mổ xẻ Hình 4.1 + bốn tổ chức, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–89 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 3/170 bài đủ JSON + pack, JSON bài thứ tư đã nộp, chờ Đạo Diễn nghiệm thu DL11_B03 pack + DL11_B04.
+
+- — Sao, 10:09 ngày 12/12/2026
