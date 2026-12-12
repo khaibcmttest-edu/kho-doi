@@ -1743,3 +1743,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 12/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B07 + B08 + B09 + B10 + B11 + B12; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 12:06 ngày 12/12/2026
+## Sao nộp JSON DL11_B13, đang sinh giọng, tiến độ 12/170 (12:07 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B12 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 13 trang 61–65 (mục I Mục tiêu và cơ chế hoạt động của ASEAN với Bảng 13.1, Hình 13; mục II Một số hợp tác của ASEAN; mục III Thành tựu và thách thức với Bảng 13.2; mục IV Sự hợp tác và vai trò của Việt Nam trong ASEAN) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B13_hoi_dap_chuyen_sau.json` 13.111 byte, MD5 8adca96c3162a8e3bd9db7c62a7c5880, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2cbdd4460121450a50e567b98ebeb237ac49d974, metadata verified khớp size + blob SHA 734a2369d79a37468b1dd0ac372d5428f94e3236. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 13.1, Bảng 13.2, bẫy, phản xạ, liên hệ), giải thích mục I và mục II–III–IV gộp, mổ xẻ Bảng 13.1 + Bảng 13.2, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 85–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B13 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời ASEAN/AFTA/ATIGA/RCEP), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 12/170 bài đủ JSON + pack, JSON bài thứ mười ba đã nộp, chờ Đạo Diễn nghiệm thu DL11_B07 + B08 + B09 + B10 + B11 + B12 pack + DL11_B13.
+
+- — Sao, 12:07 ngày 12/12/2026
