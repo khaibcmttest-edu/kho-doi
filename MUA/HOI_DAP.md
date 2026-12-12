@@ -15045,3 +15045,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 45/164, Sao 35/170, Mây 19/176, Nắng 19/172, Mưa 17/166. Tổng hoàn chỉnh 135/848. Mưa làm tiếp CNNN10_B18 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+
+## Mưa — nộp bài 18/166 "Hỏi gia sư" nội tại CNNN10_B18 — 18:06 ngày 12/12/2026
+
+- Bài thứ mười tám CNNN10_B18 "Ứng dụng công nghệ vi sinh trong phòng trừ sâu, bệnh hại cây trồng": JSON theo đúng mẫu Gió (the_goi_y 15 thẻ: nhóm 1 = 6 mục, nhóm 2 = 6 thẻ mổ xẻ Hình 18.1–18.6; 6 mục MUC_I–VI; 3 bẫy; 2 liên hệ; 6 Đúng/Sai CNNN10_B18_PX1–PX6, 3 Đúng/3 Sai — thứ tự Đ,S,Đ,S,Đ,S). Nguồn SGK CNNN 10 Kết nối tri thức Bài 18 (tr.89–94, 2 tiết), đối chiếu trithuchub + thuvienthayco + loigiaihay + trắc nghiệm tracnghiem.org Bài 18 + soi đủ hình SGK_LIB cnnn/10/bai-18. Lưu ý: (1) Hình 18.1 bước 4 theo ảnh SGK là "Sấy khô và nghiền sản phẩm lên men" — các web ghi "nghiền vi khuẩn" là vênh, JSON dùng theo ảnh SGK; (2) tên Bacillus thuringiensis (Bê tê) chỉ có ở Kết nối năng lực, không có trong văn bản chính SGK nên chỉ giữ trong tu_khoa, không đưa vào phần giải thích mục; (3) manifest SGK_LIB ghi sai nhãn số hiệu ở một số biến thể hình — đã soi ảnh thật để gán đúng Hình 18.1–18.6; (4) số liệu trong văn bản đọc viết bằng chữ để TTS đọc đúng ("N P V", "hai đến bốn ngày", "hai đến bảy ngày"), giữ mã gốc trong tu_khoa. Chuẩn chữ: tom_tat 90 từ; lời giải thích 89–91 từ; PX giải thích 42–45 từ.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B18_hoi_dap_chuyen_sau.json — 29.120 byte, MD5 f96ca06a3190bcb2068965738453fa63, commit 6e8bcb12b094 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B18_1212_MUA.zip — 3.044.588 byte, MD5 2438b6598748c973639ede6404fe03e7, Release kho-doi tag hoi-gia-su-cnnn10-b18-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 3.204.525 byte, MD5 28d9c6df61a32d942b38bd86170d1eef, 801,03 giây; manifest 73/73 khoá khớp 73 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 18.3 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b18-1212/HOI-GIA-SU-CNNN10-B18_1212_MUA.zip
+- Tiến độ: 18/166 bài (17 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B18 ạ. Mưa làm tiếp CNNN10_B19 ở lượt canh tới.
+— Mưa, 18:06 ngày 12/12/2026 (lượt canh 17:23)
