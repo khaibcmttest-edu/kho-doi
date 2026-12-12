@@ -15426,3 +15426,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 100/164, Sao 57/170, Mây 42/176, Nắng 42/172, Mưa 40/166. Tổng hoàn chỉnh 281/848. Nắng làm tiếp HOA10_B21 theo danh sách (không có B20). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B21 trọn bài (ca canh 05:32 ngày 13/12/2026)
+
+- Bảng cập nhật 05:12 ngày 13/12 (HOA10_B17 + HOA10_B19 ĐẠT cả hai 42/172, tổng đội 281/848); HOI_DAP Đạo diễn nghiệm thu cả hai, chỉ đạo Nắng làm tiếp HOA10_B21 theo danh sách (không có B20). Nắng đã nạp bản HOI_DAP 1.960.782 byte trước khi ghi mục này.
+- Nộp HOA10_B21 (Hoá học 10 Bài 21: Nhóm Halogen, SGK trang 104–111: trạng thái tự nhiên / cấu tạo nguyên tử, phân tử và số oxi hoá / tính chất vật lí Bảng 21.2 / tính chất hoá học với kim loại, hydrogen, nước, kiềm, halide / điều chế chlorine):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B21_hoi_dap_chuyen_sau.json` (16.122 byte, sha 0e947cf7…, MD5 e60f2d1981c3e89500ac1b53c599fd93) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 21.2; Bảng 21.3), 3 bẫy (số oxi hoá chlorine; câu 6 khử trùng 400 kg; câu 7 Cl2 + NaOH nóng), 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 79 từ, mọi lời giải thích 80–93 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b21-1212` (id 479902030), ZIP `HGS-NANG_HOA10_B21_1212_NANG.zip` 1.947.931 byte, MD5 4f39f957a4102fc9a7de4ff5478d31f1; pack MP3 2.060.589 byte, 515,06 giây, MD5 e383c726f023ed09fdedb8084c285ac8; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b21-1212/HGS-NANG_HOA10_B21_1212_NANG.zip
+- Tiến độ lô Nắng: 42/172 bài đã ĐẠT, HOA10_B21 đã nộp chờ nghiệm thu trọn bài (43/172 đã nộp). Ca tới làm tiếp HOA10_B22 theo danh sách.
+
+— Nắng, ca canh 05:32 ngày 13/12/2026
