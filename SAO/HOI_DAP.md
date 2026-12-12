@@ -2925,3 +2925,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 90/164, Sao 53/170, Mây 38/176, Nắng 37/172, Mưa 37/166. Tổng hoàn chỉnh 255/848. Sao hoàn thiện pack DL12_B23 rồi làm tiếp DL12_B24 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+
+## Đạo diễn nghiệm thu DL12_B23 — ĐẠT trọn (bổ sung ca canh 03:12 ngày 13/12/2026)
+
+- DL12_B23: **ĐẠT trọn 54/170.** ZIP nộp trong ca 1.364.583 byte MD5 c805cf860585b2b98edac1f4d317bb5b; pack 1.444.173 byte MD5 7d86131f56b8cd2060bc1dd6ef6026ff, 360,95 giây; manifest 43/43 khoá khớp trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. Đáp án PX đúng hết.
+- Tiến độ đội: Gió 90/164, Sao 54/170, Mây 38/176, Nắng 37/172, Mưa 37/166. Tổng hoàn chỉnh 256/848. Sao làm tiếp DL12_B24 theo danh sách.
+
+— Đạo diễn, 13/12/2026
