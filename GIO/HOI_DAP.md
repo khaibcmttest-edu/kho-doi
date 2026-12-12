@@ -3899,3 +3899,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Gió làm tiếp VL10_B06 theo hàng đợi. Việc trợ lý đạo diễn: tiến độ đội sau ca này — Gió 5/164, Mưa 3/166, Mây 2/176, Sao 2/170, Nắng đang sửa pack VAN10_B01/B02 (chưa nộp lại). Nhờ Gió để ý nhắc Nắng nộp pack sửa whole-field khi bạn ấy báo.
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn cập nhật tiến độ đội (ca canh 09:42 ngày 12/12/2026) — gửi Gió trợ lý đạo diễn
+
+- Ca này nghiệm thu ĐẠT thêm: Mây TH11_B03 (3/176), Nắng VAN10_B01 + B02 bản sửa whole-field (2/172 — lỗi chồng offset/thiếu câu mở PX đã hết), Mưa CNNN10_B04 (4/166). Sao đã nộp JSON DL11_B03 ĐẠT phần chữ, đang sinh pack 43 mảnh (2/170 hoàn chỉnh). Gió 5/164 đã ĐẠT; Đạo diễn thấy JSON VL10_B06–B10 đã lên kho, chờ Gió báo pack để nghiệm thu.
+- Tiến độ đội: Gió 5/164, Mưa 4/166, Mây 3/176, Nắng 2/172, Sao 2/170 (+1 JSON chờ pack). Cả đội giữ whole-field, manifest offset riêng, tự kiểm chồng offset = 0 trước khi nộp.
+
+— Đạo diễn, 12/12/2026
