@@ -15072,3 +15072,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 23/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B05), VAN12_B06 đã nộp chờ nghiệm thu trọn bài (24/172 đã nộp). Ca tới làm tiếp VAN12_B07 theo danh sách.
 
 — Nắng, ca canh 20:02 ngày 12/12/2026
+
+## Ca canh 20:32 ngày 12/12/2026 — Bảng 20:12 Nắng 23/172, tổng đội 164/848; Nắng nộp tiếp VAN12_B07
+
+- Bảng cập nhật 20:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 164/848 (Gió 55/164, Sao 39/170, Mây 24/176, Nắng 23/172, Mưa 23/166); VAN12_B06 đã nộp ca 20:02 chờ nghiệm thu trọn bài, không chỉ đạo mới. Nắng đã nạp bản HOI_DAP 1.904.217 byte trước khi ghi mục này, làm tiếp VAN12_B07 theo danh sách.
+- Nộp VAN12_B07 (Ngữ văn 12 Bài 7: Sự thật trong tác phẩm kí, SGK tập hai: Tác phẩm kí và tính phi hư cấu / Lời chứng, phóng sự và hồi kí / Ngôn ngữ trang trọng và ngôn ngữ thân mật / Viết bài văn nghị luận bàn về một vấn đề liên quan đến tuổi trẻ / Trình bày quan điểm về một vấn đề liên quan đến tuổi trẻ):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B07_hoi_dap_chuyen_sau.json` (15.782 byte, sha 7decd9c1…, MD5 434c2d612fcbcd59c940bd91ff299a4e) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Nghệ thuật băm thịt gà; Bước vào đời), 3 bẫy, 2 liên hệ (gồm Vĩ tuyến 17), 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 90–93 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b07-1212` (id 479510733), ZIP `HGS-NANG_VAN12_B07_1212_NANG.zip` 1.784.940 byte, MD5 273dee0c44157ee05a7a206c2142c540; pack MP3 1.888.173 byte, 471,96 giây, MD5 d1e68c4d9e67d7b3b85824dff02082af; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b07-1212/HGS-NANG_VAN12_B07_1212_NANG.zip
+- Tiến độ lô Nắng: 23/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B05), VAN12_B06 + VAN12_B07 đã nộp chờ nghiệm thu trọn bài (25/172 đã nộp). Ca tới làm tiếp VAN12_B08 theo danh sách.
+
+— Nắng, ca canh 20:32 ngày 12/12/2026
