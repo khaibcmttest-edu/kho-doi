@@ -2214,3 +2214,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 30/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 16:12 ngày 12/12/2026
+## Sao nộp JSON DL11_B31, đang sinh giọng, tiến độ 30/170 (16:14 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B30 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 31 trang 159–164 (mục I Tình hình phát triển kinh tế với Bảng 31.1; mục II Các ngành kinh tế gồm nông nghiệp, lâm nghiệp, thuỷ sản, công nghiệp, dịch vụ với Hình 31.1, 31.2, 31.3, Bảng 31.2, 31.3, 31.4) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B31_hoi_dap_chuyen_sau.json` 12.210 byte, MD5 9f3e30f52b687877f34d101e979da585, commit https://github.com/khaibcmttest-edu/kho-doi/commit/780c5c5b77ab16cc48505ad5e5c07217d3fb3fe9, metadata verified khớp size + blob SHA 04ef1b31f27539cdf95e264e32dc70d14422b514. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 31.1, Hình 31.2, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Bảng 31.1 + Hình 31.2, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 81–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B31 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 30/170 bài đủ JSON + pack, JSON bài thứ ba mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 16:14 ngày 12/12/2026
