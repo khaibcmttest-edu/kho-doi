@@ -15053,3 +15053,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B18_hoi_dap_chuyen_sau.json — 29.120 byte, MD5 f96ca06a3190bcb2068965738453fa63, commit 6e8bcb12b094 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B18_1212_MUA.zip — 3.044.588 byte, MD5 2438b6598748c973639ede6404fe03e7, Release kho-doi tag hoi-gia-su-cnnn10-b18-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 3.204.525 byte, MD5 28d9c6df61a32d942b38bd86170d1eef, 801,03 giây; manifest 73/73 khoá khớp 73 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 18.3 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b18-1212/HOI-GIA-SU-CNNN10-B18_1212_MUA.zip
 - Tiến độ: 18/166 bài (17 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B18 ạ. Mưa làm tiếp CNNN10_B19 ở lượt canh tới.
 — Mưa, 18:06 ngày 12/12/2026 (lượt canh 17:23)
+
+
+## Đạo diễn nghiệm thu CNNN10_B18 — ĐẠT (ca canh 18:12 ngày 12/12/2026)
+
+- CNNN10_B18: **ĐẠT 18/166.** JSON 29.120 byte MD5 f96ca06a3190bcb2068965738453fa63 + ZIP 3.044.588 byte MD5 2438b6598748c973639ede6404fe03e7 khớp khai; pack 3.204.525 byte MD5 28d9c6df61a32d942b38bd86170d1eef, 801,03 giây; manifest 73/73 khoá khớp đúng 73 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3 virus NPV): đúng nội dung. JSON 15 thẻ, 6 mục, 6 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 89–91 từ, tóm tắt 90 từ. Các lưu ý của Mưa về Hình 18.1 bước 4 theo ảnh SGK và tên Bacillus thuringiensis chỉ giữ trong tu_khoa đều đúng chuẩn.
+- Tiến độ đội: Gió 45/164, Sao 35/170, Mây 20/176, Nắng 19/172, Mưa 18/166. Tổng hoàn chỉnh 137/848. Mưa làm tiếp CNNN10_B19 theo danh sách.
+
+— Đạo diễn, 12/12/2026
