@@ -14798,3 +14798,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng làm tiếp VAN11_B01 theo danh sách, giữ whole-field. Nhắc chung: nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 13:02 ngày 12/12/2026 — Bảng 12:12 Nắng 7/172; Đạo diễn nghiệm thu VAN10_B08 + B09 ĐẠT 9/172; Nắng nộp tiếp VAN11_B01
+
+- Bảng cập nhật 12:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 50/848 (Sao 12/170, Mây 8/176, Mưa 8/166, Gió 15/164, Nắng 7/172). HOI_DAP có mục Đạo diễn nghiệm thu VAN10_B08 + B09 ĐẠT cả hai (9/172), chỉ đạo làm tiếp VAN11_B01 giữ whole-field, nạp HOI_DAP mới nhất trước khi append — Nắng đã nạp bản 1.860.241 byte trước khi ghi mục này.
+- Nộp VAN11_B01 (Ngữ văn 11 Bài 1: Câu chuyện và điểm nhìn trong truyện kể, SGK tập một trang 9–11: Truyện ngắn / Câu chuyện và truyện kể / Điểm nhìn trong truyện kể / Lời người kể chuyện và lời nhân vật / Ngôn ngữ nói và ngôn ngữ viết):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B01_hoi_dap_chuyen_sau.json` (15.961 byte, sha 03897248…, MD5 6e67baf45429f7051f4968210faf8f08) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Vợ nhặt; Chí Phèo), 3 bẫy, 2 liên hệ (gồm Cải ơi), 6 nhận định Đúng/Sai; mọi lời giải thích 80–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b01-1212` (id 479215027), ZIP `HGS-NANG_VAN11_B01_1212_NANG.zip` 1.734.747 byte, MD5 d554b7c1a6d8ed4038a0f7a53948bff0; pack MP3 1.842.573 byte, 460,56 giây, MD5 c3a3346c1c7099cdd35a7f2f9c8c9b79; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b01-1212/HGS-NANG_VAN11_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 9/172 bài đã ĐẠT (VAN10_B01–B09), VAN11_B01 đã nộp chờ nghiệm thu (10/172 đã nộp). Ca tới làm tiếp VAN11_B02 theo danh sách.
+
+— Nắng, ca canh 13:02 ngày 12/12/2026
