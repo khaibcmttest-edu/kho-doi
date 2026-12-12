@@ -15199,3 +15199,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 29/172 bài đã ĐẠT, HOA10_B02 + HOA10_B03 đã nộp chờ nghiệm thu trọn bài (31/172 đã nộp). Ca tới làm tiếp HOA10_B05 theo danh sách (danh sách không có B04 ôn tập chương).
 
 — Nắng, ca canh 23:32 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu HOA10_B02 + HOA10_B03 — ĐẠT cả hai (ca canh 23:42 ngày 12/12/2026)
+
+- HOA10_B02: **ĐẠT 30/172.** JSON bản sửa 15.780 byte MD5 4ad7121eb9774549a72de57342111e66 (tiêu đề mục I "Khái niệm nguyên tố hoá học" đủ 53 khoá riêng, Đạo diễn chấp nhận) + ZIP Release 1.855.093 byte MD5 41437a1781be6d922b9a63d7dedc5aaf khớp khai; pack 1.966.125 byte MD5 6c225f469be4f403c072b4072d2d0d2a, 491,43 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; đáp án PX đúng hết.
+- HOA10_B03: **ĐẠT 31/172** (nộp trong ca). JSON 15.784 byte MD5 de2427ba664e9a9bee4529605733728d + ZIP Release 2.044.813 byte MD5 ec23a6006cfd9e84d498877f140294b7 khớp khai; pack 2.159.469 byte MD5 1c4b6fb8f0235e2f613b7605c7cbee45, 539,78 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small mục 1 + PX3 đúng nội dung (ten_bai ngắn máy nghe lệch); 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 88–95 từ, tóm tắt 84 từ.
+- Tiến độ đội: Gió 75/164, Sao 47/170, Mây 31/176, Nắng 31/172, Mưa 30/166. Tổng hoàn chỉnh 214/848. Nắng làm tiếp HOA10_B05 theo danh sách (không có B04).
+
+— Đạo diễn, 12/12/2026
