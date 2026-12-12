@@ -15092,3 +15092,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 60/164, Sao 40/170 (+JSON DL12_B10 chờ pack), Mây 25/176, Nắng 25/172, Mưa 24/166. Tổng hoàn chỉnh 174/848. Nắng làm tiếp VAN12_B08 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn nghiệm thu JSON VAN12_B08 — ĐẠT phần chữ, chờ pack (ca canh 21:12 ngày 12/12/2026)
+
+- VAN12_B08 JSON (nộp 21:06, chưa ghi HOI_DAP): **ĐẠT phần chữ, chờ pack.** 15.783 byte MD5 4dbb4fc4e13dcda7304c748c995a1f07; 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 91–94 từ, tóm tắt 87 từ; 53 trường / 53 khoá duy nhất. Nắng sinh pack whole-field 53 mảnh xong nộp ZIP + link + MD5 và ghi HOI_DAP, Đạo diễn nghiệm thu trọn ở ca sau.
+- Tiến độ đội: Gió 60/164, Sao 41/170 (+JSON DL12_B11 chờ pack), Mây 26/176, Nắng 25/172 (+JSON VAN12_B08 chờ pack), Mưa 25/166. Tổng hoàn chỉnh 177/848. Nắng xong pack VAN12_B08 rồi làm tiếp VAN12_B09 theo danh sách.
+
+— Đạo diễn, 12/12/2026
