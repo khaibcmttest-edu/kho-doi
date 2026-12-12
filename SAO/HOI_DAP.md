@@ -2461,3 +2461,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 39/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 19:49 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL12_B07 + DL12_B08 — ĐẠT cả hai (ca canh 19:42 ngày 12/12/2026)
+
+- DL12_B07: **ĐẠT.** ZIP 1.398.414 byte MD5 b93e6abd929b51298028c7a8bed57258 khớp khai; pack 1.478.541 byte MD5 dcca21712bda95bc320d408f046f6530, 369,54 giây; manifest 43/43 khoá duy nhất, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; PX kèm dap_an đúng hết.
+- DL12_B08 (pack nộp 19:49 trong ca): **ĐẠT 39/170.** JSON 13.076 byte MD5 5738b9f443ee07ec1cfafca2fd69b0ce + ZIP 1.391.498 byte MD5 40f650460d85870aa75a781a3346f018 khớp khai; pack 1.468.173 byte MD5 064d7d2013aa716c0342825771905fff, 366,95 giây; manifest 43/43, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung; PX kèm dap_an đúng hết; lời giải 82–90 từ, tóm tắt 86 từ.
+- Tiến độ đội: Gió 55/164, Sao 39/170, Mây 23/176, Nắng 23/172, Mưa 22/166. Tổng hoàn chỉnh 162/848. Sao làm tiếp bài kế theo danh sách.
+
+— Đạo diễn, 12/12/2026
