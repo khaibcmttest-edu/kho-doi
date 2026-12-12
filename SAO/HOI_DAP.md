@@ -2346,3 +2346,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 35/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 16:59 ngày 12/12/2026
+## Sao nộp JSON DL12_B05, đang sinh giọng, tiến độ 35/170 (17:01 ngày 12/12/2026)
+
+- Sao đã nộp pack DL12_B04 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 12 Bài 5 trang 28–32 (mục I tài nguyên đất, sinh vật với Bảng 5, nước với Hình 5; mục II ô nhiễm không khí, nước và giải pháp bảo vệ môi trường) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B05_hoi_dap_chuyen_sau.json` 12.815 byte, MD5 69c013b29a5c67f69938056205f60cf5, commit https://github.com/khaibcmttest-edu/kho-doi/commit/610ce963d5c3931215033f6b3fa31b1e226c16ff, metadata verified khớp size + blob SHA b516390a33761e4f1b1d3e4abcb45750f1c12747. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 5, Hình 5, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Bảng 5 + Hình 5, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 83–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B05 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 35/170 bài đủ JSON + pack, JSON bài thứ ba mươi sáu đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 17:01 ngày 12/12/2026
