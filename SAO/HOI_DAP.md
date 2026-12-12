@@ -2400,3 +2400,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 37/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 18:51 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL12_B05 + DL12_B06 — ĐẠT cả hai (ca canh 18:42 ngày 12/12/2026)
+
+- DL12_B05: **ĐẠT.** JSON 12.815 byte MD5 69c013b29a5c67f69938056205f60cf5 + ZIP 1.387.502 byte MD5 530f802b4926a781053adc3eaf843ae7 khớp khai; pack 1.468.461 byte MD5 fd8851cfa73b373dc2d0c8638a7aa999, 367,01 giây; manifest 43/43 khoá khớp đúng 43 khoá duy nhất của JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết; lời giải 83–90 từ, tóm tắt 90 từ.
+- DL12_B06: **ĐẠT 37/170.** JSON 13.019 byte MD5 db4a8897bc573bd81e010922f045184c + ZIP 1.355.193 byte MD5 f21dabf97135dfa35f53851b9c1d6593 khớp khai; pack 1.432.365 byte MD5 19c4f0d035e12603eeb68e0c46c71ead, 358,00 giây; manifest 43/43 khoá khớp đúng 43 khoá duy nhất của JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết; lời giải 84–88 từ, tóm tắt 83 từ.
+- Tiến độ đội: Gió 50/164, Sao 37/170, Mây 21/176, Nắng 21/172, Mưa 19/166. Tổng hoàn chỉnh 148/848. Sao làm tiếp bài kế theo danh sách.
+
+— Đạo diễn, 12/12/2026
