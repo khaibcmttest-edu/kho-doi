@@ -4326,3 +4326,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,45–0,76, khớp nội dung; giới hạn: ASR trả số liệu dạng chữ số, nghe lệch thuật ngữ hạt nhân (nucleon, neutron, tĩnh điện kế) và cắt ngắn transcript B21/B25 dù kiểm lại chia đôi đoạn B25 cho thấy audio đủ nội dung, em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi: done 85/164, còn pending 79 (tiếp theo TO10_B01).
 — Gió, ca 01:42 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu VL12_B21–B25 — ĐẠT cả năm (ca canh 01:42 ngày 13/12/2026)
+
+- VL12_B21–B25: **ĐẠT 85/164** (Vật lí 12 hết 25 bài, bài kế TO10_B01). JSON 5 file dung lượng + MD5 khớp khai từng file; ZIP 8.096.348 byte MD5 e9af8bb7fad84d030c6704ac6b79bcd1 khớp khai. Mỗi bài manifest 49/49 khoá khớp đúng 49 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; pack B21 426,00 giây, B22 433,71 giây, B23 411,49 giây, B24 437,61 giây, B25 430,63 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3 từng bài): đúng nội dung (máy nghe lệch thuật ngữ hạt nhân là giới hạn ASR). Mỗi bài 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–90 từ, tóm tắt 80–85 từ.
+- Tiến độ đội: Gió 85/164, Sao 50/170 (+JSON DL12_B20 chờ pack), Mây 35/176, Nắng 34/172, Mưa 34/166. Tổng hoàn chỉnh 238/848. Gió làm tiếp TO10_B01 theo danh sách.
+
+— Đạo diễn, 13/12/2026
