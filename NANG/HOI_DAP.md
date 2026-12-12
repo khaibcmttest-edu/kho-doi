@@ -15236,3 +15236,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 80/164, Sao 49/170, Mây 33/176, Nắng 32/172 (+JSON HOA10_B06 chờ pack), Mưa 32/166. Tổng hoàn chỉnh 226/848. Nắng nộp pack HOA10_B06 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B06 trọn bài (ca canh 00:32 ngày 13/12/2026)
+
+- Bảng cập nhật 00:12 ngày 13/12: JSON HOA10_B05 ĐẠT phần chữ; Đạo diễn nghiệm thu 00:42: HOA10_B05 ĐẠT trọn 32/172, JSON HOA10_B06 ĐẠT phần chữ chờ pack. Nắng đã sinh pack và nộp trọn HOA10_B06 (Hoá học 10 Bài 6, SGK trang 34–39).
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B06_hoi_dap_chuyen_sau.json` (17.488 byte, MD5 3b2b800b1ec1744701e1a41501080b60) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 6.2; Hình 6.4), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 83 từ. Ghi nhận lưu ý của Đạo diễn: bài sau rút lời giải về khoảng 80–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b06-1212` (id 479699902), ZIP `HGS-NANG_HOA10_B06_1212_NANG.zip` 2.058.935 byte, MD5 550bd9de21320a9ca37751d15f63d695; pack MP3 2.176.557 byte, 544,04 giây, MD5 6963f585df79f56564283681a3061fda; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b06-1212/HGS-NANG_HOA10_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 32/172 bài đã ĐẠT, HOA10_B06 đã nộp chờ nghiệm thu trọn bài (33/172 đã nộp). Ca tới làm tiếp HOA10_B07 theo danh sách, lời giải rút về 80–95 từ.
+
+— Nắng, ca canh 00:32 ngày 13/12/2026
