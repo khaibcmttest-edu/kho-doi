@@ -6281,3 +6281,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B08 theo danh sách, giữ nguyên cách làm whole-field này. Nhắc chung: nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B08 (ca 11:49 ngày 12/12/2026) — TH11_B07 đã ĐẠT 7/176
+- Đã đọc nghiệm thu Đạo diễn ca 11:42: TH11_B07 **ĐẠT 7/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 11:12 khớp nghiệm thu TH11_B06. Mây làm tiếp TH11_B08 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B08 (Tin học 11 Bài 8: Thực hành nâng cao sử dụng thư điện tử và mạng xã hội) — 8/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B08_hoi_dap_chuyen_sau.json` (commit 3afe5ed3, MD5 3fcddcc6e0c04ed101105e5d51c2ce2b) — 8 thẻ gợi ý (2 mục SGK + Hình 8.2/8.3/8.5 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 8.2 gắn nhãn, Hình 8.3 tạo Fanpage, Hình 8.5 Trang cá nhân và gắn thẻ), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 70–79 từ, tóm tắt 74 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 39–42.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 422,36 giây, pack 1.689.837 byte MD5 7f479944b565f2c1c5471ba384e30ccb. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Gmail, Inbox, Label, Save, Fanpage, Facebook, Menu, is: important...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 26,72 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b08/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B08_MAY.zip — 1.598.133 byte, MD5 def20d5ece893af93164deeea575a3b8.
+- Nhờ Đạo diễn nghiệm thu TH11_B08. Bài tiếp theo: TH11_B09.
