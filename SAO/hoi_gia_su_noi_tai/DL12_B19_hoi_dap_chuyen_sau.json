@@ -1,0 +1,206 @@
+{
+  "ma_bai": "DL12_B19",
+  "ten_bai": "Bài 19: Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp",
+  "tom_tat_sgk": "Em nhớ bài thực hành có hai nội dung nhé. Nội dung một vẽ biểu đồ giá trị sản xuất công nghiệp giai đoạn hai nghìn mười đến hai nghìn hai mươi bốn theo bảng mười chín, nhận xét và giải thích sự thay đổi quy mô. Nội dung hai dựa vào bảng mười sáu chấm một, nhận xét và giải thích chuyển dịch cơ cấu ngành công nghiệp. Em chọn dạng biểu đồ thích hợp, nêu số liệu, xu hướng, nguyên nhân rõ ràng.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Nội dung thực hành",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một nội dung thực hành giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Gợi ý thực hiện",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai gợi ý thực hiện giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Phân biệt nhận xét quy mô và chuyển dịch cơ cấu",
+        "cau_hoi_kich_hoat": "Thầy phân biệt nhận xét quy mô và chuyển dịch cơ cấu giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 19: Giá trị sản xuất ngành công nghiệp 2010 – 2024",
+        "cau_hoi_kich_hoat": "Thầy giải thích bảng mười chín giá trị sản xuất công nghiệp giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "I. Nội dung 1: Vẽ biểu đồ, nhận xét quy mô công nghiệp",
+        "tu_khoa_mo_rong": [
+          "bảng mười chín bốn mốc năm",
+          "giá trị sản xuất tăng liên tục",
+          "nhận xét và giải thích quy mô"
+        ],
+        "loi_giai_thich_thai_son": "Nội dung một là vẽ biểu đồ giá trị sản xuất công nghiệp nước ta giai đoạn hai nghìn mười đến hai nghìn hai mươi bốn em nhé. Bảng mười chín cho bốn mốc: ba nghìn không trăm bốn mươi lăm phẩy sáu; sáu nghìn tám trăm mười bảy phẩy ba; mười một nghìn tám trăm tám mươi phẩy bốn; mười sáu nghìn chín trăm hai mươi chín phẩy bảy nghìn tỉ đồng. Em nhận xét quy mô tăng liên tục, giải thích nguyên nhân."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "I. Nội dung 2: Nhận xét chuyển dịch cơ cấu công nghiệp",
+        "tu_khoa_mo_rong": [
+          "dựa vào bảng mười sáu chấm một",
+          "giảm khai khoáng tăng chế biến chế tạo",
+          "giải thích chuyển dịch cơ cấu"
+        ],
+        "loi_giai_thich_thai_son": "Nội dung hai dựa vào bảng mười sáu chấm một để nhận xét, giải thích sự chuyển dịch cơ cấu ngành công nghiệp nước ta em nhé. Khai khoáng giảm từ mười phẩy hai xuống ba phẩy hai phần trăm, chế biến, chế tạo tăng từ tám mươi sáu phẩy hai lên chín mươi mốt phẩy bảy phần trăm. Nhóm điện, khí đốt, nước tăng từ ba lên bốn phẩy bốn phần trăm. Em giải thích hướng giảm khai khoáng, tăng chế biến, chế tạo, công nghệ cao."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "II. Gợi ý thực hiện: Chọn biểu đồ, nhận xét, giải thích",
+        "tu_khoa_mo_rong": [
+          "lựa chọn dạng biểu đồ thích hợp",
+          "biểu đồ cột so sánh quy mô",
+          "nhận xét trước giải thích sau"
+        ],
+        "loi_giai_thich_thai_son": "Gợi ý thực hiện nhắc em lựa chọn dạng biểu đồ thích hợp, nhận xét rồi giải thích em nhé. Với một dãy giá trị qua bốn mốc năm, biểu đồ cột giúp so sánh quy mô rõ ràng; biểu đồ đường nhấn mạnh xu hướng tăng. Trục tung ghi nghìn tỉ đồng, ghi đủ tên biểu đồ, năm, số liệu trên cột. Nhận xét nêu hướng tăng, mức tăng, tốc độ; giải thích liên hệ công nghiệp hoá, vốn đầu tư, thị trường, công nghệ, khu công nghiệp."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 19. Giá trị sản xuất ngành công nghiệp của nước ta giai đoạn 2010 – 2024",
+        "tu_khoa_mo_rong": [
+          "bảng mười chín tăng gấp năm phẩy năm mươi sáu lần",
+          "tăng mười ba nghìn tám trăm tám mươi bốn phẩy một",
+          "tăng liên tục bốn mốc năm"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười chín: giá trị sản xuất tăng em nhé. Hai nghìn mười đạt ba nghìn không trăm bốn mươi lăm phẩy sáu; hai nghìn mười lăm sáu nghìn tám trăm mười bảy phẩy ba; hai nghìn hai mươi mười một nghìn tám trăm tám mươi phẩy bốn; hai nghìn hai mươi bốn mười sáu nghìn chín trăm hai mươi chín phẩy bảy nghìn tỉ đồng. Gấp khoảng năm phẩy năm mươi sáu lần, tăng mười ba nghìn tám trăm tám mươi bốn phẩy một nghìn tỉ đồng."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy mốc hai nghìn hai mươi bốn cách bốn năm",
+          "khoảng cách năm không đều",
+          "biểu đồ đường đúng tỉ lệ thời gian"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là tưởng bốn mốc năm cách đều nhau em nhé. Ba mốc đầu cách nhau năm năm, nhưng từ hai nghìn hai mươi đến hai nghìn hai mươi bốn chỉ bốn năm. Vẽ biểu đồ cột theo mốc liệt kê thì ghi rõ năm dưới từng cột. Vẽ biểu đồ đường thì khoảng cách trục hoành phải đúng tỉ lệ thời gian, đoạn cuối ngắn hơn. So sánh mức tăng giữa các giai đoạn cũng phải chú ý độ dài giai đoạn khác nhau."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy khai khoáng giảm tỉ trọng tưởng giảm giá trị",
+          "tổng giá trị tăng gấp năm phẩy năm mươi sáu lần",
+          "phân biệt tỉ trọng và giá trị tuyệt đối"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là thấy tỉ trọng khai khoáng giảm rồi kết luận giá trị khai khoáng chắc chắn giảm em nhé. Bảng mười sáu chấm một chỉ cho cơ cấu phần trăm, trong khi tổng giá trị sản xuất tăng gấp khoảng năm phẩy năm mươi sáu lần. Muốn xét giá trị tuyệt đối của từng nhóm, em phải tính từ tỉ trọng nhân tổng giá trị. Nhận xét cơ cấu chỉ nói tỉ trọng giảm, không tự suy quy mô tuyệt đối."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chế biến chế tạo giảm nhẹ tưởng đổi hướng",
+          "chế biến chế tạo chín mươi mốt phẩy bảy phần trăm",
+          "xét xu hướng dài hạn hai nghìn mười hai nghìn hai mươi bốn"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là thấy chế biến, chế tạo giảm từ chín mươi hai phẩy tám phần trăm năm hai nghìn hai mươi xuống chín mươi mốt phẩy bảy phần trăm năm hai nghìn hai mươi bốn rồi kết luận đổi hướng em nhé. Xét dài hạn, nhóm này vẫn tăng từ tám mươi sáu phẩy hai phần trăm năm hai nghìn mười, chiếm ưu thế tuyệt đối. Em nêu biến động ngắn hạn, nhưng kết luận xu hướng chung dựa mốc đầu và mốc cuối."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ công nghiệp địa phương",
+          "khu công nghiệp việc làm thị trường",
+          "giá trị sản xuất tăng trưởng"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ ở địa phương, em tìm hiểu khu công nghiệp, ngành sản xuất chính, việc làm, thị trường tiêu thụ gần nơi em sống em nhé. Em đối chiếu với xu hướng cả nước: quy mô giá trị sản xuất tăng, cơ cấu chuyển sang chế biến, chế tạo, công nghệ cao. Em nêu tác động tích cực như thu nhập, hạ tầng, dịch vụ phụ trợ, đồng thời chú ý nước thải, khí thải, rác thải và giải pháp sản xuất sạch hơn, bền vững."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ đọc bảng số liệu kinh tế",
+          "tách quy mô cơ cấu nguyên nhân",
+          "tính mức tăng và tốc độ tăng"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ khi đọc bảng số liệu kinh tế, em áp dụng đúng trình tự của bài thực hành này em nhé. Trước hết xác định đơn vị, mốc thời gian, chọn biểu đồ thích hợp. Sau đó tính mức tăng tuyệt đối, số lần tăng, nhận xét quy mô; tính tỉ trọng để nhận xét cơ cấu. Cuối cùng giải thích bằng vốn đầu tư, thị trường, công nghệ, lao động, chính sách. Tách quy mô, cơ cấu, nguyên nhân giúp em tránh kết luận vội."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL12_B19_PX1",
+        "nhan_dinh": "Nội dung 1 yêu cầu vẽ biểu đồ giá trị sản xuất công nghiệp giai đoạn 2010 – 2024.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "bảng mười chín"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sau vẽ biểu đồ còn nhận xét, giải thích quy mô."
+      },
+      {
+        "id": "DL12_B19_PX2",
+        "nhan_dinh": "Giá trị sản xuất công nghiệp năm 2024 đạt 16 929,7 nghìn tỉ đồng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "mười sáu nghìn chín trăm hai mươi chín phẩy bảy"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đây là mốc cao nhất trong bảng mười chín."
+      },
+      {
+        "id": "DL12_B19_PX3",
+        "nhan_dinh": "Giá trị sản xuất công nghiệp giảm ở giai đoạn 2020 – 2024.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "tăng liên tục"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Giá trị vẫn tăng qua cả bốn mốc năm."
+      },
+      {
+        "id": "DL12_B19_PX4",
+        "nhan_dinh": "Nội dung 2 dựa vào Bảng 16.1 để nhận xét chuyển dịch cơ cấu công nghiệp.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "bảng mười sáu chấm một"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Bảng này cho cơ cấu theo nhóm ngành."
+      },
+      {
+        "id": "DL12_B19_PX5",
+        "nhan_dinh": "Tỉ trọng khai khoáng tăng từ năm 2010 đến năm 2024.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "khai khoáng giảm tỉ trọng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Tỉ trọng giảm từ mười phẩy hai xuống ba phẩy hai phần trăm."
+      },
+      {
+        "id": "DL12_B19_PX6",
+        "nhan_dinh": "Bốn mốc năm trong Bảng 19 cách đều nhau năm năm.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "mốc cuối cách bốn năm"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Từ hai nghìn hai mươi đến hai nghìn hai mươi bốn là bốn năm."
+      }
+    ]
+  }
+}
