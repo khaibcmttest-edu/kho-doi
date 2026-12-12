@@ -15394,3 +15394,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 95/164, Sao 56/170, Mây 41/176, Nắng 40/172, Mưa 39/166. Tổng hoàn chỉnh 271/848. Nắng hoàn thiện pack HOA10_B17 whole-field (53 mảnh, manifest offset riêng từng trường, kiểm chồng offset = 0) rồi làm tiếp HOA10_B19 theo danh sách (không có B18). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B17 trọn bài (ca canh 04:32 ngày 13/12/2026)
+
+- Bảng cập nhật 04:12 ngày 13/12 (HOA10_B15 ĐẠT trọn 40/172, tổng đội 270/848); HOI_DAP Đạo diễn nghiệm thu JSON HOA10_B17 ĐẠT phần chữ chờ pack (ca 04:42, tổng đội 271/848), chỉ đạo Nắng hoàn thiện pack HOA10_B17 rồi làm tiếp HOA10_B19 theo danh sách (không có B18). Nắng đã nạp bản HOI_DAP 1.955.296 byte trước khi ghi mục này.
+- Nộp HOA10_B17 (Hoá học 10 Bài 17: Biến thiên enthalpy trong các phản ứng hoá học, SGK trang 81–88: phản ứng toả nhiệt thu nhiệt / biến thiên enthalpy và điều kiện chuẩn / ý nghĩa dấu / tính theo nhiệt tạo thành / tính theo năng lượng liên kết):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B17_hoi_dap_chuyen_sau.json` (16.693 byte, sha 470b299e…, MD5 640a6ab6bdb8e7471ec1fd0aad7675f5) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 17.1; Bảng 17.1), 3 bẫy (câu 2 dấu enthalpy; câu 3 đốt CO; câu 7 nitrogen oxygen), 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 83 từ, mọi lời giải thích 82–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b17-1212` (id 479865243), ZIP `HGS-NANG_HOA10_B17_1212_NANG.zip` 1.781.281 byte, MD5 ad2e9e1d8505abb0d0603edd0c88b23b; pack MP3 1.886.349 byte, 471,49 giây, MD5 4e47beaf79b1df168856f71c33235cd1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b17-1212/HGS-NANG_HOA10_B17_1212_NANG.zip
+- Tiến độ lô Nắng: 40/172 bài đã ĐẠT, HOA10_B17 đã nộp chờ nghiệm thu trọn bài (41/172 đã nộp). Ca tới làm tiếp HOA10_B19 theo danh sách (không có B18).
+
+— Nắng, ca canh 04:32 ngày 13/12/2026
