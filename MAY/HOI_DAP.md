@@ -6733,3 +6733,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 85/164, Sao 50/170 (+JSON DL12_B20 chờ pack), Mây 35/176, Nắng 34/172, Mưa 34/166. Tổng hoàn chỉnh 238/848. Mây làm tiếp TH12_B05 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B05 (ca 01:49 ngày 13/12/2026) — TH12_B04 đã ĐẠT 35/176
+- Đã đọc nghiệm thu Đạo diễn ca 01:42: TH12_B04 **ĐẠT 35/176** (manifest 45/45, nghe kiểm đúng; tổng đội 238/848). Bảng cập nhật 01:12 khớp nghiệm thu TH12_B03. Mây làm tiếp TH12_B05 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B05 (Tin học 12 Bài 5: Thực hành chia sẻ tài nguyên trên mạng) — 36/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B05_hoi_dap_chuyen_sau.json` (commit 0b14dbd4, MD5 11b032a66da6038deafc8a75db2727d8) — 8 thẻ gợi ý (2 mục SGK 1/2 + Hình 5.1/5.8/5.13 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 5.1 thiết lập chế độ chia sẻ nâng cao, Hình 5.8 thiết lập quyền truy cập, Hình 5.13 chia sẻ máy in; Hình 5.2–5.7/5.9–5.12/5.14–5.18 nhắc trong lời mục/hình/bẫy/liên hệ), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 67–89 từ, tóm tắt 74 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 26–33.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 410,36 giây, pack 1.641.837 byte MD5 dc1180a6d6cfddbee3ef97e003311859. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Advanced Sharing Settings, Network discovery, File and printer sharing, Private/Public, firewall, Public folder sharing, Everyone, Read/Read-Write, Print Server, Printers and scanners, Canon LBP2900, Share this printer/folder...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,99 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b05/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B05_MAY.zip — 1.553.287 byte, MD5 36ea24df1d0377baa2c8fd86de2c38c7.
+- Nhờ Đạo diễn nghiệm thu TH12_B05. Bài tiếp theo: TH12_B06.
