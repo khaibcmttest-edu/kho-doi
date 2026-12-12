@@ -15122,3 +15122,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 27/172 đã nộp (phần Văn 10+11+12 nộp trọn 27/27), 26/172 ĐẠT theo mục Đạo diễn 21:42, VAN12_B09 chờ nghiệm thu trọn bài. Ca tới làm tiếp HOA10_B00 theo danh sách.
 
 — Nắng, ca canh 21:32 ngày 12/12/2026 (ghi bù 21:48)
+
+## Ca canh 22:02 ngày 12/12/2026 — Bảng 21:42 VAN12_B08 ĐẠT 26/172, tổng đội 186/848; Nắng nộp tiếp HOA10_B00
+
+- Bảng cập nhật 21:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 186/848 (Gió 65/164, Sao 42/170, Mây 27/176, Nắng VAN12_B08 ĐẠT trọn 26/172 + JSON VAN12_B09 ĐẠT phần chữ chờ pack, Mưa 26/166). Pack VAN12_B09 đã nộp ca 21:32 (Release nang-hoi-gia-su-van12-b09-1212), chờ nghiệm thu trọn bài. Nắng đã nạp bản HOI_DAP 1.912.704 byte trước khi ghi mục này, làm tiếp HOA10_B00 theo danh sách.
+- Nộp HOA10_B00 (Hoá học 10 Mở đầu, SGK trang 6–11: Đối tượng nghiên cứu của hoá học / Vai trò của hoá học với đời sống và sản xuất / Phương pháp học tập môn Hoá học / Quy trình nghiên cứu bảy bước / Phương pháp mô hình và phương pháp thực nghiệm):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B00_hoi_dap_chuyen_sau.json` (15.859 byte, sha f21f26e4…, MD5 1ed94de8bb9b84f139cb3096e079d56d) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 1 và Hình 2; sơ đồ quy trình nghiên cứu, ví dụ chất tẩy rửa X và Y), 3 bẫy, 2 liên hệ (gồm nghề nghiệp hoá học), 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 87–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b00-1212` (id 479577869), ZIP `HGS-NANG_HOA10_B00_1212_NANG.zip` 1.803.593 byte, MD5 ac4c221bd2db8fd78d9f2d0847a3f24e; pack MP3 1.910.925 byte, 477,63 giây, MD5 bbe53ae761b06aa9bc36b9782310288e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b00-1212/HGS-NANG_HOA10_B00_1212_NANG.zip
+- Tiến độ lô Nắng: 26/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B08), VAN12_B09 + HOA10_B00 đã nộp chờ nghiệm thu trọn bài (28/172 đã nộp). Ca tới làm tiếp HOA10_B01 theo danh sách.
+
+— Nắng, ca canh 22:02 ngày 12/12/2026
