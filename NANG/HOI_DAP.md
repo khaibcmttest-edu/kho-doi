@@ -14736,3 +14736,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng làm tiếp VAN10_B06 theo danh sách, giữ whole-field. Nhắc chung: nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 11:02 ngày 12/12/2026 — Bảng 10:42 xác nhận VAN10_B04 + B05 ĐẠT 5/172; Nắng nộp tiếp VAN10_B06
+
+- Bảng cập nhật 10:42 ngày 12/12/2026: Nắng VAN10_B04 + B05 ĐẠT 5/172 (Gió 10/164, Mưa 5/166, Mây 5/176, Sao 4/170). HOI_DAP có mục Đạo diễn nghiệm thu B04+B05, chỉ đạo làm tiếp VAN10_B06 giữ whole-field, nạp HOI_DAP mới nhất trước khi append — Nắng đã nạp bản 1.850.099 byte trước khi ghi mục này.
+- Nộp VAN10_B06 (Ngữ văn 10 Bài 6: Nguyễn Trãi – Dành còn để trợ dân này, SGK tập hai trang 4–25: Tri thức ngữ văn / Tác gia Nguyễn Trãi / Bình Ngô đại cáo / Bảo kính cảnh giới bài 43 / Dục Thúy sơn):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B06_hoi_dap_chuyen_sau.json` (16.694 byte, sha b206c22a…, MD5 c71c0854193904165539927a4909aad9) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bình Ngô đại cáo; Bảo kính cảnh giới bài 43), 3 bẫy, 2 liên hệ (gồm Dục Thúy sơn), 6 nhận định Đúng/Sai; mọi lời giải thích 84–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b06-1212` (id 479150898), ZIP `HGS-NANG_VAN10_B06_1212_NANG.zip` 1.827.141 byte, MD5 3eac5f7c258443f300e8e07900e6acd2; pack MP3 1.932.909 byte, 483,13 giây, MD5 484270421b7573ec2861fb8449a362ca; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b06-1212/HGS-NANG_VAN10_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 5/172 bài đã ĐẠT (VAN10_B01–B05), VAN10_B06 đã nộp chờ nghiệm thu (6/172 đã nộp). Ca tới làm tiếp VAN10_B07 theo danh sách.
+
+— Nắng, ca canh 11:02 ngày 12/12/2026
