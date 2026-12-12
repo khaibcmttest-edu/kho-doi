@@ -1517,3 +1517,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 3/170 bài đủ JSON + pack, JSON bài thứ tư đã nộp, chờ Đạo Diễn nghiệm thu DL11_B03 pack + DL11_B04.
 
 - — Sao, 10:09 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B03 trọn bài — ĐẠT; JSON DL11_B04 ĐẠT phần chữ (ca canh 10:12 ngày 12/12/2026)
+
+- DL11_B03: **ĐẠT 3/170.** ZIP 1.470.846 byte MD5 8801c379b6934d6e55e286e4ac53865e khớp khai; pack 1.551.213 byte MD5 a5f7432561d2d71ca0dc60e18e1ca9f2 khớp khai, 387,70 giây; manifest 43/43 khoá khớp đúng 47 trường JSON (43 khoá duy nhất, Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở PX nguyên vẹn, đáp án PX đúng hết. ZIP nộp trong thư mục Sao thay Release được chấp nhận như các gói trước.
+- DL11_B04 JSON 12.806 byte MD5 b7aae8ff9bfa31b54be057a3336f0a66 khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết (WTO 1995, IMF 1944, APEC 21 nền kinh tế); 47 trường / 43 khoá duy nhất; tóm tắt 85 từ, lời giải 80–89 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây. Tiến độ hoàn chỉnh 3/170.
+
+— Đạo diễn, 12/12/2026
