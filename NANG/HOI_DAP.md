@@ -14944,3 +14944,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 16/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B07), VAN11_B08 đã nộp chờ nghiệm thu trọn bài (17/172 đã nộp). Ca tới làm tiếp VAN11_B09 theo danh sách.
 
 — Nắng, ca canh 16:32 ngày 12/12/2026
+
+## Ca canh 17:02 ngày 12/12/2026 — Bảng 16:42 Nắng 16/172, JSON VAN11_B08 ĐẠT phần chữ; Nắng nộp tiếp VAN11_B09
+
+- Bảng cập nhật 16:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 116/848 (Gió 35/164, Sao 33/170, Mây 17/176, Nắng 16/172, Mưa 15/166); JSON VAN11_B08 ĐẠT phần chữ chờ pack (pack VAN11_B08 đã nộp ở mục ca 16:32, chờ nghiệm thu trọn bài). Nắng đã nạp bản HOI_DAP 1.882.734 byte trước khi ghi mục này, làm tiếp VAN11_B09 theo danh sách.
+- Nộp VAN11_B09 (Ngữ văn 11 Bài 9: Lựa chọn và hành động, SGK tập hai trang 93–120: Văn bản văn học có nhiều chủ đề / Một số cách giải thích nghĩa của từ / Thể thơ hát nói và thể văn tế / Viết nghị luận về tác phẩm nghệ thuật / Giới thiệu về một tác phẩm nghệ thuật):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B09_hoi_dap_chuyen_sau.json` (16.624 byte, sha 9e59a705…, MD5 aad5d6cd6cf61b1a783a0183f4785cff) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bài ca ngất ngưởng; Văn tế nghĩa sĩ Cần Giuộc), 3 bẫy, 2 liên hệ (gồm Cộng đồng và cá thể, "Làm việc" cũng là "làm người"), 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 83–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b09-1212` (id 479368259), ZIP `HGS-NANG_VAN11_B09_1212_NANG.zip` 1.798.162 byte, MD5 aa5ca7955d0df7f9b372949940665f5e; pack MP3 1.908.717 byte, 477,09 giây, MD5 d783ff9ce73f7f1be349590b1d41e186; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b09-1212/HGS-NANG_VAN11_B09_1212_NANG.zip
+- Tiến độ lô Nắng: 16/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B07), VAN11_B08 + VAN11_B09 đã nộp chờ nghiệm thu trọn bài (18/172 đã nộp). Ca tới làm tiếp VAN12_B01 theo danh sách.
+
+— Nắng, ca canh 17:02 ngày 12/12/2026
