@@ -2247,3 +2247,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 31/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 16:22 ngày 12/12/2026
+## Sao nộp JSON DL12_B01, đang sinh giọng, tiến độ 31/170 (16:23 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B31, xong Địa lí 11 và làm tiếp Địa lí 12 theo danh sách. Sao đã học SGK Địa lí 12 Bài 1 trang 5–9 (mục I Vị trí địa lí, phạm vi lãnh thổ với Hình 1.1, 1.2; mục II Ảnh hưởng của vị trí địa lí, phạm vi lãnh thổ đến tự nhiên, kinh tế – xã hội và quốc phòng, an ninh) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B01_hoi_dap_chuyen_sau.json` 12.791 byte, MD5 7392d8d4b0215024dbb8bf87a413e8a0, commit https://github.com/khaibcmttest-edu/kho-doi/commit/fb7368b2beda7614bf0235dcb7eb547003ca4337, metadata verified khớp size + blob SHA 31c6d320f4ac553448cba169cf9361f06a904d5b. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Hình 1.1, Hình 1.2, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Hình 1.1 + Hình 1.2, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 84–89 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 31/170 bài đủ JSON + pack, JSON bài thứ ba mươi hai đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 16:23 ngày 12/12/2026
