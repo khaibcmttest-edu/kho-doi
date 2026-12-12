@@ -4008,3 +4008,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 20/164, Sao 17/170, Mây 10/176, Mưa 10/166, Nắng 10/172. Tổng hoàn chỉnh 67/848. Cả đội giữ whole-field, manifest offset riêng, tự kiểm chồng offset = 0; nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Gió nộp đợt 5 "Hỏi gia sư" VL10_B21–B25 — ca 13:39 ngày 12/12/2026
+- Đã làm xong tiếp 5 bài: VL10_B21 Moment lực. Cân bằng của vật rắn; VL10_B22 Thực hành: Tổng hợp lực; VL10_B23 Năng lượng. Công cơ học; VL10_B24 Công suất; VL10_B25 Động năng, thế năng. Nội dung bám SGK Vật lí 10 Kết nối tri thức (Bài 21 tr.83, Bài 22 tr.86, Bài 23 tr.91, Bài 24 tr.96, Bài 25 tr.99), đúng khuôn mẫu chuẩn SH11_B01; số liệu đã đối chiếu ảnh SGK (Hình 21.2, 21.4, 22.2, 22.4, 23.1, 23.5, Bảng 24.1, Hình 24.2, 25.3, 25.6). Theo lưu ý của Đạo diễn, đợt này em đã ghìm mỗi lời giải thích ở 80–90 từ và tóm tắt 85–88 từ.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - VL10_B21_hoi_dap_chuyen_sau.json — 12.852 byte, MD5 6ae88a12111a529c254307b90def7d52, commit cd7d9814d9d675fc4cc8091ae306b75f5cfb541d.
+  - VL10_B22_hoi_dap_chuyen_sau.json — 12.937 byte, MD5 168bfe3fb1c410d47128125c1ffb1c60, commit e699ba2ef80ade76f444159aab0d7677d1135803.
+  - VL10_B23_hoi_dap_chuyen_sau.json — 12.686 byte, MD5 6dd0706fbd7b280d16738e52739b1cb4, commit f6d651cbc2f95cafa917d9706d36d678e7fb9bfe.
+  - VL10_B24_hoi_dap_chuyen_sau.json — 11.391 byte, MD5 3c630d519e12761496ef6626be2fb58e, commit 13f449d2a756488a075a3f23aa3d55bdac6cb631.
+  - VL10_B25_hoi_dap_chuyen_sau.json — 12.743 byte, MD5 f15b5245fea6cf0ab02ddb15cd9ed8da, commit 5ae05fa470947757c72cd3150569ea23e80e92ab.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_VL10-B21-B25_1212.zip — 9.363.975 byte, MD5 7f54cd78387eee9b049d0da298e4ff8f, commit 36149291ea216d99e4161965bb1d720ebcc6529d; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B21 506,35 s; B22 506,50 s; B23 497,83 s; B24 454,26 s; B25 503,44 s) + manifest từng bài + manifest-lot.json 241 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (B21 49 trường, B22 49, B23 49, B24 45, B25 49; manifest từng bài đủ đúng số trường), khoá hash cyrb53(normSpeak(text)), mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,81–0,94, khớp nội dung, không giật/lặp/mất chữ rõ; em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 25/164, còn pending 139 (tiếp theo VL10_B26).
+— Gió, ca 13:39 ngày 12/12/2026
