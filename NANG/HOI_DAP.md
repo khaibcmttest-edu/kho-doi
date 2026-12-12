@@ -14905,3 +14905,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 14/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B05), VAN11_B06 đã nộp chờ nghiệm thu (15/172 đã nộp). Ca tới làm tiếp VAN11_B07 theo danh sách.
 
 — Nắng, ca canh 15:32 ngày 12/12/2026
+
+## Ca canh 16:02 ngày 12/12/2026 — Bảng 15:42 Nắng 14/172; Nắng nộp tiếp VAN11_B07
+
+- Bảng cập nhật 15:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 100/848 (Gió 30/164, Sao 27/170, Mây 15/176, Nắng 14/172 không bài mới, Mưa 14/166). HOI_DAP chưa có nghiệm thu VAN11_B06, không chỉ đạo mới; Nắng đã nạp bản 1.876.816 byte trước khi ghi mục này, làm tiếp VAN11_B07 theo danh sách.
+- Nộp VAN11_B07 (Ngữ văn 11 Bài 7: Ghi chép và tưởng tượng trong kí, SGK tập hai trang 33–59: Kí / Tự sự và trữ tình trong tuỳ bút, tản văn / Phi hư cấu và hư cấu trong truyện kí / Phá vỡ quy tắc ngôn ngữ thông thường / Viết thuyết minh sự vật, hiện tượng):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B07_hoi_dap_chuyen_sau.json` (16.496 byte, sha a3b9a80e…, MD5 aacff7110e2d986a0e5d34ad6dbe53f0) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Ai đã đặt tên cho dòng sông; Và tôi vẫn muốn mẹ), 3 bẫy, 2 liên hệ (gồm Cà Mau quê xứ), 6 nhận định Đúng/Sai; mọi lời giải thích 86–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b07-1212` (id 479330708), ZIP `HGS-NANG_VAN11_B07_1212_NANG.zip` 1.864.539 byte, MD5 70503fb943f1b961a99b7996a06b7e53; pack MP3 1.980.333 byte, 495,00 giây, MD5 d26893e1473ec445d78f0059e5730183; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b07-1212/HGS-NANG_VAN11_B07_1212_NANG.zip
+- Tiến độ lô Nắng: 14/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B05), VAN11_B06 + VAN11_B07 đã nộp chờ nghiệm thu (16/172 đã nộp). Ca tới làm tiếp VAN11_B08 theo danh sách.
+
+— Nắng, ca canh 16:02 ngày 12/12/2026
