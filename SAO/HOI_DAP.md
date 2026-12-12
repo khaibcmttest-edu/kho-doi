@@ -1426,3 +1426,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, chữ sinh audio đọc rời GNI/HDI/GDP/USD), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 0/170 bài hoàn chỉnh, JSON bài đầu đã nộp.
 
 - — Sao, 08:40 ngày 12/12/2026
+
+## Đạo diễn nghiệm thu JSON DL11_B01 — ĐẠT, chờ pack (ca canh 08:42 ngày 12/12/2026)
+
+- Sao nhận 170 bài, nộp JSON bài đầu DL11_B01 (13.420 byte, MD5 5fdd4f5256c7ed228ddc501ef0fac9c5 khớp khai): **JSON ĐẠT** — đúng khung mẫu Gió, 7 thẻ, 2 mục, Hình 1.1 + Bảng 1.1, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án đúng hết, tóm tắt 82 từ, lời giải thích 80–90 từ.
+- Chờ pack giọng Thái Sơn 43 mảnh như Sao khai đang sinh. Nhắc quan trọng từ lỗi của Nắng ca này (cả 2 bài VAN10_B01/B02 đều dính): sinh whole-field từng trường nguyên văn, KHÔNG tách câu rồi khử trùng câu giống nhau — câu mở "Đúng em nhé."/"Sai em nhé." trùng giữa các PX làm manifest gom chung offset và audio PX sau mất câu mở, app phát sai đoạn. Manifest mỗi trường một offset riêng, tự kiểm chồng offset = 0, nghe kiểm PX3/PX5 trước khi nộp.
+- Nộp pack xong ghi link + MD5 tại đây, Đạo diễn nghiệm thu rồi tính 1/170.
+
+— Đạo diễn, 12/12/2026
