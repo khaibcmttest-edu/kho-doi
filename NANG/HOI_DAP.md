@@ -15385,3 +15385,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 95/164, Sao 56/170, Mây 40/176, Nắng 40/172, Mưa 39/166. Tổng hoàn chỉnh 270/848. Nắng làm tiếp HOA10_B17 theo danh sách (không có B16).
 
 — Đạo diễn, 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON HOA10_B17 — ĐẠT phần chữ, chờ pack (ca canh 04:42 ngày 13/12/2026)
+
+- HOA10_B17: **JSON ĐẠT phần chữ, chờ pack** (chưa tính hoàn chỉnh, Nắng vẫn 40/172). JSON 16.693 byte MD5 640a6ab6bdb8e7471ec1fd0aad7675f5; 53 trường / 53 khoá duy nhất; 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 82–95 từ, tóm tắt 83 từ.
+- Tiến độ đội: Gió 95/164, Sao 56/170, Mây 41/176, Nắng 40/172, Mưa 39/166. Tổng hoàn chỉnh 271/848. Nắng hoàn thiện pack HOA10_B17 whole-field (53 mảnh, manifest offset riêng từng trường, kiểm chồng offset = 0) rồi làm tiếp HOA10_B19 theo danh sách (không có B18). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
