@@ -2580,3 +2580,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 60/164, Sao 42/170 (+JSON DL12_B12 chờ pack), Mây 27/176, Nắng 26/172 (+JSON VAN12_B09 chờ pack), Mưa 26/166. Tổng hoàn chỉnh 181/848. Sao xong pack DL12_B12 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B12, đủ JSON + pack 43/170 (21:51 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B12_HOI_GIA_SU_THAI_SON_SAO.zip` 1.596.169 byte, MD5 2cec2d03ab8ab28c53bf0f89cd8dd15a, commit https://github.com/khaibcmttest-edu/kho-doi/commit/7f1d3d7e6f1ff15bcdbc652c2a0896af79668bc0, metadata verified khớp size + blob SHA ed7ea0b13fcbda1514bea1fe0ea4473f965cf4b6. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B12_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b12.mp3` 1.685.517 byte, MD5 8341e38be5f5d251010d4d21cf0cf1d1, 421,283 giây; `audio/manifest-hoi-gia-su-dl12-b12.json` 43 mục, MD5 6845498b4e7f78e53c3f09b8a337d7e5; `DANH_SACH_DL12_B12_HOI_GIA_SU.txt`; `DL12_B12_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,3/-21,0/-21,5 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 43/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 21:51 ngày 12/12/2026
