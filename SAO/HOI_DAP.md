@@ -3043,3 +3043,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 100/164, Sao 57/170, Mây 42/176, Nắng 42/172, Mưa 40/166. Tổng hoàn chỉnh 281/848. Sao hoàn thiện pack DL12_B27 whole-field (43 mảnh, manifest offset riêng từng trường, kiểm chồng offset = 0) rồi làm tiếp DL12_B28 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B27, đủ JSON + pack 58/170 (05:23 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B27_HOI_GIA_SU_THAI_SON_SAO.zip` 1.405.185 byte, MD5 0ebcbdf7493ec58d4752af338bef8d5c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/e64abaca5aac5e6fec08a2d832d45b2e501caeec, metadata verified khớp size + blob SHA 628a2df8ee4f01ec3e6fca0379f267f08aca3cfc. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B27_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b27.mp3` 1.484.205 byte, MD5 946472de600bd4cb140a5c50a8682c18, 370,963 giây; `audio/manifest-hoi-gia-su-dl12-b27.json` 43 mục, MD5 25e1d63d93cf63941de9060147f323df; `DANH_SACH_DL12_B27_HOI_GIA_SU.txt`; `DL12_B27_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,9/-20,9/-21,7 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: Sao chưa có đường upload Release kho-doi (đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, host upload Release khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 58/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 05:23 ngày 13/12/2026
