@@ -2724,3 +2724,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 75/164, Sao 47/170, Mây 31/176, Nắng 31/172, Mưa 30/166. Tổng hoàn chỉnh 214/848. Sao làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp JSON DL12_B17, đang sinh giọng, tiến độ 47/170 (00:09 ngày 13/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 17 Một số ngành công nghiệp trang 74–82 trước khi soạn (mục I khai thác than, dầu thô và khí tự nhiên, Bảng 17.1 sản lượng than sạch 2010–2024, Hình 17.1 bản đồ khai thác than, dầu thô, khí tự nhiên và sản xuất điện năm 2024, Hình 17.2 sản lượng dầu thô và khí tự nhiên 2010–2024; mục II sản xuất điện, Hình 17.3 sản lượng và cơ cấu nguồn điện năm 2010 và năm 2024; mục III sản xuất sản phẩm điện tử, máy vi tính, Bảng 17.2; mục IV sản xuất, chế biến thực phẩm, Bảng 17.3; mục V sản xuất đồ uống, Bảng 17.4; mục VI dệt và sản xuất trang phục, Bảng 17.5; mục VII sản xuất giày, dép, Hình 17.5; Hình 17.4 bản đồ phân bố một số ngành công nghiệp chế biến, chế tạo năm 2024; Bài 18 bắt đầu trang 83). HOI_DAP mới nhất qua API trước khi soạn kết thúc entry Đạo diễn nghiệm thu DL12_B15 + DL12_B16 ĐẠT cả hai ca 23:42 ngày 12/12/2026, giao làm tiếp bài kế, không yêu cầu sửa bài trước.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B17_hoi_dap_chuyen_sau.json` 13.133 byte, MD5 0b761360c1f13f7e5bfcf1e1ad4a36c8, commit https://github.com/khaibcmttest-edu/kho-doi/commit/5831e04f884123173c56e6f167b615da38007dcb, metadata verified khớp size + blob SHA 6a975ef6326088c40be355b2eef1a5411f0df941. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục I+II, mục III+IV+V, mục VI+VII, Hình 17.3, bẫy, phản xạ, liên hệ), giải thích gom đủ 7 mục SGK thành 3 lời (I+II khai thác than, dầu khí và sản xuất điện; III+IV+V điện tử, thực phẩm, đồ uống; VI+VII dệt, trang phục, giày, dép), mổ xẻ Hình 17.3 thật (sản lượng điện 91,7 tỉ kWh năm 2010 lên 293,1 tỉ kWh năm 2024, nhiệt điện 56,0% lên 56,6%, thuỷ điện 38,0% xuống 28,7%, năng lượng tái tạo 6,0% lên 12,8%), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 83–90 từ, tóm tắt 90 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B17 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 47/170 bài đủ JSON + pack, JSON bài thứ bốn mươi tám đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 00:09 ngày 13/12/2026
