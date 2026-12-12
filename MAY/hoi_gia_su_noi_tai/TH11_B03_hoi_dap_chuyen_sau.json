@@ -1,0 +1,222 @@
+{
+  "hoi_dap_chuyen_sau": {
+    "bay_sai_thi_cu": [
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm phần mềm tự do với phần mềm nguồn mở em nhé. Tự do là miễn phí, dùng không phải xin phép, nhưng có thể chỉ ở dạng mã máy như Acrobat Reader trong Hình 3.1. Nguồn mở bắt buộc được cung cấp cả mã nguồn để sửa đổi, phân phối lại theo giấy phép. Đề nói miễn phí thì là nguồn mở, em phải kiểm tra có mã nguồn hay không.",
+        "tu_khoa_mo_rong": [
+          "bẫy tự do nguồn mở",
+          "miễn phí có phải nguồn mở",
+          "acrobat reader mã máy"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là hiểu sai giấy phép GNU GPL em nhé. Dùng phần mềm nguồn mở không phải xin phép tác giả, nhưng phải tuân thủ giấy phép. Được sao chép, phân phối, có thể yêu cầu trả phí chuyển giao, nhưng phải thông báo bản quyền gốc và miễn trừ bảo hành. Bản sửa đổi phải công bố mã nguồn phần sửa, nêu rõ thay đổi và cũng phải mở theo GPL.",
+        "tu_khoa_mo_rong": [
+          "bẫy giấy phép gpl",
+          "nguồn mở có phải xin phép",
+          "sửa đổi phải mở gpl"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm phần mềm trực tuyến em nhé. Phần mềm chạy trên Internet là phần mềm sử dụng qua Internet mà không cần cài đặt vào máy, như Google Docs. Phần mềm ở trạm ATM tuy có kết nối mạng ngân hàng nhưng không phải phần mềm trực tuyến. Đề hỏi ưu điểm, em nhớ: dùng mọi nơi, mọi máy có Internet, chi phí rẻ hoặc không mất phí.",
+        "tu_khoa_mo_rong": [
+          "bẫy phần mềm trực tuyến",
+          "atm có phải trực tuyến",
+          "không cần cài đặt"
+        ]
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "loi_giai_thich_thai_son": "Em nhé, phân loại theo cách chuyển giao có ba loại. Phần mềm thương mại để bán, hầu hết là nguồn đóng dạng mã máy, như Word, Photoshop. Phần mềm tự do miễn phí, dùng không phải xin phép, có thể ở dạng mã máy hoặc mã nguồn. Phần mềm nguồn mở được cung cấp cả mã nguồn để sửa đổi, cải tiến, phân phối lại theo giấy phép; giấy phép điển hình là GNU GPL.",
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "1. Phần mềm nguồn mở",
+        "tu_khoa_mo_rong": [
+          "phần mềm nguồn mở",
+          "phần mềm thương mại",
+          "phần mềm tự do",
+          "mã nguồn mã máy",
+          "giấy phép gnu gpl",
+          "phân loại chuyển giao"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Mục hai em nhé: nguồn mở thay thế được nhiều phần mềm thương mại, như Writer, Calc, Impress thay Word, Excel, PowerPoint; Linux, Android thay hệ điều hành thương mại; GIMP thay Photoshop. Nhưng nguồn mở không thay thế hoàn toàn, vì phần mềm đặt hàng đáp ứng nhu cầu riêng, còn phần mềm đóng gói hoàn chỉnh đáp ứng nhu cầu chung. Ưu điểm nguồn mở là chi phí thấp, minh bạch, ít phụ thuộc nhà cung cấp.",
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "2. Vai trò của phần mềm thương mại và phần mềm nguồn mở",
+        "tu_khoa_mo_rong": [
+          "vai trò phần mềm thương mại",
+          "phần mềm đặt hàng",
+          "phần mềm đóng gói",
+          "bảng 3.1 thay thế",
+          "gimp photoshop",
+          "chi phí thấp minh bạch"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Mục ba em nhé: phần mềm chạy trên Internet, hay phần mềm trực tuyến, cho phép sử dụng qua Internet mà không cần cài đặt vào máy. Ví dụ mạng xã hội, thư điện tử, mua sắm trên mạng, Google Docs, Google Sheets, Google Slides thay Word, Excel, PowerPoint. Ưu điểm là dùng ở bất cứ đâu, bất cứ máy nào có kết nối Internet, chi phí rẻ hoặc không mất phí.",
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "3. Phần mềm chạy trên Internet",
+        "tu_khoa_mo_rong": [
+          "phần mềm chạy trên internet",
+          "phần mềm trực tuyến",
+          "không cần cài đặt",
+          "google docs sheets slides",
+          "ưu điểm phần mềm internet"
+        ]
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "loi_giai_thich_thai_son": "Liên hệ ở trường em nhé: phòng máy có thể dùng phần mềm nguồn mở như GIMP, Inkscape, môi trường lập trình Python, bộ văn phòng Writer, Calc, Impress để giảm chi phí, minh bạch mã nguồn. Trước khi cài, em kiểm tra giấy phép đi kèm, dùng đúng điều kiện, không tự ý sửa rồi phân phối trái giấy phép. Đó là cách dùng nguồn mở hợp pháp và tiết kiệm.",
+        "tu_khoa_mo_rong": [
+          "liên hệ thực tiễn",
+          "phòng máy nhà trường",
+          "gimp inkscape python"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Khi làm bài nhóm, em dùng phần mềm chạy trên Internet như Google Docs, Google Sheets, Google Slides để soạn thảo, lập bảng tính, trình chiếu chung mà không cần cài đặt, máy nào có Internet cũng mở được, văn bản lưu tự động trên đám mây. Nhưng em nhớ: mất kết nối Internet thì khó dùng, và phải cẩn thận quyền chia sẻ tài liệu.",
+        "tu_khoa_mo_rong": [
+          "ứng dụng thực tế",
+          "làm bài nhóm trực tuyến",
+          "docs sheets slides"
+        ]
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "giai_thich_chuan": "Đúng em nhé. Hình 3.1 nêu rõ Acrobat Reader là bản tự do dạng mã máy; muốn soạn thảo, kí, chuyển định dạng PDF thì phải mua bản thương mại Acrobat Pro DC.",
+        "id": "TH11_B3_PX1",
+        "nhan_dinh": "Acrobat Reader là phần mềm tự do ở dạng mã máy, chỉ đọc, ghi chú và in văn bản PDF.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Phần mềm nguồn mở được tự do sử dụng không phải xin phép, nhưng phải tuân thủ điều kiện trong giấy phép, chẳng hạn giấy phép GNU GPL.",
+        "id": "TH11_B3_PX2",
+        "nhan_dinh": "Khi dùng phần mềm nguồn mở, người dùng phải xin phép tác giả trước mỗi lần sử dụng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không phải xin phép",
+          "không đúng"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Đúng em nhé. Người sửa đổi phải công bố mã nguồn phần sửa, nêu rõ phần đã thay đổi và áp dụng giấy phép GNU GPL cho chính phần thay đổi đó.",
+        "id": "TH11_B3_PX3",
+        "nhan_dinh": "Phần mềm sửa đổi từ phần mềm nguồn mở theo GPL cũng phải mở theo giấy phép GPL.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Nguồn mở đáp ứng nhu cầu chung, còn nhu cầu riêng, phong phú hơn nhiều thì phần mềm đặt hàng mới đáp ứng được; thương mại còn là nguồn tài chính duy trì tổ chức làm phần mềm.",
+        "id": "TH11_B3_PX4",
+        "nhan_dinh": "Phần mềm nguồn mở có thể thay thế hoàn toàn phần mềm thương mại.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không thay thế hoàn toàn",
+          "không đúng"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Đúng em nhé. Bảng 3.1 xếp Photoshop của Adobe là phần mềm thương mại xử lí ảnh, GIMP là phần mềm nguồn mở cùng chức năng có thể thay thế.",
+        "id": "TH11_B3_PX5",
+        "nhan_dinh": "GIMP là phần mềm nguồn mở có thể thay thế Photoshop trong xử lí ảnh.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác"
+        ]
+      },
+      {
+        "giai_thich_chuan": "Sai em nhé. Phần mềm chạy trên Internet là phần mềm sử dụng qua Internet mà không cần cài đặt vào máy, như Google Docs; phần mềm ở trạm ATM không phải phần mềm trực tuyến.",
+        "id": "TH11_B3_PX6",
+        "nhan_dinh": "Phần mềm ở các trạm ATM là phần mềm chạy trên Internet vì có kết nối mạng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không phải trực tuyến",
+          "không đúng"
+        ]
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "loi_giai_thich_thai_son": "Hình 3.1 cho thấy Acrobat có hai bản em nhé. Acrobat Reader là phần mềm tự do ở dạng mã máy, chỉ đọc, ghi chú và in văn bản PDF. Muốn tính năng cao hơn như soạn thảo, quét ảnh thành PDF, kí, theo dõi vết chỉnh sửa, chuyển định dạng thì phải mua bản thương mại Acrobat Pro DC. Hình này minh hoạ: tự do chưa chắc đã là nguồn mở.",
+        "so_hieu_hinh": "Hình 3.1",
+        "tu_khoa_mo_rong": [
+          "hình 3.1",
+          "acrobat reader tự do",
+          "acrobat pro dc thương mại",
+          "phần mềm tự do mã máy"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Hình 3.2 là trang truy cập Google Docs em nhé. Phía trên là các mẫu văn bản, phía dưới là văn bản em đã soạn trước đây. Muốn tạo văn bản mới, em nháy chuột chọn biểu tượng dấu cộng, rồi soạn thảo tương tự như Word. Văn bản được lưu tự động trên không gian lưu trữ đám mây của Google, không cần cài đặt phần mềm vào máy.",
+        "so_hieu_hinh": "Hình 3.2",
+        "tu_khoa_mo_rong": [
+          "hình 3.2",
+          "truy cập google docs",
+          "mẫu văn bản",
+          "lưu tự động đám mây"
+        ]
+      }
+    ],
+    "the_goi_y_dong": [
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ Mục 1 về phần mềm nguồn mở và giấy phép GNU GPL giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ Mục 1: Phần mềm nguồn mở và giấy phép GNU GPL",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ Mục 2 về vai trò của phần mềm thương mại và phần mềm nguồn mở giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ Mục 2: Vai trò của phần mềm thương mại và phần mềm nguồn mở",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ Mục 3 về phần mềm chạy trên Internet giúp em.",
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ Mục 3: Phần mềm chạy trên Internet",
+        "nhom": 1
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 3.1 về Acrobat Reader và Acrobat Pro DC giúp em.",
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích sơ đồ Hình 3.1 trong bài",
+        "nhom": 2
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 3.2 về truy cập Google Docs giúp em.",
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích sơ đồ Hình 3.2 trong bài",
+        "nhom": 2
+      },
+      {
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "nhom": 3
+      },
+      {
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "nhom": 4
+      },
+      {
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "nhom": 5
+      }
+    ]
+  },
+  "ma_bai": "TH11_B03",
+  "ten_bai": "Bài 3: Phần mềm nguồn mở và phần mềm chạy trên Internet",
+  "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, phân biệt phần mềm thương mại, phần mềm tự do và phần mềm nguồn mở; nguồn mở được cung cấp mã nguồn để sửa đổi, phân phối lại theo giấy phép, điển hình là GNU GPL. Hai, nguồn mở chi phí thấp, minh bạch nhưng không thay thế hoàn toàn phần mềm thương mại. Ba, phần mềm chạy trên Internet không cần cài đặt, dùng ở mọi nơi có kết nối Internet."
+}
