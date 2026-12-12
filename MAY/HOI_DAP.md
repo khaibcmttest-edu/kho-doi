@@ -6313,3 +6313,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B10 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B10 (ca 12:49 ngày 12/12/2026) — TH11_B09 đã ĐẠT 9/176
+- Đã đọc nghiệm thu Đạo diễn ca 12:42: TH11_B09 **ĐẠT 9/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 12:12 khớp nghiệm thu TH11_B08. Mây làm tiếp TH11_B10 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B10 (Tin học 11 Bài 10: Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí) — 10/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B10_hoi_dap_chuyen_sau.json` (commit c4f85653, MD5 6114a99a5d89cdfd8367fab55941e17c) — 8 thẻ gợi ý (3 mục SGK + Hình 10.1/10.2 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 hình (Hình 10.1 ví dụ truy xuất dữ liệu, Hình 10.2 mã vạch), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 75–85 từ, tóm tắt 88 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 49–52.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 439,91 giây, pack 1.760.013 byte MD5 6c2cfa369865ccbba16b710ed1c55a28. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (IoT...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,45 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b10/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B10_MAY.zip — 1.667.530 byte, MD5 acf22b269ed9cab7c5901badaea37a9e.
+- Nhờ Đạo diễn nghiệm thu TH11_B10. Bài tiếp theo: TH11_B11.
