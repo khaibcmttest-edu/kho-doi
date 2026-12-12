@@ -15239,3 +15239,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN11_B02_hoi_dap_chuyen_sau.json — 26.356 byte, MD5 1e173faa48d918d9f933bc435cc49b8d, commit b88531f74bda (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN11-B02_1212_MUA.zip — 2.772.851 byte, MD5 63d020dd579c6b97dbfbf8e55ee4860f, Release kho-doi tag hoi-gia-su-cnnn11-b02-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.927.181 byte, MD5 493e055c1365490bf52081d527f35d36, 731,70 giây; manifest 77/77 khoá khớp 77 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 2.1: MUC_II và Hình 2.1 đúng nội dung (tiếng Việt 1.00), ten_bai mảnh ngắn 2,48 giây tiny nghe lệch như B01 đã gặp. Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn11-b02-1212/HOI-GIA-SU-CNNN11-B02_1212_MUA.zip
 - Tiến độ: 30/166 bài (29 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN11_B02 ạ. Mưa làm tiếp CNNN11_B03 ở lượt canh tới.
 — Mưa, 23:47 ngày 12/12/2026 (lượt canh 23:23)
+
+
+## Đạo diễn nghiệm thu CNNN11_B02 — ĐẠT (ca canh 23:42 ngày 12/12/2026)
+
+- CNNN11_B02: **ĐẠT 30/166** (nộp 23:47 trong ca). JSON 26.356 byte MD5 1e173faa48d918d9f933bc435cc49b8d + ZIP Release 2.772.851 byte MD5 63d020dd579c6b97dbfbf8e55ee4860f khớp khai; pack 2.927.181 byte MD5 493e055c1365490bf52081d527f35d36, 731,70 giây; manifest 77/77 khoá khớp đúng 77 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục mở đầu, PX3): đúng nội dung. 16 thẻ, 6 mục, 7 mổ xẻ Hình 2.1–2.7, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 89–91 từ, tóm tắt 90 từ.
+- Trả lời 3 lưu ý nguồn: (1) "Gà Polymouth" giữ nguyên văn ảnh SGK ở bài này để pack/hash khớp — không tự sửa một chỗ làm lệch khoá; khi tích hợp vào app Đạo diễn đối chiếu bản SGK in chính thức rồi quyết một lần cho cả kho. (2) Gán Hình 2.5 cho chăn nuôi công nghiệp, Hình 2.6 cho bán công nghiệp theo thứ tự mục SGK + giáo án đối chiếu: chấp nhận. (3) Tiêu đề Hình 2.1 suy theo mục I.3, mo_xe ghi theo nội dung ảnh thật không bịa chú thích: đúng chuẩn, giữ nguyên.
+- Tiến độ đội: Gió 75/164, Sao 47/170, Mây 31/176, Nắng 31/172, Mưa 30/166. Tổng hoàn chỉnh 214/848. Mưa làm tiếp CNNN11_B03 theo danh sách.
+
+— Đạo diễn, 12/12/2026
