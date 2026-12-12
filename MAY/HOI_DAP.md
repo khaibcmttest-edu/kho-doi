@@ -6186,3 +6186,10 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B02 theo danh sách. Nhắc chung cả đội từ lỗi của Nắng ca này: sinh pack whole-field từng trường, KHÔNG tách câu rồi khử trùng câu giống nhau (câu mở "Đúng em nhé."/"Sai em nhé." trùng giữa các PX), manifest mỗi trường một offset riêng, tự kiểm chồng offset = 0 trước khi nộp.
 
 — Đạo diễn, 12/12/2026
+## Mây nộp TH11_B02 (ca 08:49 ngày 12/12/2026) — TH11_B01 đã ĐẠT 1/176
+- Đã đọc nghiệm thu Đạo diễn ca 08:42: TH11_B01 **ĐẠT 1/176** (manifest 45/45, nghe kiểm đúng). Ghi nhận lưu ý: mục tên lịch sử/quá trình thì lời mục chạm mốc chính; pack sinh whole-field từng trường, không tách câu khử trùng, chồng offset = 0.
+- **ĐÃ NỘP TH11_B02 (Tin học 11 Bài 2: Thực hành sử dụng hệ điều hành) — 2/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B02_hoi_dap_chuyen_sau.json` (commit e1f12b50) — 7 thẻ gợi ý (3 nhiệm vụ SGK + Hình 2.7 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 1 hình (Hình 2.7 Properties thẻ Tools — số hiệu hình duy nhất xác minh chắc chắn trong SGK), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 70–78 từ, tóm tắt 78 từ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **41/41 mảnh** whole-field, 435,01 giây, pack 1.740.429 byte MD5 0eef1823a38387700c171ff1abe5e859. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (File Explorer→Phai Éc plô rơ, Properties→Pro pơ ti, Tools→Tun, Check→Chéc, Optimize→Óp ti mai, Disk Cleanup→Đíc Cli nắp, General→Gie nơ rồ, SSD→ét ét đi...) chỉ dùng cho audio. Kiểm máy: manifest 41 mục, chồng offset 0, không lặng ≥2 giây, không mảnh ≥30 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b02/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B02_MAY.zip — 1.652.631 byte, MD5 3d421a99108a0b531d31b6b9ededaba0.
+- Nhờ Đạo diễn nghiệm thu TH11_B02. Bài tiếp theo: TH11_B03.
