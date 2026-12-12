@@ -1,0 +1,205 @@
+{
+  "ma_bai": "DL12_B05",
+  "ten_bai": "Bài 5: Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường",
+  "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, tài nguyên đất, sinh vật, nước đang suy giảm do con người khai thác quá mức, hoá chất, chất thải, phá rừng, cùng thiên tai, biến đổi khí hậu. Hai, sử dụng hợp lí cần luật, quy hoạch, bảo vệ, trồng rừng, tiết kiệm nước, tuyên truyền nâng cao ý thức. Ba, ô nhiễm không khí, nước là vấn đề cấp bách; bảo vệ môi trường cần kiểm soát, xử lí ô nhiễm, bảo tồn đa dạng sinh học, tái chế, trồng rừng.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Sử dụng hợp lí tài nguyên đất, sinh vật, nước",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một vấn đề sử dụng hợp lí tài nguyên thiên nhiên giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Ô nhiễm, giải pháp bảo vệ môi trường",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai vấn đề bảo vệ môi trường giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 5: Diện tích rừng 1943 – 2024",
+        "cau_hoi_kich_hoat": "Thầy giải thích Bảng 5 diện tích rừng của nước ta giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 5: Kênh cạn nước mùa khô ở Đồng Tháp",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 5 kênh bị cạn nước vào mùa khô giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "I. Vấn đề sử dụng hợp lí tài nguyên thiên nhiên",
+        "tu_khoa_mo_rong": [
+          "sử dụng hợp lí tài nguyên đất sinh vật nước",
+          "suy giảm nguyên nhân giải pháp",
+          "mục 1"
+        ],
+        "loi_giai_thich_thai_son": "Tài nguyên đất thoái hoá, giảm độ phì, xói mòn, khô hạn, hoang mạc hoá, kết von, nhiễm mặn, nhiễm phèn, ô nhiễm; sinh vật suy giảm rừng, đa dạng sinh học; nước mặt suy giảm, ô nhiễm, nước ngầm hạ thấp, thiếu nước ngọt mùa khô em nhé. Nguyên nhân chủ yếu do con người khai thác quá mức, hoá chất, chất thải, phá rừng, cùng thiên tai, biến đổi khí hậu. Giải pháp cần luật, quy hoạch, bảo vệ, trồng rừng, tiết kiệm, tuyên truyền."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "II. Vấn đề bảo vệ môi trường",
+        "tu_khoa_mo_rong": [
+          "bảo vệ môi trường ô nhiễm không khí nước",
+          "giải pháp luật trồng rừng tái chế",
+          "mục 2"
+        ],
+        "loi_giai_thich_thai_son": "Ô nhiễm môi trường là vấn đề cấp bách, đáng chú ý nhất là ô nhiễm không khí, bụi mịn ở thành phố lớn, nông thôn đốt phụ phẩm, công nghiệp, xây dựng; ô nhiễm nước ở sông, kênh, rạch, nước ngầm, nước biển, đất do chất thải chưa xử lí, khai thác quá mức, hoá chất bảo vệ thực vật em nhé. Giải pháp thực hiện Luật Bảo vệ môi trường, kiểm soát, xử lí ô nhiễm, bảo tồn, trồng rừng, tái chế, tuyên truyền."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 5",
+        "tu_khoa_mo_rong": [
+          "bảng 5",
+          "diện tích rừng 1943 2024",
+          "rừng tự nhiên rừng trồng"
+        ],
+        "loi_giai_thich_thai_son": "Bảng năm cho thấy tổng diện tích rừng tăng từ mười ba phẩy bốn triệu héc-ta năm hai nghìn mười lên mười bốn phẩy chín triệu héc-ta năm hai nghìn hai mươi bốn em nhé. Nhưng rừng tự nhiên giảm từ mười bốn phẩy ba triệu héc-ta năm một nghìn chín trăm bốn mươi ba xuống mười phẩy một triệu héc-ta năm hai nghìn hai mươi bốn, rừng trồng tăng từ không lên bốn phẩy tám triệu héc-ta. Tăng tổng diện tích chủ yếu nhờ rừng trồng, rừng tái sinh, phần lớn rừng nghèo."
+      },
+      {
+        "so_hieu_hinh": "Hình 5",
+        "tu_khoa_mo_rong": [
+          "hình 5",
+          "kênh cạn nước mùa khô Đồng Tháp",
+          "thiếu nước ngọt đồng bằng sông Cửu Long"
+        ],
+        "loi_giai_thich_thai_son": "Hình năm chụp kênh bị cạn nước vào mùa khô ở Đồng Tháp, lòng kênh nứt nẻ, nước còn rất ít em nhé. Hình minh hoạ suy giảm tài nguyên nước: nước mặt sông, hồ nhiều nơi suy giảm, ô nhiễm, nước ngầm hạ thấp, đồng bằng sông Cửu Long thường thiếu nước ngọt sinh hoạt, sản xuất mùa khô. Nguyên nhân biến đổi khí hậu, khai thác quá mức, chất thải, phân hoá học, phá rừng đầu nguồn."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tổng diện tích rừng tăng là rừng tự nhiên tăng",
+          "bảng 5 rừng tự nhiên giảm rừng trồng tăng",
+          "rừng nghèo rừng tái sinh"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là thấy tổng diện tích rừng tăng rồi kết luận rừng tự nhiên tăng em nhé. Bảng năm cho thấy tổng diện tích năm hai nghìn hai mươi bốn là mười bốn phẩy chín triệu héc-ta, nhưng rừng tự nhiên chỉ mười phẩy một triệu héc-ta, giảm so với mười bốn phẩy ba triệu héc-ta năm một nghìn chín trăm bốn mươi ba. Rừng trồng tăng lên bốn phẩy tám triệu héc-ta. Hiện nay rừng chủ yếu rừng trồng, rừng tái sinh, phần lớn rừng nghèo, đa dạng sinh học vẫn suy giảm."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy suy giảm tài nguyên chỉ do thiên nhiên",
+          "nguyên nhân con người khai thác quá mức",
+          "hoá chất chất thải phá rừng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng suy giảm tài nguyên chỉ do thiên nhiên em nhé. Sách giáo khoa nhấn mạnh nguyên nhân chủ yếu do hoạt động sản xuất, sinh hoạt của con người: chặt phá rừng, đốt rừng làm nương rẫy, lạm dụng hoá chất, chất thải công nghiệp, nước thải sinh hoạt, khai thác sinh vật, nước quá mức, săn bắt trái phép, loài ngoại lai xâm hại. Thiên tai, biến đổi khí hậu cũng góp phần, nhưng không phải nguyên nhân duy nhất."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy ô nhiễm môi trường chỉ ở thành phố",
+          "ô nhiễm không khí nước nông thôn làng nghề",
+          "bụi mịn đốt rơm rạ chất thải"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nói ô nhiễm môi trường chỉ ở thành phố em nhé. Ô nhiễm bụi mịn nổi bật ở thành phố lớn do giao thông, nhưng nông thôn có bụi từ đốt phụ phẩm nông nghiệp như rơm, rạ, ô nhiễm nước ở sông, kênh, rạch do đô thị, khu công nghiệp, làng nghề, ô nhiễm nước biển do đô thị ven biển, khu du lịch, ô nhiễm đất, nước ngầm do tồn lưu hoá chất bảo vệ thực vật."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tiết kiệm nước bảo vệ nguồn nước",
+          "khai thác sử dụng nước tiết kiệm an toàn",
+          "ao hồ sông bãi biển tái tạo nước"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với sử dụng hợp lí tài nguyên nước ở địa phương em nhé. Mỗi gia đình cần tiết kiệm nước sinh hoạt, không xả rác, nước thải chưa xử lí xuống sông, kênh, ao, hồ, hạn chế lạm dụng phân hoá học, thuốc bảo vệ thực vật. Cộng đồng bảo vệ, duy trì ao, hồ, sông, bãi biển để tái tạo nguồn nước tự nhiên, trồng cây đầu nguồn, tuyên truyền ý thức dùng nước tiết kiệm, an toàn, hiệu quả, nhất là mùa khô thiếu nước ngọt."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ phân loại rác tái chế trồng rừng",
+          "chất thải rắn sinh hoạt tái chế",
+          "kinh tế tuần hoàn kinh tế xanh"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với bảo vệ môi trường ở nhà, trường học em nhé. Em phân loại chất thải rắn sinh hoạt để tái chế, giảm rác nhựa, không đốt rơm, rạ, rác bừa bãi gây ô nhiễm không khí, trồng, bảo vệ cây xanh, rừng, tham gia tuyên truyền Luật Bảo vệ môi trường. Các mô hình kinh tế tuần hoàn, kinh tế xanh, công nghệ xử lí chất thải, nước thải giúp hạn chế ô nhiễm, phục hồi hệ sinh thái bị suy thoái."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL12_B05_PX1",
+        "nhan_dinh": "Năm 2024, đất nông nghiệp chiếm 84,5% tổng diện tích đất tự nhiên.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "84,5 phần trăm"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đất phi nông nghiệp mười hai phần trăm, chưa sử dụng ba phẩy năm."
+      },
+      {
+        "id": "DL12_B05_PX2",
+        "nhan_dinh": "Rừng tự nhiên năm 2024 tăng so với năm 1943.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "rừng tự nhiên giảm"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Rừng tự nhiên giảm từ mười bốn phẩy ba xuống mười phẩy một triệu héc-ta."
+      },
+      {
+        "id": "DL12_B05_PX3",
+        "nhan_dinh": "Đồng bằng sông Cửu Long thường thiếu nước ngọt vào mùa khô.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "thiếu nước ngọt mùa khô"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Thiếu cho sinh hoạt và sản xuất mùa khô."
+      },
+      {
+        "id": "DL12_B05_PX4",
+        "nhan_dinh": "Ô nhiễm môi trường đáng chú ý nhất là ô nhiễm không khí và nước.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "không khí nước"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Mức độ ô nhiễm một số khu vực ngày càng gia tăng."
+      },
+      {
+        "id": "DL12_B05_PX5",
+        "nhan_dinh": "Giải pháp bảo vệ môi trường không cần trồng và bảo vệ rừng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "tăng cường trồng bảo vệ rừng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Tăng cường trồng, bảo vệ rừng là giải pháp quan trọng."
+      },
+      {
+        "id": "DL12_B05_PX6",
+        "nhan_dinh": "Phân loại chất thải rắn sinh hoạt để tái chế là giải pháp bảo vệ môi trường.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "phân loại tái chế"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Áp dụng với hộ gia đình, cá nhân phát sinh chất thải."
+      }
+    ]
+  }
+}
