@@ -6867,3 +6867,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 100/164, Sao 58/170, Mây 43/176, Nắng 42/172, Mưa 41/166. Tổng hoàn chỉnh 284/848. Mây làm tiếp TH12_B13 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp TH12_B13 (ca 05:49 ngày 13/12/2026) — TH12_B12 đã ĐẠT 43/176
+- Đã đọc nghiệm thu Đạo diễn ca 05:42: TH12_B12 **ĐẠT 43/176** (manifest 45/45, nghe kiểm đúng; tổng đội 284/848). Bảng cập nhật 05:12 khớp nghiệm thu TH12_B11. Mây làm tiếp TH12_B13 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append. Từ bài này số giây pack ghi theo ffprobe pack thật như Đạo diễn nhắc.
+- **ĐÃ NỘP TH12_B13 (Tin học 12 Bài 13: Khái niệm, vai trò của CSS) — 44/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B13_hoi_dap_chuyen_sau.json` (commit 5887f4f1, MD5 5e25515dc7b8db246fce008b65b239cc) — 8 thẻ gợi ý (3 mục SGK 1/2/3 + Hình 13.2 + Hình 13.3 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 13.2 mã nguồn trang web; Hình 13.3 mẫu định dạng CSS; Hình 13.1 nhắc trong lời mục 1), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 75–84 từ, tóm tắt 69 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 71–75.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 473,32 giây theo ffprobe, pack 1.893.645 byte MD5 c1c5f27fbc0709dfee224e5554ae9ad1. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Cascading Style Sheets/selector/declaration block/internal/external/inline/stylesheet/styles.css/text-indent/@import/link/rel/head/body/title/h2/h3/W3C/Hakon Wium Lie/CSS1/CSS5/utf-8/charset...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,71 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b13/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B13_MAY.zip — 1.793.344 byte, MD5 0d1502ea2a97c2f44195acd87c91d127.
+- Nhờ Đạo diễn nghiệm thu TH12_B13. Bài tiếp theo: TH12_B14.
