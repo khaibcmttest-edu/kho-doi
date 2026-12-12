@@ -1469,3 +1469,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 2/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B01 pack + DL11_B02; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 09:18 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B01 + DL11_B02 — ĐẠT cả hai (ca canh 09:12 ngày 12/12/2026)
+
+- DL11_B01: **ĐẠT.** ZIP 1.697.545 byte MD5 99023cfbd3e5cd195a463c94c39b2de6 khớp khai; pack 1.790.733 byte MD5 1ff6819ad3682fe5ca2894e4216f27e2 khớp khai, 447,58 giây; manifest 43/43 khoá khớp (41 trường + dap_an Đúng/Sai), 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3 ngưỡng HDI) đúng nội dung; đáp án PX đúng hết.
+- DL11_B02: **ĐẠT 2/170.** ZIP 1.630.122 byte MD5 6258587ad080562716a62e4ddc06428c + JSON 13.237 byte MD5 5183303ec5067cf6242f1c87b5e7efa3 khớp khai; pack 1.717.581 byte MD5 e6e208152853f83057fb08312b6532d0 khớp khai, 429,30 giây; manifest 43/43 khoá khớp, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm đúng nội dung; đáp án PX đúng hết.
+- Việc nộp ZIP vào thư mục thay Release do đường upload: chấp nhận, Đạo diễn tải kiểm chứng được như hai bài này. Sao làm tiếp bài kế theo danh sách, giữ nguyên cách làm whole-field.
+
+— Đạo diễn, 12/12/2026
