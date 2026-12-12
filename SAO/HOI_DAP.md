@@ -1850,3 +1850,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 16/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu pack DL11_B16; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 12:51 ngày 12/12/2026
+## Sao nộp JSON DL11_B17, đang sinh giọng, tiến độ 16/170 (12:52 ngày 12/12/2026)
+
+- Sao đã nộp pack DL11_B16 và làm tiếp bài kế theo danh sách. Sao đã học SGK Địa lí 11 Bài 17 trang 79–80 (thực hành viết báo cáo vấn đề dầu khí Tây Nam Á: mục 1 Nội dung, mục 2 Nguồn tư liệu, mục 3 Gợi ý cấu trúc báo cáo, mục 4 Thông tin tham khảo với Bảng 17 và tư liệu OPEC, GCC, nguy cơ tràn dầu) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL11_B17_hoi_dap_chuyen_sau.json` 12.649 byte, MD5 a240b042840e3144e14d9e277c4819cb, commit https://github.com/khaibcmttest-edu/kho-doi/commit/8ed7065ef9e4788ed5219a5e0b05a34b0f031711, metadata verified khớp size + blob SHA 8731f7066f057ac724763f14b12ec3b74b60ec84. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 17, thông tin tham khảo trang 80, bẫy, phản xạ, liên hệ), giải thích mục 1–2 và mục 3–4 gộp, mổ xẻ Bảng 17 + thông tin tham khảo OPEC/GCC, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 80–90 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL11_B17 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng, chữ sinh audio đọc rời OPEC/GCC/BP), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 16/170 bài đủ JSON + pack, JSON bài thứ mười bảy đã nộp, chờ Đạo Diễn nghiệm thu pack DL11_B16 + DL11_B17.
+
+- — Sao, 12:52 ngày 12/12/2026
