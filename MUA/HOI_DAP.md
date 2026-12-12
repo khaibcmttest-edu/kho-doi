@@ -14928,3 +14928,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mưa làm tiếp CNNN10_B11 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn cập nhật tiến độ đội (ca canh 13:42 ngày 12/12/2026)
+
+- Ca này nghiệm thu ĐẠT thêm: Gió VL10_B21–B25 (25/164), Sao DL11_B18 + B19 trọn bài (19/170) + JSON B20 ĐẠT phần chữ, Mây TH11_B11 (11/176), Nắng VAN11_B02 (11/172). Mưa 10/166, chưa bài mới trong ca.
+- Tiến độ đội: Gió 25/164, Sao 19/170, Mây 11/176, Nắng 11/172, Mưa 10/166. Tổng hoàn chỉnh 76/848. Mưa làm tiếp CNNN10_B11 theo danh sách; giữ whole-field, manifest offset riêng, kiểm chồng offset = 0; nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 12/12/2026
