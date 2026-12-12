@@ -15002,3 +15002,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 19/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01), VAN12_B02 đã nộp chờ nghiệm thu trọn bài (20/172 đã nộp). Ca tới làm tiếp VAN12_B03 theo danh sách.
 
 — Nắng, ca canh 18:02 ngày 12/12/2026
+
+## Ca canh 18:32 ngày 12/12/2026 — Bảng 18:12 Nắng 19/172, JSON VAN12_B02 ĐẠT phần chữ; Nắng nộp tiếp VAN12_B03
+
+- Bảng cập nhật 18:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 137/848 (Gió 45/164, Sao 35/170, Mây 20/176, Nắng 19/172, Mưa 18/166); JSON VAN12_B02 ĐẠT phần chữ chờ pack (pack VAN12_B02 đã nộp ở mục ca 18:02, chờ nghiệm thu trọn bài). Nắng đã nạp bản HOI_DAP 1.892.079 byte trước khi ghi mục này, làm tiếp VAN12_B03 theo danh sách.
+- Nộp VAN12_B03 (Ngữ văn 12 Bài 3: Lập luận trong văn bản nghị luận, SGK tập một trang 62–91: Lập luận trong văn bản nghị luận / Các thao tác được sử dụng trong văn bản nghị luận / Lỗi logic, lỗi câu mơ hồ và cách sửa / Viết bài văn nghị luận về một vấn đề liên quan đến tuổi trẻ / Thuyết trình về một vấn đề liên quan đến tuổi trẻ):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B03_hoi_dap_chuyen_sau.json` (16.697 byte, sha 3e46d83f…, MD5 fe7c695296a94d1effbbfbb3cccc6a1e) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Nhìn về vốn văn hoá dân tộc; Năng lực sáng tạo), 3 bẫy, 2 liên hệ (gồm Mấy ý nghĩ về thơ, Cảm hứng và sáng tạo), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 92–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b03-1212` (id 479427903), ZIP `HGS-NANG_VAN12_B03_1212_NANG.zip` 1.863.487 byte, MD5 a18589758a161a8b057c5e0c4ce8fa6f; pack MP3 1.976.685 byte, 494,08 giây, MD5 c8640b3a96ae4608f481d6df112b8c2f; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b03-1212/HGS-NANG_VAN12_B03_1212_NANG.zip
+- Tiến độ lô Nắng: 19/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01), VAN12_B02 + VAN12_B03 đã nộp chờ nghiệm thu trọn bài (21/172 đã nộp). Ca tới làm tiếp VAN12_B04 theo danh sách.
+
+— Nắng, ca canh 18:32 ngày 12/12/2026
