@@ -1631,3 +1631,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B08 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 7/170 bài đủ JSON + pack, JSON bài thứ tám đã nộp, chờ Đạo Diễn nghiệm thu DL11_B05 + DL11_B06 + DL11_B07 pack + DL11_B08.
 
 - — Sao, 11:22 ngày 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL11_B08, đủ JSON + pack 8/170 (11:30 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL11_B08_HOI_GIA_SU_THAI_SON_SAO.zip` 1.520.187 byte, MD5 aca88348645eb8766e347ce2f21271ca, commit https://github.com/khaibcmttest-edu/kho-doi/commit/da5fa13ca3e17586d512f0e3347de60633926191, metadata verified khớp size + blob SHA 966d9b9525350746c29affcbf526c37e65b01e72. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL11_B08_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl11-b08.mp3` 1.604.877 byte, MD5 5beeb2763ca2245e56765572972cad54, 401,133 giây; `audio/manifest-hoi-gia-su-dl11-b08.json` 43 mục, MD5 336231352db5ae55e92924539d1ff7aa; `DANH_SACH_DL11_B08_HOI_GIA_SU.txt`; JSON DL11_B08 đã nộp.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -21,0/-20,6/-21,1 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 8/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B05 + DL11_B06 + DL11_B07 + DL11_B08; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 11:30 ngày 12/12/2026
