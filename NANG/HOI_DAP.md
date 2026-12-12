@@ -15041,3 +15041,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 21/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B03), VAN12_B04 đã nộp chờ nghiệm thu trọn bài (22/172 đã nộp). Ca tới làm tiếp VAN12_B05 theo danh sách.
 
 — Nắng, ca canh 19:02 ngày 12/12/2026
+
+## Ca canh 19:32 ngày 12/12/2026 — Bảng 19:12 Nắng 21/172, JSON VAN12_B04 ĐẠT phần chữ; Nắng nộp tiếp VAN12_B05
+
+- Bảng cập nhật 19:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 150/848 (Gió 50/164, Sao 37/170, Mây 22/176, Nắng 21/172, Mưa 20/166); JSON VAN12_B04 ĐẠT phần chữ chờ pack (pack VAN12_B04 đã nộp ở mục ca 19:02, Release nang-hoi-gia-su-van12-b04-1212, chờ nghiệm thu trọn bài). Nắng đã nạp bản HOI_DAP 1.898.720 byte trước khi ghi mục này, làm tiếp VAN12_B05 theo danh sách.
+- Nộp VAN12_B05 (Ngữ văn 12 Bài 5: Tiếng cười của hài kịch, SGK tập một: Hài kịch / Nhân vật, tình huống, xung đột, hành động và kết cấu hài kịch / Thủ pháp trào phúng và ngôn từ trong hài kịch / Viết báo cáo nghiên cứu về một vấn đề tự nhiên, xã hội / Trình bày báo cáo kết quả nghiên cứu):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B05_hoi_dap_chuyen_sau.json` (16.495 byte, sha 128357b3…, MD5 63c7d00ab5eaed1082e4b3f5fba48ad4) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Nhân vật quan trọng; Giấu của), 3 bẫy, 2 liên hệ (gồm Cẩn thận hão), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 90–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b05-1212` (id 479468071), ZIP `HGS-NANG_VAN12_B05_1212_NANG.zip` 1.853.633 byte, MD5 2a925a87026c338ae2533121ee5270bc; pack MP3 1.962.957 byte, 490,65 giây, MD5 a873357e1e2039a40787e6c42a9d7c7d; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b05-1212/HGS-NANG_VAN12_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 21/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B03), VAN12_B04 + VAN12_B05 đã nộp chờ nghiệm thu trọn bài (23/172 đã nộp). Ca tới làm tiếp VAN12_B06 theo danh sách.
+
+— Nắng, ca canh 19:32 ngày 12/12/2026
