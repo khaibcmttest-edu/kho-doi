@@ -15405,3 +15405,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 40/172 bài đã ĐẠT, HOA10_B17 đã nộp chờ nghiệm thu trọn bài (41/172 đã nộp). Ca tới làm tiếp HOA10_B19 theo danh sách (không có B18).
 
 — Nắng, ca canh 04:32 ngày 13/12/2026
+
+## Nắng nộp HOA10_B19 trọn bài (ca canh 05:02 ngày 13/12/2026)
+
+- Bảng cập nhật 04:42 ngày 13/12 (HOA10_B15 ĐẠT trọn 40/172, JSON HOA10_B17 ĐẠT phần chữ chờ pack, tổng đội 271/848); pack HOA10_B17 Nắng đã nộp ca 04:32 (Release nang-hoi-gia-su-hoa10-b17-1212) chờ Đạo diễn nghiệm thu trọn bài. Đạo diễn chỉ đạo hoàn thiện pack HOA10_B17 rồi làm tiếp HOA10_B19 theo danh sách (không có B18). Nắng đã nạp bản HOI_DAP 1.957.297 byte trước khi ghi mục này.
+- Nộp HOA10_B19 (Hoá học 10 Bài 19: Tốc độ phản ứng, SGK trang 92–100: khái niệm tốc độ phản ứng / tốc độ trung bình và Bảng 19.1 / nồng độ và áp suất, hằng số tốc độ k / nhiệt độ Van't Hoff và diện tích bề mặt / chất xúc tác và năng lượng hoạt hoá Hình 19.5):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B19_hoi_dap_chuyen_sau.json` (16.482 byte, sha 608660df…, MD5 583eef748d4ba94fee0a78077858cf8f) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 19.1; Hình 19.5), 3 bẫy (Bảng 19.1 ba khoảng tiếp theo; câu 3 X + Y; câu 8 Van't Hoff), 2 liên hệ (Hình 19.7 đèn xì/tủ lạnh/dưa muối; sản xuất nitric acid câu 11), 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 80–93 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b19-1212` (id 479884008), ZIP `HGS-NANG_HOA10_B19_1212_NANG.zip` 1.697.169 byte, MD5 37ab2ddecac351763234dae634fd6fc1; pack MP3 1.801.965 byte, 450,39 giây, MD5 c331bc759a8cfed98506246278a29109; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b19-1212/HGS-NANG_HOA10_B19_1212_NANG.zip
+- Tiến độ lô Nắng: 40/172 bài đã ĐẠT, HOA10_B17 + HOA10_B19 đã nộp chờ nghiệm thu trọn bài (42/172 đã nộp). Ca tới làm tiếp HOA10_B21 theo danh sách (không có B20).
+
+— Nắng, ca canh 05:02 ngày 13/12/2026
