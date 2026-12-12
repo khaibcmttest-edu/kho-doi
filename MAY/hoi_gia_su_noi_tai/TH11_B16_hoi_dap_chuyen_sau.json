@@ -1,0 +1,202 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là tưởng nâng cấp hệ quản trị chỉ là cài phần mềm mới em nhé. Sách nhấn mạnh nâng cấp còn phải chuyển đổi cơ sở dữ liệu, gồm cả chuyển đổi dữ liệu, vì công nghệ cũ có thể lạc hậu. Nhiều tổ chức buộc loại bỏ hệ quản trị không còn thích hợp, thay hệ làm việc tốt hơn; thiếu khâu chuyển đổi thì dữ liệu cũ không dùng tiếp được.",
+    "tu_khoa_mo_rong": [
+     "bẫy nâng cấp chuyển đổi",
+     "cài phần mềm mới chưa đủ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm trách nhiệm cập nhật dữ liệu, thiết kế dữ liệu, sao lưu dữ liệu em nhé. Người sử dụng phần mềm quản lí chịu trách nhiệm chính cập nhật dữ liệu hằng ngày. Người làm phần mềm, thiết kế hệ thống chịu trách nhiệm chính thiết kế dữ liệu. Nhà quản trị cơ sở dữ liệu chịu trách nhiệm chính sao lưu, bảo đảm an toàn, bảo mật, khôi phục khi sự cố.",
+    "tu_khoa_mo_rong": [
+     "bẫy ba nhóm đối tượng",
+     "cập nhật thiết kế sao lưu"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là tưởng nhà quản trị không cần biết thiết kế cơ sở dữ liệu em nhé. Sách nói họ không nhất thiết tham gia thiết kế, nhưng biết thiết kế rất quan trọng để quản trị tốt, vì có thể phải tham gia thiết kế, điều chỉnh cấu trúc khi nâng cấp phần mềm. Tương tự, hiểu hệ điều hành, mạng máy tính là điểm cộng, không phải thừa.",
+    "tu_khoa_mo_rong": [
+     "bẫy biết thiết kế",
+     "không nhất thiết nhưng quan trọng"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một nêu vai trò quan trọng nhất em nhé: bảo đảm các cơ sở dữ liệu của tổ chức luôn sẵn sàng khi cần, giám sát định kì, xử lí sự cố. Bốn nhiệm vụ chính là cài đặt, cập nhật hệ quản trị; tạo lập, điều chỉnh cơ sở dữ liệu, lập hồ sơ; bảo đảm tài nguyên máy tính, bộ nhớ; bảo đảm an toàn, bảo mật, phân quyền, sao lưu dự phòng.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "1. Nhà quản trị cơ sở dữ liệu",
+    "tu_khoa_mo_rong": [
+     "nhà quản trị csdl",
+     "bốn nhiệm vụ quản trị"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai nói kiến thức, kĩ năng, phẩm chất em nhé. Quan trọng nhất là làm chủ một hệ quản trị, biết cài đặt, thiết lập tham số, thành thạo ngôn ngữ quản trị, trong đó có SQL. Biết thiết kế cơ sở dữ liệu, hiểu hệ điều hành, mạng là điểm cộng. Phẩm chất cần cẩn thận, tỉ mỉ, kiên trì, ham học; học ở đại học, khoá chứng chỉ IBM, Microsoft, Oracle.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "2. Phẩm chất và năng lực của nhà quản trị CSDL",
+    "tu_khoa_mo_rong": [
+     "phẩm chất năng lực",
+     "làm chủ hệ qtcsdl sql"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục ba nói nhu cầu nhân lực tăng em nhé. Tài chính, ngân hàng, bảo hiểm, cơ quan nhà nước, công ti tin học lớn đều cần nhà quản trị để hệ thống thông suốt. Thương mại điện tử, mạng xã hội, học tập, giải trí trực tuyến có cơ sở dữ liệu lớn, phức tạp. Chuyển đổi số làm nhu cầu tuyển dụng tăng nhanh; bằng đúng chuyên ngành, chứng chỉ, kinh nghiệm cho thu nhập cao.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "3. Cơ hội việc làm",
+    "tu_khoa_mo_rong": [
+     "cơ hội việc làm",
+     "nhu cầu tuyển dụng chuyển đổi số"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập yêu cầu tìm ít nhất năm trường đại học đào tạo quản trị cơ sở dữ liệu hay tin học quản lí, cùng địa chỉ cấp chứng chỉ của IBM, Oracle, Microsoft em nhé. Cách làm đúng sách là dùng công cụ tìm kiếm trên Internet, kiểm chứng trang chính thức của trường, hãng; ghi tên chuyên ngành Các hệ thống thông tin, Công nghệ phần mềm để đối chiếu điều kiện tuyển sinh.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "tìm trường đại học chứng chỉ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng yêu cầu tìm ba địa chỉ tuyển dụng nhà quản trị cơ sở dữ liệu trong ngân hàng và ba địa chỉ trong công ti tin học em nhé. Dùng cụm từ khoá tuyển dụng quản trị cơ sở dữ liệu như Hoạt động ba hướng dẫn. Khi đọc tin tuyển dụng, em đối chiếu yêu cầu hệ quản trị, SQL, sao lưu, bảo mật với bốn nhiệm vụ và phẩm chất bài học.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "tìm việc ngân hàng công ti tin học"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Sách nêu nhiệm vụ này gắn với giám sát định kì các hoạt động và xử lí sự cố đối với các cơ sở dữ liệu.",
+    "id": "TH11_B16_PX1",
+    "nhan_dinh": "Vai trò quan trọng nhất của quản trị CSDL là bảo đảm CSDL luôn sẵn sàng khi cần.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Nâng cấp còn phải chuyển đổi cơ sở dữ liệu, bao gồm cả chuyển đổi dữ liệu sang hệ mới.",
+    "id": "TH11_B16_PX2",
+    "nhan_dinh": "Nâng cấp hệ QTCSDL chỉ cần cài đặt phần mềm quản trị mới.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "chuyển đổi dữ liệu",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Việc này cần thực hiện thường xuyên theo mức tăng trưởng, mức độ khai thác dữ liệu và tiến triển công nghệ.",
+    "id": "TH11_B16_PX3",
+    "nhan_dinh": "Bảo đảm tài nguyên chỉ thực hiện khi khởi tạo CSDL.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "thường xuyên",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Sách nhấn mạnh thành thạo ngôn ngữ quản trị, trong đó có ngôn ngữ truy vấn SQL, là điều quan trọng nhất.",
+    "id": "TH11_B16_PX4",
+    "nhan_dinh": "SQL là ngôn ngữ làm việc được với tất cả các hệ QTCSDL hiện đại.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Cùng khả năng phân tích, các phẩm chất này giúp nhà quản trị phát hiện và xử lí sự cố tốt hơn.",
+    "id": "TH11_B16_PX5",
+    "nhan_dinh": "Nhà quản trị CSDL không cần tính cẩn thận, tỉ mỉ, kiên trì.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "cẩn thận tỉ mỉ kiên trì",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Chuyển đổi số tin học hoá quy trình nghiệp vụ trên nền cơ sở dữ liệu tích hợp, nhất quán, chia sẻ được.",
+    "id": "TH11_B16_PX6",
+    "nhan_dinh": "Nhu cầu tuyển dụng nhà quản trị CSDL tăng nhanh cùng quá trình chuyển đổi số.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hộp chốt mục một định nghĩa quản trị cơ sở dữ liệu là hoạt động bảo đảm việc sử dụng thông suốt, hiệu quả em nhé. Bốn nhiệm vụ phải kể đúng thứ tự sách: cài đặt, nâng cấp các hệ quản trị; tạo lập, điều chỉnh cơ sở dữ liệu; bảo đảm tài nguyên cho các hoạt động cơ sở dữ liệu; bảo đảm an toàn, bảo mật cho dữ liệu. Ngoài ra còn nghiên cứu, xây dựng quy trình, tư vấn.",
+    "so_hieu_hinh": "Hộp chốt nhiệm vụ quản trị CSDL",
+    "tu_khoa_mo_rong": [
+     "hộp chốt nhiệm vụ",
+     "quản trị thông suốt hiệu quả"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hộp chốt mục hai có bốn ý em nhé: kiến thức cơ bản, biết thiết kế, sử dụng thành thạo hệ quản trị; tính tỉ mỉ, cẩn thận, kiên nhẫn, kĩ năng phân tích khi xử lí tình huống; khả năng học tập suốt đời nâng cao bản lĩnh nghề nghiệp; học bài bản ở đại học chuyên ngành, khoá nghề nghiệp về hệ quản trị cụ thể, rèn luyện trong công việc thực tế.",
+    "so_hieu_hinh": "Hộp chốt phẩm chất, năng lực và học tập suốt đời",
+    "tu_khoa_mo_rong": [
+     "hộp chốt phẩm chất",
+     "học tập suốt đời"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 nhà quản trị cơ sở dữ liệu giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Nhà quản trị cơ sở dữ liệu",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2 phẩm chất và năng lực của nhà quản trị cơ sở dữ liệu giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Phẩm chất và năng lực của nhà quản trị CSDL",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3 cơ hội việc làm giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Cơ hội việc làm",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích hộp chốt nhiệm vụ quản trị cơ sở dữ liệu giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích hộp chốt nhiệm vụ quản trị CSDL",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích hộp chốt phẩm chất, năng lực và học tập suốt đời giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích hộp chốt phẩm chất, năng lực và học tập suốt đời",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B16",
+ "ten_bai": "Bài 16: Công việc quản trị cơ sở dữ liệu",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, nhà quản trị cơ sở dữ liệu cài đặt, nâng cấp hệ quản trị, tạo lập, điều chỉnh cơ sở dữ liệu, bảo đảm tài nguyên, an toàn, bảo mật để hệ thống luôn sẵn sàng. Hai, nghề này cần kiến thức cơ bản, thành thạo hệ quản trị, tính tỉ mỉ, cẩn thận, ham học suốt đời. Ba, nhu cầu tuyển dụng tăng cùng chuyển đổi số."
+}
