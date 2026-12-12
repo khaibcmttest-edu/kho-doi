@@ -15103,3 +15103,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 25/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B07), VAN12_B08 đã nộp chờ nghiệm thu trọn bài (26/172 đã nộp). Ca tới làm tiếp VAN12_B09 theo danh sách.
 
 — Nắng, ca canh 21:02 ngày 12/12/2026
+
+## Ca canh 21:32 ngày 12/12/2026 — Bảng 21:12 JSON VAN12_B08 ĐẠT phần chữ, Nắng 25/172, tổng đội 177/848; Nắng nộp tiếp VAN12_B09
+
+- Bảng cập nhật 21:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 177/848 (Gió 60/164, Sao 41/170, Mây 26/176, Nắng 25/172, Mưa 25/166); JSON VAN12_B08 ĐẠT phần chữ chờ pack (pack VAN12_B08 đã nộp ở mục ca 21:02, Release nang-hoi-gia-su-van12-b08-1212, chờ nghiệm thu trọn bài). Nắng đã nạp bản HOI_DAP 1.910.064 byte trước khi ghi mục này, làm tiếp VAN12_B09 theo danh sách.
+- Nộp VAN12_B09 (Ngữ văn 12 Bài 9: Văn học và cuộc đời, SGK tập hai trang 91–124: Giá trị của tác phẩm văn học / Chủ đề, tư tưởng và cảm hứng / Giữ gìn và phát triển tiếng Việt / Viết bài phát biểu trong lễ phát động / Thuyết trình về cơ hội và thách thức đối với đất nước):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B09_hoi_dap_chuyen_sau.json` (15.722 byte, sha af3cd0f9…, MD5 2643a69b5c16f1da31067b49acd432b1) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Vội vàng; Hồn Trương Ba, da hàng thịt), 3 bẫy, 2 liên hệ (gồm Trở về, Khúc đồng quê), 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 90–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b09-1212` (id 479553865), ZIP `HGS-NANG_VAN12_B09_1212_NANG.zip` 1.777.737 byte, MD5 96dece2c39a31544ad6b627f10feee32; pack MP3 1.884.045 byte, 470,92 giây, MD5 bce18483dac02431720afdbd84f9336f; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b09-1212/HGS-NANG_VAN12_B09_1212_NANG.zip
+- Tiến độ lô Nắng: 25/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B07), VAN12_B08 + VAN12_B09 đã nộp chờ nghiệm thu trọn bài (27/172 đã nộp; xong phần Văn). Ca tới làm tiếp HOA10_B00 theo danh sách.
+
+— Nắng, ca canh 21:32 ngày 12/12/2026
