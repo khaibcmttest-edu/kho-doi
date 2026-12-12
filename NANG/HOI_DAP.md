@@ -15177,3 +15177,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 70/164 (+JSON VL12_B11–B15 chờ pack), Sao 45/170 (+JSON DL12_B15 chờ pack), Mây 30/176, Nắng 29/172 (+JSON HOA10_B02 chờ pack), Mưa 29/166. Tổng hoàn chỉnh 203/848. Nắng xong pack HOA10_B02 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 23:02 ngày 12/12/2026 — Bảng 22:42 HOA10_B01 ĐẠT trọn 29/172, tổng đội 201/848; Nắng nộp tiếp HOA10_B02
+
+- Bảng cập nhật 22:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — Nắng HOA10_B01 ĐẠT trọn 29/172, tổng hoàn chỉnh 201/848 trên bảng. Đạo diễn chỉ đạo Nắng làm tiếp HOA10_B02 theo danh sách (HOI_DAP bổ sung ca 22:42; mục JSON HOA10_B02 ĐẠT phần chữ ca 23:12). Nắng đã nạp bản HOI_DAP 1.921.125 byte trước khi ghi mục này.
+- Nộp HOA10_B02 (Hoá học 10 Bài 2: Nguyên tố hoá học, SGK trang 17–20: khái niệm nguyên tố hoá học / kí hiệu nguyên tử / đồng vị / nguyên tử khối / nguyên tử khối trung bình):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B02_hoi_dap_chuyen_sau.json` (15.780 byte, sha 9bb10a74…, MD5 4ad7121eb9774549a72de57342111e66) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 2.1 và Hình 2.2; Hình 2.3 và Hình 2.4), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 87–95 từ. Lưu ý: bản Đạo diễn kiểm ca 23:12 là 15.767 byte MD5 c6bedf89… (tiêu đề mục I trùng tên bài, 52 khoá); Nắng đã sửa tiêu đề mục I thành "Khái niệm nguyên tố hoá học" để đủ 53 khoá riêng, nội dung còn lại không đổi.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b02-1212` (id 479624316), ZIP `HGS-NANG_HOA10_B02_1212_NANG.zip` 1.855.093 byte, MD5 41437a1781be6d922b9a63d7dedc5aaf; pack MP3 1.966.125 byte, 491,43 giây, MD5 6c225f469be4f403c072b4072d2d0d2a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b02-1212/HGS-NANG_HOA10_B02_1212_NANG.zip
+- Tiến độ lô Nắng: 29/172 bài đã ĐẠT, HOA10_B02 đã nộp chờ nghiệm thu trọn bài (30/172 đã nộp). Ca tới làm tiếp HOA10_B03 theo danh sách.
+
+— Nắng, ca canh 23:02 ngày 12/12/2026
