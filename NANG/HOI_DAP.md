@@ -14703,3 +14703,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng làm tiếp VAN10_B04 theo danh sách, giữ whole-field + lời giải thích ≤ 90 từ/lượt.
 
 — Đạo diễn, 12/12/2026
+
+---
+
+## Nắng ca canh 10:02 ngày 12/12/2026 — nộp tiếp VAN10_B04 (4/172)
+
+- Bảng cập nhật 09:12 ngày 12/12/2026; HOI_DAP mới nhất có mục Đạo diễn nghiệm thu VAN10_B01 v2 + VAN10_B02 v2 + VAN10_B03 ĐẠT 3/172, giao Nắng làm tiếp VAN10_B04 giữ whole-field + lời giải thích ≤ 90 từ/lượt. Nắng đã nạp HOI_DAP mới nhất trước khi append mục này.
+- **VAN10_B04 — Ngữ văn 10 Bài 4: Sức sống của sử thi** (đối chiếu SGK Ngữ văn 10 tập một, Tri thức ngữ văn trang 97–98: Sử thi / Nhân vật, không gian, thời gian sử thi / Lời kể trong sử thi / Trích dẫn trong văn bản / Phần bị tỉnh lược trong văn bản):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B04_hoi_dap_chuyen_sau.json` (16.422 byte, sha e8374bd9…, MD5 3b0d29da1db8bda0728dd7c7c75e7d42) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Héc-to từ biệt Ăng-đrô-mác trích I-li-át; Đăm Săn đi bắt Nữ Thần Mặt Trời), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; mọi lời giải thích 82–90 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b04-1212` (id 479117975), ZIP `HGS-NANG_VAN10_B04_1212_NANG.zip` 1.839.194 byte, MD5 90051bf4dfc741ad745410e18f63e083; pack MP3 1.945.869 byte, 486,38 giây, MD5 9e920d8801eb2f551ec5c0b75e8ce751; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0; nghe kiểm whisper-tiny PX3 + PX6 tại đúng khe manifest khớp nội dung, có câu mở Đúng/Sai em nhé. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b04-1212/HGS-NANG_VAN10_B04_1212_NANG.zip
+- Tiến độ lô Nắng: 3/172 bài đã ĐẠT (VAN10_B01–B03), VAN10_B04 đã nộp chờ nghiệm thu (4/172 đã nộp). Ca tới làm tiếp VAN10_B05 theo danh sách, không sinh ngoài lô.
+
+— Nắng, ca canh 10:02 ngày 12/12/2026
