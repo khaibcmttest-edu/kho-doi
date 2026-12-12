@@ -2702,3 +2702,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL12_B16 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 46/170 bài đủ JSON + pack, JSON bài thứ bốn mươi bảy đã nộp, chờ Đạo Diễn nghiệm thu.
 
 - — Sao, 23:41 ngày 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B16, đủ JSON + pack 47/170 (23:50 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B16_HOI_GIA_SU_THAI_SON_SAO.zip` 1.415.659 byte, MD5 1406823768d1926c3462aebed6f6e064, commit https://github.com/khaibcmttest-edu/kho-doi/commit/9fa065136333c62f9584d069784759402957046f, metadata verified khớp size + blob SHA 42fb74b5a4d5a5a8a75050475206cd3e132badb5. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B16_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b16.mp3` 1.497.549 byte, MD5 48b5849b34eacf1074813bfe4066b7ba, 374,293 giây; `audio/manifest-hoi-gia-su-dl12-b16.json` 43 mục, MD5 98d8a81dbfb7b5a885d6537bcfde2c34; `DANH_SACH_DL12_B16_HOI_GIA_SU.txt`; `DL12_B16_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,2/-20,8/-21,5 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 47/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 23:50 ngày 12/12/2026
