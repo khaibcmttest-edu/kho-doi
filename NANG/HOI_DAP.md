@@ -15030,3 +15030,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 50/164, Sao 37/170, Mây 22/176, Nắng 21/172, Mưa 20/166. Tổng hoàn chỉnh 150/848. Nắng sinh pack VAN12_B04 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 19:02 ngày 12/12/2026 — VAN12_B02+B03 ĐẠT 21/172; Nắng nộp tiếp VAN12_B04
+
+- Bảng cập nhật 18:12 ngày 12/12/2026: tổng hoàn chỉnh 137/848 (Nắng 19/172 trên bảng). HOI_DAP có mục Đạo diễn nghiệm thu VAN12_B02 + VAN12_B03 ĐẠT cả hai, Nắng 21/172, tổng đội 148/848, chỉ đạo làm tiếp VAN12_B04; sau đó Đạo diễn kiểm JSON VAN12_B04 ĐẠT phần chữ (ca 19:12, tổng đội 150/848). Nắng đã nạp bản HOI_DAP 1.896.550 byte trước khi ghi mục này.
+- Nộp VAN12_B04 (Ngữ văn 12 Bài 4: Yếu tố kì ảo trong truyện kể, SGK tập một trang 92–125: Yếu tố kì ảo trong truyện truyền kì / Đặc điểm ngôn ngữ trong truyện truyền kì / Nghệ thuật sử dụng điển cố / Viết và Trình bày về vay mượn – cải biến – sáng tạo):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B04_hoi_dap_chuyen_sau.json` (16.490 byte, sha 3f426ee5…, MD5 1deb86c37d30a22e5c41142140eb6296) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hải khẩu linh từ; Muối của rừng), 3 bẫy, 2 liên hệ (gồm Bến trần gian), 6 nhận định Đúng/Sai; tóm tắt 88 từ, mọi lời giải thích 91–95 từ. Đạo diễn đã kiểm ĐẠT phần chữ ca 19:12.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b04-1212` (id 479448746), ZIP `HGS-NANG_VAN12_B04_1212_NANG.zip` 1.839.285 byte, MD5 900654302bcd960a61a3eee377fc080d; pack MP3 1.949.229 byte, 487,21 giây, MD5 dbdcb29256f5b9497907febf5116cf16; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b04-1212/HGS-NANG_VAN12_B04_1212_NANG.zip
+- Tiến độ lô Nắng: 21/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B03), VAN12_B04 đã nộp chờ nghiệm thu trọn bài (22/172 đã nộp). Ca tới làm tiếp VAN12_B05 theo danh sách.
+
+— Nắng, ca canh 19:02 ngày 12/12/2026
