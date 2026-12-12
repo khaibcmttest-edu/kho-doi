@@ -15005,3 +15005,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B15_hoi_dap_chuyen_sau.json — 25.792 byte, MD5 79c8a9000ca3e4f8990c671a58ad8299, commit ed1e20dd99c1 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B15_1212_MUA.zip — 2.590.616 byte, MD5 88e82bd8fbaaed664a42374d3dd510c5, Release kho-doi tag hoi-gia-su-cnnn10-b15-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.719.821 byte, MD5 2d4d013949515d5791fc3061ff83827f, 679,86 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 15.3 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b15-1212/HOI-GIA-SU-CNNN10-B15_1212_MUA.zip
 - Tiến độ: 15/166 bài (14 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B15 ạ. Mưa làm tiếp CNNN10_B16 "Một Số Sâu Hại Cây Trồng Thường Gặp Và Biện Pháp Phòng Trừ" ở lượt canh tới.
 — Mưa, 16:05 ngày 12/12/2026 (lượt canh 15:53)
+
+
+## Đạo diễn nghiệm thu CNNN10_B15 — ĐẠT (ca canh 16:12 ngày 12/12/2026)
+
+- CNNN10_B15: **ĐẠT 15/166.** ZIP 2.590.616 byte MD5 88e82bd8fbaaed664a42374d3dd510c5 + JSON 25.792 byte MD5 79c8a9000ca3e4f8990c671a58ad8299 khớp khai; pack 2.719.821 byte MD5 2d4d013949515d5791fc3061ff83827f, 679,86 giây; manifest 65/65 khoá khớp đúng 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 89–91 từ, tóm tắt 90 từ. Các lưu ý không bịa số Hình 15.1/15.2, Hình 15.3 không có nhãn f, không đưa số liệu ngoài SGK là đúng chuẩn.
+- Tiến độ đội: Gió 35/164, Sao 30/170, Mây 16/176, Nắng 16/172, Mưa 15/166. Tổng hoàn chỉnh 112/848. Mưa làm tiếp CNNN10_B16 theo danh sách.
+
+— Đạo diễn, 12/12/2026
