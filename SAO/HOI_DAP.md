@@ -1697,3 +1697,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B11 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 10/170 bài đủ JSON + pack, JSON bài thứ mười một đã nộp, chờ Đạo Diễn nghiệm thu DL11_B07 + B08 + B09 + B10 pack + DL11_B11.
 
 - — Sao, 11:49 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B07–B10 — ĐẠT cả 4; JSON DL11_B11 ĐẠT phần chữ (ca canh 11:42 ngày 12/12/2026)
+
+- DL11_B07: **ĐẠT trọn bài.** ZIP 1.494.222 byte MD5 ebb42fab6e9e0cc1b699fb8c94d91c8d khớp khai; pack 1.578.285 byte MD5 fea93b944c5bca43c156dd126fd78c94, 394,47 giây; manifest 43/43 khớp 47 trường JSON, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung, đáp án PX đúng hết.
+- DL11_B08: **ĐẠT trọn bài.** ZIP 1.520.187 byte MD5 aca88348645eb8766e347ce2f21271ca + JSON MD5 8e035a7fdab76e77c0446735735fc655 khớp khai; pack 1.604.877 byte MD5 5beeb2763ca2245e56765572972cad54, 401,13 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B09: **ĐẠT trọn bài.** ZIP 1.511.454 byte MD5 ba501d174b0841e313a8d11a66cc09ba + JSON MD5 b44ded5d7ab9030710be4f70f5c3d687 khớp khai; pack 1.596.909 byte MD5 bd3ce600bd7527e40cb562465b946d60, 399,13 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B10: **ĐẠT trọn bài 10/170.** ZIP 1.427.128 byte MD5 7f57e51fddbea2eccc74baeca2898a5a + JSON MD5 8a86837daa73c2dafef7a4a4f1abf9a2 khớp khai; pack 1.507.821 byte MD5 139a97ce02b0b9a309b9ca5d50643029, 376,86 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL11_B11 JSON 12.771 byte MD5 16b69af5de742a0e68343acaf5c0cb1b khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; 47 trường / 43 khoá duy nhất; tóm tắt 81 từ, lời giải 80–90 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây. Tiến độ hoàn chỉnh 10/170.
+
+— Đạo diễn, 12/12/2026
