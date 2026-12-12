@@ -1,0 +1,205 @@
+{
+  "ma_bai": "DL11_B28",
+  "ten_bai": "Bài 28: Thực hành: Viết báo cáo về sự thay đổi của kinh tế vùng duyên hải Trung Quốc",
+  "tom_tat_sgk": "Em nhớ ba ý chính của bài thực hành nhé. Một, vùng duyên hải gồm mười một tỉnh, thành phố giáp biển phía đông Trung Quốc. Hai, năm hai nghìn hai mươi mốt vùng chiếm khoảng năm mươi ba phẩy sáu phần trăm G D P cả nước, tổng G D P chín nghìn năm trăm tỉ đô la, hơn gấp đôi năm hai nghìn mười một. Ba, Quảng Đông, Giang Tô dẫn đầu, vùng là động lực thúc đẩy nội địa và miền Tây phát triển.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1 và 2: Nội dung, nguồn tư liệu",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một và hai nội dung, nguồn tư liệu bài thực hành giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3 và 4: Cấu trúc, thông tin tham khảo",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục ba và bốn cấu trúc báo cáo, thông tin tham khảo giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 28: GDP vùng duyên hải 2011–2021",
+        "cau_hoi_kich_hoat": "Thầy giải thích Bảng 28 G D P các tỉnh, thành phố vùng duyên hải giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 28: Một góc thành phố Thượng Hải",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 28 một góc thành phố Thượng Hải giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1_2",
+        "tieu_de_muc": "1. Nội dung và 2. Nguồn tư liệu",
+        "tu_khoa_mo_rong": [
+          "nội dung nguồn tư liệu thực hành duyên hải Trung Quốc",
+          "viết báo cáo phát triển kinh tế internet sách báo",
+          "mục 1 mục 2"
+        ],
+        "loi_giai_thich_thai_son": "Bài thực hành yêu cầu viết báo cáo về sự phát triển kinh tế tại vùng duyên hải Trung Quốc em nhé. Nguồn tư liệu gồm thông tin trên in-tơ-nét có nội dung liên quan, cùng sách, báo, tạp chí liên quan. Em cần chọn lọc số liệu đáng tin cậy, ghi rõ nguồn và năm, tránh sao chép tràn lan. Trọng tâm là làm rõ vùng thay đổi ra sao, vai trò thế nào đối với cả nước Trung Quốc hiện nay."
+      },
+      {
+        "ma_muc": "MUC_3_4",
+        "tieu_de_muc": "3. Gợi ý cấu trúc báo cáo và 4. Thông tin tham khảo",
+        "tu_khoa_mo_rong": [
+          "cấu trúc báo cáo thông tin tham khảo duyên hải",
+          "giới thiệu vùng thay đổi GDP vai trò",
+          "mục 3 mục 4"
+        ],
+        "loi_giai_thich_thai_son": "Cấu trúc báo cáo gồm giới thiệu vùng duyên hải, rồi những thay đổi của vùng về G D P và vai trò đối với nền kinh tế Trung Quốc em nhé. Vùng gồm mười một tỉnh, thành phố giáp biển phía đông, chiếm khoảng năm mươi ba phẩy sáu phần trăm G D P cả nước năm hai nghìn hai mươi mốt. Đây là khu vực phát triển, động lực thúc đẩy nội địa và miền Tây phát triển theo."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 28",
+        "tu_khoa_mo_rong": [
+          "bảng 28",
+          "GDP vùng duyên hải 2011 2021",
+          "tổng 4410 lên 9500 tỉ USD Quảng Đông 1947"
+        ],
+        "loi_giai_thich_thai_son": "Bảng hai mươi tám cho thấy G D P vùng duyên hải tăng mạnh em nhé. Tổng số tăng từ bốn nghìn bốn trăm mười tỉ đô la năm hai nghìn mười một lên chín nghìn năm trăm tỉ năm hai nghìn hai mươi mốt, hơn gấp đôi. Quảng Đông cao nhất một nghìn chín trăm bốn mươi bảy tỉ, Giang Tô một nghìn tám trăm ba mươi hai, Sơn Đông một nghìn ba trăm linh tám. Hải Nam thấp nhất một trăm linh hai tỉ đô la."
+      },
+      {
+        "so_hieu_hinh": "Hình 28",
+        "tu_khoa_mo_rong": [
+          "hình 28",
+          "một góc thành phố Thượng Hải",
+          "1700 tổ chức tài chính Hồng Công 100 ngân hàng"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai mươi tám là một góc thành phố Thượng Hải hiện đại ven sông em nhé. Sách giáo khoa cho biết Thượng Hải là nơi đặt trụ sở khoảng một nghìn bảy trăm tổ chức tài chính. Hồng Công là một trong những trung tâm tài chính lớn nhất thế giới, có tới một trăm ngân hàng lớn đặt trụ sở hoặc chi nhánh. Hình ảnh minh hoạ sức mạnh dịch vụ, tài chính của vùng duyên hải Trung Quốc."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy vùng duyên hải gồm mười tỉnh thành phố",
+          "mười một tỉnh thành phố giáp biển phía đông",
+          "Liêu Ninh đến Hải Nam"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là đếm thiếu số tỉnh, thành phố vùng duyên hải em nhé. Sách giáo khoa ghi rõ vùng gồm mười một tỉnh, thành phố giáp biển phía đông Trung Quốc: Liêu Ninh, Thiên Tân, Hà Bắc, Sơn Đông, Giang Tô, Thượng Hải, Chiết Giang, Phúc Kiến, Quảng Đông, Quảng Tây, Hải Nam. Đếm đủ mười một mới đúng, đừng bỏ Quảng Tây hay Hải Nam ở phía nam khi liệt kê trong bài báo cáo của em."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy Thượng Hải GDP cao nhất vùng duyên hải",
+          "Quảng Đông 1947 Giang Tô 1832 Thượng Hải 680",
+          "GDP năm 2021 tỉ USD"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng Thượng Hải có G D P cao nhất vùng duyên hải em nhé. Bảng hai mươi tám năm hai nghìn hai mươi mốt cho thấy Quảng Đông cao nhất một nghìn chín trăm bốn mươi bảy tỉ đô la, Giang Tô một nghìn tám trăm ba mươi hai, Sơn Đông một nghìn ba trăm linh tám, Chiết Giang một nghìn một trăm năm mươi bảy. Thượng Hải chỉ sáu trăm tám mươi tỉ, thấp hơn nhiều tỉnh khác trong vùng duyên hải."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy vùng duyên hải chiếm dưới một nửa GDP Trung Quốc",
+          "53,6% GDP Trung Quốc năm 2021",
+          "tổng GDP duyên hải 9500 tỉ USD"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nói vùng duyên hải chiếm dưới một nửa G D P Trung Quốc em nhé. Thông tin tham khảo ghi vùng chiếm khoảng năm mươi ba phẩy sáu phần trăm G D P của Trung Quốc năm hai nghìn hai mươi mốt, tức hơn một nửa cả nước. Tổng G D P mười một tỉnh, thành phố đạt chín nghìn năm trăm tỉ đô la. Đây là khu vực kinh tế phát triển nhất, đóng góp quan trọng vào tăng trưởng chung."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ vùng duyên hải động lực nội địa miền Tây",
+          "53,6% GDP lan toả phát triển",
+          "cảng biển công nghiệp dịch vụ tài chính"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với vai trò lan toả phát triển em nhé. Vùng duyên hải chiếm khoảng năm mươi ba phẩy sáu phần trăm G D P, là động lực thúc đẩy kinh tế vùng nội địa và miền Tây Trung Quốc. Cảng biển, công nghiệp, dịch vụ, tài chính ở đây kết nối thị trường thế giới với trong nước. Việt Nam cũng cần phát triển vùng ven biển gắn với lan toả vào nội địa, tránh chênh lệch quá lớn giữa các vùng."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ Thượng Hải trung tâm tài chính duyên hải",
+          "1700 tổ chức tài chính Thượng Hải",
+          "Quảng Đông Giang Tô dẫn đầu GDP"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với các trung tâm kinh tế ven biển em nhé. Thượng Hải đặt trụ sở khoảng một nghìn bảy trăm tổ chức tài chính, Quảng Đông và Giang Tô dẫn đầu G D P vùng duyên hải năm hai nghìn hai mươi mốt. Sức mạnh đến từ cảng biển, công nghiệp, thương mại, tài chính tập trung. Việt Nam cần xây dựng trung tâm tài chính, cảng biển hiện đại ở vùng ven biển để thu hút đầu tư, nâng năng lực cạnh tranh."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL11_B28_PX1",
+        "nhan_dinh": "Vùng duyên hải Trung Quốc gồm 11 tỉnh, thành phố giáp biển ở phía đông.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "mười một tỉnh thành phố"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách giáo khoa liệt kê đủ mười một tỉnh, thành phố."
+      },
+      {
+        "id": "DL11_B28_PX2",
+        "nhan_dinh": "Vùng duyên hải chiếm khoảng 53,6% GDP của Trung Quốc năm 2021.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "53,6 phần trăm G D P"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Vùng chiếm hơn một nửa G D P cả nước."
+      },
+      {
+        "id": "DL11_B28_PX3",
+        "nhan_dinh": "Thượng Hải có GDP cao nhất vùng duyên hải năm 2021.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "Quảng Đông cao nhất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Quảng Đông cao nhất, Thượng Hải sáu trăm tám mươi tỉ."
+      },
+      {
+        "id": "DL11_B28_PX4",
+        "nhan_dinh": "Tổng GDP vùng duyên hải năm 2021 đạt 9 500 tỉ USD.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "chín nghìn năm trăm tỉ"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Bảng hai mươi tám ghi rõ tổng số này."
+      },
+      {
+        "id": "DL11_B28_PX5",
+        "nhan_dinh": "GDP Quảng Đông năm 2021 đạt 1 947 tỉ USD, cao nhất vùng duyên hải.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "Quảng Đông 1947 tỉ"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Quảng Đông dẫn đầu mười một tỉnh, thành phố."
+      },
+      {
+        "id": "DL11_B28_PX6",
+        "nhan_dinh": "Hải Nam có GDP cao hơn Quảng Đông năm 2021.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "Hải Nam thấp nhất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Hải Nam thấp nhất, chỉ một trăm linh hai tỉ."
+      }
+    ]
+  }
+}
