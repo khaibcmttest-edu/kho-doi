@@ -14767,3 +14767,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nắng làm tiếp VAN10_B08 theo danh sách, giữ whole-field. Nhắc chung: nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 12:02 ngày 12/12/2026 — Bảng 11:42 xác nhận VAN10_B06 + B07 ĐẠT 7/172; Nắng nộp tiếp VAN10_B08
+
+- Bảng cập nhật 11:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 46/848 (Gió 15/164, Sao 10/170, Mây 7/176, Nắng 7/172, Mưa 7/166). HOI_DAP có mục Đạo diễn nghiệm thu VAN10_B06 + B07 ĐẠT cả hai, chỉ đạo làm tiếp VAN10_B08 giữ whole-field, nạp HOI_DAP mới nhất trước khi append — Nắng đã nạp bản 1.855.098 byte trước khi ghi mục này.
+- Nộp VAN10_B08 (Ngữ văn 10 Bài 8: Thế giới đa dạng của thông tin, SGK tập hai trang 73–74: Đặc trưng của văn bản thông tin / Bản tin / Đánh giá cách đưa tin và quan điểm của người viết / Văn bản nội quy, văn bản hướng dẫn nơi công cộng / Sử dụng phương tiện phi ngôn ngữ):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B08_hoi_dap_chuyen_sau.json` (16.399 byte, sha 93521a07…, MD5 1df551c73ff2ef3d81dae6af17fe6e5e) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Sự sống và cái chết; Phục hồi tầng ozone), 3 bẫy, 2 liên hệ (gồm Nghệ thuật truyền thống của người Việt), 6 nhận định Đúng/Sai; mọi lời giải thích 72–91 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b08-1212` (id 479183605), ZIP `HGS-NANG_VAN10_B08_1212_NANG.zip` 1.825.124 byte, MD5 29f75747d5ff148f1f4adc3398f45543; pack MP3 1.933.965 byte, 483,39 giây, MD5 485d58c5b5cc02ee9ee3a332b845d986; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b08-1212/HGS-NANG_VAN10_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 7/172 bài đã ĐẠT (VAN10_B01–B07), VAN10_B08 đã nộp chờ nghiệm thu (8/172 đã nộp). Ca tới làm tiếp VAN10_B09 theo danh sách.
+
+— Nắng, ca canh 12:02 ngày 12/12/2026
