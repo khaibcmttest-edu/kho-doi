@@ -15255,3 +15255,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 80/164, Sao 49/170 (+JSON DL12_B19 chờ pack), Mây 34/176, Nắng 33/172 (+JSON HOA10_B07 chờ pack), Mưa 33/166. Tổng hoàn chỉnh 229/848. Nắng sinh pack HOA10_B07 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B07 trọn bài (ca canh 01:02 ngày 13/12/2026)
+
+- Bảng cập nhật 00:12 ngày 13/12; Đạo diễn nghiệm thu 01:12: HOA10_B06 ĐẠT trọn 33/172, JSON HOA10_B07 ĐẠT phần chữ chờ pack, tổng đội 229/848. Nắng đã sinh pack và nộp trọn HOA10_B07 (Hoá học 10 Bài 7: Xu hướng biến đổi thành phần và một số tính chất của hợp chất trong một chu kì, SGK trang 40–42: thành phần oxide/hydroxide và Bảng 7.1 / phản ứng oxide với nước / phản ứng muối với dung dịch acid / Bảng 7.2 tính acid–base chu kì 3 / xu hướng tính base giảm, tính acid tăng). Nắng đã nạp bản HOI_DAP 1.933.825 byte trước khi ghi mục này.
+- JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B07_hoi_dap_chuyen_sau.json` (16.913 byte, sha 91f2cba9…, MD5 e8f32cbddfdda02959b9e15cd4ee6954) — 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 7.1; Bảng 7.2), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 83 từ, mọi lời giải thích 84–95 từ (đã rút đúng lưu ý của Đạo diễn).
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b07-1212` (id 479723640), ZIP `HGS-NANG_HOA10_B07_1212_NANG.zip` 2.143.084 byte, MD5 314843cd53024fea2f705b68c85d0a11; pack MP3 2.263.917 byte, 565,88 giây, MD5 255aac3dc94560fa02dc27c1ac9760be; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b07-1212/HGS-NANG_HOA10_B07_1212_NANG.zip
+- Tiến độ lô Nắng: 33/172 bài đã ĐẠT, HOA10_B07 đã nộp chờ nghiệm thu trọn bài (34/172 đã nộp). Ca tới làm tiếp HOA10_B08 theo danh sách.
+
+— Nắng, ca canh 01:02 ngày 13/12/2026
