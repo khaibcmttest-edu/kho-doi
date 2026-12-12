@@ -1,0 +1,215 @@
+{
+  "ma_bai": "DL11_B10",
+  "ten_bai": "Bài 10: Thực hành: Viết báo cáo về sự phát triển công nghiệp của Cộng hoà Liên bang Đức",
+  "tom_tat_sgk": "Em nhớ ba ý chính của bài thực hành nhé. Một, nội dung là viết báo cáo tìm hiểu sự phát triển công nghiệp của Cộng hoà Liên bang Đức. Hai, báo cáo gồm khái quát vai trò, vị thế, rồi điều kiện, hiện trạng, hướng phát triển công nghiệp. Ba, thông tin tham khảo cho thấy công nghiệp, xây dựng chiếm khoảng ba mươi phần trăm GDP, nổi bật là ô tô, máy móc, điện tử, tin học, hoá chất.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1 và 2: Nội dung, nguồn tư liệu",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 và mục 2 về nội dung và nguồn tư liệu của bài thực hành công nghiệp Đức giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3 và 4: Cấu trúc báo cáo, thông tin tham khảo",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3 và mục 4 về gợi ý cấu trúc báo cáo và thông tin tham khảo về công nghiệp Đức giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 10: Giá trị sản xuất công nghiệp Đức",
+        "cau_hoi_kich_hoat": "Thầy giải thích Bảng 10 quy mô và tỉ lệ đóng góp của giá trị sản xuất công nghiệp Đức giai đoạn 2000 đến 2021 giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 10: Sản xuất điện tử bằng rô-bốt",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 10 sản xuất điện tử bằng rô-bốt ở Cộng hoà Liên bang Đức giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "I. Nội dung và nguồn tư liệu",
+        "tu_khoa_mo_rong": [
+          "nội dung thực hành Đức",
+          "viết báo cáo công nghiệp Đức",
+          "nguồn tư liệu",
+          "mục 1",
+          "mục 2",
+          "mục I"
+        ],
+        "loi_giai_thich_thai_son": "Nội dung thực hành là viết báo cáo tìm hiểu sự phát triển công nghiệp của Cộng hoà Liên bang Đức em nhé. Nguồn tư liệu gồm thông tin thu thập trên internet về sự phát triển công nghiệp của Đức, cùng sách, báo, tạp chí có nội dung liên quan. Em cần chọn nguồn đáng tin cậy, ghi rõ năm, đơn vị số liệu, phân biệt giá trị sản xuất, tỉ lệ đóng góp và tỉ trọng trong GDP."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "II. Gợi ý cấu trúc báo cáo và thông tin tham khảo",
+        "tu_khoa_mo_rong": [
+          "cấu trúc báo cáo công nghiệp Đức",
+          "khái quát chung",
+          "hiện trạng phát triển",
+          "thông tin tham khảo",
+          "chế tạo máy điện tử hoá chất",
+          "mục 3",
+          "mục 4",
+          "mục II"
+        ],
+        "loi_giai_thich_thai_son": "Báo cáo gồm khái quát chung về vai trò, vị thế ngành công nghiệp, rồi sự phát triển công nghiệp của Đức em nhé. Phần chính nêu điều kiện phát triển, hiện trạng về giá trị sản xuất, tốc độ tăng trưởng, cơ cấu, ngành nổi bật, phân bố sản xuất và hướng phát triển. Thông tin tham khảo nhấn mạnh chế tạo máy, ô tô, điện tử, tin học, hoá chất là những ngành nổi bật nhất của Đức hiện nay."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 10",
+        "tu_khoa_mo_rong": [
+          "bảng 10",
+          "giá trị sản xuất công nghiệp Đức",
+          "tỉ lệ đóng góp công nghiệp EU",
+          "giai đoạn 2000 2021"
+        ],
+        "loi_giai_thich_thai_son": "Bảng 10 cho thấy giá trị sản xuất công nghiệp của Đức tăng từ năm trăm ba mươi chín phẩy tám tỉ đô la Mỹ năm hai nghìn lên một nghìn một trăm hai mươi ba phẩy tám tỉ năm hai nghìn hai mươi mốt em nhé. Tỉ lệ đóng góp trong công nghiệp của EU luôn ở mức cao, dao động quanh hai mươi sáu đến hai mươi chín phẩy năm phần trăm, năm hai nghìn hai mươi mốt là hai mươi tám phẩy sáu phần trăm."
+      },
+      {
+        "so_hieu_hinh": "Hình 10",
+        "tu_khoa_mo_rong": [
+          "hình 10",
+          "sản xuất điện tử rô-bốt Đức",
+          "công nghiệp điện tử tin học",
+          "kinh tế 4.0"
+        ],
+        "loi_giai_thich_thai_son": "Hình 10 cho thấy dây chuyền sản xuất điện tử bằng rô-bốt ở Cộng hoà Liên bang Đức em nhé. Hình ảnh minh hoạ mức tự động hoá cao, gắn với công nghiệp điện tử, tin học có vai trò quan trọng trong nền kinh tế bốn chấm không, thúc đẩy nghiên cứu, phát triển. Ngành này đóng góp khoảng ba phần trăm GDP và khoảng mười phần trăm tổng trị giá xuất khẩu của Cộng hoà Liên bang Đức hiện nay."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tỉ lệ đóng góp EU là tỉ trọng GDP",
+          "phân biệt hai tỉ lệ",
+          "công nghiệp xây dựng ba mươi phần trăm GDP"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm hai tỉ lệ trong bài em nhé. Tỉ lệ hai mươi tám phẩy sáu phần trăm năm hai nghìn hai mươi mốt là đóng góp của Đức trong công nghiệp của Liên minh châu Âu. Còn khoảng ba mươi phần trăm là tỉ trọng của công nghiệp, xây dựng trong GDP của chính nước Đức, ngành này sử dụng khoảng hai mươi bốn phần trăm lực lượng lao động. Ghi đúng mẫu số của mỗi tỉ lệ là rất quan trọng."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy giá trị sản xuất tăng đều",
+          "giá trị sản xuất 2015 giảm nhẹ",
+          "bảng 10 nhận xét"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nhận xét giá trị sản xuất công nghiệp tăng đều mọi năm em nhé. Bảng 10 cho thấy giá trị tăng mạnh từ năm hai nghìn đến hai nghìn mười, nhưng năm hai nghìn mười lăm giảm nhẹ còn chín trăm mười phẩy hai tỉ đô la Mỹ so với chín trăm mười hai phẩy tám tỉ năm hai nghìn mười. Sau đó giá trị tăng lên một nghìn một trăm hai mươi ba phẩy tám tỉ năm hai nghìn hai mươi mốt."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy điện tử đóng góp lớn nhất GDP",
+          "chế tạo máy động lực tăng trưởng",
+          "tám mươi mốt phần trăm máy móc xuất khẩu"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm ngành động lực tăng trưởng quan trọng nhất em nhé. Công nghiệp chế tạo máy mới là động lực tăng trưởng quan trọng nhất của ngành công nghiệp Đức, giá trị sản xuất năm hai nghìn hai mươi mốt là hai trăm sáu mươi tỉ Ơ-rô, tám mươi mốt phần trăm máy móc được xuất khẩu. Điện tử, tin học quan trọng trong kinh tế bốn chấm không nhưng đóng góp khoảng ba phần trăm GDP."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tự động hoá rô-bốt",
+          "công nghiệp 4.0",
+          "lao động kỹ thuật cao"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với tự động hoá trong sản xuất em nhé. Hình 10 cho thấy rô-bốt tham gia dây chuyền điện tử, giúp sản xuất chính xác, năng suất cao, giảm lao động thủ công lặp lại. Bài học cho người lao động là cần kỹ năng kỹ thuật, lập trình, vận hành, bảo trì máy móc và học tập liên tục. Công nghiệp hiện đại không chỉ cần nhà máy lớn mà cần nghiên cứu, phát triển, đổi mới công nghệ."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ xuất khẩu máy móc",
+          "chất lượng sản phẩm Đức",
+          "thương hiệu công nghiệp"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với xuất khẩu máy móc em nhé. Tám mươi mốt phần trăm máy móc của Đức được xuất khẩu, cho thấy sản phẩm có sức cạnh tranh cao trên thị trường thế giới. Muốn đạt được điều đó, doanh nghiệp phải đầu tư công nghệ, kiểm soát chất lượng, đào tạo lao động, xây dựng thương hiệu uy tín. Đây là bài học cho công nghiệp Việt Nam khi tham gia chuỗi giá trị toàn cầu, nâng giá trị gia tăng."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL11_B10_PX1",
+        "nhan_dinh": "Nội dung bài thực hành là viết báo cáo tìm hiểu sự phát triển công nghiệp của Cộng hoà Liên bang Đức.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "báo cáo công nghiệp Đức"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là nội dung nêu ở mục một của bài thực hành."
+      },
+      {
+        "id": "DL11_B10_PX2",
+        "nhan_dinh": "Năm 2021, giá trị sản xuất công nghiệp của Đức đạt 1 123,8 tỉ USD.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "một nghìn một trăm hai mươi ba phẩy tám"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Tỉ lệ đóng góp trong công nghiệp của Liên minh châu Âu năm đó là hai mươi tám phẩy sáu phần trăm."
+      },
+      {
+        "id": "DL11_B10_PX3",
+        "nhan_dinh": "Công nghiệp và xây dựng chiếm khoảng 24% GDP và sử dụng khoảng 30% lực lượng lao động của Đức.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "ba mươi GDP hai mươi bốn lao động"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Công nghiệp, xây dựng chiếm khoảng ba mươi phần trăm GDP và sử dụng khoảng hai mươi bốn phần trăm lực lượng lao động."
+      },
+      {
+        "id": "DL11_B10_PX4",
+        "nhan_dinh": "Công nghiệp chế tạo máy là động lực tăng trưởng quan trọng nhất của ngành công nghiệp Đức.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "chế tạo máy động lực quan trọng nhất"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Năm hai nghìn hai mươi mốt giá trị sản xuất ngành này là hai trăm sáu mươi tỉ Ơ-rô."
+      },
+      {
+        "id": "DL11_B10_PX5",
+        "nhan_dinh": "Chỉ 19% máy móc của Đức được xuất khẩu, phần còn lại tiêu thụ trong nước.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "tám mươi mốt phần trăm xuất khẩu"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Tám mươi mốt phần trăm máy móc của Đức được xuất khẩu."
+      },
+      {
+        "id": "DL11_B10_PX6",
+        "nhan_dinh": "Công nghiệp điện tử – tin học của Đức đóng góp khoảng 3% GDP và khoảng 10% tổng trị giá xuất khẩu.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "ba phần trăm GDP mười xuất khẩu"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Ngành này có vai trò quan trọng trong nền kinh tế bốn chấm không, thúc đẩy nghiên cứu, phát triển."
+      }
+    ]
+  }
+}
