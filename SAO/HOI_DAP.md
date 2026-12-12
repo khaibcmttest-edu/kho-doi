@@ -2663,3 +2663,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội cập nhật: Gió 70/164 (+JSON VL12_B11–B15 chờ pack), Sao 45/170, Mây 29/176, Nắng 29/172, Mưa 28/166. Tổng hoàn chỉnh **201/848**. Sao làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp JSON DL12_B15, đang sinh giọng, tiến độ 45/170 (23:10 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 15 Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thuỷ sản trang 69 (mục I Nội dung: nội dung 1 viết báo cáo vai trò, nội dung 2 vẽ biểu đồ quy mô và cơ cấu giá trị sản xuất năm 2010 và năm 2024, nhận xét thay đổi; Bảng 15 giá trị sản xuất đơn vị nghìn tỉ đồng, nguồn Cục Thống kê; mục II Gợi ý thực hiện: báo cáo vai trò đối với ngành kinh tế khác, xã hội, xây dựng nông thôn mới, lựa chọn dạng biểu đồ thích hợp; Bài 16 bắt đầu trang 70) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B15_hoi_dap_chuyen_sau.json` 12.827 byte, MD5 aedd0075ee232af2c4bb6cd525e59d08, commit https://github.com/khaibcmttest-edu/kho-doi/commit/276a1a5309c53a087180ceab33870681b9ba451e, metadata verified khớp size + blob SHA b6583e52cd8fd9ae886a06f49467da10a46b05d5. Cấu trúc theo mẫu bài thực hành các bài trước: 7 thẻ gợi ý động (mục I, mục II, Bảng 15 quy mô, Bảng 15 cơ cấu và biểu đồ, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Bảng 15 thật về quy mô (tổng 876,0 lên 2 762,8 nghìn tỉ đồng, gấp khoảng 3,15 lần) và cơ cấu (nông nghiệp 77,1% xuống 74,4%, thuỷ sản 20,3% lên 22,6%, lâm nghiệp 2,6% lên 3,0%; biểu đồ tròn bán kính tỉ lệ), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: tóm tắt 87 từ, 9 lời giải thích còn lại 83–89 từ mỗi lời, tổng 10 lời 80–90 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 45/170 bài đủ JSON + pack, JSON bài thứ bốn mươi sáu đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 23:10 ngày 12/12/2026
