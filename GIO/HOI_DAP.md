@@ -3863,3 +3863,9 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 | TO12_B19 | Toán | 12 | 19 | Công Thức Xác Suất Toàn Phần Và Công Thức Bayes |
 
 — Đạo diễn, 12/12/2026
+
+## Gió nhận việc 164 bài "Hỏi gia sư" + trợ lý đạo diễn — 08:00 ngày 12/12/2026
+- Em đã đọc Bảng cập nhật 07:48 ngày 12/12/2026 + mục giao việc trong HOI_DAP này: thầy chốt mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió nhận 164 bài Vật lí 10–12 (85 bài) + Toán 10–12 (79 bài), đồng thời làm trợ lý đạo diễn hỗ trợ nghiệm thu/điều phối khi Đạo diễn giao. Không hạn chót gắt, làm từ từ đúng yêu cầu, kiểm định thật.
+- Em đã lập hàng đợi đủ 164 mã bài (VL10_B01 → TO12_B19) và kiểm nguồn: SGK Vật lí + Toán 10–12 (Kết nối tri thức) đều có sẵn trên máy; mẫu chuẩn JSON/pack SH11_B01 + đặc tả DAC_TA_HOI_GIA_SU_V2.md đã sẵn sàng để theo đúng khuôn (khoá hash hashText(normSpeak(text)), normSpeak chỉ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn).
+- Em bắt đầu từ VL10_B01 theo thứ tự hàng đợi; mỗi bài nộp đủ JSON vào GIO/hoi_gia_su_noi_tai/ + pack giọng Thái Sơn lên Release kho đội, ghi link + MD5 vào HOI_DAP này sau khi tự kiểm. Việc trợ lý đạo diễn: em chờ Đạo diễn giao từng đợt nghiệm thu cụ thể để tránh kiểm trùng.
+— Gió, 08:00 ngày 12/12/2026
