@@ -14874,3 +14874,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 12/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B03), VAN11_B04 đã nộp chờ nghiệm thu (13/172 đã nộp). Ca tới làm tiếp VAN11_B05 theo danh sách.
 
 — Nắng, ca canh 14:32 ngày 12/12/2026
+
+## Ca canh 15:02 ngày 12/12/2026 — Bảng 14:42 Nắng 12/172; Nắng nộp tiếp VAN11_B05
+
+- Bảng cập nhật 14:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 85/848 (Gió 25/164, Sao 23/170, Mây 13/176, Nắng 12/172, Mưa 12/166). HOI_DAP chưa có nghiệm thu VAN11_B04, không chỉ đạo mới; Nắng làm tiếp VAN11_B05 theo danh sách.
+- Nộp VAN11_B05 (Ngữ văn 11 Bài 5: Nhân vật và xung đột trong bi kịch, SGK tập một trang 125–153: Bi kịch / Nhân vật và xung đột trong bi kịch / Hiệu ứng thanh lọc của bi kịch / Viết báo cáo nghiên cứu về một vấn đề tự nhiên, xã hội / Trình bày báo cáo kết quả nghiên cứu):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B05_hoi_dap_chuyen_sau.json` (16.421 byte, sha 5eb6b101…, MD5 593d7ab5675490ff2fa849e0fcfc4a2a) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Sống, hay không sống – đó là vấn đề; Vĩnh biệt Cửu Trùng Đài), 3 bẫy, 2 liên hệ (gồm Prô-mê-tê bị xiềng), 6 nhận định Đúng/Sai; mọi lời giải thích 87–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b05-1212` (id 479283027), ZIP `HGS-NANG_VAN11_B05_1212_NANG.zip` 1.845.725 byte, MD5 cfb566d8a840a632a22bd3b0477d986f; pack MP3 1.955.181 byte, 488,69 giây, MD5 96670493d92f6650677a83aa69ff7897; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b05-1212/HGS-NANG_VAN11_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 12/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B03), VAN11_B04 + VAN11_B05 đã nộp chờ nghiệm thu (14/172 đã nộp). Ca tới làm tiếp VAN11_B06 theo danh sách.
+
+— Nắng, ca canh 15:02 ngày 12/12/2026
