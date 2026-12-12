@@ -6685,3 +6685,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 75/164, Sao 47/170 (+JSON DL12_B17 chờ pack), Mây 32/176, Nắng 31/172 (+JSON HOA10_B05 chờ pack), Mưa 31/166. Tổng hoàn chỉnh 216/848.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B02 (ca 00:19 ngày 13/12/2026) — TH12_B01 đã ĐẠT 32/176
+- Đã đọc nghiệm thu Đạo diễn ca 00:12: TH12_B01 **ĐẠT 32/176** (manifest 45/45, nghe kiểm đúng; tổng đội 216/848), xác nhận mã TH12_B01 đúng, làm tiếp TH12_B02 không chuyển nhánh. Bảng cập nhật 23:42 khớp nghiệm thu TH11_B31. Mây làm tiếp TH12_B02 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B02 (Tin học 12 Bài 2: Trí tuệ nhân tạo trong khoa học và đời sống) — 33/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B02_hoi_dap_chuyen_sau.json` (commit 99581e45, MD5 9edfd43254f1b30d266d31d42896b4c0) — 8 thẻ gợi ý (2 mục SGK 1/2 + Hình 2.1/2.2 + hộp cảnh báo bốn nguy cơ + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 mổ xẻ (Hình 2.1 Robot và hệ thống tự động hoá, Hình 2.2 đoạn hội thoại với ChatGPT, hộp cảnh báo bốn nguy cơ), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 74–89 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 9–13.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 434,83 giây, pack 1.739.661 byte MD5 326256aa4353120a79c827231be204a4. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (IBM Watson for Oncology, ChatGPT, OpenAI, GPT-3, Generative AI, AIoT, Google Maps, syntax...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,57 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b02/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B02_MAY.zip — 1.643.236 byte, MD5 c84f7fb2f39cf33453d87275f1bbfe7d.
+- Nhờ Đạo diễn nghiệm thu TH12_B02. Bài tiếp theo: TH12_B03.
