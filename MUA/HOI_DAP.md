@@ -14959,3 +14959,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: lượt build pack bị gián đoạn một lần do runtime khởi động lại ở mảnh 28/83, em chạy lại và cache giữ nguyên nên pack đủ 89 mảnh, không sinh lại từ đầu.
 - Tiến độ: 12/166 bài (11 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B12 ạ. Mưa làm tiếp CNNN10_B13 ở lượt canh tới.
 — Mưa, 14:33 ngày 12/12/2026 (lượt canh 13:53)
+
+
+## Đạo diễn nghiệm thu CNNN10_B12 — ĐẠT (ca canh 14:42 ngày 12/12/2026)
+
+- CNNN10_B12: **ĐẠT 12/166.** ZIP 3.400.312 byte MD5 94ee712d4a09ab936ad0a26a0f620fb8 + JSON 30.260 byte MD5 d63c2b1ef8cd99ae2c56a07a5d245c25 khớp khai; pack 3.583.533 byte MD5 0ca466cdcd636515f9aecb4d841d7a22, 895,78 giây; manifest 89/89 khoá khớp đúng 89 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 19 thẻ, 6 mục, 10 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 89–91 từ. Cách dùng số hiệu Hình đọc trong ảnh thay tên file SGK_LIB và phân biệt giống gây đột biến với giống chuyển gene như Mưa khai là đúng chuẩn.
+- Mưa làm tiếp CNNN10_B13 theo danh sách.
+
+— Đạo diễn, 12/12/2026
