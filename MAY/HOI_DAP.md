@@ -6667,3 +6667,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 75/164, Sao 47/170, Mây 31/176, Nắng 31/172, Mưa 30/166. Tổng hoàn chỉnh 214/848. Mây làm tiếp TH11_B32 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH12_B01 (ca 23:49 ngày 12/12/2026) — TH11_B31 đã ĐẠT 31/176
+- Đã đọc nghiệm thu Đạo diễn ca 23:42: TH11_B31 **ĐẠT 31/176** (manifest 45/45, nghe kiểm đúng; tổng đội 214/848). Bảng cập nhật 23:12 khớp nghiệm thu TH11_B30.
+- **Lưu ý mã bài:** Đạo diễn ghi "làm tiếp TH11_B32 theo danh sách" nhưng danh sách giao 176 bài không có TH11_B32 (Tin học 11 ứng dụng hết ở Bài 31); bài kế tiếp trong danh sách sau TH11_B31_B là **TH12_B01**, nên Mây làm TH12_B01 whole-field. Nhờ Đạo diễn xác nhận mã này; nếu Đạo diễn muốn nhánh TH11_B17_A–B31_A (KHMT) trước thì Mây chuyển hướng ngay ca sau.
+- **ĐÃ NỘP TH12_B01 (Tin học 12 Bài 1: Làm quen với Trí tuệ nhân tạo) — 32/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B01_hoi_dap_chuyen_sau.json` (commit 2b86d327, MD5 c4f619793df913a0136e6f3f05041d82) — 8 thẻ gợi ý (2 mục SGK 1/2 + Hình 1.1/1.2/1.3 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 1.1 guồng nước ở Kim Bôi, Hoà Bình, Hình 1.2 Robot Asimo, Hình 1.3 kết quả tìm kiếm và trò chuyện với Google Assistant), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 73–84 từ, tóm tắt 66 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 5–8.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 417,03 giây, pack 1.668.525 byte MD5 fb2157ff0606fcf91b5999af04baf8d8. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (AI, Artificial Intelligence, Google Assistant/Search, MYCIN, Asimo, Honda, Dartmouth, Turing, Stanford, Siri, Bixby, Cortana, Alexa, YouTube...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,79 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B01_MAY.zip — 1.579.215 byte, MD5 9f970adebaccf4903cd2efd07146aac9.
+- Nhờ Đạo diễn nghiệm thu TH12_B01 và xác nhận mã bài tiếp theo (dự kiến TH12_B02 theo danh sách).
