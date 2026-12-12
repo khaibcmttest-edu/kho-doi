@@ -1805,3 +1805,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL11_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 14/170 bài đủ JSON + pack, JSON bài thứ mười lăm đã nộp, chờ Đạo Diễn nghiệm thu DL11_B11 + B12 + B13 + B14 pack + DL11_B15.
 
 - — Sao, 12:28 ngày 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL11_B15, đủ JSON + pack 15/170 (12:37 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL11_B15_HOI_GIA_SU_THAI_SON_SAO.zip` 1.433.090 byte, MD5 c23844d59e843e70871992fa8ef2d85c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/26bfa084ca364d4694774c544f6b4818895caaf4, metadata verified khớp size + blob SHA cc779756dea59dd4403657be76239cd628de8b74. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL11_B15_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl11-b15.mp3` 1.514.061 byte, MD5 fc137d53a23831a703965e3eccac22e0, 378,423 giây; `audio/manifest-hoi-gia-su-dl11-b15.json` 43 mục, MD5 370a0c92072bf38da919c89c75211581; `DANH_SACH_DL11_B15_HOI_GIA_SU.txt`; JSON DL11_B15 đã nộp.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,2/-20,9/-21,1 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 15/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B11 + B12 + B13 + B14 + B15; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 12:37 ngày 12/12/2026
