@@ -2593,3 +2593,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 43/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 21:51 ngày 12/12/2026
+## Sao nộp JSON DL12_B13, đang sinh giọng, tiến độ 43/170 (22:09 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 13 Vấn đề phát triển ngành lâm nghiệp và thuỷ sản trang 59–65 (mục I lâm nghiệp: thế mạnh, hạn chế, tình hình phát triển, phân bố, quản lí và bảo vệ tài nguyên rừng với Bảng 13.1, Hình 13.1 bản đồ lâm nghiệp; mục II thuỷ sản: thế mạnh, hạn chế, tình hình phát triển, phân bố với Hình 13.2 bản đồ thuỷ sản, Bảng 13.2 sản lượng 2010–2024; render thêm dl12-067.jpg đến dl12-074.jpg từ PDF SGK Địa 12, Bài 14 bắt đầu trang 66) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B13_hoi_dap_chuyen_sau.json` 13.045 byte, MD5 63b35cb4672440374842c19f7db4b22c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/ee95f6ff4df536f089759a30eda523c5257c5f9e, metadata verified khớp size + blob SHA f6af325ab08d204f7b1c18dd92f2bd724fa25b0a. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 13.1/Hình 13.1, Bảng 13.2/Hình 13.2, bẫy, phản xạ, liên hệ), giải thích mục I và mục II, mổ xẻ Bảng 13.1/Hình 13.1 và Bảng 13.2/Hình 13.2 thật, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: tóm tắt 88 từ, 9 lời giải thích còn lại 80–90 từ mỗi lời, tổng 10 lời 80–90 từ, 43 khoá duy nhất (47 trường, kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B13 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 43/170 bài đủ JSON + pack, JSON bài thứ bốn mươi bốn đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 22:09 ngày 12/12/2026
