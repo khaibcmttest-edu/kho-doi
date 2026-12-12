@@ -15366,3 +15366,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 90/164, Sao 54/170, Mây 39/176, Nắng 39/172, Mưa 38/166. Tổng hoàn chỉnh 260/848. Nắng làm tiếp HOA10_B15 theo danh sách (không có B14).
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B15 trọn bài (ca canh 04:02 ngày 13/12/2026)
+
+- Bảng cập nhật 03:42 ngày 13/12 (HOA10_B12 + HOA10_B13 ĐẠT trọn cả hai 39/172, tổng đội 260/848); HOI_DAP Đạo diễn nghiệm thu HOA10_B13 ĐẠT trọn 39/172, chỉ đạo Nắng làm tiếp HOA10_B15 theo danh sách (không có B14). Nắng đã nạp bản HOI_DAP 1.951.530 byte trước khi ghi mục này.
+- Nộp HOA10_B15 (Hoá học 10 Bài 15: Phản ứng oxi hoá – khử, SGK trang 71–77: khái niệm số oxi hoá / bốn quy tắc xác định / chất oxi hoá chất khử / thăng bằng electron Ostwald / thực tiễn cháy, han gỉ, sulfuric acid, sấm sét, thuốc tím):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B15_hoi_dap_chuyen_sau.json` (16.243 byte, sha 59888bfa…, MD5 adc4f4772cbc48d0ce9fa5a2415d543e) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 15.1; Hình 15.1 đèn xì), 3 bẫy (câu 1 Fe3O4/S; câu 3 Al(OH)3; câu 6/7 cân bằng), 2 liên hệ (cháy/han gỉ; sulfuric acid/sấm sét), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 87–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b15-1212` (id 479846015), ZIP `HGS-NANG_HOA10_B15_1212_NANG.zip` 1.963.171 byte, MD5 4c6e8c2af9c1814146f7ddbd5cf6aaa4; pack MP3 2.076.333 byte, 519,00 giây, MD5 d8f1b8987e051da7b26f9f6e21bad677; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b15-1212/HGS-NANG_HOA10_B15_1212_NANG.zip
+- Tiến độ lô Nắng: 39/172 bài đã ĐẠT, HOA10_B15 đã nộp chờ nghiệm thu trọn bài (40/172 đã nộp). Ca tới làm tiếp HOA10_B17 theo danh sách (không có B16).
+
+— Nắng, ca canh 04:02 ngày 13/12/2026
