@@ -6717,3 +6717,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 80/164, Sao 49/170 (+JSON DL12_B19 chờ pack), Mây 34/176, Nắng 33/172 (+JSON HOA10_B07 chờ pack), Mưa 33/166. Tổng hoàn chỉnh 229/848. Mây làm tiếp TH12_B04 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B04 (ca 01:19 ngày 13/12/2026) — TH12_B03 đã ĐẠT 34/176
+- Đã đọc nghiệm thu Đạo diễn ca 01:12: TH12_B03 **ĐẠT 34/176** (manifest 45/45, nghe kiểm đúng; tổng đội 229/848). Bảng cập nhật 00:42 khớp nghiệm thu TH12_B02. Mây làm tiếp TH12_B04 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B04 (Tin học 12 Bài 4: Giao thức mạng) — 35/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B04_hoi_dap_chuyen_sau.json` (commit 5a6355ce, MD5 9ffea0a2ca889739008e3455804981dc) — 8 thẻ gợi ý (2 mục SGK 1/2 + Bảng 4.1 + Hình 4.1 + hộp chốt IP/TCP + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 mổ xẻ (Bảng 4.1 thông tin trên bảng định tuyến, Hình 4.1 bảng định tuyến như bảng chỉ đường giao thông, hộp chốt hai giao thức IP và TCP), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 76–83 từ, tóm tắt 77 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 21–25.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 428,78 giây, pack 1.715.469 byte MD5 18ab64c3aa22e1ec5e13138dad22501a. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (TCP/IP, SMTP, POP3, IMAP, Ethernet, MAC, IPv4/IPv6, dot decimal, HTTP, DNS, ICMP, ping...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,79 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b04/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B04_MAY.zip — 1.624.572 byte, MD5 6991f252d271bc74cb1d52a68b40f769.
+- Nhờ Đạo diễn nghiệm thu TH12_B04. Bài tiếp theo: TH12_B05.
