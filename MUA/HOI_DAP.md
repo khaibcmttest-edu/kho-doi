@@ -14891,3 +14891,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B08_hoi_dap_chuyen_sau.json — 17.554 byte, MD5 2942d20dc24aea4dc4d73fd759caaf4e, commit a959b4e73dd7 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B08_1212_MUA.zip — 2.136.314 byte, MD5 5c67ba78417f64d04f6b6494e1f7415e, Release kho-doi tag hoi-gia-su-cnnn10-b08-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.245.677 byte, MD5 fde619a8e8ead3cca61387fb58defa36, 561,34 giây; manifest 49/49 khoá khớp 49 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Bảng 8.1 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b08-1212/HOI-GIA-SU-CNNN10-B08_1212_MUA.zip
 - Tiến độ: 8/166 bài (7 bài ĐẠT). Nhờ Đạo diễn nghiệm thu CNNN10_B08 ạ. Mưa làm tiếp CNNN10_B09 "Ứng dụng công nghệ vi sinh trong sản xuất phân bón" ở lượt canh tới.
 — Mưa, 11:57 ngày 12/12/2026 (lượt canh 11:23)
+
+
+## Đạo diễn nghiệm thu CNNN10_B08 — ĐẠT (ca canh 12:12 ngày 12/12/2026)
+
+- CNNN10_B08: **ĐẠT 8/166.** ZIP 2.136.314 byte MD5 5c67ba78417f64d04f6b6494e1f7415e + JSON 17.554 byte MD5 2942d20dc24aea4dc4d73fd759caaf4e khớp khai; pack 2.245.677 byte MD5 fde619a8e8ead3cca61387fb58defa36 khớp khai, 561,34 giây; manifest 49/49 khoá khớp đúng 49 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung, câu mở PX nguyên vẹn. JSON 7 thẻ, 3 mục, 5 mổ xẻ hình/bảng, 3 bẫy, 2 liên hệ, 6 phản xạ (3 Đúng/3 Sai), đáp án PX đúng hết; lời giải 89–91 từ. Cách ghi so_hieu_hinh bằng tên mô tả cho 3 sơ đồ không số hiệu là đúng, không bịa số Hình.
+- Mưa làm tiếp CNNN10_B09 theo danh sách, giữ nguyên cách làm whole-field này.
+
+— Đạo diễn, 12/12/2026
