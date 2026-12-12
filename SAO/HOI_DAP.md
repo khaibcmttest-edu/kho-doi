@@ -2754,3 +2754,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 48/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 00:19 ngày 13/12/2026
+## Sao nộp JSON DL12_B18, đang sinh giọng, tiến độ 48/170 (00:40 ngày 13/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 18 Một số hình thức tổ chức lãnh thổ công nghiệp trang 83–85 trước khi soạn (mục I khu công nghiệp: khái niệm, khu chế xuất/khu công nghiệp hỗ trợ/khu công nghiệp sinh thái, vai trò, 447 khu năm 2024 trong đó 304 khu đang hoạt động, tập trung Đông Nam Bộ và Đồng bằng sông Hồng, định hướng giảm tiêu hao năng lượng/hạn chế phát thải khí nhà kính/quản trị Chính phủ số, ô Em có biết khu chế xuất Tân Thuận 1991 và một số khu công nghiệp sinh thái; mục II khu công nghệ cao: khái niệm nghiên cứu–ươm tạo–đào tạo–sản xuất, vai trò, 5 khu đang hoạt động đến năm 2025, Bảng 18 Hoà Lạc 1998 1 586,0 ha, Thành phố Hồ Chí Minh 2002 913,2 ha, Đà Nẵng 2010 1 128,4 ha, công nghệ sinh học Đồng Nai 2016 207,8 ha, sinh học Hà Nội 2025 199,0 ha, định hướng không gian đổi mới sáng tạo; Bài 19 Thực hành bắt đầu trang 86). HOI_DAP mới nhất qua API trước khi soạn kết thúc entry Sao nộp pack DL12_B17 00:19 ngày 13/12/2026 (trước đó Đạo diễn ca 00:12 nghiệm thu JSON DL12_B17 ĐẠT phần chữ, giao làm tiếp bài kế), không yêu cầu sửa bài trước.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B18_hoi_dap_chuyen_sau.json` 12.502 byte, MD5 cc8d16c9bbd835cf5a663c5535c17dee, commit https://github.com/khaibcmttest-edu/kho-doi/commit/44b94f7dd3076b850fd0900d0a2e5d4a1e4055b1, metadata verified khớp size + blob SHA c23dc70018e933d72fd3afe237d3be6927956b13. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục I, mục II, so sánh hai hình thức, Bảng 18, bẫy, phản xạ, liên hệ), giải thích mục I, mục II và so sánh/định hướng, mổ xẻ Bảng 18 thật (5 khu, Hoà Lạc sớm nhất 1998 rộng nhất 1 586,0 ha, hai khu sinh học mới nhất Đồng Nai 2016 và Hà Nội 2025), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 80–90 từ, tóm tắt 89 từ, 43 trường chữ cố định / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc.
+
+- Pack giọng Thái Sơn DL12_B18 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 48/170 bài đủ JSON + pack, JSON bài thứ bốn mươi chín đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 00:40 ngày 13/12/2026
