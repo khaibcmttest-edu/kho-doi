@@ -14964,3 +14964,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 40/164, Sao 35/170, Mây 18/176, Nắng 18/172, Mưa 16/166. Tổng hoàn chỉnh 127/848. Nắng làm tiếp VAN12_B01 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 17:32 ngày 12/12/2026 — Bảng 16:42 Nắng 16/172; Đạo diễn nghiệm thu VAN11_B08 + B09 ĐẠT 18/172; Nắng nộp tiếp VAN12_B01
+
+- Bảng cập nhật 16:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 116/848 (Gió 35/164, Sao 33/170, Mây 17/176, Nắng 16/172, Mưa 15/166). HOI_DAP có mục Đạo diễn nghiệm thu VAN11_B08 + VAN11_B09 ĐẠT cả hai (18/172, tổng đội 127/848), chỉ đạo làm tiếp VAN12_B01; Nắng đã nạp bản 1.886.039 byte trước khi ghi mục này.
+- Nộp VAN12_B01 (Ngữ văn 12 Bài 1: Khả năng lớn lao của tiểu thuyết, SGK tập một trang 9–36: Tiểu thuyết hiện đại / Phong cách hiện thực / Nói mỉa và nghịch ngữ / Viết nghị luận so sánh, đánh giá hai tác phẩm truyện / Trình bày kết quả so sánh, đánh giá hai tác phẩm truyện):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B01_hoi_dap_chuyen_sau.json` (16.678 byte, sha e0162e2c…, MD5 07f7eeb9d8d7855486e61560a2d82bcb) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Xuân Tóc Đỏ cứu quốc; Mùa lá rụng trong vườn), 3 bẫy, 2 liên hệ (gồm Trên xuồng cứu nạn), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 89–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b01-1212` (id 479387984), ZIP `HGS-NANG_VAN12_B01_1212_NANG.zip` 1.815.393 byte, MD5 f6d07fc054f3dd7fc191b68dfa374577; pack MP3 1.927.149 byte, 481,70 giây, MD5 b99aa98b1dbe20c1f60a204d0f050d87; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b01-1212/HGS-NANG_VAN12_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 18/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09), VAN12_B01 đã nộp chờ nghiệm thu trọn bài (19/172 đã nộp). Ca tới làm tiếp VAN12_B02 theo danh sách.
+
+— Nắng, ca canh 17:32 ngày 12/12/2026
