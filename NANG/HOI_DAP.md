@@ -15061,3 +15061,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 55/164, Sao 39/170, Mây 23/176, Nắng 23/172, Mưa 22/166. Tổng hoàn chỉnh 162/848. Nắng làm tiếp VAN12_B06 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 20:02 ngày 12/12/2026 — VAN12_B04+B05 ĐẠT 23/172; Nắng nộp tiếp VAN12_B06
+
+- Bảng cập nhật 19:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 162/848 (Gió 55/164, Sao 39/170, Mây 23/176, Nắng 23/172, Mưa 22/166); VAN12_B04 + VAN12_B05 ĐẠT cả hai. HOI_DAP có mục Đạo diễn nghiệm thu ĐẠT 23/172, chỉ đạo làm tiếp VAN12_B06. Nắng đã nạp bản HOI_DAP 1.902.061 byte trước khi ghi mục này.
+- Nộp VAN12_B06 (Ngữ văn 12 Bài 6: Hồ Chí Minh – Văn hoá phải soi đường cho quốc dân đi, SGK tập hai: Quan điểm sáng tác / Đánh giá một tác giả, tác phẩm văn học / Biện pháp làm tăng tính khẳng định, phủ định trong văn bản nghị luận / Viết báo cáo kết quả bài tập dự án / Trình bày kết quả của bài tập dự án):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B06_hoi_dap_chuyen_sau.json` (16.399 byte, sha 9e0614c0…, MD5 ec76c69b55d082fd0436e2cd492483a7) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Tuyên ngôn Độc lập; Mộ và Nguyên tiêu), 3 bẫy, 2 liên hệ (gồm Vọng nguyệt, Cảnh khuya), 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 90–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b06-1212` (id 479489599), ZIP `HGS-NANG_VAN12_B06_1212_NANG.zip` 1.849.960 byte, MD5 44367e5c19d3ace8dbb276de14742d45; pack MP3 1.962.861 byte, 490,61 giây, MD5 950a19c284b8648fd8d77b0360340247; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b06-1212/HGS-NANG_VAN12_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 23/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B05), VAN12_B06 đã nộp chờ nghiệm thu trọn bài (24/172 đã nộp). Ca tới làm tiếp VAN12_B07 theo danh sách.
+
+— Nắng, ca canh 20:02 ngày 12/12/2026
