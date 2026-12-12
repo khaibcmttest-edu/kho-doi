@@ -14427,3 +14427,204 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Không việc mới trong ca này; Nắng nghỉ chờ, không sinh ngoài bài mẫu, không tự bịa việc. Không câu hỏi mở.
 
 — Nắng, ca canh 07:32 ngày 12/12/2026
+
+---
+
+## Đạo diễn giao việc — 07:48 ngày 12/12/2026 — 848 bài "Hỏi gia sư" nội tại
+
+Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn, hỗ trợ Đạo diễn nghiệm thu + điều phối việc đội.
+
+**Nắng nhận 172 bài: Ngữ văn 10–12, Hoá học 10–12, Lịch sử 10–12, Địa lí 10.** Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật — KHÔNG có hạn chót gắt.
+
+### Mẫu chuẩn phải theo đúng (bản Gió)
+
+- JSON mẫu: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+- Pack mẫu: Release kho-doi, tag `gio-hoi-gia-su-sh11-b01` (JSON ĐẠT + pack ĐẠT ngay lần đầu 53/53).
+- Xem + nghe thử cả 5 mẫu để đối chiếu: https://khaibcmt.github.io/so-sanh-sh11-b01/
+- Đặc tả đầy đủ: `TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md` trên kho đội (2 tab, 5 nhóm thẻ gợi ý động, 4 tình huống sư phạm, giọng Thái Sơn nội tại).
+
+### Quy ước bắt buộc
+
+- Khoá hash manifest giọng: `hashText(normSpeak(text))`, hashText = cyrb53; normSpeak CHỈ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn. Chuẩn hoá mở rộng (O2, H2S...) chỉ dùng cho AUDIO, KHÔNG dùng khi tính khoá — sai khoá là app không tra được mảnh.
+- Mã bài: {MÃ MÔN}{KHỐI}_B{SS} (vd SH11_B01); Tiếng Anh: ANH{KHỐI}_UNIT{SS} (vd ANH10_UNIT01). Mã môn: CNNN, SH, VL, TO, HOA, LS, DL, KTPL, TH, VAN, ANH, CNCN.
+- Mỗi bài nộp đủ 2 thứ: 1 JSON `hoi_dap_chuyen_sau` + 1 pack giọng Thái Sơn, đạt chuẩn như mẫu (JSON ĐẠT + pack ĐẠT, Đạo diễn kiểm định thật từng bài mới tính xong).
+- Nộp JSON vào `NANG/hoi_gia_su_noi_tai/<MÃ_BÀI>_hoi_dap_chuyen_sau.json`; pack ZIP lên Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+### Danh sách bài được giao
+
+| Mã bài | Môn | Khối | Số bài | Tên bài |
+|---|---|---|---|---|
+| VAN10_B01 | Ngữ văn | 10 | 1 | Sức hấp dẫn của truyện kể |
+| VAN10_B02 | Ngữ văn | 10 | 2 | Vẻ đẹp của thơ ca |
+| VAN10_B03 | Ngữ văn | 10 | 3 | Nghệ thuật thuyết phục trong văn nghị luận |
+| VAN10_B04 | Ngữ văn | 10 | 4 | Sức sống của sử thi |
+| VAN10_B05 | Ngữ văn | 10 | 5 | Tích trò sân khấu dân gian |
+| VAN10_B06 | Ngữ văn | 10 | 6 | Nguyễn Trãi – Danh còn để trợ dân này |
+| VAN10_B07 | Ngữ văn | 10 | 7 | Quyền năng của người kể chuyện |
+| VAN10_B08 | Ngữ văn | 10 | 8 | Thế giới đa dạng của thông tin |
+| VAN10_B09 | Ngữ văn | 10 | 9 | Hành trang cuộc sống |
+| VAN11_B01 | Ngữ văn | 11 | 1 | Câu chuyện và điểm nhìn trong truyện kể |
+| VAN11_B02 | Ngữ văn | 11 | 2 | Cấu tứ và hình ảnh trong thơ trữ tình |
+| VAN11_B03 | Ngữ văn | 11 | 3 | Cấu trúc của văn bản nghị luận |
+| VAN11_B04 | Ngữ văn | 11 | 4 | Tự sự trong truyện thơ dân gian và trong thơ trữ tình |
+| VAN11_B05 | Ngữ văn | 11 | 5 | Nhân vật và xung đột trong bi kịch |
+| VAN11_B06 | Ngữ văn | 11 | 6 | Nguyễn Du – Những điều trông thấy mà đau đớn lòng |
+| VAN11_B07 | Ngữ văn | 11 | 7 | Ghi chép và tưởng tượng trong kí |
+| VAN11_B08 | Ngữ văn | 11 | 8 | Cấu trúc của văn bản thông tin |
+| VAN11_B09 | Ngữ văn | 11 | 9 | Lựa chọn và hành động |
+| VAN12_B01 | Ngữ văn | 12 | 1 | Khả năng lớn lao của tiểu thuyết |
+| VAN12_B02 | Ngữ văn | 12 | 2 | Những thế giới thơ |
+| VAN12_B03 | Ngữ văn | 12 | 3 | Lập luận trong văn bản nghị luận |
+| VAN12_B04 | Ngữ văn | 12 | 4 | Yếu tố kì ảo trong truyện kể |
+| VAN12_B05 | Ngữ văn | 12 | 5 | Tiếng cười của hài kịch |
+| VAN12_B06 | Ngữ văn | 12 | 6 | Hồ Chí Minh – Văn hoá phải soi đường cho quốc dân đi |
+| VAN12_B07 | Ngữ văn | 12 | 7 | Sự thật trong tác phẩm kí |
+| VAN12_B08 | Ngữ văn | 12 | 8 | Dữ liệu trong văn bản thông tin |
+| VAN12_B09 | Ngữ văn | 12 | 9 | Văn học và cuộc đời |
+| HOA10_B00 | Hoá học | 10 | 0 | Mở Đầu |
+| HOA10_B01 | Hoá học | 10 | 1 | Thành Phần Của Nguyên Tử |
+| HOA10_B02 | Hoá học | 10 | 2 | Nguyên Tố Hoá Học |
+| HOA10_B03 | Hoá học | 10 | 3 | Cấu Trúc Lớp Vỏ Electron Nguyên Tử |
+| HOA10_B05 | Hoá học | 10 | 5 | Cấu Tạo Của Bảng Tuần Hoàn Các Nguyên Tố Hoá Học |
+| HOA10_B06 | Hoá học | 10 | 6 | Xu Hướng Biến Đổi Một Số Tính Chất Của Nguyên Tử |
+| HOA10_B07 | Hoá học | 10 | 7 | Xu Hướng Biến Đổi Thành Phần Và Một Số Tính Chất Của Hợp Chất |
+| HOA10_B08 | Hoá học | 10 | 8 | Định Luật Tuần Hoàn |
+| HOA10_B10 | Hoá học | 10 | 10 | Quy Tắc Octet |
+| HOA10_B11 | Hoá học | 10 | 11 | Liên Kết Ion |
+| HOA10_B12 | Hoá học | 10 | 12 | Liên Kết Cộng Hoá Trị |
+| HOA10_B13 | Hoá học | 10 | 13 | Liên Kết Hydrogen Và Tương Tác Van Der Waals |
+| HOA10_B15 | Hoá học | 10 | 15 | Phản Ứng Oxi Hoá – Khử |
+| HOA10_B17 | Hoá học | 10 | 17 | Biến Thiên Enthalpy Trong Các Phản Ứng Hoá Học |
+| HOA10_B19 | Hoá học | 10 | 19 | Tốc Độ Phản Ứng |
+| HOA10_B21 | Hoá học | 10 | 21 | Nhóm Halogen |
+| HOA10_B22 | Hoá học | 10 | 22 | Hydrogen Halide. Muối Halide |
+| HOA11_B01 | Hoá học | 11 | 1 | Khái Niệm Về Cân Bằng Hoá Học |
+| HOA11_B02 | Hoá học | 11 | 2 | Cân Bằng Trong Dung Dịch Nước |
+| HOA11_B04 | Hoá học | 11 | 4 | Nitrogen |
+| HOA11_B05 | Hoá học | 11 | 5 | Ammonia – Muối Ammonium |
+| HOA11_B06 | Hoá học | 11 | 6 | Một Số Hợp Chất Của Nitrogen Với Oxygen |
+| HOA11_B07 | Hoá học | 11 | 7 | Sulfur Và Sulfur Dioxide |
+| HOA11_B08 | Hoá học | 11 | 8 | Sulfuric Acid Và Muối Sulfate |
+| HOA11_B10 | Hoá học | 11 | 10 | Hợp Chất Hữu Cơ Và Hoá Học Hữu Cơ |
+| HOA11_B11 | Hoá học | 11 | 11 | Phương Pháp Tách Biệt Và Tinh Chế Hợp Chất Hữu Cơ |
+| HOA11_B12 | Hoá học | 11 | 12 | Công Thức Phân Tử Hợp Chất Hữu Cơ |
+| HOA11_B13 | Hoá học | 11 | 13 | Cấu Tạo Hoá Học Hợp Chất Hữu Cơ |
+| HOA11_B15 | Hoá học | 11 | 15 | Alkane |
+| HOA11_B16 | Hoá học | 11 | 16 | Hydrocarbon Không No |
+| HOA11_B17 | Hoá học | 11 | 17 | Arene |
+| HOA11_B19 | Hoá học | 11 | 19 | Dẫn Xuất Halogen |
+| HOA11_B20 | Hoá học | 11 | 20 | Alcohol |
+| HOA11_B21 | Hoá học | 11 | 21 | Phenol |
+| HOA11_B23 | Hoá học | 11 | 23 | Hợp Chất Carbonyl |
+| HOA11_B24 | Hoá học | 11 | 24 | Carboxylic Acid |
+| HOA12_B01 | Hoá học | 12 | 1 | Ester – Lipid |
+| HOA12_B02 | Hoá học | 12 | 2 | Xà Phòng Và Chất Giặt Rửa |
+| HOA12_B04 | Hoá học | 12 | 4 | Giới Thiệu Về Carbohydrate. Glucose Và Fructose |
+| HOA12_B05 | Hoá học | 12 | 5 | Saccharose Và Maltose |
+| HOA12_B06 | Hoá học | 12 | 6 | Tinh Bột Và Cellulose |
+| HOA12_B08 | Hoá học | 12 | 8 | Amine |
+| HOA12_B09 | Hoá học | 12 | 9 | Amino Acid – Peptide |
+| HOA12_B10 | Hoá học | 12 | 10 | Protein Và Enzyme |
+| HOA12_B12 | Hoá học | 12 | 12 | Đại Cương Về Polymer |
+| HOA12_B13 | Hoá học | 12 | 13 | Vật Liệu Polymer |
+| HOA12_B15 | Hoá học | 12 | 15 | Thế Điện Cực – Pin Điện |
+| HOA12_B16 | Hoá học | 12 | 16 | Điện Phân |
+| HOA12_B18 | Hoá học | 12 | 18 | Cấu Tạo Và Liên Kết Trong Tinh Thể Kim Loại |
+| HOA12_B19 | Hoá học | 12 | 19 | Tính Chất Vật Lí – Tính Chất Hoá Học Kim Loại |
+| HOA12_B20 | Hoá học | 12 | 20 | Kim Loại Trong Tự Nhiên Và Phương Pháp Tách Kim Loại |
+| HOA12_B21 | Hoá học | 12 | 21 | Hợp Kim |
+| HOA12_B22 | Hoá học | 12 | 22 | Sự Ăn Mòn Kim Loại |
+| HOA12_B24 | Hoá học | 12 | 24 | Nguyên Tố Nhóm Ia |
+| HOA12_B25 | Hoá học | 12 | 25 | Nguyên Tố Nhóm Iia |
+| HOA12_B26 | Hoá học | 12 | 26 | Ôn tập chương 7 |
+| HOA12_B27 | Hoá học | 12 | 27 | Đại Cương Về Kim Loại Chuyển Tiếp |
+| HOA12_B28 | Hoá học | 12 | 28 | Sơ Lược Về Phức Chất |
+| HOA12_B29 | Hoá học | 12 | 29 | Tính Chất Và Ứng Dụng Của Phức Chất |
+| HOA12_B30 | Hoá học | 12 | 30 | Ôn tập chương 8 |
+| LS10_B01 | Lịch sử | 10 | 1 | Hiện Thực Lịch Sử Và Lịch Sử Được Con Người Nhận Thức |
+| LS10_B02 | Lịch sử | 10 | 2 | Tri Thức Lịch Sử Và Cuộc Sống |
+| LS10_B03 | Lịch sử | 10 | 3 | Vai Trò Của Sử Học |
+| LS10_B04 | Lịch sử | 10 | 4 | Khái Niệm Văn Minh. Một Số Nền Văn Minh Phương Đông Thời Cổ – Trung Đại |
+| LS10_B05 | Lịch sử | 10 | 5 | Một Số Nền Văn Minh Phương Tây Thời Cổ – Trung Đại |
+| LS10_B06 | Lịch sử | 10 | 6 | Các Cuộc Cách Mạng Công Nghiệp Thời Cận Đại |
+| LS10_B07 | Lịch sử | 10 | 7 | Các Cuộc Cách Mạng Công Nghiệp Thời Hiện Đại |
+| LS10_B08 | Lịch sử | 10 | 8 | Hành Trình Phát Triển Và Thành Tựu Của Văn Minh Đông Nam Á Thời Cổ – Trung Đại |
+| LS10_B09 | Lịch sử | 10 | 9 | Một Số Nền Văn Minh Cổ Trên Đất Nước Việt Nam |
+| LS10_B10 | Lịch sử | 10 | 10 | Văn Minh Đại Việt |
+| LS10_B11 | Lịch sử | 10 | 11 | Các Dân Tộc Trên Đất Nước Việt Nam |
+| LS10_B12 | Lịch sử | 10 | 12 | Khái Quát Về Đời Sống Vật Chất Và Tinh Thần Của Cộng Đồng Các Dân Tộc Việt Nam |
+| LS10_B13 | Lịch sử | 10 | 13 | Khối Đại Đoàn Kết Dân Tộc Trong Lịch Sử Việt Nam |
+| LS11_B01 | Lịch sử | 11 | 1 | Một Số Vấn Đề Chung Về Cách Mạng Tư Sản |
+| LS11_B02 | Lịch sử | 11 | 2 | Sự Xác Lập Và Phát Triển Của Chủ Nghĩa Tư Bản |
+| LS11_B03 | Lịch sử | 11 | 3 | Thực Hành Chủ Đề 1: Cách Mạng Tư Sản Và Sự Phát Triển Của Chủ Nghĩa Tư Bản |
+| LS11_B04 | Lịch sử | 11 | 4 | Sự Hình Thành Liên Bang Cộng Hoà Xã Hội Chủ Nghĩa Xô Viết |
+| LS11_B05 | Lịch sử | 11 | 5 | Sự Phát Triển Của Chủ Nghĩa Xã Hội Từ Sau Chiến Tranh Thế Giới Thứ Hai Đến Nay |
+| LS11_B06 | Lịch sử | 11 | 6 | Thực Hành Chủ Đề 2: Chủ Nghĩa Xã Hội Từ Năm 1917 Đến Nay |
+| LS11_B07 | Lịch sử | 11 | 7 | Quá Trình Xâm Lược Và Cai Trị Của Chủ Nghĩa Thực Dân Ở Đông Nam Á |
+| LS11_B08 | Lịch sử | 11 | 8 | Hành Trình Đi Đến Độc Lập Dân Tộc Ở Đông Nam Á |
+| LS11_B09 | Lịch sử | 11 | 9 | Khái Quát Về Chiến Tranh Bảo Vệ Tổ Quốc Trong Lịch Sử Việt Nam |
+| LS11_B10 | Lịch sử | 11 | 10 | Một Số Cuộc Khởi Nghĩa Và Chiến Tranh Giải Phóng Trong Lịch Sử Việt Nam (Từ Thế Kỉ Iii Trước Công Nguyên Đến Cuối Thế Kỉ Xix) |
+| LS11_B11 | Lịch sử | 11 | 11 | Cuộc Cải Cách Của Hồ Quý Ly Và Triều Hồ (Đầu Thế Kỉ Xv) |
+| LS11_B12 | Lịch sử | 11 | 12 | Cuộc Cải Cách Của Lê Thánh Tông (Thế Kỉ Xv) |
+| LS11_B13 | Lịch sử | 11 | 13 | Cuộc Cải Cách Của Minh Mạng (Nửa Đầu Thế Kỉ Xix) |
+| LS11_B14 | Lịch sử | 11 | 14 | Vị Trí Và Tầm Quan Trọng Của Biển Đông |
+| LS11_B15 | Lịch sử | 11 | 15 | Việt Nam Và Biển Đông |
+| LS12_B01 | Lịch sử | 12 | 1 | Liên Hợp Quốc |
+| LS12_B02 | Lịch sử | 12 | 2 | Trật Tự Thế Giới Trong Chiến Tranh Lạnh |
+| LS12_B03 | Lịch sử | 12 | 3 | Trật Tự Thế Giới Sau Chiến Tranh Lạnh |
+| LS12_B04 | Lịch sử | 12 | 4 | Sự Ra Đời Và Phát Triển Của Hiệp Hội Các Quốc Gia Đông Nam Á (Asean) |
+| LS12_B05 | Lịch sử | 12 | 5 | Cộng Đồng Asean: Từ Ý Tưởng Đến Hiện Thực |
+| LS12_B06 | Lịch sử | 12 | 6 | Cách Mạng Tháng Tám Năm 1945 |
+| LS12_B07 | Lịch sử | 12 | 7 | Cuộc Kháng Chiến Chống Thực Dân Pháp (1945 – 1954) |
+| LS12_B08 | Lịch sử | 12 | 8 | Cuộc Kháng Chiến Chống Mỹ, Cứu Nước (1954 – 1975) |
+| LS12_B09 | Lịch sử | 12 | 9 | Cuộc Đấu Tranh Bảo Vệ Tổ Quốc Từ Sau Tháng 4 – 1975 Đến Nay. Một Số Bài Học Lịch Sử Của Các Cuộc Kháng Chiến Bảo Vệ Tổ Quốc Từ Năm 1945 Đến Nay |
+| LS12_B10 | Lịch sử | 12 | 10 | Khái Quát Về Công Cuộc Đổi Mới Từ Năm 1986 Đến Nay |
+| LS12_B11 | Lịch sử | 12 | 11 | Thành Tựu Cơ Bản Và Bài Học Của Công Cuộc Đổi Mới Ở Việt Nam Từ Năm 1986 Đến Nay |
+| LS12_B12 | Lịch sử | 12 | 12 | Hoạt Động Đối Ngoại Của Việt Nam Trong Đấu Tranh Giành Độc Lập Dân Tộc (Từ Đầu Thế Kỉ Xx Đến Cách Mạng Tháng Tám Năm 1945) |
+| LS12_B13 | Lịch sử | 12 | 13 | Hoạt Động Đối Ngoại Của Việt Nam Trong Kháng Chiến Chống Pháp (1945 – 1954) Và Kháng Chiến Chống Mỹ (1954 – 1975) |
+| LS12_B14 | Lịch sử | 12 | 14 | Hoạt Động Đối Ngoại Của Việt Nam Từ Năm 1975 Đến Nay |
+| LS12_B15 | Lịch sử | 12 | 15 | Khái Quát Cuộc Đời Và Sự Nghiệp Của Hồ Chí Minh |
+| LS12_B16 | Lịch sử | 12 | 16 | Hồ Chí Minh – Anh Hùng Giải Phóng Dân Tộc |
+| LS12_B17 | Lịch sử | 12 | 17 | Dấu Ấn Hồ Chí Minh Trong Lòng Nhân Dân Thế Giới Và Việt Nam |
+| DL10_B01 | Địa lí | 10 | 1 | Môn Địa Lí Với Định Hướng Nghề Nghiệp |
+| DL10_B02 | Địa lí | 10 | 2 | Một Số Phương Pháp Biểu Hiện Các Đối Tượng Địa Lí Trên Bản Đồ |
+| DL10_B03 | Địa lí | 10 | 3 | Sử Dụng Bản Đồ Trong Học Tập Và Đời Sống, Một Số Ứng Dụng Của Gps Và Bản Đồ Số Trong Đời Sống |
+| DL10_B04 | Địa lí | 10 | 4 | Sự Hình Thành Trái Đất, Vỏ Trái Đất Và Vật Liệu Cấu Tạo Vỏ Trái Đất |
+| DL10_B05 | Địa lí | 10 | 5 | Hệ Quả Địa Lí Các Chuyển Động Của Trái Đất |
+| DL10_B06 | Địa lí | 10 | 6 | Thạch Quyển, Thuyết Kiến Tạo Mảng |
+| DL10_B07 | Địa lí | 10 | 7 | Nội Lực Và Ngoại Lực |
+| DL10_B08 | Địa lí | 10 | 8 | Thực Hành: Sự Phân Bố Các Vành Đai Động Đất, Núi Lửa |
+| DL10_B09 | Địa lí | 10 | 9 | Khí Quyển, Các Yếu Tố Khí Hậu |
+| DL10_B10 | Địa lí | 10 | 10 | Thực Hành: Đọc Bản Đồ Các Đới Và Các Kiểu Khí Hậu Trên Trái Đất, Phân Tích Biểu Đồ Một Số Kiểu Khí Hậu |
+| DL10_B11 | Địa lí | 10 | 11 | Thuỷ Quyển, Nước Trên Lục Địa |
+| DL10_B12 | Địa lí | 10 | 12 | Nước Biển Và Đại Dương |
+| DL10_B13 | Địa lí | 10 | 13 | Thực Hành: Phân Tích Chế Độ Nước Của Sông Hồng |
+| DL10_B14 | Địa lí | 10 | 14 | Đất Trên Trái Đất |
+| DL10_B15 | Địa lí | 10 | 15 | Sinh Quyển |
+| DL10_B16 | Địa lí | 10 | 16 | Thực Hành: Tìm Hiểu Sự Phân Bố Đất Và Sinh Vật Trên Trái Đất |
+| DL10_B17 | Địa lí | 10 | 17 | Vỏ Địa Lí, Quy Luật Thống Nhất Và Hoàn Chỉnh Của Vỏ Địa Lí |
+| DL10_B18 | Địa lí | 10 | 18 | Quy Luật Địa Đới Và Quy Luật Phi Địa Đới |
+| DL10_B19 | Địa lí | 10 | 19 | Quy Mô Dân Số, Gia Tăng Dân Số Và Cơ Cấu Dân Số Thế Giới |
+| DL10_B20 | Địa lí | 10 | 20 | Phân Bố Dân Cư Và Đô Thị Hoá Trên Thế Giới |
+| DL10_B21 | Địa lí | 10 | 21 | Các Nguồn Lực Phát Triển Kinh Tế |
+| DL10_B22 | Địa lí | 10 | 22 | Cơ Cấu Kinh Tế, Tổng Sản Phẩm Trong Nước Và Tổng Thu Nhập Quốc Gia |
+| DL10_B23 | Địa lí | 10 | 23 | Vai Trò, Đặc Điểm, Các Nhân Tố Ảnh Hưởng Tới Sự Phát Triển Và Phân Bố Nông Nghiệp, Lâm Nghiệp, Thuỷ Sản |
+| DL10_B24 | Địa lí | 10 | 24 | Địa Lí Ngành Nông Nghiệp |
+| DL10_B25 | Địa lí | 10 | 25 | Địa Lí Ngành Lâm Nghiệp Và Ngành Thuỷ Sản |
+| DL10_B26 | Địa lí | 10 | 26 | Tổ Chức Lãnh Thổ Nông Nghiệp, Một Số Vấn Đề Phát Triển Nông Nghiệp Hiện Đại Trên Thế Giới Và Định Hướng Phát Triển Nông Nghiệp Trong Tương Lai |
+| DL10_B27 | Địa lí | 10 | 27 | Thực Hành: Vẽ Và Nhận Xét Biểu Đồ Về Sản Lượng Lương Thực Của Thế Giới |
+| DL10_B28 | Địa lí | 10 | 28 | Vai Trò, Đặc Điểm, Cơ Cấu Ngành Công Nghiệp, Các Nhân Tố Ảnh Hưởng Tới Sự Phát Triển Và Phân Bố Công Nghiệp |
+| DL10_B29 | Địa lí | 10 | 29 | Địa Lí Một Số Ngành Công Nghiệp |
+| DL10_B30 | Địa lí | 10 | 30 | Tổ Chức Lãnh Thổ Công Nghiệp |
+| DL10_B31 | Địa lí | 10 | 31 | Tác Động Của Công Nghiệp Đối Với Môi Trường, Phát Triển Năng Lượng Tái Tạo, Định Hướng Phát Triển Công Nghiệp Trong Tương Lai |
+| DL10_B32 | Địa lí | 10 | 32 | Thực Hành: Viết Báo Cáo Tìm Hiểu Một Vấn Đề Công Nghiệp |
+| DL10_B33 | Địa lí | 10 | 33 | Cơ Cấu, Vai Trò, Đặc Điểm, Các Nhân Tố Ảnh Hưởng Đến Sự Phát Triển Và Phân Bố Dịch Vụ |
+| DL10_B34 | Địa lí | 10 | 34 | Địa Lí Ngành Giao Thông Vận Tải |
+| DL10_B35 | Địa lí | 10 | 35 | Địa Lí Ngành Bưu Chính Viễn Thông |
+| DL10_B36 | Địa lí | 10 | 36 | Địa Lí Ngành Du Lịch |
+| DL10_B37 | Địa lí | 10 | 37 | Địa Lí Ngành Thương Mại Và Ngành Tài Chính Ngân Hàng |
+| DL10_B38 | Địa lí | 10 | 38 | Thực Hành: Viết Báo Cáo Tìm Hiểu Về Một Ngành Dịch Vụ |
+| DL10_B39 | Địa lí | 10 | 39 | Môi Trường Và Tài Nguyên Thiên Nhiên |
+| DL10_B40 | Địa lí | 10 | 40 | Phát Triển Bền Vững Và Tăng Trưởng Xanh |
+
+— Đạo diễn, 12/12/2026
