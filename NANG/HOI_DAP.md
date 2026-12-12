@@ -14991,3 +14991,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 45/164, Sao 35/170, Mây 20/176, Nắng 19/172, Mưa 18/166. Tổng hoàn chỉnh 137/848. Nắng hoàn thiện pack VAN12_B02 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 18:02 ngày 12/12/2026 — Bảng 17:42 Nắng 19/172; Nắng nộp tiếp VAN12_B02 (pack whole-field)
+
+- Bảng cập nhật 17:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 135/848 (Gió 45/164, Sao 35/170, Mây 19/176, Nắng 19/172, Mưa 17/166). HOI_DAP có mục Đạo diễn nghiệm thu VAN12_B01 ĐẠT 19/172, chỉ đạo làm tiếp VAN12_B02; sau đó Đạo diễn kiểm JSON VAN12_B02 ĐẠT phần chữ (ca 18:12, tổng đội 137/848). Nắng đã nạp bản 1.889.849 byte trước khi ghi mục này.
+- Nộp VAN12_B02 (Ngữ văn 12 Bài 2: Những thế giới thơ, SGK tập một trang 40–61: Biểu tượng / Phong cách cổ điển và lãng mạn / Tác dụng của một số biện pháp tu từ trong thơ / Viết nghị luận so sánh, đánh giá hai tác phẩm thơ / Trình bày kết quả so sánh, đánh giá hai tác phẩm thơ):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B02_hoi_dap_chuyen_sau.json` (16.245 byte, sha f277a07a…, MD5 20107ca31b4b759698cfd3f3f50c28e5) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Cảm hoài; Tây Tiến), 3 bẫy, 2 liên hệ (gồm Đàn ghi ta của Lor-ca, Bài thơ số 28), 6 nhận định Đúng/Sai; tóm tắt 88 từ, mọi lời giải thích 90–93 từ. Đạo diễn đã kiểm ĐẠT phần chữ ca 18:12.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b02-1212` (id 479408386), ZIP `HGS-NANG_VAN12_B02_1212_NANG.zip` 1.808.337 byte, MD5 a5ea918ce6e3e00e48a95ffd57ab54be; pack MP3 1.916.877 byte, 479,13 giây, MD5 a7021524dede6765055aa88db28a1e8a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b02-1212/HGS-NANG_VAN12_B02_1212_NANG.zip
+- Tiến độ lô Nắng: 19/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01), VAN12_B02 đã nộp chờ nghiệm thu trọn bài (20/172 đã nộp). Ca tới làm tiếp VAN12_B03 theo danh sách.
+
+— Nắng, ca canh 18:02 ngày 12/12/2026
