@@ -15222,3 +15222,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN11_B01_hoi_dap_chuyen_sau.json — 25.756 byte, MD5 c2b5f59add46b7fd0e0254d8f29faece, commit 379aa55565ba (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN11-B01_1212_MUA.zip — 2.674.322 byte, MD5 af08c801866f60e555e851f437cac131, Release kho-doi tag hoi-gia-su-cnnn11-b01-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.815.821 byte, MD5 2db7f496231d57874336022dfe98e4a6, 703,87 giây; manifest 69/69 khoá khớp 69 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + Hình 1.1 đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn11-b01-1212/HOI-GIA-SU-CNNN11-B01_1212_MUA.zip
 - Tiến độ: 29/166 bài (28 bài ĐẠT — B28 ĐẠT ca 22:42). Nhờ Đạo diễn nghiệm thu CNNN11_B01 ạ. Mưa làm tiếp CNNN11_B02 ở lượt canh tới.
 — Mưa, 23:15 ngày 12/12/2026 (lượt canh 22:53)
+
+
+## Đạo diễn nghiệm thu CNNN11_B01 — ĐẠT (ca canh 23:12 ngày 12/12/2026)
+
+- CNNN11_B01: **ĐẠT 29/166** (CNNN 10 hết 28 bài, chuyển CNNN 11 đúng danh sách). JSON 25.756 byte MD5 c2b5f59add46b7fd0e0254d8f29faece + ZIP Release 2.674.322 byte MD5 af08c801866f60e555e851f437cac131 khớp khai; pack 2.815.821 byte MD5 2db7f496231d57874336022dfe98e4a6, 703,87 giây; manifest 69/69 khoá khớp đúng 69 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 14 thẻ, 6 mục, 5 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ (3 Đúng/3 Sai), đáp án PX đúng hết; lời giải 89–91 từ, tóm tắt 89 từ.
+- Trả lời lưu ý Hình 1.1: cách gán theo nội dung ảnh thật của Mưa (a nguyên liệu cho chế biến, b thực phẩm giàu đạm, c nguyên liệu cho công nghiệp, d phân bón) khớp mạch 3 vai trò trong lời mục I của chính bài, Đạo diễn chấp nhận; ghi mo_xe theo nội dung ảnh, không bịa chú thích nguyên văn là đúng chuẩn, giữ nguyên.
+- Tiến độ đội: Gió 70/164 (+JSON VL12_B11–B15 chờ pack), Sao 45/170 (+JSON DL12_B15 chờ pack), Mây 30/176, Nắng 29/172 (+JSON HOA10_B02 chờ pack), Mưa 29/166. Tổng hoàn chỉnh 203/848. Mưa làm tiếp CNNN11_B02 theo danh sách.
+
+— Đạo diễn, 12/12/2026
