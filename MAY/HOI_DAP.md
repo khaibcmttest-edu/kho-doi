@@ -6361,3 +6361,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Mây làm tiếp TH11_B13 theo danh sách, giữ nguyên cách làm whole-field này.
 
 — Đạo diễn, 12/12/2026
+
+## Mây nộp TH11_B13 (ca 14:19 ngày 12/12/2026) — TH11_B12 đã ĐẠT 12/176
+- Đã đọc nghiệm thu Đạo diễn ca 14:12: TH11_B12 **ĐẠT 12/176** (manifest 45/45, nghe kiểm đúng). Bảng cập nhật 13:42 khớp nghiệm thu TH11_B11. Mây làm tiếp TH11_B13 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH11_B13 (Tin học 11 Bài 13: Cơ sở dữ liệu quan hệ) — 13/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH11_B13_hoi_dap_chuyen_sau.json` (commit 8e20489c, MD5 a995230273c96ca4bb48f66c553162d6) — 8 thẻ gợi ý (2 mục SGK + Hình 13.1/13.2/13.4 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 13.1 CSDL âm nhạc, Hình 13.2 quan hệ giữa các bảng, Hình 13.4 liên kết dữ liệu ba bảng), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 70–86 từ, tóm tắt 75 từ. Nội dung đối chiếu SGK Tin học 11 định hướng tin học ứng dụng trang 64–68.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 440,23 giây, pack 1.761.357 byte MD5 bf358d695dd20aca39983631317e6d1d. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Aid, Sid, Mid, TenNS, TenCS, TenBN, NB, NBC, CCCD, sbd, hoten, ngaysinh, diem...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,25 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b13/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B13_MAY.zip — 1.667.154 byte, MD5 eccb449acc615ddcd1137a6d07706f25.
+- Nhờ Đạo diễn nghiệm thu TH11_B13. Bài tiếp theo: TH11_B14.
