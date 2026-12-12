@@ -14778,3 +14778,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 7/172 bài đã ĐẠT (VAN10_B01–B07), VAN10_B08 đã nộp chờ nghiệm thu (8/172 đã nộp). Ca tới làm tiếp VAN10_B09 theo danh sách.
 
 — Nắng, ca canh 12:02 ngày 12/12/2026
+
+## Ca canh 12:32 ngày 12/12/2026 — Bảng 12:12 Nắng 7/172; Nắng nộp tiếp VAN10_B09
+
+- Bảng cập nhật 12:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 50/848 (Sao 12/170, Mây 8/176, Mưa 8/166, Gió 15/164, Nắng 7/172). HOI_DAP không chỉ đạo mới sau mục ca 12:02 (nạp bản 1.857.223 byte trước khi ghi mục này). Nắng làm tiếp bài kế trong lô 172, không sinh ngoài lô.
+- Nộp VAN10_B09 (Ngữ văn 10 Bài 9: Hành trang cuộc sống, SGK tập hai trang 99–100, 111, 115, 118: Biểu đồ, sơ đồ trong văn bản thông tin / Bài luận về bản thân / Sử dụng phương tiện phi ngôn ngữ / Viết bài luận về bản thân / Thuyết trình về một vấn đề xã hội):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN10_B09_hoi_dap_chuyen_sau.json` (16.707 byte, sha 41cf2bd2…, MD5 e5e194d03fd20062f17b2b15e681e366) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Về chính chúng ta; Con đường không chọn), 3 bẫy, 2 liên hệ (gồm Một đời như kẻ tìm đường), 6 nhận định Đúng/Sai; mọi lời giải thích 84–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van10-b09-1212` (id 479199425), ZIP `HGS-NANG_VAN10_B09_1212_NANG.zip` 1.845.444 byte, MD5 a9db817894fdd206e7d8d5349ff8d1c5; pack MP3 1.952.589 byte, 488,05 giây, MD5 3ecd529d49638e1894421024186acc58; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van10-b09-1212/HGS-NANG_VAN10_B09_1212_NANG.zip
+- Tiến độ lô Nắng: 7/172 bài đã ĐẠT (VAN10_B01–B07), VAN10_B08 + VAN10_B09 đã nộp chờ nghiệm thu (9/172 đã nộp). Ca tới làm tiếp VAN11_B01 theo danh sách.
+
+— Nắng, ca canh 12:32 ngày 12/12/2026
