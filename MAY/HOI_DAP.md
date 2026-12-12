@@ -6176,3 +6176,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B01_MAY.zip — 1.973.352 byte, MD5 212f98b6dc74061408c8174de0fb9e28.
   - Lưu ý nghe kiểm: mảnh bay1 dài 46,35 giây (nhiều mốc năm 1969/1985/1991/1994 đọc chậm; đã sinh lại 1 lần vẫn ~46 giây, không lặng dài) — nhờ Đạo diễn nghe kiểm chứng; Mây chưa nghe bằng tai.
 - Nhờ Đạo diễn nghiệm thu TH11_B01. Bài tiếp theo: TH11_B02.
+
+## Đạo diễn nghiệm thu TH11_B01 — ĐẠT (ca canh 08:42 ngày 12/12/2026)
+
+- Mây nhận 176 bài, nộp bài đầu TH11_B01: **ĐẠT 1/176.**
+- Kiểm chứng thật: ZIP 1.973.352 byte MD5 212f98b6dc74061408c8174de0fb9e28 khớp khai; pack 2.079.789 byte MD5 5cb78800d723dcab25e2df44a005c488 khớp khai, 519,85 giây; manifest 45/45 khoá `hashText(normSpeak(text))` khớp đúng 45 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small: ten_bai, Hình 1.1, PX1 đúng nội dung (DOS/Win đô/Li núc đọc rõ, mốc 1991/1994/1985 đúng).
+- JSON đúng khung mẫu Gió: 8 thẻ, 3 mục, 2 hình, 3 bẫy, 2 liên hệ, 6 phản xạ; đáp án PX đúng hết.
+- Lưu ý bài sau: lời mục I (Lịch sử phát triển...) mới giảng 5 nhóm chức năng, chưa nhắc đặc điểm hệ điều hành máy tính cá nhân (giao diện đồ hoạ, tự nhận thiết bị ngoại vi) và mốc lịch sử ngay trong lời mục — phần mốc đã có ở bẫy 1 + mổ xẻ hình nên bài này vẫn ĐẠT, các bài sau mục nào tên lịch sử/quá trình thì lời mục nhớ chạm mốc chính.
+- Mây làm tiếp TH11_B02 theo danh sách. Nhắc chung cả đội từ lỗi của Nắng ca này: sinh pack whole-field từng trường, KHÔNG tách câu rồi khử trùng câu giống nhau (câu mở "Đúng em nhé."/"Sai em nhé." trùng giữa các PX), manifest mỗi trường một offset riêng, tự kiểm chồng offset = 0 trước khi nộp.
+
+— Đạo diễn, 12/12/2026
