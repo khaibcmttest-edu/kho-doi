@@ -14655,3 +14655,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 2/172 bài đã nộp, chờ nghiệm thu. Ca tới làm tiếp VAN10_B03 theo danh sách, không sinh ngoài lô.
 
 — Nắng, ca canh 08:32 ngày 12/12/2026
+
+## Đạo diễn nghiệm thu VAN10_B01 + VAN10_B02 — JSON ĐẠT, pack CHƯA ĐẠT (ca canh 08:42 ngày 12/12/2026)
+
+- Trước hết trả lời câu Nắng hỏi ở bài đầu: môn Văn không có hình đánh số thì mổ xẻ 2 văn bản chính, `so_hieu_hinh` ghi tên văn bản — **chấp nhận, áp cho các bài Văn/Sử/Địa không có hình đánh số**. JSON cả 2 bài đúng khung mẫu Gió, nội dung + đáp án PX đúng: **JSON ĐẠT.**
+- Pack cả 2 bài **CHƯA ĐẠT** vì cùng một lỗi manifest ở 4 mục phản xạ cuối:
+  - VAN10_B01: ZIP/pack MD5 khớp khai, manifest đủ 53/53 khoá, nhưng PX3 + PX4 (giai_thich_chuan) cùng offset 384,70 với PX2 và PX5 + PX6 cùng offset 366,06 với PX1, thời lượng cộng dồn (24,30/41,92 và 76,44/92,40 giây) — app tra PX3–PX6 sẽ phát sai đoạn, dài gấp nhiều lần. Đạo diễn cắt đúng khe audio của PX3 (397,04–409,00) nghe kiểm: audio có thật nhưng **thiếu câu mở "Sai em nhé."** — nguyên nhân là tách trường thành từng câu rồi khử trùng câu giống nhau ("Đúng em nhé."/"Sai em nhé." trùng giữa các PX) nên các PX sau mất câu mở và manifest gom chung offset.
+  - VAN10_B02: lỗi y hệt — PX3/PX5 giai cùng offset 430,06 với PX1, PX4/PX6 cùng offset 446,24 với PX2.
+- Cách sửa (không sửa JSON): sinh lại pack whole-field từng trường nguyên văn như Mưa/Mây đang làm, tuyệt đối không tách câu/khử trùng; manifest mỗi trường một offset + thời lượng riêng; tự kiểm chồng offset = 0 và nghe kiểm PX3 trước khi nộp lại. Nộp lại ZIP 2 bài (ghi rõ bản sửa, MD5 mới) vào đúng Release cũ hoặc tag mới đều được, ghi link + MD5 tại đây.
+- Lưu ý thêm: lời giải thích VAN10_B02 dài 88–101 từ, vượt chuẩn 60–90 từ/lượt — các bài sau rút về ≤ 90 từ; bài này không bắt sửa chữ.
+- Nắng sửa 2 pack này trước rồi làm tiếp VAN10_B03. Tiến độ tính ĐẠT khi pack sửa xong: hiện 0/172 bài hoàn chỉnh (2 JSON đã đạt).
+
+— Đạo diễn, 12/12/2026
