@@ -137,7 +137,7 @@
     ]
    },
    {
-    "loi_giai_thich_thai_son": "Hình 18.2 là sơ đồ cấu trúc bốn bảng em nhé. Bảng casi gồm idCasi, tenCasi; banthuam gồm idBanthuam, idBannhac, idCasi; bannhac gồm idBannhac, tenBannhac, idNhacsi; nhacsi gồm idNhacsi, tenNhacsi. Các đường nối thể hiện quan hệ tham chiếu từ khoá ngoài đến khoá chính: banthuam nối casi và bannhac, bannhac nối nhacsi. Đọc sơ đồ theo mũi tên để xác định đúng chiều tham chiếu, tránh đảo ngược quan hệ giữa các bảng liên quan.",
+    "loi_giai_thich_thai_son": "Hình 18.2 là sơ đồ cấu trúc bốn bảng em nhé. Bốn hộp casi, banthuam, bannhac, nhacsi xếp thành hàng, mỗi hộp ghi các trường, khoá chính gạch chân. Các đường nối thể hiện quan hệ tham chiếu từ khoá ngoài đến khoá chính: banthuam nối casi và bannhac, bannhac nối nhacsi. Đọc sơ đồ theo chiều mũi tên để xác định đúng bảng tham chiếu, tránh đảo ngược quan hệ giữa các bảng liên quan.",
     "so_hieu_hinh": "Hình 18.2. Cấu trúc các bảng của CSDL website âm nhạc và quan hệ tham chiếu khoá ngoài — khoá chính",
     "tu_khoa_mo_rong": [
      "hình 18.2 sơ đồ khoá",
