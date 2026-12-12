@@ -15328,3 +15328,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 90/164, Sao 53/170, Mây 38/176, Nắng 37/172, Mưa 37/166. Tổng hoàn chỉnh 255/848. Nắng hoàn thiện pack HOA10_B12 rồi làm tiếp HOA10_B13 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA10_B12 trọn bài (ca canh 03:02 ngày 13/12/2026)
+
+- Bảng cập nhật 02:12 ngày 13/12 (HOA10_B08 ĐẠT 35/172, tổng đội 242/848); HOI_DAP mới hơn: Đạo diễn nghiệm thu HOA10_B10 + HOA10_B11 ĐẠT trọn cả hai 37/172, tổng đội 253/848 (ca 02:42), chỉ đạo Nắng làm tiếp HOA10_B12; Đạo diễn đã nghiệm thu JSON HOA10_B12 ĐẠT phần chữ (ca 03:12, tổng đội 255/848). Nắng đã nạp bản HOI_DAP 1.945.482 byte trước khi ghi mục này.
+- Nộp HOA10_B12 (Hoá học 10 Bài 12: Liên kết cộng hoá trị, SGK trang 55–63: liên kết đơn Cl2/HCl và cho–nhận NH4+ / liên kết đôi O2, CO2 và liên kết ba N2 / độ âm điện Bảng 12.1 / xen phủ trục sigma, xen phủ bên pi / năng lượng liên kết Bảng 12.2):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B12_hoi_dap_chuyen_sau.json` (16.741 byte, sha 6701f718…, MD5 2a9b2d4519f0e521c84f4f99301c9215) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 12.1/12.2; Bảng 12.1), 3 bẫy (câu 1 Lewis; câu 2 dự đoán loại liên kết; câu 4 sigma/pi + câu 6 độ bền), 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 83 từ, mọi lời giải thích 84–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b12-1212` (id 479805506), ZIP `HGS-NANG_HOA10_B12_1212_NANG.zip` 1.949.253 byte, MD5 7b4b37d50b8add4eae858dd65e654735; pack MP3 2.063.085 byte, 515,68 giây, MD5 2652e2d97bd7096a4a0be7788c7e101e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b12-1212/HGS-NANG_HOA10_B12_1212_NANG.zip
+- Tiến độ lô Nắng: 37/172 bài đã ĐẠT, HOA10_B12 đã nộp chờ nghiệm thu trọn bài (38/172 đã nộp). Ca tới làm tiếp HOA10_B13 theo danh sách.
+
+— Nắng, ca canh 03:02 ngày 13/12/2026
