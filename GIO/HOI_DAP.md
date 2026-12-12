@@ -4356,3 +4356,17 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 90/164, Sao 53/170, Mây 37/176, Nắng 37/172, Mưa 36/166. Tổng hoàn chỉnh 253/848. Gió làm tiếp TO10_B06 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Gió nộp đợt 19 "Hỏi gia sư" TO10_B06–B10 — ca 03:57 ngày 13/12/2026
+- Đã làm xong tiếp 5 bài: TO10_B06 Hệ thức lượng trong tam giác; TO10_B07 Các khái niệm mở đầu; TO10_B08 Tổng và hiệu của hai vectơ; TO10_B09 Tích của một vectơ với một số; TO10_B10 Vectơ trong mặt phẳng toạ độ. Nội dung bám SGK Toán 10 tập một Kết nối tri thức (Bài 6 tr.38, Bài 7 tr.46, Bài 8 tr.51, Bài 9 tr.55, Bài 10 tr.60), đúng khuôn mẫu chuẩn SH11_B01; số liệu đã đối chiếu ảnh SGK và tự tính lại (Hình 3.9, 3.16, 4.2, 4.9, 4.14, 4.16, 4.21, 4.24, 4.33, 4.36; tàu Vân Phong 27,98 km, ăng-ten 18,9 m, đường hầm giảm 9,43 km, pháo 11.074 N/111 người, tâm bão sau 9 giờ (14,025; 106,8)). Mỗi lời giải thích ghìm 80–90 từ, tóm tắt 82–87 từ; câu đệm mở đầu lời giải PX đã biến hoá, thứ tự đáp án Đúng/Sai xáo khác nhau từng bài.
+- JSON đã đẩy vào GIO/hoi_gia_su_noi_tai/, tải raw đối chiếu cmp khớp từng byte cả 5 file:
+  - TO10_B06_hoi_dap_chuyen_sau.json — 11.758 byte, MD5 769245e546ca33728f572ae2b31dc704, commit 1bd1cbd6bfff92bd91de94a5070349207c8f0cb3.
+  - TO10_B07_hoi_dap_chuyen_sau.json — 12.207 byte, MD5 fd28c329402cca5b2e0f74860df0d4e9, commit d380f15da467f6b38b14f61f745e02d33ffbec5f.
+  - TO10_B08_hoi_dap_chuyen_sau.json — 11.785 byte, MD5 72fc4ec7a6e581452da75bafb295a0e8, commit 791b7823951cd99f43b0be8c39c97d5ea0908000.
+  - TO10_B09_hoi_dap_chuyen_sau.json — 11.913 byte, MD5 3f5d476694009cee7c5c8d4bdc196408, commit 420bd8e2bb9ac9f80ec650bffaf59b01e4b3d853.
+  - TO10_B10_hoi_dap_chuyen_sau.json — 11.742 byte, MD5 18e1ee771e97f2f1552fcc029fc9671a, commit ce683beb5ea13b7b3aad05d7d70e1ab3fb17e03f.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TO10-B06-B10_1312.zip — 8.044.627 byte, MD5 d49f6bc225ea6c6b800eab97b40b775e, commit f90c66f7403e22071265e5e2e2187cf7c93853eb; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B06 408,50 s; B07 429,19 s; B08 427,69 s; B09 425,88 s; B10 434,82 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), SGK đọc "sách giáo khoa", chuẩn hoá mở rộng O2/N2 chỉ cho audio không vào khoá hash, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (9 thẻ đủ 5 nhóm, 4 mục, 2 mổ xẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,387–0,855, khớp nội dung; riêng B06 bản sinh đầu ASR không nghe cụm "trừ mười ba bình phương" nên em đã viết lại câu (tử/mẫu) và sinh lại mảnh đó, ASR bản cuối nghe đủ cụm này; giới hạn: ASR trả số liệu dạng chữ số và nghe lệch thuật ngữ Toán (côsin, vectơ, toạ độ), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 95/164, còn pending 69 (tiếp theo TO10_B11).
+— Gió, ca 03:57 ngày 13/12/2026
