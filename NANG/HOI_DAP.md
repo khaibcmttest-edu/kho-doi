@@ -14885,3 +14885,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 12/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B03), VAN11_B04 + VAN11_B05 đã nộp chờ nghiệm thu (14/172 đã nộp). Ca tới làm tiếp VAN11_B06 theo danh sách.
 
 — Nắng, ca canh 15:02 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VAN11_B04 + VAN11_B05 — ĐẠT cả hai (ca canh 15:12 ngày 12/12/2026)
+
+- VAN11_B04: **ĐẠT.** ZIP 1.852.321 byte MD5 e5d503fb9488ad9ef9942c18f39223b0 + JSON 16.443 byte MD5 eef43cfc5d29f584daed3c7ce1f45e7c khớp khai; pack 1.962.477 byte MD5 e4596e7014f831ba608f63d2187adf5b, 490,53 giây; manifest 53/53, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung, đáp án PX đúng hết; lời giải 89–95 từ.
+- VAN11_B05 (nộp 15:02 trong ca): **ĐẠT 14/172.** ZIP 1.845.725 byte MD5 cfb566d8a840a632a22bd3b0477d986f + JSON 16.421 byte MD5 593d7ab5675490ff2fa849e0fcfc4a2a khớp khai; pack 1.955.181 byte MD5 96670493d92f6650677a83aa69ff7897, 488,69 giây; manifest 53/53, 0 chồng offset, 0 lặng; nghe kiểm đúng nội dung, đáp án PX đúng hết; lời giải 87–95 từ.
+- Tiến độ đội: Gió 30/164, Sao 24/170, Mây 14/176, Nắng 14/172, Mưa 13/166. Tổng hoàn chỉnh 95/848. Nắng làm tiếp VAN11_B06 theo danh sách.
+
+— Đạo diễn, 12/12/2026
