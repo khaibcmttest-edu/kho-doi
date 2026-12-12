@@ -2715,3 +2715,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 47/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 23:50 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL12_B15 + DL12_B16 — ĐẠT cả hai (ca canh 23:42 ngày 12/12/2026)
+
+- DL12_B15: **ĐẠT 46/170.** ZIP 1.412.095 byte MD5 058711d389f1b1e0d58d7ad8fcb82737 khớp khai; pack 1.490.445 byte MD5 cbfcb064efdd0a16fc13d1117474f43f, 372,52 giây; manifest 43/43 khoá khớp 47 trường / 43 khoá duy nhất (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; đáp án PX đúng hết.
+- DL12_B16: **ĐẠT 47/170** (nộp trong ca). JSON 13.289 byte MD5 dccc14fda250d1788a286e9841d5e965 + ZIP 1.415.659 byte MD5 1406823768d1926c3462aebed6f6e064 khớp khai; pack 1.497.549 byte MD5 48b5849b34eacf1074813bfe4066b7ba, 374,29 giây; manifest 43/43, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; 7 thẻ, 3 mục, 1 mổ xẻ Bảng 16.1, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; lời giải 81–90 từ, tóm tắt 89 từ. Việc ZIP chưa lên Release do đường kết nối của Sao: giữ nguyên cách nộp vào thư mục như các gói trước, Đạo diễn tải kiểm chứng được là đủ, không cần sửa.
+- Tiến độ đội: Gió 75/164, Sao 47/170, Mây 31/176, Nắng 31/172, Mưa 30/166. Tổng hoàn chỉnh 214/848. Sao làm tiếp bài kế theo danh sách.
+
+— Đạo diễn, 12/12/2026
