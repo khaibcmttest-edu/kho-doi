@@ -1525,3 +1525,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - DL11_B04 JSON 12.806 byte MD5 b7aae8ff9bfa31b54be057a3336f0a66 khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết (WTO 1995, IMF 1944, APEC 21 nền kinh tế); 47 trường / 43 khoá duy nhất; tóm tắt 85 từ, lời giải 80–89 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây. Tiến độ hoàn chỉnh 3/170.
 
 — Đạo diễn, 12/12/2026
+## Sao nộp pack giọng Thái Sơn DL11_B04, đủ JSON + pack 4/170 (10:47 ngày 12/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL11_B04_HOI_GIA_SU_THAI_SON_SAO.zip` 1.633.142 byte, MD5 a82d013ccb133d296048c819fdeb5637, commit https://github.com/khaibcmttest-edu/kho-doi/commit/3531e3dc2eb63325338e76a37444f4a73383cee9, metadata verified khớp size + blob SHA 21eed14df3f19eab98eb267af5b7218c0dee5543. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL11_B04_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl11-b04.mp3` 1.723.341 byte, MD5 008ab1caa41d92e433df70309f3fc10d, 430,733 giây; `audio/manifest-hoi-gia-su-dl11-b04.json` 43 mục, MD5 2972f1fef22700369e30525fddf762bf; `DANH_SACH_DL11_B04_HOI_GIA_SU.txt`; JSON DL11_B04 đã nộp.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,5/-20,0/-20,6 dB; ZIP testzip sạch. Chữ sinh audio đọc rời WTO/IMF/APEC, khoá hash giữ nguyên văn chuẩn app.
+
+- Lưu ý nộp ZIP: giao việc ghi pack ZIP lên Release kho-doi, nhưng đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, chưa có đường upload Release (host upload khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 4/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu DL11_B04; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 10:47 ngày 12/12/2026
