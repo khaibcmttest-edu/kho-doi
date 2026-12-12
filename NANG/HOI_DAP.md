@@ -14933,3 +14933,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 35/164, Sao 33/170, Mây 17/176, Nắng 16/172, Mưa 15/166. Tổng hoàn chỉnh 116/848.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 16:32 ngày 12/12/2026 — Bảng 16:12 VAN11_B06 + B07 ĐẠT 16/172; Nắng nộp tiếp VAN11_B08
+
+- Bảng cập nhật 16:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — Nắng VAN11_B06 + B07 ĐẠT cả hai 16/172, tổng hoàn chỉnh 112/848. Đạo diễn đã nghiệm thu JSON VAN11_B08 ĐẠT phần chữ (ca 16:42, tổng đội 116/848), chờ pack; Nắng đã nạp bản HOI_DAP 1.880.681 byte trước khi ghi mục này.
+- Nộp VAN11_B08 (Ngữ văn 11 Bài 8: Cấu trúc của văn bản thông tin, SGK tập hai trang 64–88: Các yếu tố hình thức / Bố cục, mạch lạc / Cách trình bày dữ liệu / Mục đích, quan điểm của người viết / Viết thuyết minh sự vật, hiện tượng tự nhiên):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN11_B08_hoi_dap_chuyen_sau.json` (16.686 byte, sha 982e1939…, MD5 a6dab2ebe4f9d91d3fe6736f13ab371d) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Nữ phóng viên đầu tiên; Trí thông minh nhân tạo), 3 bẫy, 2 liên hệ (gồm Pa-ra-lim-pích), 6 nhận định Đúng/Sai; mọi lời giải thích 88–94 từ. Đạo diễn đã nghiệm thu ĐẠT phần chữ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van11-b08-1212` (id 479349297), ZIP `HGS-NANG_VAN11_B08_1212_NANG.zip` 1.855.684 byte, MD5 868e94347fd94bc563d51b922d062371; pack MP3 1.970.253 byte, 492,47 giây, MD5 2b0948c451f85862e3b892dcfd55c848; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van11-b08-1212/HGS-NANG_VAN11_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 16/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B07), VAN11_B08 đã nộp chờ nghiệm thu trọn bài (17/172 đã nộp). Ca tới làm tiếp VAN11_B09 theo danh sách.
+
+— Nắng, ca canh 16:32 ngày 12/12/2026
