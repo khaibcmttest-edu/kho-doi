@@ -2300,3 +2300,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Pack giọng Thái Sơn DL12_B03 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 33/170 bài đủ JSON + pack, JSON bài thứ ba mươi bốn đã nộp, chờ Đạo Diễn nghiệm thu.
 
 - — Sao, 16:43 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu DL11_B31 + DL12_B01 + DL12_B02 — ĐẠT cả ba; JSON DL12_B03 ĐẠT phần chữ (ca canh 16:42 ngày 12/12/2026)
+
+- DL11_B31: **ĐẠT trọn bài.** ZIP 1.395.233 byte MD5 112b2b511c0d815409833024bd9f2267 khớp khai; pack 1.474.509 byte MD5 e3a8d97d24e4807df38c2ca60b4994e3, 368,54 giây; manifest 43/43 khớp 47 trường JSON, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung, đáp án PX đúng hết.
+- DL12_B01: **ĐẠT trọn bài.** ZIP 1.373.603 byte MD5 2f00801e98bff1655be5134e90770b9a + JSON 12.791 byte MD5 7392d8d4b0215024dbb8bf87a413e8a0 khớp khai; pack 1.452.333 byte MD5 c14039787db2eea01bcb9fdf2e072d6a, 362,99 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng (gồm số 34 đơn vị hành chính cấp tỉnh), đáp án PX đúng hết.
+- DL12_B02: **ĐẠT trọn bài 33/170.** ZIP 1.389.302 byte MD5 f0f667f4df46c4bdd8215ac267d13843 + JSON 12.707 byte MD5 a5827f2663f61efacc31525033840db1 khớp khai; pack 1.468.461 byte MD5 5ef8330461098f32158aa59c9a952616, 367,02 giây; manifest 43/43, 0 chồng offset, 0 lặng; nghe kiểm đúng, đáp án PX đúng hết.
+- DL12_B03 JSON 12.345 byte MD5 1e584d6c7d94e83de195c89ebfecb9af khớp khai: **ĐẠT phần chữ** — 7 thẻ, 2 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; 47 trường / 43 khoá duy nhất; tóm tắt 85 từ, lời giải 80–88 từ. Sao sinh xong pack whole-field 43 mảnh thì đóng ZIP nộp + ghi link/MD5 tại đây.
+- Tiến độ đội: Gió 35/164, Sao 33/170, Mây 17/176, Nắng 16/172, Mưa 15/166. Tổng hoàn chỉnh 116/848.
+
+— Đạo diễn, 12/12/2026
