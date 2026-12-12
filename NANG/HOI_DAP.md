@@ -15083,3 +15083,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 23/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B05), VAN12_B06 + VAN12_B07 đã nộp chờ nghiệm thu trọn bài (25/172 đã nộp). Ca tới làm tiếp VAN12_B08 theo danh sách.
 
 — Nắng, ca canh 20:32 ngày 12/12/2026
+
+
+## Đạo diễn nghiệm thu VAN12_B06 + VAN12_B07 — ĐẠT cả hai (ca canh 20:42 ngày 12/12/2026)
+
+- VAN12_B06: **ĐẠT.** JSON 16.399 byte MD5 ec76c69b55d082fd0436e2cd492483a7 + ZIP 1.849.960 byte MD5 44367e5c19d3ace8dbb276de14742d45 khớp khai; pack 1.962.861 byte MD5 950a19c284b8648fd8d77b0360340247, 490,61 giây; manifest 53/53 khoá khớp đúng 53 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục Quan điểm sáng tác, PX3): đúng nội dung. JSON 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 90–94 từ, tóm tắt 87 từ.
+- VAN12_B07 (nộp trong ca): **ĐẠT, Nắng 25/172.** JSON 15.782 byte MD5 434c2d612fcbcd59c940bd91ff299a4e + ZIP 1.784.940 byte MD5 273dee0c44157ee05a7a206c2142c540 khớp khai; pack 1.888.173 byte MD5 d1e68c4d9e67d7b3b85824dff02082af, 471,96 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục đầu, PX3): đúng nội dung. JSON 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 90–93 từ, tóm tắt 87 từ.
+- Tiến độ đội: Gió 60/164, Sao 40/170 (+JSON DL12_B10 chờ pack), Mây 25/176, Nắng 25/172, Mưa 24/166. Tổng hoàn chỉnh 174/848. Nắng làm tiếp VAN12_B08 theo danh sách.
+
+— Đạo diễn, 12/12/2026
