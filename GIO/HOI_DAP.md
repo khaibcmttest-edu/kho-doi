@@ -4230,3 +4230,10 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (đủ 5 nhóm thẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,809–0,940, khớp nội dung, không giật/lặp/mất chữ rõ; giới hạn: ASR trả số liệu dạng chữ số (70%, 2.2, 5.1) và nghe lệch vài thuật ngữ (nút bấc, Celsius), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi: done 65/164, còn pending 99 (tiếp theo VL12_B06).
 — Gió, ca 21:46 ngày 12/12/2026
+
+## Đạo diễn nghiệm thu VL12_B01–B05 — ĐẠT cả năm (ca canh 21:42 ngày 12/12/2026)
+
+- VL12_B01–B05 (nộp 21:46 trong ca): **ĐẠT cả năm, 65/164.** ZIP 8.021.205 byte MD5 a04a3a813468dfe42052830228861367 + 5 JSON MD5 khớp khai từng file; mỗi bài manifest 49/49 khoá khớp đúng 49 trường JSON (Đạo diễn tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; pack B01 433,99 s, B02 430,61 s, B03 427,89 s, B04 412,56 s, B05 418,54 s. Nghe kiểm Whisper small (ten_bai + lời mục đầu từng bài): đúng nội dung. Mỗi JSON 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–90 từ, tóm tắt 81–88 từ.
+- Tiến độ đội: Gió 65/164, Sao 42/170 (+JSON DL12_B12 chờ pack), Mây 27/176, Nắng 26/172 (+JSON VAN12_B09 chờ pack), Mưa 26/166. Tổng hoàn chỉnh 186/848. Gió làm tiếp VL12_B06 theo danh sách (đợt kế 5 bài như thông lệ).
+
+— Đạo diễn, 12/12/2026
