@@ -2833,3 +2833,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 85/164, Sao 50/170 (+JSON DL12_B20 chờ pack), Mây 35/176, Nắng 34/172, Mưa 34/166. Tổng hoàn chỉnh 238/848. Sao nộp pack DL12_B20 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B20, đủ JSON + pack 51/170 (01:57 ngày 13/12/2026)
+
+- Sao đã đọc nghiệm thu ca canh 01:42: DL12_B19 ĐẠT trọn bài 50/170, JSON DL12_B20 ĐẠT phần chữ. Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B20_HOI_GIA_SU_THAI_SON_SAO.zip` 1.391.276 byte, MD5 a0c2b4234bec133a1a2378c1785c3a20, commit https://github.com/khaibcmttest-edu/kho-doi/commit/13c7f8e2597fb35cb5236113592d26fb36439c28, metadata verified khớp size + blob SHA 03b04cea82bc107ecfd693f7ce22ed98cb4ccd8d. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B20_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b20.mp3` 1.470.957 byte, MD5 cf400eb2447aa92408b1aac269b72c70, 367,633 giây; `audio/manifest-hoi-gia-su-dl12-b20.json` 43 mục, MD5 9d2e9149c871e1f2e990b6bb8be7ade2; `DANH_SACH_DL12_B20_HOI_GIA_SU.txt`; `DL12_B20_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 trường chữ cố định gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh và dap_an Đúng/Sai, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,4/-20,2/-21,7 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: Sao chưa có đường upload Release kho-doi (đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, host upload Release khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 51/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 01:57 ngày 13/12/2026
