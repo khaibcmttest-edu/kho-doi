@@ -1,0 +1,200 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm nơi thực hiện từng việc em nhé. Thay ảnh bằng Replace File ở ngăn Tư liệu, trang Images. Chỉnh âm lượng Fade Out ở ngăn tiến trình chế độ Timeline, nháy phải Audio track. Chọn chuyển cảnh nút X và gõ Duration ở chế độ Storyboard. Phụ đề mở bằng Sequence rồi Subtitles trên dải lệnh, không mở ở ngăn tư liệu.",
+    "tu_khoa_mo_rong": [
+     "bẫy nơi thực hiện biên tập",
+     "Tư liệu Timeline Storyboard Sequence"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm Fade Out với chuyển cảnh em nhé. Fade Out trong Nhiệm vụ hai là hiệu ứng âm lượng nhạc nền nhỏ dần về cuối phim. Hiệu ứng chuyển cảnh Nhiệm vụ ba chọn ở nút X giữa phân cảnh trong Storyboard, danh sách Hình 30.4 có Blur, Cross Fade, Dissolve, Fade In Right, Fade Out; cùng tên Fade nhưng khác đối tượng tác động.",
+    "tu_khoa_mo_rong": [
+     "bẫy Fade Out âm thanh chuyển cảnh",
+     "Blur Cross Fade Dissolve"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là câu hỏi giây mười đến mười tám em nhé. Video clip hiện ở giây mười, dòng chữ Video clip này được thực hiện tại Nha Trang hiện từ giây mười hai đến mười tám cần công cụ tạo phụ đề và căn chỉnh thời gian, đáp án C gồm hai và ba. Không cần chỉnh sửa âm thanh vì yêu cầu không nhắc nhạc hay âm lượng.",
+    "tu_khoa_mo_rong": [
+     "bẫy câu hỏi Nha Trang giây mười hai",
+     "phụ đề căn chỉnh thời gian đáp án C"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một biên tập phim có năm công cụ em nhé. Chỉnh sửa hình ảnh: bổ sung, thay thế, xoá, căn hướng, góc quay, hiệu ứng, lệnh hiện khi nháy phải tư liệu Hình 30.1. Chỉnh sửa âm thanh: đưa tệp vào, ghép nối, độ dài, âm lượng Hình 30.2. Tạo chuyển cảnh mượt mà Hình 30.4. Căn chỉnh thời gian các lớp hình, tiếng, chữ tại ngăn tiến trình. Tạo, sửa, định dạng phụ đề.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "1. Biên tập phim",
+    "tu_khoa_mo_rong": [
+     "biên tập phim năm công cụ",
+     "chỉnh hình âm thanh chuyển cảnh phụ đề"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai thực hành trên dự án Bài 29, lưu tên mới vpj em nhé. Nhiệm vụ một thay ảnh năm bằng Replace File, Play kiểm tra. Nhiệm vụ hai Timeline, nháy phải Audio track, Fade Out nhạc nhỏ dần. Nhiệm vụ ba Storyboard, nút X chọn chuyển cảnh Hình 30.4. Nhiệm vụ bốn Storyboard, chọn phân cảnh, gõ Duration, Enter. Nhiệm vụ năm Sequence, Subtitles Hình 30.5, tạo phụ đề Hình 30.6, Apply.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "2. Thực hành biên tập đoạn phim Bài 29",
+    "tu_khoa_mo_rong": [
+     "thực hành biên tập VideoPad",
+     "Replace File Fade Out Duration Subtitles"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập hoàn thiện đoạn phim thực hành em nhé. Số lượng tư liệu đầu vào phù hợp kịch bản. Phim có hiệu ứng chuyển cảnh, thời lượng phù hợp phụ đề để người xem theo dõi đủ kênh hình lẫn kênh chữ. Âm thanh, nhạc nền hay, hấp dẫn, phù hợp nội dung. Ba yêu cầu này là tiêu chí tự kiểm tra trước khi xuất phim chia sẻ cho lớp xem.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "luyện tập hoàn thiện đoạn phim"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng khám phá thêm thao tác em nhé. Bổ sung ảnh hoặc video clip; thay nhạc nền bằng bài hát yêu thích, chỉnh âm lượng phù hợp, thời lượng bài hát khớp phim. Căn chỉnh thời lượng phân cảnh ngay trong Timeline bằng kéo mép phân cảnh: con trỏ mũi tên hai chiều, kéo trái giảm, kéo phải tăng, ô Duration Hình 30.7 hiện bên phải con trỏ.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "kéo mép phân cảnh Timeline Duration"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Kiểm tra bằng nút Play.",
+    "id": "TH11_B30_PX1",
+    "nhan_dinh": "Replace File thay ảnh cũ trong ngăn tư liệu và phân cảnh dùng ảnh đó cũng thay đổi theo.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Phải ở Timeline, trên Audio track.",
+    "id": "TH11_B30_PX2",
+    "nhan_dinh": "Điều chỉnh âm lượng Fade Out thực hiện ở chế độ Storyboard.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "Timeline",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Danh sách hiệu ứng ở Hình 30.4.",
+    "id": "TH11_B30_PX3",
+    "nhan_dinh": "Nút X tại phân cảnh trong Storyboard dùng để chọn hiệu ứng chuyển cảnh.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Làm ở ngăn xem trước.",
+    "id": "TH11_B30_PX4",
+    "nhan_dinh": "Gõ thời lượng vào ô Duration rồi nhấn Enter là căn chỉnh thời gian phân cảnh.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Add để bổ sung từng phụ đề.",
+    "id": "TH11_B30_PX5",
+    "nhan_dinh": "Tạo phụ đề mở bằng lệnh Sequence rồi Subtitles, xong chọn Apply để lưu.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Kéo phải tăng, kéo trái giảm.",
+    "id": "TH11_B30_PX6",
+    "nhan_dinh": "Kéo mép phân cảnh sang phải trong Timeline làm giảm thời lượng phân cảnh.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "kéo phải tăng",
+     "không đúng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 30.1 bảng lệnh chỉnh sửa ảnh em nhé. Nháy nút phải chuột vào ảnh năm tại trang Images của ngăn Tư liệu, bảng lệnh hiện ra, chọn Replace File rồi chọn đường dẫn tệp ảnh mới. Ảnh mới vào ngăn tư liệu thay ảnh năm cũ, phân cảnh dùng ảnh năm cũng thay đổi theo. Chọn Play ở ngăn xem trước kiểm tra; kéo thả trong ngăn tiến trình đổi vị trí phân cảnh.",
+    "so_hieu_hinh": "Hình 30.1. Bảng các lệnh chỉnh sửa ảnh đang chọn",
+    "tu_khoa_mo_rong": [
+     "hình 30.1 bảng lệnh chỉnh ảnh",
+     "Replace File ảnh năm Images"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 30.3 hộp thoại Fade Out em nhé. Trước đó chuyển ngăn tiến trình sang Timeline, nháy phải đoạn âm thanh trên Audio track, chọn Fade Out trong bảng lệnh Hình 30.2. Trong hộp thoại chọn From the end of the clip, thiết lập thời lượng đoạn âm thanh nhỏ dần, ví dụ hai giây, rồi OK. Đường kẻ xanh âm lượng đi xuống ở hai giây cuối, nhạc nhỏ dần đến hết phim.",
+    "so_hieu_hinh": "Hình 30.3. Hộp thoại Fade Out",
+    "tu_khoa_mo_rong": [
+     "hình 30.3 hộp thoại Fade Out",
+     "nhạc nhỏ dần hai giây cuối"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 30.6 hộp thoại tạo phụ đề em nhé. Số một đặt con trỏ thời điểm bắt đầu có phụ đề. Số hai gõ nội dung, chẳng hạn Ngày thứ ba, lướt ván. Số ba căn chỉnh thời gian từng phụ đề khớp phân cảnh, dùng Set Start, Set End. Số bốn chọn Add bổ sung phụ đề; Format định dạng chữ, bảng liệt kê thời điểm xuất hiện, kết thúc. Xong chọn Apply lưu lại.",
+    "so_hieu_hinh": "Hình 30.6. Hộp thoại tạo phụ đề cho các phân đoạn chính trong phim",
+    "tu_khoa_mo_rong": [
+     "hình 30.6 hộp thoại phụ đề",
+     "Set Start Set End Add Apply"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ biên tập phim giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Mục 1: Biên tập phim",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ thực hành biên tập giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Mục 2: Thực hành biên tập phim",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 30.1 chỉnh ảnh giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 30.1 bảng lệnh chỉnh sửa ảnh",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 30.3 Fade Out giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 30.3 hộp thoại Fade Out",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 30.6 phụ đề giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 30.6 hộp thoại tạo phụ đề",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B30",
+ "ten_bai": "Bài 30: Biên tập phim",
+ "tom_tat_sgk": "Em nhớ hai ý chính nhé. Một, biên tập phim gồm năm công cụ cơ bản: chỉnh sửa hình ảnh, chỉnh sửa âm thanh, tạo hiệu ứng chuyển cảnh, căn chỉnh thời gian, tạo phụ đề. Hai, thực hành VideoPad trên dự án Bài 29: thay ảnh Replace File, nhạc nhỏ dần Fade Out, chuyển cảnh nút X, thời lượng Duration, phụ đề Subtitles rồi Apply."
+}
