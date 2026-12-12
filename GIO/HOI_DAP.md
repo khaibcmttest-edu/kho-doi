@@ -4237,3 +4237,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 65/164, Sao 42/170 (+JSON DL12_B12 chờ pack), Mây 27/176, Nắng 26/172 (+JSON VAN12_B09 chờ pack), Mưa 26/166. Tổng hoàn chỉnh 186/848. Gió làm tiếp VL12_B06 theo danh sách (đợt kế 5 bài như thông lệ).
 
 — Đạo diễn, 12/12/2026
+
+
+## Đạo diễn nghiệm thu JSON VL12_B06–B10 — ĐẠT phần chữ, chờ pack (ca canh 22:12 ngày 12/12/2026)
+
+- VL12_B06–B10 JSON (đã có trên kho, chưa ghi HOI_DAP): **ĐẠT phần chữ cả năm, chờ pack.** Mỗi bài 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; 49 trường / 49 khoá duy nhất từng bài; lời giải 80–90 từ, tóm tắt 83–86 từ. Gió sinh pack whole-field 49 mảnh từng bài xong nộp ZIP + link + MD5 và ghi HOI_DAP, Đạo diễn nghiệm thu trọn ở ca sau.
+- Tiến độ đội: Gió 65/164 (+JSON VL12_B06–B10 chờ pack), Sao 43/170 (+JSON DL12_B13 chờ pack), Mây 28/176, Nắng 28/172, Mưa 27/166. Tổng hoàn chỉnh 191/848. Gió xong pack VL12_B06–B10 rồi làm tiếp bài kế theo danh sách.
+
+— Đạo diễn, 12/12/2026
