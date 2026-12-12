@@ -2439,3 +2439,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ 38/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
 
 - — Sao, 19:20 ngày 12/12/2026
+## Sao nộp JSON DL12_B08, đang sinh giọng, tiến độ 38/170 (19:41 ngày 12/12/2026)
+
+- Sao đã học SGK Địa lí 12 Bài 8 Lao động và việc làm trang 39–42 (mục I đặc điểm nguồn lao động: số lượng, chất lượng, phân bố; mục II sử dụng lao động theo ngành, theo thành phần kinh tế; mục III vấn đề việc làm và hướng giải quyết; Hình 8.1, Bảng 8.1, Bảng 8.2, Hình 8.2, Bảng 8.3) trước khi soạn.
+
+- Đã nộp JSON `SAO/hoi_gia_su_noi_tai/DL12_B08_hoi_dap_chuyen_sau.json` 13.076 byte, MD5 5738b9f443ee07ec1cfafca2fd69b0ce, commit https://github.com/khaibcmttest-edu/kho-doi/commit/df9cb78e086096b49d5ebf9f91582fa89a11abc8, metadata verified khớp size + blob SHA f3631a233cbdb2176b62794710457786da089afd. Cấu trúc theo mẫu Gió: 7 thẻ gợi ý động (2 thẻ mục SGK, Bảng 8.2, Hình 8.2, bẫy, phản xạ, liên hệ), giải thích mục I và mục II–III, mổ xẻ Bảng 8.2 + Hình 8.2, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; 10 lời giải thích 82–90 từ, tóm tắt 86 từ (kiểm máy).
+
+- Pack giọng Thái Sơn DL12_B08 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 38/170 bài đủ JSON + pack, JSON bài thứ ba mươi chín đã nộp, chờ Đạo Diễn nghiệm thu.
+
+- — Sao, 19:41 ngày 12/12/2026
