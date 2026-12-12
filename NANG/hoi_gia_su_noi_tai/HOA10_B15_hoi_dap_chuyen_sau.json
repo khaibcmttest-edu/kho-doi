@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA10_B15",
+  "ten_bai": "Phản ứng oxi hoá – khử",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: số oxi hoá là điện tích quy ước của nguyên tử, tính theo bốn quy tắc, dấu viết trước số viết sau. Chất khử là chất nhường electron, chất oxi hoá là chất nhận electron; phản ứng oxi hoá khử xảy ra đồng thời quá trình nhường và nhận electron, dấu hiệu là số oxi hoá thay đổi. Lập phương trình bằng thăng bằng electron: tổng số electron chất khử nhường bằng tổng số electron chất oxi hoá nhận, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Khái niệm số oxi hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm số oxi hoá giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Quy tắc xác định số oxi hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ bốn quy tắc xác định số oxi hoá giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Chất oxi hoá chất khử",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chất oxi hoá và chất khử giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Lập phương trình thăng bằng electron",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ lập phương trình thăng bằng electron giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phản ứng oxi hoá khử thực tiễn",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phản ứng oxi hoá khử trong thực tiễn giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 15.1 số oxi hoá thường gặp",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng 15.1 số oxi hoá thường gặp giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 15.1 đèn xì oxygen acetylene",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 15.1 đèn xì oxygen acetylene giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Khái niệm số oxi hoá",
+        "tu_khoa_mo_rong": [
+          "điện tích quy ước electron chuyển hoàn toàn",
+          "dấu viết trước số viết sau",
+          "NaCl cộng một trừ một",
+          "H2O cộng một trừ hai H2 bằng không"
+        ],
+        "loi_giai_thich_thai_son": "Số oxi hoá là điện tích quy ước của nguyên tử trong phân tử khi coi tất cả electron liên kết đều chuyển hoàn toàn về nguyên tử có độ âm điện lớn hơn, em nhé. Số oxi hoá viết dạng số đại số, dấu viết trước, số viết sau. NaCl: sodium nhường một electron nên số oxi hoá cộng một, chlorine nhận một electron nên trừ một. H hai O: hydrogen cộng một, oxygen trừ hai. H hai hai nguyên tử giống nhau nên số oxi hoá bằng không, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Quy tắc xác định số oxi hoá",
+        "tu_khoa_mo_rong": [
+          "quy tắc một đơn chất bằng không",
+          "quy tắc hai hydrogen cộng một oxygen trừ hai",
+          "quy tắc ba tổng trong phân tử bằng không",
+          "quy tắc bốn tổng bằng điện tích ion"
+        ],
+        "loi_giai_thich_thai_son": "Bốn quy tắc phải thuộc lòng, em nhé. Quy tắc một: trong đơn chất, số oxi hoá bằng không, như carbon, sodium, H hai, O hai. Quy tắc hai: trong hợp chất, hydrogen thường cộng một, oxygen trừ hai, kim loại điển hình dương bằng số electron hoá trị. Quy tắc ba: tổng số oxi hoá các nguyên tử trong phân tử bằng không. Quy tắc bốn: trong ion đơn nguyên tử bằng điện tích ion, ion đa nguyên tử tổng bằng điện tích ion, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Chất oxi hoá, chất khử, phản ứng oxi hoá khử",
+        "tu_khoa_mo_rong": [
+          "chất khử nhường electron chất oxi hoá nhận",
+          "quá trình oxi hoá quá trình khử đồng thời",
+          "dấu hiệu thay đổi số oxi hoá",
+          "Fe2O3 chất oxi hoá CO chất khử"
+        ],
+        "loi_giai_thich_thai_son": "Chất khử là chất nhường electron, chất oxi hoá là chất nhận electron, em nhé. Quá trình oxi hoá là quá trình chất khử nhường electron, quá trình khử là quá trình chất oxi hoá nhận electron. Phản ứng oxi hoá khử xảy ra đồng thời cả hai quá trình, dấu hiệu nhận biết là có sự thay đổi số oxi hoá của các nguyên tử. Ví dụ khử Fe hai O ba bằng CO: Fe hai O ba là chất oxi hoá, CO là chất khử, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Lập phương trình bằng thăng bằng electron",
+        "tu_khoa_mo_rong": [
+          "nguyên tắc tổng electron nhường bằng nhận",
+          "bốn bước xác định biểu diễn tìm hệ số",
+          "Ostwald ammonia oxygen nitric acid 1902",
+          "4NH3 5O2 4NO 6H2O"
+        ],
+        "loi_giai_thich_thai_son": "Nguyên tắc thăng bằng electron: tổng số electron chất khử nhường bằng tổng số electron chất oxi hoá nhận, em nhé. Bốn bước: xác định nguyên tử thay đổi số oxi hoá, chất oxi hoá, chất khử; biểu diễn quá trình oxi hoá, quá trình khử; tìm hệ số thích hợp; đặt hệ số vào sơ đồ, tính hệ số chất khác, kiểm tra cân bằng. Ví dụ Ostwald năm một nghìn chín trăm linh hai: bốn NH ba cộng năm O hai tạo bốn NO cộng sáu H hai O, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Phản ứng oxi hoá khử trong thực tiễn",
+        "tu_khoa_mo_rong": [
+          "sự cháy toả nhiệt phát sáng",
+          "han gỉ kim loại khí hậu nhiệt đới ẩm",
+          "sản xuất sulfuric acid pyrite",
+          "sấm sét nitrogen nitrate thuốc tím KMnO4"
+        ],
+        "loi_giai_thich_thai_son": "Phản ứng oxi hoá khử rất phổ biến trong thực tiễn, em nhé. Sự cháy ở nhiệt độ cao giữa chất cháy và oxygen, kèm toả nhiệt, phát sáng. Han gỉ kim loại do oxygen không khí, nước ta khí hậu nhiệt đới độ ẩm cao nên rất phổ biến. Sản xuất sulfuric acid từ sulfur hoặc quặng pyrite, chuyển hoá nitrogen nhờ sấm sét cung cấp đạm cho lúa. Thuốc tím KMnO bốn là tác nhân oxi hoá mạnh xác định hàm lượng chất khử, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 15.1 Số oxi hoá thường gặp",
+        "tu_khoa_mo_rong": [
+          "bảng mười lăm một hydrogen cộng một",
+          "oxygen trừ hai kim loại kiềm cộng một",
+          "kiềm thổ cộng hai aluminium cộng ba",
+          "CaCO3 carbon cộng bốn"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười lăm một là chìa khoá tính nhanh, em nhé. Hydrogen cộng một, oxygen trừ hai, kim loại kiềm nhóm một A cộng một, kim loại kiềm thổ nhóm hai A cộng hai, aluminium cộng ba. Áp dụng xác định carbon trong CaCO ba: calcium cộng hai, oxygen trừ hai, phân tử trung hoà điện nên cộng hai cộng x trừ hai nhân ba bằng không, suy ra x bằng cộng bốn. Biết số oxi hoá các nguyên tử còn lại là tìm được nguyên tử chưa biết, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 15.1 Đèn xì oxygen acetylene",
+        "tu_khoa_mo_rong": [
+          "hình mười lăm một hai ống dẫn khí",
+          "oxygen acetylene trộn đốt cháy",
+          "ngọn lửa ba nghìn độ C hàn cắt kim loại",
+          "C2H2 O2 CO2 H2O"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười lăm một vẽ sơ đồ cấu tạo đèn xì oxygen acetylene, em nhé. Đèn gồm hai ống dẫn khí: một ống dẫn oxygen, một ống dẫn acetylene C hai H hai. Khi hoạt động, hai khí trộn vào nhau thực hiện phản ứng đốt cháy tạo CO hai và H hai O. Phản ứng toả nhiệt lớn, ngọn lửa đạt đến ba nghìn độ C nên dùng hàn cắt kim loại. Đây là câu sáu sách giáo khoa: xác định chất oxi hoá, chất khử, lập phương trình thăng bằng electron, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu một Fe3O4 số oxi hoá phân số",
+          "Fe FeO Fe2O3 Fe(OH)3 Fe3O4",
+          "S H2S SO2 SO3 H2SO4 Na2SO3",
+          "tổng số oxi hoá bằng không"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là câu một xác định số oxi hoá, em nhé. Sắt: Fe bằng không, FeO cộng hai, Fe hai O ba cộng ba, Fe OH ba lần cộng ba, Fe ba O bốn cộng tám phần ba vì ba x trừ tám bằng không. Sulfur: S bằng không, H hai S trừ hai, SO hai cộng bốn, SO ba cộng sáu, H hai SO bốn cộng sáu, Na hai SO ba cộng bốn. Đừng ngại số phân số, cứ đặt x rồi dùng quy tắc tổng bằng không, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu ba Al(OH)3 không phải oxi hoá khử",
+          "Al(OH)3 Al2O3 H2O không đổi số oxi hoá",
+          "C CO2 CO carbon không cộng bốn cộng hai",
+          "phản ứng oxi hoá khử cần thay đổi số oxi hoá"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là câu ba phân biệt phản ứng, em nhé. Al OH ba lần nhiệt phân thành Al hai O ba và H hai O: aluminium vẫn cộng ba, oxygen trừ hai, hydrogen cộng một, không nguyên tử nào thay đổi số oxi hoá nên không phải phản ứng oxi hoá khử. Ngược lại C cộng CO hai tạo CO: carbon không lên cộng hai, carbon cộng bốn xuống cộng hai, có thay đổi nên là phản ứng oxi hoá khử, cân bằng C cộng CO hai tạo hai CO, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu sáu bảy cân bằng electron nhầm hệ số",
+          "đèn xì 2C2H2 5O2 4CO2 2H2O",
+          "luyện gang Fe2O3 3CO 2Fe 3CO2",
+          "kiểm tra cân bằng hai vế bước bốn"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là cân bằng sai hệ số, em nhé. Đèn xì: hai C hai H hai cộng năm O hai tạo bốn CO hai cộng hai H hai O, oxygen là chất oxi hoá, acetylene là chất khử. Luyện gang: Fe hai O ba cộng ba CO tạo hai Fe cộng ba CO hai, CO là chất khử, Fe hai O ba là chất oxi hoá. Làm đủ bốn bước, bước cuối kiểm tra cân bằng số nguyên tử hai vế, tránh đặt hệ số chất khác trước, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "sự cháy han gỉ có lợi có hại",
+          "than đá khí thiên nhiên xăng dầu butane",
+          "2C4H10 13O2 8CO2 10H2O",
+          "gỉ sắt 4Fe 3O2 xH2O Fe2O3 xH2O"
+        ],
+        "loi_giai_thich_thai_son": "Câu bốn hỏi phản ứng có lợi, có hại, em nhé. Có lợi: sự cháy nhiên liệu than đá, khí thiên nhiên, xăng dầu, butane trong khí gas hai C bốn H mười cộng mười ba O hai tạo tám CO hai cộng mười H hai O, cung cấp nhiệt lượng. Có hại: han gỉ kim loại, thép trong không khí ẩm bốn Fe cộng ba O hai cộng x H hai O tạo hai Fe hai O ba ngậm x H hai O, gây thiệt hại thiết bị, máy móc, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "sulfuric acid sấm sét lúa chiêm",
+          "S FeS2 SO2 SO3 H2SO4",
+          "N2 O2 tia lửa điện 2NO HNO3 nitrate",
+          "lúa chiêm lấp ló đầu bờ"
+        ],
+        "loi_giai_thich_thai_son": "Sản xuất và tự nhiên đều nhờ oxi hoá khử, em nhé. Sulfuric acid sản xuất từ sulfur hoặc quặng pyrite FeS hai qua SO hai, SO ba rồi H hai SO bốn, các bước đốt cháy là phản ứng oxi hoá khử. Tia sét làm nitrogen phản ứng oxygen tạo NO, chuyển hoá thành NO hai rồi HNO ba, tan vào nước mưa thành gốc nitrate cung cấp đạm cho lúa, đúng ca dao lúa chiêm lấp ló đầu bờ, nghe tiếng sấm phất cờ mà lên, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA10_B15_PX1",
+        "nhan_dinh": "Chất khử là chất nhường electron, chất oxi hoá là chất nhận electron.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "nhường nhận electron"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là khái niệm chất khử, chất oxi hoá trong sách giáo khoa."
+      },
+      {
+        "id": "HOA10_B15_PX2",
+        "nhan_dinh": "Trong đơn chất, số oxi hoá của nguyên tử luôn bằng +1.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "bằng không"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Quy tắc một: trong đơn chất số oxi hoá bằng không."
+      },
+      {
+        "id": "HOA10_B15_PX3",
+        "nhan_dinh": "Dấu hiệu nhận biết phản ứng oxi hoá – khử là có sự thay đổi số oxi hoá của các nguyên tử.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "thay đổi số oxi hoá"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Không thay đổi số oxi hoá thì không phải phản ứng này."
+      },
+      {
+        "id": "HOA10_B15_PX4",
+        "nhan_dinh": "Phản ứng nhiệt phân Al(OH)3 thành Al2O3 và H2O là phản ứng oxi hoá – khử.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "không thay đổi"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Không nguyên tử nào thay đổi số oxi hoá trong phản ứng đó."
+      },
+      {
+        "id": "HOA10_B15_PX5",
+        "nhan_dinh": "Nguyên tắc thăng bằng electron là tổng số electron chất khử nhường bằng tổng số electron chất oxi hoá nhận.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "thăng bằng electron"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là nguyên tắc lập phương trình phản ứng oxi hoá khử."
+      },
+      {
+        "id": "HOA10_B15_PX6",
+        "nhan_dinh": "Trong phản ứng Fe2O3 + 3CO → 2Fe + 3CO2, CO là chất oxi hoá.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "CO chất khử"
+        ],
+        "giai_thich_chuan": "Sai em nhé. CO là chất khử, Fe hai O ba mới là chất oxi hoá."
+      }
+    ]
+  }
+}
