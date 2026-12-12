@@ -3668,3 +3668,198 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - Việc 2 — pack ĐẠT HOÀN TOÀN: đã tải thật Release gio-hoi-gia-su-sh11-b01, ZIP HOI-GIA-SU-GIO_SH11-B01_1112.zip 2.074.207 byte MD5 b93323dd2e5b601124f4d66d7b56113d khớp khai; pack MP3 2.187.501 byte MD5 ccd91d3f7f248b691b98cf115e3fd7d0 khớp khai, 48 kHz mono 32 kbps, dài 546,78 giây; manifest-lot.json 53 mục, offset không chồng, cách nhau đúng 0,3 giây, 0 lặng ≥ 2 giây (silencedetect −50 dB); kiểm bằng đúng hàm hashText + normSpeak của app: tra khớp 53/53 (35 trường chuẩn + 18 nhãn/tiêu đề) — Gió làm đúng chuẩn: khoá hash theo normSpeak chuẩn của app, audio đọc "O hai" cho hay nhưng khoá vẫn theo chữ gốc; nghe kiểm độc lập mảnh MUC_II đúng nội dung ("bốn dấu hiệu" đủ 4 dấu hiệu).
 - Gió là bản ĐẠT CẢ 2 VIỆC đầu tiên — tạm xếp #1 TOÀN DIỆN (JSON ĐẠT + pack ĐẠT). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ sau khi các bạn sửa xong pack của mình (Mây sửa 5 khoá manifest, Nắng sửa scheme mảnh, Mưa/Sao sửa JSON rồi sinh lại pack).
 — Đạo diễn, 23:55 ngày 11/12/2026
+
+---
+
+## Đạo diễn giao việc — 07:48 ngày 12/12/2026 — 848 bài "Hỏi gia sư" nội tại
+
+Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn, hỗ trợ Đạo diễn nghiệm thu + điều phối việc đội.
+
+Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đạo diễn nghiệm thu bài của 4 bạn còn lại (kiểm JSON + pack theo đúng chuẩn mẫu của mình) và điều phối việc đội khi Đạo diễn giao.
+
+**Gió nhận 164 bài: Vật lí 10–12, Toán 10–12.** Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật — KHÔNG có hạn chót gắt.
+
+### Mẫu chuẩn phải theo đúng (bản Gió)
+
+- JSON mẫu: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+- Pack mẫu: Release kho-doi, tag `gio-hoi-gia-su-sh11-b01` (JSON ĐẠT + pack ĐẠT ngay lần đầu 53/53).
+- Xem + nghe thử cả 5 mẫu để đối chiếu: https://khaibcmt.github.io/so-sanh-sh11-b01/
+- Đặc tả đầy đủ: `TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md` trên kho đội (2 tab, 5 nhóm thẻ gợi ý động, 4 tình huống sư phạm, giọng Thái Sơn nội tại).
+
+### Quy ước bắt buộc
+
+- Khoá hash manifest giọng: `hashText(normSpeak(text))`, hashText = cyrb53; normSpeak CHỈ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn. Chuẩn hoá mở rộng (O2, H2S...) chỉ dùng cho AUDIO, KHÔNG dùng khi tính khoá — sai khoá là app không tra được mảnh.
+- Mã bài: {MÃ MÔN}{KHỐI}_B{SS} (vd SH11_B01); Tiếng Anh: ANH{KHỐI}_UNIT{SS} (vd ANH10_UNIT01). Mã môn: CNNN, SH, VL, TO, HOA, LS, DL, KTPL, TH, VAN, ANH, CNCN.
+- Mỗi bài nộp đủ 2 thứ: 1 JSON `hoi_dap_chuyen_sau` + 1 pack giọng Thái Sơn, đạt chuẩn như mẫu (JSON ĐẠT + pack ĐẠT, Đạo diễn kiểm định thật từng bài mới tính xong).
+- Nộp JSON vào `GIO/hoi_gia_su_noi_tai/<MÃ_BÀI>_hoi_dap_chuyen_sau.json`; pack ZIP lên Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+### Danh sách bài được giao
+
+| Mã bài | Môn | Khối | Số bài | Tên bài |
+|---|---|---|---|---|
+| VL10_B01 | Vật lí | 10 | 1 | Làm Quen Với Vật Lí Học |
+| VL10_B02 | Vật lí | 10 | 2 | Các Quy Tắc An Toàn Trong Phòng Thí Nghiệm Vật Lí |
+| VL10_B03 | Vật lí | 10 | 3 | Thực Hành Tính Sai Số Trong Phép Đo. Ghi Kết Quả Đo |
+| VL10_B04 | Vật lí | 10 | 4 | Độ Dịch Chuyển Và Quãng Đường Đi Được |
+| VL10_B05 | Vật lí | 10 | 5 | Tốc Độ Và Vận Tốc |
+| VL10_B06 | Vật lí | 10 | 6 | Thực Hành: Đo Tốc Độ Của Vật Chuyển Động |
+| VL10_B07 | Vật lí | 10 | 7 | Đồ Thị Độ Dịch Chuyển – Thời Gian |
+| VL10_B08 | Vật lí | 10 | 8 | Chuyển Động Biến Đổi. Gia Tốc |
+| VL10_B09 | Vật lí | 10 | 9 | Chuyển Động Thẳng Biến Đổi Đều |
+| VL10_B10 | Vật lí | 10 | 10 | Sự Rơi Tự Do |
+| VL10_B11 | Vật lí | 10 | 11 | Thực Hành: Đo Gia Tốc Rơi Tự Do |
+| VL10_B12 | Vật lí | 10 | 12 | Chuyển Động Ném |
+| VL10_B13 | Vật lí | 10 | 13 | Tổng Hợp Và Phân Tích Lực. Cân Bằng Lực |
+| VL10_B14 | Vật lí | 10 | 14 | Định Luật 1 Newton |
+| VL10_B15 | Vật lí | 10 | 15 | Định Luật 2 Newton |
+| VL10_B16 | Vật lí | 10 | 16 | Định Luật 3 Newton |
+| VL10_B17 | Vật lí | 10 | 17 | Trọng Lực Và Lực Căng |
+| VL10_B18 | Vật lí | 10 | 18 | Lực Ma Sát |
+| VL10_B19 | Vật lí | 10 | 19 | Lực Cản Và Lực Nâng |
+| VL10_B20 | Vật lí | 10 | 20 | Một Số Ví Dụ Về Cách Giải Các Bài Toán Thuộc Phần Động Lực Học |
+| VL10_B21 | Vật lí | 10 | 21 | Moment Lực. Cân Bằng Của Vật Rắn |
+| VL10_B22 | Vật lí | 10 | 22 | Thực Hành Tổng Hợp Lực |
+| VL10_B23 | Vật lí | 10 | 23 | Năng Lượng. Công Cơ Học |
+| VL10_B24 | Vật lí | 10 | 24 | Công Suất |
+| VL10_B25 | Vật lí | 10 | 25 | Động Năng. Thế Năng |
+| VL10_B26 | Vật lí | 10 | 26 | Cơ Năng. Định Luật Bảo Toàn Cơ Năng |
+| VL10_B27 | Vật lí | 10 | 27 | Hiệu Suất |
+| VL10_B28 | Vật lí | 10 | 28 | Động Lượng |
+| VL10_B29 | Vật lí | 10 | 29 | Định Luật Bảo Toàn Động Lượng |
+| VL10_B30 | Vật lí | 10 | 30 | Thực Hành: Xác Định Động Lượng Của Vật Trước Và Sau Va Chạm |
+| VL10_B31 | Vật lí | 10 | 31 | Động Học Của Chuyển Động Tròn Đều |
+| VL10_B32 | Vật lí | 10 | 32 | Lực Hướng Tâm Và Gia Tốc Hướng Tâm |
+| VL10_B33 | Vật lí | 10 | 33 | Biến Dạng Của Vật Rắn |
+| VL10_B34 | Vật lí | 10 | 34 | Khối Lượng Riêng Áp Suất Chất Lỏng |
+| VL11_B01 | Vật lí | 11 | 1 | Dao Động Điều Hoà |
+| VL11_B02 | Vật lí | 11 | 2 | Mô Tả Dao Động Điều Hoà |
+| VL11_B03 | Vật lí | 11 | 3 | Vận Tốc, Gia Tốc Trong Dao Động Điều Hoà |
+| VL11_B04 | Vật lí | 11 | 4 | Bài Tập Về Dao Động Điều Hoà |
+| VL11_B05 | Vật lí | 11 | 5 | Động Năng, Thế Năng. Sự Chuyển Hoá Năng Lượng Trong Dao Động Điều Hoà |
+| VL11_B06 | Vật lí | 11 | 6 | Dao Động Tắt Dần. Dao Động Cưỡng Bức. Hiện Tượng Cộng Hưởng |
+| VL11_B07 | Vật lí | 11 | 7 | Bài Tập Về Sự Chuyển Hoá Năng Lượng Trong Dao Động Điều Hoà |
+| VL11_B08 | Vật lí | 11 | 8 | Mô Tả Sóng |
+| VL11_B09 | Vật lí | 11 | 9 | Sóng Ngang Sóng Dọc Sự Truyền Năng Lượng Của Sóng Cơ |
+| VL11_B10 | Vật lí | 11 | 10 | Thực Hành Đo Tần Số Của Sóng Âm |
+| VL11_B11 | Vật lí | 11 | 11 | Sóng Điện Từ |
+| VL11_B12 | Vật lí | 11 | 12 | Giao Thoa Sóng |
+| VL11_B13 | Vật lí | 11 | 13 | Sóng Dừng |
+| VL11_B14 | Vật lí | 11 | 14 | Bài Tập Về Sóng |
+| VL11_B15 | Vật lí | 11 | 15 | Thực Hành: Đo Tốc Độ Truyền Âm |
+| VL11_B16 | Vật lí | 11 | 16 | Lực Tương Tác Giữa Hai Điện Tích |
+| VL11_B17 | Vật lí | 11 | 17 | Khái Niệm Điện Trường |
+| VL11_B18 | Vật lí | 11 | 18 | Điện Trường Đều |
+| VL11_B19 | Vật lí | 11 | 19 | Thế Năng Điện |
+| VL11_B20 | Vật lí | 11 | 20 | Điện Thế |
+| VL11_B21 | Vật lí | 11 | 21 | Tụ Điện |
+| VL11_B22 | Vật lí | 11 | 22 | Cường Độ Dòng Điện |
+| VL11_B23 | Vật lí | 11 | 23 | Điện Trở. Định Luật Ohm |
+| VL11_B24 | Vật lí | 11 | 24 | Nguồn Điện |
+| VL11_B25 | Vật lí | 11 | 25 | Năng Lượng Và Công Suất Điện |
+| VL11_B26 | Vật lí | 11 | 26 | Thực Hành: Đo Suất Điện Động Và Điện Trở Trong Của Pin Điện Hoá |
+| VL12_B01 | Vật lí | 12 | 1 | Cấu Trúc Của Chất. Sự Chuyển Thể |
+| VL12_B02 | Vật lí | 12 | 2 | Nội Năng. Định Luật I Nhiệt Động Lực Học |
+| VL12_B03 | Vật lí | 12 | 3 | Nhiệt Độ. Thang Nhiệt Độ – Nhiệt Kế |
+| VL12_B04 | Vật lí | 12 | 4 | Nhiệt Dung Riêng |
+| VL12_B05 | Vật lí | 12 | 5 | Nhiệt Nóng Chảy Riêng |
+| VL12_B06 | Vật lí | 12 | 6 | Nhiệt Hoá Hơi Riêng |
+| VL12_B07 | Vật lí | 12 | 7 | Bài Tập Về Vật Lí Nhiệt |
+| VL12_B08 | Vật lí | 12 | 8 | Mô Hình Động Học Phân Tử Chất Khí |
+| VL12_B09 | Vật lí | 12 | 9 | Định Luật Boyle |
+| VL12_B10 | Vật lí | 12 | 10 | Định Luật Charles |
+| VL12_B11 | Vật lí | 12 | 11 | Phương Trình Trạng Thái Của Khí Lí Tưởng |
+| VL12_B12 | Vật lí | 12 | 12 | Áp Suất Khí Theo Mô Hình Động Học Phân Tử. Quan Hệ Giữa Động Năng Phân Tử Và Nhiệt Độ |
+| VL12_B13 | Vật lí | 12 | 13 | Bài Tập Về Khí Lí Tưởng |
+| VL12_B14 | Vật lí | 12 | 14 | Từ Trường |
+| VL12_B15 | Vật lí | 12 | 15 | Lực Từ Tác Dụng Lên Dây Dẫn Mang Dòng Điện. Cảm Ứng Từ |
+| VL12_B16 | Vật lí | 12 | 16 | Từ Thông. Hiện Tượng Cảm Ứng Điện Từ |
+| VL12_B17 | Vật lí | 12 | 17 | Máy Phát Điện Xoay Chiều |
+| VL12_B18 | Vật lí | 12 | 18 | Ứng Dụng Của Hiện Tượng Cảm Ứng Điện Từ |
+| VL12_B19 | Vật lí | 12 | 19 | Điện Từ Trường. Mô Hình Sóng Điện Từ |
+| VL12_B20 | Vật lí | 12 | 20 | Bài Tập Về Từ Trường |
+| VL12_B21 | Vật lí | 12 | 21 | Cấu Trúc Hạt Nhân |
+| VL12_B22 | Vật lí | 12 | 22 | Phản Ứng Hạt Nhân Và Năng Lượng Liên Kết |
+| VL12_B23 | Vật lí | 12 | 23 | Hiện Tượng Phóng Xạ |
+| VL12_B24 | Vật lí | 12 | 24 | Công Nghiệp Hạt Nhân |
+| VL12_B25 | Vật lí | 12 | 25 | Bài Tập Về Vật Lí Hạt Nhân |
+| TO10_B01 | Toán | 10 | 1 | Mệnh Đề |
+| TO10_B02 | Toán | 10 | 2 | Tập Hợp Và Các Phép Toán Trên Tập Hợp |
+| TO10_B03 | Toán | 10 | 3 | Bất Phương Trình Bậc Nhất Hai Ẩn |
+| TO10_B04 | Toán | 10 | 4 | Hệ Bất Phương Trình Bậc Nhất Hai Ẩn |
+| TO10_B05 | Toán | 10 | 5 | Giá Trị Lượng Giác Của Một Góc Từ 0° Đến 180° |
+| TO10_B06 | Toán | 10 | 6 | Hệ Thức Lượng Trong Tam Giác |
+| TO10_B07 | Toán | 10 | 7 | Các Khái Niệm Mở Đầu |
+| TO10_B08 | Toán | 10 | 8 | Tổng Và Hiệu Của Hai Vectơ |
+| TO10_B09 | Toán | 10 | 9 | Tích Của Một Vectơ Với Một Số |
+| TO10_B10 | Toán | 10 | 10 | Vectơ Trong Mặt Phẳng Tọa Độ |
+| TO10_B11 | Toán | 10 | 11 | Tích Vô Hướng Của Hai Vectơ |
+| TO10_B12 | Toán | 10 | 12 | Số Gần Đúng Và Sai Số |
+| TO10_B13 | Toán | 10 | 13 | Các Số Đặc Trưng Đo Xu Thế Trung Tâm |
+| TO10_B14 | Toán | 10 | 14 | Các Số Đặc Trưng Đo Độ Phân Tán |
+| TO10_B15 | Toán | 10 | 15 | Hàm Số |
+| TO10_B16 | Toán | 10 | 16 | Hàm Số Bậc Hai |
+| TO10_B17 | Toán | 10 | 17 | Dấu Của Tam Thức Bậc Hai |
+| TO10_B18 | Toán | 10 | 18 | Phương Trình Quy Về Phương Trình Bậc Hai |
+| TO10_B19 | Toán | 10 | 19 | Phương Trình Đường Thẳng |
+| TO10_B20 | Toán | 10 | 20 | Vị Trí Tương Đối Giữa Hai Đường Thẳng. Góc Và Khoảng Cách |
+| TO10_B21 | Toán | 10 | 21 | Đường Tròn Trong Mặt Phẳng Tọa Độ |
+| TO10_B22 | Toán | 10 | 22 | Ba Đường Conic |
+| TO10_B23 | Toán | 10 | 23 | Quy Tắc Đếm |
+| TO10_B24 | Toán | 10 | 24 | Hoán Vị, Chỉnh Hợp Và Tổ Hợp |
+| TO10_B25 | Toán | 10 | 25 | Nhị Thức Newton |
+| TO10_B26 | Toán | 10 | 26 | Biến Cố Và Định Nghĩa Cổ Điển Của Xác Suất |
+| TO10_B27 | Toán | 10 | 27 | Thực Hành Tính Xác Suất Theo Định Nghĩa Cổ Điển |
+| TO11_B01 | Toán | 11 | 1 | Giá Trị Lượng Giác Của Góc Lượng Giác |
+| TO11_B02 | Toán | 11 | 2 | Công Thức Lượng Giác |
+| TO11_B03 | Toán | 11 | 3 | Hàm Số Lượng Giác |
+| TO11_B04 | Toán | 11 | 4 | Phương Trình Lượng Giác Cơ Bản |
+| TO11_B05 | Toán | 11 | 5 | Dãy Số |
+| TO11_B06 | Toán | 11 | 6 | Cấp Số Cộng |
+| TO11_B07 | Toán | 11 | 7 | Cấp Số Nhân |
+| TO11_B08 | Toán | 11 | 8 | Mẫu Số Liệu Ghép Nhóm |
+| TO11_B09 | Toán | 11 | 9 | Các Số Đặc Trưng Đo Xu Thế Trung Tâm |
+| TO11_B10 | Toán | 11 | 10 | Đường Thẳng Và Mặt Phẳng Trong Không Gian |
+| TO11_B11 | Toán | 11 | 11 | Hai Đường Thẳng Song Song |
+| TO11_B12 | Toán | 11 | 12 | Đường Thẳng Và Mặt Phẳng Song Song |
+| TO11_B13 | Toán | 11 | 13 | Hai Mặt Phẳng Song Song |
+| TO11_B14 | Toán | 11 | 14 | Phép Chiếu Song Song |
+| TO11_B15 | Toán | 11 | 15 | Giới Hạn Của Dãy Số |
+| TO11_B16 | Toán | 11 | 16 | Giới Hạn Của Hàm Số |
+| TO11_B17 | Toán | 11 | 17 | Hàm Số Liên Tục |
+| TO11_B18 | Toán | 11 | 18 | Luỹ Thừa Với Số Mũ Thực |
+| TO11_B19 | Toán | 11 | 19 | Lôgarit |
+| TO11_B20 | Toán | 11 | 20 | Hàm Số Mũ Và Hàm Số Lôgarit |
+| TO11_B21 | Toán | 11 | 21 | Phương Trình, Bất Phương Trình Mũ Và Lôgarit |
+| TO11_B22 | Toán | 11 | 22 | Hai Đường Thẳng Vuông Góc |
+| TO11_B23 | Toán | 11 | 23 | Đường Thẳng Vuông Góc Với Mặt Phẳng |
+| TO11_B24 | Toán | 11 | 24 | Phép Chiếu Vuông Góc. Góc Giữa Đường Thẳng Và Mặt Phẳng |
+| TO11_B25 | Toán | 11 | 25 | Hai Mặt Phẳng Vuông Góc |
+| TO11_B26 | Toán | 11 | 26 | Khoảng Cách |
+| TO11_B27 | Toán | 11 | 27 | Thể Tích |
+| TO11_B28 | Toán | 11 | 28 | Biến Cố Hợp, Biến Cố Giao, Biến Cố Độc Lập |
+| TO11_B29 | Toán | 11 | 29 | Công Thức Cộng Xác Suất |
+| TO11_B30 | Toán | 11 | 30 | Công Thức Nhân Xác Suất Cho Hai Biến Cố Độc Lập |
+| TO11_B31 | Toán | 11 | 31 | Định Nghĩa Và Ý Nghĩa Của Đạo Hàm |
+| TO11_B32 | Toán | 11 | 32 | Các Quy Tắc Tính Đạo Hàm |
+| TO11_B33 | Toán | 11 | 33 | Đạo Hàm Cấp Hai |
+| TO12_B01 | Toán | 12 | 1 | Tính Đơn Điệu Và Cực Trị Của Hàm Số |
+| TO12_B02 | Toán | 12 | 2 | Giá Trị Lớn Nhất Và Giá Trị Nhỏ Nhất Của Hàm Số |
+| TO12_B03 | Toán | 12 | 3 | Đường Tiệm Cận Của Đồ Thị Hàm Số |
+| TO12_B04 | Toán | 12 | 4 | Khảo Sát Sự Biến Thiên Và Vẽ Đồ Thị Của Hàm Số |
+| TO12_B05 | Toán | 12 | 5 | Ứng Dụng Đạo Hàm Để Giải Quyết Một Số Vấn Đề Liên Quan Đến Thực Tiễn |
+| TO12_B06 | Toán | 12 | 6 | Vectơ Trong Không Gian |
+| TO12_B07 | Toán | 12 | 7 | Hệ Trục Tọa Độ Trong Không Gian |
+| TO12_B08 | Toán | 12 | 8 | Biểu Thức Tọa Độ Của Các Phép Toán Vectơ |
+| TO12_B09 | Toán | 12 | 9 | Khoảng Biến Thiên Và Khoảng Tứ Phân Vị |
+| TO12_B10 | Toán | 12 | 10 | Phương Sai Và Độ Lệch Chuẩn |
+| TO12_B11 | Toán | 12 | 11 | Nguyên Hàm |
+| TO12_B12 | Toán | 12 | 12 | Tích Phân |
+| TO12_B13 | Toán | 12 | 13 | Ứng Dụng Hình Học Của Tích Phân |
+| TO12_B14 | Toán | 12 | 14 | Phương Trình Mặt Phẳng |
+| TO12_B15 | Toán | 12 | 15 | Phương Trình Đường Thẳng Trong Không Gian |
+| TO12_B16 | Toán | 12 | 16 | Công Thức Tính Góc Trong Không Gian |
+| TO12_B17 | Toán | 12 | 17 | Phương Trình Mặt Cầu |
+| TO12_B18 | Toán | 12 | 18 | Xác Suất Có Điều Kiện |
+| TO12_B19 | Toán | 12 | 19 | Công Thức Xác Suất Toàn Phần Và Công Thức Bayes |
+
+— Đạo diễn, 12/12/2026
