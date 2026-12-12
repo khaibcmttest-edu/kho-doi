@@ -1,0 +1,538 @@
+{
+ "ma_bai": "CNNN11_B11",
+ "ten_bai": "Bài 11: Vai trò của phòng, trị bệnh trong chăn nuôi",
+ "tom_tat_sgk": "Bài mười một giúp em hiểu bệnh là trạng thái không bình thường của vật nuôi, gây hại cho sinh trưởng, phát triển, gây chết. Em học ba vai trò của phòng, trị bệnh trong chăn nuôi là bảo vệ vật nuôi, nâng cao hiệu quả chăn nuôi, bảo vệ sức khỏe con người và môi trường. Em còn học biện pháp an toàn cho người, vật nuôi và môi trường trong chăn nuôi nông hộ và trang trại, cùng cách liên hệ thực tiễn ở gia đình, địa phương.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Bệnh ở vật nuôi là gì? Tác hại của bệnh và vai trò của phòng, trị bệnh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.1: Khái niệm bệnh — một số bệnh phổ biến, nguyên nhân và biểu hiện chung",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm bệnh ở vật nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.2: Vai trò của phòng, trị bệnh đối với vật nuôi — bảo vệ vật nuôi và tăng sức đề kháng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ vai trò của phòng, trị bệnh đối với vật nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.2: Vai trò đối với hiệu quả chăn nuôi, sức khỏe con người và môi trường",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ vai trò của phòng, trị bệnh đối với hiệu quả chăn nuôi và môi trường giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Biện pháp an toàn cho người, vật nuôi và môi trường trong chăn nuôi nông hộ",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ biện pháp an toàn trong chăn nuôi nông hộ giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Biện pháp an toàn trong chăn nuôi trang trại, Luyện tập và Vận dụng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ biện pháp an toàn trong chăn nuôi trang trại và phần luyện tập, vận dụng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.1 — ảnh a: Phun thuốc khử trùng, tiêu độc chuồng nuôi gà",
+    "cau_hoi_kich_hoat": "Thầy giải thích ảnh a của Hình 11.1 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.1 — ảnh b: Khu trang trại chăn nuôi theo quy hoạch, cách xa khu dân cư",
+    "cau_hoi_kich_hoat": "Thầy giải thích ảnh b của Hình 11.1 giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.1 bản đánh số 1–2: Luyện nhận diện hai biện pháp an toàn sinh học trong chăn nuôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 11.1 bản đánh số giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích ảnh: Tiêm phòng vaccine cho đàn gà trong chuồng nuôi",
+    "cau_hoi_kich_hoat": "Thầy giải thích ảnh tiêm phòng vaccine cho đàn gà giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Bệnh ở vật nuôi là gì? Tác hại của bệnh và vai trò của phòng, trị bệnh",
+    "loi_giai_thich_thai_son": "Thầy giảng phần mở đầu nhé. Bệnh là trạng thái không bình thường của vật nuôi, khi bị bệnh vật nuôi thường buồn bã, chậm chạp, chán ăn hoặc bỏ ăn, sốt, chảy nước mắt và nước mũi, ho, tiêu chảy, bại liệt, xù lông. Bệnh ảnh hưởng xấu đến sinh trưởng, phát triển của vật nuôi, bệnh nặng có thể gây chết. Vì vậy phòng, trị bệnh có vai trò rất quan trọng, em cần có biện pháp an toàn cho người, vật nuôi và môi trường, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Mở đầu",
+     "bệnh",
+     "trạng thái không bình thường",
+     "buồn bã",
+     "chậm chạp",
+     "chán ăn",
+     "bỏ ăn",
+     "sốt",
+     "chảy nước mắt",
+     "nước mũi",
+     "ho",
+     "tiêu chảy",
+     "bại liệt",
+     "xù lông",
+     "sinh trưởng",
+     "phát triển",
+     "gây chết",
+     "phòng, trị bệnh",
+     "an toàn",
+     "người",
+     "vật nuôi",
+     "môi trường",
+     "tr.60"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I.1 Khái niệm bệnh — một số bệnh phổ biến, nguyên nhân và biểu hiện chung",
+    "loi_giai_thich_thai_son": "Thầy giảng khái niệm bệnh ở vật nuôi nhé. Bệnh là trạng thái không bình thường của vật nuôi. Một số bệnh em hay gặp là dịch tả lợn, bệnh lỵ trên gia cầm, bệnh tụ huyết trùng ở gia cầm, bệnh cúm gia cầm, bệnh dịch tả lợn châu Phi, bệnh lở mồm long móng ở gia súc. Bệnh do nhiều nguyên nhân như vi sinh vật, chăm sóc chưa tốt hay thời tiết thay đổi. Biểu hiện là vật nuôi buồn bã, chán ăn, sốt, tiêu chảy, em nhé.",
+    "tu_khoa_mo_rong": [
+     "khái niệm bệnh",
+     "trạng thái không bình thường",
+     "dịch tả lợn",
+     "bệnh lỵ",
+     "gia cầm",
+     "bệnh tụ huyết trùng",
+     "bệnh cúm gia cầm",
+     "H5N1",
+     "bệnh dịch tả lợn châu Phi",
+     "bệnh lở mồm long móng",
+     "gia súc",
+     "vi sinh vật",
+     "chăm sóc",
+     "thời tiết",
+     "biểu hiện chung",
+     "buồn bã",
+     "chán ăn",
+     "sốt",
+     "tiêu chảy",
+     "tr.60"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "I.2 Vai trò của phòng, trị bệnh đối với vật nuôi — bảo vệ vật nuôi và tăng sức đề kháng",
+    "loi_giai_thich_thai_son": "Thầy giảng vai trò của phòng, trị bệnh đối với vật nuôi nhé. Phòng, trị bệnh giúp bảo vệ vật nuôi trước các tác nhân gây bệnh, hạn chế ảnh hưởng xấu của bệnh, giúp vật nuôi khỏe mạnh, sinh trưởng, phát triển tốt. Phòng bệnh còn tăng sức đề kháng cho vật nuôi nhờ tiêm phòng vaccine, vì vaccine là chế phẩm có tính kháng nguyên, tạo miễn dịch đặc hiệu chủ động cho cơ thể chống lại một số tác nhân gây bệnh cụ thể, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "vai trò",
+     "bảo vệ vật nuôi",
+     "tác nhân gây bệnh",
+     "khỏe mạnh",
+     "sinh trưởng",
+     "phát triển",
+     "tăng sức đề kháng",
+     "tiêm phòng vaccine",
+     "vaccine",
+     "chế phẩm",
+     "kháng nguyên",
+     "miễn dịch đặc hiệu chủ động",
+     "mục I.2",
+     "tr.60",
+     "tr.61"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "I.2 Vai trò đối với hiệu quả chăn nuôi, sức khỏe con người và môi trường",
+    "loi_giai_thich_thai_son": "Thầy giảng vai trò của phòng, trị bệnh đối với hiệu quả chăn nuôi nhé. Phòng bệnh tốt tạo môi trường thuận lợi, giúp vật nuôi sinh trưởng, phát triển tốt, cho năng suất cao, giảm chi phí trị bệnh, nâng cao hiệu quả chăn nuôi, góp phần phát triển chăn nuôi bền vững. Phòng, trị bệnh còn bảo vệ sức khỏe con người và môi trường vì hạn chế dịch bùng phát, ngăn chặn lây lan nguồn bệnh từ vật nuôi sang người như bệnh cúm gia cầm, em nhé.",
+    "tu_khoa_mo_rong": [
+     "hiệu quả chăn nuôi",
+     "môi trường thuận lợi",
+     "sinh trưởng",
+     "phát triển",
+     "năng suất cao",
+     "giảm chi phí trị bệnh",
+     "chăn nuôi bền vững",
+     "sức khỏe con người",
+     "môi trường",
+     "hạn chế dịch bùng phát",
+     "lây lan nguồn bệnh",
+     "vật nuôi sang người",
+     "bệnh dịch hạch",
+     "bệnh cúm gia cầm",
+     "H5N1",
+     "Kết nối năng lực",
+     "mục I.2",
+     "tr.61"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "II. Biện pháp an toàn cho người, vật nuôi và môi trường trong chăn nuôi nông hộ",
+    "loi_giai_thich_thai_son": "Thầy giảng biện pháp an toàn trong chăn nuôi nông hộ nhé. Chuồng trại phải được vệ sinh, khử trùng, tiêu độc, diệt mầm bệnh và động vật trung gian truyền bệnh định kì, sau mỗi đợt nuôi. Dụng cụ chăn nuôi phải vệ sinh trước khi đưa vào sử dụng. Con giống phải đảm bảo tiêu chuẩn chất lượng, không mang mầm bệnh truyền nhiễm, đã được kiểm dịch và áp dụng biện pháp phòng bệnh bắt buộc. Thức ăn đảm bảo vệ sinh, nước uống sạch, em nhé.",
+    "tu_khoa_mo_rong": [
+     "biện pháp an toàn",
+     "chăn nuôi nông hộ",
+     "chuồng trại",
+     "vệ sinh",
+     "khử trùng",
+     "tiêu độc",
+     "diệt mầm bệnh",
+     "động vật trung gian truyền bệnh",
+     "định kì",
+     "sau mỗi đợt nuôi",
+     "dụng cụ",
+     "con giống",
+     "tiêu chuẩn chất lượng",
+     "không mang mầm bệnh",
+     "kiểm dịch",
+     "phòng bệnh bắt buộc",
+     "thức ăn",
+     "nước uống sạch",
+     "mục II",
+     "tr.61",
+     "tr.62"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "II. Biện pháp an toàn trong chăn nuôi trang trại, Luyện tập và Vận dụng",
+    "loi_giai_thich_thai_son": "Thầy giảng biện pháp an toàn trong chăn nuôi trang trại nhé. Cơ sở chăn nuôi phải theo quy hoạch, cách xa khu dân cư, đường giao thông chính và nguồn gây ô nhiễm, đảm bảo tiêu chuẩn vệ sinh, con giống, trang thiết bị, dụng cụ. Để nâng cao hiệu quả phòng, trị bệnh, em vệ sinh chuồng nuôi thường xuyên, xây dựng chế độ ăn khoa học, tiêm phòng đầy đủ, tiêu độc khử trùng trước và sau mỗi lứa nuôi hoặc khi có dịch bệnh, em nhé.",
+    "tu_khoa_mo_rong": [
+     "biện pháp an toàn",
+     "chăn nuôi trang trại",
+     "theo quy hoạch",
+     "cách xa khu dân cư",
+     "công trình công cộng",
+     "đường giao thông chính",
+     "nguồn gây ô nhiễm",
+     "tiêu chuẩn vệ sinh",
+     "con giống",
+     "trang thiết bị",
+     "dụng cụ",
+     "vệ sinh thường xuyên",
+     "chế độ ăn khoa học",
+     "tiêm phòng đầy đủ",
+     "tiêu độc khử trùng",
+     "trước và sau mỗi lứa nuôi",
+     "khi có dịch bệnh",
+     "Luyện tập",
+     "Vận dụng",
+     "mục II",
+     "tr.62"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 11.1 — ảnh a: Phun thuốc khử trùng, tiêu độc chuồng nuôi gà",
+    "loi_giai_thich_thai_son": "Thầy đọc ảnh a của Hình mười một chấm một cùng em nhé. Ảnh chụp một người mặc đồ bảo hộ, đeo khẩu trang, đội mũ, đang phun thuốc khử trùng, tiêu độc trong chuồng nuôi gà, xung quanh là máng ăn màu vàng và hệ thống máng uống. Đây là biện pháp vệ sinh, khử trùng chuồng trại định kì để diệt mầm bệnh, ngăn mầm bệnh tiếp xúc với vật nuôi, em nhớ áp dụng ở nhà nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 11.1",
+     "ảnh a",
+     "phun thuốc khử trùng",
+     "tiêu độc",
+     "chuồng nuôi gà",
+     "đồ bảo hộ",
+     "khẩu trang",
+     "máng ăn",
+     "máng uống",
+     "vệ sinh",
+     "khử trùng",
+     "diệt mầm bệnh",
+     "mục II",
+     "tr.61"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 11.1 — ảnh b: Khu trang trại chăn nuôi theo quy hoạch, cách xa khu dân cư",
+    "loi_giai_thich_thai_son": "Thầy đọc ảnh b của Hình mười một chấm một cùng em nhé. Ảnh chụp một dãy chuồng trại chăn nuôi mới xây, mái tôn trắng, nằm trên khu đất rộng, thoáng, cách xa khu dân cư và đường giao thông chính. Đây là hình ảnh cơ sở chăn nuôi trang trại theo quy hoạch, đảm bảo tiêu chuẩn vệ sinh, giúp ngăn chặn nguồn gây ô nhiễm và mầm bệnh từ bên ngoài xâm nhập vào trại, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 11.1",
+     "ảnh b",
+     "khu trang trại",
+     "chuồng trại",
+     "theo quy hoạch",
+     "cách xa khu dân cư",
+     "đường giao thông chính",
+     "tiêu chuẩn vệ sinh",
+     "nguồn gây ô nhiễm",
+     "mầm bệnh",
+     "mục II",
+     "tr.61",
+     "tr.62"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 11.1 bản đánh số 1–2: Luyện nhận diện hai biện pháp an toàn sinh học trong chăn nuôi",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình mười một chấm một bản đánh số cùng em nhé. Hình này ghép hai ảnh với khoanh tròn đỏ đánh số một và hai ở góc dưới. Số một là ảnh phun thuốc khử trùng, tiêu độc chuồng nuôi gà. Số hai là ảnh khu trang trại chăn nuôi theo quy hoạch. Em thử gọi tên từng biện pháp nhé: số một là vệ sinh khử trùng chuồng trại, số hai là xây dựng cơ sở chăn nuôi theo quy hoạch, em nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 11.1",
+     "bản đánh số",
+     "số một",
+     "số hai",
+     "luyện nhận diện",
+     "phun thuốc khử trùng",
+     "tiêu độc",
+     "chuồng nuôi gà",
+     "khu trang trại",
+     "theo quy hoạch",
+     "vệ sinh khử trùng",
+     "mục II",
+     "tr.61"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Ảnh: Tiêm phòng vaccine cho đàn gà trong chuồng nuôi",
+    "loi_giai_thich_thai_son": "Thầy đọc ảnh tiêm phòng vaccine cho đàn gà cùng em nhé. Ảnh chụp hai người mặc đồ bảo hộ màu xanh, đội mũ, đeo khẩu trang, đang bắt từng con gà trong chuồng để tiêm phòng vaccine. Tiêm phòng vaccine là một trong các biện pháp phòng bệnh quan trọng và hiệu quả nhất, giúp tạo miễn dịch đặc hiệu chủ động, tăng sức đề kháng cho vật nuôi trước các tác nhân gây bệnh, em nhé.",
+    "tu_khoa_mo_rong": [
+     "tiêm phòng vaccine",
+     "đàn gà",
+     "chuồng nuôi",
+     "đồ bảo hộ",
+     "khẩu trang",
+     "miễn dịch đặc hiệu chủ động",
+     "tăng sức đề kháng",
+     "tác nhân gây bệnh",
+     "biện pháp phòng bệnh",
+     "mục I.2",
+     "tr.60",
+     "tr.61"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn khi làm bài tưởng phòng, trị bệnh chỉ là chữa bệnh khi vật nuôi đã ốm. Em nhớ chắc: phòng bệnh mới là chính, gồm ngăn mầm bệnh tiếp xúc với vật nuôi, tiêu diệt mầm bệnh, tăng sức đề kháng bằng tiêm phòng vaccine. Trị bệnh chỉ áp dụng khi vật nuôi đã mắc bệnh, phải phát hiện sớm, báo thú y và dùng thuốc đúng chỉ định, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy lẫn phòng và trị",
+     "phòng bệnh",
+     "trị bệnh",
+     "ngăn mầm bệnh",
+     "tiêu diệt mầm bệnh",
+     "tăng sức đề kháng",
+     "tiêm phòng vaccine",
+     "phát hiện sớm",
+     "báo thú y",
+     "dùng thuốc đúng chỉ định",
+     "mục I",
+     "tr.60",
+     "tr.61"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn khi làm bài tưởng tiêm phòng vaccine làm vật nuôi chậm lớn vì vaccine ảnh hưởng đến sinh trưởng. Em nhớ chắc: vaccine là chế phẩm có tính kháng nguyên, tạo miễn dịch đặc hiệu chủ động, giúp vật nuôi khỏe mạnh, sinh trưởng, phát triển tốt, không làm chậm lớn. Phòng bệnh tốt còn giảm chi phí trị bệnh, nâng cao hiệu quả chăn nuôi, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy vaccine làm chậm lớn",
+     "tiêm phòng vaccine",
+     "vaccine",
+     "kháng nguyên",
+     "miễn dịch đặc hiệu chủ động",
+     "khỏe mạnh",
+     "sinh trưởng",
+     "phát triển",
+     "giảm chi phí trị bệnh",
+     "hiệu quả chăn nuôi",
+     "Khám phá 2",
+     "mục I.2",
+     "tr.60",
+     "tr.61"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn khi làm bài hay lẫn biện pháp an toàn của chăn nuôi nông hộ với chăn nuôi trang trại. Em nhớ chắc: nông hộ chú trọng vệ sinh, khử trùng chuồng trại, dụng cụ, con giống đảm bảo chất lượng, thức ăn sạch. Trang trại chú trọng cơ sở chăn nuôi theo quy hoạch, cách xa khu dân cư, công trình công cộng, đường giao thông chính và nguồn gây ô nhiễm, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy lẫn nông hộ và trang trại",
+     "chăn nuôi nông hộ",
+     "chăn nuôi trang trại",
+     "vệ sinh",
+     "khử trùng",
+     "chuồng trại",
+     "dụng cụ",
+     "con giống",
+     "thức ăn sạch",
+     "theo quy hoạch",
+     "cách xa khu dân cư",
+     "công trình công cộng",
+     "đường giao thông chính",
+     "nguồn gây ô nhiễm",
+     "mục II",
+     "tr.61",
+     "tr.62"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ ở gia đình em nhé. Nhà em nuôi gà thì nhớ vệ sinh chuồng trại, khử trùng, tiêu độc định kì, cho gà ăn thức ăn sạch, uống nước sạch, tiêm phòng đầy đủ các loại vaccine theo lịch của thú y địa phương. Khi thấy gà buồn bã, bỏ ăn, sốt, em báo ngay cho thú y, không tự mua thuốc về chữa và không mang gà bệnh đi bán, em nhé.",
+    "tu_khoa_mo_rong": [
+     "gia đình",
+     "nuôi gà",
+     "vệ sinh chuồng trại",
+     "khử trùng",
+     "tiêu độc",
+     "định kì",
+     "thức ăn sạch",
+     "nước uống sạch",
+     "tiêm phòng đầy đủ",
+     "vaccine",
+     "thú y địa phương",
+     "buồn bã",
+     "bỏ ăn",
+     "sốt",
+     "báo thú y",
+     "Vận dụng",
+     "tr.62"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ ở địa phương em nhé. Trang trại chăn nuôi ở địa phương em xây chuồng trại theo quy hoạch, cách xa khu dân cư, hạn chế người lạ ra vào khu chăn nuôi, sát trùng dụng cụ, thiết bị trước khi dùng. Nhờ phòng bệnh tốt, trang trại ít dịch bệnh, vật nuôi sinh trưởng tốt, cho năng suất cao, người dân yên tâm tiêu dùng thực phẩm an toàn, em nhé.",
+    "tu_khoa_mo_rong": [
+     "địa phương",
+     "trang trại",
+     "theo quy hoạch",
+     "cách xa khu dân cư",
+     "hạn chế người ra vào",
+     "sát trùng",
+     "dụng cụ",
+     "thiết bị",
+     "phòng bệnh tốt",
+     "ít dịch bệnh",
+     "sinh trưởng tốt",
+     "năng suất cao",
+     "thực phẩm an toàn",
+     "Vận dụng",
+     "tr.62"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN11_B11_PX1",
+    "nhan_dinh": "Phòng, trị bệnh trong chăn nuôi có ba vai trò: bảo vệ vật nuôi, nâng cao hiệu quả chăn nuôi, bảo vệ sức khỏe con người và môi trường.",
+    "giai_thich_chuan": "Đúng em nhé. Phòng, trị bệnh trong chăn nuôi có ba vai trò là bảo vệ vật nuôi, nâng cao hiệu quả chăn nuôi, bảo vệ sức khỏe con người và môi trường, theo mục một chấm hai trong sách giáo khoa, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "phòng, trị bệnh",
+     "ba vai trò",
+     "bảo vệ vật nuôi",
+     "nâng cao hiệu quả chăn nuôi",
+     "bảo vệ sức khỏe con người",
+     "môi trường",
+     "mục I.2"
+    ]
+   },
+   {
+    "id": "CNNN11_B11_PX2",
+    "nhan_dinh": "Bệnh là trạng thái bình thường của vật nuôi nên người chăn nuôi không cần phòng, trị bệnh.",
+    "giai_thich_chuan": "Sai em nhé. Bệnh là trạng thái không bình thường của vật nuôi, ảnh hưởng xấu đến sinh trưởng, phát triển, bệnh nặng có thể gây chết, vì vậy phòng, trị bệnh có vai trò rất quan trọng trong chăn nuôi, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "bệnh",
+     "trạng thái không bình thường",
+     "ảnh hưởng xấu",
+     "sinh trưởng",
+     "phát triển",
+     "gây chết",
+     "phòng, trị bệnh",
+     "mục I.1"
+    ]
+   },
+   {
+    "id": "CNNN11_B11_PX3",
+    "nhan_dinh": "Tiêm phòng vaccine giúp tăng sức đề kháng cho vật nuôi vì vaccine tạo miễn dịch đặc hiệu chủ động cho cơ thể.",
+    "giai_thich_chuan": "Đúng em nhé. Vaccine là chế phẩm có tính kháng nguyên, dùng để tạo miễn dịch đặc hiệu chủ động, nhằm tăng sức đề kháng của cơ thể vật nuôi đối với một số tác nhân gây bệnh cụ thể, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tiêm phòng vaccine",
+     "tăng sức đề kháng",
+     "vaccine",
+     "kháng nguyên",
+     "miễn dịch đặc hiệu chủ động",
+     "tác nhân gây bệnh",
+     "mục I.2"
+    ]
+   },
+   {
+    "id": "CNNN11_B11_PX4",
+    "nhan_dinh": "Chăn nuôi trang trại nên đặt cơ sở chăn nuôi ngay sát khu dân cư để tiện chăm sóc vật nuôi.",
+    "giai_thich_chuan": "Sai em nhé. Cơ sở chăn nuôi trang trại phải theo quy hoạch, cách xa khu dân cư, công trình công cộng, đường giao thông chính và nguồn gây ô nhiễm, để ngăn chặn mầm bệnh xâm nhập vào trại, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "chăn nuôi trang trại",
+     "theo quy hoạch",
+     "cách xa khu dân cư",
+     "công trình công cộng",
+     "đường giao thông chính",
+     "nguồn gây ô nhiễm",
+     "mầm bệnh",
+     "mục II"
+    ]
+   },
+   {
+    "id": "CNNN11_B11_PX5",
+    "nhan_dinh": "Trong chăn nuôi nông hộ, chuồng trại phải được vệ sinh, khử trùng, tiêu độc, diệt mầm bệnh định kì và sau mỗi đợt nuôi.",
+    "giai_thich_chuan": "Đúng em nhé. Trong chăn nuôi nông hộ, chuồng trại, khu vực chăn nuôi đều phải được vệ sinh, khử trùng, tiêu độc, diệt mầm bệnh và động vật trung gian truyền bệnh định kì, sau mỗi đợt nuôi, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "chăn nuôi nông hộ",
+     "chuồng trại",
+     "vệ sinh",
+     "khử trùng",
+     "tiêu độc",
+     "diệt mầm bệnh",
+     "động vật trung gian truyền bệnh",
+     "định kì",
+     "sau mỗi đợt nuôi",
+     "mục II"
+    ]
+   },
+   {
+    "id": "CNNN11_B11_PX6",
+    "nhan_dinh": "Tiêm phòng vaccine làm vật nuôi chậm lớn vì vaccine ảnh hưởng xấu đến sinh trưởng, phát triển.",
+    "giai_thich_chuan": "Sai em nhé. Vaccine tạo miễn dịch đặc hiệu chủ động, giúp vật nuôi khỏe mạnh, sinh trưởng, phát triển tốt, không làm chậm lớn. Phòng bệnh tốt còn giảm chi phí trị bệnh, nâng cao hiệu quả chăn nuôi, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tiêm phòng vaccine",
+     "vaccine",
+     "miễn dịch đặc hiệu chủ động",
+     "khỏe mạnh",
+     "sinh trưởng",
+     "phát triển",
+     "không làm chậm lớn",
+     "giảm chi phí trị bệnh",
+     "hiệu quả chăn nuôi",
+     "mục I.2"
+    ]
+   }
+  ]
+ }
+}
