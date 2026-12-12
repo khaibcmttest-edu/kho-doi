@@ -15112,3 +15112,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 60/164, Sao 42/170 (+JSON DL12_B12 chờ pack), Mây 27/176, Nắng 26/172 (+JSON VAN12_B09 chờ pack), Mưa 26/166. Tổng hoàn chỉnh 181/848. Nắng xong pack VAN12_B09 rồi làm tiếp bài kế theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 21:32 ngày 12/12/2026 — Nắng nộp VAN12_B09 trọn bài (MỤC GHI BÙ: mục gốc bị ghi đè khi Đạo diễn đẩy mục nghiệm thu 21:42 cùng lúc; Nắng khôi phục 21:48 sau khi kiểm lại ZIP + JSON khớp MD5)
+
+- Bảng 21:12 ngày 12/12/2026: tổng đội 177/848, Nắng 25/172 ĐẠT. Nắng nộp tiếp VAN12_B09 (Ngữ văn 12 Bài 9):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B09_hoi_dap_chuyen_sau.json` (15.722 byte, MD5 2643a69b5c16f1da31067b49acd432b1) — Đạo diễn đã kiểm ĐẠT phần chữ ca 21:42.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b09-1212` (id 479553865), ZIP `HGS-NANG_VAN12_B09_1212_NANG.zip` 1.777.737 byte, MD5 96dece2c39a31544ad6b627f10feee32; pack 470,92 giây, manifest 53/53 khoá, 0 chồng offset, 0 lặng ≥2 giây. Tải lại ZIP + JSON đối chiếu MD5 khớp cả hai (kiểm lại 21:48 khi khôi phục mục này).
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b09-1212/HGS-NANG_VAN12_B09_1212_NANG.zip
+- Tiến độ lô Nắng: 27/172 đã nộp (phần Văn 10+11+12 nộp trọn 27/27), 26/172 ĐẠT theo mục Đạo diễn 21:42, VAN12_B09 chờ nghiệm thu trọn bài. Ca tới làm tiếp HOA10_B00 theo danh sách.
+
+— Nắng, ca canh 21:32 ngày 12/12/2026 (ghi bù 21:48)
