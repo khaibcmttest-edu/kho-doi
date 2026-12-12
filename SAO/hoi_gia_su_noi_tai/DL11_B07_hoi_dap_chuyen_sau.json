@@ -1,0 +1,212 @@
+{
+  "ma_bai": "DL11_B07",
+  "ten_bai": "Bài 7: Kinh tế khu vực Mỹ La tinh",
+  "tom_tat_sgk": "Em nhớ ba ý chính của bài nhé. Một, Mỹ La tinh đóng góp khoảng sáu phần trăm GDP thế giới năm hai nghìn hai mươi, nhưng quy mô giữa các nước chênh lệch lớn và tốc độ tăng GDP không ổn định. Hai, cơ cấu kinh tế chuyển dịch theo hướng tăng tỉ trọng dịch vụ. Ba, nông nghiệp mạnh về cây công nghiệp, công nghiệp khai khoáng phát triển, dịch vụ nổi bật là ngoại thương và du lịch.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Tình hình phát triển kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một về tình hình phát triển kinh tế và nguyên nhân ở khu vực Mỹ La tinh giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Một số ngành kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai về nông nghiệp, công nghiệp và dịch vụ của khu vực Mỹ La tinh giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 7.1: Cơ cấu GDP Mỹ La tinh",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 7.1 cơ cấu GDP của khu vực Mỹ La tinh giai đoạn 1990 đến 2020 giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Bảng 7.2: Tốc độ tăng GDP",
+        "cau_hoi_kich_hoat": "Thầy giải thích Bảng 7.2 tốc độ tăng GDP của khu vực Mỹ La tinh giai đoạn 1961 đến 2020 giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "I. Tình hình phát triển kinh tế",
+        "tu_khoa_mo_rong": [
+          "tình hình phát triển kinh tế Mỹ La tinh",
+          "quy mô GDP",
+          "tốc độ tăng GDP không ổn định",
+          "cơ cấu kinh tế dịch vụ",
+          "phụ thuộc nước ngoài",
+          "mục I"
+        ],
+        "loi_giai_thich_thai_son": "Mỹ La tinh đóng góp khoảng sáu phần trăm vào GDP thế giới năm hai nghìn hai mươi em nhé. Quy mô GDP giữa các nước chênh lệch lớn, lớn nhất là Bra-xin và Mê-hi-cô. Tốc độ tăng GDP không ổn định vì các nước đang phát triển, phụ thuộc nhiều vào nước ngoài về vốn, công nghệ, thị trường, cùng bất ổn chính trị, xã hội, thiên tai, dịch bệnh. Cơ cấu kinh tế chuyển dịch theo hướng tăng tỉ trọng dịch vụ."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "II. Một số ngành kinh tế",
+        "tu_khoa_mo_rong": [
+          "nông nghiệp Mỹ La tinh",
+          "cây công nghiệp cà phê",
+          "công nghiệp khai khoáng",
+          "dịch vụ ngoại thương du lịch",
+          "mục II"
+        ],
+        "loi_giai_thich_thai_son": "Nông nghiệp Mỹ La tinh đa dạng, cây công nghiệp là thế mạnh với cà phê, ca cao, đậu tương, mía, thuốc lá, bông, cao su em nhé. Công nghiệp khai khoáng rất phát triển, khu vực sản xuất nhiều đồng, bạc, kẽm, dầu mỏ, khí tự nhiên, đồng thời chú trọng ô tô, máy bay công nghệ cao. Dịch vụ đóng góp nhiều nhất vào GDP, nổi bật là ngoại thương và du lịch nhờ cảnh quan, văn hoá đặc sắc."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 7.1",
+        "tu_khoa_mo_rong": [
+          "hình 7.1",
+          "cơ cấu GDP Mỹ La tinh",
+          "tỉ trọng dịch vụ tăng",
+          "1990 2020"
+        ],
+        "loi_giai_thich_thai_son": "Hình 7.1 là cơ cấu GDP của Mỹ La tinh giai đoạn một nghìn chín trăm chín mươi đến hai nghìn hai mươi em nhé. Tỉ trọng dịch vụ tăng từ năm mươi bốn phẩy tám phần trăm lên sáu mươi phẩy ba phần trăm, luôn chiếm phần lớn nhất. Công nghiệp và xây dựng giảm từ ba mươi hai phẩy bốn xuống hai mươi tám phẩy ba phần trăm. Nông nghiệp, lâm nghiệp, thuỷ sản biến động, năm hai nghìn hai mươi là sáu phẩy năm phần trăm."
+      },
+      {
+        "so_hieu_hinh": "Bảng 7.2",
+        "tu_khoa_mo_rong": [
+          "bảng 7.2",
+          "tốc độ tăng GDP Mỹ La tinh",
+          "tăng trưởng âm 2020",
+          "giai đoạn 1961 2020"
+        ],
+        "loi_giai_thich_thai_son": "Bảng 7.2 cho thấy tốc độ tăng GDP của Mỹ La tinh biến động mạnh qua các năm em nhé. Năm một nghìn chín trăm sáu mươi mốt đạt sáu phẩy hai phần trăm, năm một nghìn chín trăm tám mươi đạt sáu phẩy bảy phần trăm, nhưng năm hai nghìn chỉ còn ba phẩy sáu phần trăm. Năm hai nghìn mười tăng lại sáu phẩy bốn phần trăm, năm hai nghìn mười chín còn không phẩy bảy, năm hai nghìn hai mươi âm sáu phẩy sáu phần trăm."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tăng trưởng ổn định",
+          "tốc độ tăng GDP không ổn định",
+          "phụ thuộc nước ngoài"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là cho rằng kinh tế Mỹ La tinh tăng trưởng nhanh và ổn định em nhé. Thực tế tốc độ tăng GDP không ổn định, có năm tăng trên sáu phần trăm nhưng năm hai nghìn hai mươi âm sáu phẩy sáu phần trăm. Nguyên nhân là các nước đang phát triển, phụ thuộc nhiều vào nước ngoài về vốn, công nghệ, thị trường, cùng bất ổn chính trị, xã hội, thiên tai, dịch bệnh. Nhớ chữ không ổn định là chìa khoá của mục một."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nông nghiệp chiếm tỉ trọng cao nhất",
+          "dịch vụ đóng góp nhiều nhất",
+          "cơ cấu GDP"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm ngành chiếm tỉ trọng cao nhất trong GDP em nhé. Dù nông nghiệp và khai khoáng là thế mạnh nổi bật, ngành dịch vụ mới đóng góp nhiều nhất vào GDP của khu vực và tỉ trọng có xu hướng tăng, đạt sáu mươi phẩy ba phần trăm năm hai nghìn hai mươi. Công nghiệp và xây dựng đứng thứ hai, nông nghiệp, lâm nghiệp, thuỷ sản chỉ chiếm sáu phẩy năm phần trăm. Đọc đúng cơ cấu giúp tránh bẫy này."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy GDP người Bra-xin cao nhất",
+          "Chi-lê GDP người cao",
+          "quy mô GDP chênh lệch"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm giữa quy mô GDP và GDP bình quân người em nhé. Năm hai nghìn hai mươi Bra-xin có quy mô GDP lớn nhất khu vực, một nghìn bốn trăm bốn mươi tám phẩy sáu tỉ đô la Mỹ, tiếp theo là Mê-hi-cô. Nhưng GDP bình quân người của Chi-lê lại cao hơn, mười ba nghìn không trăm chín mươi lăm đô la Mỹ, trong khi Bra-xin chỉ sáu nghìn bảy trăm chín mươi lăm. Phân biệt hai chỉ số này rất quan trọng."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ cà phê xuất khẩu",
+          "nông sản Mỹ La tinh",
+          "chuyên môn hoá hiện đại hoá"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với cà phê và nông sản xuất khẩu em nhé. Cây công nghiệp là thế mạnh của Mỹ La tinh, các sản phẩm như cà phê, ca cao, đậu tương, mía được xuất khẩu nhiều cùng thịt, sữa. Hiện nay nông nghiệp khu vực phát triển theo hướng chuyên môn hoá, hiện đại hoá, đẩy mạnh ứng dụng khoa học công nghệ. Bài học thực tiễn là muốn nâng giá trị nông sản phải chế biến sâu, không chỉ bán nguyên liệu thô."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ du lịch Cô-pa-ca-ba-na",
+          "du lịch Mỹ La tinh",
+          "ngoại thương đối tác chính"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ với du lịch và ngoại thương em nhé. Mỹ La tinh thu hút lượng lớn khách du lịch nhờ cảnh quan thiên nhiên đa dạng, nền văn hoá đặc sắc, như bãi biển Cô-pa-ca-ba-na ở Ri-ô đê Gia-nê-rô. Năm hai nghìn mười chín khu vực đón gần hai trăm linh hai triệu khách quốc tế, doanh thu hơn bảy mươi lăm phẩy sáu tỉ đô la Mỹ. Đối tác thương mại chính là Hoa Kỳ, Liên minh châu Âu và Trung Quốc."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL11_B7_PX1",
+        "nhan_dinh": "Năm 2020, khu vực Mỹ La tinh đóng góp khoảng 6% vào GDP thế giới.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "sáu phần trăm GDP thế giới"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Năm hai nghìn hai mươi khu vực đóng góp khoảng sáu phần trăm vào GDP thế giới."
+      },
+      {
+        "id": "DL11_B7_PX2",
+        "nhan_dinh": "Tốc độ tăng GDP của khu vực Mỹ La tinh luôn ổn định ở mức trên 6% mỗi năm.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "tốc độ tăng không ổn định"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Tốc độ tăng GDP không ổn định, năm hai nghìn mười chín chỉ không phẩy bảy phần trăm, năm hai nghìn hai mươi âm sáu phẩy sáu phần trăm."
+      },
+      {
+        "id": "DL11_B7_PX3",
+        "nhan_dinh": "Ngành dịch vụ đóng góp nhiều nhất vào GDP của khu vực Mỹ La tinh và tỉ trọng có xu hướng tăng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "dịch vụ nhiều nhất tăng tỉ trọng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Tỉ trọng dịch vụ tăng lên sáu mươi phẩy ba phần trăm năm hai nghìn hai mươi."
+      },
+      {
+        "id": "DL11_B7_PX4",
+        "nhan_dinh": "Cây lương thực là thế mạnh nổi bật nhất của nông nghiệp Mỹ La tinh, còn cây công nghiệp kém phát triển.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "cây công nghiệp là thế mạnh"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Cây công nghiệp mới là thế mạnh, với cà phê, ca cao, đậu tương, mía, thuốc lá, bông, cao su."
+      },
+      {
+        "id": "DL11_B7_PX5",
+        "nhan_dinh": "Mỹ La tinh là nơi sản xuất 45% lượng đồng, 50% lượng bạc và 21% lượng kẽm của thế giới.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "đồng bạc kẽm thế giới"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Công nghiệp khai khoáng rất phát triển dựa trên nguồn khoáng sản đa dạng, phong phú."
+      },
+      {
+        "id": "DL11_B7_PX6",
+        "nhan_dinh": "Các đối tác thương mại chính của Mỹ La tinh là Nhật Bản, Ấn Độ và Ô-xtrây-li-a.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "Hoa Kỳ EU Trung Quốc"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đối tác thương mại chính của Mỹ La tinh là Hoa Kỳ, Liên minh châu Âu và Trung Quốc."
+      }
+    ]
+  }
+}
