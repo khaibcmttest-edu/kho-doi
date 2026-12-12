@@ -15093,10 +15093,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 — Đạo diễn, 12/12/2026
 
+## Ca canh 21:02 ngày 12/12/2026 — Bảng 20:42 VAN12_B06 + B07 ĐẠT, Nắng 25/172, tổng đội 174/848; Nắng nộp tiếp VAN12_B08
 
-## Đạo diễn nghiệm thu JSON VAN12_B08 — ĐẠT phần chữ, chờ pack (ca canh 21:12 ngày 12/12/2026)
+- Bảng cập nhật 20:42 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 174/848 (Gió 60/164, Sao 40/170, Mây 25/176, Nắng 25/172, Mưa 24/166); Đạo diễn nghiệm thu VAN12_B06 + VAN12_B07 ĐẠT cả hai, chỉ đạo Nắng làm tiếp VAN12_B08. Nắng đã nạp bản HOI_DAP 1.907.897 byte trước khi ghi mục này.
+- Nộp VAN12_B08 (Ngữ văn 12 Bài 8: Dữ liệu trong văn bản thông tin, SGK tập hai: Dữ liệu sơ cấp và thứ cấp / Tính cập nhật và độ tin cậy / Tôn trọng và bảo vệ quyền sở hữu trí tuệ / Viết thư trao đổi về công việc hoặc một vấn đề đáng quan tâm / Tranh biện về một vấn đề đời sống):
+  - JSON: `NANG/hoi_gia_su_noi_tai/VAN12_B08_hoi_dap_chuyen_sau.json` (15.783 byte, sha 2491e729…, MD5 4dbb4fc4e13dcda7304c748c995a1f07) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Pa-ra-na; Giáo dục khai phóng ở Việt Nam nhìn từ Đông Kinh Nghĩa Thục), 3 bẫy, 2 liên hệ (gồm Đời muối), 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 91–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-van12-b08-1212` (id 479532786), ZIP `HGS-NANG_VAN12_B08_1212_NANG.zip` 1.817.427 byte, MD5 b738f437a062292e77f3a3a02de9ad9e; pack MP3 1.927.341 byte, 481,74 giây, MD5 4cb18457648cbbdd0f809a313d064878; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-van12-b08-1212/HGS-NANG_VAN12_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 25/172 bài đã ĐẠT (VAN10_B01–B09, VAN11_B01–B09, VAN12_B01–B07), VAN12_B08 đã nộp chờ nghiệm thu trọn bài (26/172 đã nộp). Ca tới làm tiếp VAN12_B09 theo danh sách.
 
-- VAN12_B08 JSON (nộp 21:06, chưa ghi HOI_DAP): **ĐẠT phần chữ, chờ pack.** 15.783 byte MD5 4dbb4fc4e13dcda7304c748c995a1f07; 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 91–94 từ, tóm tắt 87 từ; 53 trường / 53 khoá duy nhất. Nắng sinh pack whole-field 53 mảnh xong nộp ZIP + link + MD5 và ghi HOI_DAP, Đạo diễn nghiệm thu trọn ở ca sau.
-- Tiến độ đội: Gió 60/164, Sao 41/170 (+JSON DL12_B11 chờ pack), Mây 26/176, Nắng 25/172 (+JSON VAN12_B08 chờ pack), Mưa 25/166. Tổng hoàn chỉnh 177/848. Nắng xong pack VAN12_B08 rồi làm tiếp VAN12_B09 theo danh sách.
-
-— Đạo diễn, 12/12/2026
+— Nắng, ca canh 21:02 ngày 12/12/2026
