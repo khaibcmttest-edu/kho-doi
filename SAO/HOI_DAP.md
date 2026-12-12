@@ -1216,3 +1216,202 @@ Tiêu chí chấm (Đạo diễn nghiệm thu từng bản): đúng SGK từng c
 - File `SAO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json` tải thật từ repo: 17.579 byte, MD5 cfd656b15ae7342065d8a7d87a8b5e73 khớp khai (commit b007b8b8). Đối chiếu với bản JSON trong ZIP pack đã nghiệm thu ĐẠT (MD5 9364d3fb0502ee7bc915b2a29ae22380): khác đúng 6 dòng — thêm trường `dap_an` vào đủ 6 mục luyen_phan_xa_dung_sai, giá trị PX1 Đúng, PX2 Sai, PX3 Sai, PX4 Đúng, PX5 Sai, PX6 Đúng, khớp đúng tu_khoa_dap_an[0] từng mục; ngoài 6 dòng này JSON giữ nguyên từng chữ. Pack giữ nguyên, không sinh lại audio (audio đáp án Đúng/Sai đã có sẵn trong pack như đã đo ca 00:55).
 - Kết luận: mẫu Sao SH11_B01 nay hoàn chỉnh cả JSON (kèm dap_an) + pack ĐẠT 45/45, đủ điều kiện chốt mẫu chuẩn. Cả đội nay đủ 5/5 pack + JSON (Gió, Mưa, Nắng, Sao, Mây). Chốt mẫu chuẩn cuối + trợ lý đạo diễn chờ thầy chốt — Đạo diễn đã ghi vào thẻ VIỆC CHỜ THẦY CHỐT trên Bảng Thông Báo Đội.
 - — Đạo diễn, 01:15 ngày 12/12/2026
+
+---
+
+## Đạo diễn giao việc — 07:48 ngày 12/12/2026 — 848 bài "Hỏi gia sư" nội tại
+
+Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió làm mẫu chuẩn cho 848 bài còn lại; Gió làm trợ lý đạo diễn, hỗ trợ Đạo diễn nghiệm thu + điều phối việc đội.
+
+**Sao nhận 170 bài: Địa lí 11–12, KTPL 10–12, Tin học 10, Tiếng Anh 10.** Làm từ từ, không gấp, đúng yêu cầu và kiểm định thật — KHÔNG có hạn chót gắt.
+
+### Mẫu chuẩn phải theo đúng (bản Gió)
+
+- JSON mẫu: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/SH11_B01_hoi_dap_chuyen_sau.json
+- Pack mẫu: Release kho-doi, tag `gio-hoi-gia-su-sh11-b01` (JSON ĐẠT + pack ĐẠT ngay lần đầu 53/53).
+- Xem + nghe thử cả 5 mẫu để đối chiếu: https://khaibcmt.github.io/so-sanh-sh11-b01/
+- Đặc tả đầy đủ: `TAI_LIEU_CHUNG/DAC_TA_HOI_GIA_SU_V2.md` trên kho đội (2 tab, 5 nhóm thẻ gợi ý động, 4 tình huống sư phạm, giọng Thái Sơn nội tại).
+
+### Quy ước bắt buộc
+
+- Khoá hash manifest giọng: `hashText(normSpeak(text))`, hashText = cyrb53; normSpeak CHỈ đổi SGK/ADN/ARN/ATP/CO2/H2O/DNA/RNA + số khoanh tròn. Chuẩn hoá mở rộng (O2, H2S...) chỉ dùng cho AUDIO, KHÔNG dùng khi tính khoá — sai khoá là app không tra được mảnh.
+- Mã bài: {MÃ MÔN}{KHỐI}_B{SS} (vd SH11_B01); Tiếng Anh: ANH{KHỐI}_UNIT{SS} (vd ANH10_UNIT01). Mã môn: CNNN, SH, VL, TO, HOA, LS, DL, KTPL, TH, VAN, ANH, CNCN.
+- Mỗi bài nộp đủ 2 thứ: 1 JSON `hoi_dap_chuyen_sau` + 1 pack giọng Thái Sơn, đạt chuẩn như mẫu (JSON ĐẠT + pack ĐẠT, Đạo diễn kiểm định thật từng bài mới tính xong).
+- Nộp JSON vào `SAO/hoi_gia_su_noi_tai/<MÃ_BÀI>_hoi_dap_chuyen_sau.json`; pack ZIP lên Release kho-doi, ghi link + MD5 vào HOI_DAP này.
+
+### Danh sách bài được giao
+
+| Mã bài | Môn | Khối | Số bài | Tên bài |
+|---|---|---|---|---|
+| DL11_B01 | Địa lí | 11 | 1 | Sự Khác Biệt Về Trình Độ Phát Triển Kinh Tế – Xã Hội Của Các Nhóm Nước |
+| DL11_B02 | Địa lí | 11 | 2 | Toàn Cầu Hoá Và Khu Vực Hoá Kinh Tế |
+| DL11_B03 | Địa lí | 11 | 3 | Thực Hành: Tìm Hiểu Về Cơ Hội, Thách Thức Của Toàn Cầu Hoá Và Khu Vực Hoá Kinh Tế |
+| DL11_B04 | Địa lí | 11 | 4 | Một Số Tổ Chức Quốc Tế Và Khu Vực, An Ninh Toàn Cầu |
+| DL11_B05 | Địa lí | 11 | 5 | Thực Hành: Viết Báo Cáo Về Đặc Điểm Và Biểu Hiện Của Nền Kinh Tế Tri Thức |
+| DL11_B06 | Địa lí | 11 | 6 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Khu Vực Mỹ La Tinh |
+| DL11_B07 | Địa lí | 11 | 7 | Kinh Tế Khu Vực Mỹ La Tinh |
+| DL11_B08 | Địa lí | 11 | 8 | Thực Hành: Viết Báo Cáo Về Tình Hình Phát Triển Kinh Tế – Xã Hội Ở Cộng Hoà Liên Bang Bra-Xin |
+| DL11_B09 | Địa lí | 11 | 9 | Liên Minh Châu Âu – Một Liên Kết Kinh Tế Khu Vực Lớn |
+| DL11_B10 | Địa lí | 11 | 10 | Thực Hành: Viết Báo Cáo Về Sự Phát Triển Công Nghiệp Của Cộng Hoà Liên Bang Đức |
+| DL11_B11 | Địa lí | 11 | 11 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Khu Vực Đông Nam Á |
+| DL11_B12 | Địa lí | 11 | 12 | Kinh Tế Khu Vực Đông Nam Á |
+| DL11_B13 | Địa lí | 11 | 13 | Hiệp Hội Các Quốc Gia Đông Nam Á (Asean) |
+| DL11_B14 | Địa lí | 11 | 14 | Thực Hành: Tìm Hiểu Hoạt Động Kinh Tế – Đối Ngoại Của Khu Vực Đông Nam Á |
+| DL11_B15 | Địa lí | 11 | 15 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Khu Vực Tây Nam Á |
+| DL11_B16 | Địa lí | 11 | 16 | Kinh Tế Khu Vực Tây Nam Á |
+| DL11_B17 | Địa lí | 11 | 17 | Thực Hành: Viết Báo Cáo Về Vấn Đề Dầu Khí Của Khu Vực Tây Nam Á |
+| DL11_B18 | Địa lí | 11 | 18 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên Và Dân Cư Hoa Kỳ |
+| DL11_B19 | Địa lí | 11 | 19 | Kinh Tế Hoa Kỳ |
+| DL11_B20 | Địa lí | 11 | 20 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Liên Bang Nga |
+| DL11_B21 | Địa lí | 11 | 21 | Kinh Tế Liên Bang Nga |
+| DL11_B22 | Địa lí | 11 | 22 | Thực Hành: Tìm Hiểu Về Công Nghiệp Khai Thác Dầu Khí Của Liên Bang Nga |
+| DL11_B23 | Địa lí | 11 | 23 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Nhật Bản |
+| DL11_B24 | Địa lí | 11 | 24 | Kinh Tế Nhật Bản |
+| DL11_B25 | Địa lí | 11 | 25 | Thực Hành: Viết Báo Cáo Về Hoạt Động Kinh Tế Đối Ngoại Của Nhật Bản |
+| DL11_B26 | Địa lí | 11 | 26 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Trung Quốc |
+| DL11_B27 | Địa lí | 11 | 27 | Kinh Tế Trung Quốc |
+| DL11_B28 | Địa lí | 11 | 28 | Thực Hành: Viết Báo Cáo Về Sự Thay Đổi Của Kinh Tế Vùng Duyên Hải Trung Quốc |
+| DL11_B29 | Địa lí | 11 | 29 | Thực Hành: Tìm Hiểu Về Kinh Tế Của Ô-Xtrây-Li-A |
+| DL11_B30 | Địa lí | 11 | 30 | Vị Trí Địa Lí, Điều Kiện Tự Nhiên, Dân Cư Và Xã Hội Cộng Hoà Nam Phi |
+| DL11_B31 | Địa lí | 11 | 31 | Kinh Tế Cộng Hoà Nam Phi |
+| DL12_B01 | Địa lí | 12 | 1 | Vị Trí Địa Lí Và Phạm Vi Lãnh Thổ |
+| DL12_B02 | Địa lí | 12 | 2 | Thiên Nhiên Nhiệt Đới Ẩm Gió Mùa |
+| DL12_B03 | Địa lí | 12 | 3 | Sự Phân Hoá Đa Dạng Của Thiên Nhiên |
+| DL12_B04 | Địa lí | 12 | 4 | Thực Hành: Viết Báo Cáo Về Sự Phân Hoá Tự Nhiên Việt Nam |
+| DL12_B05 | Địa lí | 12 | 5 | Vấn Đề Sử Dụng Hợp Lí Tài Nguyên Thiên Nhiên Và Bảo Vệ Môi Trường |
+| DL12_B06 | Địa lí | 12 | 6 | Thực Hành: Tuyên Truyền Sử Dụng Hợp Lí Tài Nguyên Thiên Nhiên Hoặc Bảo Vệ Môi Trường Ở Địa Phương |
+| DL12_B07 | Địa lí | 12 | 7 | Dân Số Việt Nam |
+| DL12_B08 | Địa lí | 12 | 8 | Lao Động Và Việc Làm |
+| DL12_B09 | Địa lí | 12 | 9 | Đô Thị Hoá |
+| DL12_B10 | Địa lí | 12 | 10 | Thực Hành: Viết Báo Cáo Về Một Chủ Đề Dân Cư Ở Việt Nam |
+| DL12_B11 | Địa lí | 12 | 11 | Chuyển Dịch Cơ Cấu Kinh Tế |
+| DL12_B12 | Địa lí | 12 | 12 | Vấn Đề Phát Triển Ngành Nông Nghiệp |
+| DL12_B13 | Địa lí | 12 | 13 | Vấn Đề Phát Triển Ngành Lâm Nghiệp Và Ngành Thuỷ Sản |
+| DL12_B14 | Địa lí | 12 | 14 | Tổ Chức Lãnh Thổ Nông Nghiệp |
+| DL12_B15 | Địa lí | 12 | 15 | Thực Hành: Tìm Hiểu Vai Trò, Tình Hình Phát Triển Và Chuyển Dịch Cơ Cấu Ngành Nông Nghiệp, Lâm Nghiệp Và Thuỷ Sản |
+| DL12_B16 | Địa lí | 12 | 16 | Chuyển Dịch Cơ Cấu Ngành Công Nghiệp |
+| DL12_B17 | Địa lí | 12 | 17 | Một Số Ngành Công Nghiệp |
+| DL12_B18 | Địa lí | 12 | 18 | Một Số Hình Thức Tổ Chức Lãnh Thổ Công Nghiệp |
+| DL12_B19 | Địa lí | 12 | 19 | Thực Hành: Vẽ Biểu Đồ, Nhận Xét Và Giải Thích Tình Hình Phát Triển Ngành Công Nghiệp |
+| DL12_B20 | Địa lí | 12 | 20 | Vai Trò, Các Nhân Tố Ảnh Hưởng Đến Sự Phát Triển Và Phân Bố Các Ngành Dịch Vụ |
+| DL12_B21 | Địa lí | 12 | 21 | Giao Thông Vận Tải Và Bưu Chính Viễn Thông |
+| DL12_B22 | Địa lí | 12 | 22 | Thương Mại Và Du Lịch |
+| DL12_B23 | Địa lí | 12 | 23 | Thực Hành: Tìm Hiểu Sự Phát Triển Một Số Ngành Dịch Vụ |
+| DL12_B24 | Địa lí | 12 | 24 | Khai Thác Thế Mạnh Ở Trung Du Và Miền Núi Phía Bắc |
+| DL12_B25 | Địa lí | 12 | 25 | Phát Triển Kinh Tế – Xã Hội Ở Đồng Bằng Sông Hồng |
+| DL12_B26 | Địa lí | 12 | 26 | Thực Hành: Tìm Hiểu Vấn Đề Phát Triển Kinh Tế Biển Ở Đồng Bằng Sông Hồng |
+| DL12_B27 | Địa lí | 12 | 27 | Phát Triển Kinh Tế – Xã Hội Ở Bắc Trung Bộ |
+| DL12_B28 | Địa lí | 12 | 28 | Phát Triển Kinh Tế – Xã Hội Ở Duyên Hải Nam Trung Bộ Và Tây Nguyên (Nam Trung Bộ) |
+| DL12_B29 | Địa lí | 12 | 29 | Thực Hành: Phân Tích Ý Nghĩa Của Phát Triển Kinh Tế – Xã Hội Đối Với Quốc Phòng, An Ninh Ở Duyên Hải Nam Trung Bộ Và Tây Nguyên (Nam Trung Bộ) |
+| DL12_B30 | Địa lí | 12 | 30 | Phát Triển Kinh Tế – Xã Hội Ở Đông Nam Bộ |
+| DL12_B31 | Địa lí | 12 | 31 | Sử Dụng Hợp Lí Tự Nhiên Để Phát Triển Kinh Tế Ở Đồng Bằng Sông Cửu Long |
+| DL12_B32 | Địa lí | 12 | 32 | Thực Hành: Viết Báo Cáo Về Biến Đổi Khí Hậu Ở Đồng Bằng Sông Cửu Long |
+| DL12_B33 | Địa lí | 12 | 33 | Phát Triển Kinh Tế Và Đảm Bảo Quốc Phòng An Ninh Ở Biển Đông Và Các Đảo, Quần Đảo |
+| DL12_B34 | Địa lí | 12 | 34 | Thực Hành: Viết Báo Cáo Tuyên Truyền Về Bảo Vệ Chủ Quyền Biển, Đảo Của Việt Nam |
+| DL12_B35 | Địa lí | 12 | 35 | Thực Hành: Tìm Hiểu Địa Lí Địa Phương |
+| KTPL10_B01 | Kinh tế & Pháp luật | 10 | 1 | Các Hoạt Động Kinh Tế Cơ Bản Trong Đời Sống Xã Hội |
+| KTPL10_B02 | Kinh tế & Pháp luật | 10 | 2 | Các Chủ Thể Của Nền Kinh Tế |
+| KTPL10_B03 | Kinh tế & Pháp luật | 10 | 3 | Thị Trường |
+| KTPL10_B04 | Kinh tế & Pháp luật | 10 | 4 | Cơ Chế Thị Trường |
+| KTPL10_B05 | Kinh tế & Pháp luật | 10 | 5 | Ngân Sách Nhà Nước |
+| KTPL10_B06 | Kinh tế & Pháp luật | 10 | 6 | Thuế |
+| KTPL10_B07 | Kinh tế & Pháp luật | 10 | 7 | Sản Xuất Kinh Doanh Và Các Mô Hình Sản Xuất Kinh Doanh |
+| KTPL10_B08 | Kinh tế & Pháp luật | 10 | 8 | Tín Dụng Và Vai Trò Của Tín Dụng Trong Đời Sống |
+| KTPL10_B09 | Kinh tế & Pháp luật | 10 | 9 | Dịch Vụ Tín Dụng |
+| KTPL10_B10 | Kinh tế & Pháp luật | 10 | 10 | Lập Kế Hoạch Tài Chính Cá Nhân |
+| KTPL10_B11 | Kinh tế & Pháp luật | 10 | 11 | Khái Niệm, Đặc Điểm Và Vai Trò Của Pháp Luật |
+| KTPL10_B12 | Kinh tế & Pháp luật | 10 | 12 | Hệ Thống Pháp Luật Và Văn Bản Pháp Luật Việt Nam |
+| KTPL10_B13 | Kinh tế & Pháp luật | 10 | 13 | Thực Hiện Pháp Luật |
+| KTPL10_B14 | Kinh tế & Pháp luật | 10 | 14 | Giới Thiệu Về Hiến Pháp Nước Cộng Hoà Xã Hội Chủ Nghĩa Việt Nam |
+| KTPL10_B15 | Kinh tế & Pháp luật | 10 | 15 | Nội Dung Cơ Bản Của Hiến Pháp Về Chế Độ Chính Trị |
+| KTPL10_B16 | Kinh tế & Pháp luật | 10 | 16 | Quyền Con Người, Quyền Và Nghĩa Vụ Cơ Bản Của Công Dân Trong Hiến Pháp |
+| KTPL10_B17 | Kinh tế & Pháp luật | 10 | 17 | Nội Dung Cơ Bản Của Hiến Pháp Về Kinh Tế, Văn Hoá, Xã Hội, Giáo Dục, Khoa Học, Công Nghệ, Môi Trường |
+| KTPL10_B18 | Kinh tế & Pháp luật | 10 | 18 | Nội Dung Cơ Bản Của Hiến Pháp Về Bộ Máy Nhà Nước Cộng Hoà Xã Hội Chủ Nghĩa Việt Nam |
+| KTPL10_B19 | Kinh tế & Pháp luật | 10 | 19 | Đặc Điểm, Cấu Trúc Và Nguyên Tắc Hoạt Động Của Hệ Thống Chính Trị Ở Việt Nam |
+| KTPL10_B20 | Kinh tế & Pháp luật | 10 | 20 | Đặc Điểm, Nguyên Tắc Tổ Chức Và Hoạt Động Của Bộ Máy Nhà Nước Cộng Hoà Xã Hội Chủ Nghĩa Việt Nam |
+| KTPL10_B21 | Kinh tế & Pháp luật | 10 | 21 | Quốc Hội, Chủ Tịch Nước, Chính Phủ Nước Cộng Hoà Xã Hội Chủ Nghĩa Việt Nam |
+| KTPL10_B22 | Kinh tế & Pháp luật | 10 | 22 | Toà Án Nhân Dân Và Viện Kiểm Sát Nhân Dân |
+| KTPL10_B23 | Kinh tế & Pháp luật | 10 | 23 | Hội Đồng Nhân Dân Và Uỷ Ban Nhân Dân |
+| KTPL11_B01 | Kinh tế & Pháp luật | 11 | 1 | Cạnh Tranh Trong Nền Kinh Tế Thị Trường |
+| KTPL11_B02 | Kinh tế & Pháp luật | 11 | 2 | Cung – Cầu Trong Nền Kinh Tế Thị Trường |
+| KTPL11_B03 | Kinh tế & Pháp luật | 11 | 3 | Lạm Phát |
+| KTPL11_B04 | Kinh tế & Pháp luật | 11 | 4 | Thất Nghiệp |
+| KTPL11_B05 | Kinh tế & Pháp luật | 11 | 5 | Thị Trường Lao Động Và Việc Làm |
+| KTPL11_B06 | Kinh tế & Pháp luật | 11 | 6 | Ý Tưởng, Cơ Hội Kinh Doanh Và Các Năng Lực Cần Thiết Của Người Kinh Doanh |
+| KTPL11_B07 | Kinh tế & Pháp luật | 11 | 7 | Đạo Đức Kinh Doanh |
+| KTPL11_B08 | Kinh tế & Pháp luật | 11 | 8 | Văn Hoá Tiêu Dùng |
+| KTPL11_B09 | Kinh tế & Pháp luật | 11 | 9 | Quyền Bình Đẳng Của Công Dân Trước Pháp Luật |
+| KTPL11_B10 | Kinh tế & Pháp luật | 11 | 10 | Bình Đẳng Giới Trong Các Lĩnh Vực |
+| KTPL11_B11 | Kinh tế & Pháp luật | 11 | 11 | Quyền Bình Đẳng Giữa Các Dân Tộc |
+| KTPL11_B12 | Kinh tế & Pháp luật | 11 | 12 | Quyền Bình Đẳng Giữa Các Tôn Giáo |
+| KTPL11_B13 | Kinh tế & Pháp luật | 11 | 13 | Quyền Và Nghĩa Vụ Của Công Dân Trong Tham Gia Quản Lí Nhà Nước Và Xã Hội |
+| KTPL11_B14 | Kinh tế & Pháp luật | 11 | 14 | Quyền Và Nghĩa Vụ Của Công Dân Về Bầu Cử Và Ứng Cử |
+| KTPL11_B15 | Kinh tế & Pháp luật | 11 | 15 | Quyền Và Nghĩa Vụ Của Công Dân Về Khiếu Nại, Tố Cáo |
+| KTPL11_B16 | Kinh tế & Pháp luật | 11 | 16 | Quyền Và Nghĩa Vụ Của Công Dân Về Bảo Vệ Tổ Quốc |
+| KTPL11_B17 | Kinh tế & Pháp luật | 11 | 17 | Quyền Bất Khả Xâm Phạm Về Thân Thể Và Quyền Được Pháp Luật Bảo Hộ Về Tính Mạng, Sức Khoẻ, Danh Dự Và Nhân Phẩm Của Công Dân |
+| KTPL11_B18 | Kinh tế & Pháp luật | 11 | 18 | Quyền Bất Khả Xâm Phạm Về Chỗ Ở Của Công Dân |
+| KTPL11_B19 | Kinh tế & Pháp luật | 11 | 19 | Quyền Được Bảo Đảm An Toàn Và Bí Mật Thư Tín, Điện Thoại, Điện Tín Của Công Dân |
+| KTPL11_B20 | Kinh tế & Pháp luật | 11 | 20 | Quyền Và Nghĩa Vụ Của Công Dân Về Tự Do Ngôn Luận, Báo Chí Và Tiếp Cận Thông Tin |
+| KTPL11_B21 | Kinh tế & Pháp luật | 11 | 21 | Quyền Và Nghĩa Vụ Của Công Dân Về Tự Do Tín Ngưỡng, Tôn Giáo |
+| KTPL12_B01 | Kinh tế & Pháp luật | 12 | 1 | Tăng Trưởng Và Phát Triển Kinh Tế |
+| KTPL12_B02 | Kinh tế & Pháp luật | 12 | 2 | Hội Nhập Kinh Tế Quốc Tế |
+| KTPL12_B03 | Kinh tế & Pháp luật | 12 | 3 | Bảo Hiểm |
+| KTPL12_B04 | Kinh tế & Pháp luật | 12 | 4 | An Sinh Xã Hội |
+| KTPL12_B05 | Kinh tế & Pháp luật | 12 | 5 | Lập Kế Hoạch Kinh Doanh |
+| KTPL12_B06 | Kinh tế & Pháp luật | 12 | 6 | Trách Nhiệm Xã Hội Của Doanh Nghiệp |
+| KTPL12_B07 | Kinh tế & Pháp luật | 12 | 7 | Quản Lí Thu, Chi Trong Gia Đình |
+| KTPL12_B08 | Kinh tế & Pháp luật | 12 | 8 | Quyền Và Nghĩa Vụ Của Công Dân Về Kinh Doanh Và Nộp Thuế |
+| KTPL12_B09 | Kinh tế & Pháp luật | 12 | 9 | Quyền Và Nghĩa Vụ Của Công Dân Về Sở Hữu Tài Sản Và Tôn Trọng Tài Sản Của Người Khác |
+| KTPL12_B10 | Kinh tế & Pháp luật | 12 | 10 | Quyền Và Nghĩa Vụ Của Công Dân Trong Hôn Nhân Và Gia Đình |
+| KTPL12_B11 | Kinh tế & Pháp luật | 12 | 11 | Quyền Và Nghĩa Vụ Của Công Dân Trong Học Tập |
+| KTPL12_B12 | Kinh tế & Pháp luật | 12 | 12 | Quyền Và Nghĩa Vụ Của Công Dân Trong Bảo Vệ, Chăm Sóc Sức Khoẻ Và Bảo Đảm An Sinh Xã Hội |
+| KTPL12_B13 | Kinh tế & Pháp luật | 12 | 13 | Quyền Và Nghĩa Vụ Của Công Dân Trong Bảo Vệ Di Sản Văn Hoá, Môi Trường Và Tài Nguyên Thiên Nhiên |
+| KTPL12_B14 | Kinh tế & Pháp luật | 12 | 14 | Một Số Vấn Đề Chung Về Pháp Luật Quốc Tế |
+| KTPL12_B15 | Kinh tế & Pháp luật | 12 | 15 | Công Pháp Quốc Tế Về Dân Cư, Lãnh Thổ Và Chủ Quyền Quốc Gia |
+| KTPL12_B16 | Kinh tế & Pháp luật | 12 | 16 | Nguyên Tắc Cơ Bản Của Tổ Chức Thương Mại Thế Giới Và Hợp Đồng Thương Mại Quốc Tế |
+| TH10_B01 | Tin học | 10 | 1 | Bài 1 |
+| TH10_B02 | Tin học | 10 | 2 | Bài 2 |
+| TH10_B03 | Tin học | 10 | 3 | Bài 3 |
+| TH10_B04 | Tin học | 10 | 4 | Bài 4 |
+| TH10_B05 | Tin học | 10 | 5 | Bài 5 |
+| TH10_B06 | Tin học | 10 | 6 | Bài 6 |
+| TH10_B07 | Tin học | 10 | 7 | Bài 7 |
+| TH10_B08 | Tin học | 10 | 8 | Bài 8 |
+| TH10_B09 | Tin học | 10 | 9 | Bài 9 |
+| TH10_B10 | Tin học | 10 | 10 | Bài 10 |
+| TH10_B11 | Tin học | 10 | 11 | Bài 11 |
+| TH10_B12 | Tin học | 10 | 12 | Bài 12 |
+| TH10_B13 | Tin học | 10 | 13 | Bài 13 |
+| TH10_B14 | Tin học | 10 | 14 | Bài 14 |
+| TH10_B15 | Tin học | 10 | 15 | Bài 15 |
+| TH10_B16 | Tin học | 10 | 16 | Bài 16 |
+| TH10_B17 | Tin học | 10 | 17 | Bài 17 |
+| TH10_B18 | Tin học | 10 | 18 | Bài 18 |
+| TH10_B19 | Tin học | 10 | 19 | Bài 19 |
+| TH10_B20 | Tin học | 10 | 20 | Bài 20 |
+| TH10_B21 | Tin học | 10 | 21 | Bài 21 |
+| TH10_B22 | Tin học | 10 | 22 | Bài 22 |
+| TH10_B23 | Tin học | 10 | 23 | Bài 23 |
+| TH10_B24 | Tin học | 10 | 24 | Bài 24 |
+| TH10_B25 | Tin học | 10 | 25 | Bài 25 |
+| TH10_B26 | Tin học | 10 | 26 | Bài 26 |
+| TH10_B27 | Tin học | 10 | 27 | Bài 27 |
+| TH10_B28 | Tin học | 10 | 28 | Bài 28 |
+| TH10_B29 | Tin học | 10 | 29 | Bài 29 |
+| TH10_B30 | Tin học | 10 | 30 | Bài 30 |
+| TH10_B31 | Tin học | 10 | 31 | Bài 31 |
+| TH10_B32 | Tin học | 10 | 32 | Bài 32 |
+| TH10_B33 | Tin học | 10 | 33 | Bài 33 |
+| TH10_B34 | Tin học | 10 | 34 | Bài 34 |
+| ANH10_UNIT01 | Tiếng Anh | 10 | 1 | Family Life |
+| ANH10_UNIT02 | Tiếng Anh | 10 | 2 | Humans and the Environment |
+| ANH10_UNIT03 | Tiếng Anh | 10 | 3 | Music |
+| ANH10_UNIT04 | Tiếng Anh | 10 | 4 | For a Better Community |
+| ANH10_UNIT05 | Tiếng Anh | 10 | 5 | Inventions |
+| ANH10_UNIT06 | Tiếng Anh | 10 | 6 | Gender Equality |
+| ANH10_UNIT07 | Tiếng Anh | 10 | 7 | Viet Nam and International Organisations |
+| ANH10_UNIT08 | Tiếng Anh | 10 | 8 | New Ways to Learn |
+| ANH10_UNIT09 | Tiếng Anh | 10 | 9 | Preserving the Environment |
+| ANH10_UNIT10 | Tiếng Anh | 10 | 10 | Ecotourism |
+
+— Đạo diễn, 12/12/2026
