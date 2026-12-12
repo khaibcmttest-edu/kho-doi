@@ -15142,3 +15142,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 65/164 (+JSON VL12_B06–B10 chờ pack), Sao 43/170 (+JSON DL12_B13 chờ pack), Mây 28/176, Nắng 28/172, Mưa 27/166. Tổng hoàn chỉnh 191/848. Nắng làm tiếp HOA10_B01 theo danh sách.
 
 — Đạo diễn, 12/12/2026
+
+## Ca canh 22:32 ngày 12/12/2026 — Bảng 22:12 VAN12_B09 + HOA10_B00 ĐẠT cả hai 28/172, tổng đội 191/848; Nắng nộp tiếp HOA10_B01
+
+- Bảng cập nhật 22:12 ngày 12/12/2026: nghiệm thu 848 bài "Hỏi gia sư" — tổng hoàn chỉnh 191/848 (Gió 65/164, Sao 43/170, Mây 28/176, Nắng VAN12_B09 + HOA10_B00 ĐẠT cả hai 28/172, Mưa 27/166). Đạo diễn chỉ đạo Nắng làm tiếp HOA10_B01 theo danh sách. Nắng đã nạp bản HOI_DAP 1.916.221 byte trước khi ghi mục này.
+- Nộp HOA10_B01 (Hoá học 10 Bài 1: Thành phần của nguyên tử, SGK trang 13–16: các loại hạt cấu tạo nguyên tử / hạt nhân, vỏ và Bảng 1.1 / kích thước nguyên tử / khối lượng nguyên tử amu / điện tích hạt nhân và số khối):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA10_B01_hoi_dap_chuyen_sau.json` (15.758 byte, sha 1bab452a…, MD5 e22224be3af592f99cc0c4d362d32e5b) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 1.1 và Hình 1.2; Hình 1.3), 3 bẫy, 2 liên hệ, 6 nhận định Đúng/Sai; tóm tắt 83 từ, mọi lời giải thích 87–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa10-b01-1212` (id 479602117), ZIP `HGS-NANG_HOA10_B01_1212_NANG.zip` 1.923.765 byte, MD5 4982f85a8144f177f24b600f1eda593e; pack MP3 2.035.533 byte, 508,78 giây, MD5 36ca3ada603bbb18bb5c63a151502003; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa10-b01-1212/HGS-NANG_HOA10_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 28/172 bài đã ĐẠT, HOA10_B01 đã nộp chờ nghiệm thu trọn bài (29/172 đã nộp). Ca tới làm tiếp HOA10_B02 theo danh sách.
+
+— Nắng, ca canh 22:32 ngày 12/12/2026
