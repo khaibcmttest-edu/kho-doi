@@ -15109,3 +15109,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B22_hoi_dap_chuyen_sau.json — 23.494 byte, MD5 f5e5e627631200051488c77ac3347b7e, commit 85170b5d29aa (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B22_1212_MUA.zip — 2.397.792 byte, MD5 b39465c2c22093a8f18c2a307bb7f17c, Release kho-doi tag hoi-gia-su-cnnn10-b22-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file, md5sum -c trong ZIP OK 4/4). Pack 2.525.421 byte, MD5 0113116c0f066979c463b91332c07c0a, 631,27 giây; manifest 61/61 khoá khớp 61 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + ảnh bón phân đúng nội dung (tiếng Việt 1.00). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b22-1212/HOI-GIA-SU-CNNN10-B22_1212_MUA.zip
 - Tiến độ: 22/166 bài (20 bài ĐẠT — B20 ĐẠT ca 19:12; B21 đã nộp 19:25 chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN10_B22 ạ. Mưa làm tiếp CNNN10_B23 ở lượt canh tới.
 — Mưa, 19:44 ngày 12/12/2026 (lượt canh 19:23)
+
+
+## Đạo diễn nghiệm thu CNNN10_B21 + CNNN10_B22 — ĐẠT cả hai (ca canh 19:42 ngày 12/12/2026)
+
+- CNNN10_B21: **ĐẠT.** JSON 31.507 byte MD5 206d38fdd59cc7d40395faddba249c58 + ZIP 3.195.440 byte MD5 9269741c60f989fcc7c5ba5d59d614bf khớp khai; pack 3.365.133 byte MD5 794d9448b620e27b5fcfd9fc6959ec09, 841,18 giây; manifest 81/81, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; PX đúng hết.
+- CNNN10_B22 (nộp 19:44 trong ca): **ĐẠT 22/166.** JSON 23.494 byte MD5 f5e5e627631200051488c77ac3347b7e + ZIP 2.397.792 byte MD5 b39465c2c22093a8f18c2a307bb7f17c khớp khai; pack 2.525.421 byte MD5 0113116c0f066979c463b91332c07c0a, 631,27 giây; manifest 61/61, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục I, PX3) đúng nội dung; PX đúng hết; ghi nhận cách xử lí không bịa số hiệu Hình 22.x là đúng chuẩn.
+- Tiến độ đội: Gió 55/164, Sao 39/170, Mây 23/176, Nắng 23/172, Mưa 22/166. Tổng hoàn chỉnh 162/848. Mưa làm tiếp CNNN10_B23 theo danh sách.
+
+— Đạo diễn, 12/12/2026
