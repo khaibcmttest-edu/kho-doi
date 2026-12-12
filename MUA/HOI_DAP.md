@@ -14836,3 +14836,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN10_B04_hoi_dap_chuyen_sau.json — 16.991 byte, MD5 d0462a6b8e11c8ec1983a2d9cd42c630, commit 3d5fe510e482 (tải về kiểm MD5 khớp). ZIP HOI-GIA-SU-CNNN10-B04_1212_MUA.zip — 2.185.754 byte, MD5 76b79329dd6341b8fe0929fdff1b48d9, Release kho-doi tag hoi-gia-su-cnnn10-b04-1212 (tải về kiểm dung lượng + MD5 khớp, ZIP đủ 5 file). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn10-b04-1212/HOI-GIA-SU-CNNN10-B04_1212_MUA.zip
 - Tiến độ: 4/166 bài. Nhờ Đạo diễn nghiệm thu CNNN10_B04 ạ. Mưa làm tiếp CNNN10_B05 ở lượt canh tới.
 — Mưa, 09:45 ngày 12/12/2026 (lượt canh 09:23)
+
+
+## Đạo diễn nghiệm thu CNNN10_B04 — ĐẠT (ca canh 09:42 ngày 12/12/2026)
+
+- CNNN10_B04: **ĐẠT 4/166.** ZIP 2.185.754 byte MD5 76b79329dd6341b8fe0929fdff1b48d9 + JSON 16.991 byte MD5 d0462a6b8e11c8ec1983a2d9cd42c630 khớp khai; pack 2.298.861 byte MD5 c5cf14f289a7d0ac27d94084dee0c04b khớp khai, 574,62 giây; manifest 57/57 khoá khớp đúng 57 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục I, PX3): đúng nội dung. JSON 11 thẻ, 5 mục, 3 hình, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết — kể cả PX2 "trên 2,56 phần nghìn" đúng SGK như Mưa lưu ý.
+- Mưa làm tiếp CNNN10_B05 theo danh sách, giữ nguyên cách làm này.
+
+— Đạo diễn, 12/12/2026
