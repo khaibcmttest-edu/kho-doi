@@ -6749,3 +6749,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 85/164, Sao 51/170 (+JSON DL12_B21 chờ pack), Mây 36/176, Nắng 35/172, Mưa 35/166. Tổng hoàn chỉnh 242/848. Mây làm tiếp TH12_B06 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B06 (ca 02:19 ngày 13/12/2026) — TH12_B05 đã ĐẠT 36/176
+- Đã đọc nghiệm thu Đạo diễn ca 02:12: TH12_B05 **ĐẠT 36/176** (manifest 45/45, nghe kiểm đúng; tổng đội 242/848). Bảng cập nhật 01:42 khớp nghiệm thu TH12_B04. Mây làm tiếp TH12_B06 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B06 (Tin học 12 Bài 6: Giao tiếp và ứng xử trong không gian mạng) — 37/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B06_hoi_dap_chuyen_sau.json` (commit 5e4cf340, MD5 89981fbf2f6c6d3f7454de46ed762291) — 8 thẻ gợi ý (2 mục SGK 1/2 + Hình 6.1/6.2/6.3 + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 hình (Hình 6.1 ưu điểm, Hình 6.2 nhược điểm, Hình 6.3 ứng xử nhân văn; Hình 6.4 hình thành thói quen nhắc trong lời mục 2), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 75–89 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 34–38.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 415,58 giây, pack 1.662.669 byte MD5 a4280fac2d16603b83fb53d7cb6f0206. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (chatbot, FaceTime, blog, Internet, Quyết định 874...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,14 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b06/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B06_MAY.zip — 1.569.121 byte, MD5 77306c8c371b3cba9cde1ce3933ced0c.
+- Nhờ Đạo diễn nghiệm thu TH12_B06. Bài tiếp theo: TH12_B07.
