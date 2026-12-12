@@ -1,0 +1,201 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là tìm tenNhacsi trong bảng bannhac em nhé. Bảng bannhac chỉ có idBannhac, tenBannhac, idNhacsi, idTheloai; tên nhạc sĩ lưu ở trường tenNhacsi của bảng nhacsi. Muốn danh sách có cả tên bản nhạc và tên tác giả phải truy vấn liên kết hai bảng qua khoá ngoài idNhacsi, không lấy được từ một bảng bannhac đơn độc.",
+    "tu_khoa_mo_rong": [
+     "bẫy tenNhacsi bảng bannhac",
+     "tên nhạc sĩ bảng nhacsi"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là viết INNER JOIN mà quên điều kiện ON em nhé. Cấu trúc đúng: SELECT danh sách trường, FROM bảng a INNER JOIN bảng b, ON trường khoá của a bằng trường khoá của b, rồi mới WHERE, ORDER BY. Thiếu ON nối khoá ngoài với khoá chính thì các dòng hai bảng không khớp đúng quan hệ tham chiếu.",
+    "tu_khoa_mo_rong": [
+     "bẫy quên điều kiện ON",
+     "cấu trúc INNER JOIN đúng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là tưởng truy vấn ba bảng chỉ cần một JOIN em nhé. SGK dặn lặp lại mệnh đề JOIN: nối bảng a với bảng b, rồi nối tiếp bảng c, mỗi lần có ON riêng, trường nối của lần hai thuộc bảng a hay bảng b. Hai trường cùng tên idNhacsi muốn đối chiếu thì đổi tên bằng as như Hình 23.2.",
+    "tu_khoa_mo_rong": [
+     "bẫy một JOIN ba bảng",
+     "đổi tên trường cùng tên as"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một lập danh sách bản nhạc kèm tên tác giả em nhé. Bảng bannhac gồm idBannhac, tenBannhac, idNhacsi, idTheloai, không có tenNhacsi; tên nhạc sĩ nằm ở bảng nhacsi. Khoá ngoài idNhacsi của bannhac tham chiếu khoá chính idNhacsi của nhacsi, nên dùng INNER JOIN với ON nối hai trường khoá. Vào HeidiSQL, chọn mymusic, thẻ Truy vấn, nhấn F9 để chạy.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Nhiệm vụ 1. Lập danh sách các bản nhạc với tên bản nhạc và tên tác giả",
+    "tu_khoa_mo_rong": [
+     "danh sách bản nhạc tên tác giả",
+     "INNER JOIN hai bảng khoá ngoài"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ hai lập danh sách bản thu âm đủ idBanthuam, tenBannhac, tenCasi em nhé. Muốn truy vấn nhiều hơn hai bảng theo liên kết khoá ngoài, em lặp lại mệnh đề JOIN trong câu SQL: nối bảng thứ nhất với bảng thứ hai bằng ON, rồi nối tiếp bảng thứ ba bằng ON, trường nối thuộc bảng thứ nhất hay thứ hai. Sau đó thêm WHERE lọc, ORDER BY sắp xếp nếu cần.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Nhiệm vụ 2. Lập danh sách các bản thu âm với idBanthuam, tenBannhac, tenCasi",
+    "tu_khoa_mo_rong": [
+     "danh sách bản thu âm ba bảng",
+     "lặp lại mệnh đề JOIN"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ ba tìm hiểu ứng dụng Quản lí dữ liệu âm nhạc qua Hình 23.4 em nhé. Tương tác giống giao diện bản nhạc Bài 22, chỉ khác khi nhập bản thu âm chỉ chọn tên bản nhạc, tên ca sĩ từ hộp danh sách đã có trong cơ sở dữ liệu. Danh sách hiện rõ tên bản nhạc, tên nhạc sĩ, tên ca sĩ; người dùng không cần nhớ cấu trúc bảng. Hình 23.2, 23.3 nhắc ở mục một.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ 3. Tìm hiểu chức năng Quản lí danh sách các bản thu âm",
+    "tu_khoa_mo_rong": [
+     "giao diện quản lí bản thu âm",
+     "chọn tên hộp danh sách nhất quán"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập yêu cầu lấy danh sách bản thu âm đủ idBanthuam, tenBannhac, tenNhacsi, tenCasi em nhé. Em nối banthuam với bannhac để lấy tên bản nhạc, nối bannhac với nhacsi lấy tên nhạc sĩ, nối banthuam với casi lấy tên ca sĩ, lặp lại JOIN ba lần, mỗi ON theo đúng khoá ngoài tham chiếu khoá chính.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "danh sách bản thu âm đủ bốn thông tin"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng có lấy bản thu âm của nhạc sĩ Văn Cao, của ca sĩ Lê Dung, thuộc thể loại Nhạc trữ tình, và truy xuất Phường, Xã qua liên kết Tỉnh, Thành phố em nhé. Cách làm chung: JOIN các bảng liên quan rồi WHERE lọc đúng điều kiện, tên phường, xã kèm tên tỉnh, thành phố lấy từ hai bảng liên kết.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "truy xuất phường xã liên kết tỉnh"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Vì vậy phải liên kết hai bảng mới có tên tác giả.",
+    "id": "TH11_B23_PX1",
+    "nhan_dinh": "Bảng bannhac không có trường tenNhacsi, tên nhạc sĩ lưu ở bảng nhacsi.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. ON nối khoá ngoài với khoá chính tương ứng.",
+    "id": "TH11_B23_PX2",
+    "nhan_dinh": "Truy vấn hai bảng qua liên kết khoá dùng mệnh đề INNER JOIN với điều kiện ON.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Phải lặp lại mệnh đề JOIN cho bảng thứ ba.",
+    "id": "TH11_B23_PX3",
+    "nhan_dinh": "Truy vấn ba bảng theo liên kết khoá ngoài chỉ cần viết một mệnh đề JOIN duy nhất.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "lặp lại",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Hoặc nháy biểu tượng chạy, chọn Chạy.",
+    "id": "TH11_B23_PX4",
+    "nhan_dinh": "Trong HeidiSQL, nhấn F9 để chạy câu truy vấn đã nhập ở thẻ Truy vấn.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Chỉ chọn từ hộp danh sách đã có trong cơ sở dữ liệu.",
+    "id": "TH11_B23_PX5",
+    "nhan_dinh": "Khi nhập bản thu âm ở giao diện ứng dụng, người dùng gõ tự do tên bản nhạc và tên ca sĩ.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "hộp danh sách",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Kèm màu sắc hỗ trợ quan sát cú pháp truy vấn.",
+    "id": "TH11_B23_PX6",
+    "nhan_dinh": "HeidiSQL hiển thị danh sách tên trường của bảng khi người dùng nhập tên bảng và dấu chấm.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 23.1 là kết quả truy vấn liên kết hai bảng em nhé. Câu lệnh chọn mọi trường của bannhac cùng tenNhacsi, nối bannhac với nhacsi theo idNhacsi. Tám dòng kết quả hiện tên bản nhạc kèm tên nhạc sĩ: Du kích sông Thao của Đỗ Nhuận, Trường ca sông Lô và Tiến về Hà Nội của Văn Cao, Tình ca và Nhạc rừng của Hoàng Việt. Đối chiếu mã giúp kiểm tra đúng liên kết.",
+    "so_hieu_hinh": "Hình 23.1. Kết quả truy vấn liên kết hai bảng theo trường khoá",
+    "tu_khoa_mo_rong": [
+     "hình 23.1 truy vấn hai bảng",
+     "kết quả tám bản nhạc tác giả"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 23.4 mô tả giao diện Quản lí danh sách các bản thu âm em nhé. Phía trên chọn bản nhạc, chọn ca sĩ từ hộp danh sách rồi Nhập, Tìm, Xoá. Bảng dưới liệt kê mã, bản nhạc kèm nhạc sĩ, ca sĩ thể hiện, ví dụ Du kích sông Thao, Đỗ Nhuận do Trần Khánh và Doãn Tần thể hiện. Hai hình nhỏ cho thấy hộp danh sách bản nhạc và ca sĩ khi mở ra chọn.",
+    "so_hieu_hinh": "Hình 23.4. Mô tả giao diện Quản lí danh sách các bản thu âm",
+    "tu_khoa_mo_rong": [
+     "hình 23.4 quản lí bản thu âm",
+     "hộp danh sách bản nhạc ca sĩ"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ lập danh sách bản nhạc kèm tên tác giả giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1: Danh sách bản nhạc và tên tác giả",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ lập danh sách bản thu âm từ ba bảng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 2: Danh sách bản thu âm ba bảng",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ chức năng quản lí danh sách bản thu âm giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 3: Chức năng Quản lí dữ liệu âm nhạc",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 23.1 kết quả truy vấn hai bảng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 23.1 kết quả truy vấn liên kết hai bảng",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 23.4 giao diện quản lí bản thu âm giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 23.4 giao diện Quản lí danh sách bản thu âm",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B23",
+ "ten_bai": "Bài 23: Thực hành truy xuất dữ liệu qua liên kết các bảng",
+ "tom_tat_sgk": "Em nhớ bốn ý chính nhé. Một, các bảng liên kết qua tham chiếu khoá ngoài nên truy xuất được dữ liệu từ nhiều bảng. Hai, câu truy vấn hai bảng dùng INNER JOIN với điều kiện ON nối khoá ngoài và khoá chính. Ba, truy vấn ba bảng thì lặp lại mệnh đề JOIN. Bốn, giao diện ứng dụng chọn tên từ hộp danh sách, giữ tính nhất quán."
+}
