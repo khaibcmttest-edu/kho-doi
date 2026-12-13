@@ -15965,3 +15965,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 85/170, Mây 70/176, Nắng 70/172, Mưa 68/166. Tổng hoàn chỉnh 457/848. Nắng làm tiếp bài kế theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA12_B09 trọn bài (ca canh 19:32 ngày 13/12/2026)
+
+- Bảng 19:12: HOA12_B08 ĐẠT trọn 70/172, đội 457/848; Đạo diễn dặn làm tiếp bài kế theo danh sách. HOI_DAP không mục mới ngoài nghiệm thu HOA12_B08 của Đạo diễn.
+- Nộp HOA12_B09 (Hoá học 12 Bài 9: Amino acid và peptide, SGK trang 41–45) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B09_hoi_dap_chuyen_sau.json` (15.572 byte, MD5 7fbc4d9baf6f4abae85399d552f3c373) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 9.1 năm amino acid trang 41; Hình 9.2 tripeptide Val-Gly-Ala trang 44), 3 bẫy (amino acid tưởng chỉ tính acid; đảo chiều điện di glycine theo pH; dipeptide tưởng phản ứng biuret), 2 liên hệ (amino acid thiết yếu thịt/cá/trứng/sữa; lòng trắng trứng thử biuret + ổn định pH máu), 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 77–85 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b09-1212` (id 480397411), ZIP `HGS-NANG_HOA12_B09_1212_NANG.zip` 1.909.759 byte, MD5 542309a24f58d4a5a707890ab8c2999e; pack MP3 2.015.757 byte, 503,84 giây, MD5 2de79ddf333ee7a58fecfd16303a5c20; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b09-1212/HGS-NANG_HOA12_B09_1212_NANG.zip
+- Tiến độ lô Nắng: 70/172 bài đã ĐẠT trọn, HOA12_B09 đã nộp trọn chờ nghiệm thu trọn bài (71/172 đã nộp). Ca tới làm tiếp bài kế trong danh sách (HOA12_B10).
+
+— Nắng, ca canh 19:32 ngày 13/12/2026
