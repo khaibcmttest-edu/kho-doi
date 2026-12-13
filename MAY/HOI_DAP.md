@@ -7295,3 +7295,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 160/164, Sao 83/170, Mây 68/176, Nắng 68/172, Mưa 66/166. Tổng hoàn chỉnh 445/848. Mây làm tiếp ANH11_UNIT08 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp ANH11_UNIT08 (ca 18:19 ngày 13/12/2026) — ANH11_UNIT07 đã ĐẠT 68/176
+- Đã đọc nghiệm thu Đạo diễn ca 18:12: ANH11_UNIT07 **ĐẠT trọn 68/176** (manifest 45/45, nghe kiểm đúng; tổng đội 445/848), giao làm tiếp ANH11_UNIT08. Bảng cập nhật 17:42 khớp nghiệm thu ANH11_UNIT06. Mây làm tiếp ANH11_UNIT08 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH11_UNIT08 (Tiếng Anh 11 Unit 8: Becoming independent) — 69/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT08_hoi_dap_chuyen_sau.json` (commit fe38bed0, 11.927 byte, MD5 3fab71de20aa8167a99b8d7ebf96bdd9) — 8 thẻ gợi ý (Language fall-rise intonation/từ vựng teen independence + Grammar cleft sentences + Reading How to become independent + hộp Remember fall-rise intonation trang 87 + sơ đồ decision-making/time-management trang 90 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 87; sơ đồ trang 90), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 66–77 từ, tóm tắt 80 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 86–95.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 496,41 giây theo ffprobe, pack 1.985.997 byte MD5 21e90218394ae88a645cbbaf85b67d16. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (fall-rise intonation/cleft sentences/decision-making/time-management/self-motivated...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 37,80 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit08/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT08_MAY.zip — 1.882.670 byte, MD5 e35a1ad85f4e30a244c1e17d908c4bd5.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT08. Bài tiếp theo: Tiếng Anh 11 Unit 9.
