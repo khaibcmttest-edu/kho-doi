@@ -1,0 +1,225 @@
+{
+  "ma_bai": "CNCN12_B09",
+  "ten_bai": "Bài 9: Thiết bị điện trong hệ thống điện gia đình",
+  "tom_tat_sgk": "Thầy chốt nhé. Bài này học chức năng, thông số của thiết bị điện gia đình: công tơ điện đo điện năng tiêu thụ, cầu dao đóng cắt điện bằng tay, aptomat đóng cắt và tự động cắt khi quá tải hoặc ngắn mạch, ổ cắm, công tắc và dây dẫn điện. Cuối bài, em xác định thông số thiết bị dựa trên công suất tải, chọn điện áp và dòng điện định mức phù hợp để vận hành an toàn.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Công tơ điện: chức năng và thông số kĩ thuật",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 về công tơ điện: chức năng và thông số kĩ thuật trong bài thiết bị điện trong hệ thống điện gia đình giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Cầu dao điện và aptomat trong gia đình",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2 về cầu dao điện và aptomat trong gia đình trong bài thiết bị điện trong hệ thống điện gia đình giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Ổ cắm điện, công tắc điện và dây dẫn điện",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3 về ổ cắm điện, công tắc điện và dây dẫn điện trong bài thiết bị điện trong hệ thống điện gia đình giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 4: Xác định thông số cho các thiết bị điện",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 4 về xác định thông số cho các thiết bị điện trong bài thiết bị điện trong hệ thống điện gia đình giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 9.2 trong bài thiết bị điện trong hệ thống điện gia đình",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 9.2 của bài thiết bị điện trong hệ thống điện gia đình giúp em hiểu rõ từng thành phần."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Giải thích Hình 9.4 trong bài thiết bị điện trong hệ thống điện gia đình",
+        "cau_hoi_kich_hoat": "Thầy giải thích Hình 9.4 của bài thiết bị điện trong hệ thống điện gia đình giúp em hiểu rõ từng thành phần."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai ở bài thiết bị điện trong hệ thống điện gia đình",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài thiết bị điện trong hệ thống điện gia đình là gì vậy thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Đố em 1 nhận định Đúng/Sai về thiết bị điện trong hệ thống điện gia đình",
+        "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài thiết bị điện trong hệ thống điện gia đình."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Ứng dụng thiết bị điện trong hệ thống điện gia đình vào thực tế đời sống",
+        "cau_hoi_kich_hoat": "Kiến thức bài thiết bị điện trong hệ thống điện gia đình được ứng dụng vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "Công tơ điện: chức năng và thông số kĩ thuật",
+        "tu_khoa_mo_rong": [
+          "công tơ đo điện năng tiêu thụ",
+          "điện áp định mức hai trăm hai mươi vôn",
+          "cấp chính xác cho biết sai số đo"
+        ],
+        "loi_giai_thich_thai_son": "Công tơ điện là dụng cụ đo điện năng tiêu thụ đơn vị tính là ki lô oát giờ. Thông số cơ bản gồm điện áp định mức, dòng điện định mức, dòng điện quá tải cho phép và cấp chính xác. Ví dụ công tơ ghi mười lăm, trong ngoặc bốn mươi lăm ampe, nghĩa là dòng định mức mười lăm ampe, dòng quá tải cho phép bốn mươi lăm ampe. Cấp chính xác cho biết sai số đo, cấp càng nhỏ sai số càng thấp."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "Cầu dao điện và aptomat trong gia đình",
+        "tu_khoa_mo_rong": [
+          "cầu dao đóng cắt điện bằng tay",
+          "aptomat tự cắt quá tải ngắn mạch",
+          "aptomat được dùng phổ biến hiện nay"
+        ],
+        "loi_giai_thich_thai_son": "Cầu dao điện là thiết bị đóng cắt điện bằng tay, thường dùng loại hai cực để cắt đồng thời dây pha và dây trung tính khi kiểm tra, sửa chữa. Aptomat cũng đóng cắt điện nhưng hơn hẳn ở chỗ tự động cắt mạch khi quá tải hoặc ngắn mạch, bảo vệ dây dẫn và thiết bị. Vì tính tự động và an toàn đó, aptomat hiện được sử dụng phổ biến trong hệ thống điện gia đình, dần thay cầu dao kèm cầu chì."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "Ổ cắm điện, công tắc điện và dây dẫn điện",
+        "tu_khoa_mo_rong": [
+          "ổ cắm lấy điện cho đồ dùng",
+          "công tắc điều khiển đèn quạt",
+          "dây dẫn nối nguồn tới tải"
+        ],
+        "loi_giai_thich_thai_son": "Ổ cắm điện dùng để kết nối nguồn điện với các tải di động như bàn là, ti vi, tủ lạnh, quạt điện, thông số ghi điện áp và dòng điện định mức tối đa chịu được. Công tắc điện đóng cắt mạch điều khiển các tải cố định như đèn chiếu sáng, quạt trần. Dây dẫn điện kết nối các thiết bị trong mạng điện và dẫn điện từ nguồn tới tải tiêu thụ. Nắm chắc phần này là ổn rồi."
+      },
+      {
+        "ma_muc": "MUC_4",
+        "tieu_de_muc": "Xác định thông số cho các thiết bị điện",
+        "tu_khoa_mo_rong": [
+          "chọn thiết bị theo công suất tải",
+          "dòng định mức phải phù hợp tải",
+          "thiết bị công suất lớn cần mạch riêng"
+        ],
+        "loi_giai_thich_thai_son": "Xác định thông số thiết bị điện bắt đầu từ công suất tải: tính dòng điện tiêu thụ rồi chọn aptomat, dây dẫn, ổ cắm phù hợp, không quá nhỏ gây quá tải, không quá lớn làm mất tác dụng bảo vệ. Với thiết bị công suất lớn như bếp từ, bình nóng lạnh, điều hòa, cần quan tâm mạch riêng, dây dẫn đủ tiết diện và aptomat riêng. Nguyên tắc xuyên suốt là thiết bị bảo vệ phải cắt điện trước khi dây dẫn bị quá nhiệt."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 9.2",
+        "tu_khoa_mo_rong": [
+          "hình công tơ điện trong sách giáo khoa",
+          "thông số mười lăm bốn mươi lăm ampe",
+          "đĩa nhôm quay theo điện năng tiêu thụ"
+        ],
+        "loi_giai_thich_thai_son": "Hình công tơ điện trong sách giáo khoa cho em luyện đọc thông số: điện áp định mức hai trăm hai mươi vôn, tần số năm mươi héc, dòng điện định mức mười lăm ampe, dòng quá tải cho phép bốn mươi lăm ampe. Con số vòng quay của đĩa nhôm ứng với một ki lô oát giờ cho biết tốc độ đếm điện năng của công tơ cơ. Cấp chính xác ghi trên mặt công tơ cho biết sai số đo cho phép."
+      },
+      {
+        "so_hieu_hinh": "Hình 9.4",
+        "tu_khoa_mo_rong": [
+          "hình aptomat ghi thông số kĩ thuật",
+          "dòng định mức hai mươi lăm ampe",
+          "dòng ngắn mạch lớn nhất chịu được"
+        ],
+        "loi_giai_thich_thai_son": "Hình aptomat trong bài ghi ba thông số quan trọng: điện áp định mức hai trăm ba mươi vôn, dòng điện định mức hai mươi lăm ampe và dòng ngắn mạch lớn nhất aptomat chịu được là một nghìn ampe. Dòng định mức quyết định aptomat cắt khi quá tải ở mức nào, còn dòng ngắn mạch cho biết khả năng chịu đựng và cắt dòng sự cố rất lớn trong thời gian ngắn. Ý này em đừng để nhầm lẫn nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy hiểu sai số trong ngoặc công tơ",
+          "số ngoài là dòng định mức",
+          "số trong ngoặc là dòng quá tải"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là đọc ngược thông số công tơ dạng mười, trong ngoặc bốn mươi ampe: số ngoài ngoặc là dòng điện định mức mười ampe, số trong ngoặc là dòng điện quá tải cho phép bốn mươi ampe, không phải ngược lại. Nhiều bạn cũng nhầm cấp chính xác là cấp điện áp, trong khi nó cho biết sai số đo của công tơ. Đề luyện tập trong bài xoáy đúng các con số này. Ôn lại một lượt cho chắc nhé em."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy cầu dao tự cắt khi quá tải",
+          "cầu dao chỉ đóng cắt bằng tay",
+          "aptomat mới tự động bảo vệ mạch"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là gán cho cầu dao khả năng tự cắt điện khi quá tải hoặc ngắn mạch. Cầu dao chỉ đóng cắt bằng tay, muốn bảo vệ tự động phải nhờ cầu chì đi kèm hoặc thay bằng aptomat. Aptomat mới là thiết bị vừa đóng cắt vừa tự động cắt mạch khi sự cố. Câu so sánh cầu dao và aptomat xuất hiện rất thường xuyên trong kiểm tra. Em thử tự nói lại ý chính bằng lời của mình xem nào."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chọn aptomat càng lớn càng an toàn",
+          "aptomat quá lớn mất tác dụng bảo vệ",
+          "dây dẫn cháy trước khi aptomat cắt"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nghĩ chọn aptomat dòng định mức càng lớn càng an toàn vì ít bị nhảy điện. Thực tế aptomat quá lớn sẽ không cắt khi dây dẫn đã quá tải, dây nóng lên, cách điện chảy và gây cháy trước khi aptomat tác động. Aptomat đúng chuẩn phải có dòng định mức phù hợp với tải và tiết diện dây dẫn trong mạch. Cứ học theo trình tự như vậy, kiến thức sẽ rất chắc chắn đấy em."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "bếp từ bình nóng lạnh công suất lớn",
+          "mạch riêng dây dẫn đủ tiết diện",
+          "aptomat riêng bảo vệ từng thiết bị"
+        ],
+        "loi_giai_thich_thai_son": "Khi lắp bếp từ, bình nóng lạnh hay điều hòa trong nhà, gia đình cần quan tâm đúng điều bài học nêu: các thiết bị công suất lớn phải có mạch riêng, dây dẫn đủ tiết diện, ổ cắm và aptomat đúng dòng định mức. Nhiều vụ cháy nhà bắt đầu từ ổ cắm kéo dài chịu dòng nhỏ nhưng cắm cùng lúc nhiều thiết bị lớn. Phần kiến thức này gắn liền với an toàn điện trong đời sống hằng ngày."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "nhà vườn Vĩnh Long dùng ổ cắm kéo dài",
+          "không cắm tải lớn vào ổ kéo dài",
+          "kiểm tra thông số trước khi sử dụng"
+        ],
+        "loi_giai_thich_thai_son": "Ở nhà vườn Vĩnh Long, ổ cắm kéo dài thường được dùng cho máy bơm nước, quạt và đèn sân, nhưng ổ kéo dài chỉ chịu dòng điện giới hạn ghi trên thân. Cắm máy bơm công suất lớn chung với nhiều thiết bị khác dễ làm dây ổ cắm nóng chảy, nhất là khi dây cuộn tròn không tản nhiệt. Bài học nhắc em đọc thông số điện áp, dòng điện định mức của ổ cắm trước khi dùng. Em nhớ nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "CNCN12_B9_PX1",
+        "nhan_dinh": "Công tơ điện dùng để đo điện năng tiêu thụ của gia đình.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "đáp án đúng cho câu phản xạ 1"
+        ],
+        "giai_thich_chuan": "Đúng nhé, công tơ đo điện năng tiêu thụ điện."
+      },
+      {
+        "id": "CNCN12_B9_PX2",
+        "nhan_dinh": "Cầu dao điện tự động cắt mạch khi xảy ra ngắn mạch.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "đáp án sai cho câu phản xạ 2"
+        ],
+        "giai_thich_chuan": "Sai nhé, cầu dao chỉ đóng cắt bằng tay."
+      },
+      {
+        "id": "CNCN12_B9_PX3",
+        "nhan_dinh": "Aptomat tự động cắt điện để bảo vệ quá tải và ngắn mạch.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "đáp án đúng cho câu phản xạ 3"
+        ],
+        "giai_thich_chuan": "Đúng nhé, đó là chức năng chính của aptomat."
+      },
+      {
+        "id": "CNCN12_B9_PX4",
+        "nhan_dinh": "Số trong ngoặc của thông số công tơ là dòng điện định mức.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "đáp án sai cho câu phản xạ 4"
+        ],
+        "giai_thich_chuan": "Sai nhé, đó là dòng quá tải cho phép."
+      },
+      {
+        "id": "CNCN12_B9_PX5",
+        "nhan_dinh": "Ổ cắm điện dùng để kết nối nguồn điện với các tải điện.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "đáp án đúng cho câu phản xạ 5"
+        ],
+        "giai_thich_chuan": "Đúng nhé, ổ cắm là thiết bị lấy điện."
+      },
+      {
+        "id": "CNCN12_B9_PX6",
+        "nhan_dinh": "Chọn aptomat có dòng định mức càng lớn thì càng an toàn.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "đáp án sai cho câu phản xạ 6"
+        ],
+        "giai_thich_chuan": "Sai nhé, aptomat quá lớn mất tác dụng bảo vệ."
+      }
+    ]
+  }
+}
