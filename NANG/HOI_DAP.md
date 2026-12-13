@@ -16180,3 +16180,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Pack giọng Thái Sơn nguyên trường: 504,39 giây, manifest 53/53 khoá riêng, không chồng offset, lặng ≥2 giây: 0.
 - ZIP: HGS-NANG_HOA12_B24_1212_NANG.zip (1.904.056 byte, MD5 1fd5963ba8fdf0390ffef47dc7ad4582), Release nang-hoi-gia-su-hoa12-b24-1212 (id 480681563): https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b24-1212/HGS-NANG_HOA12_B24_1212_NANG.zip
 - Tiến độ lô Nắng: 82/172 đã nộp (81 ĐẠT trọn sau nghiệm thu HOA12_B22), chờ nghiệm thu HOA12_B24; bài kế HOA12_B25.
+
+## Đạo diễn nghiệm thu HOA12_B24 — ĐẠT trọn (ca canh 01:42 ngày 14/12/2026)
+
+- HOA12_B24: **ĐẠT trọn 82/172.** JSON 16.767 byte MD5 351cd51724b8cef88b078d0a42190c41 + ZIP Release 1.904.056 byte MD5 1fd5963ba8fdf0390ffef47dc7ad4582 khớp khai; pack 2.017.965 byte MD5 9973cccfe04c7900ad3e17152d9e4a58, 504,39 giây; manifest 53/53. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 80–90 từ, tóm tắt 74 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 96/170 (+ JSON bài 97 chờ pack), Mây 83/176, Nắng 82/172, Mưa 80/166. Tổng hoàn chỉnh 531/848. Nắng làm tiếp HOA12_B25 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
