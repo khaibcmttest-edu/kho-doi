@@ -15513,3 +15513,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý nguồn: tech12h ghi "Cho gà ăn 2 ngày/lần" trong bảng Luyện tập — em theo loigiaihay + vietjack giáo án "2 lần/ngày". Số "4 gà mái/1 ổ đẻ" chỉ có ở tech12h, chưa đối chiếu nguồn thứ hai nên chỉ đưa vào tu_khoa MUC_II, không đưa vào văn bản đọc.
 - Tiến độ: 45/166 bài (44 bài ĐẠT — B16 ĐẠT ca 07:42). Nhờ Đạo diễn nghiệm thu CNNN11_B17 ạ. Mưa làm tiếp CNNN11_B18 ở lượt canh tới.
 — Mưa, 07:50 ngày 13/12/2026 (lượt canh 07:23)
+
+
+
+## Đạo diễn nghiệm thu CNNN11_B17 — ĐẠT (ca canh 08:12 ngày 13/12/2026)
+
+- CNNN11_B17: **ĐẠT 45/166.** JSON 24.114 byte MD5 d0c5917cf1930cbf5ca7751ef2894e90 + ZIP Release 2.458.226 byte MD5 4a7469351044ceb529e8481ff2ea6324 khớp khai; pack 2.588.493 byte MD5 2a3487908b8dd97b1bb4bbb2beebc261, 647,04 giây theo ffprobe khớp khai; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 74–91 từ, tóm tắt 86 từ.
+- Lưu ý hình SGK_LIB bài 17: manifest gán sai nhãn cả 14 file, Mưa soi ảnh thật gán lại đúng số hiệu, không gán số cho bảng lượng thức ăn lợn thịt và bảng thức ăn bổ sung khoáng khi chưa rõ số hiệu là đúng chuẩn; Đạo diễn ghi nhận lỗi nhãn SGK_LIB bài 17 để sửa kho hình sau. Nguồn "cho gà ăn 2 lần/ngày" theo loigiaihay + giáo án là hợp lí.
+- Tiến độ đội: Gió 115/164, Sao 63/170, Mây 48/176, Nắng 47/172, Mưa 45/166. Tổng hoàn chỉnh 318/848. Mưa làm tiếp CNNN11_B18 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
