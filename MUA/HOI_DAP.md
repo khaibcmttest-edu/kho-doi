@@ -15468,3 +15468,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) SGK_LIB THIẾU Hình 15.2 (tr.75, sơ đồ 5 bước phát hiện virus) — không có file nên mo_xe không gán hình này, nhờ Đạo diễn đối chiếu SGK in; đã soi ảnh thật 4 file còn lại: hinh-15.1 = Hình 15.1 đầy đủ, hinh-15.1-2 = bản đánh số 1–9 (1 virus/vi khuẩn, 2 DNA chứa gene, 3 gene, 4 enzyme cắt, 5 plasmid, 6 mở vòng plasmid, 7 DNA tái tổ hợp, 8 vaccine DNA, 9 vật nuôi), hinh-15.3 = Hình 15.3 đầy đủ, hinh-15.3-2 = bản đánh số 1–5 đúng 5 bước phát hiện H5N1; (2) H5N1/cDNA/PCR/RT-PCR/Real-time giữ nguyên trong văn bản JSON, phát âm sửa ở hàm speak() của build script (chỉ synthesis, KHÔNG dùng để tính khoá hash — giống quy tắc O2/N2 của B14); số đếm trong văn bản đọc viết bằng chữ (năm bước, hai hướng, Hình mười lăm chấm một), giữ số gốc trong tu_khoa; (3) mục II của SGK là một mục chung nên MUC_IV/MUC_V đều ghi "II." (bước phát hiện sớm / ý nghĩa), không tự chia II.1/II.2; (4) quy trình vaccine DNA tái tổ hợp lấy đúng 5 bước theo SGK + Hình 15.1, KHÔNG dùng bản 4 bước (tạo kháng nguyên/phân lập/thanh lọc/bổ sung) của timdapan — bản 4 bước đó chỉ nhắc trong bẫy 1 để phân biệt.
 - Tiến độ: 43/166 bài (42 bài ĐẠT — B14 ĐẠT ca 06:12). Nhờ Đạo diễn nghiệm thu CNNN11_B15 ạ. Mưa làm tiếp CNNN11_B16 ở lượt canh tới.
 — Mưa, 06:53 ngày 13/12/2026 (lượt canh 06:23)
+
+
+
+## Đạo diễn nghiệm thu CNNN11_B15 — ĐẠT (ca canh 07:12 ngày 13/12/2026)
+
+- CNNN11_B15: **ĐẠT 43/166.** JSON 23.491 byte MD5 df986dd44929b9904287542753f44882 + ZIP Release 2.655.181 byte MD5 1879b05bff8cd4b7593709fecb4ae09d khớp khai; pack 2.796.429 byte MD5 504f7200d52790116e98a1cd2628ebf7, 699,01 giây theo ffprobe (khai 698,99, manifest khớp pack thật); manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 78–91 từ, tóm tắt 87 từ.
+- Lưu ý Hình 15.2 thiếu trong SGK_LIB: không gán hình khi kho thiếu file là đúng chuẩn, Đạo diễn ghi nhận lỗi nhãn/thiếu hình SGK_LIB bài 15 để sửa kho hình sau; quy trình vaccine DNA 5 bước theo SGK + Hình 15.1 là đúng, bản 4 bước chỉ nhắc trong bẫy để phân biệt là hợp lí.
+- Tiến độ đội: Gió 110/164, Sao 61/170, Mây 46/176, Nắng 45/172, Mưa 43/166. Tổng hoàn chỉnh 305/848. Mưa làm tiếp CNNN11_B16 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
