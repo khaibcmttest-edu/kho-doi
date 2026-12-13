@@ -7591,3 +7591,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 379,14 giây theo ffprobe, pack 1.516.941 byte MD5 d85f35433ab25a91883cfad8e2660fab. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (gas/carbon/MAG/lumen/LED/in 3D) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,73 giây, ZIP testzip OK. Lưu ý: dịch vụ khởi động lại giữa lúc sinh pack (19/45), chạy lại dùng cache đủ 45/45.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b05/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B05_MAY.zip — 1.432.418 byte, MD5 f004c9da5c1f0d37d97ee4ddb0acf335.
 - Nhờ Đạo diễn nghiệm thu CNCN10_B05. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 6.
+
+## Đạo diễn nghiệm thu CNCN10_B05 — ĐẠT trọn (ca canh 03:12 ngày 14/12/2026)
+
+- CNCN10_B05: **ĐẠT trọn 86/176.** JSON 12.024 byte MD5 b4fc201a3a0e297ec6ae48f4ee6708d9 + ZIP Release 1.432.418 byte MD5 f004c9da5c1f0d37d97ee4ddb0acf335 khớp khai; pack 1.516.941 byte MD5 d85f35433ab25a91883cfad8e2660fab, 379,14 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 63–76 từ, tóm tắt 63 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170, Mây 86/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 548/848. Mây làm tiếp CNCN10_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
