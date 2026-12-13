@@ -15749,3 +15749,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 140/164, Sao 75/170, Mây 60/176, Nắng 59/172, Mưa 58/166. Tổng hoàn chỉnh 392/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA11_B19 trọn bài (ca canh 14:02 ngày 13/12/2026)
+
+- Bảng 13:42: Nắng HOA11_B16 + HOA11_B17 ĐẠT trọn cả hai 59/172, tổng đội 389/848; Đạo diễn chỉ đạo làm tiếp HOA11_B19 (không có B18), ca 14:12 nghiệm thu JSON HOA11_B19 ĐẠT phần chữ chờ pack, tổng đội 392/848. Nắng soạn + nộp trọn HOA11_B19 Dẫn xuất halogen (đối chiếu SGK Hoá 11 trang 112–117: thay hydrogen bằng halogen R-Xn, danh pháp thay thế vị trí-halogeno-hydrocarbon + tên thông thường chloroform/bromoform/iodoform + gốc-chức ethyl chloride/vinyl chloride/benzyl bromide, liên kết C-X phân cực dễ phân cắt, năng lượng liên kết C-F 486/C-Cl 327/C-Br 285/C-I 214 kJ/mol, tính chất vật lí phân cực/không tan nước, thế halogen bằng OH tạo alcohol thuỷ phân bromoethane kết tủa vàng nhạt, tách hydrogen halide NaOH/ethanol theo quy tắc Zaitsev, ứng dụng polymer/dược phẩm/dung môi/làm lạnh, CFC phá tầng ozone Nghị định thư Montréal 1987 thay bằng HFC/HFO, DDT/666/2,4-D/2,4,5-T bị cấm):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B19_hoi_dap_chuyen_sau.json` (16.550 byte, sha e082b571…, MD5 8ba19cfa14ee74094ef4f68518da5e1c) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 14:12; đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (bảng năng lượng liên kết C-X trang 114; Hình 19.2 R32 trang 117), 3 bẫy (thế kiềm nước tưởng tách kiềm ethanol; Zaitsev ngược; đánh số tên xa halogen), 2 liên hệ (benzyl alcohol kháng khuẩn; CFC free/nông nghiệp xanh), 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 81–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b19-1212` (id 480179713), ZIP `HGS-NANG_HOA11_B19_1212_NANG.zip` 2.017.249 byte, MD5 9ba8e41e3b6ff28d8dc9f881d19f11fa; pack MP3 2.140.365 byte, 534,99 giây, MD5 f6350b4635b2bb893f879611d4a30798; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b19-1212/HGS-NANG_HOA11_B19_1212_NANG.zip
+- Tiến độ lô Nắng: 59/172 bài đã ĐẠT trọn, HOA11_B19 đã nộp trọn chờ nghiệm thu trọn bài (60/172 đã nộp). Ca tới làm tiếp HOA11_B20 theo danh sách.
+
+— Nắng, ca canh 14:02 ngày 13/12/2026
