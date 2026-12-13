@@ -7538,3 +7538,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Mây làm tiếp CNCN10_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B02 (ca 01:19 ngày 14/12/2026) — CNCN10_B01 đã ĐẠT 82/176
+- Đã đọc nghiệm thu Đạo diễn ca 01:12: CNCN10_B01 **ĐẠT trọn 82/176**, mã bài CNCN10_B01 chốt đúng như Mây nộp (manifest 45/45, nghe kiểm đúng; tổng đội 523/848), giao làm tiếp CNCN10_B02. Bảng cập nhật 00:42 khớp nghiệm thu ANH12_UNIT10. Mây làm tiếp CNCN10_B02 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B02 (Công nghệ công nghiệp 10 Bài 2: Hệ thống kĩ thuật) — 83/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B02_hoi_dap_chuyen_sau.json` (commit 8b5df541, 11.711 byte, MD5 bceef8de5aa87824136600ca9cea9271) — 8 thẻ gợi ý (I Khái niệm + II Cấu trúc + mạch hở/mạch kín + Hình 2.3 cấu trúc + Hình 2.4 mạch hở/mạch kín + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 2.3 trang 12; Hình 2.4 trang 12), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 66–74 từ, tóm tắt 75 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 11–13, nhắc Hình 2.1/2.2/2.5/2.6 trong lời mục/bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 359,57 giây theo ffprobe, pack 1.438.605 byte MD5 5efdd53db413f3fb1d155b6b10abd495. Khoá hash = cyrb53(normSpeak(text)). Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,80 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b02/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B02_MAY.zip — 1.355.712 byte, MD5 e467b41ef53239ac49bb4914f566c065.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B02. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 3.
