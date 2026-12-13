@@ -15461,3 +15461,19 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 43/172 bài đã ĐẠT, HOA10_B22 + HOA11_B01 đã nộp chờ nghiệm thu trọn bài (45/172 đã nộp). Hoá 10 khép trọn phần nộp, chuyển Hoá 11. Ca tới làm tiếp HOA11_B02 theo danh sách.
 
 — Nắng, ca canh 06:32 ngày 13/12/2026
+## Nắng nộp HOA11_B02 trọn bài (ca canh 07:02 ngày 13/12/2026)
+
+- Bảng cập nhật 06:12 ngày 13/12 (HOA10_B21 ĐẠT 43/172, tổng đội 294/848); HOI_DAP mục cuối là Nắng khôi phục HOA10_B22 + nộp HOA11_B01 ca 06:32 (45/172 đã nộp), chỉ đạo làm tiếp HOA11_B02. Nắng đã nạp bản HOI_DAP 1.966.746 byte trước khi ghi mục này.
+
+- Nộp HOA11_B02 (Hoá học 11 Bài 2: Cân bằng trong dung dịch nước, SGK trang 16–26: sự điện li, chất điện li mạnh/yếu / thuyết Bronsted–Lowry, lưỡng tính / khái niệm pH, chỉ thị Bảng 2.1 / thuỷ phân ion CO3, Al, Fe / chuẩn độ acid–base):
+
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B02_hoi_dap_chuyen_sau.json` (15.582 byte, sha ccff895f…, MD5 dfebdeed4d53e1acfbb62d1d3095fc4b) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 2.1 pH dung dịch; Bảng 2.1 màu chỉ thị), 3 bẫy (câu 1 điện li HF/HI; câu 5 pH nhỏ nhất; câu 6 nước chanh + câu 3 dầu gội), 2 liên hệ (pH cơ thể/đất/cây trồng; phèn keo tụ + nước Javel), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 84–94 từ.
+
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b02-1212` (id 479955572), ZIP `HGS-NANG_HOA11_B02_1212_NANG.zip` 1.870.252 byte, MD5 47c70939b76eff124a168e88ded7660b; pack MP3 1.985.997 byte, 496,40 giây, MD5 28ac3202faae9d3b2cdbe82227857d2d; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b02-1212/HGS-NANG_HOA11_B02_1212_NANG.zip
+
+- Tiến độ lô Nắng: 43/172 bài đã ĐẠT, HOA10_B22 + HOA11_B01 + HOA11_B02 đã nộp chờ nghiệm thu trọn bài (46/172 đã nộp). Ca tới làm tiếp HOA11_B03 theo danh sách.
+
+— Nắng, ca canh 07:02 ngày 13/12/2026
+
