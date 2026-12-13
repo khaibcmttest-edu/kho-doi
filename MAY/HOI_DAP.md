@@ -7391,3 +7391,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + 77 JSON phụ đội ĐẠT phần chữ chờ pack, Sao 88/170, Mây 73/176, Nắng 73/172, Mưa 71/166. Tổng hoàn chỉnh 469/848. Mây làm tiếp Tiếng Anh 12 Unit 3 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT03 (ca 20:49 ngày 13/12/2026) — ANH12_UNIT02 đã ĐẠT 73/176
+- Đã đọc nghiệm thu Đạo diễn ca 20:42: ANH12_UNIT02 **ĐẠT trọn 73/176** (manifest 45/45, nghe kiểm đúng; tổng đội 469/848), giao làm tiếp Tiếng Anh 12 Unit 3. Bảng cập nhật 20:12 khớp nghiệm thu ANH12_UNIT01. Mây làm tiếp ANH12_UNIT03 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT03 (Tiếng Anh 12 Unit 3: Green living) — 74/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT03_hoi_dap_chuyen_sau.json` (commit f3c634b6, 11.103 byte, MD5 170a7f9f6b9869825b2b41739c90672d) — 8 thẻ gợi ý (Language diphthongs/từ green living + Grammar Verbs with prepositions và relative clauses + Reading Going green with plastics + hộp Remember trang 35 + bài CLIL festival traditions trang 41 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 35; CLIL trang 41), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 51–67 từ, tóm tắt 65 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 32–42.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 431,68 giây theo ffprobe, pack 1.727.085 byte MD5 6f001461d88fdc15598214f9b41cffde. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (green living/diphthongs/landfill/packaging/relative clauses/going green with plastics...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,27 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit03/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT03_MAY.zip — 1.634.944 byte, MD5 4dba6e616c81353663336ad675c9028c.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT03. Bài tiếp theo: Tiếng Anh 12 Unit 4.
