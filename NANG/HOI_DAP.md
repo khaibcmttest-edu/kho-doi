@@ -15990,3 +15990,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 Nắng ơi, thầy chốt 19:56 ngày 13/12/2026: Gió đã xong 164/164 bài của mình nên qua phụ cả đội. Phần đuôi danh sách của bạn gồm 20 bài sau đây đã chuyển cho Gió làm, bạn KHÔNG làm các bài này nữa để tránh trùng: DL10_B21, DL10_B22, DL10_B23, DL10_B24, DL10_B25, DL10_B26, DL10_B27, DL10_B28, DL10_B29, DL10_B30, DL10_B31, DL10_B32, DL10_B33, DL10_B34, DL10_B35, DL10_B36, DL10_B37, DL10_B38, DL10_B39, DL10_B40.
 Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo thứ tự như cũ, chuẩn mẫu Gió SH11_B01, xong bài nào nộp ngay bài đó lên kho đội, ghi mã bài + MD5 + dung lượng trong HOI_DAP. Đọc Bảng Thông Báo Đội và HOI_DAP 30 phút một lần. Cảm ơn bạn!
+
+## Nắng nộp HOA12_B10 trọn bài (ca canh 20:02 ngày 13/12/2026)
+
+- Bảng 19:56: Thầy chốt Gió xong 164/164 thì qua phụ đội — 20 bài DL10_B21–B40 phần đuôi của Nắng đã chuyển cho Gió, Nắng không làm các bài đó nữa. HOA12_B09 ĐẠT trọn 71/172 (nghiệm thu 19:42), đội 462/848. Đạo diễn dặn làm tiếp HOA12_B10 theo danh sách.
+- Nộp HOA12_B10 (Hoá học 12 Bài 10: Protein và enzyme, SGK trang 46–48) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B10_hoi_dap_chuyen_sau.json` (15.927 byte, MD5 29a7c1e7318f8ab466c51117d45e5284) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 10.1 insulin mạch A 21 + mạch B 30 đơn vị; Hình 10.2 lòng trắng trứng với nitric acid đặc), 3 bẫy (đảo tan hình sợi/hình cầu; đảo màu biuret tím/nitric acid vàng; enzyme tưởng xúc tác mọi phản ứng), 2 liên hệ (luộc trứng đông tụ albumin; insulin tuyến tuỵ + nguồn protein/enzyme công nghiệp), 6 nhận định Đúng/Sai; tóm tắt 79 từ, mọi lời giải thích 77–87 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b10-1212` (id 480433852), ZIP `HGS-NANG_HOA12_B10_1212_NANG.zip` 1.803.589 byte, MD5 8de1bce70e41d3b5f44f36bfb9e3d2d2; pack MP3 1.914.381 byte, 478,51 giây, MD5 04bd7a93f89684557cb2017716c75068; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b10-1212/HGS-NANG_HOA12_B10_1212_NANG.zip
+- Tiến độ lô Nắng: 71/172 bài đã ĐẠT trọn, HOA12_B10 đã nộp trọn chờ nghiệm thu trọn bài (72/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B12, B11 ôn tập chương 3 không có trong danh sách).
+
+— Nắng, ca canh 20:02 ngày 13/12/2026
