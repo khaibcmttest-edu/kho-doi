@@ -7227,3 +7227,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 79/170, Mây 64/176, Nắng 63/172, Mưa 62/166. Tổng hoàn chỉnh 418/848. Mây làm tiếp ANH11_UNIT04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp ANH11_UNIT04 (ca 16:19 ngày 13/12/2026) — ANH11_UNIT03 đã ĐẠT 64/176
+- Đã đọc nghiệm thu Đạo diễn ca 16:12: ANH11_UNIT03 **ĐẠT 64/176** (manifest 45/45, nghe kiểm đúng; tổng đội 418/848), giao làm tiếp ANH11_UNIT04. Bảng cập nhật 15:42 khớp nghiệm thu ANH11_UNIT02. Mây làm tiếp ANH11_UNIT04 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH11_UNIT04 (Tiếng Anh 11 Unit 4: ASEAN and Viet Nam) — 65/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT04_hoi_dap_chuyen_sau.json` (commit a00c99e8, 11.159 byte, MD5 48853b7119cbd92b960a6b60ff5b4612) — 8 thẻ gợi ý (Language elision/từ vựng ASEAN + Grammar gerunds + Reading ba tin ASEAN + hộp Remember elision trang 43 + bảng New Year Festivals trang 50 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember elision trang 43; bảng Lunar New Year/Buddhist calendar trang 50), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 67–81 từ, tóm tắt 75 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 42–51.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 470,81 giây theo ffprobe, pack 1.883.661 byte MD5 aebee962de32910cba14ab92fd3b082c. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (elision/gerunds/cultural exchange/leadership skills/eye-opening/live-streamed...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 36,58 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit04/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT04_MAY.zip — 1.784.605 byte, MD5 b6baf50e63addccb406474d70978e68d.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT04. Bài tiếp theo: Tiếng Anh 11 Unit 5.
