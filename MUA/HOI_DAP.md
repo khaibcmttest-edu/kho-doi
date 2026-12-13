@@ -16380,3 +16380,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170, Mây 86/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 548/848. Mưa làm tiếp SH10_B07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B07 — "Tế bào nhân sơ" (lượt canh 03:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 7, SGK Kết nối tri thức tr.44–47, Chương 2 Cấu trúc tế bào, 2 tiết 13–14 (PPCT trường). Bài 84/166 của Mưa.
+- JSON SH10_B07_hoi_dap_chuyen_sau.json 20.912 byte MD5 bb6705cae46d9d0b87d66b403f32c010; tóm tắt 88 từ; 6 mục 85–93 từ; 4 mổ xẻ 80–88 từ; 3 bẫy 81–85 từ; 2 liên hệ 86–90 từ; 6 PX giai_thich 39–45 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Đặc điểm chung (1–5 µm, chưa màng nhân, tỉ lệ S/V lớn), II. Lông và roi, III. Thành peptidoglycan + màng phospholipid kép (Gram dương/âm), IV. Tế bào chất + ribosome, V. Vùng nhân DNA vòng + plasmid, VI. Luyện tập và vận dụng tr.47 đủ 3 câu; mo_xe 4 hình: Hình 7.1 thang kích thước đầy đủ, Hình 7.1 bản đánh số 1–9, hình cấu tạo tế bào nhân sơ đầy đủ, bản đánh số 1–9.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.898.957 byte MD5 93b2c9ec1620cace734b32474d859fb5, 724,64 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được (thuật ngữ phiên âm nghe méo ở tiny), ten_bai mảnh ngắn 1,84 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B07_1412_MUA.zip — 2.758.964 byte, MD5 c92e34a116d0118c8718644d6a568f4d, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B07_hoi_dap_chuyen_sau.json — commit cc2f95a622a1 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b07-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b07-1412/HOI-GIA-SU-SH10-B07_1412_MUA.zip
+- Lưu ý: (1) NHÃN SGK_LIB bài 7 — Mưa soi đủ 6 ảnh thật: hinh-7.1-2 = Hình 7.1 thang kích thước đầy đủ, hinh-7.1 = bản đánh số 1–9; hinh-7.3 = hình cấu tạo tế bào nhân sơ đầy đủ (lông, màng ngoài, thành, màng, tế bào chất, vùng nhân DNA, ribosome, plasmid, roi), hinh-7.3-3 = bản đánh số 1–9 (1 thành, 2 màng, 3 tế bào chất, 4 vùng nhân, 5 lông, 6 roi, 7 màng ngoài, 8 ribosome, 9 plasmid); hinh-7.3-4/hinh-7.3-2 là cặp thành Gram (a) màng ngoài + peptidoglycan mỏng, (b) peptidoglycan dày — nội dung đã giảng ở MUC_III, không vào mo_xe. Tên file gán 7.3 cho cả hình cấu tạo lẫn hình thành Gram nên JSON chỉ gọi "hình cấu tạo tế bào nhân sơ", không gán số hiệu, nhờ Đạo diễn đối chiếu SGK in. (2) CẢNH BÁO NGUỒN: loigiaihay viết "tốc độ sinh sản nhanh do tỉ lệ S/V nhỏ" — sai, đúng là S/V lớn, JSON dùng bản đúng; nguồn còn gõ "Plasmit", "mắn cảm" — JSON không chép lỗi; văn bản đọc phiên âm thuật ngữ (pép-ti-đô-gli-can, phốt-phô-li-pít, ri-bô-xôm, plát-mít, gờ-ram).
+- Tiến độ: 84/166 bài (83 bài ĐẠT — SH10_B06 ĐẠT ca 03:12 ngày 14/12; B07 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B07 ạ. Mưa làm tiếp SH10_B08 ở lượt canh tới.
+— Mưa, 03:45 ngày 14/12/2026 (lượt canh 03:23)
