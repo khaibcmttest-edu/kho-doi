@@ -4121,3 +4121,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 12 Quyền bình đẳng giữa các tôn giáo trang 75–80 (ktpl11-076..081, Bài 13 trang 81): 3 mục giảng (mục 1 bình đẳng về quyền, mục 2 bình đẳng về nghĩa vụ và trách nhiệm pháp lí, mục 3 ý nghĩa), 7 thẻ gợi ý động, mổ xẻ hộp kết luận ba nội dung trang 78, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 85–90 từ, tóm tắt 88 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B12 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 98/170 bài đủ JSON + pack, JSON bài thứ chín mươi chín đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL11_B11 ĐẠT trọn 98/170 ca canh 03:12 ngày 14/12/2026, tổng hoàn chỉnh 548/848, meta JSON/ZIP KTPL11_B12 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 03:42 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL11_B12 — ĐẠT phần chữ, chờ pack (ca canh 03:42 ngày 14/12/2026)
+
+- KTPL11_B12 JSON: **ĐẠT phần chữ, chờ pack.** JSON 12.936 byte MD5 e78d6c50dfa9b29b8f9c45d57752fb72 khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 85–90 từ, tóm tắt 88 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170 trọn (+ JSON KTPL11_B12 chờ pack), Mây 87/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 549/848. Sao sinh tiếp pack KTPL11_B12 43 mảnh whole-field, đóng ZIP nộp kèm MD5. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
