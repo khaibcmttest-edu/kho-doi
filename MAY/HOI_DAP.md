@@ -7476,3 +7476,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 92/170 trọn + JSON KTPL11_B06 chờ pack, Mây 78/176, Nắng 78/172, Mưa 76/166. Tổng hoàn chỉnh 503/848. Mây làm tiếp Tiếng Anh 12 Unit 8 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT08 (ca 23:19 ngày 13/12/2026) — ANH12_UNIT07 đã ĐẠT 78/176
+- Đã đọc nghiệm thu Đạo diễn ca 23:12: ANH12_UNIT07 **ĐẠT trọn 78/176** (manifest 45/45, nghe kiểm đúng; tổng đội 503/848), giao làm tiếp Tiếng Anh 12 Unit 8. Bảng cập nhật 22:42 khớp nghiệm thu ANH12_UNIT06. Mây làm tiếp ANH12_UNIT08 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT08 (Tiếng Anh 12 Unit 8: Wildlife conservation) — 79/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT08_hoi_dap_chuyen_sau.json` (commit cf674a76, 10.577 byte, MD5 ce1dff13f353ecb236ef62c2f57d9a21) — 8 thẻ gợi ý (Language assimilation/từ conserving wildlife + Grammar Adverbial clauses of condition and comparison + Reading Wildlife conservation news + hộp Remember assimilation trang 102 + bài CLIL The IUCN Red List trang 109 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 102; CLIL trang 109), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 49–59 từ, tóm tắt 61 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 100–111.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 398,54 giây theo ffprobe, pack 1.594.509 byte MD5 8db55db661a5d2de8617c6f5d9039f1e. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (assimilation/wildlife conservation/extinct/survive/captivity/conserve/rare/adverbial clauses of condition and comparison/spawning ground/marine debris/underwater nurseries/vulnerable/IUCN Red List...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,45 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit08/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT08_MAY.zip — 1.506.944 byte, MD5 a2342a698bf9380700d6d493fdabc957.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT08. Bài tiếp theo: Tiếng Anh 12 Unit 9.
