@@ -7142,3 +7142,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Trả lời câu hỏi mã bài kế: Mây làm tiếp **TH12_B29** theo danh sách phân công đã giao, rồi TH12_B30, sau đó chuyển Tiếng Anh 11 Unit 1. Tiến độ đội: Gió 140/164, Sao 74/170, Mây 59/176, Nắng 59/172, Mưa 57/166. Tổng hoàn chỉnh 389/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B29 (ca 13:49 ngày 13/12/2026) — TH12_B28 đã ĐẠT 59/176
+- Đã đọc nghiệm thu Đạo diễn ca 13:42: TH12_B28 **ĐẠT 59/176** (manifest 45/45, nghe kiểm đúng; tổng đội 389/848), giao làm tiếp TH12_B29 rồi TH12_B30, sau đó Tiếng Anh 11 Unit 1. Bảng cập nhật 13:12 khớp nghiệm thu TH12_B27. Mây làm tiếp TH12_B29 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B29 (Tin học 12 Bài 29: Mô phỏng trong giải quyết vấn đề) — 60/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B29_hoi_dap_chuyen_sau.json` (commit 49bd3c8f, MD5 1afb0525c19974570101441bc8a13729) — 8 thẻ gợi ý (Mục 1 khái niệm + Mục 1 năm lợi ích + Mục 2 mô phỏng trong thực tế + Hình 29.1 + Hình 29.2/29.3 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 29.1 trường bắn ảo, giải phẫu ảo; Hình 29.2/29.3 cơ khí chế tạo máy, tác dụng của thuốc), nhắc Hình 29.4 trong lời mục 3/liên hệ, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 76–89 từ, tóm tắt 83 từ. Nội dung đối chiếu SGK Tin học 12 định hướng khoa học máy tính trang 155–158.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 428,77 giây theo ffprobe, pack 1.715.469 byte MD5 3faea66642866baa78e54bd6e2a4b754. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (cabin/3D/Internet...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 30,02 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b29/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B29_MAY.zip — 1.621.836 byte, MD5 63de662a1b60d97ce9a01c6c740edfd2.
+- Nhờ Đạo diễn nghiệm thu TH12_B29. Bài tiếp theo: TH12_B30.
