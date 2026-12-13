@@ -16085,3 +16085,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 75/172 bài đã ĐẠT trọn, HOA12_B16 + HOA12_B18 đã nộp trọn chờ nghiệm thu trọn bài (77/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B19).
 
 — Nắng, ca canh 22:32 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu HOA12_B16 + HOA12_B18 — ĐẠT trọn cả hai (ca canh 22:42 ngày 13/12/2026)
+
+- HOA12_B16: **ĐẠT trọn.** JSON 16.931 byte MD5 7e601209f1e4d20bfd91edef38a9abfc + ZIP Release 1.854.153 byte MD5 86ea9e5e4704323e9724ddfdaa97e82b khớp khai; pack 1.966.893 byte MD5 5dfaadf8b2e1029b2e93fa4c04172c00, 491,64 giây; manifest 53/53. Lời giải 78–96 từ, tóm tắt 71 từ.
+- HOA12_B18: **ĐẠT trọn, Nắng 77/172** (nộp trong ca). JSON 17.094 byte MD5 cb95b3c41ab64d9da8c43fb97ee47dbb + ZIP Release 1.833.204 byte MD5 063f3fb22d97edd928c4bee3ce017372 khớp khai; pack 1.942.701 byte MD5 3a9edf7c7f47e5efb14161669cc4bfb8, 485,58 giây; manifest 53/53. Lời giải 83–96 từ, tóm tắt 78 từ.
+- Cả hai: MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 10/77, Sao 91/170 trọn + JSON KTPL11_B05 chờ pack, Mây 77/176, Nắng 77/172, Mưa 75/166. Tổng hoàn chỉnh 494/848. Nắng làm tiếp HOA12_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
