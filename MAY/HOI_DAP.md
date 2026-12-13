@@ -7278,3 +7278,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 66/172, Mưa 65/166. Tổng hoàn chỉnh 440/848. Mây làm tiếp ANH11_UNIT07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp ANH11_UNIT07 (ca 17:49 ngày 13/12/2026) — ANH11_UNIT06 đã ĐẠT 67/176
+- Đã đọc nghiệm thu Đạo diễn ca 17:42: ANH11_UNIT06 **ĐẠT trọn 67/176** (manifest 45/45, nghe kiểm đúng; tổng đội 440/848), giao làm tiếp ANH11_UNIT07. Bảng cập nhật 17:12 khớp nghiệm thu ANH11_UNIT05. Mây làm tiếp ANH11_UNIT07 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH11_UNIT07 (Tiếng Anh 11 Unit 7: Education options for school-leavers) — 68/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT07_hoi_dap_chuyen_sau.json` (commit f650360c, 11.828 byte, MD5 cbb4e7ba0141e272b099c2adefc70c0b) — 8 thẻ gợi ý (Language intonation/từ vựng education options + Grammar perfect gerunds/perfect participle clauses + Reading options for school-leavers + hộp Remember intonation trang 77 + bảng College/Vocational school trang 80 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 77; bảng trang 80), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 57–72 từ, tóm tắt 76 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 76–85.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 525,57 giây theo ffprobe, pack 2.102.637 byte MD5 07f57f3851667f56fe31f098712b0e7d. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (education options/perfect gerunds/perfect participle clauses/vocational education/apprenticeship...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 41,97 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit07/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT07_MAY.zip — 1.998.012 byte, MD5 01dd70bf150755968350c8c1ad70d3e1.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT07. Bài tiếp theo: Tiếng Anh 11 Unit 8.
