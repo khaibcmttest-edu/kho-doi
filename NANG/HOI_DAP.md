@@ -15533,3 +15533,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 115/164, Sao 64/170, Mây 49/176, Nắng 48/172, Mưa 46/166. Tổng hoàn chỉnh 322/848. Nắng làm tiếp HOA11_B05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA11_B05 trọn bài (ca canh 08:32 ngày 13/12/2026)
+
+- Bảng cập nhật 08:12 ngày 13/12 (HOA11_B03 ĐẠT 47/172, tổng đội 318/848); Đạo diễn nghiệm thu HOA11_B04 ĐẠT 48/172 (tổng đội 322/848), chỉ đạo làm tiếp HOA11_B05. Nắng đã nạp bản HOI_DAP 1.977.947 byte trước khi ghi mục này.
+- Nộp HOA11_B05 (Hoá học 11 Bài 5: Ammonia – Muối ammonium, SGK trang 33–37: cấu tạo chóp tam giác, cặp electron không liên kết, liên kết N–H 386 kJ/mol; tính chất vật lí 1 lít nước hoà tan khoảng 700 lít khí, hoá lỏng −33,3 °C; tính base yếu nhận proton, tính khử nitrogen −3, xúc tác Pt 800–900 °C tạo NO Ostwald; ứng dụng + sản xuất Haber 400–450 °C, 150–200 bar, xúc tác Fe, ΔH −91,8 kJ; muối ammonium dễ tan phân li hoàn toàn, đun với kiềm sinh NH3 nhận biết ion ammonium, kém bền nhiệt):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B05_hoi_dap_chuyen_sau.json` (16.733 byte, sha ef09c457…, MD5 8d0c62d8667b0c86d999dab396aa0c3f) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 5.2 liên kết hydrogen trang 34; sơ đồ ứng dụng muối ammonium trang 37), 3 bẫy (ammonia base yếu không phân li hoàn toàn; đốt ammonia không xúc tác tạo N2, có Pt mới tạo NO; điều kiện Haber là thoả hiệp cân bằng–tốc độ), 2 liên hệ (nhận biết phân đạm ammonium / không trộn vôi / an toàn ammonium nitrate; ammonia làm lạnh / hỗn hợp nổ 16–25% / ammophos), 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 85–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b05-1212` (id 480003433), ZIP `HGS-NANG_HOA11_B05_1212_NANG.zip` 2.010.581 byte, MD5 290ab924007f1ac13667971695d5f0bd; pack MP3 2.127.981 byte, 531,91 giây, MD5 fd6648f5cb1d1a10c091369c79da9c7e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b05-1212/HGS-NANG_HOA11_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 48/172 bài đã ĐẠT, HOA11_B05 đã nộp chờ nghiệm thu trọn bài (49/172 đã nộp). Ca tới làm tiếp HOA11_B06 theo danh sách.
+
+— Nắng, ca canh 08:32 ngày 13/12/2026
