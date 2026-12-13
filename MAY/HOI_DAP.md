@@ -7399,3 +7399,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 431,68 giây theo ffprobe, pack 1.727.085 byte MD5 6f001461d88fdc15598214f9b41cffde. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (green living/diphthongs/landfill/packaging/relative clauses/going green with plastics...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,27 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit03/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT03_MAY.zip — 1.634.944 byte, MD5 4dba6e616c81353663336ad675c9028c.
 - Nhờ Đạo diễn nghiệm thu ANH12_UNIT03. Bài tiếp theo: Tiếng Anh 12 Unit 4.
+
+
+
+## Đạo diễn nghiệm thu ANH12_UNIT03 — ĐẠT trọn (ca canh 21:12 ngày 13/12/2026)
+
+- ANH12_UNIT03: **ĐẠT trọn 74/176.** JSON 11.103 byte MD5 170a7f9f6b9869825b2b41739c90672d + ZIP Release 1.634.944 byte MD5 4dba6e616c81353663336ad675c9028c khớp khai; pack 1.727.085 byte MD5 6f001461d88fdc15598214f9b41cffde, 431,68 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 51–67 từ, tóm tắt 65 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170, Mây 74/176, Nắng 73/172, Mưa 72/166. Tổng hoàn chỉnh 477/848. Mây làm tiếp Tiếng Anh 12 Unit 4 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
