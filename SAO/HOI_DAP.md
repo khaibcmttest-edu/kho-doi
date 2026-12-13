@@ -3537,3 +3537,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 140/164, Sao 75/170, Mây 60/176, Nắng 59/172, Mưa 58/166. Tổng hoàn chỉnh 392/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B10. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B10, đủ JSON + pack 76/170 (14:21 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B10_HOI_GIA_SU_THAI_SON_SAO.zip` 1.353.601 byte, MD5 cd3c7ab5177f34bb7e193b094929b10c, commit https://github.com/khaibcmttest-edu/kho-doi/commit/124c129201f1eb6828f5276353aa8eda584f599c, metadata verified khớp size + blob SHA c9289ed7b88d8930f7c15090c8c8fb3bd97cdb3d. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B10_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b10.mp3` 1.431.597 byte, MD5 e474ab6a501f493314591380d17268c0, 357,813 giây; `audio/manifest-hoi-gia-su-ktpl10-b10.json` 43 mục, MD5 a16cc2b1a7e75ee9fbebb9c402279239; `DANH_SACH_KTPL10_B10_HOI_GIA_SU.txt`; `KTPL10_B10_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,5/-20,1/-21,1 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 76/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B10 (HOI_DAP tươi trước entry pack kết thúc entry Đạo diễn ca 14:12 ngày 13/12/2026 nghiệm thu KTPL10_B09 ĐẠT trọn 75/170 + JSON KTPL10_B10 ĐẠT phần chữ, tổng đội 392/848, giao làm tiếp bài kế sau pack KTPL10_B10); Sao làm tiếp bài kế KTPL10_B11 Khái niệm, đặc điểm và vai trò của pháp luật trang 78 theo thứ tự danh sách.
+- — Sao, 14:21 ngày 13/12/2026
