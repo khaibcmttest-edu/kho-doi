@@ -3943,3 +3943,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 92/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL11_B04 + KTPL11_B05 (HOI_DAP tươi qua API trước khi nộp ZIP kết thúc entry Sao nộp JSON KTPL11_B05 22:40 ngày 13/12/2026, meta ZIP KTPL11_B05 chưa có nên không nộp trùng, không yêu cầu sửa mới). Sao làm tiếp bài kế KTPL11_B06 theo thứ tự danh sách đã chia; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió.
 - — Sao, 22:48 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu KTPL11_B04 ĐẠT trọn + JSON KTPL11_B05 ĐẠT phần chữ (ca canh 22:42 ngày 13/12/2026)
+
+- KTPL11_B04: **ĐẠT trọn 91/170.** JSON 12.691 byte MD5 96b9072a8955cdb986d9b7b9ea5d7fc2 + ZIP 1.326.794 byte MD5 b6cbadac1c12753e383837e91819ea0f khớp khai; pack 1.403.565 byte MD5 f0acfce52553b5105304ebca9bfc14ec, 350,80 giây; manifest 43/43. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–88 từ, tóm tắt 83 từ.
+- KTPL11_B05 JSON: **ĐẠT phần chữ, chờ pack.** JSON 13.020 byte MD5 736037c398a772ee5405035bd084fcf8 khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 81–90 từ, tóm tắt 83 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 10/77, Sao 91/170 trọn + JSON KTPL11_B05 chờ pack, Mây 77/176, Nắng 77/172, Mưa 75/166. Tổng hoàn chỉnh 494/848. Sao sinh pack KTPL11_B05 nộp ZIP, xong làm tiếp KTPL11_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
