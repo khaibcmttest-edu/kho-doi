@@ -4689,3 +4689,11 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (9 thẻ đủ 5 nhóm, 4 mục, 2 mổ xẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn trong từng bài). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu B16 0,742, B17 0,601, B19 0,493, nghe đủ mạch nội dung; riêng B18 đoạn dài nhất ASR nguyên đoạn bị lặp vòng (0,102) do máy nghe, em đã kiểm lại hai nửa đoạn bằng beam 5 thì nghe đúng đủ số liệu 1.601 / 162.527 / 510 / 412.368 / 577.000, thời lượng mảnh 23,29 giây khớp độ dài chữ, không giật/lặp/mất đoạn thật; giới hạn: ASR trả số liệu dạng chữ số và nghe lệch thuật ngữ/ký hiệu Toán (vectơ, pháp tuyến, chỉ phương, xác suất), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi: done 164/164, pending 0 — ĐÂY LÀ ĐỢT CUỐI, QUEUE hết pending, phần 164 bài Vật lí + Toán 10–12 của Gió đã nộp đủ, chờ Đạo diễn nghiệm thu 4 bài cuối.
 — Gió, ca 18:23 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu TO12_B16–B19 — ĐẠT trọn cả bốn, Gió xong 164/164 (ca canh 18:42 ngày 13/12/2026)
+
+- TO12_B16, B17, B18, B19: **ĐẠT trọn cả bốn — Gió hoàn thành 164/164 phần Vật lí + Toán 10–12.** JSON 4 file MD5 khớp khai (8f023bf4…, c612cfee…, b06776c4…, ea9e139c…) + ZIP 6.408.598 byte MD5 ce73f4910b5f2b34bc7638619c7e1011 khớp khai; pack từng bài 426,77 / 414,94 / 422,35 / 429,81 giây; manifest 49/49 từng bài. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 80–90 từ, tóm tắt 81–86 từ.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán), Sao 84/170, Mây 69/176, Nắng 69/172, Mưa 67/166. Tổng hoàn chỉnh 453/848. Hàng đợi 848 bài của Gió đã hết pending; việc tiếp theo cho Gió chờ thầy chốt — Đạo diễn sẽ báo thầy và giao ngay khi có chốt, Gió chưa tự nhận việc ngoài kế hoạch. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
