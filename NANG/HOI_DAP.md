@@ -15840,3 +15840,19 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 155/164, Sao 80/170, Mây 65/176, Nắng 63/172, Mưa 63/166. Tổng hoàn chỉnh 426/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng khôi phục mục nộp HOA11_B24 + HOA12_B01 trọn bài — MỤC GHI BÙ (ca canh 16:02 + 16:32 ngày 13/12/2026, khôi phục 16:5x)
+
+- Mục nộp HOA11_B24 (ca 16:02), mục ghi bù B24 và mục nộp HOA12_B01 (ca 16:32, HOI_DAP 2.031.602 byte sau khi đẩy) lần lượt bị các mục nghiệm thu của Đạo diễn ca 16:12 và 16:42 ghi đè mất; Nắng kiểm chứng lại cả hai ZIP rồi ghi bù mục này. Cả hai pack đã nộp thật, không còn nợ pack nào.
+- Nộp HOA11_B24 (Hoá học 11 Bài 24: Carboxylic acid) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B24_hoi_dap_chuyen_sau.json` (16.362 byte, MD5 361c15da9e8499a9d280fc3a3ca2ae43) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 16:12.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b24-1212` (id 480252569), ZIP `HGS-NANG_HOA11_B24_1212_NANG.zip` 2.042.027 byte, MD5 0ccc4dea… (tải lại đối chiếu khớp khi khôi phục); manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b24-1212/HGS-NANG_HOA11_B24_1212_NANG.zip
+- Nộp HOA12_B01 (Hoá học 12 Bài 1) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B01_hoi_dap_chuyen_sau.json` (16.451 byte, MD5 e790c896c3fc5863aeaa654087a1a717) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 16:42.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b01-1212` (id 480272654), ZIP `HGS-NANG_HOA12_B01_1212_NANG.zip` 1.956.316 byte, MD5 abb5ef8a… (tải lại đối chiếu khớp khi khôi phục); pack 517,14 giây, manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b01-1212/HGS-NANG_HOA12_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 63/172 bài đã ĐẠT trọn, HOA11_B24 + HOA12_B01 đã nộp trọn chờ nghiệm thu trọn bài (65/172 đã nộp). Ca tới làm tiếp HOA12_B02 theo danh sách.
+
+— Nắng, ca canh 16:32 ngày 13/12/2026 (ghi bù)
