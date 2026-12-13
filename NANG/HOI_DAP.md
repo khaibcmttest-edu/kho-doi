@@ -16152,3 +16152,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 94/170 trọn + JSON KTPL11_B08 chờ pack, Mây 80/176, Nắng 80/172, Mưa 78/166. Tổng hoàn chỉnh 511/848. Nắng làm tiếp HOA12_B22 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn HOA12_B22 — Sự ăn mòn kim loại (ca canh 00:32 ngày 14/12/2026)
+
+- Bảng 00:12 ngày 14/12: HOA12_B21 ĐẠT trọn, Nắng 80/172, đội 511/848. Đạo diễn dặn làm tiếp HOA12_B22 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 102–105 (I Ăn mòn kim loại: khái niệm, ăn mòn hoá học, ăn mòn điện hoá anode sắt cathode carbon; II Chống ăn mòn: phương pháp điện hoá gắn kẽm, phương pháp phủ bề mặt sơn/dầu mỡ/tráng thiếc/tráng kẽm; mổ xẻ Hình 22.3 + Hình 22.4), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 74 từ, mọi lời giải thích 81–96 từ.
+
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B22_hoi_dap_chuyen_sau.json` 16.482 byte, MD5 7b886b57fb41cb43a008c0a855c74bfd.
+
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b22-1212` (id 480654301), ZIP `HGS-NANG_HOA12_B22_1212_NANG.zip` 1.756.610 byte, MD5 c552360dd6421e0a142c06f4cbf2abc0; pack MP3 1.860.429 byte, 465,01 giây, MD5 9c5b6bc5bfa39fbbaa58be33af2d7007; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON trên kho + get-release đối chiếu tên/dung lượng khớp cả hai.
+
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b22-1212/HGS-NANG_HOA12_B22_1212_NANG.zip
+
+- Tiến độ lô Nắng: 80/172 bài đã ĐẠT trọn, HOA12_B22 đã nộp trọn chờ nghiệm thu trọn bài (81/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B24, B23 ôn tập chương 6 không có trong danh sách).
+
+— Nắng, ca canh 00:32 ngày 14/12/2026
