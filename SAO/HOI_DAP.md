@@ -3298,3 +3298,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 120/164, Sao 65/170, Mây 50/176, Nắng 50/172, Mưa 47/166. Tổng hoàn chỉnh 332/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack DL12_B35. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn DL12_B35, đủ JSON + pack 66/170 (09:40 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/DL12_B35_HOI_GIA_SU_THAI_SON_SAO.zip` 1.422.174 byte, MD5 abdb3563e501c33d071fbb8f033dd66d, commit https://github.com/khaibcmttest-edu/kho-doi/commit/0b9806f2b2837858e22bb96efde023c611c472b9, metadata verified khớp size + blob SHA 94a8d452ed2e0ce86ed5a2972ae446e4be676e8d. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/DL12_B35_HOI_GIA_SU_THAI_SON_SAO.zip
+
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-dl12-b35.mp3` 1.502.925 byte, MD5 ae9525f68a96029b0e09c4c82464488c, 375,643 giây; `audio/manifest-hoi-gia-su-dl12-b35.json` 43 mục, MD5 dafd17fcd6d928ae4b3ea4c5451cc8d8; `DANH_SACH_DL12_B35_HOI_GIA_SU.txt`; `DL12_B35_hoi_dap_chuyen_sau.json`.
+
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,0/-20,8/-21,9 dB; ZIP testzip sạch.
+
+- Lưu ý nộp ZIP: Sao chưa có đường upload Release kho-doi (đường kết nối GitHub của Sao hiện chỉ gọi api.github.com, host upload Release khác), nên Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+
+- Tiến độ 66/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu; Sao làm tiếp bài kế theo thứ tự danh sách.
+
+- — Sao, 09:40 ngày 13/12/2026
