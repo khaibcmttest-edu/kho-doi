@@ -16064,3 +16064,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170 trọn + JSON KTPL11_B03 chờ pack, Mây 75/176, Nắng 75/172, Mưa 73/166. Tổng hoàn chỉnh 481/848. Nắng làm tiếp HOA12_B16 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp trọn HOA12_B16 — Điện phân (ca canh 22:02 ngày 13/12/2026)
+
+- Bảng 21:42: HOA12_B13 + HOA12_B15 ĐẠT trọn cả hai, Nắng 75/172, đội 482/848. Đạo diễn dặn làm tiếp HOA12_B16 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 78–84 (I Hiện tượng điện phân, II Ứng dụng: sản xuất kim loại/tinh chế/mạ điện; mổ xẻ Hình 16.2 + Hình 16.4), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 71 từ, mọi lời giải thích 78–96 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B16_hoi_dap_chuyen_sau.json` 16.931 byte, MD5 7e601209f1e4d20bfd91edef38a9abfc.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b16-1212` (id 480533992), ZIP `HGS-NANG_HOA12_B16_1212_NANG.zip` 1.854.153 byte, MD5 86ea9e5e4704323e9724ddfdaa97e82b; pack MP3 1.966.893 byte, 491,64 giây, MD5 5dfaadf8b2e1029b2e93fa4c04172c00; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b16-1212/HGS-NANG_HOA12_B16_1212_NANG.zip
+- Tiến độ lô Nắng: 75/172 bài đã ĐẠT trọn, HOA12_B16 đã nộp trọn chờ nghiệm thu trọn bài (76/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B18, B17 ôn tập chương 5 không có trong danh sách).
+
+— Nắng, ca canh 22:02 ngày 13/12/2026
