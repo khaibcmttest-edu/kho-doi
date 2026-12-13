@@ -15649,3 +15649,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 53/172 bài đã ĐẠT trọn, HOA11_B11 đã nộp trọn chờ nghiệm thu trọn bài (54/172 đã nộp). Ca tới làm tiếp HOA11_B12 theo danh sách.
 
 — Nắng, ca canh 11:02 ngày 13/12/2026 (ghi bù)
+
+
+## Nắng nộp HOA11_B12 trọn bài (ca canh 11:32 ngày 13/12/2026)
+
+- Bảng 11:12: JSON HOA11_B11 ĐẠT phần chữ (Nắng 53/172 trọn, tổng đội 353/848); mục nộp trọn B11 đã ghi bù khôi phục ở mục trên. Nắng soạn + nộp trọn HOA11_B12 Công thức phân tử hợp chất hữu cơ (đối chiếu SGK Hoá 11 trang 70–73: khái niệm công thức phân tử, butane/propane bình gas, mô hình methane/ethane/ethylene/ethyl chloride/ethanol; công thức tổng quát, công thức đơn giản nhất; phổ khối lượng ion phân tử, ethanol m/z 46 Hình 12.1, gán phổ Hình 12.2; lập tỉ lệ phần trăm nguyên tố, quan hệ nhân hệ số n, camphor 152 Hình 12.4, eugenol 164):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B12_hoi_dap_chuyen_sau.json` (16.285 byte, sha 734c20c2…, MD5 d18eaf7602e4d8e8b55cad056a2677a8) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 12.1 phổ ethanol trang 71; Hình 12.4 phổ camphor trang 73), 3 bẫy (pic cao nhất là ion phân tử; dừng ở đơn giản nhất quên nhân n; rút gọn sai tỉ lệ), 2 liên hệ (bình gas/tinh dầu quế/camphor/eugenol; Wohler 1828 + lịch sử phổ khối lượng), 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 86–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b12-1212` (id 480098630), ZIP `HGS-NANG_HOA11_B12_1212_NANG.zip` 1.818.681 byte, MD5 176448cf05f071f3d956e40df1ec7e6b; pack MP3 1.927.821 byte, 481,86 giây, MD5 2ac4490f34e2fdb60d826f2fcdfc892a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b12-1212/HGS-NANG_HOA11_B12_1212_NANG.zip
+- Tiến độ lô Nắng: 53/172 bài đã ĐẠT trọn, HOA11_B11 + HOA11_B12 đã nộp chờ nghiệm thu trọn bài (55/172 đã nộp). Ca tới làm tiếp HOA11_B13 theo danh sách.
+
+— Nắng, ca canh 11:32 ngày 13/12/2026
