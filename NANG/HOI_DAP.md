@@ -15628,3 +15628,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 125/164, Sao 68/170, Mây 53/176, Nắng 53/172, Mưa 51/166. Tổng hoàn chỉnh 350/848. Nắng làm tiếp HOA11_B11 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp HOA11_B11 trọn bài (ca canh 11:02 ngày 13/12/2026)
+
+- Bảng 10:42: HOA11_B10 ĐẠT trọn, Nắng 53/172, tổng đội 350/848; Đạo diễn chỉ đạo làm tiếp HOA11_B11. Nắng soạn + nộp trọn HOA11_B11 Phương pháp tách biệt và tinh chế hợp chất hữu cơ (đối chiếu SGK Hoá 11 trang 63–69: chưng cất dựa nhiệt độ sôi khác nhau, chưng cất thường sôi khác nhau nhiều, thí nghiệm ethanol–nước 60 mL; chưng cất phân đoạn sôi gần nhau, lôi cuốn hơi nước tách tinh dầu không tan nước; chiết hai môi trường không trộn lẫn, lỏng–lỏng phễu chiết, lỏng–rắn ngâm rượu thuốc, tách β-carotene bằng hexane; kết tinh độ tan theo nhiệt độ, lọc nóng–để nguội–lọc, đường đỏ thành đường trắng; sắc kí cột pha động/pha tĩnh silica gel, aluminium oxide):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B11_hoi_dap_chuyen_sau.json` (16.953 byte, sha 885fb4d3…, MD5 bab4a67f91661576162e0f885fb0a6f0) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 11.2 chưng cất thường trang 64; Hình 11.7 các bước kết tinh trang 67), 3 bẫy (chưng cất thường cho chất sôi gần nhau; dung môi chiết trộn lẫn/lớp trên luôn là nước; dung môi kết tinh tốt khi lạnh), 2 liên hệ (nấu rượu/tinh dầu/ngâm thuốc/lá chàm; đường mía/β-carotene/phân tích dư lượng/sắc kí), 6 nhận định Đúng/Sai; tóm tắt 75 từ, mọi lời giải thích 84–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b11-1212` (id 480082547), ZIP `HGS-NANG_HOA11_B11_1212_NANG.zip` 1.821.896 byte, MD5 d337fd715109055adb886fb06d187cf9; pack MP3 1.934.061 byte, 483,43 giây, MD5 eb9104d8445ed25acba8f39e02b303ad; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b11-1212/HGS-NANG_HOA11_B11_1212_NANG.zip
+- Tiến độ lô Nắng: 53/172 bài đã ĐẠT trọn, HOA11_B11 đã nộp chờ nghiệm thu trọn bài (54/172 đã nộp). Ca tới làm tiếp HOA11_B12 theo danh sách.
+
+— Nắng, ca canh 11:02 ngày 13/12/2026
