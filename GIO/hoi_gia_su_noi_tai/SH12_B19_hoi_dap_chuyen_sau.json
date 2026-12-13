@@ -1,0 +1,225 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm cơ quan tương đồng với cơ quan tương tự. Tương đồng là cùng nguồn gốc, cấu tạo giống nhau, chức năng có thể khác, như chi trước người và cánh dơi. Tương tự là khác nguồn gốc nhưng chức năng giống nhau, như cánh chim và cánh bướm, hình thành do chọn lọc theo cùng hướng. Chỉ cơ quan tương đồng mới chứng minh quan hệ họ hàng và nguồn gốc chung giữa các loài.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhầm tương đồng với tương tự",
+     "tương đồng cùng nguồn gốc",
+     "cánh chim cánh bướm là tương tự"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng cơ quan thoái hóa hoàn toàn vô dụng nên không có ý nghĩa tiến hóa. Cơ quan thoái hóa như ruột thừa ở người, xương chậu và xương đùi thu nhỏ ở cá voi là di tích của cơ quan từng hoạt động ở tổ tiên. Chính sự tồn tại của chúng mới là bằng chứng loài hiện nay tiến hóa từ tổ tiên có cơ quan ấy phát triển đầy đủ ở thời xa xưa.",
+    "tu_khoa_mo_rong": [
+     "bẫy cơ quan thoái hóa vô dụng",
+     "ruột thừa xương chậu cá voi",
+     "di tích cơ quan tổ tiên"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là nghĩ hóa thạch là bằng chứng duy nhất, hoặc loài nào cũng để lại hóa thạch đầy đủ. Hóa thạch chỉ là một trong nhiều bằng chứng và còn thiếu nhiều mắt xích vì điều kiện hóa thạch rất khắt khe. Sức mạnh của thuyết tiến hóa nằm ở chỗ hóa thạch, giải phẫu, phôi sinh, địa lí và phân tử, năm nguồn độc lập, cùng cho một kết luận thống nhất về nguồn gốc chung.",
+    "tu_khoa_mo_rong": [
+     "bẫy hóa thạch là bằng chứng duy nhất",
+     "năm nguồn bằng chứng độc lập",
+     "cùng kết luận nguồn gốc chung"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Hóa thạch là di tích của sinh vật sống ở các thời đại trước còn lưu lại trong đất đá, như xương, vỏ, dấu vết hoạt động. Sắp xếp hóa thạch theo tuổi địa chất, em thấy sinh giới biến đổi dần: loài xuất hiện, phát triển rồi tuyệt chủng, loài mới thay thế. Các dạng trung gian như chim cổ có răng, móng vuốt ở cánh và đuôi dài nối liền bò sát với chim, là bằng chứng trực tiếp của quá trình tiến hóa.",
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Bằng chứng hóa thạch",
+    "tu_khoa_mo_rong": [
+     "hóa thạch di tích trong đất đá",
+     "dạng trung gian chim cổ",
+     "sinh giới biến đổi theo thời gian địa chất"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Giải phẫu so sánh nghiên cứu cấu tạo cơ thể các loài. Cơ quan tương đồng có cùng nguồn gốc, cấu tạo giống nhau dù chức năng khác nhau, ví dụ chi trước của người, dơi, cá voi đều có các xương tương ứng, chứng tỏ chúng tiến hóa từ tổ tiên chung. Cơ quan tương tự giống chức năng nhưng khác nguồn gốc, như cánh chim và cánh côn trùng. Cơ quan thoái hóa là di tích thu nhỏ của cơ quan từng phát triển ở tổ tiên.",
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Bằng chứng giải phẫu so sánh",
+    "tu_khoa_mo_rong": [
+     "cơ quan tương đồng cùng nguồn gốc",
+     "cơ quan tương tự khác nguồn gốc",
+     "cơ quan thoái hóa di tích tổ tiên"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bằng chứng phôi sinh học cho thấy phôi của các loài động vật có xương sống ở giai đoạn sớm rất giống nhau, đều có khe mang, đuôi, rồi mới phân hóa thành các loài khác nhau. Địa lí sinh vật học nghiên cứu sự phân bố loài: các đảo xa đất liền có nhiều loài đặc hữu, họ hàng gần với loài ở đất liền gần nhất, cho thấy chúng tiến hóa tại chỗ sau khi cách li địa lí lâu dài.",
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Bằng chứng phôi sinh học và địa lí sinh vật học",
+    "tu_khoa_mo_rong": [
+     "phôi các loài giống nhau giai đoạn sớm",
+     "loài đặc hữu trên đảo xa",
+     "tiến hóa tại chỗ sau cách li"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bằng chứng sinh học phân tử là bằng chứng hiện đại và thuyết phục nhất. Mọi sinh vật đều dùng chung mã di truyền, đều có vật chất di truyền là a xít nu clê ic và prô tê in cấu tạo từ các a min a xít giống nhau. Trình tự đê en a và prô tê in của hai loài càng giống nhau thì quan hệ họ hàng càng gần. Nhờ đó người ta dựng được cây phát sinh chủng loại của sinh giới.",
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Bằng chứng sinh học phân tử",
+    "tu_khoa_mo_rong": [
+     "mã di truyền chung mọi sinh vật",
+     "trình tự đê en a càng giống càng gần",
+     "cây phát sinh chủng loại"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở đồng bằng sông Cửu Long, người dân đào kênh, làm ao đôi khi gặp xương động vật lớn, vỏ sò ốc biển sâu trong lòng đất xa biển hiện nay. Những di tích ấy cho thấy vùng đất này từng là biển hoặc đầm lầy ven biển, sinh giới và môi trường đã biến đổi qua thời gian địa chất dài. Đó là bằng chứng hóa thạch gần gũi ngay dưới chân người dân quê mình ở Vĩnh Long.",
+    "tu_khoa_mo_rong": [
+     "xương vỏ sò trong đất đồng bằng",
+     "vùng đất từng là biển đầm lầy",
+     "hóa thạch gần gũi Vĩnh Long"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bằng chứng phân tử đang giúp ích thật trong nông nghiệp miền Tây: xét nghiệm đê en a giúp xác định giống lúa, giống cá tra thuần chủng, truy xuất nguồn gốc sản phẩm xuất khẩu. Hai giống có trình tự gen càng giống nhau thì càng gần họ hàng, lai tạo càng dễ thành công. Kiến thức tiến hóa vì vậy không chỉ nằm trong sách vở mà đi thẳng vào sản xuất, đời sống và thương mại của quê mình.",
+    "tu_khoa_mo_rong": [
+     "xét nghiệm đê en a giống lúa cá tra",
+     "truy xuất nguồn gốc xuất khẩu",
+     "gen giống nhau họ hàng gần"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng rồi, cùng nguồn gốc còn chức năng có thể khác nhau.",
+    "id": "SH12_B19_PX1",
+    "nhan_dinh": "Cơ quan tương đồng có cùng nguồn gốc nhưng có thể đảm nhiệm chức năng khác nhau.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai nhé, đó là cơ quan tương tự, khác hẳn nguồn gốc.",
+    "id": "SH12_B19_PX2",
+    "nhan_dinh": "Cánh chim và cánh côn trùng là cơ quan tương đồng vì cùng dùng để bay.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chuẩn luôn, dạng trung gian nối liền các nhóm sinh vật.",
+    "id": "SH12_B19_PX3",
+    "nhan_dinh": "Hóa thạch của các dạng trung gian là bằng chứng trực tiếp về quá trình tiến hóa.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Không đúng, càng giống nhau thì họ hàng càng gần gũi.",
+    "id": "SH12_B19_PX4",
+    "nhan_dinh": "Trình tự đê en a của hai loài càng khác nhau thì quan hệ họ hàng càng gần.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chính xác, cơ quan thoái hóa là dấu vết của tổ tiên.",
+    "id": "SH12_B19_PX5",
+    "nhan_dinh": "Cơ quan thoái hóa là di tích của cơ quan từng phát triển ở tổ tiên của loài.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai rồi, mọi sinh vật đều dùng chung một mã di truyền.",
+    "id": "SH12_B19_PX6",
+    "nhan_dinh": "Mỗi loài dùng một mã di truyền riêng, không loài nào giống loài nào.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ chi trước của người, dơi và cá voi cho thấy cùng một bộ xương cơ bản: xương cánh tay, xương cẳng tay, xương cổ tay và các xương ngón, nhưng biến đổi hình dạng để cầm nắm, bay hay bơi. Cấu tạo giống nhau mà chức năng khác nhau như vậy gọi là cơ quan tương đồng. Nó chứng tỏ ba loài này tiến hóa từ một tổ tiên chung, rồi phân hóa thích nghi với lối sống khác nhau.",
+    "so_hieu_hinh": "Sơ đồ chi trước tương đồng của người, dơi và cá voi",
+    "tu_khoa_mo_rong": [
+     "chi trước người dơi cá voi",
+     "cùng bộ xương khác chức năng",
+     "cơ quan tương đồng tổ tiên chung"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Cây phát sinh chủng loại vẽ các loài như những cành xuất phát từ gốc chung là tổ tiên xa xưa. Hai loài càng gần nhau trên cây, tức càng gần điểm rẽ nhánh chung, thì trình tự đê en a và prô tê in càng giống nhau, quan hệ họ hàng càng gần. Cây này dựng từ bằng chứng phân tử khớp với cây dựng từ hóa thạch và giải phẫu, làm bằng chứng tiến hóa thêm vững chắc.",
+    "so_hieu_hinh": "Sơ đồ cây phát sinh chủng loại dựa trên bằng chứng phân tử",
+    "tu_khoa_mo_rong": [
+     "cây phát sinh gốc tổ tiên chung",
+     "gần điểm rẽ nhánh họ hàng gần",
+     "phân tử khớp hóa thạch giải phẫu"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Bằng chứng hóa thạch trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Bằng chứng hóa thạch",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Bằng chứng giải phẫu so sánh trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Bằng chứng giải phẫu so sánh",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Bằng chứng phôi sinh học và địa lí sinh vật học trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Bằng chứng phôi sinh học và địa lí sinh vật học",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Bằng chứng sinh học phân tử trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Bằng chứng sinh học phân tử",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ chi trước tương đồng của người, dơi và cá voi trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ chi trước tương đồng của người, dơi và cá voi trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ cây phát sinh chủng loại dựa trên bằng chứng phân tử trong bài các bằng chứng tiến hóa giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ cây phát sinh chủng loại dựa trên bằng chứng phân tử trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài các bằng chứng tiến hóa là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài các bằng chứng tiến hóa",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài các bằng chứng tiến hóa.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về các bằng chứng tiến hóa",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức các bằng chứng tiến hóa vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng các bằng chứng tiến hóa vào thực tế",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "SH12_B19",
+ "ten_bai": "Bài 19: Các bằng chứng tiến hóa",
+ "tom_tat_sgk": "Thầy chốt nhé. Tiến hóa được chứng minh bằng nhiều bằng chứng độc lập mà khớp nhau: hóa thạch ghi lại lịch sử sinh giới, giải phẫu so sánh với cơ quan tương đồng và cơ quan thoái hóa, phôi sinh học, địa lí sinh vật học và sinh học phân tử. Tất cả cùng chỉ về một kết luận: các loài có nguồn gốc chung, biến đổi dần qua thời gian dài dưới tác động của các nhân tố tiến hóa."
+}
