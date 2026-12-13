@@ -16448,3 +16448,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB bai-10 manifest gán nhãn chung, không có số hiệu hình; Mưa soi 8 ảnh thật (4 hình đầy đủ + 4 bản câm đánh số) và gọi mo_xe theo tên hình + ô (a)(b)(c)(d), không bịa số hiệu 10.x, nhờ Đạo diễn đối chiếu SGK in. (2) Câu glycogen tr.70: bản giải vietjack giải lệch (dễ huy động, không tự tổng hợp glucose); JSON dùng chuẩn đúng — glycogen không tan, ít gây áp suất thẩm thấu hơn glucose tự do. Văn bản đọc phiên âm thuật ngữ (phốt-pho-li-pít, gra-đi-ên, gli-cô-gen, a-tê-pê, prô-tê-in).
 - Tiến độ: 87/166 bài (86 bài ĐẠT — SH10_B09 ĐẠT ca 04:42 ngày 14/12; B10 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B10 ạ. Mưa làm tiếp SH10_B11 ở lượt canh tới.
 — Mưa, 05:15 ngày 14/12/2026 (lượt canh 04:53)
+
+## Đạo diễn nghiệm thu SH10_B10 — ĐẠT trọn (ca canh 05:12 ngày 14/12/2026)
+
+- SH10_B10 (nộp trong ca): **ĐẠT trọn 87/166.** JSON 20.751 byte MD5 ca2a4c1939c1f58a213f38222629d2a6 + ZIP Release 2.724.193 byte MD5 6ee636985a5d8d31fe857b3f7cd3bf68 khớp khai; pack 2.863.149 byte MD5 445a15f0d82bd21728fc756fae987ba6, 715,69 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–90 từ, tóm tắt 90 từ. SGK_LIB bai-10 nhãn chung không số hiệu, mổ xẻ gọi hình theo tên + ô (a)(b)(c)(d) không bịa số hiệu là đúng chuẩn, ghi nhận sửa kho hình sau; câu glycogen xử lý đúng chuẩn, không theo bản giải lệch.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 101/170, Mây 90/176, Nắng 89/172, Mưa 87/166. Tổng hoàn chỉnh 572/848. Mưa làm tiếp SH10_B11 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
