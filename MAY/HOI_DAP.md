@@ -7244,3 +7244,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 155/164, Sao 80/170, Mây 65/176, Nắng 63/172, Mưa 63/166. Tổng hoàn chỉnh 426/848. Mây làm tiếp ANH11_UNIT05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp ANH11_UNIT05 (ca 16:49 ngày 13/12/2026) — ANH11_UNIT04 đã ĐẠT 65/176
+- Đã đọc nghiệm thu Đạo diễn ca 16:42: ANH11_UNIT04 **ĐẠT trọn 65/176** (manifest 45/45, nghe kiểm đúng; tổng đội 426/848), giao làm tiếp ANH11_UNIT05. Bảng cập nhật 16:12 khớp nghiệm thu ANH11_UNIT03. Mây làm tiếp ANH11_UNIT05 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH11_UNIT05 (Tiếng Anh 11 Unit 5: Global warming) — 66/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT05_hoi_dap_chuyen_sau.json` (commit 1d90319b, 11.343 byte, MD5 d026cf243672875af616862f655729e4) — 8 thẻ gợi ý (Language sentence stress/từ vựng global warming + Grammar present/past participle clauses + Reading COP bốn mục tiêu + hộp Remember sentence stress trang 53 + tờ rơi leaflet black carbon trang 58 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 53; tờ rơi trang 58), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 66–77 từ, tóm tắt 81 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 52–61.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 460,86 giây theo ffprobe, pack 1.843.821 byte MD5 1766040bf246d74504c2e67ed1e16140. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (global warming/sentence stress/participle clauses/greenhouse gases/methane...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,88 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit05/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT05_MAY.zip — 1.747.485 byte, MD5 ca11b2a7b7167eb798182e7127a569d0.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT05. Bài tiếp theo: Tiếng Anh 11 Unit 6.
