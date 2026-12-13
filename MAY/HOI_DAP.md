@@ -7425,3 +7425,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170 trọn + JSON KTPL11_B03 chờ pack, Mây 75/176, Nắng 75/172, Mưa 73/166. Tổng hoàn chỉnh 481/848. Mây làm tiếp Tiếng Anh 12 Unit 5 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT05 (ca 21:49 ngày 13/12/2026) — ANH12_UNIT04 đã ĐẠT 75/176
+- Đã đọc nghiệm thu Đạo diễn ca 21:42: ANH12_UNIT04 **ĐẠT trọn 75/176** (manifest 45/45, nghe kiểm đúng; tổng đội 481/848), giao làm tiếp Tiếng Anh 12 Unit 5. Bảng cập nhật 21:12 khớp nghiệm thu ANH12_UNIT03. Mây làm tiếp ANH12_UNIT05 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT05 (Tiếng Anh 12 Unit 5: The world of work) — 76/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT05_hoi_dap_chuyen_sau.json` (commit 532bc8de, 10.958 byte, MD5 e368f2aec22f2a350beebf83ec6e4af3) — 8 thẻ gợi ý (Language stressing auxiliary/modal + từ work + Grammar simple, compound, complex sentences + Reading Job advertisements + hộp Remember stressing auxiliary trang 62 + bài Culture Unusual jobs trang 70 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 62; Culture trang 70), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 51–60 từ, tóm tắt 69 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 60–71.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 420,33 giây theo ffprobe, pack 1.681.677 byte MD5 25ed0e54da4fd80202436e8e5a10c862. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (stressing auxiliary/modal/challenging/relevant/bonus/employ/rewarding/simple compound complex sentences/job advertisements/unusual jobs...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 36,82 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit05/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT05_MAY.zip — 1.593.568 byte, MD5 f4df0e8f543e12972bc2219fb18b2365.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT05. Bài tiếp theo: Tiếng Anh 12 Unit 6.
