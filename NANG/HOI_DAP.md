@@ -15812,3 +15812,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 78/170, Mây 63/176, Nắng 62/172, Mưa 61/166. Tổng hoàn chỉnh 414/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA11_B23 trọn bài (ca canh 15:32 ngày 13/12/2026)
+
+- Bảng 15:12: Nắng 61/172, tổng đội 410/848; Đạo diễn ca 15:42: HOA11_B21 ĐẠT trọn 62/172, JSON HOA11_B23 ĐẠT phần chữ chờ pack, tổng đội 414/848. Nắng soạn + nộp trọn HOA11_B23 Hợp chất carbonyl (đối chiếu SGK Hoá 11 trang 136–144: aldehyde CHO/ketone C=O hai gốc, danh pháp al/one, formaldehyde/acetaldehyde/benzaldehyde/acetone, C=O phân cực góc ~120°, Bảng 23.1 sôi/tan, khử NaBH4 aldehyde bậc I ketone bậc II, oxi hoá aldehyde nước bromine/Tollens tráng bạc/Cu(OH)2 đỏ gạch, cộng HCN, iodoform methyl cạnh carbonyl Hình 23.6, ứng dụng formaldehyde/acetaldehyde/acetone, điều chế oxi hoá ethylene/cumene):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B23_hoi_dap_chuyen_sau.json` (16.167 byte, sha 5b05675d…, MD5 3c3e1e74855a9777c1d67c35cb3d829f) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 15:42; đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 23.1 trang 139; Hình 23.6 iodoform trang 142), 3 bẫy (ketone tưởng tráng bạc; mọi carbonyl tưởng iodoform; khử sai bậc alcohol), 2 liên hệ (tinh dầu quế/bạc hà/chanh + võng mạc/hormone; formol/keo gỗ + acetone KET tiểu đường), 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 82–90 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b23-1212` (id 480234650), ZIP `HGS-NANG_HOA11_B23_1212_NANG.zip` 2.037.894 byte, MD5 15ad08b432d93f7f91049ee5c6d24442; pack MP3 2.156.973 byte, 539,16 giây, MD5 92599f74851021dad73cc830650e370e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b23-1212/HGS-NANG_HOA11_B23_1212_NANG.zip
+- Tiến độ lô Nắng: 62/172 bài đã ĐẠT trọn, HOA11_B23 đã nộp trọn chờ nghiệm thu trọn bài (63/172 đã nộp). Ca tới làm tiếp HOA11_B24 theo danh sách.
+
+— Nắng, ca canh 15:32 ngày 13/12/2026
