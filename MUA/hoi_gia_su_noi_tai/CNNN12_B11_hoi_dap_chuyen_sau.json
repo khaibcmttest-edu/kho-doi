@@ -1,0 +1,531 @@
+{
+ "ma_bai": "CNNN12_B11",
+ "ten_bai": "Bài 11: Quản lí môi trường nuôi thuỷ sản",
+ "tom_tat_sgk": "Bài mười một dạy em quản lí môi trường nuôi thuỷ sản: vì sao phải quản lí, các biện pháp quản lí nguồn nước trước, trong và sau khi nuôi, cách xác định một số chỉ tiêu cơ bản của nước như độ mặn, độ pH, hàm lượng oxygen hoà tan và sinh vật phù du, để duy trì điều kiện sống ổn định cho thuỷ sản, giảm chi phí xử lí ô nhiễm, ngăn ngừa ô nhiễm diện rộng và bảo vệ tốt sức khoẻ của con người.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Vì sao phải quản lí môi trường nuôi thuỷ sản?",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I: Vai trò của việc quản lí môi trường nuôi thuỷ sản",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ vai trò của việc quản lí môi trường nuôi thuỷ sản giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II.1: Quản lí nguồn nước trước khi nuôi",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ quản lí nguồn nước trước khi nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II.2: Quản lí nguồn nước trong quá trình nuôi",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ quản lí nguồn nước trong quá trình nuôi giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II.3 và III: Quản lí nguồn nước sau khi nuôi và xác định chỉ tiêu",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ quản lí nguồn nước sau khi nuôi và cách xác định chỉ tiêu giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Luyện tập và Vận dụng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập và vận dụng của bài này giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ bốn vai trò của việc quản lí môi trường nuôi thuỷ sản",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ bốn vai trò của việc quản lí môi trường nuôi thuỷ sản giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích thiết bị đo độ mặn, độ pH và hàm lượng oxygen hoà tan",
+    "cau_hoi_kich_hoat": "Thầy giải thích thiết bị đo độ mặn, độ pH và hàm lượng oxygen hoà tan giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích các bước xác định độ mặn, độ pH và hàm lượng oxygen hoà tan của nước",
+    "cau_hoi_kich_hoat": "Thầy giải thích các bước xác định độ mặn, độ pH và hàm lượng oxygen hoà tan của nước giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.5: Các bước xác định sinh vật phù du trong nước",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình mười một chấm năm về các bước xác định sinh vật phù du trong nước giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Vì sao phải quản lí môi trường nuôi thuỷ sản?",
+    "loi_giai_thich_thai_son": "Thầy mở đầu bài mười một nhé. Môi trường nuôi quyết định năng suất và chất lượng thuỷ sản, phải quản lí để duy trì điều kiện sống ổn định, phù hợp cho động vật thuỷ sản sinh trưởng và phát triển. Quản lí tốt còn giảm chi phí xử lí ô nhiễm, ngăn ngừa ô nhiễm phát sinh trên diện rộng và hạn chế tác động xấu đến sức khoẻ con người. Biện pháp là quản lí nguồn nước trước, trong và sau khi nuôi, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "mở đầu",
+     "khởi động",
+     "quản lí môi trường nuôi thuỷ sản",
+     "môi trường nuôi",
+     "năng suất",
+     "chất lượng thuỷ sản",
+     "điều kiện sống ổn định",
+     "sinh trưởng",
+     "phát triển",
+     "giảm chi phí xử lí ô nhiễm",
+     "ngăn ngừa ô nhiễm",
+     "diện rộng",
+     "sức khoẻ con người",
+     "quản lí nguồn nước",
+     "trước khi nuôi",
+     "trong khi nuôi",
+     "sau khi nuôi",
+     "tr.58"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I. Vai trò của việc quản lí môi trường nuôi thuỷ sản",
+    "loi_giai_thich_thai_son": "Thầy giảng bốn vai trò của việc quản lí môi trường nuôi thuỷ sản nhé. Thứ nhất, quản lí tốt duy trì điều kiện sống ổn định, phù hợp cho động vật thuỷ sản sinh trưởng và phát triển. Thứ hai, quản lí tốt giảm chi phí xử lí ô nhiễm trong nuôi thuỷ sản. Thứ ba, quản lí tốt ngăn ngừa sự phát sinh ô nhiễm trên diện rộng. Thứ tư, quản lí tốt hạn chế các tác động xấu đến sức khoẻ con người, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "vai trò",
+     "quản lí môi trường nuôi thuỷ sản",
+     "điều kiện sống ổn định",
+     "sinh trưởng",
+     "phát triển",
+     "giảm chi phí xử lí ô nhiễm",
+     "ngăn ngừa ô nhiễm",
+     "diện rộng",
+     "tác động xấu",
+     "sức khoẻ con người",
+     "mục I",
+     "tr.58"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "II.1. Quản lí nguồn nước trước khi nuôi",
+    "loi_giai_thich_thai_son": "Thầy giảng quản lí nguồn nước trước khi nuôi nhé. Nguồn nước là yếu tố đầu tiên của môi trường nuôi thuỷ sản, phải kiểm tra, đánh giá và xử lí các chỉ số an toàn trước khi đưa nước vào nuôi. Người nuôi cần có hệ thống dự trữ nước để cung cấp khi có nhu cầu, còn nước nuôi và nước thải phải xử lí đúng quy định. Mục đích là chủ động kiểm soát nước nuôi về số lượng, lưu lượng và chất lượng, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "quản lí nguồn nước trước khi nuôi",
+     "nguồn nước",
+     "yếu tố đầu tiên",
+     "kiểm tra",
+     "đánh giá",
+     "xử lí",
+     "chỉ số an toàn",
+     "hệ thống dự trữ nước",
+     "nước nuôi",
+     "nước thải",
+     "đúng quy định",
+     "chủ động kiểm soát",
+     "số lượng",
+     "lưu lượng",
+     "chất lượng",
+     "mục II.1",
+     "tr.58",
+     "tr.59"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "II.2. Quản lí nguồn nước trong quá trình nuôi",
+    "loi_giai_thich_thai_son": "Thầy giảng quản lí nguồn nước trong quá trình nuôi nhé. Các yếu tố thuỷ lí như nhiệt độ và độ trong cần kiểm tra thường xuyên, nhất là khi nắng nóng, mưa nhiều hay nhiệt độ giảm đột ngột. Độ mặn, độ pH, oxygen hoà tan và NH3 phải đo định kì. Tảo và màu nước kiểm tra định kì. Thức ăn dư thừa và chất thải gây ô nhiễm, vì vậy bổ sung chế phẩm vi sinh, enzyme và thu gom cơ học theo chu kì, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "quản lí nguồn nước trong quá trình nuôi",
+     "thuỷ lí",
+     "nhiệt độ",
+     "độ trong",
+     "kiểm tra thường xuyên",
+     "nắng nóng",
+     "mưa nhiều",
+     "thuỷ hoá",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "NH3",
+     "đo định kì",
+     "thuỷ sinh",
+     "tảo",
+     "màu nước",
+     "chất thải",
+     "thức ăn dư thừa",
+     "chế phẩm vi sinh",
+     "enzyme",
+     "thu gom cơ học",
+     "mục II.2",
+     "tr.59"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "II.3 và III. Quản lí nguồn nước sau khi nuôi và xác định chỉ tiêu",
+    "loi_giai_thich_thai_son": "Thầy giảng quản lí nguồn nước sau khi nuôi và cách xác định chỉ tiêu nhé. Nước thải sau nuôi phải xử lí trước khi đưa ra môi trường bằng bể lắng, lọc, hoá chất hoặc chế phẩm sinh học. Để xác định độ mặn, độ pH và oxygen hoà tan, em khởi động thiết bị đo, đo các chỉ tiêu rồi đợi năm đến mười giây để đọc kết quả. Sinh vật phù du thì làm tiêu bản và quan sát trên kính hiển vi, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "quản lí nguồn nước sau khi nuôi",
+     "nước thải",
+     "xử lí",
+     "bể lắng",
+     "lọc",
+     "hoá chất",
+     "chế phẩm sinh học",
+     "xác định chỉ tiêu",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "khởi động thiết bị đo",
+     "đo các chỉ tiêu",
+     "đọc kết quả",
+     "5–10 giây",
+     "sinh vật phù du",
+     "tiêu bản",
+     "kính hiển vi",
+     "mục II.3",
+     "mục III",
+     "tr.60",
+     "tr.61"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Luyện tập và Vận dụng",
+    "loi_giai_thich_thai_son": "Thầy giảng phần luyện tập và vận dụng nhé. Luyện tập củng cố vai trò và các biện pháp quản lí môi trường nuôi thuỷ sản: quản lí nguồn nước trước, trong và sau khi nuôi, cùng cách xác định độ mặn, độ pH, oxygen hoà tan và sinh vật phù du. Vận dụng, em tìm hiểu việc quản lí môi trường nuôi một loài thuỷ sản phổ biến ở địa phương như cá lóc, rồi đề xuất biện pháp phù hợp với điều kiện ao nuôi, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "luyện tập",
+     "vận dụng",
+     "củng cố",
+     "vai trò",
+     "biện pháp quản lí",
+     "quản lí nguồn nước",
+     "trước khi nuôi",
+     "trong khi nuôi",
+     "sau khi nuôi",
+     "xác định chỉ tiêu",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "sinh vật phù du",
+     "cá lóc",
+     "địa phương",
+     "ao nuôi",
+     "tr.61"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Sơ đồ bốn vai trò của việc quản lí môi trường nuôi thuỷ sản",
+    "loi_giai_thich_thai_son": "Thầy đọc sơ đồ bốn vai trò của việc quản lí môi trường nuôi thuỷ sản nhé. Sơ đồ đặt quản lí môi trường ở giữa, toả ra bốn ô. Vai trò thứ nhất là duy trì điều kiện sống ổn định, phù hợp cho thuỷ sản sinh trưởng, phát triển. Vai trò thứ hai là giảm chi phí xử lí ô nhiễm trong nuôi thuỷ sản, thứ ba ngăn ngừa ô nhiễm trên diện rộng, thứ tư hạn chế tác động xấu đến sức khoẻ con người, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ",
+     "bốn vai trò",
+     "quản lí môi trường nuôi thuỷ sản",
+     "điều kiện sống ổn định",
+     "sinh trưởng",
+     "phát triển",
+     "giảm chi phí xử lí ô nhiễm",
+     "ngăn ngừa ô nhiễm",
+     "diện rộng",
+     "tác động xấu",
+     "sức khoẻ con người",
+     "mục I",
+     "tr.58"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Thiết bị đo độ mặn, độ pH và hàm lượng oxygen hoà tan; ca nhựa; cốc đong",
+    "loi_giai_thich_thai_son": "Thầy đọc hình thiết bị đo cùng em nhé. Hình có ba ảnh nhỏ: ảnh a là thiết bị đo độ mặn, độ pH và hàm lượng oxygen hoà tan, gồm máy đo có màn hình hiển thị và giá đỡ điện cực; ảnh b là ca nhựa dùng để lấy mẫu nước; ảnh c là cốc đong thuỷ tinh dùng để đựng mẫu nước cần đo. Người nuôi dùng ca nhựa lấy mẫu nước ao rồi cắm điện cực của thiết bị đo vào mẫu nước, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "thiết bị đo",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "màn hình hiển thị",
+     "điện cực",
+     "ca nhựa",
+     "lấy mẫu nước",
+     "cốc đong",
+     "mẫu nước",
+     "mục III",
+     "tr.60"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Các bước xác định độ mặn, độ pH và hàm lượng oxygen hoà tan của nước",
+    "loi_giai_thich_thai_son": "Thầy đọc hình ba bước xác định độ mặn, độ pH và oxygen hoà tan nhé. Bước một, khởi động thiết bị đo: lắp pin hoặc cắm nguồn, bấm nút nguồn, đèn sáng hoặc màn hình hiện số là máy đã khởi động. Bước hai, đo các chỉ tiêu: chuyển chế độ đo, mở nắp đậy điện cực rồi cắm chìm điện cực vào mẫu nước. Bước ba, đọc kết quả: đợi năm đến mười giây, kết quả hiện trên màn hình rồi ghi nhận kết quả đo, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "các bước xác định",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "khởi động thiết bị đo",
+     "lắp pin",
+     "cắm nguồn",
+     "bấm nút nguồn",
+     "đo các chỉ tiêu",
+     "chế độ đo",
+     "điện cực",
+     "mẫu nước",
+     "mục III",
+     "tr.60"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 11.5: Các bước xác định sinh vật phù du trong nước",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình mười một chấm năm cùng em nhé. Hình trình bày ba bước xác định sinh vật phù du trong nước. Bước một, chuẩn bị tiêu bản: đặt ít sợi bông lên lam kính, dùng pipet nhỏ một giọt nước mẫu lên phần sợi bông rồi đậy lamen lên mẫu nước. Bước hai, quan sát tiêu bản trên kính hiển vi: đặt tiêu bản lên mâm kính và quan sát mẫu vật ở các độ phóng đại khác nhau, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 11.5",
+     "sinh vật phù du",
+     "chuẩn bị tiêu bản",
+     "sợi bông",
+     "lam kính",
+     "pipet",
+     "giọt nước mẫu",
+     "lamen",
+     "quan sát tiêu bản",
+     "kính hiển vi",
+     "mâm kính",
+     "độ phóng đại",
+     "mục III",
+     "tr.61"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn nghĩ quản lí môi trường nuôi thuỷ sản chỉ là xử lí nước sau khi nuôi, còn trước và trong khi nuôi thì cứ thả giống rồi cho ăn là xong. Em nhớ chắc: quản lí phải làm đủ ba giai đoạn là trước, trong và sau khi nuôi. Trước khi nuôi phải kiểm tra và xử lí nước đạt chỉ số an toàn, trong khi nuôi phải đo chỉ tiêu định kì, sau khi nuôi phải xử lí nước thải, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy quản lí sau khi nuôi",
+     "ba giai đoạn",
+     "trước khi nuôi",
+     "trong khi nuôi",
+     "sau khi nuôi",
+     "kiểm tra",
+     "chỉ số an toàn",
+     "đo định kì",
+     "xử lí nước thải",
+     "mục II",
+     "tr.59"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn nghĩ sau mỗi vụ nuôi không cần thay nước, cứ để nước cũ nuôi vụ sau cho đỡ tốn công. Em nhớ chắc: sau mỗi vụ phải thay nước vì nước cũ tích chất thải như thức ăn thừa, phân và xác tảo, làm chất lượng nước giảm và mầm bệnh phát triển. Thay nước giúp loại bỏ chất thải, bổ sung oxygen và dinh dưỡng, phòng ngừa dịch bệnh và kích thích con nuôi sinh trưởng, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy thay nước",
+     "sau mỗi vụ",
+     "thay nước",
+     "chất thải",
+     "thức ăn thừa",
+     "phân",
+     "xác tảo",
+     "chất lượng nước",
+     "mầm bệnh",
+     "bổ sung oxygen",
+     "dinh dưỡng",
+     "phòng ngừa dịch bệnh",
+     "kích thích sinh trưởng",
+     "Khám phá",
+     "tr.59"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn nghĩ thay nước lúc nào cũng được, cứ thấy nước bẩn là thay ngay giữa trưa nắng gắt cho nhanh. Em nhớ chắc: nên thay nước vào buổi sáng sớm hoặc chiều mát khi nhiệt độ không quá cao, vì thay nước giữa trưa nắng gắt dễ gây sốc nhiệt cho thuỷ sản. Hoá chất cũng chỉ dùng khi thật sự cần thiết và tuân thủ hướng dẫn của cơ quan chuyên môn, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy thay nước giữa trưa",
+     "thay nước",
+     "sáng sớm",
+     "chiều mát",
+     "nhiệt độ",
+     "sốc nhiệt",
+     "hoá chất",
+     "cơ quan chuyên môn",
+     "KNNL",
+     "tr.59"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ quản lí môi trường nuôi cá lóc ở Mang Thít nhé. Người nuôi áp dụng kĩ thuật biofloc hoặc hệ thống R A S, dùng máy sục khí và quạt nước để tăng oxygen hoà tan, bổ sung chế phẩm sinh học để xử lí chất thải trong ao. Địa phương còn tổ chức tập huấn nâng cao kiến thức cho người nuôi, cơ quan chức năng tăng cường kiểm tra, giám sát và xử lí nghiêm vi phạm bảo vệ môi trường, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "địa phương",
+     "Mang Thít",
+     "cá lóc",
+     "biofloc",
+     "RAS",
+     "sục khí",
+     "quạt nước",
+     "oxygen hoà tan",
+     "chế phẩm sinh học",
+     "xử lí chất thải",
+     "tập huấn",
+     "kiểm tra",
+     "giám sát",
+     "bảo vệ môi trường",
+     "KNNL",
+     "tr.59"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ đo chỉ tiêu nước ao nuôi ở quê em nhé. Ao nuôi cá tra trong vườn nhà cần giữ độ pH sáu phẩy năm đến tám phẩy năm và oxygen hoà tan bốn đến năm miligam trên lít như bài mười đã học. Người nuôi lấy mẫu nước bằng ca nhựa, rót vào cốc đong rồi đo bằng thiết bị: khởi động máy, cắm chìm điện cực vào mẫu nước, đợi năm đến mười giây rồi đọc kết quả trên màn hình, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "địa phương",
+     "Mang Thít",
+     "cá tra",
+     "độ pH",
+     "6,5–8,5",
+     "oxygen hoà tan",
+     "4–5 mg/L",
+     "ca nhựa",
+     "cốc đong",
+     "thiết bị đo",
+     "điện cực",
+     "mẫu nước",
+     "5–10 giây",
+     "đọc kết quả",
+     "tr.60"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN12_B11_PX1",
+    "nhan_dinh": "Quản lí môi trường nuôi thuỷ sản giúp duy trì điều kiện sống ổn định, phù hợp cho động vật thuỷ sản sinh trưởng, phát triển.",
+    "giai_thich_chuan": "Đúng em nhé. Quản lí môi trường nuôi thuỷ sản giúp duy trì điều kiện sống ổn định, phù hợp cho động vật thuỷ sản sinh trưởng, phát triển, theo đúng mục một của bài mười một trong sách giáo khoa, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "quản lí môi trường nuôi thuỷ sản",
+     "điều kiện sống ổn định",
+     "sinh trưởng",
+     "phát triển",
+     "vai trò",
+     "mục I",
+     "tr.58"
+    ]
+   },
+   {
+    "id": "CNNN12_B11_PX2",
+    "nhan_dinh": "Chỉ cần quản lí nguồn nước sau khi nuôi, không cần quản lí trước và trong khi nuôi.",
+    "giai_thich_chuan": "Sai em nhé. Phải quản lí ba giai đoạn là trước, trong và sau khi nuôi. Trước khi nuôi kiểm tra và xử lí nước đạt chuẩn an toàn, trong khi nuôi đo chỉ tiêu, sau khi nuôi xử lí nước thải, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "ba giai đoạn",
+     "trước khi nuôi",
+     "trong khi nuôi",
+     "sau khi nuôi",
+     "kiểm tra",
+     "chỉ số an toàn",
+     "đo định kì",
+     "xử lí nước thải",
+     "mục II",
+     "tr.59"
+    ]
+   },
+   {
+    "id": "CNNN12_B11_PX3",
+    "nhan_dinh": "Khi nhiệt độ nước tăng cao, có thể dùng mái che hoặc bổ sung nước; khi nhiệt độ giảm có thể dùng hệ thống nâng nhiệt, chiếu đèn hoặc sục khí.",
+    "giai_thich_chuan": "Đúng em nhé. Khi nhiệt độ nước tăng cao, có thể dùng mái che hoặc bổ sung nước; khi nhiệt độ giảm có thể dùng hệ thống nâng nhiệt, chiếu đèn hoặc sục khí, theo đúng mục hai của bài mười một, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "nhiệt độ nước",
+     "mái che",
+     "bổ sung nước",
+     "hệ thống nâng nhiệt",
+     "chiếu đèn",
+     "sục khí",
+     "thuỷ lí",
+     "thời tiết bất thường",
+     "mục II.2",
+     "tr.59"
+    ]
+   },
+   {
+    "id": "CNNN12_B11_PX4",
+    "nhan_dinh": "Sinh vật phù du trong nước được xác định bằng máy đo độ mặn, độ pH và oxygen hoà tan.",
+    "giai_thich_chuan": "Sai em nhé. Sinh vật phù du được xác định bằng cách làm tiêu bản quan sát trên kính hiển vi, không phải bằng máy đo độ mặn, độ pH và oxygen hoà tan, theo đúng mục ba của bài mười một, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "sinh vật phù du",
+     "tiêu bản",
+     "kính hiển vi",
+     "máy đo",
+     "độ mặn",
+     "độ pH",
+     "oxygen hoà tan",
+     "mục III",
+     "tr.61"
+    ]
+   },
+   {
+    "id": "CNNN12_B11_PX5",
+    "nhan_dinh": "Sau mỗi vụ nuôi cần thay nước để loại bỏ chất thải, bổ sung oxygen và phòng ngừa dịch bệnh.",
+    "giai_thich_chuan": "Đúng em nhé. Sau mỗi vụ nuôi cần thay nước để loại bỏ chất thải, bổ sung oxygen và dinh dưỡng, phòng ngừa dịch bệnh và kích thích con nuôi sinh trưởng, theo đúng phần khám phá của bài mười một, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "sau mỗi vụ",
+     "thay nước",
+     "loại bỏ chất thải",
+     "bổ sung oxygen",
+     "dinh dưỡng",
+     "phòng ngừa dịch bệnh",
+     "kích thích sinh trưởng",
+     "Khám phá",
+     "tr.59"
+    ]
+   },
+   {
+    "id": "CNNN12_B11_PX6",
+    "nhan_dinh": "Nước thải sau nuôi thuỷ sản có thể xả thẳng ra môi trường mà không cần xử lí.",
+    "giai_thich_chuan": "Sai em nhé. Nước thải sau nuôi thuỷ sản phải xử lí trước khi đưa ra môi trường bằng bể lắng, lọc, hoá chất hoặc chế phẩm sinh học. Xả thẳng nước thải sẽ gây ô nhiễm diện rộng, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "nước thải",
+     "xử lí",
+     "bể lắng",
+     "lọc",
+     "hoá chất",
+     "chế phẩm sinh học",
+     "ô nhiễm",
+     "diện rộng",
+     "sức khoẻ con người",
+     "mục II.3",
+     "tr.59"
+    ]
+   }
+  ]
+ }
+}
