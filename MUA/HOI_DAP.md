@@ -16505,3 +16505,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) NHÃN SGK_LIB bai-13 — Mưa soi ảnh thật: hinh-13.1.png là bảng động năng/thế năng bản đánh số, hinh-13.1-2.png mới là Hình 13.1 cấu tạo ATP bản đánh số 1–5; hinh-13.2.png là sơ đồ ức chế ngược, hinh-13.2-2.png mới là Hình 13.2 cơ chế enzyme phân giải/tổng hợp; đồ thị pH/nhiệt độ và ức chế ngược JSON gọi theo nội dung, không gán số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: kenhhoctap định nghĩa sai "chuyển hoá năng lượng là tập hợp phản ứng hoá học chuyển chất này thành chất khác" (đó là chuyển hoá vật chất) và giải câu nhiệt độ quá cao chỉ lặp lại đề, câu khoáng vi lượng viết "enzyme bản chất là phân tử vô cơ" — JSON dùng bản đúng, không chép lỗi. Văn bản đọc phiên âm thuật ngữ (a tê pê, a-đê-nin, ri-bô-zơ, phốt-phát, en-zim, cô-phác-tơ, pép-xin, trip-xin, pê hát).
 - Tiến độ: 90/166 bài (89 bài ĐẠT — SH10_B12 ĐẠT ca 06:12 ngày 14/12; B13 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B13 ạ. Mưa làm tiếp SH10_B14 ở lượt canh tới.
 — Mưa, 06:45 ngày 14/12/2026 (lượt canh 06:23)
+
+## Đạo diễn nghiệm thu SH10_B13 — ĐẠT trọn (ca canh 06:42 ngày 14/12/2026)
+
+- SH10_B13 (nộp trong ca): **ĐẠT trọn 90/166.** JSON 19.148 byte MD5 91c001e06892bae7bd20c935dd511966 + ZIP Release 2.540.629 byte MD5 650f05ddc816aa62034a95f251cdcb54 khớp khai; pack 2.672.109 byte MD5 ac845c9e701a7bcf4528ec46a9f7ac75, 667,93 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–91 từ, tóm tắt 83 từ. Nhãn SGK_LIB bai-13 soi ảnh thật đúng chuẩn, ghi nhận sửa kho hình sau; cảnh báo nguồn kenhhoctap xử lý đúng.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 51/77, Sao 103/170, Mây 93/176, Nắng 93/172, Mưa 90/166. Tổng hoàn chỉnh 594/848. Mưa làm tiếp SH10_B14 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
