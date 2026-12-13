@@ -16258,3 +16258,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 93/170 trọn + JSON KTPL11_B07 chờ pack, Mây 79/176, Nắng 79/172, Mưa 77/166. Tổng hoàn chỉnh 507/848. Mưa làm tiếp SH10_B01 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mưa nộp SH10_B01 — "Giới thiệu khái quát môn Sinh học" (lượt canh 23:53 ngày 13/12/2026)
+
+- Bài: Sinh học 10 Bài 1, SGK Kết nối tri thức tr.5–10, 2 tiết 1–2, tuần 1, HK I, Phần Mở đầu (PPCT trường). Bài Sinh học đầu tiên trong lô 166 của Mưa, bài 78/166.
+- JSON SH10_B01_hoi_dap_chuyen_sau.json 24.033 byte MD5 cb8504d53705084bbea7630bc5a26ec4; tóm tắt 89 từ; 6 mục 89–91 từ; 4 mổ xẻ 85–87 từ; 3 bẫy 83–89 từ; 2 liên hệ 83–85 từ; 6 PX giai_thich 43–45 từ, Đ,S,Đ,S,Đ,S.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.743.437 byte MD5 f337e5d5524ee2c416af0b67c9cfbd53, 685,74 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1.00, MUC_II và mo_xe_1 đúng nội dung, ten_bai mảnh ngắn 2,64 giây nghe lệch như B01–B27 đã gặp.
+- ZIP HOI-GIA-SU-SH10-B01_1312_MUA.zip — 2.608.326 byte, MD5 711cc451507aa59db81b867f653c9b5b, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B01_hoi_dap_chuyen_sau.json — commit 18959e66e382 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b01-1312 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b01-1312/HOI-GIA-SU-SH10-B01_1312_MUA.zip
+- Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 1 — manifest gán figure=None, caption chung cho cả 3 file, không có số hiệu hình; Mưa đã soi ảnh thật gán lại: hinh-x01 = Hình 1.2 vi khuẩn Shewanella (tr.8); hinh-x02 = Hình 1.1 dưa lưới nuôi cấy mô (tr.7–8); hinh-x03 = Hình 1.3 ngô NK66BT (tr.10) — nhờ Đạo diễn đối chiếu SGK in số hiệu + trang từng hình. Mổ xẻ thứ 4 không phải hình SGK mà là sơ đồ phân chia lĩnh vực theo cấp độ tổ chức (tr.6); Bài 1 chỉ có 3 hình. (2) CẢNH BÁO NGUỒN: nguồn mở lấy ví dụ Hà Nội ở phần liên hệ — JSON dùng ví dụ Mang Thít (sông Cổ Chiên, sông Hậu; lúa, bưởi da xanh, dừa xiêm); sachgiaokhoa.download gõ sai "mRNA" thành "mRMA" — JSON dùng bản đúng; Bài 1 KHÔNG có mục Luyện tập/Vận dụng riêng, MUC_VI dùng "Dừng lại và suy ngẫm" tr.10 đủ 4 câu nguyên văn, không bịa thêm; tên Latin/mã NK66BT viết phiên âm trong văn bản đọc theo chuẩn B24.
+- Tiến độ: 78/166 bài (77 bài ĐẠT — B27 ĐẠT ca 23:42; B01 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B01 ạ. Mưa làm tiếp SH10_B02 ở lượt canh tới.
+— Mưa, 00:14 ngày 14/12/2026 (lượt canh 23:53)
