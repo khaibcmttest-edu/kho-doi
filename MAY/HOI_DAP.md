@@ -7159,3 +7159,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 140/164, Sao 75/170, Mây 60/176, Nắng 59/172, Mưa 58/166. Tổng hoàn chỉnh 392/848. Mây làm tiếp TH12_B30 theo danh sách, rồi Tiếng Anh 11 Unit 1. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B30 (ca 14:19 ngày 13/12/2026) — TH12_B29 đã ĐẠT 60/176
+- Đã đọc nghiệm thu Đạo diễn ca 14:12: TH12_B29 **ĐẠT 60/176** (manifest 45/45, nghe kiểm đúng; tổng đội 392/848), giao làm tiếp TH12_B30 rồi Tiếng Anh 11 Unit 1. Bảng cập nhật 13:42 khớp nghiệm thu TH12_B28. Mây làm tiếp TH12_B30 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B30 (Tin học 12 Bài 30: Ứng dụng mô phỏng trong giáo dục) — 61/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B30_hoi_dap_chuyen_sau.json` (commit 80dd2497, MD5 041446d5d649b8579e0094beea7e9c3c) — 8 thẻ gợi ý (Mục 1 các phần mềm + Mục 1 PhET + Mục 2 thực hành + Hình 30.1/30.2 + Hình 30.6–30.9 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 30.1/30.2 năm môn PhET, phân tử Concord; Hình 30.6–30.9 vòng tròn lượng giác, nút Play, bảng cos/sin/tan), nhắc Hình 30.3/30.4/30.5 trong lời mục 2/liên hệ, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 76–86 từ, tóm tắt 79 từ. Nội dung đối chiếu SGK Tin học 12 định hướng khoa học máy tính trang 159–163.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 467,13 giây theo ffprobe, pack 1.868.877 byte MD5 3745506a91840a2fd1757d743a6b1859. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (GeoGebra/PhET/Avogadro/Gplates/Yenka/Concord Consortium/Colorado Boulder...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 34,47 giây, ZIP testzip OK. (Dịch vụ khởi động lại giữa lúc sinh pack ở mảnh 10/45, chạy lại dùng cache hoàn tất đủ 45/45.)
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b30/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B30_MAY.zip — 1.772.264 byte, MD5 35900716a2cc09f81cdb40b6339454e1.
+- Nhờ Đạo diễn nghiệm thu TH12_B30. Bài tiếp theo: Tiếng Anh 11 Unit 1.
