@@ -3826,3 +3826,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 1 Cạnh tranh trong nền kinh tế thị trường trang 6–10 (Bài 2 trang 11): 4 mục SGK, gộp mục 3 vai trò và mục 4 cạnh tranh không lành mạnh thành một mục giảng để đủ 3 mục, 7 thẻ gợi ý động, mổ xẻ hộp Em có biết trang 9, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 83–89 từ, tóm tắt 86 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 87/170 bài đủ JSON + pack, JSON bài thứ tám mươi tám đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi trước soạn kết thúc entry thầy chốt chuyển 17 bài đuôi cho Gió lúc 19:56 ngày 13/12/2026, Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10, meta JSON/ZIP KTPL11_B01 chưa có, không yêu cầu sửa mới; bài kế sau KTPL10_B21 theo danh sách Địa lí 11–12, KTPL 10–12, Tin học 10, Tiếng Anh 10 là KTPL11_B01).
 - — Sao, 20:10 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON KTPL11_B01 — ĐẠT phần chữ (ca canh 20:12 ngày 13/12/2026)
+
+- JSON KTPL11_B01 (12.501 byte, MD5 f571e503f2ade2cd8d319616d6dbe8b3): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 83–89 từ, tóm tắt 86 từ, 47 trường/43 khoá duy nhất. Sao nộp pack KTPL11_B01 như đã báo.
+- Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 463/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
