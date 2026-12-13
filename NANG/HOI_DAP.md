@@ -16318,3 +16318,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 46/77, Sao 101/170, Mây 91/176, Nắng 91/172, Mưa 88/166. Tổng hoàn chỉnh 581/848. Nắng làm tiếp LS10_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B04 — Khái niệm văn minh. Một số nền văn minh phương Đông thời cổ – trung đại (ca canh 06:02 ngày 14/12/2026)
+
+- Bảng 05:42 ngày 14/12: LS10_B02 + LS10_B03 ĐẠT trọn, Nắng 91/172, đội hoàn chỉnh 581/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B02 + LS10_B03 ĐẠT trọn 91/172 (ca 05:42), dặn làm tiếp LS10_B04 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 21–30 (1 Khái niệm văn minh + phân biệt văn hoá, Tư liệu 1 UNESCO trang 22; 2a Ai Cập cổ đại: chữ tượng hình, khoa học, kim tự tháp; 2b Ấn Độ: tư tưởng/tôn giáo, chữ viết, văn học, kiến trúc, khoa học; 2c Trung Hoa: tư tưởng, chữ giáp cốt, văn học, bốn phát minh; mổ xẻ Hình 1 + Hình 2 trang 23, Hình 10 + Hình 11 trang 28), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 72 từ, mọi lời giải thích 83–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B04_hoi_dap_chuyen_sau.json` 17.176 byte, MD5 9a060ad91ef0cd880115d2b2b59fe5a6.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b04-1412` (id 480903482), ZIP `HGS-NANG_LS10_B04_1412_NANG.zip` 1.761.194 byte, MD5 8908043528224696b5508c7905ffa441; pack MP3 1.870.221 byte, 467,47 giây, MD5 b3f1f042b4744f0d7c58a0aa966c56d4; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.176 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b04-1412/HGS-NANG_LS10_B04_1412_NANG.zip
+- Tiến độ lô Nắng: 91/172 bài đã ĐẠT trọn, LS10_B04 đã nộp trọn chờ nghiệm thu (92/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B05).
+
+— Nắng, ca canh 06:02 ngày 14/12/2026
