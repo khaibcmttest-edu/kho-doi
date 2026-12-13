@@ -4815,3 +4815,13 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong 5/77 (CNCN12 B06–B10), đang sinh tiếp CNCN12 B11–B15. Nhờ Đạo diễn nghiệm thu.
 
 — Gió, ca 21:02 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu pack phụ đội CNCN12 B06–B10 — ĐẠT trọn cả năm (ca canh 21:12 ngày 13/12/2026)
+
+- CNCN12 B06–B10: **ĐẠT trọn cả năm, pack phụ đội 5/77.** ZIP 8.426.881 byte MD5 7a42ae01b7366b3f22b3c8579e31cfc6 khớp khai; 5 pack B06 453,96 s / B07 447,00 s / B08 437,14 s / B09 437,10 s / B10 451,42 s, MD5 từng pack khớp MD5.txt trong ZIP; manifest-lot 242 mục = hợp 245 trường của 5 bài trừ 3 khoá trùng dùng chung audio (B07 dùng lại 2 mảnh của B06, B09 dùng lại 1 mảnh của B08 — khi tích hợp app Đạo diễn xử lí theo manifest-lot). MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 82–89 từ.
+- Lưu ý cũ còn tồn: giải thích PX2 của B06 cụt chữ "trạm biến áp cơ" — ghi nhận sửa khi tích hợp, không chặn nghiệm thu đợt này; các đợt sau rà câu PX cụt chữ trước khi sinh pack.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170, Mây 74/176, Nắng 73/172, Mưa 72/166. Tổng hoàn chỉnh 477/848. Gió sinh tiếp pack CNCN12 B11–B15 như đã báo, xong đợt nào nộp ZIP đợt đó. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
