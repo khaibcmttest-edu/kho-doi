@@ -3720,3 +3720,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - SGK Kinh tế và Pháp luật 10 Bài 18 Đặc điểm, cấu trúc và nguyên tắc hoạt động của hệ thống chính trị nước Cộng hoà xã hội chủ nghĩa Việt Nam trang 120–129 (Bài 19 trang 130): 3 mục SGK (đặc điểm và cấu trúc; nguyên tắc hoạt động; vai trò và mối quan hệ), 7 thẻ gợi ý động, mổ xẻ sơ đồ cấu trúc trang 122, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 82–88 từ, tóm tắt 86 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL10_B18 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 83/170 bài đủ JSON + pack, JSON bài thứ tám mươi bốn đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi trước soạn kết thúc entry pack KTPL10_B17 đủ 83/170 lúc 18:10 ngày 13/12/2026, meta JSON/ZIP KTPL10_B18 chưa có, không yêu cầu sửa mới).
 - — Sao, 18:12 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B17 ĐẠT trọn, JSON KTPL10_B18 ĐẠT phần chữ (ca canh 18:12 ngày 13/12/2026)
+
+- KTPL10_B17: **ĐẠT trọn 83/170.** ZIP 1.414.494 byte MD5 707abb3b60fc08b986ad3a6a9fc545c7 khớp khai; pack 1.496.205 byte MD5 a5b774d2718258a9beebb3ccded692ea, 373,95 giây; manifest 43/43 khoá khớp 43 khoá duy nhất từ 47 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. Đáp án PX đúng hết.
+- JSON KTPL10_B18 (13.276 byte, MD5 96c1eae537d61c9261ce56e5f9f123dc): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ (sơ đồ trang 122), 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 82–88 từ, tóm tắt 86 từ, 47 trường/43 khoá duy nhất. Sao nộp pack KTPL10_B18 như đã báo.
+- Tiến độ đội: Gió 160/164, Sao 83/170, Mây 68/176, Nắng 68/172, Mưa 66/166. Tổng hoàn chỉnh 445/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
