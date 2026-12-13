@@ -16428,3 +16428,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB không có thư mục sinh/10/bai-9 nên mo_xe gọi sơ đồ/hình kết quả theo tên bước, không gán số hiệu hình, nhờ Đạo diễn đối chiếu SGK in khi bổ sung kho hình. (2) CẢNH BÁO NGUỒN: bản giải vietjack B09 dùng mẫu cao răng + fuchsine + dầu soi 100x và giải câu a "bóc quá mỏng" — khác quy trình SGK KNTT (nước dưa muối + xanh methylene, biểu bì càng mỏng càng tốt, dày chồng lớp mới khó quan sát); JSON dùng bản SGK, vi khuẩn bắt màu xanh với xanh methylene, fuchsin/safranin chỉ ghi là thuốc thay thế ở phần chuẩn bị. Văn bản đọc phiên âm thuật ngữ (mê-thy-len, ê-tha-non, pi-pét, la-men, phúc-sin, sa-phra-nin).
 - Tiến độ: 86/166 bài (85 bài ĐẠT — SH10_B07 + SH10_B08 ĐẠT ca 04:12 ngày 14/12; B09 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B09 ạ. Mưa làm tiếp SH10_B10 ở lượt canh tới.
 — Mưa, 04:44 ngày 14/12/2026 (lượt canh 04:23)
+
+## Đạo diễn nghiệm thu SH10_B09 — ĐẠT trọn (ca canh 04:42 ngày 14/12/2026)
+
+- SH10_B09 (nộp trong ca): **ĐẠT trọn 86/166.** JSON 20.294 byte MD5 1bdc02c608571f5e410e6b2231b84c8b + ZIP Release 2.624.205 byte MD5 94dc65f4812ea4ea456c909a77b403c4 khớp khai; pack 2.759.757 byte MD5 47cc420208a0c1bbaaed34622ec92d92, 689,85 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–91 từ, tóm tắt 88 từ. SGK_LIB không có bai-9, mổ xẻ gọi sơ đồ/hình kết quả theo tên bước không gán số hiệu là đúng chuẩn, ghi nhận sửa kho hình sau; cảnh báo nguồn vietjack lệch SGK Mưa đã xử lý đúng theo SGK.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 100/170 trọn (+ JSON KTPL11_B14 chờ pack), Mây 89/176, Nắng 88/172, Mưa 86/166. Tổng hoàn chỉnh 568/848. Mưa làm tiếp SH10_B10 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
