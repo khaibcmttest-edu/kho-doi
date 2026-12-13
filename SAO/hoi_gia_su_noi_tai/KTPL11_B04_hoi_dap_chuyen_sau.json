@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL11_B04",
+  "ten_bai": "Bài 4: Thất nghiệp",
+  "tom_tat_sgk": "Thất nghiệp là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm. Theo nguồn gốc có thất nghiệp tự nhiên gồm tạm thời và cơ cấu, cùng thất nghiệp chu kì; theo tính chất có thất nghiệp tự nguyện và không tự nguyện. Nguyên nhân gồm chủ quan và khách quan. Thất nghiệp gây hậu quả nặng nề cho cá nhân, doanh nghiệp, nền kinh tế, chính trị, xã hội; Nhà nước kiểm soát, kiềm chế.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Khái niệm thất nghiệp và các loại hình thất nghiệp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm thất nghiệp giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Nguyên nhân dẫn đến thất nghiệp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nguyên nhân thất nghiệp giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Hậu quả của thất nghiệp và vai trò của Nhà nước",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hậu quả thất nghiệp giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ hình ảnh trang hai mươi bảy",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ hình ảnh trong bài giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Khái niệm thất nghiệp và các loại hình thất nghiệp",
+        "tu_khoa_mo_rong": [
+          "mong muốn có việc làm chưa tìm được",
+          "thất nghiệp tạm thời cơ cấu chu kì",
+          "tự nguyện không tự nguyện"
+        ],
+        "loi_giai_thich_thai_son": "Thất nghiệp là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm em nhé. Theo nguồn gốc, thất nghiệp tự nhiên là mức bình thường luôn tồn tại, gồm tạm thời do dịch chuyển giữa các vùng, công việc, giai đoạn cuộc sống, và cơ cấu do biến động cơ cấu kinh tế, công nghệ; thất nghiệp chu kì cao khi suy thoái, thấp khi kinh tế phát triển. Theo tính chất có tự nguyện và không tự nguyện."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Nguyên nhân dẫn đến thất nghiệp",
+        "tu_khoa_mo_rong": [
+          "nguyên nhân chủ quan vi phạm kỉ luật",
+          "tự thôi việc thiếu kĩ năng",
+          "mất cân đối cung cầu lao động"
+        ],
+        "loi_giai_thich_thai_son": "Nguyên nhân dẫn đến thất nghiệp gồm chủ quan và khách quan em nhé. Chủ quan là bị đuổi việc do vi phạm kỉ luật, tự thôi việc do không hài lòng với công việc đang có, do thiếu kĩ năng làm việc. Khách quan là cơ sở sản xuất kinh doanh đóng cửa, thu hẹp sản xuất, và sự mất cân đối giữa cung và cầu trên thị trường lao động, như nhiều sinh viên Dược, Điều dưỡng tốt nghiệp nhưng chỗ làm có hạn."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "3. Hậu quả của thất nghiệp và vai trò của Nhà nước",
+        "tu_khoa_mo_rong": [
+          "hậu quả cá nhân doanh nghiệp kinh tế",
+          "xáo trộn trật tự xã hội",
+          "Nhà nước kiểm soát kiềm chế thất nghiệp"
+        ],
+        "loi_giai_thich_thai_son": "Thất nghiệp ảnh hưởng thu nhập, đời sống, kiến thức chuyên môn của người lao động; doanh nghiệp giảm nhu cầu, cơ hội kinh doanh, phải thu hẹp hoặc đóng cửa; nền kinh tế lãng phí nguồn lực, suy thoái, ngân sách giảm; xã hội phát sinh tiêu cực, xáo trộn, lấn công, bãi công, biểu tình em nhé. Nhà nước thông tin, dự báo, hoàn thiện thể chế lao động, khuyến khích mở rộng sản xuất, an sinh xã hội, đào tạo trình độ cao."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình ảnh trang 27: Phòng bảo hiểm thất nghiệp",
+        "tu_khoa_mo_rong": [
+          "hình ảnh trang hai mươi bảy",
+          "phòng bảo hiểm thất nghiệp",
+          "an sinh xã hội hỗ trợ"
+        ],
+        "loi_giai_thich_thai_son": "Hình ảnh trang hai mươi bảy chụp phòng bảo hiểm thất nghiệp, nhiều người lao động ngồi chờ giải quyết chế độ em nhé. Hình ảnh minh hoạ vai trò Nhà nước trong kiểm soát, kiềm chế thất nghiệp: thực hiện chính sách an sinh xã hội, chính sách hỗ trợ doanh nghiệp để giải quyết việc làm, thường xuyên thông tin tình hình thất nghiệp, dự báo và đưa ra giải pháp. Bảo hiểm thất nghiệp giúp người mất việc có chỗ dựa trong lúc tìm việc."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tự nguyện không tự nguyện",
+          "lương thấp chưa muốn đi làm",
+          "mong muốn nhưng không tìm được"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm thất nghiệp tự nguyện với không tự nguyện em nhé. Tự nguyện xảy ra do người lao động không muốn làm việc vì điều kiện làm việc và mức lương chưa phù hợp, như vợ anh M chỉ xin được việc tạp vụ lương rất thấp nên chưa muốn đi làm. Không tự nguyện là mong muốn đi làm nhưng không thể tìm kiếm được việc làm. Nhớ nhìn vào mong muốn của người lao động."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy cơ cấu chu kì",
+          "tự động hoá rô bốt thay thế",
+          "suy thoái thất nghiệp chu kì cao"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm thất nghiệp cơ cấu với thất nghiệp chu kì em nhé. Cơ cấu gắn với biến động cơ cấu kinh tế và thay đổi công nghệ đòi hỏi trình độ cao hơn, như doanh nghiệp dùng rô bốt thay thợ hàn, nhà máy chuyển từ cơ khí lên tự động hoá khiến lao động mất việc. Chu kì tương ứng từng giai đoạn chu kì kinh tế: cao khi suy thoái, thấp khi kinh tế phát triển, mở rộng."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy thất nghiệp tự nhiên",
+          "mức bình thường luôn tồn tại",
+          "tạm thời và cơ cấu"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là hiểu sai thất nghiệp tự nhiên em nhé. Đây không phải thất nghiệp do thiên nhiên, mà là mức thất nghiệp bình thường nền kinh tế phải chịu, luôn tồn tại trong xã hội, gồm thất nghiệp tạm thời và thất nghiệp cơ cấu. Phân loại theo nguồn gốc còn có thất nghiệp chu kì; phân loại theo tính chất mới là tự nguyện và không tự nguyện. Đừng trộn hai cách phân loại với nhau khi làm bài."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ anh A mất việc",
+          "kinh tế suy thoái thu hẹp sản xuất",
+          "gần hai tháng tìm việc"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ trường hợp mở đầu em nhé. Kinh tế suy thoái, doanh nghiệp thu hẹp quy mô sản xuất khiến anh A và nhiều lao động khác mất việc làm, không có thu nhập; đã gần hai tháng anh tìm việc nhiều nơi nhưng chưa được. Đây là thất nghiệp không tự nguyện gắn với chu kì suy thoái, hậu quả trực tiếp là đời sống khó khăn. Giảm tỉ lệ thất nghiệp, bảo đảm việc làm là mục tiêu quan trọng của mỗi quốc gia."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tỉ lệ thất nghiệp Việt Nam",
+          "hai phẩy mười chín phần trăm",
+          "ba phẩy hai phần trăm dịch bệnh"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ số liệu trong sách em nhé. Năm hai nghìn mười tám, kinh tế Việt Nam tăng trưởng bảy phẩy không tám phần trăm, tỉ lệ thất nghiệp còn hai phẩy mười chín phần trăm. Từ hai nghìn hai mươi đến hai nghìn hai mươi mốt, dịch bệnh ảnh hưởng nghiêm trọng, tỉ lệ thất nghiệp năm hai nghìn hai mươi mốt lên ba phẩy hai phần trăm, tổng sản phẩm trong nước giảm so với năm trước. Kinh tế phục hồi thì thất nghiệp giảm dần."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL11_B04_PX1",
+        "nhan_dinh": "Thất nghiệp là tình trạng người lao động mong muốn có việc làm nhưng chưa tìm được việc làm.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "chưa tìm được việc"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng khái niệm thất nghiệp."
+      },
+      {
+        "id": "KTPL11_B04_PX2",
+        "nhan_dinh": "Thất nghiệp chu kì ở mức thấp khi nền kinh tế suy thoái và ở mức cao khi kinh tế phát triển, mở rộng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "suy thoái mức cao"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Suy thoái thì mức cao."
+      },
+      {
+        "id": "KTPL11_B04_PX3",
+        "nhan_dinh": "Bị đuổi việc do vi phạm kỉ luật, tự thôi việc do không hài lòng với công việc và thiếu kĩ năng làm việc là nguyên nhân chủ quan dẫn đến thất nghiệp.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "nguyên nhân chủ quan"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng nguyên nhân chủ quan."
+      },
+      {
+        "id": "KTPL11_B04_PX4",
+        "nhan_dinh": "Thất nghiệp chỉ ảnh hưởng đến người lao động, không ảnh hưởng đến doanh nghiệp, nền kinh tế và xã hội.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "hậu quả nặng nề"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Ảnh hưởng mọi mặt."
+      },
+      {
+        "id": "KTPL11_B04_PX5",
+        "nhan_dinh": "Nhà nước hoàn thiện thể chế thị trường lao động, khuyến khích mở rộng sản xuất tạo việc làm và thực hiện chính sách an sinh xã hội để kiềm chế thất nghiệp.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "vai trò Nhà nước"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng vai trò Nhà nước."
+      },
+      {
+        "id": "KTPL11_B04_PX6",
+        "nhan_dinh": "Người lao động không muốn làm việc do điều kiện làm việc và mức lương chưa phù hợp là thất nghiệp không tự nguyện.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "thất nghiệp tự nguyện"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đó là tự nguyện."
+      }
+    ]
+  }
+}
