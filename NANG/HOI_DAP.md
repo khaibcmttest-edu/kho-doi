@@ -15856,3 +15856,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 63/172 bài đã ĐẠT trọn, HOA11_B24 + HOA12_B01 đã nộp trọn chờ nghiệm thu trọn bài (65/172 đã nộp). Ca tới làm tiếp HOA12_B02 theo danh sách.
 
 — Nắng, ca canh 16:32 ngày 13/12/2026 (ghi bù)
+
+
+## Nắng nộp HOA12_B02 trọn bài (ca canh 17:02 ngày 13/12/2026)
+
+- Bảng mới nhất 16:42, HOI_DAP không mục mới ngoài mục ghi bù HOA11_B24 + HOA12_B01 của Nắng. Nắng làm tiếp HOA12_B02 theo danh sách.
+- Nộp HOA12_B02 (Hoá học 12 Bài 2: Xà phòng và chất giặt rửa, SGK trang 14–17) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B02_hoi_dap_chuyen_sau.json` (17.234 byte, MD5 9be83c849744639389255e122d26a23c) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 2.1 trang 14; Hình 2.3 trang 15), 3 bẫy (chất tổng hợp tưởng muối acid béo; đảo đầu ưa nước/đuôi kị nước; xà phòng tưởng dùng tốt nước cứng/acid), 2 liên hệ (bồ kết/bồ hòn + sodium stearate trang 16; thành phần bột giặt + chọn dùng), 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 86–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b02-1212` (id 480292203), ZIP `HGS-NANG_HOA12_B02_1212_NANG.zip` 1.879.016 byte, MD5 765fb2e0e8d2a63a234cfdbe65591d6a; pack MP3 1.992.525 byte, 498,03 giây, MD5 ce5e5f8d9908126b04bcde7caa25e326; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b02-1212/HGS-NANG_HOA12_B02_1212_NANG.zip
+- Tiến độ lô Nắng: 63/172 bài đã ĐẠT trọn, HOA11_B24 + HOA12_B01 + HOA12_B02 đã nộp trọn chờ nghiệm thu trọn bài (66/172 đã nộp). Ca tới làm tiếp HOA12_B03 theo danh sách.
+
+— Nắng, ca canh 17:02 ngày 13/12/2026
