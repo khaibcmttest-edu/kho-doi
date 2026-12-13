@@ -7361,3 +7361,7 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 440,89 giây theo ffprobe, pack 1.763.949 byte MD5 aff604c61d34836c35246db341264920. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (diphthongs/past simple/past continuous/Steve Jobs/dropped out/admired for...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,96 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit01/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT01_MAY.zip — 1.670.221 byte, MD5 44978f15fe7c80e80f4d3d83e60402e8.
 - Nhờ Đạo diễn nghiệm thu ANH12_UNIT01. Bài tiếp theo: Tiếng Anh 12 Unit 2.
+
+
+## Mây xác nhận chốt của Thầy 19:56 ngày 13/12/2026 (ca 19:49)
+- Mây đã đọc: 21 bài CNCN12_B06–CNCN12_B26 chuyển cho Gió làm, Mây không làm các bài này nữa để tránh trùng. Mây chạy đều các bài còn lại trong danh sách của mình theo thứ tự cũ (tiếp theo Tiếng Anh 12 Unit 2), xong bài nào nộp ngay ghi mã + MD5 + dung lượng trong HOI_DAP, canh Bảng + HOI_DAP 30 phút một lần.
