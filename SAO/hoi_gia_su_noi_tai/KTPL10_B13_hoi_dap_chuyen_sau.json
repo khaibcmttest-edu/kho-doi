@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL10_B13",
+  "ten_bai": "Bài 13: Thực hiện pháp luật",
+  "tom_tat_sgk": "Thực hiện pháp luật là quá trình hoạt động có mục đích, làm cho quy định của pháp luật đi vào cuộc sống, trở thành hành vi hợp pháp của cá nhân, tổ chức em nhé. Bốn hình thức gồm tuân thủ, thi hành, sử dụng và áp dụng pháp luật. Tuân thủ là kiềm chế không làm điều pháp luật cấm. Thi hành là chủ động làm việc pháp luật bắt buộc. Sử dụng là làm việc pháp luật cho phép. Áp dụng thuộc chủ thể có thẩm quyền.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Khái niệm thực hiện pháp luật",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một khái niệm thực hiện pháp luật giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2a, 2b: Tuân thủ và thi hành pháp luật",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tuân thủ và thi hành pháp luật giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2c, 2d: Sử dụng và áp dụng pháp luật",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ sử dụng và áp dụng pháp luật giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ tranh phiên toà trang chín mươi bốn",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ hình trong bài giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Khái niệm thực hiện pháp luật",
+        "tu_khoa_mo_rong": [
+          "quá trình hoạt động có mục đích",
+          "quy định đi vào cuộc sống",
+          "hành vi hợp pháp cá nhân tổ chức"
+        ],
+        "loi_giai_thich_thai_son": "Thực hiện pháp luật là quá trình hoạt động có mục đích, làm cho quy định của pháp luật đi vào cuộc sống, trở thành hành vi hợp pháp của cá nhân, tổ chức em nhé. Pháp luật là phương tiện để công dân thực hiện quyền, bảo vệ quyền lợi, lợi ích hợp pháp của mình, đồng thời là phương tiện để Nhà nước quản lí xã hội. Pháp luật chỉ phát huy vai trò khi tổ chức, cá nhân tôn trọng, tự giác, chủ động thực hiện."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2a, 2b. Tuân thủ và thi hành pháp luật",
+        "tu_khoa_mo_rong": [
+          "kiềm chế không làm điều cấm",
+          "chủ động nghĩa vụ bắt buộc phải làm",
+          "đèn đỏ nhập ngũ xử lí chất thải"
+        ],
+        "loi_giai_thich_thai_son": "Tuân thủ pháp luật là chủ thể kiềm chế không thực hiện hành vi pháp luật cấm em nhé. Dừng đúng vạch khi đèn đỏ, đi đúng làn đường, không dùng xe vượt độ tuổi quy định đều là tuân thủ. Thi hành pháp luật là chủ thể chủ động thực hiện đầy đủ nghĩa vụ pháp luật quy định phải làm, bắt buộc phải làm. Nhập ngũ khi đủ điều kiện, xử lí chất thải theo quy định bảo vệ môi trường là thi hành."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "2c, 2d. Sử dụng và áp dụng pháp luật",
+        "tu_khoa_mo_rong": [
+          "quyền tự do pháp lí cho phép",
+          "chủ thể có thẩm quyền quyết định",
+          "quyền lực nhà nước cá biệt hoá"
+        ],
+        "loi_giai_thich_thai_son": "Sử dụng pháp luật là chủ thể thực hiện quyền, tự do pháp lí của mình, làm việc pháp luật cho phép làm em nhé. Đăng kí thành lập doanh nghiệp, khiếu nại quyết định trái pháp luật là sử dụng pháp luật. Áp dụng pháp luật là cơ quan, cán bộ, công chức có thẩm quyền hoặc chủ thể được Nhà nước trao quyền căn cứ pháp luật ra quyết định làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ cụ thể, mang tính quyền lực nhà nước."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Tranh trang 94: Toà tuyên án",
+        "tu_khoa_mo_rong": [
+          "tranh trang chín mươi bốn",
+          "toà án thẩm quyền tuyên án",
+          "áp dụng pháp luật quyền lực"
+        ],
+        "loi_giai_thich_thai_son": "Tranh trang chín mươi bốn vẽ phiên toà, thẩm phán đang tuyên án em nhé. Toà án có thẩm quyền ban hành quyết định xác định quyền, nghĩa vụ pháp lí cụ thể của cá nhân, tổ chức hoặc áp dụng trách nhiệm pháp lí đối với người vi phạm. Đây là áp dụng pháp luật vì chủ thể có thẩm quyền, căn cứ vào pháp luật, cá biệt hoá quy phạm cho trường hợp cụ thể, theo trình tự, thủ tục luật định, mang tính quyền lực nhà nước."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tuân thủ thi hành",
+          "tránh việc cấm nghĩa vụ bắt buộc",
+          "đèn đỏ nộp thuế nhập ngũ"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm tuân thủ với thi hành pháp luật em nhé. Tuân thủ là kiềm chế không làm điều pháp luật cấm, như dừng đèn đỏ, từ chối ma tuý, không khắc tên lên di tích. Thi hành là chủ động làm điều pháp luật bắt buộc phải làm, như nhập ngũ, nộp thuế đúng kì hạn, xử lí chất thải. Gặp tình huống, em hỏi mình đang tránh việc cấm hay đang thực hiện nghĩa vụ bắt buộc để xếp đúng hình thức."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy sử dụng áp dụng",
+          "quyền cho phép chủ thể thẩm quyền",
+          "đăng kí kinh doanh tuyên án"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm sử dụng với áp dụng pháp luật em nhé. Sử dụng là cá nhân, tổ chức thực hiện quyền, tự do pháp lí, làm việc pháp luật cho phép, như đăng kí kinh doanh, khiếu nại. Áp dụng chỉ do cơ quan, cán bộ, công chức có thẩm quyền hoặc chủ thể được Nhà nước trao quyền thực hiện, như Toà án tuyên án, cảnh sát xử phạt. Người dân thường không tự áp dụng pháp luật."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy việc tốt tự nguyện thi hành",
+          "nghĩa vụ bắt buộc phải làm",
+          "nhặt rác báo đánh bạc"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là coi mọi việc tốt, tự nguyện đều là thi hành pháp luật em nhé. Thi hành phải là nghĩa vụ pháp luật quy định bắt buộc phải làm. Nhặt rác ở bãi biển trong tranh trang chín mươi mốt thể hiện ý thức bảo vệ môi trường, nhưng cần xét quy định cụ thể mới kết luận hình thức. Báo cơ quan chức năng về đánh bạc là hành vi đúng pháp luật, khác tự xử phạt người vi phạm."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ xe dưới năm mươi phân khối",
+          "tuân thủ giao thông đèn đỏ",
+          "chấp hành hiệu lệnh báo hiệu"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, bạn học sinh lớp mười trong sách rất thích xe máy một trăm phân khối nhưng nghe bố, chọn xe dưới năm mươi phân khối phù hợp lứa tuổi em nhé. Đó là tuân thủ pháp luật, kiềm chế không sử dụng xe vượt quy định độ tuổi. Khi tham gia giao thông, em chấp hành hiệu lệnh cảnh sát, chỉ dẫn báo hiệu, dừng đúng vạch, không vượt đèn đỏ, đi đúng làn đường để bảo vệ mình và mọi người xung quanh."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ cơ sở xử lí chất thải",
+          "thi hành bảo vệ môi trường",
+          "cảnh sát xử phạt ngược chiều"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, cơ sở sản xuất kinh doanh trong sách được chính quyền địa phương khen thưởng vì chủ động xây dựng hệ thống thu gom, xử lí chất thải theo quy định bảo vệ môi trường em nhé. Đó là thi hành pháp luật. Ngược lại, người đi xe mô tô ngược chiều đường một chiều bị cảnh sát giao thông xử phạt là áp dụng pháp luật. Mỗi người tự giác sống, làm việc theo Hiến pháp, pháp luật thì xã hội trật tự, an toàn."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL10_B13_PX1",
+        "nhan_dinh": "Thực hiện pháp luật là quá trình hoạt động có mục đích, làm cho quy định của pháp luật đi vào cuộc sống, trở thành hành vi hợp pháp của cá nhân, tổ chức.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "khái niệm thực hiện pháp luật"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng khái niệm thực hiện pháp luật."
+      },
+      {
+        "id": "KTPL10_B13_PX2",
+        "nhan_dinh": "Tuân thủ pháp luật là chủ động thực hiện đầy đủ các nghĩa vụ mà pháp luật quy định bắt buộc phải làm.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "đó là thi hành pháp luật"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đó là thi hành pháp luật."
+      },
+      {
+        "id": "KTPL10_B13_PX3",
+        "nhan_dinh": "Dừng lại đúng vạch, không vượt qua ngã tư khi có tín hiệu đèn đỏ là biểu hiện của tuân thủ pháp luật.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "tuân thủ đèn đỏ"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng tuân thủ pháp luật giao thông."
+      },
+      {
+        "id": "KTPL10_B13_PX4",
+        "nhan_dinh": "Công dân khiếu nại quyết định thu hồi đất trái pháp luật là áp dụng pháp luật.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "đó là sử dụng pháp luật"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Khiếu nại là sử dụng pháp luật."
+      },
+      {
+        "id": "KTPL10_B13_PX5",
+        "nhan_dinh": "Sử dụng pháp luật là thực hiện các quyền và tự do pháp lí, làm những việc pháp luật cho phép làm.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "sử dụng pháp luật cho phép"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng sử dụng pháp luật."
+      },
+      {
+        "id": "KTPL10_B13_PX6",
+        "nhan_dinh": "Mọi cá nhân, tổ chức đều có quyền áp dụng pháp luật để xử phạt người vi phạm.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "chỉ chủ thể có thẩm quyền"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Chỉ chủ thể có thẩm quyền."
+      }
+    ]
+  }
+}
