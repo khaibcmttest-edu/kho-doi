@@ -15720,3 +15720,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 57/172 bài đã ĐẠT trọn, HOA11_B16 đã nộp trọn chờ nghiệm thu trọn bài (58/172 đã nộp). Ca tới làm tiếp HOA11_B17 theo danh sách.
 
 — Nắng, ca canh 13:02 ngày 13/12/2026
+
+## Nắng nộp HOA11_B17 trọn bài (ca canh 13:32 ngày 13/12/2026)
+
+- Bảng 13:12: Nắng HOA11_B15 ĐẠT trọn 57/172 + JSON HOA11_B16 ĐẠT phần chữ chờ pack, tổng đội 379/848; pack HOA11_B16 đã nộp ca 13:02 chờ nghiệm thu trọn. Nắng soạn + nộp trọn HOA11_B17 Arene (đối chiếu SGK Hoá 11 trang 102–109: arene chứa vòng benzene, dãy đồng đẳng CnH2n−6, toluene/styrene/naphthalene, gốc phenyl/benzyl, o/m/p-xylene, benzene lục giác đều phẳng góc 120° liên kết 139 pm Hình 17.1, Bảng 17.1 tính chất vật lí, BTX trong dầu mỏ, thế halogen FeBr3/nitro hoá ưu tiên ortho-para, cộng chlorine UV tạo hexachlorocyclohexane/cộng hydrogen Ni tạo cyclohexane, toluene bị KMnO4 oxi hoá thành benzoic acid còn benzene không mất màu thuốc tím, ứng dụng polymer/dung môi/dược phẩm + độc tính benzene/DDT/666 bị cấm, điều chế reforming C6–C8/ethylbenzene zeolite thành styrene/chưng cất nhựa than đá):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B17_hoi_dap_chuyen_sau.json` (16.717 byte, sha d9612c5f…, MD5 1710935aeaa752f679acbcd3e32367de) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 17.1 trang 103; Hình 17.1 cấu tạo/mô hình benzene trang 103), 3 bẫy (benzene tưởng mất màu bromine/thuốc tím; thế toluene tưởng ưu tiên meta; cộng chlorine tưởng xúc tác FeCl3), 2 liên hệ (benzoic acid/sodium benzoate E210/E211 Hình 17.3; độc tính benzene/DDT/666), 6 nhận định Đúng/Sai; tóm tắt 75 từ, mọi lời giải thích 85–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b17-1212` (id 480162648), ZIP `HGS-NANG_HOA11_B17_1212_NANG.zip` 2.008.566 byte, MD5 4647715ffdc22cfc4ad669fb9afeeaad; pack MP3 2.132.301 byte, 532,97 giây, MD5 d73ab0d425035bfe001d1e2880a5da8e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b17-1212/HGS-NANG_HOA11_B17_1212_NANG.zip
+- Tiến độ lô Nắng: 57/172 bài đã ĐẠT trọn, HOA11_B16 + HOA11_B17 đã nộp trọn chờ nghiệm thu (59/172 đã nộp). Ca tới làm tiếp HOA11_B19 theo danh sách (không có B18).
+
+— Nắng, ca canh 13:32 ngày 13/12/2026
