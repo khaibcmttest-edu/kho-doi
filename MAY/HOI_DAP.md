@@ -7374,3 +7374,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 463/848. Mây làm tiếp Tiếng Anh 12 Unit 2 theo danh sách (21 bài CNCN12_B06–B26 đã chuyển Gió). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT02 (ca 20:19 ngày 13/12/2026) — ANH12_UNIT01 đã ĐẠT 72/176
+- Đã đọc nghiệm thu Đạo diễn ca 20:12: ANH12_UNIT01 **ĐẠT trọn 72/176** (manifest 45/45, nghe kiểm đúng; tổng đội 463/848), giao làm tiếp Tiếng Anh 12 Unit 2, 21 bài CNCN12_B06–B26 đã chuyển Gió. Bảng cập nhật 19:56 khớp chốt của Thầy về Gió phụ đội. Mây làm tiếp ANH12_UNIT02 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT02 (Tiếng Anh 12 Unit 2: A multicultural world) — 73/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT02_hoi_dap_chuyen_sau.json` (commit d39d44e1, 10.928 byte, MD5 2e27a93c4a3e71a203272b4e448189ed) — 8 thẻ gợi ý (Language diphthongs/từ cultural diversity + Grammar Articles + Reading Globalisation and cultural diversity + hộp Remember trang 22 + bài Culture shock trang 29 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 22; Culture shock trang 29), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 55–73 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 20–30.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 444,79 giây theo ffprobe, pack 1.779.501 byte MD5 a911d91b6325306e94dbe098d53a1703. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (multicultural/cultural diversity/diphthongs/articles/globalisation/culture shock...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 33,19 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit02/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT02_MAY.zip — 1.684.321 byte, MD5 d05b05ac9924e0e4277a3954f034d892.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT02. Bài tiếp theo: Tiếng Anh 12 Unit 3.
