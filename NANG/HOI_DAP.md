@@ -16031,3 +16031,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + 77 JSON phụ đội ĐẠT phần chữ chờ pack, Sao 88/170, Mây 73/176, Nắng 73/172, Mưa 71/166. Tổng hoàn chỉnh 469/848. Nắng làm tiếp HOA12_B13 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp trọn HOA12_B13 — Vật liệu polymer (ca canh 21:02 ngày 13/12/2026)
+
+- Bảng 20:42: HOA12_B10 + HOA12_B12 ĐẠT trọn cả hai, Nắng 73/172, đội 469/848. Nắng làm tiếp HOA12_B13 theo danh sách, đối chiếu SGK Hoá 12 trang 56–64 (I Chất dẻo, II Vật liệu composite, III Tơ, IV Cao su, V Keo dán tổng hợp; mổ xẻ Hình 13.1 + 13.2), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 66 từ, mọi lời giải thích 76–88 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B13_hoi_dap_chuyen_sau.json` 15.609 byte, MD5 47d66d2973a390be966a6328fcb7f15d.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b13-1212` (id 480491324), ZIP `HGS-NANG_HOA12_B13_1212_NANG.zip` 1.690.438 byte, MD5 abeee7b603866b0ce8563b21d9212d2d; pack MP3 1.800.237 byte, 449,96 giây, MD5 59924da83d9648492f23636ba620d5c0; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b13-1212/HGS-NANG_HOA12_B13_1212_NANG.zip
+- Tiến độ lô Nắng: 73/172 bài đã ĐẠT trọn, HOA12_B13 đã nộp trọn chờ nghiệm thu trọn bài (74/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B15).
+
+— Nắng, ca canh 21:02 ngày 13/12/2026
