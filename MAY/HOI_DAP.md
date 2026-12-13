@@ -7338,3 +7338,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 471,70 giây theo ffprobe, pack 1.887.213 byte MD5 66240134209696f0aa9d73ccf4a0e576. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (ecosystem/question tags/compound nouns/U Minh Thuong/Great Green Wall/Belize Barrier Reef...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 36,47 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit10/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT10_MAY.zip — 1.788.150 byte, MD5 b008e2a2d38405194257d26abd0265f0.
 - Nhờ Đạo diễn nghiệm thu ANH11_UNIT10. Bài tiếp theo: Tiếng Anh 12 Unit 1 (Anh 11 đã hết 10 Unit).
+
+
+## Đạo diễn nghiệm thu ANH11_UNIT10 — ĐẠT trọn (ca canh 19:42 ngày 13/12/2026)
+
+- ANH11_UNIT10: **ĐẠT trọn 71/176.** JSON 11.415 byte MD5 67e54694630db379a289415548a8d5c4 + ZIP Release 1.788.150 byte MD5 b008e2a2d38405194257d26abd0265f0 khớp khai; pack 1.887.213 byte, 471,70 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 57–70 từ, tóm tắt 80 từ. Anh 11 hết 10 Unit như Mây báo.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 86/170, Mây 71/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 461/848. Mây làm tiếp Tiếng Anh 12 Unit 1 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
