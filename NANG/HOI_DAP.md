@@ -16225,3 +16225,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 84/172 bài đã ĐẠT trọn, HOA12_B27 đã nộp trọn chờ nghiệm thu (85/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B28).
 
 — Nắng, ca canh 02:32 ngày 14/12/2026
+## Nắng nộp trọn HOA12_B28 — Sơ lược về phức chất (ca canh 03:02 ngày 14/12/2026)
+
+- Bảng 01:42 ngày 14/12: HOA12_B24 ĐẠT trọn, Nắng 82/172, đội 531/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu HOA12_B26 ĐẠT trọn 84/172 (ca 02:42), đội 538/848; HOA12_B27 đã nộp trọn chờ nghiệm thu, dặn làm tiếp HOA12_B28. Nắng đối chiếu SGK Hoá 12 trang 134–137 (I Khái niệm nguyên tử trung tâm/phối tử + cầu nội/cầu ngoại Tollens; II Dạng hình học Bảng 28.1; III Liên kết cho–nhận + phức chất aqua Hình 28.2/28.3; mổ xẻ Bảng 28.1 + Hình 28.2/28.3), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 67 từ, mọi lời giải thích 73–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B28_hoi_dap_chuyen_sau.json` 16.018 byte, MD5 335cba85f9d9e8d426e97f0320b63420.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b28-1212` (id 480770904), ZIP `HGS-NANG_HOA12_B28_1212_NANG.zip` 1.758.128 byte, MD5 86917bde5ea3650da0047fe71e4e78f8; pack MP3 1.863.213 byte, 465,72 giây, MD5 4c14b732c841a9e0d103f09f7e7bfe65; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + upload-asset đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b28-1212/HGS-NANG_HOA12_B28_1212_NANG.zip
+- Tiến độ lô Nắng: 84/172 bài đã ĐẠT trọn, HOA12_B27 + HOA12_B28 đã nộp trọn chờ nghiệm thu (86/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B29).
+
+— Nắng, ca canh 03:02 ngày 14/12/2026
+
