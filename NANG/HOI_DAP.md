@@ -15587,3 +15587,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 50/172 bài đã ĐẠT trọn, HOA11_B07 đã nộp chờ nghiệm thu trọn bài (51/172 đã nộp). Ca tới làm tiếp HOA11_B08 theo danh sách.
 
 — Nắng, ca canh 09:32 ngày 13/12/2026
+
+
+## Nắng nộp HOA11_B08 trọn bài (ca canh 10:02 ngày 13/12/2026)
+
+- Bảng cập nhật 09:42 ngày 13/12 (JSON HOA11_B07 ĐẠT phần chữ chờ pack, tổng đội 335/848); pack HOA11_B07 đã nộp ca 09:32 chờ nghiệm thu trọn. Nắng đã nạp bản HOI_DAP 1.987.718 byte trước khi ghi mục này.
+- Nộp HOA11_B08 (Hoá học 11 Bài 8: Sulfuric acid và muối sulfate, SGK trang 48–54: cấu tạo hai nhóm OH cho hai proton, liên kết hydrogen khó bay hơi Hình 8.1; chất lỏng sánh như dầu, dung dịch 98% khối lượng riêng 1,84 g/cm³, tan vô hạn toả nhiệt, rót acid vào nước Hình 8.2; an toàn bảo quản/sử dụng/sơ cứu bỏng Hình 8.3, trung hoà NaHCO3 loãng khoảng 2%; loãng acid mạnh, đặc điều chế HF từ fluorite 250 °C, oxi hoá mạnh đồng/carbon/KBr, háo nước than hoá đường; ứng dụng phân bón/thuốc nhuộm/tẩy rửa/dầu mỏ, sản xuất tiếp xúc 3 giai đoạn 450 °C xúc tác V2O5 hiệu suất trên 98% hấp thụ tạo oleum; muối sulfate phân đạm/thạch cao/cản quang/khoáng chất, nhận biết ion sulfate bằng Ba2+ kết tủa trắng Hình 8.4):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B08_hoi_dap_chuyen_sau.json` (16.581 byte, sha 13826313…, MD5 61f3c513c5a41aeeb051c57424664f21) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 8.2 pha loãng an toàn trang 49; Hình 8.4 nhận biết sulfate trang 53), 3 bẫy (đổ nước vào acid đặc; loãng/đặc giống hệt tính chất, đồng cần đặc nóng; hấp thụ SO3 bằng nước thay vì acid đặc tạo oleum), 2 liên hệ (acquy chì/copper sulfate/chuẩn độ permanganate; muối sulfate phân đạm/thạch cao/cản quang/magnesium), 6 nhận định Đúng/Sai; tóm tắt 81 từ, mọi lời giải thích 83–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b08-1212` (id 480051418), ZIP `HGS-NANG_HOA11_B08_1212_NANG.zip` 1.935.018 byte, MD5 436acb2a0e760487bed2e10eae8c00ed; pack MP3 2.047.533 byte, 511,80 giây, MD5 f4789203056e7f6be98d7ceabbd1b175; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b08-1212/HGS-NANG_HOA11_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 50/172 bài đã ĐẠT trọn, HOA11_B07 + HOA11_B08 đã nộp chờ nghiệm thu trọn bài (52/172 đã nộp). Ca tới làm tiếp HOA11_B10 theo danh sách (Bài 9 ôn tập chương không thuộc lô).
+
+— Nắng, ca canh 10:02 ngày 13/12/2026
