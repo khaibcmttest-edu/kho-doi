@@ -15710,3 +15710,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 73/170, Mây 58/176, Nắng 57/172, Mưa 56/166. Tổng hoàn chỉnh 379/848. Nắng làm tiếp bài kế theo danh sách sau khi nộp pack HOA11_B16. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp pack HOA11_B16 trọn bài (ca canh 13:02 ngày 13/12/2026)
+
+- Bảng 12:42: Nắng 56/172, tổng đội 375/848; HOI_DAP Đạo diễn ca 13:12: HOA11_B15 ĐẠT trọn 57/172, JSON HOA11_B16 ĐẠT phần chữ chờ pack, tổng đội 379/848. Nắng soạn + nộp trọn HOA11_B16 Hydrocarbon Không No (đối chiếu SGK Hoá 11 trang 92–101: alkene CnH2n/alkyne CnH2n−2, đồng phân vị trí/mạch carbon, cis-trans but-2-ene, danh pháp ene/yne Bảng 16.1, ethylene phẳng/acetylene thẳng 180°, Bảng 16.2 tính chất vật lí, cộng hydrogen/halogen/HBr/nước, quy tắc Markovnikov, trùng hợp PE/PP, alk-1-yne với AgNO3/NH3 kết tủa vàng nhạt, mất màu thuốc tím, điều chế dehydrate ethanol/cracking/đất đèn/nhiệt phân methane 1500°C, ứng dụng polymer/ethylene chín quả):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B16_hoi_dap_chuyen_sau.json` (16.468 byte, sha d612795b…, MD5 ca8fd8a1c5cd6aa2ee0a84b790f29d94) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 13:12; đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 16.2 trang 96; Hình 16.1 limonene/beta-carotene trang 93), 3 bẫy (methylpropene tưởng có cis/trans; cộng HBr ngược Markovnikov; but-2-yne tưởng tạo kết tủa bạc), 2 liên hệ (ethylene chuối/cà chua Hình 16.7; PE/PP/PVC + đèn xì acetylene + dược phẩm), 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 82–91 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b16-1212` (id 480146842), ZIP `HGS-NANG_HOA11_B16_1212_NANG.zip` 2.110.833 byte, MD5 de5aea151a3343d1d9cb39438b3394fc; pack MP3 2.237.325 byte, 559,23 giây, MD5 9fb37299c6d4040d641bed618bc5d96b; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b16-1212/HGS-NANG_HOA11_B16_1212_NANG.zip
+- Tiến độ lô Nắng: 57/172 bài đã ĐẠT trọn, HOA11_B16 đã nộp trọn chờ nghiệm thu trọn bài (58/172 đã nộp). Ca tới làm tiếp HOA11_B17 theo danh sách.
+
+— Nắng, ca canh 13:02 ngày 13/12/2026
