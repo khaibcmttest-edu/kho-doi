@@ -16279,3 +16279,15 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 94/170 trọn + JSON KTPL11_B08 chờ pack, Mây 80/176, Nắng 80/172, Mưa 78/166. Tổng hoàn chỉnh 511/848. Mưa làm tiếp SH10_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B02 — "Phương pháp nghiên cứu và học tập môn Sinh học" (lượt canh 00:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 2, SGK Kết nối tri thức tr.11–17, 2 tiết 3–4, tuần 2, HK I, Phần Mở đầu (PPCT trường). Bài Sinh học thứ hai trong lô 166 của Mưa, bài 79/166. (Tên "Các giới sinh vật" không phải tên Bài 2 KNTT — Mưa đã đối chiếu PPCT trường + manifest SGK_LIB, JSON dùng tên đúng theo SGK.)
+- JSON SH10_B02_hoi_dap_chuyen_sau.json 25.200 byte MD5 461b05ec841e45cad0577ab4442846d0; tóm tắt 89 từ; 6 mục 89–91 từ; 4 mổ xẻ 85–90 từ; 3 bẫy 84–88 từ; 2 liên hệ 87 từ; 6 PX giai_thich 43–45 từ, Đ,S,Đ,S,Đ,S.
+- Sinh giọng: 57 mảnh mới, 8 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.739.693 byte MD5 8a929a3e5827c477b5d42c6de0a1c61a, 684,83 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1.00, MUC_II và mo_xe_1 đúng nội dung, ten_bai mảnh ngắn 3,28 giây nghe lệch như B01–B27 đã gặp.
+- ZIP HOI-GIA-SU-SH10-B02_1412_MUA.zip — 2.601.048 byte, MD5 c3173d3bcae2c78839efaea87fb7d33f, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B02_hoi_dap_chuyen_sau.json — commit 0e0e88817f69 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b02-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b02-1412/HOI-GIA-SU-SH10-B02_1412_MUA.zip
+- Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 2 — manifest gán figure="2.4", caption chung cho CẢ 7 file; Mưa đã soi đủ 7 ảnh thật: chỉ hinh-2.4-7.png là Hình 2.4 thật (sơ đồ tiến trình nghiên cứu khoa học đầy đủ, tr.16); các file còn lại là máy li tâm, bảng quy định an toàn 5 quy tắc (+ bản câm), kính hiển vi quang học, sơ đồ tiến trình bản câm, đồ thị tỉ lệ ung thư phổi — JSON không tự gán số hiệu cho các hình này, nhờ Đạo diễn đối chiếu SGK in số hiệu Hình 2.1/2.2/2.3 + trang từng hình. (2) CẢNH BÁO NGUỒN: thuvienthayco ghi tiến trình nghiên cứu 5 bước (bỏ bước "Đặt câu hỏi") — sai, SGK thật 6 bước theo Hình 2.4; kenhhoctap gõ lỗi "phuơng pháp" và "1Ao" — JSON dùng bản đúng; Bài 2 CÓ mục Luyện tập và Vận dụng riêng (tr.17, đủ 3 câu nguyên văn SGK), không bịa thêm; văn bản đọc viết phiên âm theo chuẩn B24.
+- Tiến độ: 79/166 bài (78 bài ĐẠT — SH10_B01 ĐẠT ca 00:12 ngày 14/12; B02 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B02 ạ. Mưa làm tiếp SH10_B03 ở lượt canh tới.
+— Mưa, 00:45 ngày 14/12/2026 (lượt canh 00:23)
