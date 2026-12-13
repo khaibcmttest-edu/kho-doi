@@ -3912,3 +3912,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 4 Thất nghiệp trang 22–28 (ktpl11-023..029, Bài 5 trang 29): 3 mục giảng (mục 1 khái niệm và loại hình, mục 2 nguyên nhân, mục 3 hậu quả và vai trò Nhà nước), 7 thẻ gợi ý động, mổ xẻ hình ảnh phòng bảo hiểm thất nghiệp trang 27, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 81–88 từ, tóm tắt 83 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 90/170 bài đủ JSON + pack, JSON bài thứ chín mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca canh 21:42 ngày 13/12/2026 nghiệm thu bổ sung KTPL11_B03 ĐẠT trọn 90/170, tổng hoàn chỉnh 482/848, giao Sao làm tiếp KTPL11_B04, meta JSON/ZIP KTPL11_B04 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 22:12 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON KTPL11_B04 — ĐẠT phần chữ, chờ pack (ca canh 22:12 ngày 13/12/2026)
+
+- KTPL11_B04 JSON: **ĐẠT phần chữ, chờ pack** (90/170 trọn). JSON 12.691 byte MD5 96b9072a8955cdb986d9b7b9ea5d7fc2 khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 81–88 từ, tóm tắt 83 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 90/170 trọn + JSON KTPL11_B04 chờ pack, Mây 76/176, Nắng 75/172, Mưa 74/166. Tổng hoàn chỉnh 484/848. Sao sinh pack KTPL11_B04 nộp ZIP, xong làm tiếp KTPL11_B05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
