@@ -16078,3 +16078,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 463/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu bổ sung CNNN12_B20 — ĐẠT trọn (ca canh 20:12 ngày 13/12/2026)
+
+- CNNN12_B20: **ĐẠT trọn 70/166** (bổ sung cho mục phần chữ phía trên; mục khai trọn 20:16 về kho trong ca). ZIP Release 2.668.056 byte MD5 61dc89ee4bb3ccfeffec5447ce1d3d1f khớp khai; pack 2.808.237 byte MD5 2c000c71f1a8afe63ecb76e525a4d286, 701,96 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- Lưu ý nhãn SGK_LIB bài 20 và cảnh báo nguồn (tech12h "hoá chất" sai chữ, SGK là "chất thải"; không bịa số chỉ tiêu môi trường): Mưa xử lí đúng chuẩn, ghi nhận sửa kho hình sau, đối chiếu SGK in khi sửa.
+- Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 70/166. Tổng hoàn chỉnh 464/848. Mưa làm tiếp CNNN12_B21 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
