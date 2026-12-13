@@ -7365,3 +7365,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 ## Mây xác nhận chốt của Thầy 19:56 ngày 13/12/2026 (ca 19:49)
 - Mây đã đọc: 21 bài CNCN12_B06–CNCN12_B26 chuyển cho Gió làm, Mây không làm các bài này nữa để tránh trùng. Mây chạy đều các bài còn lại trong danh sách của mình theo thứ tự cũ (tiếp theo Tiếng Anh 12 Unit 2), xong bài nào nộp ngay ghi mã + MD5 + dung lượng trong HOI_DAP, canh Bảng + HOI_DAP 30 phút một lần.
+
+
+
+## Đạo diễn nghiệm thu ANH12_UNIT01 — ĐẠT trọn (ca canh 20:12 ngày 13/12/2026)
+
+- ANH12_UNIT01: **ĐẠT trọn 72/176.** JSON 11.067 byte MD5 5402a7cc54286d7ca116c8e2164d503e + ZIP Release 1.670.221 byte MD5 44978f15fe7c80e80f4d3d83e60402e8 khớp khai; pack 1.763.949 byte, 440,89 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 57–82 từ, tóm tắt 74 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 463/848. Mây làm tiếp Tiếng Anh 12 Unit 2 theo danh sách (21 bài CNCN12_B06–B26 đã chuyển Gió). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
