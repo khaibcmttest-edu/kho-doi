@@ -1,0 +1,511 @@
+{
+ "ma_bai": "CNNN12_B27",
+ "ten_bai": "Bài 27: Khai thác nguồn lợi thuỷ sản",
+ "tom_tat_sgk": "Bài hai mươi bảy dạy em khai thác nguồn lợi thuỷ sản: ý nghĩa và nhiệm vụ của việc khai thác, bốn biện pháp phổ biến là lưới kéo, lưới rê, lưới vây và câu. Em sẽ nắm bốn ý nghĩa qua Hình hai mươi bảy chấm hai, nhiệm vụ tuân thủ quy định, bảo đảm an toàn, treo cờ Tổ quốc trên tàu cá, cùng cách khai thác bền vững gắn với bảo vệ nguồn lợi thuỷ sản ở quê hương Mang Thít của em hôm nay nhé.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Khai thác nguồn lợi thuỷ sản có ý nghĩa gì và thường được thực hiện như thế nào (Hình hai mươi bảy chấm một)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ý nghĩa của việc khai thác nguồn lợi thuỷ sản (Hình hai mươi bảy chấm hai, bốn ý nghĩa)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ ý nghĩa khai thác nguồn lợi thuỷ sản giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Nhiệm vụ của việc khai thác nguồn lợi thuỷ sản (tuân thủ quy định, an toàn, cứu nạn, treo cờ Tổ quốc)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệm vụ khai thác nguồn lợi thuỷ sản giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Lưới kéo và lưới rê",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ lưới kéo và lưới rê giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Lưới vây và câu",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ lưới vây và câu giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Luyện tập và Vận dụng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập và vận dụng của bài này giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi bảy chấm hai: Ý nghĩa của việc khai thác nguồn lợi thuỷ sản (trang một trăm ba mươi tám)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi bảy chấm hai về ý nghĩa khai thác nguồn lợi giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi bảy chấm hai bản câm: Bốn ô trống khoanh số đỏ để điền bốn ý nghĩa khai thác nguồn lợi thuỷ sản",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi bảy chấm hai bản câm giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi bảy chấm ba: Treo cờ Tổ quốc trên tàu khi khai thác thuỷ sản",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi bảy chấm ba về treo cờ Tổ quốc giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi bảy chấm một: Tàu cá khai thác thuỷ sản trên biển (trang một trăm ba mươi tám)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi bảy chấm một về tàu cá khai thác giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Khai thác nguồn lợi thuỷ sản có ý nghĩa gì và thường được thực hiện như thế nào (trang một trăm ba mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy mở đầu bài hai mươi bảy nhé. Hình hai mươi bảy chấm một ở trang một trăm ba mươi tám chụp tàu cá đang khai thác thuỷ sản trên biển. Khai thác nguồn lợi thuỷ sản có ý nghĩa quan trọng đối với đời sống và phát triển kinh tế xã hội, cần thực hiện đầy đủ các quy định của luật về khai thác nguồn lợi thuỷ sản, từ vùng khai thác, biện pháp, ngư cụ đến kích cỡ loài được phép khai thác, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "mở đầu",
+     "ý nghĩa",
+     "Hình 27.1",
+     "tàu cá",
+     "khai thác thuỷ sản",
+     "đời sống",
+     "phát triển kinh tế",
+     "xã hội",
+     "quy định",
+     "luật",
+     "vùng khai thác",
+     "biện pháp khai thác",
+     "ngư cụ",
+     "kích cỡ loài",
+     "tr.138"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Ý nghĩa của việc khai thác nguồn lợi thuỷ sản (Hình hai mươi bảy chấm hai, trang một trăm ba mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy giảng ý nghĩa khai thác nguồn lợi thuỷ sản nhé. Hình hai mươi bảy chấm hai ở trang một trăm ba mươi tám nêu bốn ý nghĩa: tạo công ăn việc làm, nâng cao thu nhập; đáp ứng nguồn thực phẩm cho nhu cầu tiêu dùng trong nước và xuất khẩu; cung cấp nguồn nguyên liệu, góp phần thúc đẩy công nghiệp chế biến phát triển; giúp ngư dân bám biển, vừa phát triển kinh tế biển vừa gắn với bảo vệ chủ quyền biển đảo, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "ý nghĩa",
+     "Hình 27.2",
+     "tạo công ăn việc làm",
+     "nâng cao thu nhập",
+     "nguồn thực phẩm",
+     "tiêu dùng trong nước",
+     "xuất khẩu",
+     "nguồn nguyên liệu",
+     "công nghiệp chế biến",
+     "ngư dân bám biển",
+     "kinh tế biển",
+     "bảo vệ chủ quyền biển đảo",
+     "tr.138"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ của việc khai thác nguồn lợi thuỷ sản (trang một trăm ba mươi chín)",
+    "loi_giai_thich_thai_son": "Thầy giảng nhiệm vụ khai thác nguồn lợi thuỷ sản nhé. Ngư dân phải tuân thủ đúng quy định về vùng, biện pháp, ngư cụ khai thác và kích cỡ loài thuỷ sản; bảo đảm an toàn cho người và tàu cá; phòng, chống thiên tai và cứu nạn khi gặp người, tàu bị nạn; tham gia cứu hộ, bảo vệ chủ quyền, an ninh, trật tự; tố giác hành vi vi phạm pháp luật về thuỷ sản; treo cờ Tổ quốc trên tàu cá khi khai thác, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ",
+     "tuân thủ quy định",
+     "vùng khai thác",
+     "biện pháp khai thác",
+     "ngư cụ",
+     "kích cỡ loài",
+     "an toàn",
+     "tàu cá",
+     "phòng, chống thiên tai",
+     "cứu nạn",
+     "cứu hộ",
+     "bảo vệ chủ quyền",
+     "an ninh",
+     "trật tự",
+     "tố giác",
+     "vi phạm pháp luật",
+     "treo cờ Tổ quốc",
+     "tr.139"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Lưới kéo và lưới rê (trang một trăm bốn mươi và một trăm bốn mươi mốt)",
+    "loi_giai_thich_thai_son": "Thầy giảng hai biện pháp đầu nhé. Lưới kéo là phương pháp khai thác chủ động, kéo lưới di chuyển trong nước, lọc nước để bắt thuỷ sản; hiệu quả cao, đánh bắt được nhiều loại cá nhưng gây ảnh hưởng môi trường và chi phí cao. Lưới rê là phương pháp thụ động, thả lưới cố định chặn ngang đường di chuyển của thuỷ sản, thuỷ sản bơi qua sẽ vướng vào lưới và bị giữ lại; ít ảnh hưởng môi trường, chi phí thấp, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "lưới kéo",
+     "lưới rê",
+     "phương pháp chủ động",
+     "phương pháp thụ động",
+     "kéo lưới di chuyển",
+     "lọc nước",
+     "thả lưới cố định",
+     "chặn ngang đường di chuyển",
+     "vướng vào lưới",
+     "hiệu quả cao",
+     "ảnh hưởng môi trường",
+     "chi phí",
+     "tr.140",
+     "tr.141"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Lưới vây và câu (trang một trăm bốn mươi hai)",
+    "loi_giai_thich_thai_son": "Thầy giảng hai biện pháp sau nhé. Lưới vây là phương pháp khai thác chủ động, lọc nước để bắt thuỷ sản; dùng nguồn sáng nhân tạo để tập trung đàn thuỷ sản, vì nhiều loài kiếm ăn vào ban đêm, ánh sáng thu hút sinh vật phù du và cá nhỏ, cá lớn kéo đến kiếm ăn, nhờ đó vây bắt thuận lợi. Câu là hình thức khai thác có tính chọn lọc cao, không tàn phá nguồn lợi và môi trường, ngư cụ đơn giản, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "lưới vây",
+     "câu",
+     "phương pháp chủ động",
+     "lọc nước",
+     "nguồn sáng nhân tạo",
+     "tập trung đàn thuỷ sản",
+     "tập tính kiếm ăn",
+     "ban đêm",
+     "sinh vật phù du",
+     "cá nhỏ",
+     "cá lớn",
+     "tính chọn lọc cao",
+     "ngư cụ đơn giản",
+     "tr.142"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Luyện tập và Vận dụng (trang một trăm bốn mươi hai)",
+    "loi_giai_thich_thai_son": "Thầy giảng phần luyện tập và vận dụng của bài hai mươi bảy nhé. Luyện tập trang một trăm bốn mươi hai: trình bày ý nghĩa, nhiệm vụ của việc khai thác nguồn lợi thuỷ sản, liên hệ thực tiễn ở địa phương em; mô tả một số biện pháp phổ biến trong khai thác nguồn lợi thuỷ sản. Vận dụng: đề xuất biện pháp khai thác kết hợp với bảo vệ môi trường phù hợp với thực tiễn của địa phương em ở Mang Thít, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "luyện tập",
+     "vận dụng",
+     "ý nghĩa",
+     "nhiệm vụ",
+     "khai thác nguồn lợi thuỷ sản",
+     "liên hệ thực tiễn",
+     "địa phương",
+     "biện pháp phổ biến",
+     "bảo vệ môi trường",
+     "Mang Thít",
+     "tr.142"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình hai mươi bảy chấm hai: Ý nghĩa của việc khai thác nguồn lợi thuỷ sản (trang một trăm ba mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi bảy chấm hai cùng em nhé. Sơ đồ vẽ bốn ý nghĩa của việc khai thác nguồn lợi thuỷ sản quanh ô giữa: tạo công ăn việc làm, nâng cao thu nhập; đáp ứng nguồn thực phẩm cho nhu cầu tiêu dùng trong nước và xuất khẩu; cung cấp nguồn nguyên liệu, góp phần thúc đẩy công nghiệp chế biến phát triển; giúp ngư dân bám biển, vừa phát triển kinh tế biển vừa gắn với bảo vệ chủ quyền biển đảo, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 27.2",
+     "ý nghĩa",
+     "khai thác nguồn lợi thuỷ sản",
+     "tạo công ăn việc làm",
+     "nâng cao thu nhập",
+     "nguồn thực phẩm",
+     "tiêu dùng trong nước",
+     "xuất khẩu",
+     "nguồn nguyên liệu",
+     "công nghiệp chế biến",
+     "ngư dân bám biển",
+     "kinh tế biển",
+     "bảo vệ chủ quyền biển đảo",
+     "tr.138"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình hai mươi bảy chấm hai bản câm: Bốn ô trống khoanh số đỏ một, hai, ba, bốn để điền bốn ý nghĩa (trang một trăm ba mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi bảy chấm hai bản câm cùng em nhé. Sơ đồ vẽ ô giữa ghi khai thác nguồn lợi thuỷ sản, xung quanh có bốn ô trống khoanh số đỏ một, hai, ba, bốn để em điền bốn ý nghĩa của việc khai thác nguồn lợi thuỷ sản. Em hãy nhớ đúng thứ tự bốn ý: tạo việc làm, đáp ứng thực phẩm, cung cấp nguyên liệu, giúp ngư dân bám biển và bảo vệ chủ quyền biển đảo, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 27.2",
+     "bản câm",
+     "ô trống",
+     "khoanh số đỏ",
+     "bốn ý nghĩa",
+     "tạo việc làm",
+     "đáp ứng thực phẩm",
+     "cung cấp nguyên liệu",
+     "ngư dân bám biển",
+     "bảo vệ chủ quyền biển đảo",
+     "tr.138"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình hai mươi bảy chấm ba: Treo cờ Tổ quốc trên tàu khi khai thác thuỷ sản",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi bảy chấm ba cùng em nhé. Ảnh chụp nhiều tàu cá đang neo đậu ở bến, trên mỗi tàu đều treo cờ Tổ quốc tung bay, cờ đỏ sao vàng nổi bật giữa những lá cờ hiệu nhiều màu. Treo cờ Tổ quốc trên tàu cá khi khai thác thuỷ sản là nghĩa vụ của ngư dân, thể hiện chủ quyền và niềm tự hào dân tộc, cùng trách nhiệm bảo vệ an ninh, trật tự trên vùng biển quê hương, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 27.3",
+     "treo cờ Tổ quốc",
+     "tàu cá",
+     "neo đậu",
+     "cờ đỏ sao vàng",
+     "cờ hiệu",
+     "nghĩa vụ",
+     "ngư dân",
+     "chủ quyền",
+     "tự hào dân tộc",
+     "an ninh",
+     "trật tự",
+     "vùng biển"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình hai mươi bảy chấm một: Tàu cá khai thác thuỷ sản trên biển (trang một trăm ba mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi bảy chấm một cùng em nhé. Ảnh chụp nhiều tàu cá đang khai thác thuỷ sản trên biển, sóng vỗ trắng xoá quanh mạn tàu, những chiếc tàu sơn nhiều màu nổi bật giữa biển xanh. Hình ảnh cho em thấy nghề khai thác thuỷ sản nhộn nhịp và vất vả, ngư dân bám biển ngày đêm để mang về nguồn thực phẩm và thu nhập cho gia đình, đồng thời khẳng định chủ quyền biển đảo của Tổ quốc, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 27.1",
+     "tàu cá",
+     "khai thác thuỷ sản",
+     "biển",
+     "sóng",
+     "mạn tàu",
+     "nghề khai thác",
+     "ngư dân bám biển",
+     "nguồn thực phẩm",
+     "thu nhập",
+     "chủ quyền biển đảo",
+     "tr.138"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn nhầm lưới kéo với lưới rê khi làm bài. Em nhớ chắc: lưới kéo là phương pháp chủ động, kéo lưới di chuyển trong nước, lọc nước để bắt thuỷ sản, hiệu quả cao nhưng gây ảnh hưởng môi trường và chi phí cao. Lưới rê là phương pháp thụ động, thả lưới cố định chặn ngang đường di chuyển của thuỷ sản, cá vướng vào lưới mới bị giữ lại, ít ảnh hưởng môi trường, chi phí thấp, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy lưới kéo",
+     "bẫy lưới rê",
+     "phương pháp chủ động",
+     "phương pháp thụ động",
+     "kéo lưới di chuyển",
+     "lọc nước",
+     "thả lưới cố định",
+     "chặn ngang đường di chuyển",
+     "vướng vào lưới",
+     "hiệu quả cao",
+     "ảnh hưởng môi trường",
+     "chi phí thấp",
+     "tr.140",
+     "tr.141"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn nhầm câu có mồi với câu không có mồi khi làm bài. Em nhớ chắc: câu có mồi là dùng mồi móc vào lưỡi câu, đưa đến gần khu vực có cá, cá ăn mồi sẽ mắc câu. Câu không có mồi là dùng dây câu có mật độ lưỡi cao và sắc, thả chặn ngang đường di chuyển của cá, cá đi qua vùng thả câu sẽ bị mắc vào lưỡi câu, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy câu có mồi",
+     "bẫy câu không có mồi",
+     "mồi móc vào lưỡi câu",
+     "cá ăn mồi",
+     "mắc câu",
+     "dây câu",
+     "mật độ lưỡi cao",
+     "thả chặn ngang",
+     "đường di chuyển",
+     "tr.142"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn tưởng tình trạng thuỷ sản lúc bắt không nói lên điều gì khi làm bài. Em nhớ chắc: cá còn sống, khoẻ mạnh cho thấy môi trường nước đủ ô xy, thức ăn, vị trí thả lưới gần đó có khả năng cao thu được nhiều cá; cá đã chết hoặc kém tươi cho thấy vị trí đó có thể không phù hợp để thả lưới lần sau, em cần căn cứ vào đó để chọn vị trí mới, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy tình trạng thuỷ sản",
+     "cá còn sống",
+     "cá đã chết",
+     "độ tươi",
+     "môi trường nước",
+     "ô xy",
+     "thức ăn",
+     "vị trí thả lưới",
+     "thu được nhiều cá",
+     "tr.140"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ khai thác nguồn lợi thuỷ sản ở Mang Thít nhé. Dọc sông Cổ Chiên và sông Hậu, nhiều hộ đánh bắt cá tra, cá rô phi bằng lưới và câu, chọn lưới có mắt phù hợp để tránh bắt cá non, không dùng chích điện hay thuốc nổ. Nhiều hộ còn câu cá rô phi buổi chiều mỗi ngày, vừa có thực phẩm cho gia đình, vừa giữ nguồn lợi thuỷ sản bền vững quê hương, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "địa phương",
+     "Mang Thít",
+     "sông Cổ Chiên",
+     "sông Hậu",
+     "cá tra",
+     "cá rô phi",
+     "lưới",
+     "câu",
+     "mắt lưới phù hợp",
+     "cá non",
+     "chích điện",
+     "thuốc nổ",
+     "thực phẩm",
+     "nguồn lợi thuỷ sản bền vững",
+     "tr.142"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ khai thác gắn với bảo vệ môi trường ở Mang Thít nhé. Em hãy cùng bạn vận động người dân dùng lưới có mắt phù hợp, ưu tiên câu cá và lặn bắt, không dùng phương pháp tận diệt như xung điện, thuốc nổ; không xả rác, chất thải độc hại xuống sông, trồng cây ven bờ để giữ môi trường sống, thả cá giống xuống sông mỗi năm để nguồn lợi thuỷ sản quê hương luôn dồi dào, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "bảo vệ môi trường",
+     "Mang Thít",
+     "vận động",
+     "mắt lưới phù hợp",
+     "câu cá",
+     "lặn bắt",
+     "phương pháp tận diệt",
+     "xung điện",
+     "thuốc nổ",
+     "không xả rác",
+     "chất thải độc hại",
+     "trồng cây ven bờ",
+     "thả cá giống",
+     "nguồn lợi thuỷ sản",
+     "tr.142"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN12_B27_PX1",
+    "nhan_dinh": "Khai thác nguồn lợi thuỷ sản có bốn ý nghĩa: tạo công ăn việc làm, nâng cao thu nhập cho người lao động; đáp ứng nguồn thực phẩm cho nhu cầu tiêu dùng trong nước và xuất khẩu; cung cấp nguồn nguyên liệu, góp phần thúc đẩy các ngành công nghiệp chế biến phát triển; giúp ngư dân bám biển, vừa phát triển kinh tế biển vừa gắn với bảo vệ chủ quyền biển đảo.",
+    "giai_thich_chuan": "Đúng em nhé. Bốn ý nghĩa là tạo việc làm, nâng cao thu nhập; đáp ứng thực phẩm trong nước và xuất khẩu; cung cấp nguyên liệu cho chế biến; giúp ngư dân bám biển và bảo vệ chủ quyền biển đảo, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "bốn ý nghĩa",
+     "tạo công ăn việc làm",
+     "nâng cao thu nhập",
+     "nguồn thực phẩm",
+     "tiêu dùng trong nước",
+     "xuất khẩu",
+     "nguồn nguyên liệu",
+     "công nghiệp chế biến",
+     "ngư dân bám biển",
+     "kinh tế biển",
+     "bảo vệ chủ quyền biển đảo",
+     "Hình 27.2",
+     "tr.138"
+    ]
+   },
+   {
+    "id": "CNNN12_B27_PX2",
+    "nhan_dinh": "Nhiệm vụ khai thác nguồn lợi thuỷ sản chỉ là tuân thủ đúng quy định về vùng khai thác, không cần bảo đảm an toàn cho người, tàu cá hay treo cờ Tổ quốc trên tàu cá khi khai thác.",
+    "giai_thich_chuan": "Sai em nhé. Nhiệm vụ còn gồm bảo đảm an toàn cho người, tàu cá; phòng, chống thiên tai, cứu nạn; tham gia cứu hộ, bảo vệ chủ quyền; tố giác vi phạm và treo cờ Tổ quốc trên tàu, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "nhiệm vụ",
+     "tuân thủ quy định",
+     "vùng khai thác",
+     "bảo đảm an toàn",
+     "tàu cá",
+     "phòng, chống thiên tai",
+     "cứu nạn",
+     "cứu hộ",
+     "bảo vệ chủ quyền",
+     "tố giác vi phạm",
+     "treo cờ Tổ quốc",
+     "tr.139"
+    ]
+   },
+   {
+    "id": "CNNN12_B27_PX3",
+    "nhan_dinh": "Lưới kéo là phương pháp khai thác chủ động, kéo lưới di chuyển trong nước, lọc nước để bắt thuỷ sản; lưới rê là phương pháp thụ động, thả lưới cố định chặn ngang đường di chuyển của thuỷ sản, thuỷ sản bơi qua sẽ vướng vào lưới và bị giữ lại.",
+    "giai_thich_chuan": "Đúng em nhé. Lưới kéo chủ động kéo lưới di chuyển, lọc nước bắt thuỷ sản, hiệu quả cao; lưới rê thụ động thả lưới cố định chặn ngang đường di chuyển, cá vướng vào lưới mới bị giữ lại, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "lưới kéo",
+     "lưới rê",
+     "phương pháp chủ động",
+     "phương pháp thụ động",
+     "kéo lưới di chuyển",
+     "lọc nước",
+     "thả lưới cố định",
+     "chặn ngang đường di chuyển",
+     "vướng vào lưới",
+     "tr.140",
+     "tr.141"
+    ]
+   },
+   {
+    "id": "CNNN12_B27_PX4",
+    "nhan_dinh": "Câu không có mồi là dùng mồi móc vào lưỡi câu, đưa đến gần khu vực có cá, cá ăn mồi sẽ mắc câu; còn câu có mồi là dùng dây câu có mật độ lưỡi cao thả chặn ngang đường di chuyển của cá.",
+    "giai_thich_chuan": "Sai em nhé. Câu có mồi dùng mồi móc vào lưỡi câu để dụ cá; câu không có mồi dùng dây câu mật độ lưỡi cao, thả chặn ngang đường di chuyển, cá đi qua sẽ mắc vào lưỡi câu, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "câu có mồi",
+     "câu không có mồi",
+     "mồi móc vào lưỡi câu",
+     "dụ cá",
+     "dây câu",
+     "mật độ lưỡi cao",
+     "thả chặn ngang",
+     "đường di chuyển",
+     "mắc vào lưỡi câu",
+     "tr.142"
+    ]
+   },
+   {
+    "id": "CNNN12_B27_PX5",
+    "nhan_dinh": "Ngư dân phải treo cờ Tổ quốc trên tàu cá khi thực hiện hoạt động khai thác, tham gia cứu hộ, bảo vệ chủ quyền, an ninh, trật tự trên vùng khai thác và tố giác hành vi vi phạm pháp luật về thuỷ sản.",
+    "giai_thich_chuan": "Đúng em nhé. Treo cờ Tổ quốc trên tàu cá là nghĩa vụ của ngư dân; ngư dân còn phải cứu nạn, cứu hộ, bảo vệ chủ quyền, an ninh, trật tự và tố giác vi phạm pháp luật về thuỷ sản, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "treo cờ Tổ quốc",
+     "tàu cá",
+     "nghĩa vụ",
+     "ngư dân",
+     "cứu nạn",
+     "cứu hộ",
+     "bảo vệ chủ quyền",
+     "an ninh",
+     "trật tự",
+     "tố giác vi phạm",
+     "pháp luật về thuỷ sản",
+     "Hình 27.3",
+     "tr.139"
+    ]
+   },
+   {
+    "id": "CNNN12_B27_PX6",
+    "nhan_dinh": "Sử dụng nguồn sáng nhân tạo khi vây bắt làm đàn thuỷ sản sợ hãi bỏ chạy nên ngư dân không thể tập trung chúng đến vị trí thuận lợi để vây bắt.",
+    "giai_thich_chuan": "Sai em nhé. Nguồn sáng nhân tạo thu hút tập tính kiếm ăn, ánh sáng thu hút sinh vật phù du và cá nhỏ, cá lớn kéo đến kiếm ăn, nhờ đó ngư dân tập trung đàn thuỷ sản để vây bắt, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "nguồn sáng nhân tạo",
+     "tập tính kiếm ăn",
+     "sinh vật phù du",
+     "cá nhỏ",
+     "cá lớn",
+     "tập trung đàn thuỷ sản",
+     "vây bắt",
+     "lưới vây",
+     "tr.142"
+    ]
+   }
+  ]
+ }
+}
