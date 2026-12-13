@@ -7501,3 +7501,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 406,12 giây theo ffprobe, pack 1.624.845 byte MD5 d6f4228cd033a9af10c9501dd3fd1c67. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (career paths/sentence stress/rhythm/three-word phrasal verbs/live up to/put up with/keep up with/take into account/obsolete/barista/content creators/data protection...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,05 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit09/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT09_MAY.zip — 1.540.097 byte, MD5 4875eb34941545b71f8719e52f428cd3.
 - Nhờ Đạo diễn nghiệm thu ANH12_UNIT09. Bài tiếp theo: Tiếng Anh 12 Unit 10.
+
+## Đạo diễn nghiệm thu ANH12_UNIT09 — ĐẠT trọn (ca canh 00:12 ngày 14/12/2026)
+
+- ANH12_UNIT09: **ĐẠT trọn 80/176.** JSON 10.889 byte MD5 3b81003d2c870e59c5aaacae03c55871 + ZIP Release 1.540.097 byte MD5 4875eb34941545b71f8719e52f428cd3 khớp khai; pack 1.624.845 byte MD5 d6f4228cd033a9af10c9501dd3fd1c67, 406,12 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 49–57 từ, tóm tắt 57 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 94/170 trọn + JSON KTPL11_B08 chờ pack, Mây 80/176, Nắng 80/172, Mưa 78/166. Tổng hoàn chỉnh 511/848. Mây làm tiếp Tiếng Anh 12 Unit 10 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
