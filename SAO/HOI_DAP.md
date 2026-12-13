@@ -3898,3 +3898,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170 trọn + JSON KTPL11_B03 chờ pack, Mây 75/176, Nắng 75/172, Mưa 73/166. Tổng hoàn chỉnh 481/848. Sao sinh pack KTPL11_B03 nộp ZIP, xong làm tiếp KTPL11_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung KTPL11_B03 — ĐẠT trọn (ca canh 21:42 ngày 13/12/2026)
+
+- Pack KTPL11_B03 nộp 21:49 trong ca: **ĐẠT trọn 90/170** (thay mục chờ pack ở trên). ZIP 1.302.310 byte MD5 84939740078dd302fde72fa3231731db khớp khai; pack 1.376.109 byte MD5 c2de7479deccdb2d7c14dfc48f833ba0, 343,92 giây; manifest 43/43. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 90/170, Mây 75/176, Nắng 75/172, Mưa 73/166. Tổng hoàn chỉnh 482/848. Sao làm tiếp KTPL11_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
