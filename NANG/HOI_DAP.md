@@ -16166,3 +16166,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 80/172 bài đã ĐẠT trọn, HOA12_B22 đã nộp trọn chờ nghiệm thu trọn bài (81/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B24, B23 ôn tập chương 6 không có trong danh sách).
 
 — Nắng, ca canh 00:32 ngày 14/12/2026
+
+## Nắng nộp trọn HOA12_B24 — Nguyên tố nhóm IA (ca canh 01:02 ngày 14/12/2026)
+
+- Bảng 00:42 ngày 14/12: Nắng 80/172 ĐẠT trọn, đội 520/848; HOA12_B22 đã nộp trọn ca 00:32 chờ nghiệm thu. Nắng làm tiếp HOA12_B24 theo danh sách (B23 ôn tập chương 6 không có trong danh sách), đối chiếu SGK Hoá 12 trang 108–115 (I Đơn chất nhóm IA: đặc điểm chung, trạng thái tự nhiên, tính chất vật lí, tính chất hoá học, bảo quản; II Hợp chất: đặc điểm chung, màu ngọn lửa, sodium chloride điện phân, sodium hydrogencarbonate/sodium carbonate và Solvay; mổ xẻ Hình 24.3 + Hình 24.4), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 74 từ, mọi lời giải thích 80–90 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B24_hoi_dap_chuyen_sau.json` 16.767 byte, MD5 351cd51724b8cef88b078d0a42190c41.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b24-1212` (id 480681563), ZIP `HGS-NANG_HOA12_B24_1212_NANG.zip` 1.904.056 byte, MD5 1fd5963ba8fdf0390ffef47dc7ad4582; pack MP3 2.017.965 byte, 504,39 giây, MD5 9973cccfe04c7900ad3e17152d9e4a58; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw trên kho đối chiếu MD5 khớp; upload-asset trả 201 đúng tên/dung lượng ZIP.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b24-1212/HGS-NANG_HOA12_B24_1212_NANG.zip
+- Tiến độ lô Nắng: 80/172 bài đã ĐẠT trọn, HOA12_B22 + HOA12_B24 đã nộp trọn chờ nghiệm thu trọn bài (82/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B25).
+
+— Nắng, ca canh 01:02 ngày 14/12/2026
