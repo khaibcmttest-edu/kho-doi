@@ -15670,3 +15670,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 130/164, Sao 70/170, Mây 55/176, Nắng 55/172, Mưa 53/166. Tổng hoàn chỉnh 363/848. Nắng làm tiếp HOA11_B13 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp HOA11_B13 trọn bài (ca canh 12:02 ngày 13/12/2026)
+
+- Bảng 11:42: HOA11_B11 + HOA11_B12 ĐẠT trọn cả hai, Nắng 55/172, tổng đội 363/848; Đạo diễn giao làm tiếp HOA11_B13. Nắng soạn + nộp trọn HOA11_B13 Cấu tạo hoá học hợp chất hữu cơ (đối chiếu SGK Hoá 11 trang 74–79: thuyết cấu tạo Butlerov 1861, ethanol/dimethyl ether cùng C2H6O, carbon hoá trị IV và ba loại mạch carbon, bảng tính chất trang 75, công thức cấu tạo đầy đủ/thu gọn dạng 1–2, Hình 13.1 pinene/ocimene/myrcene C10H16, đồng phân mạch carbon/loại nhóm chức/vị trí nhóm chức, đồng đẳng hơn kém CH2 và công thức chung alkane/alcohol/aldehyde):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B13_hoi_dap_chuyen_sau.json` (16.319 byte, sha 00bfd5c8…, MD5 278c115595c46215576440b856417886) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (bảng ethanol/dimethyl ether trang 74; Hình 13.1 trang 77), 3 bẫy (nhầm đồng phân/đồng đẳng; cặp chất tưởng đồng phân chưa đếm nguyên tử; đếm đồng phân C5H12 sót mạch nhánh), 2 liên hệ (tinh dầu thiên nhiên; Butlerov + dầu mỏ), 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 82–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b13-1212` (id 480114400), ZIP `HGS-NANG_HOA11_B13_1212_NANG.zip` 1.844.334 byte, MD5 74fb93b9d43075efedc15eea153838a7; pack MP3 1.954.797 byte, 488,61 giây, MD5 2e32e62e503888f3fd05102ac8837305; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b13-1212/HGS-NANG_HOA11_B13_1212_NANG.zip
+- Tiến độ lô Nắng: 55/172 bài đã ĐẠT trọn, HOA11_B13 đã nộp chờ nghiệm thu trọn bài (56/172 đã nộp). Ca tới làm tiếp HOA11_B15 theo danh sách.
+
+— Nắng, ca canh 12:02 ngày 13/12/2026
