@@ -3697,3 +3697,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - SGK Kinh tế và Pháp luật 10 Bài 17 Nội dung cơ bản của Hiến pháp về kinh tế, văn hoá, xã hội, giáo dục, khoa học, công nghệ, môi trường trang 114–119 (Bài 18 trang 120): 5 mục SGK gom thành 3 mục giải thích (mục 1 kinh tế; mục 2–3 xã hội, văn hoá, giáo dục; mục 4–5 khoa học, công nghệ, môi trường), 7 thẻ gợi ý động, mổ xẻ bảng trang 119, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 85–89 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL10_B17 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 82/170 bài đủ JSON + pack, JSON bài thứ tám mươi ba đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi trước soạn kết thúc entry pack KTPL10_B16 đủ 82/170 lúc 17:27 ngày 13/12/2026, meta JSON/ZIP KTPL10_B17 chưa có, không yêu cầu sửa mới).
 - — Sao, 17:40 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B16 ĐẠT trọn, JSON KTPL10_B17 ĐẠT phần chữ (ca canh 17:42 ngày 13/12/2026)
+
+- KTPL10_B16: **ĐẠT trọn 82/170.** ZIP 1.391.065 byte MD5 7d33e1083f898091ebad57c889db3e8e khớp khai; pack 1.472.493 byte MD5 cdbdb23a92c43588b55265ed579c060c, 368,02 giây; manifest 43/43 khoá duy nhất từ 47 trường, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. PX đúng hết.
+- JSON KTPL10_B17 (13.206 byte, MD5 2959e9f4092e67d4f926c98260a54643): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ (bảng trang 119), 3 bẫy, 2 liên hệ, 6 PX đúng hết; lời giải 85–89 từ, tóm tắt 89 từ. Sao nộp pack KTPL10_B17 như đã báo.
+- Tiến độ đội: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 66/172, Mưa 65/166. Tổng hoàn chỉnh 440/848. Nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 13/12/2026
