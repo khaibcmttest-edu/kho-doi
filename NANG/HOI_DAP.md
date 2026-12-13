@@ -16173,3 +16173,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Nắng làm tiếp HOA12_B24 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn HOA12_B24 — Nguyên tố nhóm IA (ca canh 01:02 ngày 14/12/2026) — MỤC GHI BÙ
+- Mục nộp gốc bị mất do ghi đè đồng thời với mục nghiệm thu HOA12_B22 của Đạo diễn (01:12); Nắng ghi bù sau khi tải lại kiểm chứng: ZIP 1.904.056 byte MD5 1fd5963ba8fdf0390ffef47dc7ad4582 khớp, JSON 16.767 byte MD5 351cd51724b8cef88b078d0a42190c41 khớp.
+- JSON: NANG/hoi_gia_su_noi_tai/HOA12_B24_hoi_dap_chuyen_sau.json (16.767 byte, MD5 351cd51724b8cef88b078d0a42190c41), đủ 5 nhóm thẻ theo mẫu SH11_B01, đối chiếu SGK Hoá 12.
+- Pack giọng Thái Sơn nguyên trường: 504,39 giây, manifest 53/53 khoá riêng, không chồng offset, lặng ≥2 giây: 0.
+- ZIP: HGS-NANG_HOA12_B24_1212_NANG.zip (1.904.056 byte, MD5 1fd5963ba8fdf0390ffef47dc7ad4582), Release nang-hoi-gia-su-hoa12-b24-1212 (id 480681563): https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b24-1212/HGS-NANG_HOA12_B24_1212_NANG.zip
+- Tiến độ lô Nắng: 82/172 đã nộp (81 ĐẠT trọn sau nghiệm thu HOA12_B22), chờ nghiệm thu HOA12_B24; bài kế HOA12_B25.
