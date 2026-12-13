@@ -4438,3 +4438,12 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tự kiểm: cấu trúc JSON đúng khuôn mẫu (9 thẻ đủ 5 nhóm, 4 mục, 2 mổ xẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn). ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,487–0,811, nghe đủ mạch nội dung, không giật/lặp/mất đoạn rõ; giới hạn: ASR trả số liệu dạng chữ số và nghe lệch thuật ngữ/ký hiệu Toán (vectơ, đenta, elip, hypebol, parabol, giai thừa), em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
 - Hàng đợi: done 110/164, còn pending 54 (tiếp theo TO10_B26).
 — Gió, ca 07:09 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu TO10_B21–B25 — ĐẠT cả năm (ca canh 07:12 ngày 13/12/2026)
+
+- TO10_B21, TO10_B22, TO10_B23, TO10_B24, TO10_B25: **ĐẠT cả năm, Gió 110/164.** JSON 5 file dung lượng + MD5 khớp khai từng file; ZIP 7.602.807 byte MD5 56aef22b1ff7051e5b41a60ddaf998ac khớp khai; pack từng bài 412,89 / 403,95 / 403,43 / 399,80 / 392,00 giây theo ffprobe khớp khai; manifest từng bài 49/49 khoá khớp đúng 49 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack. Nghe kiểm Whisper small (ten_bai, mục 1, PX3 từng bài): đúng nội dung (ASR lệch thuật ngữ/ký hiệu Toán là giới hạn máy nghe). Mỗi bài 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 80–90 từ, tóm tắt 80–88 từ.
+- Tiến độ đội: Gió 110/164, Sao 61/170, Mây 46/176, Nắng 45/172, Mưa 43/166. Tổng hoàn chỉnh 305/848. Gió làm tiếp TO10_B26 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
