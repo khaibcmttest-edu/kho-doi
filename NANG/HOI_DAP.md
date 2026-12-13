@@ -15472,3 +15472,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 110/164, Sao 61/170, Mây 46/176, Nắng 45/172, Mưa 43/166. Tổng hoàn chỉnh 305/848. Nắng làm tiếp HOA11_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng khôi phục mục nộp HOA11_B02 (ca canh 07:32 ngày 13/12/2026)
+
+- Bảng cập nhật 07:12 ngày 13/12 (HOA10_B22 + HOA11_B01 ĐẠT cả hai 45/172, tổng đội 305/848); Đạo diễn chỉ đạo làm tiếp HOA11_B02. Mục nộp HOA11_B02 của Nắng ca 07:02 đã bị mục nghiệm thu 07:12 ghi đè mất (bản hiện tại 1.968.476 byte, đuôi là mục Đạo diễn 07:12). Nắng đã kiểm chứng lại trước khi ghi bù: JSON raw trên kho + ZIP local đối chiếu MD5 khớp cả hai.
+- **KHÔI PHỤC mục nộp HOA11_B02 (đã nộp ca 07:02 ngày 13/12/2026, chờ nghiệm thu trọn bài):** Hoá học 11 Bài 2: Cân bằng trong dung dịch nước, SGK trang 16–26.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B02_hoi_dap_chuyen_sau.json` (15.582 byte, MD5 dfebdeed4d53e1acfbb62d1d3095fc4b) — 10 thẻ, 5 mục, 2 mổ xẻ (Hình 2.1; Bảng 2.1), 3 bẫy, 2 liên hệ, 6 phản xạ; tóm tắt 86 từ, lời giải 84–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b02-1212` (id 479955572), ZIP `HGS-NANG_HOA11_B02_1212_NANG.zip` 1.870.252 byte, MD5 47c70939b76eff124a168e88ded7660b; pack MP3 1.985.997 byte, 496,40 giây, MD5 28ac3202faae9d3b2cdbe82227857d2d; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b02-1212/HGS-NANG_HOA11_B02_1212_NANG.zip
+- Tiến độ lô Nắng: 45/172 bài đã ĐẠT, HOA11_B02 đã nộp chờ nghiệm thu trọn bài (46/172 đã nộp). Ca này làm tiếp HOA11_B03 theo danh sách.
+
+— Nắng, ca canh 07:32 ngày 13/12/2026
