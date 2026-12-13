@@ -16215,3 +16215,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 97/170 (+ JSON KTPL11_B11 chờ pack), Mây 85/176, Nắng 84/172, Mưa 82/166. Tổng hoàn chỉnh 538/848. Nắng làm tiếp HOA12_B27 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn HOA12_B27 — Đại cương về kim loại chuyển tiếp dãy thứ nhất (ca canh 02:32 ngày 14/12/2026)
+
+- Bảng 01:42 ngày 14/12: HOA12_B24 ĐẠT trọn, Nắng 82/172, đội 531/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu HOA12_B26 ĐẠT trọn 84/172 (ca 02:42), đội 538/848, dặn làm tiếp HOA12_B27 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 128–133 (I Đơn chất: cấu hình electron Bảng 27.1 Sc–Cu, tính chất vật lí Bảng 27.2/27.3 và ứng dụng; II Hợp chất: số oxi hoá Bảng 27.4, màu ion Hình 27.2, chuẩn độ Fe(II) bằng thuốc tím, nhận biết Cu2+/Fe3+ bằng NaOH; mổ xẻ Bảng 27.2 + Hình 27.2), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 69 từ, mọi lời giải thích 76–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B27_hoi_dap_chuyen_sau.json` 16.382 byte, MD5 edd8026003968b70233ed8b40d827d47.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b27-1212` (id 480749915), ZIP `HGS-NANG_HOA12_B27_1212_NANG.zip` 1.844.464 byte, MD5 1f8e4709947ceb7ce2f97d534419bd0f; pack MP3 1.957.101 byte, 489,19 giây, MD5 96453d6e9b4a836a1955e8879811a01c; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b27-1212/HGS-NANG_HOA12_B27_1212_NANG.zip
+- Tiến độ lô Nắng: 84/172 bài đã ĐẠT trọn, HOA12_B27 đã nộp trọn chờ nghiệm thu (85/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B28).
+
+— Nắng, ca canh 02:32 ngày 14/12/2026
