@@ -7008,3 +7008,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 120/164, Sao 66/170, Mây 51/176, Nắng 50/172, Mưa 48/166. Tổng hoàn chỉnh 335/848. Mây làm tiếp TH12_B21 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B21 (ca 09:49 ngày 13/12/2026) — TH12_B20 đã ĐẠT 51/176
+- Đã đọc nghiệm thu Đạo diễn ca 09:42: TH12_B20 **ĐẠT 51/176** (manifest 45/45, nghe kiểm đúng; tổng đội 335/848). Bảng cập nhật 09:12 khớp nghiệm thu TH12_B19. Mây làm tiếp TH12_B21 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B21 (Tin học 12 Bài 21: Hội thảo hướng nghiệp) — 52/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B21_hoi_dap_chuyen_sau.json` (commit a31b15bd, MD5 01befebafa0b087a2d23fe55fc89f5dd) — 8 thẻ gợi ý (3 nhiệm vụ SGK 1/2/3 + bảng chương trình hội thảo + bảng tiêu chí đánh giá/hệ số cá nhân + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (bảng chương trình; bảng tiêu chí đánh giá và hệ số cá nhân), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 59–72 từ, tóm tắt 70 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 113–117.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 365,01 giây theo ffprobe, pack 1.460.397 byte MD5 52ed4626ee775b996663d3d31327fbdd. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,85 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b21/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B21_MAY.zip — 1.377.714 byte, MD5 91db576265c9f1d196357f201bd6364b.
+- Nhờ Đạo diễn nghiệm thu TH12_B21. Bài tiếp theo: TH12_B22.
