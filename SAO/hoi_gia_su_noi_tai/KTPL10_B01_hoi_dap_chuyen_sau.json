@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL10_B01",
+  "ten_bai": "Bài 1: Các hoạt động kinh tế cơ bản trong đời sống xã hội",
+  "tom_tat_sgk": "Hoạt động kinh tế là tổng hợp hành vi cá nhân, doanh nghiệp, tổ chức trong sản xuất, phân phối, trao đổi, tiêu dùng hàng hoá, dịch vụ thoả mãn nhu cầu, tạo lợi nhuận em nhé. Nền kinh tế là chỉnh thể thống nhất ba hoạt động: sản xuất là gốc quyết định, phân phối, trao đổi là cầu nối, tiêu dùng là mục đích, động lực, quan hệ mật thiết, bảo đảm nền kinh tế vận động, phát triển trong đời sống xã hội.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Hoạt động sản xuất",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một hoạt động sản xuất giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Hoạt động phân phối – trao đổi",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai phân phối trao đổi giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Hoạt động tiêu dùng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục ba hoạt động tiêu dùng giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ hình ảnh sản xuất, chợ phiên, tranh tiêu dùng gạo",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ các hình ảnh trong bài giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Hoạt động sản xuất: tạo ra sản phẩm, quyết định các hoạt động khác",
+        "tu_khoa_mo_rong": [
+          "sản xuất tạo ra sản phẩm",
+          "yếu tố sản xuất",
+          "sản xuất quyết định phân phối tiêu dùng"
+        ],
+        "loi_giai_thich_thai_son": "Sản xuất là hoạt động con người sử dụng các yếu tố sản xuất để tạo ra sản phẩm đáp ứng nhu cầu đời sống xã hội em nhé. Sách minh hoạ bằng dây chuyền lắp ráp ô tô và người nông dân thu hoạch lúa trên ruộng bậc thang. Sản xuất là hoạt động cơ bản nhất, giữ vai trò gốc, quyết định phân phối, trao đổi và tiêu dùng. Không có sản phẩm được tạo ra thì không có gì để chia, để bán, để dùng."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Hoạt động phân phối – trao đổi: cầu nối sản xuất với tiêu dùng",
+        "tu_khoa_mo_rong": [
+          "phân phối cho sản xuất",
+          "phân phối cho tiêu dùng",
+          "cầu nối sản xuất tiêu dùng"
+        ],
+        "loi_giai_thich_thai_son": "Phân phối diễn ra hai giai đoạn em nhé. Phân phối cho sản xuất là phân chia yếu tố sản xuất cho các ngành, đơn vị để tạo sản phẩm, như công ty may phân công cắt vải, may, kiểm tra chất lượng. Phân phối cho tiêu dùng là chia kết quả sản xuất cho chủ thể liên quan: doanh nghiệp nhận lợi nhuận, người lao động nhận lương, Nhà nước thu thuế. Trao đổi là cầu nối đưa hàng hoá tới người tiêu dùng."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "3. Hoạt động tiêu dùng: mục đích, động lực của sản xuất",
+        "tu_khoa_mo_rong": [
+          "tiêu dùng thoả mãn nhu cầu",
+          "tiêu dùng mục đích sản xuất",
+          "đơn đặt hàng của xã hội"
+        ],
+        "loi_giai_thich_thai_son": "Tiêu dùng là hoạt động con người sử dụng hàng hoá, dịch vụ để thoả mãn nhu cầu sản xuất và sinh hoạt em nhé. Mẹ mua gạo nấu cơm cho gia đình là tiêu dùng sinh hoạt; quán cơm mua gạo nấu phục vụ khách là tiêu dùng cho sản xuất. Tiêu dùng là mục đích, động lực của sản xuất, là căn cứ xác định số lượng, cơ cấu, chất lượng, hình thức sản phẩm; hàng bán được thì sản xuất mở rộng, khó bán thì suy giảm."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình ảnh trang 7 đến 9: sản xuất ô tô, lúa; chợ phiên; tranh gạo",
+        "tu_khoa_mo_rong": [
+          "hình sản xuất ô tô ruộng lúa",
+          "chợ phiên Si Ma Cai Lào Cai",
+          "tranh gạo gia đình quán cơm"
+        ],
+        "loi_giai_thich_thai_son": "Ba nhóm hình kể trọn vòng kinh tế em nhé. Trang bảy, hình một dây chuyền sản xuất ô tô, hình hai thu hoạch lúa, đều tạo ra sản phẩm. Trang tám, chợ phiên xã Si Ma Cai, tỉnh Lào Cai sáng thứ Bảy: người dân bán lúa, gạo, ngô, lợn, gà và mua quần áo, đồ gia dụng, đó là trao đổi. Trang chín, hai tranh gạo cho thấy tiêu dùng sinh hoạt và tiêu dùng phục vụ sản xuất khác nhau ở mục đích."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy sản xuất chỉ là làm ra hàng hoá",
+          "sản phẩm hàng hoá dịch vụ",
+          "sản xuất gốc quyết định"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nghĩ sản xuất chỉ tạo hàng hoá hữu hình, còn dịch vụ thì không em nhé. Sách nói hoạt động kinh tế gồm sản xuất, phân phối, trao đổi, tiêu dùng hàng hoá, dịch vụ nhằm thoả mãn nhu cầu, tạo lợi nhuận hoặc giá trị vật chất. Sản xuất là gốc, quyết định các hoạt động còn lại, nhưng không có nghĩa sản xuất tách rời: sản phẩm không tiêu thụ được thì sản xuất cũng phải thu hẹp, điều chỉnh theo nhu cầu."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy phân phối chỉ là chia tiền lương",
+          "phân phối cho sản xuất tiêu dùng",
+          "lợi nhuận tiền lương thuế"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là thu hẹp phân phối thành chia tiền lương em nhé. Phân phối có hai giai đoạn: phân phối cho sản xuất, tức phân chia lao động, máy móc, nguyên vật liệu cho từng bộ phận, ngành; và phân phối cho tiêu dùng, tức chia kết quả cho doanh nghiệp thành lợi nhuận, người lao động thành tiền lương, Nhà nước thành thuế phục vụ hoạt động chung. Thiếu một giai đoạn, em sẽ giải thích sai vai trò cầu nối của phân phối, trao đổi."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tiêu dùng chỉ là mua sắm cá nhân",
+          "tiêu dùng sản xuất sinh hoạt",
+          "mục đích động lực sản xuất"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nghĩ tiêu dùng chỉ là mua sắm cho cá nhân, gia đình em nhé. Sách định nghĩa tiêu dùng thoả mãn cả nhu cầu sản xuất và sinh hoạt: quán cơm mua gạo nấu bán cho khách vẫn là tiêu dùng, nhưng phục vụ sản xuất. Đồng thời đừng đảo vai trò: sản xuất là gốc quyết định, tiêu dùng là mục đích, động lực, phân phối, trao đổi là cầu nối tác động cả hai phía. Nhớ đúng ba vai trò, em tránh mất điểm."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tiêu dùng xanh",
+          "sản xuất xanh tiết kiệm năng lượng",
+          "tiêu dùng nhựa rác thải"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, bài học gợi sản xuất xanh và tiêu dùng xanh em nhé. Doanh nghiệp tiết kiệm năng lượng, dùng điện mặt trời, tạo sản phẩm thân thiện môi trường sẽ giảm chi phí, tăng cạnh tranh. Ngược lại, tiêu dùng bao bì nhựa, túi ni lông, ống hút nhựa ngày càng nhiều làm rác thải tăng. Em chọn sản phẩm thiết yếu, chất lượng, an toàn, thân thiện môi trường, giá hợp lí, cổ động tiêu dùng xanh bằng sản phẩm truyền thông của mình."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ bán hàng trực tuyến",
+          "trao đổi mua bán trực tuyến",
+          "nguồn gốc xuất xứ trốn thuế"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, bán hàng trực tuyến thuộc hoạt động phân phối, trao đổi em nhé. Hình thức này không tốn thuê mặt bằng, nhiều nhân lực, giúp người bán có thu nhập, người mua tiện lợi. Nhưng cũng tiềm ẩn chờ đợi lâu, sản phẩm không đúng quảng cáo, trốn thuế, bán hàng không rõ nguồn gốc, xuất xứ. Khi mua sắm trực tuyến, em kiểm tra thông tin, nguồn gốc, giá cả, tránh hàng giả, hàng nhái gắn nhãn thương hiệu nổi tiếng."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL10_B01_PX1",
+        "nhan_dinh": "Hoạt động sản xuất là hoạt động cơ bản nhất, quyết định phân phối – trao đổi và tiêu dùng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "sản xuất quyết định"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách gọi sản xuất là gốc, quyết định."
+      },
+      {
+        "id": "KTPL10_B01_PX2",
+        "nhan_dinh": "Phân phối cho tiêu dùng là phân chia các yếu tố sản xuất cho các ngành, đơn vị sản xuất.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "phân phối cho sản xuất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đó là phân phối cho sản xuất."
+      },
+      {
+        "id": "KTPL10_B01_PX3",
+        "nhan_dinh": "Tiêu dùng là mục đích của sản xuất, ví như đơn đặt hàng của xã hội đối với sản xuất.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "đơn đặt hàng xã hội"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là vai trò sách nêu."
+      },
+      {
+        "id": "KTPL10_B01_PX4",
+        "nhan_dinh": "Quán cơm mua gạo nấu phục vụ khách hàng không phải là hoạt động tiêu dùng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "tiêu dùng cho sản xuất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đó là tiêu dùng cho sản xuất."
+      },
+      {
+        "id": "KTPL10_B01_PX5",
+        "nhan_dinh": "Phân phối – trao đổi là cầu nối sản xuất với tiêu dùng, tác động đến cả sản xuất và tiêu dùng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "cầu nối sản xuất tiêu dùng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là kết luận của bài."
+      },
+      {
+        "id": "KTPL10_B01_PX6",
+        "nhan_dinh": "Nền kinh tế chỉ gồm hoạt động sản xuất của các doanh nghiệp trong một quốc gia.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "sản xuất phân phối tiêu dùng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nền kinh tế gồm ba hoạt động cơ bản."
+      }
+    ]
+  }
+}
