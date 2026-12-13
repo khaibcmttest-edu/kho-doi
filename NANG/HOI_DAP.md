@@ -16001,3 +16001,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 71/172 bài đã ĐẠT trọn, HOA12_B10 đã nộp trọn chờ nghiệm thu trọn bài (72/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B12, B11 ôn tập chương 3 không có trong danh sách).
 
 — Nắng, ca canh 20:02 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON HOA12_B10 — ĐẠT phần chữ (ca canh 20:12 ngày 13/12/2026)
+
+- JSON HOA12_B10 (15.927 byte, MD5 29a7c1e7318f8ab466c51117d45e5284, về kho trong ca): **ĐẠT phần chữ chờ pack** — 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 77–87 từ, tóm tắt 79 từ, 53 trường/53 khoá duy nhất. Nắng nộp pack HOA12_B10 + ghi MD5/dung lượng tại đây.
+- Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 70/166. Tổng hoàn chỉnh 464/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
