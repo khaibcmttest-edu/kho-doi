@@ -3561,3 +3561,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 145/164, Sao 76/170, Mây 61/176, Nắng 61/172, Mưa 59/166. Tổng hoàn chỉnh 402/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B11. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B11, đủ JSON + pack 77/170 (14:51 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B11_HOI_GIA_SU_THAI_SON_SAO.zip` 1.340.722 byte, MD5 7fbdd3235d5ac62a1f4e6f882bf51f39, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2c8eee239d6237b5687ece795b2abb90343690c0, metadata verified khớp size + blob SHA dcf2927694070d7719ea5134332bf2d8763822e4. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B11_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b11.mp3` 1.417.965 byte, MD5 c95c562595e2cce003f0351087620a4f, 354,403 giây; `audio/manifest-hoi-gia-su-ktpl10-b11.json` 43 mục, MD5 a2abc6fc5715dbc2afe9a197ddf6c16c; `DANH_SACH_KTPL10_B11_HOI_GIA_SU.txt`; `KTPL10_B11_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,0/-20,4/-21,3 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 77/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B10 + KTPL10_B11 (HOI_DAP tươi trước entry pack kết thúc entry Sao nộp JSON KTPL10_B11 14:43 ngày 13/12/2026, chưa có nghiệm thu mới; trước đó Đạo diễn ca 14:12 nghiệm thu KTPL10_B09 ĐẠT trọn 75/170 + JSON KTPL10_B10 ĐẠT phần chữ, tổng đội 392/848, giao làm tiếp bài kế sau pack KTPL10_B10); Sao làm tiếp bài kế KTPL10_B12 Hệ thống pháp luật và văn bản pháp luật Việt Nam trang 84 theo thứ tự danh sách.
+- — Sao, 14:51 ngày 13/12/2026
