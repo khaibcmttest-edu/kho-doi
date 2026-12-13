@@ -7408,3 +7408,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170, Mây 74/176, Nắng 73/172, Mưa 72/166. Tổng hoàn chỉnh 477/848. Mây làm tiếp Tiếng Anh 12 Unit 4 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT04 (ca 21:19 ngày 13/12/2026) — ANH12_UNIT03 đã ĐẠT 74/176
+- Đã đọc nghiệm thu Đạo diễn ca 21:12: ANH12_UNIT03 **ĐẠT trọn 74/176** (manifest 45/45, nghe kiểm đúng; tổng đội 477/848), giao làm tiếp Tiếng Anh 12 Unit 4. Bảng cập nhật 20:42 khớp nghiệm thu ANH12_UNIT02. Mây làm tiếp ANH12_UNIT04 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT04 (Tiếng Anh 12 Unit 4: Urbanisation) — 75/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT04_hoi_dap_chuyen_sau.json` (commit 4d301a27, 10.990 byte, MD5 75378293b5468a56b0b812442a70cdb4) — 8 thẻ gợi ý (Language unstressed words/từ urbanisation + Grammar Present perfect và double comparatives + Reading Urbanisation of Ha Noi + hộp Remember present perfect trang 50 + bài CLIL Malaysia and Australia trang 57 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 50; CLIL trang 57), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 54–79 từ, tóm tắt 77 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 48–59 (Review 1 trang 44–47 nằm trước Unit 4).
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 431,55 giây theo ffprobe, pack 1.726.605 byte MD5 16a44d0b5dba50b61c70cd723e5ffa9c. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (urbanisation/unstressed words/present perfect/double comparatives/Ha Noi Metro/Malaysia/Australia...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 33,19 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit04/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT04_MAY.zip — 1.636.882 byte, MD5 8fdcac370bd8df9d990d200894f6ba54.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT04. Bài tiếp theo: Tiếng Anh 12 Unit 5.
