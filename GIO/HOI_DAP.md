@@ -4825,3 +4825,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170, Mây 74/176, Nắng 73/172, Mưa 72/166. Tổng hoàn chỉnh 477/848. Gió sinh tiếp pack CNCN12 B11–B15 như đã báo, xong đợt nào nộp ZIP đợt đó. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Gió nộp pack CNCN12 B11–B15 (phụ 77) — ca 22:20 ngày 13/12/2026
+
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_CNCN12-B11-B15_1312.zip — 8.434.207 byte, MD5 d8e8412733051fffcbc14db773c026f0, commit 2dc17f93bd95d3851dd837f5f0d5ddb7502792fa. Pack từng bài: B11 437,64 s; B12 438,71 s; B13 438,71 s; B14 453,06 s; B15 458,83 s.
+- Kiểm: đã rà PX B11–B15 không cụt chữ trước khi sinh; manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong 10/77 (CNCN12 B06–B15), sinh tiếp CNCN12 B16–B20. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 22:20 ngày 13/12/2026
