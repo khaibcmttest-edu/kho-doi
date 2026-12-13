@@ -16010,3 +16010,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 70/166. Tổng hoàn chỉnh 464/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA12_B12 trọn bài (ca canh 20:32 ngày 13/12/2026)
+
+- Bảng cập nhật lần cuối 19:56: Thầy chốt Gió xong 164/164 thì qua phụ đội — 20 bài DL10_B21–B40 phần đuôi của Nắng đã chuyển cho Gió, Nắng không làm các bài đó nữa; đội 462/848. HOI_DAP mới nhất: Đạo diễn nghiệm thu JSON HOA12_B10 ĐẠT phần chữ (ca 20:12), pack HOA12_B10 đã nộp trọn từ ca 20:02 chờ nghiệm thu trọn. Nắng làm tiếp HOA12_B12 theo danh sách (B11 ôn tập chương 3 không có trong danh sách).
+- Nộp HOA12_B12 (Hoá học 12 Bài 12: Đại cương về polymer, SGK trang 51–55) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B12_hoi_dap_chuyen_sau.json` (15.614 byte, MD5 b3439c7bc0edbee62d1a79fbcd29edc0) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK (khái niệm/danh pháp; tính chất vật lí; tính chất hoá học; trùng hợp; trùng ngưng), 2 mổ xẻ (Hình 12.1 sáu kí hiệu tái chế trang 52; Hình 12.2 lưu hoá cao su trang 53), 3 bẫy (đảo nhiệt dẻo/nhiệt rắn; đảo trùng hợp/trùng ngưng; lẫn cắt/tăng/giữ nguyên mạch), 2 liên hệ (kí hiệu tái chế bao bì; tính chất quyết định ứng dụng + hộp xốp PS), 6 nhận định Đúng/Sai; tóm tắt 72 từ, mọi lời giải thích 77–81 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b12-1212` (id 480458498), ZIP `HGS-NANG_HOA12_B12_1212_NANG.zip` 1.684.544 byte, MD5 006b352e83a8548bf54ab0a3ac6a411d; pack MP3 1.790.541 byte, 447,54 giây, MD5 3871c147cc880e57ba854827211b1726; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b12-1212/HGS-NANG_HOA12_B12_1212_NANG.zip
+- Tiến độ lô Nắng: 71/172 bài đã ĐẠT trọn, HOA12_B10 + HOA12_B12 đã nộp trọn chờ nghiệm thu trọn bài (73/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B13).
+
+— Nắng, ca canh 20:32 ngày 13/12/2026
