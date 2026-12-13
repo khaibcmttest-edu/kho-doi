@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA12_B20",
+  "ten_bai": "Kim Loại Trong Tự Nhiên Và Phương Pháp Tách Kim Loại Quặng Điện Phân Nóng Chảy Nhiệt Luyện Thuỷ Luyện Tái Chế",
+  "tom_tat_sgk": "Thầy tóm tắt em: trong tự nhiên hầu hết kim loại tồn tại dạng hợp chất trong quặng, chỉ vàng, bạc, platinum kém hoạt động mới có dạng đơn chất. Nguyên tắc tách kim loại là khử ion kim loại thành nguyên tử. Kim loại mạnh dùng điện phân nóng chảy, kim loại trung bình và yếu dùng nhiệt luyện, điện phân dung dịch hoặc thuỷ luyện. Tái chế kim loại rất cần thiết, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Kim loại trong tự nhiên",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ kim loại trong tự nhiên và các quặng thông dụng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Điện phân nóng chảy",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nguyên tắc tách và điện phân nóng chảy giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phương pháp nhiệt luyện",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phương pháp nhiệt luyện tách kẽm và sắt giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Điện phân dung dịch thuỷ luyện",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ điện phân dung dịch và thuỷ luyện giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tái chế kim loại",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tái chế nhôm, đồng và sắt giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình hai mươi một quặng",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai mươi một quặng bauxite và hematite giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình hai mươi hai điện phân",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai mươi hai điện phân dung dịch đồng sulfate giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Kim loại trong tự nhiên và quặng thông dụng",
+        "tu_khoa_mo_rong": [
+          "hầu hết kim loại dạng hợp chất trong quặng",
+          "vàng bạc platinum dạng đơn chất",
+          "bauxite nhôm oxide ngậm nước",
+          "hematite pyrite chalcopyrite zinc blende"
+        ],
+        "loi_giai_thich_thai_son": "Trong tự nhiên, hầu hết kim loại tồn tại dạng hợp chất như oxide, muối trong quặng, chỉ kim loại kém hoạt động như vàng, bạc, platinum mới tìm thấy dạng đơn chất, em nhé. Quặng là đất, đá chứa khoáng vật kim loại với trữ lượng đủ lớn để khai thác, thường chứa tạp chất. Bảng hai mươi một: nhôm có quặng bauxite, thành phần nhôm oxide ngậm hai nước; kẽm có zinc blende, kẽm sulfide; sắt có hematite và pyrite; đồng có chalcopyrite, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Nguyên tắc tách và điện phân nóng chảy",
+        "tu_khoa_mo_rong": [
+          "nguyên tắc khử ion kim loại thành nguyên tử",
+          "kali natri calcium magnesium nhôm điện phân nóng chảy",
+          "điện phân magnesium chloride nóng chảy",
+          "cathode cực âm anode cực dương chlorine"
+        ],
+        "loi_giai_thich_thai_son": "Nguyên tắc điều chế kim loại là khử ion kim loại thành nguyên tử: ion M cộng n e tạo M, em nhé. Kim loại hoạt động mạnh như kali, natri, calcium, magnesium, nhôm được điều chế bằng điện phân nóng chảy oxide hoặc muối chloride của chúng. Ví dụ điện phân magnesium chloride nóng chảy: cation magnesium về cực âm cathode, nhận hai e thành magnesium; anion chloride về cực dương anode, nhường e tạo khí chlorine. Nhôm thì điện phân nhôm oxide nóng chảy, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Phương pháp nhiệt luyện",
+        "tu_khoa_mo_rong": [
+          "nhiệt luyện khử oxide bằng carbon carbon monoxide",
+          "kẽm sắt thiếc chì đồng nhiệt luyện",
+          "đốt zinc blende thành zinc oxide",
+          "hematite carbon monoxide tạo sắt carbon dioxide"
+        ],
+        "loi_giai_thich_thai_son": "Nhiệt luyện là khử oxide kim loại ở nhiệt độ cao bằng chất khử như carbon, carbon monoxide, em nhé. Kim loại hoạt động trung bình, yếu như kẽm, sắt, thiếc, chì, đồng thường điều chế bằng cách này. Tách kẽm: đốt quặng zinc blende thành zinc oxide và sulfur dioxide, rồi khử zinc oxide bằng than cốc ở nhiệt độ cao. Tách sắt từ hematite: iron ba oxide tác dụng carbon monoxide ở nhiệt độ cao tạo sắt lỏng và carbon dioxide, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Điện phân dung dịch và thuỷ luyện",
+        "tu_khoa_mo_rong": [
+          "điện phân dung dịch muối kim loại trung bình yếu",
+          "điện phân dung dịch đồng chloride tạo đồng",
+          "thuỷ luyện hoà tan rồi khử bằng kim loại mạnh hơn",
+          "sắt khử ion đồng trong đồng sulfate"
+        ],
+        "loi_giai_thich_thai_son": "Kim loại hoạt động trung bình hoặc yếu còn điều chế bằng điện phân dung dịch muối của chúng, em nhé. Ví dụ điện phân dung dịch đồng chloride tạo đồng rắn và khí chlorine. Thuỷ luyện thì dùng dung dịch thích hợp như sulfuric acid, natri hydroxide, natri cyanide hoà tan kim loại hoặc hợp chất, tách phần không tan, rồi khử ion kim loại trong dung dịch bằng kim loại tính khử mạnh hơn như sắt, kẽm. Ví dụ sắt khử ion đồng hai cộng trong đồng sulfate, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Tái chế kim loại",
+        "tu_khoa_mo_rong": [
+          "mỏ quặng cạn kiệt phế thải kim loại tăng",
+          "quy trình thu gom phân loại nấu chảy tinh chế",
+          "tái chế nhôm bảy mươi lăm phần trăm",
+          "tái chế đồng tám mươi phần trăm sắt nhiều nhất"
+        ],
+        "loi_giai_thich_thai_son": "Trữ lượng mỏ quặng ngày càng cạn kiệt, nhu cầu kim loại và phế thải kim loại ngày càng nhiều, nên tái chế vừa đảm bảo nguồn cung, vừa bảo vệ môi trường, em nhé. Quy trình gồm thu gom, phân loại, xử lí sơ bộ, phối trộn phế liệu, nấu chảy, tinh chế, đúc, chế tạo, gia công. Khoảng bảy mươi lăm phần trăm nhôm từng sản xuất vẫn đang sử dụng, đồng khoảng tám mươi phần trăm; sắt là kim loại tái chế nhiều nhất thế giới, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 20.1 một số quặng kim loại trong tự nhiên",
+        "tu_khoa_mo_rong": [
+          "Hình 20.1 trang chín mươi bốn",
+          "quặng bauxite bên trái màu nâu",
+          "quặng hematite bên phải xám nâu",
+          "Bảng 20.1 quặng thông dụng"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai mươi một trang chín mươi bốn chụp hai mẫu quặng thật, em nhé. Bên trái ghi a quặng bauxite: cục đá màu nâu vàng, xốp, là quặng của nhôm. Bên phải ghi b quặng hematite: cục đá xám nâu, đặc chắc, là quặng của sắt. Ngay dưới hình là Bảng hai mươi một liệt kê quặng thông dụng: bauxite, zinc blende, hematite, pyrite, chalcopyrite kèm thành phần chính. Nhìn hình để nhớ: kim loại trong tự nhiên nằm trong đá quặng, không phải cục kim loại sáng bóng, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 20.2 điện phân dung dịch đồng sulfate",
+        "tu_khoa_mo_rong": [
+          "Hình 20.2 trang chín mươi sáu",
+          "cốc dung dịch xanh đồng sulfate",
+          "hai điện cực than chì đen",
+          "dây đỏ đen kẹp cá sấu"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai mươi hai trang chín mươi sáu chụp cốc điện phân dung dịch đồng sulfate với hai điện cực than chì, em nhé. Cốc thuỷ tinh chứa dung dịch màu xanh lam đặc trưng của ion đồng hai cộng. Hai thanh than chì đen cắm chéo vào dung dịch, phía trên kẹp cá sấu nối dây đỏ và dây đen của nguồn điện. Sách hỏi điện cực nào dương, nào âm, và viết quá trình điện cực. Khi điện phân, đồng bám lên cực âm cathode, màu xanh nhạt dần, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhôm điện phân dung dịch",
+          "nhôm hoạt động mạnh điện phân nóng chảy",
+          "natri magnesium không điện phân dung dịch",
+          "kim loại mạnh khử ion khó"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là gán điện phân dung dịch cho kim loại mạnh, em nhé. Kali, natri, calcium, magnesium, nhôm hoạt động mạnh, ion của chúng rất khó bị khử, nước bị điện phân trước, nên bắt buộc điện phân nóng chảy oxide hoặc muối chloride. Nhận định điều chế nhôm bằng điện phân dung dịch nhôm chloride, hay natri bằng điện phân dung dịch muối ăn, đều sai. Điện phân dung dịch chỉ dùng cho kim loại hoạt động trung bình hoặc yếu như đồng, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhiệt luyện tách nhôm natri",
+          "carbon khử oxide kẽm sắt đồng",
+          "nhiệt luyện kim loại trung bình yếu",
+          "nhôm oxide không khử bằng carbon thường"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là dùng nhiệt luyện cho mọi kim loại, em nhé. Carbon và carbon monoxide chỉ khử được oxide của kim loại hoạt động trung bình, yếu như kẽm, sắt, thiếc, chì, đồng ở nhiệt độ cao. Oxide của kim loại mạnh như nhôm oxide, magnesium oxide không bị carbon khử theo cách thông thường, phải điện phân nóng chảy. Nhận định luyện nhôm bằng cách khử bauxite với than cốc, hay tách natri bằng nhiệt luyện, đều sai, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy quặng pyrite hematite thành phần",
+          "hematite iron ba oxide pyrite iron sulfide",
+          "chalcopyrite đồng sắt sulfide",
+          "bauxite nhôm oxide ngậm nước"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm thành phần quặng trong Bảng hai mươi một, em nhé. Hematite thành phần chính iron ba oxide; pyrite là iron disulfide; hai quặng sắt này hay bị tráo nhau. Chalcopyrite là quặng đồng chứa đồng, sắt và lưu huỳnh; zinc blende là kẽm sulfide; bauxite là nhôm oxide ngậm hai phân tử nước. Đề hay gài pyrite là quặng nhôm, hay bauxite chứa sắt oxide. Học thuộc bảng theo cặp kim loại, tên quặng, thành phần, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "lon nhôm tái chế tiết kiệm năng lượng",
+          "nhôm tái chế nhiều lần không mất tính chất",
+          "xây dựng ô tô xe máy điện tử",
+          "bảy mươi lăm phần trăm nhôm đang sử dụng"
+        ],
+        "loi_giai_thich_thai_son": "Lon nước ngọt bằng nhôm em uống xong đừng vứt bừa, em nhé. Nhôm là kim loại tái chế hiệu quả nhất, tiết kiệm rất nhiều năng lượng so với sản xuất từ quặng bauxite phải điện phân nóng chảy. Nhôm tái chế nhiều lần mà không mất tính chất vốn có, dùng trong xây dựng, ô tô, xe máy, xe đạp, thiết bị điện tử. Khoảng bảy mươi lăm phần trăm tổng lượng nhôm từng sản xuất vẫn đang được sử dụng nhờ tái chế, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "sắt thép phế liệu nấu lại thành thép",
+          "đồng tái chế dây dẫn điện nhạc cụ",
+          "tái chế giảm khai thác quặng ô nhiễm",
+          "phân loại rác kim loại tại nguồn"
+        ],
+        "loi_giai_thich_thai_son": "Sắt thép phế liệu, đồng phế liệu quanh em đều là tài nguyên, em nhé. Sắt tái chế nhiều nhất thế giới, phần lớn nấu lại sản xuất thép cho xây dựng, ô tô, giảm khai thác quặng và ô nhiễm. Đồng tái chế làm vật liệu xây dựng, phương tiện giao thông, dụng cụ nấu ăn, nhạc cụ, dây dẫn điện. Em phân loại rác kim loại riêng, bán hoặc bỏ đúng nơi thu gom, là góp phần tiết kiệm quặng và năng lượng, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA12_B20_PX1",
+        "nhan_dinh": "Trong tự nhiên, hầu hết kim loại tồn tại ở dạng hợp chất trong quặng.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "chỉ vàng bạc platinum dạng đơn chất"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Chỉ kim loại kém hoạt động mới có dạng đơn chất."
+      },
+      {
+        "id": "HOA12_B20_PX2",
+        "nhan_dinh": "Nhôm được điều chế bằng điện phân dung dịch muối nhôm.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "nhôm điện phân nóng chảy oxide"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nhôm phải điện phân nhôm oxide nóng chảy."
+      },
+      {
+        "id": "HOA12_B20_PX3",
+        "nhan_dinh": "Nguyên tắc điều chế kim loại là khử ion kim loại thành nguyên tử.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "ion kim loại nhận electron"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Ion kim loại nhận electron thành nguyên tử."
+      },
+      {
+        "id": "HOA12_B20_PX4",
+        "nhan_dinh": "Sắt được tách từ quặng hematite bằng phương pháp điện phân nóng chảy.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "sắt nhiệt luyện carbon monoxide"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Sắt tách bằng nhiệt luyện với carbon monoxide."
+      },
+      {
+        "id": "HOA12_B20_PX5",
+        "nhan_dinh": "Trong thuỷ luyện, ion kim loại trong dung dịch được khử bằng kim loại có tính khử mạnh hơn.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "sắt khử ion đồng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Ví dụ sắt khử ion đồng trong dung dịch muối."
+      },
+      {
+        "id": "HOA12_B20_PX6",
+        "nhan_dinh": "Kim loại sau khi tái chế một lần thì không thể tái chế tiếp.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "nhôm đồng sắt tái chế nhiều lần"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nhôm, đồng, sắt tái chế được nhiều lần."
+      }
+    ]
+  }
+}
