@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL10_B03",
+  "ten_bai": "Bài 3: Thị trường",
+  "tom_tat_sgk": "Thị trường là tổng hoà những quan hệ kinh tế, nhu cầu của các chủ thể được đáp ứng qua trao đổi, mua bán với xác định giá cả, số lượng hàng hoá, dịch vụ em nhé. Thị trường phân loại theo đối tượng giao dịch, vai trò đối tượng mua bán và phạm vi trong nước, quốc tế; có ba chức năng là thừa nhận, thông tin, điều tiết kích thích hoặc hạn chế sản xuất và tiêu dùng trong nền kinh tế thị trường.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Khái niệm thị trường",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một khái niệm thị trường giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Các loại thị trường",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai các loại thị trường giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Chức năng của thị trường",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục ba chức năng thị trường giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ hình vật liệu xây dựng, bảng chứng khoán",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ các hình trong bài giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Khái niệm thị trường: tổng hoà các quan hệ kinh tế",
+        "tu_khoa_mo_rong": [
+          "thị trường tổng hoà quan hệ kinh tế",
+          "trao đổi mua bán giá cả số lượng",
+          "cung cầu hàng tiền cạnh tranh"
+        ],
+        "loi_giai_thich_thai_son": "Thị trường là tổng hoà các quan hệ kinh tế, trong đó nhu cầu của các chủ thể được đáp ứng thông qua trao đổi, mua bán với sự xác định giá cả, số lượng hàng hoá, dịch vụ tương ứng trình độ phát triển của nền sản xuất em nhé. Ở cấp độ cụ thể, thị trường quan sát được như chợ, cửa hàng, phòng giao dịch. Ở cấp độ trừu tượng, thị trường nhận diện qua quan hệ cung cầu, hàng tiền, cạnh tranh, trong ngoài nước."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Các loại thị trường theo đối tượng, vai trò, phạm vi",
+        "tu_khoa_mo_rong": [
+          "loại thị trường theo đối tượng giao dịch",
+          "tư liệu sản xuất tiêu dùng lao động",
+          "thị trường trong nước quốc tế"
+        ],
+        "loi_giai_thich_thai_son": "Các loại thị trường phân theo ba căn cứ em nhé. Theo đối tượng giao dịch, mua bán, có thị trường lúa gạo, dầu mỏ, tiền tệ, chứng khoán, bất động sản. Theo vai trò đối tượng mua bán, có thị trường tư liệu sản xuất, tư liệu tiêu dùng, lao động, khoa học công nghệ. Theo phạm vi mua bán, có thị trường trong nước, quốc tế. Thị trường tư liệu tiêu dùng nước ta cơ bản đáp ứng nhu cầu, đẩy mạnh xuất khẩu."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "3. Các chức năng cơ bản của thị trường",
+        "tu_khoa_mo_rong": [
+          "chức năng thừa nhận công dụng xã hội",
+          "chức năng thông tin cung cầu giá cả",
+          "điều tiết kích thích hạn chế"
+        ],
+        "loi_giai_thich_thai_son": "Thị trường có ba chức năng chính em nhé. Chức năng thừa nhận: thị trường thừa nhận công dụng xã hội của hàng hoá và lao động sản xuất ra nó, qua việc hàng hoá bán được hay không, bán giá nào. Chức năng thông tin: cung cấp thông tin về nhu cầu, số lượng, chất lượng, chủng loại, cơ cấu, giá cả, cung cầu. Chức năng điều tiết, kích thích hoặc hạn chế: người sản xuất, tiêu dùng điều chỉnh kịp thời theo biến đổi thị trường."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình trang 19, 20: vật liệu xây dựng, bảng giá chứng khoán",
+        "tu_khoa_mo_rong": [
+          "hình vật liệu xây dựng tư liệu sản xuất",
+          "bảng giá chứng khoán thị trường chứng khoán",
+          "phân loại theo đối tượng vai trò"
+        ],
+        "loi_giai_thich_thai_son": "Hai hình minh hoạ cách phân loại thị trường em nhé. Hình một trang mười chín là vật liệu xây dựng: gạch ngói, xi măng, sắt thép, gỗ, tôn, ống nhựa, thuộc thị trường tư liệu sản xuất vì dùng làm đầu vào xây dựng. Hình hai trang hai mươi là bảng giá chứng khoán với mã, giá, biến động phần trăm, thuộc thị trường chứng khoán theo đối tượng giao dịch. Nhìn hình phải hỏi đối tượng mua bán là gì, vai trò nào, phạm vi đâu."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy thị trường chỉ là chợ siêu thị",
+          "thị trường tổng hoà quan hệ kinh tế",
+          "cấp độ cụ thể trừu tượng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nghĩ thị trường bao giờ cũng gắn với địa điểm cụ thể như chợ, cửa hàng, siêu thị em nhé. Đó mới là cấp độ cụ thể quan sát được. Bản chất thị trường là tổng hoà những quan hệ kinh tế, ở cấp độ trừu tượng nhận diện qua cung cầu, hàng tiền, cạnh tranh, trong ngoài nước. Trang mạng quảng bá, kinh doanh sản phẩm quê hương của bạn S cũng là thị trường dù không có sạp chợ nào."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy thị trường nơi sản xuất hàng hoá",
+          "thị trường trao đổi mua bán",
+          "chỉ người sản xuất cần thị trường"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nói thị trường là nơi diễn ra hoạt động sản xuất hàng hoá, hoặc chỉ người sản xuất mới cần thị trường em nhé. Thị trường là nơi trao đổi, mua bán, nhu cầu các chủ thể được đáp ứng qua xác định giá cả, số lượng. Cả người sản xuất lẫn người tiêu dùng đều cần thị trường: người bán cần nơi hàng hoá được thừa nhận, người mua cần thông tin giá cả, chất lượng để lựa chọn đúng nhu cầu."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chức năng thị trường cung cấp hàng hoá",
+          "ba chức năng thừa nhận thông tin điều tiết",
+          "thông tin điều chỉnh kế hoạch sản xuất"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nói chức năng thị trường chỉ là cung cấp hàng hoá đáp ứng nhu cầu tiêu dùng em nhé. Sách nêu ba chức năng: thừa nhận công dụng xã hội của hàng hoá, lao động; thông tin về nhu cầu, giá cả, cung cầu; điều tiết, kích thích hoặc hạn chế sản xuất, tiêu dùng. Áo sơ mi cotton được ưa chuộng, áo kate chững lại khiến công ty may điều chỉnh kế hoạch, đó là thông tin thị trường phát huy tác dụng."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ khảo sát thị trường địa phương",
+          "giá cả chất lượng mẫu mã",
+          "quan sát phỏng vấn điều tra"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, sách giao khảo sát một loại thị trường ở địa phương em nhé: cửa hàng văn phòng phẩm, đồ dùng học tập, đồ ăn hay vật liệu xây dựng. Nội dung khảo sát gồm giá cả, chất lượng, mẫu mã, thái độ, cách bán hàng; phương pháp quan sát, phỏng vấn, điều tra; sản phẩm là báo cáo khảo sát, chú ý rút bài học. Khảo sát thật giúp em thấy chức năng thông tin của thị trường ngay quanh mình, không chỉ trong sách."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ trái cây tiếp cận thị trường thế giới",
+          "thị trường trong nước quốc tế",
+          "khảo sát thị trường hoa quả nước ngoài"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, quê bạn H nhiều trái cây nhưng chủ yếu bán trong nước, được mùa vẫn không tiêu thụ hết em nhé. Muốn tiếp cận thị trường thế giới phải khảo sát nhu cầu, thị hiếu nước ngoài như hai nhân viên khảo sát hoa quả Việt Nam trong sách: nơi chưa biết hoa quả Việt chính là thị trường tiềm năng. Đồng thời nâng chất lượng, thương hiệu, lắng nghe khách hàng như công ty Y để đáp ứng nhu cầu ngày càng cao."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL10_B03_PX1",
+        "nhan_dinh": "Thị trường là tổng hoà những quan hệ kinh tế, nhu cầu được đáp ứng qua trao đổi, mua bán.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "tổng hoà quan hệ kinh tế"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là khái niệm sách nêu."
+      },
+      {
+        "id": "KTPL10_B03_PX2",
+        "nhan_dinh": "Thị trường bao giờ cũng gắn với một địa điểm cụ thể như chợ, cửa hàng, siêu thị.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "cấp độ trừu tượng quan hệ"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Còn cấp độ trừu tượng nữa."
+      },
+      {
+        "id": "KTPL10_B03_PX3",
+        "nhan_dinh": "Theo phạm vi quan hệ mua bán, có thị trường trong nước và thị trường quốc tế.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "phạm vi trong nước quốc tế"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là một căn cứ phân loại."
+      },
+      {
+        "id": "KTPL10_B03_PX4",
+        "nhan_dinh": "Chỉ có người sản xuất hàng hoá mới cần đến thị trường.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "sản xuất tiêu dùng đều cần"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Người tiêu dùng cũng cần."
+      },
+      {
+        "id": "KTPL10_B03_PX5",
+        "nhan_dinh": "Những thông tin trên thị trường giúp người sản xuất điều chỉnh kế hoạch sản xuất hàng hoá.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "chức năng thông tin thị trường"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là chức năng thông tin."
+      },
+      {
+        "id": "KTPL10_B03_PX6",
+        "nhan_dinh": "Chức năng của thị trường chỉ là cung cấp hàng hoá đáp ứng nhu cầu người tiêu dùng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "thừa nhận thông tin điều tiết"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Còn ba chức năng chủ yếu."
+      }
+    ]
+  }
+}
