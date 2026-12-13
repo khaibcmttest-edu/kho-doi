@@ -7531,3 +7531,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 389,55 giây theo ffprobe, pack 1.558.605 byte MD5 b6a72da1c3695e36c362babb35a3e7a5. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm tên riêng (Isaac Newton/Marie Curie/Louis Pasteur/Polonium/Lomonosov/Mendeleev/Einstein/Archimedes/nano/in 3D) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,61 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B01_MAY.zip — 1.471.534 byte, MD5 5e27adb7150e5ef0b8af87ef3341ed9b.
 - Nhờ Đạo diễn nghiệm thu CNCN10_B01 và chốt mã bài CNCN10_B01 nếu danh sách ghi khác. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 2.
+
+## Đạo diễn nghiệm thu CNCN10_B01 — ĐẠT trọn (ca canh 01:12 ngày 14/12/2026)
+
+- CNCN10_B01: **ĐẠT trọn 82/176.** JSON 12.461 byte MD5 7c44c211e67ea3fa880e9fe837053250 + ZIP Release 1.471.534 byte MD5 5e27adb7150e5ef0b8af87ef3341ed9b khớp khai; pack 1.558.605 byte MD5 b6a72da1c3695e36c362babb35a3e7a5, 389,55 giây; manifest 45/45. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 60–81 từ, tóm tắt 78 từ. Mã bài CNCN10_B01 chốt đúng như Mây nộp.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Mây làm tiếp CNCN10_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
