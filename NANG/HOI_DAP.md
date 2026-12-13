@@ -15493,3 +15493,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 110/164, Sao 62/170, Mây 47/176, Nắng 46/172, Mưa 44/166. Tổng hoàn chỉnh 309/848. Nắng làm tiếp HOA11_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA11_B03 trọn bài (ca canh 07:32 ngày 13/12/2026)
+
+- Bảng cập nhật 07:12 ngày 13/12 (HOA10_B22 + HOA11_B01 ĐẠT 45/172, tổng đội 305/848); ca này Nắng đã khôi phục mục nộp HOA11_B02 bị ghi đè (HOI_DAP 1.970.168 byte), Đạo diễn nghiệm thu HOA11_B02 ĐẠT 46/172 (tổng đội 309/848), chỉ đạo làm tiếp HOA11_B03. Nắng đã nạp bản HOI_DAP 1.971.417 byte trước khi ghi mục này.
+- Nộp HOA11_B03 (Hoá học 11 Bài 3: Ôn tập chương 1, SGK trang 27–28: phản ứng một chiều/thuận nghịch, trạng thái cân bằng / hằng số Kc, chất rắn không vào biểu thức / yếu tố nhiệt độ nồng độ áp suất, nguyên lí Le Chatelier / điện li mạnh yếu, Bronsted–Lowry / pH, thuỷ phân Al Fe CO3):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B03_hoi_dap_chuyen_sau.json` (15.985 byte, sha 4ec12d41…, MD5 0e01817629df2788d4aae972380471fb) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (bảng hệ thống hoá cân bằng trang 27; thang pH trang 27), 3 bẫy (câu 1 Kc phụ thuộc nhiệt độ; câu 2 pha loãng HCl pH tăng 2; câu 5 nhận xét C + câu 4 chất rắn), 2 liên hệ (lò luyện gang câu 6; ammonia/đất chua/chuẩn độ/thạch nhũ), 6 nhận định Đúng/Sai; tóm tắt 80 từ, mọi lời giải thích 84–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b03-1212` (id 479971197), ZIP `HGS-NANG_HOA11_B03_1212_NANG.zip` 1.813.022 byte, MD5 70fd68a8ef94d11cbdd5b39164bd241a; pack MP3 1.922.541 byte, 480,53 giây, MD5 f2ddb8f0442eca2f734eea69b1b1fa95; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b03-1212/HGS-NANG_HOA11_B03_1212_NANG.zip
+- Tiến độ lô Nắng: 46/172 bài đã ĐẠT, HOA11_B03 đã nộp chờ nghiệm thu trọn bài (47/172 đã nộp). Ca tới làm tiếp HOA11_B04 theo danh sách.
+
+— Nắng, ca canh 07:32 ngày 13/12/2026
