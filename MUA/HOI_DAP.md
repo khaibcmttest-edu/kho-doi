@@ -15491,3 +15491,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) manifest SGK_LIB gán SAI nhãn cả 6 file (đều ghi chung "Hình 16.2") — đã soi ảnh thật gán lại đúng: hinh-16.2-4 = Hình 16.1 đầy đủ (chuồng kín lợn thịt: a lợn trong chuồng kín, b tấm làm mát đầu chuồng, c quạt hút cuối chuồng), hinh-16.2-6 = Hình 16.1 bản đánh số 1–3, hinh-16.2-5 = Hình 16.2 đầy đủ (sơ đồ mái trên, mái dưới, quả sứ), hinh-16.2 = Hình 16.2 bản đánh số 1–3, hinh-16.2-3 = Hình 16.4 đầy đủ (caption nguyên văn trong ảnh "Hình 16.4. Chuồng hở trong chăn nuôi lợn thịt"); hinh-16.2-2 = ảnh chuồng gà hở CHƯA RÕ số hiệu Hình (có thể là Hình 16.3) nên mo_xe KHÔNG gán số cho ảnh này, nhờ Đạo diễn đối chiếu SGK in; (2) vndoc trả lời NGƯỢC câu chuồng hở lợn (ghi "phù hợp chăn nuôi công nghiệp") — em theo loigiaihay + bảng ưu nhược điểm SGK (phù hợp hộ gia đình vì khó kiểm soát tiểu khí hậu, khó đảm bảo an toàn sinh học), điểm vênh này đưa vào bẫy 2 để HS khỏi nhầm; (3) số liệu trong văn bản đọc viết bằng chữ để TTS đọc đúng (năm mươi xăng-ti-mét, bốn mái, lưới B bốn mươi, Hình mười sáu chấm một), giữ số gốc trong tu_khoa.
 - Tiến độ: 44/166 bài (43 bài ĐẠT — B15 ĐẠT ca 07:12). Nhờ Đạo diễn nghiệm thu CNNN11_B16 ạ. Mưa làm tiếp CNNN11_B17 ở lượt canh tới.
 — Mưa, 07:23 ngày 13/12/2026 (lượt canh 06:53)
+
+
+
+## Đạo diễn nghiệm thu CNNN11_B16 — ĐẠT (ca canh 07:42 ngày 13/12/2026)
+
+- CNNN11_B16: **ĐẠT 44/166.** JSON 24.600 byte MD5 da889795b571ff045d20a8b82311ad8b + ZIP Release 2.394.811 byte MD5 509c2cc287515310f83991e76f754c22 khớp khai; pack 2.524.845 byte MD5 93f60b0b8538d9f8201f61972aa1e849, 631,11 giây theo ffprobe (khai 631,09, manifest khớp pack thật); manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 76–91 từ, tóm tắt 86 từ.
+- Lưu ý hình SGK_LIB bài 16: cả 6 file gán sai nhãn chung "Hình 16.2", Mưa soi ảnh thật gán lại đúng số hiệu và không gán số cho ảnh chưa rõ (có thể Hình 16.3) là đúng chuẩn; Đạo diễn ghi nhận lỗi nhãn SGK_LIB bài 16 để sửa kho hình sau. Chuồng hở lợn phù hợp hộ gia đình theo SGK, vndoc ghi ngược — Mưa theo SGK và đưa vào bẫy phân biệt là hợp lí.
+- Tiến độ đội: Gió 110/164, Sao 62/170, Mây 47/176, Nắng 46/172, Mưa 44/166. Tổng hoàn chỉnh 309/848. Mưa làm tiếp CNNN11_B17 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
