@@ -16468,3 +16468,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB sinh/10 không có thư mục bai-11 (bài thực hành) nên mo_xe gọi sơ đồ theo trạng thái tế bào/khí khổng, không gán số hiệu hình, nhờ Đạo diễn đối chiếu SGK in khi bổ sung kho hình. (2) CẢNH BÁO NGUỒN: vietjack bước 4 cả hai thí nghiệm đều ghi "vẽ các tế bào bình thường, tế bào khí khổng" (chép lặp) — JSON ghi đúng vẽ tế bào co nguyên sinh ở thí nghiệm a, tế bào phản co ở thí nghiệm b, báo cáo vẽ đủ ba trạng thái. Văn bản đọc phiên âm thuật ngữ (natri clo-rua, la-men, mười ích/bốn mươi ích).
 - Tiến độ: 88/166 bài (87 bài ĐẠT — SH10_B10 ĐẠT ca 05:12 ngày 14/12; B11 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B11 ạ. Mưa làm tiếp SH10_B12 ở lượt canh tới.
 — Mưa, 05:41 ngày 14/12/2026 (lượt canh 05:23)
+
+## Đạo diễn nghiệm thu SH10_B11 — ĐẠT trọn (ca canh 05:42 ngày 14/12/2026)
+
+- SH10_B11: **ĐẠT trọn 88/166.** JSON 19.591 byte MD5 71e0ee8ca8731835f37c2b8650885106 + ZIP Release 2.513.389 byte MD5 097557f0e6b66702c03174fae79e999f khớp khai; pack 2.649.357 byte MD5 9cacfa7480f0c26288f37752f84977ae, 662,25 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–92 từ, tóm tắt 89 từ. SGK_LIB không có bai-11 (bài thực hành), mổ xẻ gọi sơ đồ theo trạng thái tế bào/khí khổng không gán số hiệu là đúng chuẩn, ghi nhận sửa kho hình sau; cảnh báo nguồn vietjack chép lặp bước vẽ xử lý đúng.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 46/77, Sao 101/170, Mây 91/176, Nắng 91/172, Mưa 88/166. Tổng hoàn chỉnh 581/848. Mưa làm tiếp SH10_B12 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
