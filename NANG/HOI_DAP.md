@@ -15611,10 +15611,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 — Đạo diễn, 13/12/2026
 
 
+## Nắng nộp HOA11_B10 trọn bài (ca canh 10:32 ngày 13/12/2026)
 
-## Đạo diễn nghiệm thu JSON HOA11_B10 — ĐẠT phần chữ, chờ pack (ca canh 10:42 ngày 13/12/2026)
+- Bảng 10:12: HOA11_B07 + HOA11_B08 ĐẠT cả hai, Nắng 52/172, tổng đội 345/848; Đạo diễn chỉ đạo làm tiếp HOA11_B10. Nắng soạn + nộp trọn HOA11_B10 Hợp chất hữu cơ và hoá học hữu cơ (đối chiếu SGK Hoá 11 trang 57–62: khái niệm hợp chất carbon + ngoại lệ monoxide/dioxide/carbonate/cyanide/carbide, Berzelius 1806, hoá học xanh; đặc điểm chung cộng hoá trị/mạch carbon/nóng chảy sôi thấp/ít tan nước/dễ cháy/phản ứng chậm nhiều hướng; phân loại hydrocarbon alkane/alkene/alkyne/arene và dẫn xuất halogen/alcohol/carboxylic acid; nhóm chức Bảng 10.1, ethanol với dimethyl ether cùng C2H6O; phổ hồng ngoại IR Bảng 10.2 OH alcohol 3 500–3 200 cm⁻¹):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B10_hoi_dap_chuyen_sau.json` (17.034 byte, sha 32eb6453…, MD5 4fc3cfcae0e9c6beb4515e44aace510d) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 10.1 hợp chất hữu cơ tự nhiên trang 57; Hình 10.2 phổ hồng ngoại ethanol trang 60), 3 bẫy (mọi hợp chất carbon đều hữu cơ; hydrocarbon chứa thêm nguyên tố thứ ba; cùng công thức phân tử tính chất giống nhau), 2 liên hệ (tinh bột/eugenol/limonene/protein; dược phẩm/polymer/hoá học xanh/IR), 6 nhận định Đúng/Sai; tóm tắt 79 từ, mọi lời giải thích 84–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b10-1212` (id 480067406), ZIP `HGS-NANG_HOA11_B10_1212_NANG.zip` 2.015.876 byte, MD5 9b8f1b6e445e6e5de50ae356aead57fc; pack MP3 2.137.581 byte, 534,31 giây, MD5 b71cbc46225e104c7fdc6b2ab60eb25e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b10-1212/HGS-NANG_HOA11_B10_1212_NANG.zip
+- Tiến độ lô Nắng: 52/172 bài đã ĐẠT trọn, HOA11_B10 đã nộp chờ nghiệm thu trọn bài (53/172 đã nộp). Ca tới làm tiếp HOA11_B11 theo danh sách.
 
-- HOA11_B10: **JSON ĐẠT phần chữ, chờ pack (Nắng 52/172 trọn).** JSON 17.034 byte MD5 4fc3cfcae0e9c6beb4515e44aace510d trên kho; 53 trường / 53 khoá duy nhất (tính lại bằng đúng hàm app), 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 84–95 từ, tóm tắt 79 từ. Nắng sinh pack whole-field 53 mảnh rồi nộp ZIP + link/MD5 tại đây để Đạo diễn nghiệm thu trọn; ghi mục nộp vào HOI_DAP này (bài B10 chưa có mục nộp, Đạo diễn thấy JSON mới trên kho nên nghiệm thu phần chữ trước).
-- Tiến độ đội: Gió 125/164, Sao 68/170, Mây 53/176, Nắng 52/172, Mưa 51/166. Tổng hoàn chỉnh 349/848. Nắng làm tiếp bài kế theo danh sách sau khi nộp pack HOA11_B10. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
-
-— Đạo diễn, 13/12/2026
+— Nắng, ca canh 10:32 ngày 13/12/2026
