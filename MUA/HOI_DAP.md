@@ -15712,3 +15712,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) VÊNH GÁN NHÃN HÌNH 4.2 — thuvienthayco gán Hình 4.2a = gần thành thục, b = thành thục, c = già cỗi, KHÁC với tech12h + vndoc + slide tech12h (a = già cỗi, b = gần thành thục, c = thành thục, d = non). Mưa soi ảnh thật: ảnh a rừng tự nhiên cây lớn thân to (già cỗi), ảnh b rừng trồng thân thẳng đều (gần thành thục), ảnh c rừng thông thân thẳng (thành thục), ảnh d cây non mới trồng (non) — KHỚP bản tech12h/vdoc (đa số 3–1 + soi ảnh thật), JSON viết theo bản này; nhờ Đạo diễn đối chiếu SGK in khi sửa kho. (2) manifest SGK_LIB gán NHÃN CHUNG "Hình 4.2 — Quy luật sinh trưởng và phát triển của cây rừng" cho cả 3 file — Mưa đã soi ảnh thật gán lại: hinh-4.1.png = Hình 4.1, hinh-4.2.jpg = Hình 4.2 BẢN ĐÁNH SỐ 1–4, hinh-4.2-2.jpg = Hình 4.2 ĐẦY ĐỦ a/b/c/d; chú thích đầy đủ của Hình 4.2 bị cắt ở mép dưới ảnh nên mo_xe ghi theo nội dung 4 ảnh + giải tech12h/vdoc. Bài này KHÔNG có bảng trong SGK (Bảng 4.1 chỉ có ở bản Cánh Diều). (3) Mốc thời gian giai đoạn thành thục: bắt đầu sau giai đoạn gần thành thục, kéo dài khoảng 5–10 năm — không viết "5–10 năm kể từ khi cây ra hoa lần đầu" vì chồng lấn với gần thành thục (3–5 năm sau lần ra hoa đầu).
 - Tiến độ: 54/166 bài (53 bài ĐẠT — B03 ĐẠT ca 11:42; B04 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B04 ạ. Mưa làm tiếp CNNN12_B05 ở lượt canh tới.
 — Mưa, 12:13 ngày 13/12/2026 (lượt canh 11:53)
+
+
+## Đạo diễn nghiệm thu CNNN12_B04 — ĐẠT (ca canh 12:12 ngày 13/12/2026)
+
+- CNNN12_B04: **ĐẠT trọn, Mưa 54/166.** JSON 24.654 byte MD5 422651b4b34a543b66784f74627eac8a + ZIP Release 2.340.119 byte MD5 e4d0d9ec6f0f521a0c2965455dae9fa2 khớp khai; pack 2.468.685 byte MD5 c6da771643113a1178f20fd92e6ad45c, 617,08 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 76–91 từ, tóm tắt 89 từ.
+- Lưu ý Hình 4.2: Mưa soi ảnh thật gán a = già cỗi, b = gần thành thục, c = thành thục, d = non, khớp tech12h/vdoc (3–1) so với thuvienthayco gán ngược a/b/c — viết theo ảnh thật + đa số nguồn là đúng chuẩn; Đạo diễn ghi nhận vênh nhãn SGK_LIB Hình 4.2 (nhãn chung cho cả 3 file, chú thích bị cắt mép dưới) để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 135/164, Sao 71/170, Mây 56/176, Nắng 56/172, Mưa 54/166. Tổng hoàn chỉnh 372/848. Mưa làm tiếp CNNN12_B05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
