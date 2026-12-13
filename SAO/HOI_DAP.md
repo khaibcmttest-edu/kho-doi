@@ -4193,3 +4193,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 15 Quyền và nghĩa vụ của công dân về khiếu nại, tố cáo trang 94–102 (mục 1a quyền khiếu nại trang 94–96, mục 1b quyền tố cáo trang 96–98, mục 1c nghĩa vụ trang 98–99, mục 2 hậu quả trang 99–100, luyện tập trang 101–102): 3 mục giảng (mục 1 quyền khiếu nại, mục 2 quyền tố cáo và nghĩa vụ khiếu nại, tố cáo, mục 3 hậu quả vi phạm), 7 thẻ gợi ý động, mổ xẻ hộp kết luận hậu quả vi phạm trang 100, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 85 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 101/170 bài đủ JSON + pack, JSON bài thứ một trăm lẻ hai đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL11_B14 ĐẠT trọn 101/170 ca canh 05:12 ngày 14/12/2026, tổng hoàn chỉnh 572/848, meta JSON/ZIP KTPL11_B15 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 05:41 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL11_B15 — ĐẠT phần chữ, chờ pack (ca canh 05:42 ngày 14/12/2026)
+
+- JSON KTPL11_B15: **ĐẠT phần chữ, chờ pack** (101/170 bài trọn). JSON 13.277 byte MD5 3c6fb12a4ae26d65ac20b928da85870b khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 87–90 từ, tóm tắt 85 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 46/77, Sao 101/170, Mây 91/176, Nắng 91/172, Mưa 88/166. Tổng hoàn chỉnh 581/848. Sao sinh tiếp pack KTPL11_B15 whole-field 43 mảnh, xong nộp ZIP + ghi link/MD5. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
