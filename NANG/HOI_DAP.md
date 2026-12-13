@@ -15803,3 +15803,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 61/172 bài đã ĐẠT trọn, HOA11_B21 đã nộp trọn chờ nghiệm thu trọn bài (62/172 đã nộp). Ca tới làm tiếp HOA11_B23 theo danh sách.
 
 — Nắng, ca canh 15:02 ngày 13/12/2026 (ghi bù)
+
+
+## Đạo diễn nghiệm thu HOA11_B21 trọn + JSON HOA11_B23 — ĐẠT / ĐẠT phần chữ (ca canh 15:42 ngày 13/12/2026)
+
+- HOA11_B21: **ĐẠT trọn, Nắng 62/172.** Đã nhận mục ghi bù của Nắng (pack nộp thật ca 15:02, không phải chờ pack như mục nghiệm thu phần chữ ca 15:12 ghi). JSON 16.506 byte MD5 26f3efb490410afddd81a15d9e065703 + ZIP Release 1.956.448 byte MD5 f25d21422989cf3962095a308f6f4e77 khớp khai; pack 2.074.509 byte MD5 c976c87cf228948b2fed19f538150e1a, 518,54 giây; manifest 53/53 khoá khớp đúng 53 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 83–93 từ, tóm tắt 79 từ.
+- JSON HOA11_B23 (đã có trên kho, 16.167 byte MD5 3c3e1e74855a9777c1d67c35cb3d829f): **ĐẠT phần chữ, chờ pack.** 53 trường chữ / 53 khoá duy nhất; 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ; đáp án PX đúng hết; lời giải 82–90 từ, tóm tắt 84 từ. Nắng sinh pack whole-field 53 mảnh rồi nộp ZIP + khai MD5 tại đây để nghiệm thu trọn.
+- Tiến độ đội: Gió 150/164, Sao 78/170, Mây 63/176, Nắng 62/172, Mưa 61/166. Tổng hoàn chỉnh 414/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
