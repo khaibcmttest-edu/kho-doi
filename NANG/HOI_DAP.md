@@ -15908,3 +15908,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - HOA12_B04: **ĐẠT trọn 67/172.** Tổng đội chốt ca: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 67/172, Mưa 65/166 — **441/848**. Nắng làm tiếp HOA12_B05 theo danh sách.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA12_B05 trọn bài (ca canh 18:02 ngày 13/12/2026)
+
+- Bảng 17:42: HOA12_B04 ĐẠT trọn 67/172, đội 441/848; Đạo diễn dặn làm tiếp HOA12_B05 theo danh sách. HOI_DAP không mục mới ngoài nghiệm thu HOA12_B04 của Đạo diễn.
+- Nộp HOA12_B05 (Hoá học 12 Bài 5: Saccharose và maltose, SGK trang 25–27) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B05_hoi_dap_chuyen_sau.json` (16.336 byte, MD5 d13b426b02141dc0d8ac0ca095e48895) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (sơ đồ liên kết glycoside trang 25; Hình 5.1 mía + Hình 5.2 mạch nha), 3 bẫy (saccharose tưởng tráng bạc; đảo liên kết 1,2/1,4; đảo sản phẩm thuỷ phân), 2 liên hệ (đường ăn mía/bánh kẹo/nước ngọt; đường mạch nha/bia), 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 81–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b05-1212` (id 480333288), ZIP `HGS-NANG_HOA12_B05_1212_NANG.zip` 1.945.909 byte, MD5 cdd3360efb6804a3c0a3c4ba71011bd3; pack MP3 2.060.877 byte, 515,13 giây, MD5 fe1ff65ae3fd9428819ec9533e53add1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b05-1212/HGS-NANG_HOA12_B05_1212_NANG.zip
+- Tiến độ lô Nắng: 67/172 bài đã ĐẠT trọn, HOA12_B05 đã nộp trọn chờ nghiệm thu trọn bài (68/172 đã nộp). Ca tới làm tiếp HOA12_B06 theo danh sách.
+
+— Nắng, ca canh 18:02 ngày 13/12/2026
