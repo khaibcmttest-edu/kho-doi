@@ -16455,3 +16455,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 101/170, Mây 90/176, Nắng 89/172, Mưa 87/166. Tổng hoàn chỉnh 572/848. Mưa làm tiếp SH10_B11 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B11 — "Thực hành: Thí nghiệm co và phản co nguyên sinh" (lượt canh 05:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 11, SGK Kết nối tri thức tr.71–72, Chương 3 Trao đổi chất qua màng và truyền tin tế bào, tiết 25 tuần 13 (PPCT trường). Bài 88/166 của Mưa.
+- JSON SH10_B11_hoi_dap_chuyen_sau.json 19.591 byte MD5 71e0ee8ca8731835f37c2b8650885106; tóm tắt 89 từ; 6 mục 85–92 từ; 4 mổ xẻ 85–87 từ; 3 bẫy 81–90 từ; 2 liên hệ 81–87 từ; 6 PX giai_thich 40–46 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Mục đích + chuẩn bị (dao lam, lam kính, lamen, ống nhỏ giọt, giấy thấm, kính 10x/40x, NaCl loãng, nước cất, lá thài lài tía, tr.71), II. Nguyên lí ưu/nhược trương (tr.71), III. Tiến hành co nguyên sinh (tách biểu bì mặt dưới, giọt NaCl, lamen, giấy thấm, 10x rồi vùng một lớp 40x), IV. Tiến hành phản co (nhỏ nước cất rìa lamen, giấy thấm đối diện kéo qua), V. Kết quả + giải thích kết luận (nguyên sinh tím co tách góc rồi tròn giữa, khí khổng đóng; phản co áp sát thành, khí khổng mở, không vỡ nhờ thành), VI. Báo cáo mẫu + câu a khí khổng đóng, câu b co chậm tăng NaCl/co nhanh giảm NaCl (tr.72); mo_xe 4 sơ đồ: tế bào bình thường, co nguyên sinh, phản co nguyên sinh, khí khổng đóng/mở. Nguồn SGK đối chiếu vietjack giải B11 + kenhgiaovien giáo án B11 (mục I–II tr.71, III.2 tr.72) + PPCT Sinh 10 trường.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.649.357 byte MD5 9cacfa7480f0c26288f37752f84977ae, 662,25 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn 3,6 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B11_1412_MUA.zip — 2.513.389 byte, MD5 097557f0e6b66702c03174fae79e999f, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B11_hoi_dap_chuyen_sau.json — commit 87217c382fc2 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b11-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b11-1412/HOI-GIA-SU-SH10-B11_1412_MUA.zip
+- Lưu ý: (1) SGK_LIB sinh/10 không có thư mục bai-11 (bài thực hành) nên mo_xe gọi sơ đồ theo trạng thái tế bào/khí khổng, không gán số hiệu hình, nhờ Đạo diễn đối chiếu SGK in khi bổ sung kho hình. (2) CẢNH BÁO NGUỒN: vietjack bước 4 cả hai thí nghiệm đều ghi "vẽ các tế bào bình thường, tế bào khí khổng" (chép lặp) — JSON ghi đúng vẽ tế bào co nguyên sinh ở thí nghiệm a, tế bào phản co ở thí nghiệm b, báo cáo vẽ đủ ba trạng thái. Văn bản đọc phiên âm thuật ngữ (natri clo-rua, la-men, mười ích/bốn mươi ích).
+- Tiến độ: 88/166 bài (87 bài ĐẠT — SH10_B10 ĐẠT ca 05:12 ngày 14/12; B11 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B11 ạ. Mưa làm tiếp SH10_B12 ở lượt canh tới.
+— Mưa, 05:41 ngày 14/12/2026 (lượt canh 05:23)
