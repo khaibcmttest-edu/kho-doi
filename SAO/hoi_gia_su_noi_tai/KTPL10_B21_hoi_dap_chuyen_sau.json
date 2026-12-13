@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL10_B21",
+  "ten_bai": "Bài 21: Hội đồng nhân dân và Uỷ ban nhân dân",
+  "tom_tat_sgk": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện ý chí, nguyện vọng, quyền làm chủ của nhân dân, do nhân dân bầu ra, quyết định vấn đề quan trọng của địa phương, giám sát tuân theo Hiến pháp, pháp luật. Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành, hành chính nhà nước ở địa phương, tổ chức thi hành Hiến pháp, pháp luật, nghị quyết Hội đồng nhân dân.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Chức năng của Hội đồng nhân dân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chức năng Hội đồng nhân dân giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Nhiệm vụ của Hội đồng nhân dân các cấp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệm vụ Hội đồng nhân dân giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ Uỷ ban nhân dân giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ bảng chức năng trang một trăm bốn mươi lăm",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ bảng trong bài giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Chức năng, nhiệm vụ của Hội đồng nhân dân: chức năng",
+        "tu_khoa_mo_rong": [
+          "cơ quan quyền lực địa phương",
+          "chức năng đại diện quyết định",
+          "chức năng giám sát chất vấn"
+        ],
+        "loi_giai_thich_thai_son": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện ý chí, nguyện vọng, quyền làm chủ của nhân dân, do nhân dân bầu ra em nhé. Hội đồng nhân dân có chức năng đại diện, quyết định vấn đề quan trọng của địa phương, giám sát. Cụ thể là thông qua nghị quyết, bầu, miễn nhiệm chức danh chủ chốt, giám sát tuân theo Hiến pháp, pháp luật, thực hiện nghị quyết, chất vấn thành viên Uỷ ban nhân dân."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "1. Chức năng, nhiệm vụ của Hội đồng nhân dân: nhiệm vụ",
+        "tu_khoa_mo_rong": [
+          "nhiệm vụ cấp tỉnh vĩ mô",
+          "nhiệm vụ cấp xã cơ sở",
+          "ngân sách quy hoạch địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Nhiệm vụ Hội đồng nhân dân phân định rõ theo từng cấp em nhé. Cấp tỉnh vĩ mô, định hướng chiến lược: thông qua quy hoạch, quyết định kế hoạch phát triển kinh tế xã hội, dự toán, phân bổ, quyết toán ngân sách, chủ trương đầu tư, biên chế, chính sách đất đai, giáo dục, y tế, giám sát Uỷ ban nhân dân. Cấp xã quyết định vấn đề sát đời sống dân cư: hạ tầng cơ sở, ngân sách, đất đai, môi trường, an sinh."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "tu_khoa_mo_rong": [
+          "cơ quan chấp hành hành chính",
+          "tổ chức thi hành nghị quyết",
+          "quản lí hành chính địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành của Hội đồng nhân dân, cơ quan hành chính nhà nước ở địa phương em nhé. Chức năng là tổ chức thi hành Hiến pháp, pháp luật, nghị quyết Hội đồng nhân dân, nhiệm vụ cấp trên giao. Cấp tỉnh quản lí, điều hành vĩ mô toàn địa phương; cấp xã trực tiếp thực hiện chính sách, phục vụ nhu cầu thiết thực, thủ tục hành chính hằng ngày của dân."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng trang 145: Ba chức năng của Hội đồng nhân dân",
+        "tu_khoa_mo_rong": [
+          "bảng trang một trăm bốn mươi lăm",
+          "ba chức năng Hội đồng nhân dân",
+          "đại diện quyết định giám sát"
+        ],
+        "loi_giai_thich_thai_son": "Bảng trang một trăm bốn mươi lăm trình bày ba chức năng của Hội đồng nhân dân em nhé. Chức năng đại diện là nền tảng, thu thập tâm tư, nhu cầu nhân dân, tiếp xúc, tiếp công dân. Chức năng quyết định cụ thể hoá quy định cấp trên vào thực tế địa phương qua nghị quyết kế hoạch, ngân sách. Chức năng giám sát bảo đảm thượng tôn pháp luật, giám sát tuân theo Hiến pháp, pháp luật, chất vấn, lấy phiếu tín nhiệm."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy đảo Hội đồng Uỷ ban",
+          "Hội đồng quyền lực quyết định",
+          "Uỷ ban chấp hành hành chính"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là đảo vai trò Hội đồng nhân dân với Uỷ ban nhân dân em nhé. Hội đồng nhân dân là cơ quan quyền lực ở địa phương, do nhân dân bầu ra, quyết định vấn đề quan trọng, giám sát. Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành, hành chính nhà nước, tổ chức thi hành Hiến pháp, pháp luật, nghị quyết. Nhớ: Hội đồng quyết định, giám sát; Uỷ ban chấp hành, quản lí hành chính."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhiệm vụ giống nhau",
+          "cấp tỉnh vĩ mô chiến lược",
+          "cấp xã sát dân cơ sở"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nói Hội đồng nhân dân, Uỷ ban nhân dân các cấp thực hiện nhiệm vụ giống hệt nhau em nhé. Nhiệm vụ phân định theo cấp, khu vực: cấp tỉnh vĩ mô, hoạch định chính sách, chiến lược dài hạn, quản lí toàn địa phương; cấp xã thực thi trực tiếp, sát dân, giải quyết vấn đề cơ sở, đời sống hằng ngày. Phường còn đặc thù đô thị như hạ tầng, chỉnh trang, thu phí, lệ phí, phối hợp liên phường."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy Uỷ ban do dân bầu",
+          "Hội đồng bầu Uỷ ban",
+          "chịu trách nhiệm cấp trên"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nói Uỷ ban nhân dân do nhân dân địa phương trực tiếp bầu ra em nhé. Cơ quan do nhân dân bầu là Hội đồng nhân dân. Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, chịu trách nhiệm trước Hội đồng nhân dân và cơ quan hành chính nhà nước cấp trên. Hội đồng nhân dân chịu trách nhiệm trước nhân dân địa phương và cơ quan nhà nước cấp trên, đồng thời bầu, miễn nhiệm chức danh chủ chốt cùng cấp."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ xã H thoát nước",
+          "nghị quyết rác thải ven sông",
+          "Uỷ ban tổ chức thực hiện"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ tình huống trong sách: Hội đồng nhân dân xã H biểu quyết nghị quyết cải tạo hệ thống thoát nước, xử lí dứt điểm đổ rác thải trái phép ven sông Lam em nhé. Uỷ ban nhân dân xã ban hành kế hoạch, phân công thôn, đoàn thanh niên, công ty môi trường ra quân, lắp camera, nạo vét cống rãnh, xử phạt hộ xả nước thải chưa qua xử lí. Đây là chức năng chấp hành, hành chính của Uỷ ban nhân dân."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ xã T tuyên truyền",
+          "phổ biến Hiến pháp dân cư",
+          "thượng tôn pháp luật địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ Uỷ ban nhân dân xã T trong sách tổ chức tuyên truyền, phổ biến sâu rộng Hiến pháp đến từng cụm dân cư trên địa bàn em nhé. Uỷ ban nhân dân chỉ đạo bộ phận chuyên môn sinh hoạt chuyên đề, nâng cao nhận thức, hình thành nếp sống, làm việc theo Hiến pháp, pháp luật cho cán bộ, công chức, nhân dân. Học sinh ủng hộ bằng hành vi phù hợp lứa tuổi, phê phán hành vi gây ảnh hưởng tiêu cực."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL10_B21_PX1",
+        "nhan_dinh": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí và nguyện vọng của nhân dân địa phương.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "cơ quan quyền lực"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng vị trí Hội đồng."
+      },
+      {
+        "id": "KTPL10_B21_PX2",
+        "nhan_dinh": "Uỷ ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "cơ quan chấp hành"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng chức năng Uỷ ban."
+      },
+      {
+        "id": "KTPL10_B21_PX3",
+        "nhan_dinh": "Hội đồng nhân dân các cấp có cùng một chức năng là quyết định các vấn đề quan trọng của địa phương nên đều thực hiện những nhiệm vụ giống nhau.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "nhiệm vụ khác nhau"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nhiệm vụ phân định theo cấp."
+      },
+      {
+        "id": "KTPL10_B21_PX4",
+        "nhan_dinh": "Nhiệm vụ của Uỷ ban nhân dân các cấp, các khu vực có sự khác biệt nhất định.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "khác biệt theo cấp"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Khác theo cấp, khu vực."
+      },
+      {
+        "id": "KTPL10_B21_PX5",
+        "nhan_dinh": "Hội đồng nhân dân do Uỷ ban nhân dân cùng cấp bầu ra.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "nhân dân bầu"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nhân dân bầu Hội đồng."
+      },
+      {
+        "id": "KTPL10_B21_PX6",
+        "nhan_dinh": "Uỷ ban nhân dân có chức năng tổ chức thi hành Hiến pháp, pháp luật, thực hiện các nghị quyết của Hội đồng nhân dân và nhiệm vụ từ cấp trên giao phó.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "tổ chức thi hành"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng chức năng thi hành."
+      }
+    ]
+  }
+}
