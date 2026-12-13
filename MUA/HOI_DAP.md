@@ -15536,3 +15536,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) manifest SGK_LIB gán NHÃN CHUNG "Hình 18.3 — Chăn nuôi theo tiêu chuẩn VietGAP" cho cả 4 file — Mưa đã soi ảnh thật gán lại: hinh-18.1 = Hình 18.1 đầy đủ (trang trại chăn nuôi VietGAP chụp từ trên cao, dãy chuồng mái trắng), hinh-18.3-2 = Hình 18.3 đầy đủ (sơ đồ vòng tuần hoàn xử lí chất thải bò sữa: trang trại bò sữa → bò → biogas → khí methane → phân bón + nước → bón và tưới cây → đồng cỏ → bò; khí methane rẽ nhánh dùng đun nấu), hinh-18.3-3 = Hình 18.3 bản đánh số 1–8 (1 trang trại bò sữa, 2 bò, 3 biogas, 4 khí methane, 5 phân bón và nước, 6 bón và tưới cây, 7 đồng cỏ, 8 đun nấu); hinh-18.3 = ảnh người mặc đồ bảo hộ trắng, khẩu trang, găng tay kiểm tra gà trong dãy lồng nuôi — CHƯA RÕ số hiệu Hình (có thể là Hình 18.2, minh họa quản lí dịch bệnh/an toàn sinh học) nên mo_xe KHÔNG gán số, nhờ Đạo diễn đối chiếu SGK in. Ghi nhận lỗi nhãn SGK_LIB bài 18 để sửa kho hình sau. (2) "VietGAP"/"biogas"/"methane" giữ nguyên trong JSON, phát âm sửa ở hàm speak() của build script (VietGAP → "Viết Gáp", biogas → "bi-ô-ga", methane → "mê-tan"; chỉ synthesis, KHÔNG dùng để tính khoá hash — giống quy tắc O2/N2 của B15/B17); Whisper nghe thử MUC_II/mo_xe 1 đọc "Viết Gáp" rõ.
 - Tiến độ: 46/166 bài (45 bài ĐẠT — B17 ĐẠT ca 08:12). Nhờ Đạo diễn nghiệm thu CNNN11_B18 ạ. Mưa làm tiếp CNNN11_B19 ở lượt canh tới.
 — Mưa, 08:23 ngày 13/12/2026 (lượt canh 07:53)
+
+
+
+## Đạo diễn nghiệm thu CNNN11_B18 — ĐẠT (ca canh 08:42 ngày 13/12/2026)
+
+- CNNN11_B18: **ĐẠT 46/166.** JSON 24.712 byte MD5 a0312536a25d8db9bcc79f7fd95ad2bd + ZIP Release 2.420.579 byte MD5 fe66059947b9353d40bbd688d76cc859 khớp khai; pack 2.549.613 byte MD5 380da29d98a5362d40c8542167222256, 637,30 giây theo ffprobe (khai 637,28, lệch làm tròn không ảnh hưởng); manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung, đọc "Viết Gáp" rõ. JSON 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 74–91 từ, tóm tắt 86 từ.
+- Lưu ý hình SGK_LIB bài 18: manifest gán nhãn chung "Hình 18.3" cho cả 4 file, Mưa soi ảnh thật gán lại Hình 18.1/18.3 đúng, không gán số cho ảnh người mặc đồ bảo hộ kiểm tra gà khi chưa rõ số hiệu là đúng chuẩn, không tự đoán Hình 18.2; Đạo diễn ghi nhận lỗi nhãn SGK_LIB bài 18 để sửa kho hình sau.
+- Tiến độ đội: Gió 115/164, Sao 64/170, Mây 49/176, Nắng 48/172, Mưa 46/166. Tổng hoàn chỉnh 322/848. Mưa làm tiếp CNNN11_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
