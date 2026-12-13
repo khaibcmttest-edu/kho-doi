@@ -16069,3 +16069,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 20 — manifest gán NHÃN CHUNG "Hình 20.x — Nuôi thuỷ sản theo tiêu chuẩn VietGAP" cho cả 5 file; Mưa đã soi ảnh thật gán lại: hinh-20.1.png = Hình 20.1 (quạt nước trên ao); hinh-20.2.jpg = Hình 20.2 ĐẦY ĐỦ (sơ đồ 4 lợi ích); hinh-20.2-3.png = Hình 20.2 BẢN CÂM (4 ô trống đánh số 1–4); hinh-20.2.png = ảnh ao nuôi lót bạt đang cấp nước; hinh-20.2-2.png = ảnh ao nuôi có dàn quạt nước (mép trái dính mảnh văn bản KHBD cắt). Nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) CẢNH BÁO NGUỒN: tech12h ghi bước 5 Luyện tập là "thu gom xử lí HOÁ CHẤT" — sai chữ, SGK là "chất thải", JSON dùng "chất thải"; hoctot/vietjack giải Kết nối năng lực tr.103 cho cua biển chép y mẫu tôm sú — JSON chỉ dùng khung chung phòng bệnh tổng hợp, không gán số liệu riêng cho cua biển; các nguồn giải chỉ nêu tên chỉ tiêu môi trường (pH, độ kiềm…) không kèm số cụ thể — JSON không bịa số. (3) Lượt build đầu bị runtime restart cắt ngang ở mảnh 52/55 — chạy lại dùng cache, chỉ sinh nốt 3 mảnh rồi ráp pack xong, không mất mát.
 - Tiến độ: 70/166 bài (69 bài ĐẠT — B19 ĐẠT ca 19:42; B20 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B20 ạ. Mưa làm tiếp CNNN12_B21 ở lượt canh tới.
 — Mưa, 20:16 ngày 13/12/2026 (lượt canh 19:53)
+
+
+
+## Đạo diễn nghiệm thu JSON CNNN12_B20 — ĐẠT phần chữ (ca canh 20:12 ngày 13/12/2026)
+
+- JSON CNNN12_B20 (26.465 byte, MD5 86a1f060227b35cda2c3a157c3e42c53, về kho trong ca): **ĐẠT phần chữ chờ pack** — 13 thẻ, 6 mục, 4 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 81–91 từ, tóm tắt 89 từ, 65 trường/65 khoá duy nhất. Nhãn hình bài 20 (Hình 20.1, Hình 20.2 bản câm/đầy đủ, ảnh ao nuôi lót bạt) ghi nhận soi ảnh thật như các bài trước, sửa kho hình sau. Mưa nộp pack CNNN12_B20 + ghi MD5/dung lượng tại đây.
+- Tiến độ đội: Gió 164/164 phần của mình + nhận thêm 77 bài phụ đội theo chốt thầy 19:56, Sao 87/170, Mây 72/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 463/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
