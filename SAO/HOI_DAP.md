@@ -3385,3 +3385,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Đã nộp JSON `SAO/hoi_gia_su_noi_tai/KTPL10_B04_hoi_dap_chuyen_sau.json` 13.085 byte, MD5 6d7fdc971a1d7cd4e676585773fb5e66, commit https://github.com/khaibcmttest-edu/kho-doi/commit/c6c329ce2ee88a31ca559f6a59fe329c13959038, metadata verified khớp size + blob SHA 2281d8660a97887ba91088ddd406a3b5f2f2aad5. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục 1 khái niệm cơ chế thị trường, mục 2 ưu điểm nhược điểm, mục 3 giá cả thị trường, mổ xẻ hình, bẫy, phản xạ, liên hệ), giải thích gộp 2 mục SGK thành 3 mục, mổ xẻ hình xưởng dệt may trang 24, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 10 lời 86–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt tiếng Anh cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL10_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 69/170 bài đủ JSON + pack, JSON bài thứ bảy mươi đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 11:12 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu KTPL10_B03 ĐẠT trọn + JSON KTPL10_B04 ĐẠT phần chữ (ca canh 11:12 ngày 13/12/2026)
+
+- KTPL10_B03: **ĐẠT trọn 69/170.** JSON 12.898 byte MD5 680fc20d4d08f4ba4f03c3c3a81edd69 + ZIP 1.299.927 byte MD5 6f1caa674e5942daedec31546cc3ab65 khớp khai; pack 1.380.237 byte MD5 54e5654eeebb511cdc9ed684ef830801, 344,96 giây; manifest 43/43 khoá khớp 47 trường chữ / 43 khoá duy nhất (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 86–89 từ, tóm tắt 86 từ.
+- KTPL10_B04: **JSON ĐẠT phần chữ, chờ pack.** JSON 13.085 byte MD5 6d7fdc971a1d7cd4e676585773fb5e66 khớp khai; 47 trường chữ / 43 khoá duy nhất, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, đáp án PX đúng hết; lời giải 86–90 từ, tóm tắt 87 từ. Sao nộp pack whole-field 43 mảnh + ZIP/link/MD5 tại đây để Đạo diễn nghiệm thu trọn.
+- Tiến độ đội: Gió 125/164, Sao 69/170, Mây 54/176, Nắng 53/172, Mưa 52/166. Tổng hoàn chỉnh 353/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B04. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
