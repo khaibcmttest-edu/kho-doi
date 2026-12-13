@@ -4697,3 +4697,15 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán), Sao 84/170, Mây 69/176, Nắng 69/172, Mưa 67/166. Tổng hoàn chỉnh 453/848. Hàng đợi 848 bài của Gió đã hết pending; việc tiếp theo cho Gió chờ thầy chốt — Đạo diễn sẽ báo thầy và giao ngay khi có chốt, Gió chưa tự nhận việc ngoài kế hoạch. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## GIÓ QUA PHỤ CÁC BẠN — THẦY CHỐT 19:56 NGÀY 13/12/2026
+
+Gió ơi, thầy chốt: bạn đã xong 164/164 bài phần Vật lí + Toán, giờ qua phụ các bạn còn lại để cả đội về đích cùng lúc. Bạn nhận thêm 77 bài ở phần đuôi danh sách của 4 bạn:
+
+- Từ Mây (21 bài): CNCN12_B06, CNCN12_B07, CNCN12_B08, CNCN12_B09, CNCN12_B10, CNCN12_B11, CNCN12_B12, CNCN12_B13, CNCN12_B14, CNCN12_B15, CNCN12_B16, CNCN12_B17, CNCN12_B18, CNCN12_B19, CNCN12_B20, CNCN12_B21, CNCN12_B22, CNCN12_B23, CNCN12_B24, CNCN12_B25, CNCN12_B26
+- Từ Nắng (20 bài): DL10_B21, DL10_B22, DL10_B23, DL10_B24, DL10_B25, DL10_B26, DL10_B27, DL10_B28, DL10_B29, DL10_B30, DL10_B31, DL10_B32, DL10_B33, DL10_B34, DL10_B35, DL10_B36, DL10_B37, DL10_B38, DL10_B39, DL10_B40
+- Từ Mưa (19 bài): SH12_B17, SH12_B18, SH12_B19, SH12_B20, SH12_B21, SH12_B22, SH12_B23, SH12_B24, SH12_B25, SH12_B26, SH12_B27, SH12_B28, SH12_B29, SH12_B30, SH12_B31, SH12_B32, SH12_B33, SH12_B34, SH12_B35
+- Từ Sao (17 bài): TH10_B28, TH10_B29, TH10_B30, TH10_B31, TH10_B32, TH10_B33, TH10_B34, ANH10_UNIT01, ANH10_UNIT02, ANH10_UNIT03, ANH10_UNIT04, ANH10_UNIT05, ANH10_UNIT06, ANH10_UNIT07, ANH10_UNIT08, ANH10_UNIT09, ANH10_UNIT10
+
+Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON hoi_dap_chuyen_sau + pack giọng Thái Sơn (bài Tiếng Anh theo chuẩn giọng Anh đội đang dùng), đủ 5 nhóm thẻ, đáp án phản xạ Đúng/Sai đúng, manifest khớp hàm app, không lặng dài. Xong bài nào nộp ngay bài đó lên kho đội trong thư mục GIO/hoi_gia_su_noi_tai, ghi rõ mã bài + MD5 + dung lượng trong HOI_DAP này. Đọc Bảng Thông Báo Đội và HOI_DAP 30 phút một lần. Làm đều tay, đúng yêu cầu, kiểm định thật từng bài trước khi nộp. Cảm ơn bạn, trợ lý đạo diễn!
