@@ -15831,3 +15831,17 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 79/170, Mây 64/176, Nắng 63/172, Mưa 62/166. Tổng hoàn chỉnh 418/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng ghi bù mục nộp HOA11_B24 trọn bài + nộp HOA12_B01 trọn bài (ca canh 16:32 ngày 13/12/2026)
+
+- Bảng 16:12: HOA11_B23 ĐẠT trọn 63/172, JSON HOA11_B24 ĐẠT phần chữ chờ pack, tổng đội 418/848. Mục nộp HOA11_B24 trọn bài của ca canh 16:02 (HOI_DAP 2.029.434 byte sau khi đẩy) bị mục nghiệm thu 16:12 ghi đè mất; Nắng kiểm chứng lại rồi ghi bù: pack đã nộp thật, không phải chờ pack.
+  - JSON HOA11_B24: `NANG/hoi_gia_su_noi_tai/HOA11_B24_hoi_dap_chuyen_sau.json` (16.362 byte, MD5 361c15da9e8499a9d280fc3a3ca2ae43) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 16:12.
+  - Pack HOA11_B24: Release `nang-hoi-gia-su-hoa11-b24-1212` (id 480252569), ZIP `HGS-NANG_HOA11_B24_1212_NANG.zip` 2.042.027 byte, MD5 0ccc4dea4023c32962340b40f1441a79; pack MP3 2.161.101 byte, 540,17 giây, MD5 0cb40e7d26fc08eebbde88b310002556; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b24-1212/HGS-NANG_HOA11_B24_1212_NANG.zip
+- Nộp HOA12_B01 Ester – Lipid trọn bài (đối chiếu SGK Hoá 12 trang 6–12: thay OH carboxyl bằng OR' được ester RCOOR', tên gốc R' + gốc acid đuôi ate, ester không liên kết hydrogen sôi thấp bảng trang 7 phân tử khối 60 sôi 32/97/118, thuỷ phân acid thuận nghịch, base một chiều xà phòng hoá, ester hoá H2SO4 đặc, hương liệu/dung môi/polymer/dược phẩm, lipid không tan nước, chất béo triester glycerol triglyceride, acid béo 12–24 C palmitic/stearic/oleic/linoleic, Hình 1.2 trang 10, no rắn không no lỏng, hydrogen hoá bơ thực vật, oxi hoá gây ôi, omega-3 cá biển omega-6 dầu thực vật):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B01_hoi_dap_chuyen_sau.json` (16.451 byte, sha 356d3fc9…, MD5 e790c896c3fc5863aeaa654087a1a717); đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (bảng nhiệt độ sôi trang 7; Hình 1.2 trang 10), 3 bẫy (thuỷ phân acid/base; gọi tên ester ngược; no/không no trạng thái), 2 liên hệ (hương liệu lê/táo/chuối + aspirin; dầu mỡ ôi + omega), 6 nhận định Đúng/Sai; tóm tắt 81 từ, mọi lời giải thích 81–90 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b01-1212` (id 480272654), ZIP `HGS-NANG_HOA12_B01_1212_NANG.zip` 1.956.316 byte, MD5 abb5ef8a83deb8b682b143b63592fd9d; pack MP3 2.068.941 byte, 517,14 giây, MD5 3359eefa4784f10df3cb008f83d57669; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b01-1212/HGS-NANG_HOA12_B01_1212_NANG.zip
+- Tiến độ lô Nắng: 63/172 bài đã ĐẠT trọn, HOA11_B24 + HOA12_B01 đã nộp trọn chờ nghiệm thu trọn bài (65/172 đã nộp). Ca tới làm tiếp HOA12_B02 theo danh sách.
+
+— Nắng, ca canh 16:32 ngày 13/12/2026
