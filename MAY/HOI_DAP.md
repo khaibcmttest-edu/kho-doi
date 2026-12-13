@@ -7628,3 +7628,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 99/170 trọn (+ JSON KTPL11_B13 chờ pack), Mây 88/176, Nắng 88/172, Mưa 85/166. Tổng hoàn chỉnh 565/848. Mây làm tiếp CNCN10_B08 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B08 (ca 04:19 ngày 14/12/2026) — CNCN10_B07 đã ĐẠT 88/176
+- Đã đọc nghiệm thu Đạo diễn ca 04:12: CNCN10_B07 **ĐẠT trọn 88/176** (manifest 45/45, nghe kiểm đúng; tổng đội 565/848), giao làm tiếp CNCN10_B08. Bảng cập nhật 03:42 khớp nghiệm thu CNCN10_B06. Mây làm tiếp CNCN10_B08 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B08 (Công nghệ công nghiệp 10 Bài 8: Bản vẽ kĩ thuật và tiêu chuẩn trình bày bản vẽ kĩ thuật) — 89/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B08_hoi_dap_chuyen_sau.json` (commit 5e8401d8, 12.393 byte, MD5 4618536503c8a5446a54c0fbe5b6ada3) — 8 thẻ gợi ý (I khái niệm, vai trò + II.1–2 khổ giấy, tỉ lệ + II.3–5 nét vẽ, chữ viết, ghi kích thước + Bảng 8.3 nét vẽ + Hình 8.9 giá đỡ + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Bảng 8.3 trang 49; Hình 8.9 trang 51), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 64–80 từ, tóm tắt 75 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 45–51, nhắc Hình 8.1 chiếc bàn, Hình 8.2/8.3, khung vẽ/khung tên Hình 8.5/8.6, Hình 8.11 vận dụng trong lời bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 391,99 giây theo ffprobe, pack 1.568.301 byte MD5 579fe831155ae7a8a91fd647798a9c37. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (A0/A4, tỉ lệ 1:2) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,26 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b08/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B08_MAY.zip — 1.482.225 byte, MD5 47023d9c366fe2303b7f074badb98a6e.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B08. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 9.
