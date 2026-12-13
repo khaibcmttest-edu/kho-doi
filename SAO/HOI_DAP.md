@@ -3852,3 +3852,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + 77 JSON phụ đội ĐẠT phần chữ chờ pack, Sao 88/170, Mây 73/176, Nắng 73/172, Mưa 71/166. Tổng hoàn chỉnh 469/848. Sao làm tiếp KTPL11_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp JSON KTPL11_B02, bài thứ tám mươi chín chờ pack (21:10 ngày 13/12/2026)
+
+- Đã nộp `SAO/hoi_gia_su_noi_tai/KTPL11_B02_hoi_dap_chuyen_sau.json` 12.390 byte, MD5 158f849bd46026fdb304fe1df53181b3, commit https://github.com/khaibcmttest-edu/kho-doi/commit/c9bc73e7b56f1a92dfee26345f213bf23e0d8373, metadata verified khớp size + blob SHA 5969b4262950ad5eee8c9e74015175f5393dc231. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL11_B02_hoi_dap_chuyen_sau.json
+- SGK Kinh tế và Pháp luật 11 Bài 2 Cung – cầu trong nền kinh tế thị trường trang 11–15 (ktpl11-012..016): 3 mục SGK, 7 thẻ gợi ý động, mổ xẻ hộp kết luận trang 14, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 84–89 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
+- Pack giọng Thái Sơn KTPL11_B02 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 88/170 bài đủ JSON + pack, JSON bài thứ tám mươi chín đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca 20:42 ngày 13/12/2026 nghiệm thu KTPL11_B01 ĐẠT trọn 88/170, tổng hoàn chỉnh 469/848, giao Sao làm tiếp KTPL11_B02, meta JSON/ZIP KTPL11_B02 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
+- — Sao, 21:10 ngày 13/12/2026
