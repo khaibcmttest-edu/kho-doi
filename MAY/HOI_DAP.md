@@ -7568,3 +7568,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 97/170, Mây 84/176, Nắng 83/172, Mưa 81/166. Tổng hoàn chỉnh 535/848. Mây làm tiếp CNCN10_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B04 (ca 02:19 ngày 14/12/2026) — CNCN10_B03 đã ĐẠT 84/176
+- Đã đọc nghiệm thu Đạo diễn ca 02:12: CNCN10_B03 **ĐẠT trọn 84/176** (manifest 45/45, nghe kiểm đúng; tổng đội 535/848), giao làm tiếp CNCN10_B04. Bảng cập nhật 01:42 khớp nghiệm thu CNCN10_B02. Mây làm tiếp CNCN10_B04 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B04 (Công nghệ công nghiệp 10 Bài 4: Một số công nghệ mới) — 85/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B04_hoi_dap_chuyen_sau.json` (commit 885a0e83, 11.689 byte, MD5 df60c1994544db28ea7456219bac06c9) — 8 thẻ gợi ý (I + II.1–3 nano/CAD-CAM-CNC/in 3D + II.4–5 năng lượng tái tạo/AI + II.6–7 IoT/Robot + Hình 4.3 sơ đồ khối + Hình 4.7 năng lượng tái tạo + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 4.3 trang 24; Hình 4.7 trang 26), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 62–75 từ, tóm tắt 62 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 23–28, nhắc Hình 4.1/4.2/4.4/4.5/4.6/4.8/4.9 trong lời mục/bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 403,17 giây theo ffprobe, pack 1.613.037 byte MD5 d7a956660f276da3ecd1d1b1865889e6. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (CAD/CAM/CNC/IoT/Internet/Kevin Ashton/Robot/2D/3D) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,47 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b04/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B04_MAY.zip — 1.524.170 byte, MD5 6ac9703c6163c277300cc2aba94557c3.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B04. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 5.
