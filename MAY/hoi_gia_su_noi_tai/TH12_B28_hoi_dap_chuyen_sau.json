@@ -1,0 +1,202 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là quy mô chủ đề và nhóm em nhé. Chủ đề không nên quá rộng, đối tượng người dùng cũng nên hạn chế, yêu cầu vừa phải để chuẩn bị tư liệu nhanh và làm xong bằng Google Sites trong ba tiết thực hành. Nhóm không quá ba người; sản phẩm vẫn phải đủ ba đến bốn bài viết ngắn, đa phương tiện, liên kết, biểu mẫu.",
+    "tu_khoa_mo_rong": [
+     "bẫy chủ đề quá rộng",
+     "nhóm 3 người 3 tiết thực hành"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là bảng chọn ngang và dọc em nhé. Bài 26 trang con của Trang chủ tạo bảng chọn đổ xuống theo chiều dọc; muốn bảng chọn trải ngang trên thanh điều hướng thì tạo các trang mới cùng cấp với Trang chủ, Hình 28.3. Kéo thả trong bảng chọn Trang đổi được vị trí, thứ tự và mức hiển thị của trang.",
+    "tu_khoa_mo_rong": [
+     "bẫy bảng chọn ngang dọc",
+     "trang cùng cấp kéo thả mức hiển thị"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là số màu, số phông của mẫu em nhé. Mỗi mẫu giao diện có bảng màu ba màu: hai màu tông nhẹ cố định, một màu tông đậm điều chỉnh được; phông chữ có ba phông và kiểu cố định. Chọn mẫu Đơn giản xong mới nháy năm hình tròn màu, chọn một trong ba phông, chọn Kiểu 1, Kiểu 2 hoặc Kiểu 3, Hình 28.5.",
+    "tu_khoa_mo_rong": [
+     "bẫy bảng màu phông chữ mẫu",
+     "3 màu 2 cố định 3 phông Kiểu 1 2 3"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một em nhé. Sản phẩm có đa phương tiện, ít nhất ba đến bốn bài viết ngắn, bố cục hợp lí, mọi trang có đa phương tiện, bảng chọn, liên kết, biểu mẫu, bài thuyết minh ngắn. Chủ đề không quá rộng, người dùng hạn chế, cá nhân hoặc nhóm không quá ba người, xong trong ba tiết bằng Google Sites; gợi ý Lớp 12A thân yêu, kỉ niệm THPT, quê hương.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Nhiệm vụ 1. Lựa chọn chủ đề",
+    "tu_khoa_mo_rong": [
+     "lựa chọn chủ đề thực hành tổng hợp",
+     "nhóm không quá 3 người 3 tiết Google Sites"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ hai em nhé. Làm đủ phân tích, định hình ý tưởng, thiết kế, chuẩn bị tư liệu như Bài 23. Ví dụ Địa lí Việt Nam: người dùng là học sinh yêu địa lí; dàn ý gồm tự nhiên, kinh tế xã hội, trắc nghiệm, trang riêng biển đảo Hoàng Sa, Trường Sa. Trang chủ hai khối, điều hướng bốn mục, màu nhẹ tươi tắn, Sans Serif cỡ 10, 12, 18; chuẩn bị bản đồ, bài viết, hình, nhạc, câu hỏi, logo, favicon, ảnh nền.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Nhiệm vụ 2. Thực hiện các bước chuẩn bị",
+    "tu_khoa_mo_rong": [
+     "các bước chuẩn bị Bài 23",
+     "Địa lí Việt Nam Sans Serif logo favicon"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ ba em nhé. Bước một, bảng chọn ngang: khác Bài 26 trang con đổ xuống dọc, hãy tạo Tự nhiên, Kinh tế Xã hội, Trắc nghiệm cùng cấp với Trang chủ bằng dấu cộng Trang mới trong bảng chọn Trang, Hình 28.1 đến 28.3; kéo thả để đổi thứ tự, mức hiển thị. Bước hai, mẫu giao diện ở bảng chọn Giao diện, Hình 28.4: bảng màu ba màu, phông ba phông cố định, chọn mẫu như Đơn giản rồi chỉnh màu, phông.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ 3. Xây dựng các trang web theo chủ đề",
+    "tu_khoa_mo_rong": [
+     "xây dựng trang web bảng chọn ngang",
+     "trang cùng cấp mẫu giao diện Hình 28.1 28.4"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập em nhé. Hãy thực hiện các thao tác kéo thả để thay đổi vị trí và mức hiển thị của một trang so với các trang khác: kéo một trang lên xuống đổi thứ tự trên thanh điều hướng, kéo lệch vào trong thành trang con, kéo ra ngoài thành trang cùng cấp, rồi quan sát bảng chọn thay đổi thế nào.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "luyện tập kéo thả vị trí mức hiển thị trang"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng em nhé. Tiếp tục đề tài Những bài ca đi cùng năm tháng, vận dụng kiến thức ở Nhiệm vụ 3 để thiết lập bảng chọn trên thanh điều hướng theo chiều ngang: tạo các trang cùng cấp với Trang chủ, đặt tên ngắn gọn theo nội dung, rồi lựa chọn mẫu giao diện, bảng màu và phông chữ cho phù hợp với đề tài âm nhạc.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "vận dụng Những bài ca đi cùng năm tháng bảng chọn ngang"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Chủ đề vừa phải, nhóm tối đa ba.",
+    "id": "TH12_B28_PX1",
+    "nhan_dinh": "Nhóm thực hành tổng hợp không quá ba người, làm trong ba tiết trên lớp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Mọi trang đều có đa phương tiện.",
+    "id": "TH12_B28_PX2",
+    "nhan_dinh": "Trang web sản phẩm có thể là trang văn bản thuần chữ, không cần đa phương tiện.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "đa phương tiện",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Hình 28.3 hiện bốn mục ngang.",
+    "id": "TH12_B28_PX3",
+    "nhan_dinh": "Muốn bảng chọn nằm ngang, tạo các trang mới cùng cấp với Trang chủ.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Màu tông đậm chỉnh được.",
+    "id": "TH12_B28_PX4",
+    "nhan_dinh": "Bảng màu của mẫu giao diện có ba màu đều cố định, không chỉnh được.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "tông đậm",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Như di chuyển thư mục trong cây.",
+    "id": "TH12_B28_PX5",
+    "nhan_dinh": "Kéo thả trong bảng chọn Trang đổi được thứ tự và mức hiển thị của trang.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Chỉ ba phông kiểu cố định.",
+    "id": "TH12_B28_PX6",
+    "nhan_dinh": "Mẫu giao diện cho chọn tự do mọi phông chữ, không giới hạn số phông.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "ba phông",
+     "không đúng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 28.2, 28.3 em nhé. Hình 28.2: bảng chọn bên phải đang mở thẻ Trang, các nút Mục trình đơn mới, Nhúng toàn bộ trang, Đường liên kết mới, Trang mới; nút dấu cộng ở dưới được khoanh đỏ để thêm Trang mới, nhập tên rồi chọn Xong. Hình 28.3: thanh điều hướng hiện ngang Trang chủ, Tự nhiên, Kinh tế Xã hội, Trắc nghiệm; khung Trang bên phải liệt kê ba trang mới cùng cấp.",
+    "so_hieu_hinh": "Hình 28.2 và 28.3. Thao tác tạo trang mới, kết quả ba trang mới",
+    "tu_khoa_mo_rong": [
+     "Hình 28.2 28.3 tạo trang mới",
+     "dấu cộng Trang mới cùng cấp Trang chủ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 28.5, 28.6 em nhé. Hình 28.5: bên trái bảng Màu của mục có Kiểu 1, Kiểu 2, Kiểu 3, Hình ảnh; bên phải mẫu Đơn giản với năm vòng tròn màu, biểu tượng thứ sáu là vòng tròn màu hoặc thùng sơn, dưới là Nhạt, Cổ điển, Nét đậm. Hình 28.6: khi chọn Kiểu 3, hiện bảng chọn sắc thái màu, thanh chọn màu và mã màu để chỉnh luân phiên tới khi ưng ý.",
+    "so_hieu_hinh": "Hình 28.5 và 28.6. Chọn mẫu Đơn giản, điều chỉnh màu Kiểu 3",
+    "tu_khoa_mo_rong": [
+     "Hình 28.5 28.6 mẫu Đơn giản Kiểu 3",
+     "biểu tượng thứ sáu sắc thái mã màu"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ lựa chọn chủ đề giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1: Lựa chọn chủ đề",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ các bước chuẩn bị giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 2: Thực hiện các bước chuẩn bị",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ xây dựng các trang web giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 3: Xây dựng các trang web",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 28.2 và 28.3 giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 28.2 và 28.3: Tạo trang mới, kết quả",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 28.5 và 28.6 giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 28.5 và 28.6: Mẫu Đơn giản, Kiểu 3",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH12_B28",
+ "ten_bai": "Bài 28: Thực hành tổng hợp",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, chọn chủ đề vừa phải, làm cá nhân hoặc nhóm không quá ba người, sản phẩm có ít nhất ba đến bốn bài viết ngắn, đa phương tiện, bảng chọn, liên kết và biểu mẫu. Hai, chuẩn bị như Bài 23: đối tượng, dàn ý, bố cục, màu sắc, phông chữ và tư liệu. Ba, dựng bằng Google Sites: tạo các trang cùng cấp để bảng chọn nằm ngang, rồi chọn mẫu giao diện."
+}
