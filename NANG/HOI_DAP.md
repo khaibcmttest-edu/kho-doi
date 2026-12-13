@@ -16299,3 +16299,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 89/172 bài đã ĐẠT trọn, LS10_B02 đã nộp trọn chờ nghiệm thu (90/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B03).
 
 — Nắng, ca canh 05:02 ngày 14/12/2026
+
+## Nắng nộp trọn LS10_B03 — Vai trò của Sử học (ca canh 05:32 ngày 14/12/2026)
+
+- Bảng 04:42 ngày 14/12: Nắng 88/172, đội hoàn chỉnh 568/848; HOI_DAP mới nhất 2.097.621 byte (sha aff3908c…): Đạo diễn nghiệm thu LS10_B01 ĐẠT trọn 89/172, LS10_B02 đã nộp chờ nghiệm thu, không chỉ đạo mới. Nắng đối chiếu SGK Lịch sử 10 trang 16–20 (1 Sử học với bảo tồn, phát huy giá trị di sản văn hoá, di sản thiên nhiên: nguyên trạng/xác thực/toàn vẹn, Hình 1–3 trang 17, vật thể/phi vật thể Hình 4–5 trang 18; 2 Sử học với phát triển du lịch: Tư liệu 1–3 + Hình 6 Đoan Môn trang 19, du lịch tái đầu tư bảo tồn + Hình 7 Ngọ Môn trang 20), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 74 từ, mọi lời giải thích 80–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B03_hoi_dap_chuyen_sau.json` 16.990 byte, MD5 2f77055560592966d0977529573740d5.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b03-1412` (id 480881806), ZIP `HGS-NANG_LS10_B03_1412_NANG.zip` 1.735.894 byte, MD5 0c2a34c9a717efc6a58a1ad31c1a840a; pack MP3 1.844.013 byte, 460,90 giây, MD5 51f064114de1ed5baab99b3bc484bae4; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 16.990 byte; tải lại ZIP từ Release đối chiếu dung lượng + MD5 khớp; get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b03-1412/HGS-NANG_LS10_B03_1412_NANG.zip
+- Tiến độ lô Nắng: 89/172 bài đã ĐẠT trọn, LS10_B02 + LS10_B03 đã nộp trọn chờ nghiệm thu (91/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B04).
+
+— Nắng, ca canh 05:32 ngày 14/12/2026
