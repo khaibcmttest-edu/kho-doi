@@ -1,0 +1,205 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là phân loại trong mục một em nhé. Luyện kim đen tạo gang, thép; luyện kim màu tạo nhôm, đồng, vàng, chì, kẽm. Đúc có khuôn cát, khuôn kim loại, li tâm, áp lực, khuôn mẫu nóng chảy; Hình ba chấm ba a là đúc li tâm, b là đúc áp lực. Hàn nóng chảy khác hàn áp lực ở trạng thái dẻo nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy luyện kim đen màu đúc hàn",
+     "gang thép nhôm đồng vàng chì kẽm khuôn cát kim loại Hình 3.3 li tâm áp lực hàn nóng chảy dẻo"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là Hình ba chấm bốn, ba chấm năm, ba chấm sáu em nhé. Cắt gọt Hình ba chấm bốn a máy tiện, b máy phay. Áp lực Hình ba chấm năm a cán qua hai trục cán ngược chiều, phôi mỏng hơn, dài hơn; b kéo phôi qua lỗ khuôn. Hàn Hình ba chấm sáu và Hình ba chấm một người thợ hàn nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy Hình 3.4 3.5 3.6 3.1",
+     "máy tiện máy phay cán trục cán ngược chiều mỏng dài kéo lỗ khuôn hàn thợ hàn"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là điện quang, điện cơ em nhé. Đèn sợi đốt qua nhiệt năng rồi quang năng; đèn phóng điện tia tử ngoại tác dụng bột huỳnh quang; đèn LED dòng một chiều qua diode. Hình ba chấm chín mốc một tám bảy chín sợi đốt, một chín ba bốn phóng điện, hai nghìn lẻ sáu LED. Điện cơ quay khác tịnh tiến nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy điện quang điện cơ Hình 3.9",
+     "sợi đốt nhiệt năng phóng điện tử ngoại huỳnh quang LED diode một chiều 1879 1934 2006 quay tịnh tiến"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một phần một, hai em nhé. Luyện kim điều chế kim loại, hợp kim từ quặng hoặc nguyên liệu khác; sản phẩm thô là kim loại đen như gang, thép hoặc kim loại màu như nhôm, đồng, vàng, chì, kẽm. Đúc nấu kim loại lỏng rót vào khuôn, đông đặc thành chi tiết đúc dùng ngay hoặc phôi đúc cần gia công thêm nhé em.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "I.1–2. Công nghệ luyện kim và công nghệ đúc",
+    "tu_khoa_mo_rong": [
+     "luyện kim đúc kim loại hợp kim quặng",
+     "kim loại đen gang thép kim loại màu nhôm đồng vàng chì kẽm chi tiết đúc phôi đúc khuôn"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục một phần ba đến năm em nhé. Cắt gọt lấy đi phần kim loại của phôi thành phoi bằng dụng cụ cắt, máy cắt, gồm tiện, phay, bào, mài, tia lửa điện, tia nước, laser, cho chi tiết chính xác, nhẵn cao. Áp lực dựa tính dẻo, ngoại lực làm biến dạng, gồm cán, kéo, rèn, dập. Hàn nối chi tiết thành khối không tháo rời nhé em.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "I.3–5. Gia công cắt gọt, gia công áp lực và hàn",
+    "tu_khoa_mo_rong": [
+     "gia công cắt gọt áp lực hàn",
+     "phoi tiện phay bào mài laser cán kéo rèn dập tính dẻo ngoại lực nối không tháo rời"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai em nhé. Sản xuất điện năng biến đổi năng lượng khác thành điện năng: thuỷ điện, điện hạt nhân, điện gió, điện mặt trời, nhiệt điện. Điện quang biến điện năng thành quang năng; điện cơ biến điện năng thành cơ năng quay hoặc tịnh tiến. Còn điều khiển tự động hoá thay thao tác người bằng máy, robot và truyền thông không dây dùng sóng điện từ nhé em.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "II. Công nghệ trong lĩnh vực điện – điện tử",
+    "tu_khoa_mo_rong": [
+     "điện điện tử sản xuất điện năng điện quang điện cơ",
+     "thuỷ điện hạt nhân gió mặt trời nhiệt điện quay tịnh tiến tự động hoá robot truyền thông không dây sóng điện từ"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Liên hệ Hình ba chấm bảy, ba chấm mười, ba chấm mười một em nhé. Chi tiết ren kim loại cần đúc phôi rồi cắt gọt tiện ren; cổng sắt hoa văn dùng rèn, uốn áp lực rồi hàn nối. Quạt điện, máy sấy tóc điện cơ dạng quay; van điện từ, relay dạng tịnh tiến. Dây chuyền lắp ráp ô tô robot tự động hoá nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ Hình 3.7 3.10 3.11",
+     "chi tiết ren đúc cắt gọt cổng sắt rèn hàn quạt máy sấy tóc quay van điện từ relay tịnh tiến ô tô robot"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ vận dụng trang hai mươi hai em nhé. Trong nhà: đèn LED điện quang, quạt điện cơ, cổng cửa sắt hàn, điện thoại, máy tính, ti vi dùng Wi-Fi, Bluetooth, mạng di động truyền thông không dây Hình ba chấm mười hai. Relay công tắc điện áp thấp điều khiển mạch điện áp cao, Joseph Henry sáng chế một tám ba lăm nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thiết bị gia đình Hình 3.12",
+     "đèn LED quạt cổng cửa sắt điện thoại máy tính ti vi Wi-Fi Bluetooth mạng di động relay Joseph Henry 1835"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Luyện kim màu tạo nhôm, đồng, vàng, chì, kẽm.",
+    "id": "CNCN10_B03_PX1",
+    "nhan_dinh": "Luyện kim đen tạo ra gang và thép.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "gang",
+     "thép"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Phần kim loại lấy đi dưới dạng phoi.",
+    "id": "CNCN10_B03_PX2",
+    "nhan_dinh": "Gia công cắt gọt không tạo ra phoi.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "phoi",
+     "cắt gọt"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Dựa vào tính dẻo của kim loại.",
+    "id": "CNCN10_B03_PX3",
+    "nhan_dinh": "Gia công áp lực gồm cán, kéo, rèn và dập.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "cán",
+     "rèn"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Hàn nối thành khối không thể tháo rời.",
+    "id": "CNCN10_B03_PX4",
+    "nhan_dinh": "Hàn tạo mối nối tháo rời được dễ dàng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không thể tháo rời",
+     "hàn"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Điện năng chuyển thành quang năng.",
+    "id": "CNCN10_B03_PX5",
+    "nhan_dinh": "Đèn LED dùng dòng điện một chiều qua diode.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "LED",
+     "diode"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Nó truyền bằng sóng điện từ trong không gian.",
+    "id": "CNCN10_B03_PX6",
+    "nhan_dinh": "Truyền thông không dây cần dây dẫn làm môi trường truyền.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sóng điện từ",
+     "không dây"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình ba chấm hai trang mười bốn em nhé. Lò cao ở giữa ghi nhiệt độ tăng dần xuống dưới: hai trăm, sáu trăm, tám trăm, một nghìn, một nghìn năm trăm, tới hai nghìn độ C ở đáy. Gang thép lấy ra phía dưới, xỉ tách riêng, khí lò và khí thải đi lên, không khí được cấp vào, nước làm mát nhé em.",
+    "so_hieu_hinh": "Hình 3.2. Sản xuất gang – thép trong lò cao, trang 14",
+    "tu_khoa_mo_rong": [
+     "Hình 3.2 lò cao gang thép trang 14",
+     "nhiệt độ 200 600 800 1000 1500 2000 độ C xỉ khí lò khí thải không khí nước"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình ba chấm tám trang mười chín em nhé. Nước hồ chứa trên cao chảy theo đường ống xuống làm quay tua bin ở nhà máy phía dưới, máy phát biến năng lượng nước thành điện năng. Điện truyền qua cột điện, đường dây tới thành phố, nơi tiêu thụ; nước sau tua bin chảy ra hạ lưu. Phân phối điện dùng công nghệ truyền tải nhé em.",
+    "so_hieu_hinh": "Hình 3.8. Sơ đồ nhà máy thuỷ điện, trang 19",
+    "tu_khoa_mo_rong": [
+     "Hình 3.8 nhà máy thuỷ điện trang 19",
+     "hồ chứa nước tua bin máy phát điện năng cột điện đường dây thành phố hạ lưu truyền tải phân phối"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ Công nghệ luyện kim và công nghệ đúc giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.1–2: Công nghệ luyện kim và công nghệ đúc",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ gia công cắt gọt, gia công áp lực và công nghệ hàn giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I.3–5: Cắt gọt, gia công áp lực và hàn",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ Công nghệ trong lĩnh vực điện – điện tử giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II: Công nghệ trong lĩnh vực điện – điện tử",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 3.2 Sản xuất gang – thép trong lò cao giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 3.2 Sản xuất gang – thép trong lò cao",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 3.8 Sơ đồ nhà máy thuỷ điện giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 3.8 Sơ đồ nhà máy thuỷ điện",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "CNCN10_B03",
+ "ten_bai": "Bài 3: Công nghệ phổ biến",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, luyện kim, cơ khí gồm luyện kim, đúc, gia công cắt gọt, gia công áp lực và hàn. Hai, điện, điện tử gồm sản xuất điện năng, điện quang, điện cơ, điều khiển tự động hoá và truyền thông không dây. Ba, mỗi công nghệ nhớ nguyên lí, sản phẩm và ví dụ trong sách nhé em."
+}
