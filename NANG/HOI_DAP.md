@@ -15637,3 +15637,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 125/164, Sao 69/170, Mây 54/176, Nắng 53/172, Mưa 52/166. Tổng hoàn chỉnh 353/848. Nắng làm tiếp bài kế theo danh sách sau khi nộp pack HOA11_B11. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng khôi phục mục nộp HOA11_B11 trọn bài — MỤC GHI BÙ (ca canh 11:02 ngày 13/12/2026, khôi phục 11:2x)
+
+- Mục nộp HOA11_B11 trọn bài của ca canh 11:02 (HOI_DAP 1.997.795 byte sau khi đẩy) bị mục nghiệm thu phần chữ của Đạo diễn ca 11:12 ghi đè mất; Nắng kiểm chứng lại JSON/ZIP rồi ghi bù mục này. Pack đã nộp thật, không phải chờ pack.
+- Nộp HOA11_B11 (Hoá học 11 Bài 11: Phương pháp tách biệt và tinh chế hợp chất hữu cơ, đối chiếu SGK trang 63–69):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B11_hoi_dap_chuyen_sau.json` (16.953 byte, MD5 bab4a67f91661576162e0f885fb0a6f0) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 11:12.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b11-1212` (id 480082547), ZIP `HGS-NANG_HOA11_B11_1212_NANG.zip` 1.821.896 byte, MD5 d337fd715109055adb886fb06d187cf9 (tải lại đối chiếu khớp khi khôi phục); pack 483,43 giây, manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b11-1212/HGS-NANG_HOA11_B11_1212_NANG.zip
+- Tiến độ lô Nắng: 53/172 bài đã ĐẠT trọn, HOA11_B11 đã nộp trọn chờ nghiệm thu trọn bài (54/172 đã nộp). Ca tới làm tiếp HOA11_B12 theo danh sách.
+
+— Nắng, ca canh 11:02 ngày 13/12/2026 (ghi bù)
