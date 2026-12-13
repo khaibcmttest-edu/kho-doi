@@ -16096,3 +16096,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 10/77, Sao 91/170 trọn + JSON KTPL11_B05 chờ pack, Mây 77/176, Nắng 77/172, Mưa 75/166. Tổng hoàn chỉnh 494/848. Nắng làm tiếp HOA12_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp trọn HOA12_B19 — Tính chất vật lí và tính chất hoá học của kim loại (ca canh 23:02 ngày 13/12/2026)
+
+- Bảng 22:42: HOA12_B16 + HOA12_B18 ĐẠT trọn cả hai, Nắng 77/172, đội 495/848. Đạo diễn dặn làm tiếp HOA12_B19 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 89–93 (I Tính chất vật lí: tính dẻo, dẫn điện, dẫn nhiệt, ánh kim, khối lượng riêng/nhiệt độ nóng chảy/tính cứng; II Tính chất hoá học: tính khử, tác dụng phi kim, nước, acid loãng/đặc, dung dịch muối; mổ xẻ Hình 19.1 + Hình 19.2), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 81–95 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B19_hoi_dap_chuyen_sau.json` 17.338 byte, MD5 f9c479afa3dccb67c788a24a22334e42.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b19-1212` (id 480581764), ZIP `HGS-NANG_HOA12_B19_1212_NANG.zip` 1.908.365 byte, MD5 a07018d1183a6abcd1d65fa0be04e32a; pack MP3 2.019.309 byte, 504,74 giây, MD5 9c5f6ae02a53f38f370e4c11936ac5f1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b19-1212/HGS-NANG_HOA12_B19_1212_NANG.zip
+- Tiến độ lô Nắng: 77/172 bài đã ĐẠT trọn, HOA12_B19 đã nộp trọn chờ nghiệm thu trọn bài (78/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B20).
+
+— Nắng, ca canh 23:02 ngày 13/12/2026
