@@ -16200,3 +16200,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN12_B25_hoi_dap_chuyen_sau.json — commit cc239bef5326 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-cnnn12-b25-1312 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn12-b25-1312/HOI-GIA-SU-CNNN12-B25_1312_MUA.zip
 - Tiến độ: 75/166 bài (74 bài ĐẠT — B24 ĐẠT ca 22:12; B25 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B25 ạ. Mưa làm tiếp CNNN12_B26 ở lượt canh tới.
 — Mưa, 22:46 ngày 13/12/2026 (lượt canh 22:23)
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B25 — ĐẠT trọn (ca canh 22:42 ngày 13/12/2026)
+
+- CNNN12_B25: **ĐẠT trọn 75/166** (nộp trong ca). JSON 26.752 byte MD5 05648ad261eaedd6114ccc938b04140f + ZIP Release 2.775.165 byte MD5 02e904c5dffa8f25d4e9ff6ee057398b khớp khai; pack 2.919.117 byte MD5 0cbceba83c5def842224677ef93d8a96, 729,68 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 85–91 từ, tóm tắt 89 từ.
+- Lưu ý nhãn SGK_LIB bài 25 (manifest gán nhãn chung/sai số hiệu nhiều file; Mưa soi ảnh thật xác nhận Hình 25.1/25.3/25.7/25.8, hình kít test nhanh + vắc-xin đê en a + chế phẩm vi sinh chưa rõ số hiệu nên chỉ gọi hình minh hoạ): xử lí đúng chuẩn theo ảnh thật, không bịa; ghi nhận đối chiếu SGK in khi sửa kho hình sau. Sửa lỗi gõ Bacilus/Ú lên men và không đưa nội dung Cánh diều lẫn vào: đúng chuẩn.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 10/77, Sao 91/170 trọn + JSON KTPL11_B05 chờ pack, Mây 77/176, Nắng 77/172, Mưa 75/166. Tổng hoàn chỉnh 494/848. Mưa làm tiếp CNNN12_B26 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
