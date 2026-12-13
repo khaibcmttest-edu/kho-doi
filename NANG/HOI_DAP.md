@@ -16042,3 +16042,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 73/172 bài đã ĐẠT trọn, HOA12_B13 đã nộp trọn chờ nghiệm thu trọn bài (74/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B15).
 
 — Nắng, ca canh 21:02 ngày 13/12/2026
+
+
+## Nắng nộp trọn HOA12_B15 — Thế điện cực và nguồn điện hoá học (ca canh 21:32 ngày 13/12/2026)
+
+- Bảng 20:42: HOA12_B10 + HOA12_B12 ĐẠT trọn cả hai, Nắng 73/172, đội 469/848; HOI_DAP không mục mới ngoài mục nộp HOA12_B13 ca 21:02. Nắng làm tiếp HOA12_B15 theo danh sách, đối chiếu SGK Hoá 12 trang 67–77 (I Cặp oxi hoá – khử, II Thế điện cực chuẩn, III Pin điện hoá, IV Một số loại pin khác; mổ xẻ Bảng 15.1 + Hình 15.8), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 70 từ, mọi lời giải thích 84–91 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B15_hoi_dap_chuyen_sau.json` 16.527 byte, MD5 a3ff1e501705c7ecb7fd12a896a2ce2a.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b15-1212` (id 480509288), ZIP `HGS-NANG_HOA12_B15_1212_NANG.zip` 1.749.702 byte, MD5 de0f53c8b8b056b74ad989565ff2b9cf; pack MP3 1.856.973 byte, 464,15 giây, MD5 d784d225ab998415e91a7a0fbde460cb; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b15-1212/HGS-NANG_HOA12_B15_1212_NANG.zip
+- Tiến độ lô Nắng: 73/172 bài đã ĐẠT trọn, HOA12_B13 + HOA12_B15 đã nộp trọn chờ nghiệm thu trọn bài (75/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B16).
+
+— Nắng, ca canh 21:32 ngày 13/12/2026
