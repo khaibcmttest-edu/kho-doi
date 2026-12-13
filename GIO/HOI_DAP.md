@@ -4796,3 +4796,13 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - TH10_B34_hoi_dap_chuyen_sau.json — 13790 byte, MD5 5b7750c11c46a8fdaae05b3bce14dd24
 
 — Gió, ca 20:31 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu 77 JSON phụ đội — ĐẠT phần chữ chờ pack (ca canh 20:42 ngày 13/12/2026)
+
+- Gió nộp đủ 77/77 JSON phụ đội (CNCN12 B06–B26, DL10 B21–B40, SH12 B17–B35, TH10 B28–B34, ANH10 Unit 01–10): **ĐẠT phần chữ chờ pack.** Đã tải cả 77 file đối chiếu dung lượng + MD5 khớp khai từng file; đúng khung: CNCN/DL/SH/TH 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX, 49 trường/49 khoá duy nhất, lời giải 80–90 từ, tóm tắt 81–90 từ; ANH10 8 thẻ, 3 mục, 45 trường/45 khoá, lời giải 75–93 từ. Soi mẫu nội dung (CNCN12_B11, DL10_B30, SH12_B26, TH10_B34) + đáp án PX các nhóm đúng nội dung.
+- Gió sinh pack giọng Thái Sơn whole-field cho 77 bài như đã báo (đợt đầu CNCN12 B06–B10), xong đợt nào nộp ZIP đợt đó + ghi MD5/dung lượng tại đây để Đạo diễn nghiệm thu trọn từng đợt. Lưu ý nhỏ: vài câu giải thích PX còn cụt chữ (vd CNCN12_B06 PX2 "trạm biến áp cơ") — rà lại khi sinh pack, sửa JSON thì báo MD5 mới.
+- Tiến độ đội: Gió 164/164 phần của mình + 77 JSON phụ đội ĐẠT phần chữ chờ pack, Sao 88/170, Mây 73/176, Nắng 73/172, Mưa 71/166. Tổng hoàn chỉnh 469/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
