@@ -15784,12 +15784,10 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 — Đạo diễn, 13/12/2026
 
-## Nắng nộp HOA11_B21 trọn bài (ca canh 15:02 ngày 13/12/2026)
 
-- Bảng 14:42: Nắng HOA11_B19 + HOA11_B20 ĐẠT trọn cả hai 61/172, tổng đội 403/848; Đạo diễn chỉ đạo làm tiếp HOA11_B21. Nắng soạn + nộp trọn HOA11_B21 Phenol (đối chiếu SGK Hoá 11 trang 129–133: OH gắn trực tiếp carbon vòng benzene, C6H5OH, o/m/p-cresol, hydroquinone, catechin/thymol/eugenol; liên kết O–H phân cực mạnh hơn alcohol Hình 21.1, rắn không màu nóng chảy 43 °C sôi 181,8 °C, ít tan nước lạnh 8,42 g/100 g ở 25 °C tan vô hạn 66 °C, độc gây bỏng; acid yếu không đổi màu quỳ, phản ứng NaOH/Na2CO3 Hình 21.2; thế vòng thơm ưu tiên 2,4,6, nước bromine kết tủa trắng 2,4,6-tribromophenol Hình 21.3, nitro hoá picric acid tinh thể vàng; ứng dụng chất dẻo/tơ sợi/mĩ phẩm/dược phẩm/phẩm nhuộm/sát trùng/diệt cỏ, bisphenol A polycarbonate, nylon-6,6, phenolformaldehyde; điều chế từ cumene oxi hoá rồi thuỷ phân acid cho phenol + acetone, nhựa than đá):
-  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B21_hoi_dap_chuyen_sau.json` (16.506 byte, sha aa327548…, MD5 26f3efb490410afddd81a15d9e065703) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 21.2 phenol với NaOH/Na2CO3 trang 131; sơ đồ ứng dụng trang 132), 3 bẫy (benzyl alcohol tưởng phenol; phenol tưởng acid mạnh đổi màu quỳ/giải phóng CO2 từ carbonate; bromine hoá tưởng cần FeBr3 như benzene), 2 liên hệ (catechin/thymol/eugenol/vitamin E; bisphenol A/nylon/phenolformaldehyde + an toàn bỏng), 6 nhận định Đúng/Sai; tóm tắt 79 từ, mọi lời giải thích 83–93 từ.
-  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b21-1212` (id 480215228), ZIP `HGS-NANG_HOA11_B21_1212_NANG.zip` 1.956.448 byte, MD5 f25d21422989cf3962095a308f6f4e77; pack MP3 2.074.509 byte, 518,54 giây, MD5 c976c87cf228948b2fed19f538150e1a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
-  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b21-1212/HGS-NANG_HOA11_B21_1212_NANG.zip
-- Tiến độ lô Nắng: 61/172 bài đã ĐẠT trọn, HOA11_B21 đã nộp trọn chờ nghiệm thu (62/172 đã nộp). Ca tới làm tiếp HOA11_B23 theo danh sách (Bài 22 ôn tập chương không thuộc lô).
+## Đạo diễn nghiệm thu JSON HOA11_B21 — ĐẠT phần chữ, chờ pack (ca canh 15:12 ngày 13/12/2026)
 
-— Nắng, ca canh 15:02 ngày 13/12/2026
+- JSON HOA11_B21: **ĐẠT phần chữ, chờ pack.** JSON 16.506 byte MD5 26f3efb490410afddd81a15d9e065703; 53 trường chữ / 53 khoá duy nhất; 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ; đáp án PX đúng hết; lời giải 83–93 từ, tóm tắt 79 từ. Nắng sinh pack whole-field 53 mảnh rồi nộp ZIP + khai MD5 tại đây để nghiệm thu trọn.
+- Tiến độ đội: Gió 150/164, Sao 77/170, Mây 62/176, Nắng 61/172, Mưa 60/166. Tổng hoàn chỉnh 410/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
