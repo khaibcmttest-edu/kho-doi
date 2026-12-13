@@ -1,0 +1,203 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là hệ số biến dạng em nhé. Hệ số là tỉ số độ dài hình chiếu đoạn thẳng song song hoặc nằm trên trục với độ dài thật: p theo O'x', q theo O'y', r theo O'z'. Vuông góc đều thực khoảng 0,82 nhưng quy ước vẽ lấy một, đừng ghi p bằng q bằng r bằng 0,82 khi dựng hình nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy hệ số biến dạng p q r",
+     "tỉ số hình chiếu độ dài thật vuông góc đều 0,82 quy ước 1"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là lẫn hai loại trục đo em nhé. Vuông góc đều ba góc 120 độ. Xiên góc cân mặt xOz song song P nên hình tròn trên mặt song song xOz vẫn là hình tròn; hai mặt xOy, yOz thành elip dài một phẩy không sáu d, ngắn không phẩy ba mươi ba d, trục dài lệch bảy độ nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy lẫn vuông góc đều xiên góc cân elip",
+     "120 độ xOz song song P hình tròn xOy yOz elip 1,06d 0,33d 7 độ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba ở Hình mười một chấm ba trang sáu mươi lăm em nhé. Đổi vị trí hệ tọa độ so với mặt phẳng P thì hình chiếu đổi hẳn: mặt song song P giữ nguyên hình, đặt nghiêng thì thấy ba mặt nhưng biến dạng. Chọn hướng chiếu, vị trí trục sao cho thấy nhiều mặt, ít khuất nhất nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy Hình 11.3 vị trí hệ tọa độ mặt phẳng P trang 65",
+     "song song P giữ nguyên nghiêng thấy ba mặt biến dạng ít khuất"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một em nhé. Gắn hệ trục tọa độ Oxyz vào vật thể theo ba chiều dài, rộng, cao. Chiếu vật thể cùng hệ trục theo hướng l lên mặt phẳng P, l không song song P và không song song mặt phẳng tọa độ nào. Được hình chiếu trục đo, trục đo O'x', O'y', O'z', góc trục đo, hệ số biến dạng p, q, r nhé em.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "I. Nội dung của phương pháp hình chiếu trục đo",
+    "tu_khoa_mo_rong": [
+     "nội dung phương pháp hình chiếu trục đo",
+     "Oxyz dài rộng cao hướng l mặt phẳng P trục đo góc trục đo hệ số biến dạng p q r"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai, ba em nhé. Vuông góc đều: phương chiếu l vuông góc P, ba trục làm với P góc bằng nhau, góc trục đo đều 120 độ, p bằng q bằng r khoảng 0,82, quy ước lấy một. Xiên góc cân: mặt xOz song song P, l không vuông góc P, góc x'O'z' 90 độ, hai góc kia 135 độ, p bằng r bằng một, q bằng 0,5 nhé em.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "II và III. Hình chiếu trục đo vuông góc đều, xiên góc cân",
+    "tu_khoa_mo_rong": [
+     "hình chiếu trục đo vuông góc đều xiên góc cân",
+     "120 độ p q r 0,82 quy ước 1 xOz song song P 90 135 q 0,5"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục bốn em nhé. Vẽ vật thể bốn bước: gắn Oxyz, từ hình chiếu vuông góc phác họa dáng không gian; vẽ hộp bao ngoài dài a, rộng b, cao c theo hệ số biến dạng; vẽ các thành phần; tẩy nét phụ, đường khuất, tô đậm cạnh thấy. Điểm A: tọa độ trục đo x'A' bằng p nhân xA, tương tự q, r nhé em.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "IV. Vẽ hình chiếu trục đo",
+    "tu_khoa_mo_rong": [
+     "vẽ hình chiếu trục đo bốn bước điểm A",
+     "gắn Oxyz phác họa hộp bao ngoài a b c thành phần tẩy nét phụ tô đậm cạnh thấy p xA q yA r zA"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Liên hệ Hình mười một chấm một trang sáu mươi bốn em nhé. Cùng vật thể cao năm mươi, bậc ba mươi, đế sáu mươi nhân bốn mươi: hai hình chiếu vuông góc đủ kích thước nhưng khó hình dung; thêm hình trục đo màu vàng bên phải, thấy ngay rãnh chữ U, mặt nghiêng, khối lồi. Trục đo giúp đọc bản vẽ nhanh nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ Hình 11.1 trang 64",
+     "cao 50 bậc 30 đế 60 40 hình chiếu vuông góc trục đo rãnh chữ U mặt nghiêng đọc bản vẽ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ thực hành trang bảy mươi em nhé. Hình mười một chấm mười tám Gối đỡ đế sáu mươi nhân năm mươi, trụ đường kính bốn mươi, lỗ hai mươi, cao ba mươi cộng hai mươi. Hình mười một chấm mười chín Đế dài sáu mươi, cao bốn mươi, rộng bốn mươi. Chọn một vật vẽ trục đo; vận dụng vẽ đồ vật gia đình nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực hành Hình 11.18 11.19 trang 70 vận dụng",
+     "Gối đỡ 60 50 Ø40 Ø20 30 20 Đế 60 40 40 đồ vật gia đình"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Ba trục cách đều nhau.",
+    "id": "CNCN10_B11_PX1",
+    "nhan_dinh": "Trong hình chiếu trục đo vuông góc đều, ba góc trục đo đều bằng 120 độ.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "120 độ"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. q bằng 0,5, p và r bằng 1.",
+    "id": "CNCN10_B11_PX2",
+    "nhan_dinh": "Trong hình chiếu trục đo xiên góc cân, hệ số biến dạng q bằng 1.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "q bằng 0,5"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Đó là theo trục O'x'.",
+    "id": "CNCN10_B11_PX3",
+    "nhan_dinh": "Hệ số biến dạng p là tỉ số O'A' trên OA.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "O'A'",
+     "OA"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Nó vẫn là hình tròn.",
+    "id": "CNCN10_B11_PX4",
+    "nhan_dinh": "Hình tròn song song mặt xOz trong trục đo xiên góc cân thành elip.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "hình tròn",
+     "xOz"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Đó là bước bốn.",
+    "id": "CNCN10_B11_PX5",
+    "nhan_dinh": "Bước cuối vẽ trục đo là tẩy nét phụ, đường khuất, tô đậm cạnh thấy.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "tẩy nét phụ",
+     "tô đậm"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. d là đường kính hình tròn.",
+    "id": "CNCN10_B11_PX6",
+    "nhan_dinh": "Elip vuông góc đều có trục dài bằng 1,22d, trục ngắn bằng 0,71d.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "1,22d",
+     "0,71d"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình mười một chấm năm, sáu trang sáu mươi lăm, sáu mươi sáu em nhé. Ba trục đo cách đều 120 độ, p chia q chia r bằng một chia một chia một. Hình tròn trên mặt song song mặt tọa độ thành elip, trục dài khác phương: dài một phẩy hai mươi hai d, ngắn không phẩy bảy mươi mốt d, d là đường kính nhé em.",
+    "so_hieu_hinh": "Hình 11.5 và 11.6. Góc trục đo, các elip trong hình chiếu trục đo vuông góc đều, trang 65 và 66",
+    "tu_khoa_mo_rong": [
+     "Hình 11.5 11.6 góc trục đo elip vuông góc đều trang 65 66",
+     "120 độ p q r 1 1 1 elip trục dài 1,22d trục ngắn 0,71d"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình mười một chấm mười ba trang sáu mươi tám em nhé. Điểm A có hình chiếu đứng A1, hình chiếu bằng A2, đo được tọa độ xA, yA, zA. Sang trục đo, đặt lần lượt p nhân xA trên O'x', q nhân yA, rồi r nhân zA song song O'z', tới điểm A' cần vẽ, nhớ giữ đúng thứ tự ba trục nhé em.",
+    "so_hieu_hinh": "Hình 11.13. Cách vẽ hình chiếu trục đo của một điểm, trang 68",
+    "tu_khoa_mo_rong": [
+     "Hình 11.13 vẽ hình chiếu trục đo một điểm trang 68",
+     "A1 hình chiếu đứng A2 hình chiếu bằng xA yA zA p xA q yA r zA A'"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nội dung phương pháp hình chiếu trục đo giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục I: Nội dung của phương pháp hình chiếu trục đo",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ hình chiếu trục đo vuông góc đều và xiên góc cân giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục II và III: Vuông góc đều, xiên góc cân",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ cách vẽ hình chiếu trục đo giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục IV: Vẽ hình chiếu trục đo",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 11.5 và 11.6 góc trục đo, các elip giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.5 và 11.6 Góc trục đo, các elip vuông góc đều",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 11.13 vẽ hình chiếu trục đo của một điểm giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 11.13 Cách vẽ hình chiếu trục đo của một điểm",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "CNCN10_B11",
+ "ten_bai": "Bài 11: Hình chiếu trục đo",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, gắn hệ trục Oxyz vào vật thể rồi chiếu lên mặt phẳng P, được trục đo, góc trục đo và hệ số biến dạng p, q, r. Hai, vuông góc đều góc 120 độ, p bằng q bằng r quy ước một; xiên góc cân p bằng r bằng một, q bằng 0,5. Ba, vẽ bốn bước nhé em."
+}
