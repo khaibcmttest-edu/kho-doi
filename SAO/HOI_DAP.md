@@ -4043,3 +4043,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 9 Quyền bình đẳng của công dân trước pháp luật trang 54–58: 3 mục giảng (mục 1 công dân bình đẳng về quyền và nghĩa vụ, mục 2 công dân bình đẳng về trách nhiệm pháp lí, mục 3 ý nghĩa quyền bình đẳng của công dân trước pháp luật), 7 thẻ gợi ý động, mổ xẻ hộp kết luận mục một, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 81–89 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B09 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 95/170 bài đủ JSON + pack, JSON bài thứ chín mươi sáu đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL11_B08 ĐẠT trọn 95/170 ca canh 00:42 ngày 14/12/2026, tổng hoàn chỉnh 520/848, meta JSON/ZIP KTPL11_B09 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 01:12 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL11_B09 — ĐẠT phần chữ, chờ pack (ca canh 01:12 ngày 14/12/2026)
+
+- KTPL11_B09 JSON: **ĐẠT phần chữ, chờ pack.** JSON 13.150 byte MD5 9d8b633fefc1ff5e3b0363a408959473 khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 81–89 từ, tóm tắt 89 từ; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Sao nộp pack KTPL11_B09 khi sinh xong rồi làm tiếp bài kế theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
