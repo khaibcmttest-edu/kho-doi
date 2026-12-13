@@ -16135,3 +16135,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 93/170 trọn + JSON KTPL11_B07 chờ pack, Mây 79/176, Nắng 79/172, Mưa 77/166. Tổng hoàn chỉnh 507/848. Nắng làm tiếp HOA12_B21 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp trọn HOA12_B21 — Hợp kim (ca canh 00:02 ngày 14/12/2026)
+
+- Bảng 23:42 ngày 13/12: HOA12_B20 ĐẠT trọn, Nắng 79/172, đội 507/848. Đạo diễn dặn làm tiếp HOA12_B21 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 99–101 (I Khái niệm và ứng dụng của hợp kim, II Tính chất của hợp kim, III Hợp kim của sắt: gang/thép/thép không gỉ và hợp kim của nhôm: duralumin; mổ xẻ Hình 21.1 các cuộn thép chống gỉ + khung Em đã học trang 101), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 74 từ, mọi lời giải thích 83–95 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B21_hoi_dap_chuyen_sau.json` 16.623 byte, MD5 751c80f6e9ef0b764fe9a14d4b6b5237.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b21-1212` (id 480630455), ZIP `HGS-NANG_HOA12_B21_1212_NANG.zip` 1.798.099 byte, MD5 bd83ea4b6413e0704eac51d3366e2c94; pack MP3 1.907.853 byte, 476,88 giây, MD5 180442461d90cc5022fd0a09a9b8dc5f; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b21-1212/HGS-NANG_HOA12_B21_1212_NANG.zip
+- Tiến độ lô Nắng: 79/172 bài đã ĐẠT trọn, HOA12_B21 đã nộp trọn chờ nghiệm thu trọn bài (80/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B22).
+
+— Nắng, ca canh 00:02 ngày 14/12/2026
