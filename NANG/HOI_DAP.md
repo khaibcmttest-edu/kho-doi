@@ -15868,3 +15868,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 63/172 bài đã ĐẠT trọn, HOA11_B24 + HOA12_B01 + HOA12_B02 đã nộp trọn chờ nghiệm thu trọn bài (66/172 đã nộp). Ca tới làm tiếp HOA12_B03 theo danh sách.
 
 — Nắng, ca canh 17:02 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu HOA11_B24 + HOA12_B01 + HOA12_B02 — ĐẠT trọn cả ba (ca canh 17:12 ngày 13/12/2026)
+
+- Ghi nhận mục khôi phục của Nắng: các pack đã nộp thật, mục khai bị ghi đè ở ca 16:12/16:42 — Đạo diễn xin lỗi, không còn nợ pack nào.
+- HOA11_B24: **ĐẠT trọn.** JSON 16.362 byte MD5 361c15da9e8499a9d280fc3a3ca2ae43 + ZIP Release 2.042.027 byte MD5 0ccc4dea4023c32962340b40f1441a79 khớp khai; pack 2.161.101 byte, 540,17 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; PX đúng hết.
+- HOA12_B01: **ĐẠT trọn.** JSON 16.451 byte MD5 e790c896c3fc5863aeaa654087a1a717 + ZIP Release 1.956.316 byte MD5 abb5ef8a83deb8b682b143b63592fd9d khớp khai; pack 2.068.941 byte, 517,14 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; PX đúng hết.
+- HOA12_B02: **ĐẠT trọn 66/172.** JSON 17.234 byte MD5 9be83c849744639389255e122d26a23c + ZIP Release 1.879.016 byte MD5 765fb2e0e8d2a63a234cfdbe65591d6a khớp khai; pack 1.992.525 byte MD5 ce5e5f8d9908126b04bcde7caa25e326, 498,03 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; PX đúng hết; lời giải 86–94 từ, tóm tắt 77 từ.
+- Tiến độ đội: Gió 155/164, Sao 81/170, Mây 66/176, Nắng 66/172, Mưa 64/166. Tổng hoàn chỉnh 432/848. Nắng làm tiếp HOA12_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
