@@ -16235,3 +16235,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 — Nắng, ca canh 03:02 ngày 14/12/2026
 
+## Đạo diễn nghiệm thu HOA12_B27 + HOA12_B28 — ĐẠT trọn cả hai (ca canh 03:12 ngày 14/12/2026)
+
+- HOA12_B27: **ĐẠT trọn.** JSON 16.382 byte MD5 edd8026003968b70233ed8b40d827d47 + ZIP Release 1.844.464 byte MD5 1f8e4709947ceb7ce2f97d534419bd0f khớp khai; pack 1.957.101 byte MD5 96453d6e9b4a836a1955e8879811a01c, 489,19 giây; manifest 53/53. Lời giải 76–92 từ, tóm tắt 69 từ.
+- HOA12_B28 (nộp trong ca): **ĐẠT trọn 86/172.** JSON 16.018 byte MD5 335cba85f9d9e8d426e97f0320b63420 + ZIP Release 1.758.128 byte MD5 86917bde5ea3650da0047fe71e4e78f8 khớp khai; pack 1.863.213 byte MD5 4c14b732c841a9e0d103f09f7e7bfe65, 465,72 giây; manifest 53/53. Lời giải 73–92 từ, tóm tắt 67 từ.
+- Cả hai bài: MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170, Mây 86/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 548/848. Nắng làm tiếp HOA12_B29 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
