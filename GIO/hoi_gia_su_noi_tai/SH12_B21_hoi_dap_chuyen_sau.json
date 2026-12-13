@@ -1,0 +1,225 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là cho rằng đột biến là nhân tố định hướng tiến hóa vì nó tạo biến dị mới. Đột biến xuất hiện ngẫu nhiên, vô hướng, phần lớn có hại hoặc trung tính; chỉ chọn lọc tự nhiên mới định hướng, giữ lại a len có lợi, đào thải a len có hại. Đột biến và biến dị tổ hợp cung cấp nguyên liệu, còn chọn lọc tự nhiên là nhân tố chính quy định chiều hướng tiến hóa.",
+    "tu_khoa_mo_rong": [
+     "bẫy đột biến định hướng tiến hóa",
+     "đột biến ngẫu nhiên vô hướng",
+     "chọn lọc tự nhiên định hướng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm tiến hóa nhỏ với tiến hóa lớn, hoặc nghĩ cá thể tiến hóa. Đơn vị tiến hóa nhỏ là quần thể, vì chỉ quần thể mới có vốn gen biến đổi qua thế hệ; cá thể sinh ra rồi chết, không tiến hóa. Tiến hóa lớn là hình thành đơn vị trên loài trong thời gian địa chất dài, còn tiến hóa nhỏ là thay đổi tần số a len trong quần thể, quan sát được.",
+    "tu_khoa_mo_rong": [
+     "bẫy cá thể tiến hóa",
+     "đơn vị tiến hóa nhỏ là quần thể",
+     "tiến hóa lớn đơn vị trên loài"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là coi cách li địa lí là cách li sinh sản. Cách li địa lí chỉ ngăn các quần thể gặp nhau, tạo điều kiện phân hóa; loài mới chỉ thật sự hình thành khi xuất hiện cách li sinh sản, tức gặp lại cũng không giao phối sinh con hữu thụ được. Nhiều quần thể cách li địa lí lâu mà vẫn cùng loài. Đề thi hay bẫy đúng điểm này, em phải phân biệt thật rõ.",
+    "tu_khoa_mo_rong": [
+     "bẫy cách li địa lí là cách li sinh sản",
+     "địa lí chỉ tạo điều kiện phân hóa",
+     "loài mới khi cách li sinh sản"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Học thuyết tiến hóa tổng hợp hiện đại ra đời khi di truyền học Men đen, di truyền học quần thể và chọn lọc tự nhiên của Đa cuyn được kết hợp thành một hệ thống thống nhất. Học thuyết khắc phục hạn chế của Đa cuyn vì đã giải thích được nguồn gốc biến dị di truyền là đột biến và biến dị tổ hợp, đồng thời mô tả tiến hóa bằng sự thay đổi tần số a len trong quần thể.",
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Sự ra đời của học thuyết tiến hóa tổng hợp hiện đại",
+    "tu_khoa_mo_rong": [
+     "kết hợp Đa cuyn Men đen di truyền quần thể",
+     "đột biến biến dị tổ hợp nguồn biến dị",
+     "tiến hóa đổi tần số a len"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Tiến hóa nhỏ là quá trình biến đổi tần số a len và tần số kiểu gen của quần thể qua các thế hệ. Các nhân tố gây ra nó gồm đột biến tạo a len mới, di nhập gen đưa a len từ quần thể khác tới, chọn lọc tự nhiên giữ a len có lợi, yếu tố ngẫu nhiên làm đổi tần số a len do may rủi, và giao phối không ngẫu nhiên làm đổi tần số kiểu gen.",
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Tiến hóa nhỏ và các nhân tố tiến hóa",
+    "tu_khoa_mo_rong": [
+     "tiến hóa nhỏ đổi tần số a len kiểu gen",
+     "đột biến di nhập gen chọn lọc",
+     "yếu tố ngẫu nhiên giao phối không ngẫu nhiên"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Loài sinh học là nhóm quần thể có khả năng giao phối với nhau trong tự nhiên, sinh con hữu thụ và cách li sinh sản với nhóm khác. Cách li trước hợp tử ngăn giao phối hoặc thụ tinh, như cách li nơi ở, mùa vụ, tập tính, cơ học. Cách li sau hợp tử làm con lai chết, bất thụ hoặc giảm sức sống. Cách li sinh sản là tiêu chuẩn quan trọng nhất để phân biệt hai loài gần nhau.",
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Loài sinh học và các cơ chế cách li sinh sản",
+    "tu_khoa_mo_rong": [
+     "loài sinh học giao phối sinh con hữu thụ",
+     "cách li trước hợp tử sau hợp tử",
+     "cách li sinh sản phân biệt loài"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình thành loài là quá trình quần thể tích lũy khác biệt di truyền đến mức cách li sinh sản với quần thể gốc. Hình thành loài khác khu vực địa lí xảy ra khi quần thể bị chia cắt bởi sông, núi, biển. Hình thành loài cùng khu vực có thể qua đa bội hóa ở thực vật hoặc cách li sinh thái, tập tính. Tiến hóa lớn là hình thành các đơn vị trên loài như chi, họ, bộ.",
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Hình thành loài và tiến hóa lớn",
+    "tu_khoa_mo_rong": [
+     "hình thành loài khác khu cùng khu",
+     "đa bội hóa ở thực vật",
+     "tiến hóa lớn chi họ bộ"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở đồng bằng sông Cửu Long, các quần thể cá, tôm bị chia cắt bởi đê bao, cống đập và kênh rạch khép kín lâu ngày có thể phân hóa di truyền, giảm đa dạng gen. Người quản lí thủy sản vì vậy chú ý thông nối dòng chảy, thả giống bổ sung hợp lí để tránh quần thể nhỏ bị yếu tố ngẫu nhiên làm mất a len quý. Đây là ứng dụng trực tiếp của di truyền quần thể vào bảo tồn nguồn lợi.",
+    "tu_khoa_mo_rong": [
+     "đê bao cống đập chia cắt quần thể cá tôm",
+     "yếu tố ngẫu nhiên mất a len quý",
+     "thông nối dòng chảy bảo tồn nguồn lợi"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hiện tượng sâu hại, vi khuẩn kháng thuốc ở miền Tây cũng là tiến hóa nhỏ đang diễn ra: chọn lọc bởi thuốc giữ lại cá thể mang a len kháng, tần số a len kháng tăng nhanh trong quần thể. Hiểu học thuyết tổng hợp, bà con luân phiên hoạt chất, dùng đúng liều, kết hợp biện pháp sinh học để làm chậm chọn lọc kháng thuốc, bảo vệ mùa màng và sức khỏe cộng đồng được lâu dài hơn.",
+    "tu_khoa_mo_rong": [
+     "sâu vi khuẩn kháng thuốc miền Tây",
+     "a len kháng tăng tần số nhanh",
+     "luân phiên hoạt chất biện pháp sinh học"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng rồi, tiến hóa nhỏ là thay đổi tần số a len.",
+    "id": "SH12_B21_PX1",
+    "nhan_dinh": "Tiến hóa nhỏ là sự thay đổi tần số a len và tần số kiểu gen của quần thể.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai nhé, chọn lọc tự nhiên mới là nhân tố định hướng.",
+    "id": "SH12_B21_PX2",
+    "nhan_dinh": "Đột biến là nhân tố chính định hướng chiều hướng tiến hóa của quần thể.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Không đúng, đơn vị tiến hóa nhỏ là quần thể.",
+    "id": "SH12_B21_PX3",
+    "nhan_dinh": "Cá thể là đơn vị tiến hóa nhỏ vì cá thể biến đổi trong đời sống của nó.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chuẩn luôn, không giao phối sinh con hữu thụ là khác loài.",
+    "id": "SH12_B21_PX4",
+    "nhan_dinh": "Cách li sinh sản là tiêu chuẩn quan trọng để phân biệt hai loài gần nhau.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chính xác, đa bội hóa tạo cách li ngay cùng khu vực.",
+    "id": "SH12_B21_PX5",
+    "nhan_dinh": "Hình thành loài cùng khu vực địa lí có thể xảy ra nhờ đa bội hóa ở thực vật.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai rồi, di nhập gen thường tăng đa dạng di truyền.",
+    "id": "SH12_B21_PX6",
+    "nhan_dinh": "Di nhập gen làm giảm đa dạng di truyền vì đưa a len lạ vào quần thể.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ các nhân tố tiến hóa đặt vốn gen của quần thể ở trung tâm, xung quanh là đột biến, di nhập gen, chọn lọc tự nhiên, yếu tố ngẫu nhiên và giao phối không ngẫu nhiên. Mỗi nhân tố làm tần số a len hoặc kiểu gen thay đổi theo cách riêng: đột biến tạo a len mới, chọn lọc giữ a len có lợi, yếu tố ngẫu nhiên đổi tần số do may rủi. Tổng hợp các tác động ấy chính là tiến hóa nhỏ.",
+    "so_hieu_hinh": "Sơ đồ các nhân tố tiến hóa tác động lên vốn gen quần thể",
+    "tu_khoa_mo_rong": [
+     "vốn gen trung tâm các nhân tố xung quanh",
+     "đột biến tạo a len mới",
+     "chọn lọc giữ a len có lợi"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ hình thành loài khác khu vực địa lí cho thấy một quần thể gốc bị rào cản như sông lớn hay dãy núi chia thành hai quần thể cách li. Mỗi bên chịu chọn lọc và đột biến riêng, tần số a len phân hóa dần. Sau thời gian dài, hai quần thể khác nhau đến mức dù gặp lại cũng không giao phối được nữa, tức đã thành hai loài riêng biệt hoàn toàn khác nhau về mặt di truyền rồi đấy em ạ.",
+    "so_hieu_hinh": "Sơ đồ hình thành loài khác khu vực địa lí",
+    "tu_khoa_mo_rong": [
+     "rào cản địa lí chia quần thể gốc",
+     "hai bên phân hóa tần số a len",
+     "gặp lại không giao phối được"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Sự ra đời của học thuyết tiến hóa tổng hợp hiện đại trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Sự ra đời của học thuyết tiến hóa tổng hợp hiện đại",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Tiến hóa nhỏ và các nhân tố tiến hóa trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Tiến hóa nhỏ và các nhân tố tiến hóa",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Loài sinh học và các cơ chế cách li sinh sản trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Loài sinh học và các cơ chế cách li sinh sản",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Hình thành loài và tiến hóa lớn trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Hình thành loài và tiến hóa lớn",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ các nhân tố tiến hóa tác động lên vốn gen quần thể trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ các nhân tố tiến hóa tác động lên vốn gen quần thể trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ hình thành loài khác khu vực địa lí trong bài học thuyết tiến hóa tổng hợp hiện đại giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ hình thành loài khác khu vực địa lí trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài học thuyết tiến hóa tổng hợp hiện đại là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài học thuyết tiến hóa tổng hợp hiện đại",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài học thuyết tiến hóa tổng hợp hiện đại.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về học thuyết tiến hóa tổng hợp hiện đại",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức học thuyết tiến hóa tổng hợp hiện đại vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng học thuyết tiến hóa tổng hợp hiện đại vào thực tế",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "SH12_B21",
+ "ten_bai": "Bài 21: Học thuyết tiến hóa tổng hợp hiện đại",
+ "tom_tat_sgk": "Thầy chốt nhé. Học thuyết tiến hóa tổng hợp hiện đại kết hợp chọn lọc tự nhiên của Đa cuyn với di truyền học Men đen và di truyền quần thể. Tiến hóa nhỏ là thay đổi tần số a len, tần số kiểu gen trong quần thể do các nhân tố tiến hóa gây ra. Tích lũy lâu dài, kết hợp cách li sinh sản, tiến hóa nhỏ dẫn tới hình thành loài mới và các đơn vị phân loại trên loài."
+}
