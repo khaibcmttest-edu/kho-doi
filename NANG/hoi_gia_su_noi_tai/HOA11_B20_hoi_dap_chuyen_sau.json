@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA11_B20",
+  "ten_bai": "Alcohol Nhóm Hydroxy Liên Kết Hydrogen Oxi Hoá Điều Chế",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: alcohol chứa nhóm hydroxy gắn carbon no, alcohol no đơn chức mạch hở có công thức C n H hai n cộng một O H. Liên kết hydrogen làm nhiệt độ sôi cao, tan tốt trong nước. Thế hydrogen bằng kim loại mạnh, tạo ether, tách nước theo Zaitsev, oxi hoá bậc một aldehyde, bậc hai ketone. Điều chế bằng hydrate hoá ethylene, lên men tinh bột ngũ cốc, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Khái niệm danh pháp bậc alcohol",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm, danh pháp, bậc alcohol giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Đặc điểm cấu tạo tính chất vật lí",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ cấu tạo, tính chất vật lí alcohol giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tính chất hoá học thế ether alkene",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tính chất hoá học thế, ether, alkene giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Oxi hoá alcohol polyalcohol đồng hydroxide",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ oxi hoá alcohol, polyalcohol giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Ứng dụng điều chế ethanol glycerol",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ứng dụng, điều chế ethanol, glycerol giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 20.3 nhiệt độ sôi độ tan",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng hai mươi chấm ba giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 20.3 chu trình xăng sinh học",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai mươi chấm ba xăng sinh học giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Khái niệm, danh pháp",
+        "tu_khoa_mo_rong": [
+          "alcohol nhóm hydroxy carbon no",
+          "C n H 2n cộng 1 OH no đơn chức mạch hở",
+          "bậc alcohol bậc carbon gắn hydroxy",
+          "danh pháp hydrocarbon vị trí ol diol triol"
+        ],
+        "loi_giai_thich_thai_son": "Alcohol là hợp chất hữu cơ trong phân tử có nhóm hydroxy O H liên kết với nguyên tử carbon no, em nhé. Alcohol no, đơn chức, mạch hở có một nhóm O H gắn gốc alkyl, công thức tổng quát C n H hai n cộng một O H, n lớn hơn hoặc bằng một, như methanol, ethanol. Bậc của alcohol là bậc của carbon gắn nhóm hydroxy: bậc một, bậc hai, bậc ba. Tên thay thế: tên hydrocarbon bỏ e cuối, vị trí nhóm O H, đuôi ol, ví dụ butan-2-ol, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Đặc điểm cấu tạo và tính chất vật lí",
+        "tu_khoa_mo_rong": [
+          "liên kết O H C O phân cực về oxygen",
+          "phân cắt liên kết O H hoặc C O",
+          "liên kết hydrogen nhiệt độ sôi cao tan nước",
+          "C1 C12 lỏng C13 rắn glycerol sánh ngọt"
+        ],
+        "loi_giai_thich_thai_son": "Trong phân tử alcohol, liên kết O H và C O đều phân cực về phía oxygen vì oxygen có độ âm điện lớn, em nhé. Khi phản ứng, alcohol thường phân cắt ở O H hoặc C O. Alcohol no đơn chức C một đến C mười hai là lỏng, từ C mười ba là rắn. Phân tử alcohol tạo liên kết hydrogen với nhau và với nước nên nhiệt độ sôi cao, dễ tan trong nước; glycerol lỏng sánh, nặng hơn nước, vị ngọt, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Tính chất hoá học",
+        "tu_khoa_mo_rong": [
+          "thế hydrogen nhóm OH sodium potassium hydrogen",
+          "tạo ether sulfuric acid đặc 140 độ",
+          "tách nước tạo alkene 180 độ aluminium oxide",
+          "quy tắc Zaitsev pent-2-ene sản phẩm chính"
+        ],
+        "loi_giai_thich_thai_son": "Liên kết O H phân cực nên hydrogen của nhóm hydroxy có thể bị thay thế, em nhé. Alcohol phản ứng với kim loại mạnh như sodium, potassium giải phóng khí hydrogen, tạo muối R O Na. Đun ethanol với sulfuric acid đặc một trăm bốn mươi độ tạo diethyl ether; một trăm tám mươi độ hoặc qua aluminium oxide nung nóng, alcohol tách nước tạo alkene. Tách nước theo quy tắc Zaitsev: nhóm O H tách cùng hydrogen ở carbon bên cạnh bậc cao hơn, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Oxi hoá và polyalcohol",
+        "tu_khoa_mo_rong": [
+          "oxi hoá không hoàn toàn copper oxide aldehyde ketone",
+          "alcohol bậc ba không bị oxi hoá",
+          "cháy carbon dioxide hơi nước toả nhiệt",
+          "polyalcohol OH liền kề xanh lam đậm"
+        ],
+        "loi_giai_thich_thai_son": "Khi oxi hoá không hoàn toàn bằng copper oxide, đun nóng, alcohol bậc một thành aldehyde, alcohol bậc hai thành ketone, alcohol bậc ba không bị oxi hoá trong điều kiện này, em nhé. Ethanol thành ethanal, propan-2-ol thành acetone. Alcohol cháy trong không khí tạo carbon dioxide, hơi nước, toả nhiệt; ethanol cháy toả một nghìn ba trăm sáu mươi bảy kilojun. Polyalcohol có nhóm O H liền kề như ethylene glycol, glycerol tác dụng copper hai hydroxide tạo dung dịch xanh lam đậm, dùng nhận biết, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Ứng dụng và điều chế",
+        "tu_khoa_mo_rong": [
+          "methanol ethanol ethylene glycol glycerol ứng dụng",
+          "lạm dụng rượu bia hại gan thần kinh thai nhi",
+          "hydrate hoá ethylene phosphoric acid ethanol",
+          "lên men tinh bột glucose glycerol propylene"
+        ],
+        "loi_giai_thich_thai_son": "Methanol, ethanol làm dung môi, nguyên liệu tổng hợp hoá chất; ethanol còn làm rượu bia, nhiên liệu, xăng sinh học, em nhé. Ethylene glycol tổng hợp polyester, dung dịch làm mát động cơ; glycerol làm nitroglycerol, mực in, thuộc da, giữ ẩm. Lạm dụng rượu bia hại thần kinh, gan, dạ dày, thai nhi. Ethanol điều chế công nghiệp bằng hydrate hoá ethylene xúc tác phosphoric acid, hoặc lên men tinh bột qua glucose. Glycerol tổng hợp từ propylene, hoặc thu khi thuỷ phân chất béo làm xà phòng, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 20.3 nhiệt độ sôi độ tan trang 123",
+        "tu_khoa_mo_rong": [
+          "methanol 64,7 ethanol 78,3 propanol 97,2",
+          "butanol 117,7 độ tan 8,3 pentanol 138",
+          "ethylene glycol 197 glycerol 290 tan vô hạn",
+          "carbon tăng độ tan giảm gốc kị nước"
+        ],
+        "loi_giai_thich_thai_son": "Bảng hai mươi chấm ba trang một trăm hai mươi ba cho thấy nhiệt độ sôi tăng theo mạch carbon, em nhé: methanol sáu mươi bốn phẩy bảy, ethanol bảy mươi tám phẩy ba, propan-1-ol chín mươi bảy phẩy hai, butan-1-ol một trăm mười bảy phẩy bảy, pentan-1-ol một trăm ba mươi tám độ. Ba alcohol đầu tan vô hạn, butanol tan tám phẩy ba, pentanol tan hai phẩy hai gam trên một trăm gam nước. Ethylene glycol sôi một trăm chín mươi bảy, glycerol hai trăm chín mươi độ, tan vô hạn, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 20.3 xăng sinh học trang 126",
+        "tu_khoa_mo_rong": [
+          "xăng E5 RON 92 năm phần trăm ethanol",
+          "tinh bột cellulose lên men enzyme ethanol",
+          "chu trình khép kín carbon dioxide quang hợp",
+          "giảm nhiên liệu hoá thạch bảo vệ môi trường"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai mươi chấm ba trang một trăm hai mươi sáu vẽ chu trình khép kín của ethanol trong xăng sinh học, em nhé. Tinh bột, cellulose từ ngô được enzyme lên men thành ethanol, phối trộn với xăng thường, ví dụ xăng E5 R O N chín mươi hai gồm năm phần trăm ethanol, chín mươi lăm phần trăm xăng về thể tích. Ethanol cháy tạo carbon dioxide, nước, năng lượng; carbon dioxide lại quang hợp tạo tinh bột. Xăng sinh học giảm nhiên liệu hoá thạch, bảo vệ môi trường, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy ether 140 độ alkene 180 độ",
+          "cùng ethanol sulfuric acid đặc khác nhiệt độ",
+          "140 diethyl ether 180 ethylene",
+          "nhầm điều kiện mất sản phẩm"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm hai phản ứng của ethanol với sulfuric acid đặc, em nhé. Đun ethanol với sulfuric acid đặc ở một trăm bốn mươi độ thì hai phân tử ethanol tách một phân tử nước, tạo diethyl ether. Nhưng đun ở một trăm tám mươi độ thì một phân tử ethanol tách nước trong phân tử, tạo ethylene, một alkene. Cùng chất, cùng acid, chỉ khác nhiệt độ mà sản phẩm khác hẳn. Đề cho nhiệt độ nào, em phải chốt đúng sản phẩm đó, đừng đảo ngược, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy oxi hoá alcohol bậc ba copper oxide",
+          "bậc một aldehyde bậc hai ketone",
+          "bậc ba không bị oxi hoá điều kiện này",
+          "2-methylpropan-2-ol không tạo ketone"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng alcohol nào cũng bị oxi hoá bằng copper oxide, em nhé. Chỉ alcohol bậc một mới thành aldehyde, alcohol bậc hai thành ketone, còn alcohol bậc ba không bị oxi hoá trong điều kiện này vì carbon gắn O H không còn hydrogen. Ví dụ 2-methylpropan-2-ol đun với copper oxide không cho sản phẩm oxi hoá. Em phải xác định bậc alcohol trước, rồi mới viết sản phẩm; thấy bậc ba là dừng, đừng cố vẽ ketone, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy gọi tên đánh số xa nhóm OH",
+          "mạch carbon đánh số gần hydroxy hơn",
+          "polyalcohol giữ nguyên tên hydrocarbon diol triol",
+          "ethanol methanol không cần số vị trí"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là gọi tên alcohol sai chiều đánh số, em nhé. Mạch carbon ưu tiên đánh số từ phía gần nhóm O H hơn để vị trí hydroxy nhỏ nhất, ví dụ butan-2-ol, 3-methylbutan-2-ol. Nhóm O H chỉ một vị trí duy nhất thì không cần số, như ethanol, methanol. Polyalcohol phải thêm độ bội di, tri trước ol và giữ nguyên tên hydrocarbon, như ethane-1,2-diol, propane-1,2,3-triol. Bỏ e cuối chỉ áp cho monoalcohol; nhánh alkyl phải ghi tên nhánh ở phía trước, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "đơn vị cồn 10 mL 7,89 gam ethanol",
+          "không quá hai đơn vị cồn mỗi ngày",
+          "rượu 40 độ tối đa 50 mL",
+          "đã uống rượu bia không lái xe"
+        ],
+        "loi_giai_thich_thai_son": "Một đơn vị cồn tương đương mười mililit, hay bảy phẩy tám mươi chín gam ethanol nguyên chất, em nhé. Khuyến cáo y tế: người trưởng thành không nên uống quá hai đơn vị cồn mỗi ngày, tức hai mươi mililit ethanol nguyên chất. Với rượu bốn mươi độ, thể tích tối đa là hai mươi chia không phẩy bốn, bằng năm mươi mililit mỗi ngày. Lạm dụng rượu bia gây tai nạn nghiêm trọng; Việt Nam nghiêm cấm uống rượu bia khi lái xe, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "cồn y tế 90 độ sát khuẩn đốt cháy",
+          "ethanol nhiên liệu đèn cồn bếp cồn",
+          "glycerol giữ ẩm mĩ phẩm thuộc da",
+          "ethylene glycol dung dịch làm mát động cơ"
+        ],
+        "loi_giai_thich_thai_son": "Ethanol quen thuộc nhất là cồn y tế chín mươi độ dùng sát khuẩn, cũng là nhiên liệu cho đèn cồn, bếp cồn trong phòng thí nghiệm, em nhé. Phản ứng cháy của ethanol toả nhiệt mạnh nên phải cẩn thận bỏng, chỉ đốt khoảng một mililit trong bát sứ khi làm thí nghiệm. Glycerol giữ ẩm trong mĩ phẩm, thuộc da, mực in; ethylene glycol làm dung dịch làm mát động cơ, tổng hợp polyester. Mỗi alcohol một ứng dụng riêng, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA11_B20_PX1",
+        "nhan_dinh": "Alcohol no, đơn chức, mạch hở có công thức C n H 2n cộng 1 O H.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "một nhóm OH gốc alkyl"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Một nhóm OH, gốc alkyl."
+      },
+      {
+        "id": "HOA11_B20_PX2",
+        "nhan_dinh": "Ethanol sôi thấp hơn propane vì phân tử khối tương đương.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "liên kết hydrogen 78,3 độ"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Liên kết hydrogen, sôi cao hơn."
+      },
+      {
+        "id": "HOA11_B20_PX3",
+        "nhan_dinh": "Đun ethanol với sulfuric acid đặc ở 140 độ tạo diethyl ether.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "hai phân tử tách một nước"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. 140 độ tạo ether."
+      },
+      {
+        "id": "HOA11_B20_PX4",
+        "nhan_dinh": "Alcohol bậc III bị oxi hoá bằng CuO thành ketone.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "bậc ba không bị oxi hoá"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Bậc ba không oxi hoá."
+      },
+      {
+        "id": "HOA11_B20_PX5",
+        "nhan_dinh": "Glycerol tác dụng Cu(OH)2 tạo dung dịch xanh lam đậm.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "OH liền kề nhận biết polyalcohol"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. OH liền kề, xanh lam đậm."
+      },
+      {
+        "id": "HOA11_B20_PX6",
+        "nhan_dinh": "Độ tan trong nước của alcohol tăng khi mạch carbon dài ra.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "gốc hydrocarbon kị nước tăng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Carbon dài, độ tan giảm."
+      }
+    ]
+  }
+}
