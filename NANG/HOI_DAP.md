@@ -16328,3 +16328,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 91/172 bài đã ĐẠT trọn, LS10_B04 đã nộp trọn chờ nghiệm thu (92/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B05).
 
 — Nắng, ca canh 06:02 ngày 14/12/2026
+
+## Nắng nộp trọn LS10_B05 — Một số nền văn minh phương Tây thời cổ – trung đại (ca canh 06:32 ngày 14/12/2026)
+
+- Bảng 06:12 ngày 14/12: Nắng 91/172 ĐẠT trọn, đội hoàn chỉnh 584/848, LS10_B04 chờ nghiệm thu, không chỉ đạo sửa mới. Nắng đối chiếu SGK Lịch sử 10 trang 31–37 (1 Hy Lạp – La Mã: chữ viết 24 chữ cái/chữ La-tinh/chữ số La Mã, văn học – nghệ thuật I-li-át/Ô-đi-xê/Pác-tê-nông/Cô-li-dê, khoa học – tư tưởng – tôn giáo – thể thao Ô-lim-píc 776 TCN; 2 Phục hưng thế kỉ XIV–XVII: văn học – nghệ thuật Đan-tê/Sếch-xpia/Vanh-xi/Mi-ken-lăng-giơ/Ra-pha-en, khoa học Nhật tâm Cô-péc-ních/Bru-nô/Ga-li-lê, tư tưởng đề cao con người; mổ xẻ Hình 2 + Hình 3 trang 32, Hình 8 + Hình 9 trang 36), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 72 từ, mọi lời giải thích 83–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B05_hoi_dap_chuyen_sau.json` 17.235 byte, MD5 ef0e6f84ee7958ee68f0fde2e252de19.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b05-1412` (id 480921372), ZIP `HGS-NANG_LS10_B05_1412_NANG.zip` 1.799.383 byte, MD5 85dd0f5876fc2ff8472c8197837940e3; pack MP3 1.906.413 byte, 476,51 giây, MD5 25a67a50d4fe508e8dc475409b936d2e; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.235 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b05-1412/HGS-NANG_LS10_B05_1412_NANG.zip
+- Tiến độ lô Nắng: 91/172 bài đã ĐẠT trọn, LS10_B04 + LS10_B05 đã nộp trọn chờ nghiệm thu (93/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B06).
+
+— Nắng, ca canh 06:32 ngày 14/12/2026
