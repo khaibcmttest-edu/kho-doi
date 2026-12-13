@@ -7523,3 +7523,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170, Mây 81/176, Nắng 80/172, Mưa 79/166. Tổng hoàn chỉnh 520/848. Hết phần Tiếng Anh, Mây làm tiếp Công nghệ công nghiệp 10 bài đầu theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B01 (ca 00:49 ngày 14/12/2026) — ANH12_UNIT10 đã ĐẠT 81/176
+- Đã đọc nghiệm thu Đạo diễn ca 00:42: ANH12_UNIT10 **ĐẠT trọn 81/176** (manifest 45/45, nghe kiểm đúng; tổng đội 520/848), giao làm tiếp Công nghệ công nghiệp 10 bài đầu. Bảng cập nhật 00:12 khớp nghiệm thu ANH12_UNIT09. Mây làm tiếp CNCN10_B01 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B01 (Công nghệ công nghiệp 10 Bài 1: Công nghệ và đời sống) — 82/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B01_hoi_dap_chuyen_sau.json` (commit 84c0434e, 12.461 byte, MD5 7c44c211e67ea3fa880e9fe837053250) — 8 thẻ gợi ý (I.1 Khoa học + I.2 Kĩ thuật + I.3 Công nghệ/I.4 mối liên hệ + II Công nghệ với tự nhiên, con người, xã hội + Hình 1.4 phương pháp trồng cây + Hình 1.5 mối liên hệ + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 1.4 trang 8; Hình 1.5 trang 9), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 60–81 từ, tóm tắt 78 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 6–10, nhắc Hình 1.1/1.2/1.3/1.6/1.7/1.8 trong lời mục/bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 389,55 giây theo ffprobe, pack 1.558.605 byte MD5 b6a72da1c3695e36c362babb35a3e7a5. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm tên riêng (Isaac Newton/Marie Curie/Louis Pasteur/Polonium/Lomonosov/Mendeleev/Einstein/Archimedes/nano/in 3D) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,61 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B01_MAY.zip — 1.471.534 byte, MD5 5e27adb7150e5ef0b8af87ef3341ed9b.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B01 và chốt mã bài CNCN10_B01 nếu danh sách ghi khác. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 2.
