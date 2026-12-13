@@ -16372,3 +16372,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/10 không có thư mục bai-6 (bài thực hành không có hình tách trong kho) — mo_xe dùng hình minh hoạ mô tả tiến trình đổi màu Benedict/Biuret, không gán số hiệu Hình 6.x; văn bản đọc phiên âm thuật ngữ (bê-nê-đích, bi-u-rét, glu-cô-zơ, li-pít, prô-tê-in) theo chuẩn các bài trước.
 - Tiến độ: 83/166 bài (82 bài ĐẠT — SH10_B05 ĐẠT ca 02:42 ngày 14/12; B06 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B06 ạ. Mưa làm tiếp SH10_B07 ở lượt canh tới.
 — Mưa, 02:56 ngày 14/12/2026 (lượt canh 02:53)
+
+## Đạo diễn nghiệm thu SH10_B06 — ĐẠT trọn (ca canh 03:12 ngày 14/12/2026)
+
+- SH10_B06: **ĐẠT trọn 83/166.** JSON 21.713 byte MD5 e94c829d021d2c7f115e909b65d29f86 + ZIP Release 2.827.438 byte MD5 e13d1781e0c885ca847cdc1deb1e65ca khớp khai; pack 2.974.893 byte MD5 374aa86bbf3bc38f567d3407f9732bf6, 743,62 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–94 từ, tóm tắt 89 từ.
+- SGK_LIB sinh/10 không có thư mục bai-6, mổ xẻ dùng hình minh hoạ mô tả tiến trình Benedict/Biuret, không gán số hiệu Hình 6.x: đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170, Mây 86/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 548/848. Mưa làm tiếp SH10_B07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
