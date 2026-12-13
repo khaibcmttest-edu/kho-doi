@@ -3806,3 +3806,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 86/170, Mây 71/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 461/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung KTPL10_B21 — ĐẠT trọn (ca canh 19:42 ngày 13/12/2026)
+
+- KTPL10_B21: **ĐẠT trọn 87/170** (pack nộp 19:49 trong ca, mục trên ghi phần chữ nay thay bằng ĐẠT trọn). ZIP 1.356.370 byte MD5 63c8e784531ce66aecd4ea82f4a926bf khớp khai; pack 1.440.429 byte, 360,00 giây; manifest 43/43 khoá từ 47 trường. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. KTPL 10 hết ở Bài 21 như Sao báo.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 87/170, Mây 71/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 462/848. Sao làm tiếp bài kế theo danh sách đã chia. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
