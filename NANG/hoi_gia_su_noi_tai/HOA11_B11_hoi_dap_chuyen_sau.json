@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA11_B11",
+  "ten_bai": "Phương Pháp Tách Biệt Tinh Chế Chưng Cất Chiết Kết Tinh Sắc Kí Cột",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: hợp chất hữu cơ thô lẫn tạp chất được tinh chế bằng bốn phương pháp chính. Chưng cất dựa vào nhiệt độ sôi khác nhau; chiết dựa vào hoà tan khác nhau trong hai môi trường không trộn lẫn; kết tinh dựa vào độ tan của chất rắn thay đổi theo nhiệt độ; sắc kí cột dựa vào phân bố khác nhau giữa pha động và pha tĩnh, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Chưng cất thường nguyên tắc tiến hành",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chưng cất thường, nguyên tắc và cách tiến hành giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Chưng cất phân đoạn lôi cuốn hơi nước",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chưng cất phân đoạn và lôi cuốn hơi nước giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phương pháp chiết lỏng lỏng lỏng rắn",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phương pháp chiết lỏng lỏng, lỏng rắn giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phương pháp kết tinh chất rắn",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phương pháp kết tinh chất rắn giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Sắc kí cột pha động pha tĩnh",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ sắc kí cột, pha động và pha tĩnh giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 11.2 chưng cất thường ethanol nước",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình mười một chấm hai chưng cất thường giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 11.7 các bước kết tinh",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình mười một chấm bảy các bước kết tinh giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Chưng cất thường nhiệt độ sôi khác nhau nhiều",
+        "tu_khoa_mo_rong": [
+          "chưng cất dựa nhiệt độ sôi khác nhau",
+          "chuyển pha hơi ngưng tụ thu lỏng",
+          "chưng cất thường sôi khác nhau nhiều",
+          "ethanol sôi thấp hơn nước"
+        ],
+        "loi_giai_thich_thai_son": "Chưng cất là phương pháp tách chất dựa vào sự khác nhau về nhiệt độ sôi của các chất trong hỗn hợp ở một áp suất nhất định, em nhé. Cách tiến hành: chất lỏng cần tách chuyển sang pha hơi, rồi làm lạnh cho hơi ngưng tụ, thu chất lỏng ở khoảng nhiệt độ thích hợp. Để tách các chất lỏng có nhiệt độ sôi khác nhau nhiều, dùng chưng cất thường. Nấu rượu gạo: ethanol sôi thấp hơn nước nên hơi giàu ethanol, ngưng tụ thành rượu, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Chưng cất phân đoạn và lôi cuốn hơi nước",
+        "tu_khoa_mo_rong": [
+          "phân đoạn sôi khác nhau không nhiều",
+          "cột cất phân đoạn chất sôi thấp trước",
+          "lôi cuốn hơi nước tinh dầu không tan",
+          "sôi xấp xỉ nhiệt độ sôi nước"
+        ],
+        "loi_giai_thich_thai_son": "Chưng cất phân đoạn dùng tách hai hay nhiều chất lỏng có nhiệt độ sôi khác nhau không nhiều và tan lẫn hoàn toàn, em nhé. Thiết bị có cột cất phân đoạn; khi đun nóng, chất sôi thấp hơn bay hơi ra trước, ngưng tụ thu ở bình hứng. Chưng cất lôi cuốn hơi nước tách chất sôi cao, không tan trong nước, ở nhiệt độ sôi xấp xỉ nước: hơi nước cùng hơi chất hữu cơ qua ống sinh hàn ngưng tụ, như tách tinh dầu, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Phương pháp chiết hai môi trường không trộn lẫn",
+        "tu_khoa_mo_rong": [
+          "chiết hoà tan khác nhau hai môi trường",
+          "chiết lỏng lỏng phễu chiết tách lớp",
+          "dung môi không trộn lẫn sôi thấp",
+          "chiết lỏng rắn ngâm rượu thuốc"
+        ],
+        "loi_giai_thich_thai_son": "Chiết là phương pháp tách biệt, tinh chế dựa vào sự hoà tan khác nhau của các chất trong hai môi trường không trộn lẫn vào nhau, em nhé. Chiết lỏng lỏng tách chất hữu cơ hoà tan trong nước bằng dung môi hoà tan tốt chất cần chiết, không trộn lẫn với nước, sôi thấp; lắc rồi dùng phễu chiết tách lớp, lặp lại nhiều lần, sau chưng cất dung môi thu chất. Chiết lỏng rắn dùng dung môi lỏng hoà tan chất hữu cơ khỏi hỗn hợp rắn, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Kết tinh độ tan thay đổi theo nhiệt độ",
+        "tu_khoa_mo_rong": [
+          "kết tinh chất rắn độ tan khác nhau",
+          "dung dịch bão hoà nhiệt độ cao",
+          "lọc nóng loại chất không tan",
+          "để nguội làm lạnh lọc tinh thể"
+        ],
+        "loi_giai_thich_thai_son": "Kết tinh là phương pháp tách biệt, tinh chế hỗn hợp chất rắn dựa vào độ tan khác nhau và sự thay đổi độ tan theo nhiệt độ, em nhé. Hoà tan chất rắn lẫn tạp chất tạo dung dịch bão hoà ở nhiệt độ cao; dung môi hoà tan tốt chất cần tinh chế khi nóng, hoà tan kém khi lạnh, thường là nước, ethanol, acetone, ether, ethyl acetate. Lọc nóng loại chất không tan; để nguội, làm lạnh cho kết tinh; lọc thu chất rắn, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Sắc kí cột phân bố pha động pha tĩnh",
+        "tu_khoa_mo_rong": [
+          "sắc kí phân bố pha động pha tĩnh",
+          "pha tĩnh silica gel aluminium oxide",
+          "dung môi chảy liên tục qua cột",
+          "tách chất hàm lượng nhỏ khó tách"
+        ],
+        "loi_giai_thich_thai_son": "Sắc kí cột là phương pháp tách biệt, tinh chế dựa vào sự phân bố khác nhau của các chất giữa pha động và pha tĩnh, em nhé. Pha động là dung môi và dung dịch mẫu di chuyển qua cột; pha tĩnh là chất rắn diện tích bề mặt rất lớn, hấp phụ khác nhau các chất, ví dụ silica gel, aluminium oxide. Cho hỗn hợp lên cột thuỷ tinh, dung môi chảy liên tục, thu từng phân đoạn, loại bỏ dung môi; dùng tách chất hàm lượng nhỏ, khó tách, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 11.2 Thiết bị chưng cất thường trang 64",
+        "tu_khoa_mo_rong": [
+          "bình cầu có nhánh đá bọt",
+          "nhiệt kế ống sinh hàn nước lạnh",
+          "sáu mươi mililít rượu hai phần ba bình",
+          "nhiệt độ ổn định rồi tăng ngừng"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười một chấm hai trang sáu mươi bốn là thiết bị chưng cất thường tách ethanol từ dung dịch ethanol nước, em nhé. Bình cầu có nhánh hai trăm năm mươi mililít chứa sáu mươi mililít rượu, không quá hai phần ba thể tích, thêm đá bọt; nhiệt kế đo hơi, ống sinh hàn nước làm lạnh ngưng tụ, bình hứng thu sản phẩm. Đun từ từ, nhiệt độ tăng dần rồi ổn định là nhiệt độ sôi hỗn hợp; khi nhiệt độ tăng trở lại, tắt nguồn nhiệt, ngừng chưng cất, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 11.7 Các bước kết tinh trang 67",
+        "tu_khoa_mo_rong": [
+          "bước a hoà tan nhiệt độ cao",
+          "bước b lọc nóng bỏ không tan",
+          "bước c làm lạnh kết tinh",
+          "bước d lọc thu chất rắn"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười một chấm bảy trang sáu mươi bảy gồm bốn bước kết tinh, em nhé. Bước a: hoà tan chất rắn lẫn tạp chất trong dung môi ở nhiệt độ cao, tạo dung dịch bão hoà, có ống sinh hàn hồi lưu. Bước b: lọc nóng loại bỏ chất không tan. Bước c: để nguội, làm lạnh trong nước đá, chất cần tinh chế kết tinh. Bước d: lọc thu chất rắn; kết tinh lại nhiều lần trong cùng dung môi hoặc dung môi khác thu tinh thể tinh khiết hơn, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chưng cất thường sôi gần nhau",
+          "thường sôi khác nhau nhiều",
+          "phân đoạn sôi khác nhau không nhiều",
+          "lôi cuốn hơi nước không tan nước"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là dùng chưng cất thường cho các chất lỏng sôi gần nhau, em nhé. Sách giáo khoa phân rõ: chưng cất thường tách chất lỏng có nhiệt độ sôi khác nhau nhiều; sôi khác nhau không nhiều, tan lẫn hoàn toàn phải chưng cất phân đoạn có cột cất. Chất sôi cao, không tan trong nước như tinh dầu thì chưng cất lôi cuốn hơi nước ở nhiệt độ xấp xỉ nước. Đề hỏi chọn phương pháp, nhìn khoảng cách nhiệt độ sôi và độ tan trong nước trước, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chiết dung môi trộn lẫn nước",
+          "hai môi trường không trộn lẫn",
+          "lớp trên khối lượng riêng nhỏ hơn",
+          "beta carotene hexane lớp trên"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là chọn dung môi chiết trộn lẫn hoàn toàn với nước, hoặc khẳng định lớp trên luôn là nước, em nhé. Nguyên tắc chiết cần hai môi trường không trộn lẫn; dung môi phải hoà tan tốt chất cần chiết, sôi thấp để dễ loại bỏ. Khi tách lớp, chất lỏng khối lượng riêng nhỏ hơn ở phía trên. Thí nghiệm tách beta carotene: hai mươi mililít nước ép cà rốt với hai mươi mililít hexane, lắc hai phút, để yên năm phút, lớp hexane chứa beta carotene ở trên, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy kết tinh hoà tan tốt khi lạnh",
+          "dung môi tốt nóng kém lạnh",
+          "lọc nóng trước để nguội sau",
+          "đường trắng tinh khiết hơn đường đỏ"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là chọn dung môi hoà tan tốt khi lạnh, em nhé. Dung môi kết tinh phải hoà tan tốt khi nóng, hoà tan kém khi lạnh để chất kết tinh khi làm lạnh. Thứ tự đúng: hoà tan bão hoà nóng, lọc nóng bỏ chất không tan, để nguội kết tinh, lọc thu rắn. Tinh chế đường đỏ: hoà tan nước nóng, than hoạt tính khử màu, lọc, cô bớt nước, để nguội thu đường trắng tinh khiết hơn, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "nấu rượu gạo thủ công ethanol",
+          "tinh dầu vỏ bưởi cam chanh",
+          "ngâm rượu thuốc thảo dược mười lăm ngày",
+          "lá chàm nhuộm sợi vải"
+        ],
+        "loi_giai_thich_thai_son": "Bốn phương pháp hiện diện rõ trong đời sống, em nhé. Nấu rượu gạo thủ công là chưng cất: gạo nấu chín, rắc men ủ kín ba đến năm ngày, thêm nước ủ một đến hai tuần, đun sôi, hơi qua ống dẫn, thùng nước lạnh ngưng tụ thành rượu. Tách tinh dầu vỏ bưởi, cam, chanh bằng chưng cất và chiết; ngâm rượu thuốc là chiết lỏng rắn, ngâm lạnh mười đến mười lăm ngày nơi tối mát; giã lá chàm, lọc dung dịch màu nhuộm vải, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "đường cát đường phèn nước mía",
+          "beta carotene nước ép cà rốt",
+          "phân tích thổ nhưỡng dư lượng thuốc",
+          "sắc kí chất hàm lượng nhỏ"
+        ],
+        "loi_giai_thich_thai_son": "Kết tinh và chiết giúp tinh chế sản phẩm quen thuộc, em nhé. Làm đường cát, đường phèn từ nước mía, tinh chế đường đỏ thành đường trắng bằng than hoạt tính khử màu rồi kết tinh. Tách beta carotene từ nước ép cà rốt bằng hexane trong phễu chiết cho thấy chất màu chuyển sang dung môi hữu cơ. Chiết lỏng rắn còn phân tích thổ nhưỡng, dư lượng thuốc bảo vệ thực vật trong nông sản; sắc kí cột tách chất hàm lượng nhỏ, khó tách trong phòng thí nghiệm, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA11_B11_PX1",
+        "nhan_dinh": "Chưng cất dựa vào sự khác nhau về nhiệt độ sôi của các chất trong hỗn hợp.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "nhiệt độ sôi khác nhau"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Hơi ngưng tụ thu chất lỏng tinh khiết hơn."
+      },
+      {
+        "id": "HOA11_B11_PX2",
+        "nhan_dinh": "Chưng cất thường dùng tách các chất lỏng có nhiệt độ sôi khác nhau không nhiều.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "phân đoạn sôi gần nhau"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Sôi gần nhau dùng chưng cất phân đoạn."
+      },
+      {
+        "id": "HOA11_B11_PX3",
+        "nhan_dinh": "Chiết dựa vào sự hoà tan khác nhau trong hai môi trường không trộn lẫn vào nhau.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "hai môi trường không trộn lẫn"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Phễu chiết tách hai lớp chất lỏng."
+      },
+      {
+        "id": "HOA11_B11_PX4",
+        "nhan_dinh": "Dung môi kết tinh cần hoà tan kém chất cần tinh chế ở nhiệt độ cao và tốt ở nhiệt độ thấp.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "tốt nóng kém lạnh"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Ngược lại: tốt khi nóng, kém khi lạnh."
+      },
+      {
+        "id": "HOA11_B11_PX5",
+        "nhan_dinh": "Sắc kí cột dựa vào sự phân bố khác nhau của các chất giữa pha động và pha tĩnh.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "pha động pha tĩnh"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Pha tĩnh thường silica gel, aluminium oxide."
+      },
+      {
+        "id": "HOA11_B11_PX6",
+        "nhan_dinh": "Đường đỏ tinh khiết hơn đường trắng vì chưa qua tinh luyện.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "đường trắng tinh khiết hơn"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đường trắng đã loại chất màu, tạp chất."
+      }
+    ]
+  }
+}
