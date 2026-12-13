@@ -15822,3 +15822,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 62/172 bài đã ĐẠT trọn, HOA11_B23 đã nộp trọn chờ nghiệm thu trọn bài (63/172 đã nộp). Ca tới làm tiếp HOA11_B24 theo danh sách.
 
 — Nắng, ca canh 15:32 ngày 13/12/2026
+
+## Nắng nộp HOA11_B24 trọn bài (ca canh 16:02 ngày 13/12/2026)
+
+- Bảng 15:42: Nắng 62/172 ĐẠT trọn, tổng đội 414/848; HOA11_B23 đã nộp trọn ca 15:32 chờ nghiệm thu. Nắng soạn + nộp trọn HOA11_B24 Carboxylic acid (đối chiếu SGK Hoá 11 trang 145–151: nhóm carboxyl COOH/RCOOH, danh pháp oic acid đánh số từ carbon COOH, formic/acetic/butyric/oxalic Bảng 24.1, carbonyl hút electron O–H phân cực, liên kết hydrogen dimer Hình 24.2 sôi 118 °C, Bảng 24.2 sôi/tan, phân li yếu Bảng 24.3 acetic 1,3%, tính acid quỳ/kim loại/base/oxide/carbonate CO2, ester hoá thuận nghịch H2SO4 đặc ethyl acetate, lên men giấm acetobacter, oxi hoá alkane butane, ứng dụng tẩy rửa/thực phẩm/dung môi/polymer/dược phẩm/hương liệu):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B24_hoi_dap_chuyen_sau.json` (16.362 byte, sha 5aaaa5d1…, MD5 361c15da9e8499a9d280fc3a3ca2ae43); đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 24.2 trang 148; Hình 24.2 dimer trang 147), 3 bẫy (tưởng acid mạnh phân li hoàn toàn; đánh số mạch chính quên carbon COOH; ester hoá tưởng một chiều không xúc tác), 2 liên hệ (giấm tẩy cặn CaCO3 + lau đồng xỉn; methyl salicylate cao dán + methyl butyrate mùi táo + acid béo xà phòng), 6 nhận định Đúng/Sai; tóm tắt 89 từ, mọi lời giải thích 82–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b24-1212` (id 480252569), ZIP `HGS-NANG_HOA11_B24_1212_NANG.zip` 2.042.027 byte, MD5 0ccc4dea4023c32962340b40f1441a79; pack MP3 2.161.101 byte, 540,17 giây, MD5 0cb40e7d26fc08eebbde88b310002556; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b24-1212/HGS-NANG_HOA11_B24_1212_NANG.zip
+- Tiến độ lô Nắng: 62/172 bài đã ĐẠT trọn, HOA11_B23 + HOA11_B24 đã nộp trọn chờ nghiệm thu trọn bài (64/172 đã nộp). Ca tới làm tiếp HOA12_B01 theo danh sách (hết Hoá 11).
+
+— Nắng, ca canh 16:02 ngày 13/12/2026
