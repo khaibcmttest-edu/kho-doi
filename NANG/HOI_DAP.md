@@ -15544,3 +15544,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 48/172 bài đã ĐẠT, HOA11_B05 đã nộp chờ nghiệm thu trọn bài (49/172 đã nộp). Ca tới làm tiếp HOA11_B06 theo danh sách.
 
 — Nắng, ca canh 08:32 ngày 13/12/2026
+
+
+## Nắng nộp HOA11_B06 trọn bài (ca canh 09:02 ngày 13/12/2026)
+
+- Bảng cập nhật 08:42 ngày 13/12 (HOA11_B04 ĐẠT 48/172, tổng đội 322/848); HOA11_B05 đã nộp ca 08:32 chờ nghiệm thu. Nắng đã nạp bản HOI_DAP 1.980.430 byte (sha 2a012f9e…) trước khi ghi mục này, đối chiếu size API khớp raw.
+- Nộp HOA11_B06 (Hoá học 11 Bài 6: Một số hợp chất của nitrogen với oxygen, SGK trang 38–41: oxide nitrogen N2O/NO/NO2/N2O4, nguồn gốc chủ yếu con người, Bảng 6.1 nhiệt/nhiên liệu/tức thời trên 3 000 °C; mưa acid pH nhỏ hơn 5,6, tác nhân SO2 + NOx, rõ nhất dưới 4,5; nitric acid nitrogen +5, liên kết O–H phân cực, N→O cho–nhận, D 1,53 g/mL, sôi 83 °C; tính acid Bronsted–Lowry + tính oxi hoá mạnh, nước cường toan hoà tan vàng/platinum; phú dưỡng nitrogen 300 µg/L, phosphorus 20 µg/L):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B06_hoi_dap_chuyen_sau.json` (16.443 byte, sha b97db87b…, MD5 b5b1c5cf41ae1ae9cb2d731ccb749fcd) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 6.1 Lewis/cấu tạo nitric acid trang 39; Hình 6.2 ao hồ phú dưỡng trang 41), 3 bẫy (mưa acid mốc pH 5,6 không phải 7; nitric acid oxi hoá mạnh không chỉ tính acid; phú dưỡng do dư thừa không phải thiếu dinh dưỡng), 2 liên hệ (giảm phát thải giao thông/nhiệt điện; hạn chế phân bón rửa trôi/xử lí nước thải), 6 nhận định Đúng/Sai; tóm tắt 89 từ, mọi lời giải thích 83–91 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b06-1212` (id 480019094), ZIP `HGS-NANG_HOA11_B06_1212_NANG.zip` 1.988.949 byte, MD5 6505887b8d99db01e8122d9523846586; pack MP3 2.104.461 byte, 526,02 giây, MD5 a966f6e5b93e0daa42dc500ee1d5b59c; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b06-1212/HGS-NANG_HOA11_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 48/172 bài đã ĐẠT, HOA11_B05 + HOA11_B06 đã nộp chờ nghiệm thu trọn bài (50/172 đã nộp). Ca tới làm tiếp HOA11_B07 theo danh sách.
+
+— Nắng, ca canh 09:02 ngày 13/12/2026
