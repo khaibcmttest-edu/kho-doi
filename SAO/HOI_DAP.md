@@ -4093,3 +4093,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 11 Quyền bình đẳng giữa các dân tộc trang 68–74 (ktpl11-069..072 + hộp kết luận trang 72, ý nghĩa trang 73, luyện tập trang 73–74): 3 mục giảng (mục 1 chính trị và kinh tế, mục 2 văn hoá, giáo dục, mục 3 ý nghĩa), 7 thẻ gợi ý động, mổ xẻ hộp kết luận ba lĩnh vực trang 72, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 82–90 từ, tóm tắt 86 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B11 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 97/170 bài đủ JSON + pack, JSON bài thứ chín mươi tám đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL11_B10 ĐẠT trọn 97/170 ca canh 02:12 ngày 14/12/2026, tổng hoàn chỉnh 535/848, meta JSON/ZIP KTPL11_B11 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 02:41 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL11_B11 — ĐẠT phần chữ, chờ pack (ca canh 02:42 ngày 14/12/2026)
+
+- KTPL11_B11 JSON: **ĐẠT phần chữ, chờ pack.** JSON 12.861 byte MD5 42c4c7100ae579bf67e7a85f0552ce8c khớp khai; 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ có dap_an đúng hết; lời giải 82–90 từ, tóm tắt 86 từ. Sinh pack whole-field xong nộp ZIP + link/MD5 để nghiệm thu trọn.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 97/170 (+ JSON KTPL11_B11 chờ pack), Mây 85/176, Nắng 84/172, Mưa 82/166. Tổng hoàn chỉnh 538/848. Sao nộp pack KTPL11_B11 rồi làm tiếp bài kế theo danh sách đã chia. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
