@@ -1,0 +1,206 @@
+{
+  "ma_bai": "DL12_B35",
+  "ten_bai": "Bài 35: Thực hành: Tìm hiểu Địa lí địa phương",
+  "tom_tat_sgk": "Bài thực hành yêu cầu em tìm hiểu Địa lí địa phương cấp tỉnh theo chủ đề, viết báo cáo giới thiệu địa phương em nhé. Em trình bày vị trí, phạm vi lãnh thổ trên bản đồ, phân tích tự nhiên, dân cư, xã hội, kinh tế bằng biểu đồ, số liệu thống kê. Tư liệu từ sách giáo khoa, tài liệu Giáo dục địa phương, niên giám thống kê, cổng thông tin điện tử, hệ thống bản đồ; chọn một trong bốn chủ đề.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục I: Nội dung tìm hiểu địa phương",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một nội dung thực hành giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục II: Nguồn tư liệu địa phương",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai nguồn tư liệu giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục III: Gợi ý cấu trúc báo cáo bốn chủ đề",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục ba cấu trúc báo cáo giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ khung trang 172 đến 173 của Bài 35",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ khung trang một trăm bảy mươi hai giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "I. Nội dung: tìm hiểu địa lí địa phương cấp tỉnh theo chủ đề",
+        "tu_khoa_mo_rong": [
+          "đơn vị hành chính cấp tỉnh",
+          "tìm hiểu theo các chủ đề",
+          "viết báo cáo giới thiệu địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Nội dung gồm hai việc nối tiếp em nhé. Thứ nhất, tìm hiểu Địa lí địa phương, tức đơn vị hành chính cấp tỉnh nơi em sống, theo các chủ đề sách gợi ý. Thứ hai, viết báo cáo giới thiệu Địa lí địa phương theo một số chủ đề. Học xong, em trình bày được vị trí, phạm vi lãnh thổ của tỉnh, thành phố trên bản đồ, phân tích tự nhiên, dân cư, kinh tế, thu thập tài liệu, tranh ảnh, số liệu."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "II. Nguồn tư liệu: niên giám thống kê, cổng thông tin, bản đồ",
+        "tu_khoa_mo_rong": [
+          "tài liệu giáo dục địa phương",
+          "niên giám thống kê địa phương",
+          "hệ thống bản đồ địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Nguồn tư liệu gồm sách giáo khoa Địa lí mười hai, tài liệu Giáo dục địa phương, báo cáo kinh tế, xã hội hằng năm của địa phương em nhé. Thêm niên giám thống kê, cổng thông tin điện tử của địa phương và cơ quan liên quan. Cuối cùng là hệ thống bản đồ hành chính, tự nhiên, dân cư, kinh tế của địa phương. Em ưu tiên số liệu mới, ghi rõ năm, đối chiếu bản đồ với thống kê, tránh chép số cũ không rõ nguồn."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "III. Gợi ý cấu trúc báo cáo: chọn một trong bốn chủ đề",
+        "tu_khoa_mo_rong": [
+          "chủ đề vị trí phạm vi lãnh thổ",
+          "chủ đề tự nhiên dân cư xã hội",
+          "chủ đề kinh tế địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Sách gợi ý chọn viết báo cáo một trong bốn chủ đề em nhé. Chủ đề một vị trí địa lí và phạm vi lãnh thổ. Chủ đề hai điều kiện tự nhiên và tài nguyên thiên nhiên. Chủ đề ba dân cư và xã hội. Chủ đề bốn kinh tế. Mỗi chủ đề nêu đặc điểm, phân tích bằng bản đồ, số liệu, đánh giá ảnh hưởng tới phát triển kinh tế, xã hội. Em chọn một chủ đề, đào sâu, dẫn chứng cụ thể."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Khung trang 172 đến 173: mục tiêu, nội dung, tư liệu, bốn chủ đề",
+        "tu_khoa_mo_rong": [
+          "khung hai trang thực hành",
+          "bốn chủ đề chọn một",
+          "sáu nguồn tư liệu địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Bài ba mươi lăm gọn hai trang, không hình hay bảng số liệu, khung bài là xương sống em nhé. Trên cùng là bốn mục tiêu: trình bày vị trí, phạm vi lãnh thổ; phân tích tự nhiên, dân cư, kinh tế bằng bản đồ, biểu đồ, số liệu; thu thập tài liệu; viết báo cáo theo chủ đề. Tiếp theo mục một nội dung, mục hai sáu nguồn tư liệu, mục ba bốn chủ đề chọn một. Em bám khung này, báo cáo đủ ý, đúng yêu cầu."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy làm cả bốn chủ đề",
+          "chọn một trong bốn chủ đề",
+          "vị trí tự nhiên dân cư kinh tế"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là ôm cả bốn chủ đề trong báo cáo ngắn em nhé. Sách viết rõ lựa chọn viết báo cáo một trong các chủ đề: vị trí và phạm vi lãnh thổ, điều kiện tự nhiên, dân cư và xã hội, hoặc kinh tế. Chọn một chủ đề giúp em đào sâu bản đồ, số liệu, đánh giá ảnh hưởng rõ ràng. Ôm cả bốn dễ thành liệt kê hời hợt, thiếu phân tích, quá giờ, người nghe khó nhớ đặc điểm nổi bật của địa phương."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy lẫn cấp tỉnh với cấp xã",
+          "địa phương đơn vị cấp tỉnh",
+          "không chỉ làng xã nơi ở"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là lẫn địa phương với làng, xã nơi em ở em nhé. Sách xác định rõ Địa lí địa phương là đơn vị hành chính cấp tỉnh. Vì vậy vị trí, diện tích, dân số, kinh tế trong báo cáo lấy theo tỉnh, thành phố, đối chiếu bản đồ địa phương và bản đồ Việt Nam. Số liệu cấp xã chỉ làm ví dụ minh hoạ nhỏ, không thay đặc điểm chung của cả tỉnh, thành phố em giới thiệu."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chép số liệu cũ không nguồn",
+          "niên giám thống kê ghi rõ năm",
+          "cổng thông tin điện tử địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là chép số liệu cũ trên mạng không ghi năm, rõ nguồn em nhé. Sách yêu cầu dùng niên giám thống kê, báo cáo kinh tế, xã hội hằng năm, cổng thông tin điện tử của địa phương và cơ quan liên quan, hệ thống bản đồ hành chính, tự nhiên, dân cư, kinh tế. Em ghi rõ năm, nguồn tra cứu, đối chiếu nhiều nguồn trước khi viết. Số liệu sai năm, sai đơn vị làm phần phân tích mất tin cậy."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ giới thiệu quê hương",
+          "bản đồ tỉnh thành phố quê em",
+          "tranh ảnh số liệu địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, hiểu địa lí địa phương giúp em giới thiệu quê hương tự tin với bạn bè, du khách em nhé. Em chỉ được tỉnh mình thuộc vùng nào, tiếp giáp nơi nào, diện tích, dân số, ngành kinh tế nổi bật trên bản đồ. Khi thuyết trình, làm tờ rơi giới thiệu trường, xã, huyện, em dùng tranh ảnh, số liệu chính thống, cập nhật. Yêu quê hương bắt đầu từ hiểu đúng vị trí, tài nguyên, con người nơi mình sống, học tập."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ chọn nghề bảo vệ môi trường",
+          "ngành kinh tế nổi bật địa phương",
+          "phòng chống thiên tai biến đổi khí hậu"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ thực tiễn, phân tích dân cư, lao động, kinh tế địa phương giúp em định hướng chọn nghề em nhé. Em biết ngành nào đang phát triển, việc làm nào địa phương cần, từ đó chọn môn học, trường nghề, đại học sát thực tế. Hiểu điều kiện tự nhiên giúp em ý thức bảo vệ môi trường, phòng chống thiên tai, biến đổi khí hậu tại quê nhà. Báo cáo địa phương không chỉ là bài tập, mà là hành trang tương lai của em."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "DL12_B35_PX1",
+        "nhan_dinh": "Bài 35 yêu cầu tìm hiểu Địa lí địa phương là đơn vị hành chính cấp tỉnh theo các chủ đề và viết báo cáo giới thiệu.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "đơn vị hành chính cấp tỉnh"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là nội dung mục một sách nêu."
+      },
+      {
+        "id": "DL12_B35_PX2",
+        "nhan_dinh": "Học sinh lựa chọn viết báo cáo một trong bốn chủ đề: vị trí lãnh thổ, tự nhiên, dân cư xã hội, kinh tế.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "một trong bốn chủ đề"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách gợi ý chọn một trong bốn chủ đề."
+      },
+      {
+        "id": "DL12_B35_PX3",
+        "nhan_dinh": "Nguồn tư liệu gồm niên giám thống kê, báo cáo kinh tế xã hội hằng năm và hệ thống bản đồ của địa phương.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "niên giám thống kê bản đồ"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là nguồn tư liệu sách liệt kê."
+      },
+      {
+        "id": "DL12_B35_PX4",
+        "nhan_dinh": "Địa phương trong Bài 35 chỉ là làng, xã nơi học sinh sinh sống.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "đơn vị hành chính cấp tỉnh"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Địa phương ở đây là cấp tỉnh."
+      },
+      {
+        "id": "DL12_B35_PX5",
+        "nhan_dinh": "Chủ đề kinh tế gồm quy mô, tốc độ tăng trưởng, cơ cấu và vị thế nền kinh tế so với cả nước.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "quy mô cơ cấu vị thế kinh tế"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là gợi ý chủ đề bốn."
+      },
+      {
+        "id": "DL12_B35_PX6",
+        "nhan_dinh": "Bài 35 là bài lí thuyết có nhiều bảng số liệu, học sinh không cần thu thập tài liệu địa phương.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "thực hành thu thập tài liệu"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đây là bài thực hành viết báo cáo địa phương."
+      }
+    ]
+  }
+}
