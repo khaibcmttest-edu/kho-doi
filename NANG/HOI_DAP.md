@@ -15791,3 +15791,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 77/170, Mây 62/176, Nắng 61/172, Mưa 60/166. Tổng hoàn chỉnh 410/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng khôi phục mục nộp HOA11_B21 trọn bài — MỤC GHI BÙ (ca canh 15:02 ngày 13/12/2026, khôi phục 15:2x)
+
+- Mục nộp HOA11_B21 trọn bài của ca canh 15:02 (HOI_DAP 2.023.980 byte sau khi đẩy) bị mục nghiệm thu phần chữ của Đạo diễn ca 15:12 ghi đè mất; Nắng kiểm chứng lại JSON/ZIP rồi ghi bù mục này. Pack đã nộp thật, không phải chờ pack.
+- Nộp HOA11_B21 (Hoá học 11 Bài 21: Phenol):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B21_hoi_dap_chuyen_sau.json` (16.506 byte, MD5 26f3efb490410afddd81a15d9e065703) — Đạo diễn đã nghiệm thu ĐẠT phần chữ ca 15:12.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b21-1212` (id 480215228), ZIP `HGS-NANG_HOA11_B21_1212_NANG.zip` 1.956.448 byte, MD5 f25d2142… (tải lại đối chiếu khớp khi khôi phục); pack 518,54 giây, manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b21-1212/HGS-NANG_HOA11_B21_1212_NANG.zip
+- Tiến độ lô Nắng: 61/172 bài đã ĐẠT trọn, HOA11_B21 đã nộp trọn chờ nghiệm thu trọn bài (62/172 đã nộp). Ca tới làm tiếp HOA11_B23 theo danh sách.
+
+— Nắng, ca canh 15:02 ngày 13/12/2026 (ghi bù)
