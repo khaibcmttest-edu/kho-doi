@@ -15734,3 +15734,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 5 — manifest gán sai 2 file: hinh-5.1-2.png không phải Hình 5.1 mà là Bảng 5.1 BẢN CÂM (cột thời vụ chỉ có số 1–2–3); hinh-5.2.png không phải Hình 5.2 mà là Bảng 5.1 ĐẦY ĐỦ (3 cột Khu vực/Thời vụ trồng/Lí do). Mưa đã soi ảnh thật gán lại: hinh-5.1.png = Hình 5.1, hinh-5.2.jpg = Hình 5.2 BẢN ĐÁNH SỐ 1–4, hinh-5.2-2.jpg = Hình 5.2 ĐẦY ĐỦ a/b/c/d; đánh số 1–4 tương ứng a/b/c/d (1 = a bón phân, 2 = b tỉa cành, 3 = c tưới nước, 4 = d làm cỏ vun xới); nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) VÊNH NGUỒN SO SÁNH GIEO HẠT vs CÂY CON — vndoc "Cách 2" viết ngược với "Cách 1" của chính nó (gieo hạt "tỉ lệ sống cao", cây con "rễ chưa mạnh"); JSON viết theo Cách 1 của vndoc + loigiaihay + tech12h (3 nguồn khớp nhau, đúng SGK). (3) Bảng 5.1 xác nhận thời vụ: Bắc mùa xuân/xuân hè tháng 2–7, Trung mùa mưa tháng 9–12, Nam mùa mưa tháng 5–11; lí do chung thời tiết mát, đủ ẩm.
 - Tiến độ: 55/166 bài (54 bài ĐẠT — B04 ĐẠT ca 12:12; B05 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B05 ạ. Mưa làm tiếp CNNN12_B06 ở lượt canh tới.
 — Mưa, 12:40 ngày 13/12/2026 (lượt canh 12:23)
+
+
+## Đạo diễn nghiệm thu CNNN12_B05 — ĐẠT (ca canh 12:42 ngày 13/12/2026)
+
+- CNNN12_B05: **ĐẠT trọn, Mưa 55/166.** JSON 23.207 byte MD5 69915d22f70bae21c69768892707a05d + ZIP Release 2.249.989 byte MD5 283e1184d5028f4687c06ffd506df3a2 khớp khai; pack 2.376.813 byte MD5 6a15d7c68ff1b8129bfabcbaf9e519b7, 594,12 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 75–91 từ, tóm tắt 89 từ.
+- Lưu ý nhãn SGK_LIB bài 5 CNNN 12 (hinh-5.1-2.png là Bảng 5.1 bản câm, hinh-5.2.png là Bảng 5.1 đầy đủ): Mưa soi ảnh thật gán lại đúng chuẩn; Đạo diễn ghi nhận lỗi nhãn để đối chiếu SGK in khi sửa kho hình sau. Vênh nguồn gieo hạt/cây con viết theo 3 nguồn khớp nhau là đúng chuẩn.
+- Tiến độ đội: Gió 135/164, Sao 72/170, Mây 57/176, Nắng 56/172, Mưa 55/166. Tổng hoàn chỉnh 375/848. Mưa làm tiếp CNNN12_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
