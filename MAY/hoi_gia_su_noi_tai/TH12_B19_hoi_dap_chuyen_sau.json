@@ -1,0 +1,201 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là chỉ sửa phần cứng em nhé. Sai: sửa chữa, bảo trì phần cứng không tách rời duy trì phần mềm đi kèm và đảm bảo môi trường hoạt động cho cả hệ thống. Máy tính chỉ hoạt động cùng phần mềm trong điều kiện môi trường phù hợp. Vì vậy nghề gồm cả phần cứng, phần mềm và hỗ trợ người dùng sử dụng đúng cách, hiệu quả.",
+    "tu_khoa_mo_rong": [
+     "bẫy chỉ phần cứng tách phần mềm",
+     "môi trường hoạt động hệ thống"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là một người sửa được mọi thiết bị em nhé. Thiết bị và phần mềm rất đa dạng, không ai sửa chữa, bảo trì được tất cả. Thực tế đơn vị dịch vụ phân công chuyên trách, mỗi chuyên viên phụ trách chuyên sâu một số mảng thiết bị và phần mềm cụ thể. Kiến thức chung vẫn cần: phần cứng, phần mềm, mạng máy tính.",
+    "tu_khoa_mo_rong": [
+     "bẫy sửa mọi thiết bị chuyên trách",
+     "phân công chuyên sâu mảng thiết bị"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là bậc học nào cũng như nhau em nhé. Mức thành thạo là yếu tố quan trọng nhất; trường dạy nghề bậc Cao đẳng thường có điều kiện hơn để đảm bảo thành thạo. Bậc Đại học ít chú ý kĩ năng sửa thiết bị cụ thể, nhưng đào tạo tốt nguyên lí hoạt động, giải quyết vấn đề phức tạp, tìm hiểu thiết bị mới.",
+    "tu_khoa_mo_rong": [
+     "bẫy cao đẳng đại học thành thạo",
+     "nguyên lí hoạt động vấn đề phức tạp"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Mục một dịch vụ em nhé. Nghề dịch vụ công nghệ thông tin hỗ trợ, phát triển, duy trì hệ thống cho cá nhân, doanh nghiệp, tổ chức. Sửa chữa, bảo trì máy tính duy trì sự ổn định của máy tính và thiết bị liên quan, hỗ trợ kĩ thuật khi cần. Phần cứng không tách rời phần mềm đi kèm và môi trường hoạt động, như Hình 19.1. Công việc gồm phần cứng, phần mềm, hỗ trợ người dùng.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "1. Dịch vụ sửa chữa và bảo trì máy tính",
+    "tu_khoa_mo_rong": [
+     "dịch vụ sửa chữa bảo trì máy tính",
+     "hình 19.1 phần cứng phần mềm"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mục hai nhu cầu nhân lực em nhé. Cách mạng công nghiệp 4.0 làm máy tính, thiết bị kĩ thuật số và thiết bị kết nối phổ biến, khối lượng công việc lớn và đa dạng. Làm việc từ xa, dịch vụ trực tuyến đòi kĩ năng chẩn đoán, sửa lỗi từ xa; bảo mật thông tin ngày càng cao. Nhu cầu nhân lực tăng cả số lượng lẫn chất lượng, đặc biệt trình độ cao.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "2. Nhu cầu nhân lực cho dịch vụ sửa chữa, bảo trì máy tính và ngành học liên quan",
+    "tu_khoa_mo_rong": [
+     "nhu cầu nhân lực sửa chữa bảo trì",
+     "cách mạng công nghiệp 4.0 sửa lỗi từ xa"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập em nhé. Tìm trên Internet vài thông tin tuyển dụng sửa chữa, bảo trì máy tính, đọc yêu cầu công việc, kiến thức, kĩ năng của họ. So sánh với bài học: phần cứng, phần mềm, mạng, kĩ năng học hỏi, giải quyết vấn đề, giao tiếp, quản lí thời gian. Câu mở đầu bài cũng vậy: tổ chức trả phí bảo trì định kì để hệ thống ổn định.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "luyện tập tuyển dụng bảo trì định kì"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng em nhé. Chọn một nghề dịch vụ công nghệ thông tin em quan tâm, như lập trình viên, kiểm thử viên, tư vấn quản lí dự án, phân tích dữ liệu, khôi phục dữ liệu. Viết báo cáo tối đa một trang A4: tên nghề, công việc chính, kiến thức kĩ năng thiết yếu, ngành học liên quan, nhu cầu nhân lực hiện tại và tương lai gần.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "vận dụng báo cáo một trang a4 hướng nghiệp"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Phần cứng, phần mềm và môi trường hoạt động gắn với nhau.",
+    "id": "TH12_B19_PX1",
+    "nhan_dinh": "Sửa chữa, bảo trì phần cứng không tách rời việc duy trì phần mềm đi kèm.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Thiết bị đa dạng nên phải phân công chuyên trách.",
+    "id": "TH12_B19_PX2",
+    "nhan_dinh": "Một chuyên viên có thể sửa chữa, bảo trì tất cả các thiết bị công nghệ thông tin.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "chuyên trách",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Driver, cập nhật, chống virus đều là phần mềm.",
+    "id": "TH12_B19_PX3",
+    "nhan_dinh": "Cài đặt driver và quét mã độc thuộc nhóm công việc liên quan tới phần mềm.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Cần giao tiếp để hiểu yêu cầu, tư vấn giải pháp dễ hiểu.",
+    "id": "TH12_B19_PX4",
+    "nhan_dinh": "Người làm nghề này không cần kĩ năng giao tiếp với người dùng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "giao tiếp",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Tăng cả số lượng lẫn chất lượng, nhất là trình độ cao.",
+    "id": "TH12_B19_PX5",
+    "nhan_dinh": "Nhu cầu nhân lực sửa chữa, bảo trì máy tính dự kiến tăng trong tương lai gần.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Cao đẳng có điều kiện hơn về thành thạo; Đại học mạnh về nguyên lí.",
+    "id": "TH12_B19_PX6",
+    "nhan_dinh": "Ở bậc Đại học, kĩ năng sửa chữa thiết bị cụ thể được chú ý hơn ở bậc Cao đẳng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "cao đẳng",
+     "không đúng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 19.1a phần cứng em nhé. Kĩ thuật viên mở thùng máy, kiểm tra linh kiện bên trong. Công việc phần cứng: kiểm soát, duy trì hoạt động; xác định, khắc phục lỗi; lắp đặt, sửa chữa, thay thế linh kiện hỏng; tìm nguyên nhân để quyết định sửa, thay thế hay cấu hình lại. Còn nâng cấp ổ cứng, RAM dung lượng lớn hơn, lắp thêm thiết bị mạng, thay màn hình, mainboard theo yêu cầu.",
+    "so_hieu_hinh": "Hình 19.1a. Sửa chữa, thay thế phần cứng",
+    "tu_khoa_mo_rong": [
+     "hình 19.1a sửa chữa thay thế phần cứng",
+     "ram ổ cứng mainboard"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 19.1b phần mềm em nhé. Hình minh hoạ cập nhật, bảo mật với chữ UPDATE trên điện thoại, máy tính. Công việc phần mềm: cài đặt, cập nhật driver thiết bị ngoại vi; cài đặt, cấu hình hệ điều hành, mạng, ứng dụng văn phòng; cập nhật phiên bản mới an toàn, hiệu quả; đảm bảo kết nối mạng; quét mã độc, cấu hình phần mềm phòng chống virus.",
+    "so_hieu_hinh": "Hình 19.1b. Cập nhật phần mềm, bảo mật hệ thống",
+    "tu_khoa_mo_rong": [
+     "hình 19.1b cập nhật phần mềm bảo mật",
+     "driver quét mã độc virus"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hộp chốt kiến thức, kĩ năng em nhé. Kiến thức phần cứng: thành phần cơ bản, kiểm tra, tháo lắp, sửa chữa, thay thế. Phần mềm: cài đặt, cấu hình, sửa chữa hệ điều hành, văn phòng, trình duyệt, loại bỏ virus. Mạng: kết nối, cấu hình mạng cục bộ và Internet. Kĩ năng mềm: học hỏi cập nhật, giải quyết vấn đề, giao tiếp, quản lí thời gian.",
+    "so_hieu_hinh": "Hộp chốt: Kiến thức và kĩ năng cần có",
+    "tu_khoa_mo_rong": [
+     "hộp chốt kiến thức kĩ năng",
+     "phần cứng phần mềm mạng kĩ năng mềm"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ dịch vụ sửa chữa và bảo trì máy tính giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Mục 1: Dịch vụ sửa chữa và bảo trì máy tính",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nhu cầu nhân lực và ngành học liên quan giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Mục 2: Nhu cầu nhân lực cho dịch vụ sửa chữa, bảo trì máy tính và ngành học liên quan",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 19.1a sửa chữa, thay thế phần cứng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 19.1a sửa chữa, thay thế phần cứng",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 19.1b cập nhật phần mềm, bảo mật hệ thống giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 19.1b cập nhật phần mềm, bảo mật hệ thống",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích hộp chốt kiến thức và kĩ năng cần có giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích hộp chốt kiến thức và kĩ năng cần có",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH12_B19",
+ "ten_bai": "Bài 19: Dịch vụ sửa chữa và bảo trì máy tính",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, nghề sửa chữa và bảo trì máy tính duy trì sự ổn định của máy tính và thiết bị liên quan, hỗ trợ kĩ thuật cho người dùng. Hai, công việc gồm phần cứng, phần mềm và hỗ trợ người dùng; cần kiến thức phần cứng, phần mềm, mạng cùng kĩ năng mềm. Ba, nhu cầu nhân lực, nhất là trình độ cao, ngày càng tăng."
+}
