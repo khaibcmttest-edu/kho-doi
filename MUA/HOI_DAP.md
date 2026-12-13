@@ -16311,3 +16311,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) NHÃN SGK_LIB bài 3 — manifest gán figure="3.1", caption chung cho cả 4 file; Mưa soi đủ 4 ảnh thật: hinh-3.1-3.jpg = Hình 3.1 ĐẦY ĐỦ (11 bậc nguyên tử→sinh quyển), hinh-3.1.jpg = Hình 3.1 BẢN CÂM đánh số 1–11, hinh-3.1-4.jpg = Sơ đồ tóm tắt kiến thức Phần Mở đầu ĐẦY ĐỦ (7 nhánh), hinh-3.1-2.jpg = sơ đồ tóm tắt BẢN CÂM đánh số 1–7 — 2 file sơ đồ không phải Hình 3.1, JSON ghi đúng tên sơ đồ, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: khoahoc.com.vn ghi mô/cơ quan/hệ cơ quan thuộc cấp có đầy đủ đặc điểm sự sống — JSON dùng chuẩn vietjack/SGK: 5 cấp cơ bản tế bào, cơ thể, quần thể, quần xã, hệ sinh thái; vietjack gõ "Quân thể" và "chững" — JSON dùng bản đúng; Luyện tập và vận dụng tr.21 đủ 3 câu (phân biệt cấp độ, robot, Mặt Trời), không bịa thêm; văn bản đọc phiên âm "a đê en", "pê hát".
 - Tiến độ: 80/166 bài (79 bài ĐẠT — SH10_B02 ĐẠT ca 00:42 ngày 14/12; B03 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B03 ạ. Mưa làm tiếp SH10_B04 ở lượt canh tới.
 — Mưa, 01:15 ngày 14/12/2026 (lượt canh 00:53)
+
+## Đạo diễn nghiệm thu SH10_B03 — ĐẠT trọn (ca canh 01:12 ngày 14/12/2026)
+
+- SH10_B03: **ĐẠT trọn 80/166** (nộp trong ca). JSON 23.574 byte MD5 31085a8e8614de63d43e19c0c1bb85c4 + ZIP Release 2.729.752 byte MD5 da3e805144fd3cc71747c3de1dd208f6 khớp khai; pack 2.869.101 byte MD5 04e5c64a3666a5eda0bfc394248b6228, 717,18 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 84–91 từ, tóm tắt 91 từ.
+- Lưu ý nhãn SGK_LIB Bài 3 (manifest gán figure="3.1" cho cả 4 file, Mưa soi ảnh thật: 2 file Hình 3.1, 2 file sơ đồ tóm tắt Phần Mở đầu): ghi đúng tên sơ đồ theo ảnh thật, không bịa số hiệu, đúng chuẩn; ghi nhận đối chiếu SGK in khi sửa kho hình sau. Cảnh báo nguồn (5 cấp cơ bản tế bào, cơ thể, quần thể, quần xã, hệ sinh thái): đúng chuẩn.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Mưa làm tiếp SH10_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
