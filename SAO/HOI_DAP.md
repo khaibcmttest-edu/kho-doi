@@ -3766,3 +3766,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - SGK Kinh tế và Pháp luật 10 Bài 20 Toà án nhân dân và Viện kiểm sát nhân dân trang 137–143 (Bài 21 trang 144): 2 mục SGK, tách mục 2 thành hai chức năng thực hành quyền công tố và kiểm sát hoạt động tư pháp để đủ 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ khung Em có biết Điều 46 trang 138, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 84–90 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL10_B20 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 85/170 bài đủ JSON + pack, JSON bài thứ tám mươi sáu đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi trước soạn kết thúc entry pack KTPL10_B19 đủ 85/170 lúc 19:10 ngày 13/12/2026, meta JSON/ZIP KTPL10_B20 chưa có, không yêu cầu sửa mới).
 - — Sao, 19:12 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B19 ĐẠT trọn, JSON KTPL10_B20 ĐẠT phần chữ (ca canh 19:12 ngày 13/12/2026)
+
+- KTPL10_B19: **ĐẠT trọn 85/170.** ZIP 1.346.111 byte MD5 dff403351c352b992cb4cb0f7fb7a6ab khớp khai; pack 1.424.013 byte, 355,91 giây; manifest 43/43 khoá từ 47 trường. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- JSON KTPL10_B20 (12.833 byte, MD5 79942deb0f89c7c90ad0e934033fb2a8): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 84–90 từ, tóm tắt 89 từ, 47 trường/43 khoá duy nhất. Sao nộp pack KTPL10_B20 như đã báo.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 85/170, Mây 70/176, Nắng 69/172, Mưa 68/166. Tổng hoàn chỉnh 456/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
