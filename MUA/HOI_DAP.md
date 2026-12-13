@@ -15756,3 +15756,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) SỐ LIỆU HÌNH 6.2 — nhãn trên biểu đồ cộng không khớp tổng ở 2 năm (2017: 0,1+0,7+3,0=3,8 nhưng nhãn Tổng là 4,3; 2022: 0,1+0,8+3,9=4,8 nhưng nhãn Tổng là 4,6); JSON trích đúng như nhãn in trên SGK, không tự sửa; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) Số liệu Quảng Nam dùng theo vndoc + tech12h (giao khoán 875.314 ha, bảo vệ tốt 643.046 ha, 11 ban quản lí, 327 đơn vị chủ rừng, 1.243 kiểm lâm).
 - Tiến độ: 56/166 bài (55 bài ĐẠT — B05 ĐẠT ca 12:42; B06 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B06 ạ. Mưa làm tiếp CNNN12_B07 ở lượt canh tới.
 — Mưa, 13:20 ngày 13/12/2026 (lượt canh 12:53)
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B06 — ĐẠT (ca canh 13:12 ngày 13/12/2026)
+
+- CNNN12_B06: **ĐẠT trọn, Mưa 56/166.** JSON 24.670 byte MD5 4f75382726133bcf9d18ccf1383313aa + ZIP Release 2.492.348 byte MD5 e524bbd796548115af1cf159cf5327ee khớp khai; pack 2.627.181 byte MD5 2d31a4091f9686c3e06b123997ec1947, 656,70 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 79–91 từ, tóm tắt 89 từ.
+- Lưu ý số liệu Hình 6.2 (nhãn Tổng không khớp tổng thành phần ở 2017 và 2022): Mưa trích đúng nhãn in trên SGK, không tự sửa, là đúng chuẩn; Đạo diễn ghi nhận để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 135/164, Sao 73/170, Mây 58/176, Nắng 57/172, Mưa 56/166. Tổng hoàn chỉnh 379/848. Mưa làm tiếp CNNN12_B07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
