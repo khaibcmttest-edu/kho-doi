@@ -1,0 +1,225 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là tưởng tự thụ phấn làm thay đổi tần số a len. Thực ra tự thụ phấn chỉ làm giảm dị hợp, tăng đồng hợp, còn tần số mỗi a len vẫn giữ nguyên nếu không có chọn lọc, đột biến hay di nhập gen. Đề thi hay cho quần thể toàn dị hợp tự thụ nhiều thế hệ rồi hỏi tần số a len, đáp án vẫn là không phẩy năm cho mỗi a len. Đừng nhầm hai tần số này với nhau.",
+    "tu_khoa_mo_rong": [
+     "bẫy tự thụ tưởng đổi tần số a len",
+     "chỉ giảm dị hợp tăng đồng hợp",
+     "phân biệt tần số kiểu gen a len"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là áp dụng công thức Hác đi Van béc cho mọi quần thể bất kể điều kiện. Công thức chỉ đúng khi quần thể lớn, ngẫu phối, không chọn lọc, không đột biến, không di nhập gen. Nếu quần thể đang tự thụ phấn hoặc chịu chọn lọc mạnh, tần số kiểu gen không còn theo p bình phương, hai p q, q bình phương nữa. Gặp bài toán, em kiểm tra điều kiện trước rồi mới tính.",
+    "tu_khoa_mo_rong": [
+     "bẫy áp Hác đi Van béc mọi quần thể",
+     "kiểm tra điều kiện lí tưởng trước",
+     "tự thụ chọn lọc thì không áp dụng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là tính tần số a len sai cách, chỉ lấy tỉ lệ kiểu hình lặn làm tần số a len lặn. Đúng ra, tần số a len lặn q bằng căn bậc hai của tần số kiểu gen đồng hợp lặn khi quần thể cân bằng, còn p bằng một trừ q. Ví dụ kiểu hình lặn chiếm bốn phần trăm thì q bằng không phẩy hai, p bằng không phẩy tám, dị hợp hai p q bằng ba mươi hai phần trăm.",
+    "tu_khoa_mo_rong": [
+     "bẫy lấy kiểu hình lặn làm tần số a len",
+     "q bằng căn bậc hai đồng hợp lặn",
+     "lặn bốn phần trăm q không phẩy hai"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Quần thể là tập hợp các cá thể cùng loài sống trong một khu vực nhất định, có khả năng giao phối với nhau. Vốn gen là toàn bộ các a len của mọi gen trong quần thể ở một thời điểm. Tần số a len là tỉ lệ của một a len so với tổng số a len của gen đó; tần số kiểu gen là tỉ lệ cá thể mang kiểu gen ấy. Hai tần số này mô tả cấu trúc di truyền của quần thể.",
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Quần thể, vốn gen, tần số a len và tần số kiểu gen",
+    "tu_khoa_mo_rong": [
+     "quần thể vốn gen tần số a len",
+     "tần số kiểu gen tỉ lệ cá thể",
+     "cấu trúc di truyền quần thể"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Ở quần thể tự thụ phấn hoặc giao phối gần, tỉ lệ kiểu gen dị hợp giảm dần qua các thế hệ, tỉ lệ đồng hợp tăng lên, cả đồng hợp trội lẫn đồng hợp lặn. Tần số a len thì không đổi nếu không có chọn lọc hay đột biến, chỉ có cách sắp xếp a len vào kiểu gen là thay đổi. Hệ quả thực tế là các gen lặn có hại dễ biểu hiện thành kiểu hình, gây thoái hóa giống ở cây trồng, vật nuôi.",
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Quần thể tự thụ phấn và giao phối gần",
+    "tu_khoa_mo_rong": [
+     "tự thụ phấn giảm dị hợp tăng đồng hợp",
+     "tần số a len không đổi",
+     "gen lặn có hại biểu hiện thoái hóa giống"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Quần thể ngẫu phối là quần thể mà các cá thể giao phối tự do, không chọn bạn tình theo kiểu gen. Nhờ ngẫu phối, quần thể duy trì được sự đa dạng di truyền và có thể đạt trạng thái cân bằng, trong đó tần số a len và tần số kiểu gen không đổi qua các thế hệ. Đây là cơ sở để nhà khoa học dự đoán cấu trúc di truyền của quần thể từ tần số a len ban đầu.",
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Quần thể ngẫu phối và trạng thái cân bằng di truyền",
+    "tu_khoa_mo_rong": [
+     "ngẫu phối giao phối tự do",
+     "cân bằng tần số không đổi",
+     "duy trì đa dạng di truyền"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Định luật Hác đi Van béc phát biểu: trong quần thể lớn, ngẫu phối, không chọn lọc tự nhiên, không đột biến, không di nhập gen, tần số a len giữ nguyên và tần số kiểu gen tuân theo công thức p bình phương cộng hai p q cộng q bình phương bằng một. Định luật giúp tính tần số người mang gen bệnh lặn trong quần thể, phục vụ tư vấn di truyền, y học và công tác chọn giống cây trồng, vật nuôi.",
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Định luật Hác đi Van béc và ý nghĩa thực tiễn",
+    "tu_khoa_mo_rong": [
+     "Hác đi Van béc p bình phương hai p q q bình phương",
+     "điều kiện quần thể lớn ngẫu phối",
+     "tính người mang gen bệnh lặn"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Người trồng lúa ở Vĩnh Long giữ giống bằng cách tự thụ phấn nhiều vụ dễ làm giống thoái hóa, cây không đều, lẫn tạp, năng suất giảm, vì gen lặn có hại biểu hiện. Khắc phục là chọn lọc cây tốt, phục tráng giống, hoặc mua hạt giống xác nhận từ cơ sở uy tín. Hiểu di truyền quần thể giúp bà con biết vì sao không nên để giống quá nhiều vụ liên tiếp trên cùng ruộng nhà mình đâu.",
+    "tu_khoa_mo_rong": [
+     "lúa giữ giống nhiều vụ thoái hóa",
+     "gen lặn có hại biểu hiện",
+     "phục tráng giống hạt xác nhận"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Trong chăn nuôi ở đồng bằng sông Cửu Long, cho vật nuôi giao phối cận huyết lâu ngày làm con non yếu, chậm lớn, dễ bệnh, đúng hệ quả tăng đồng hợp lặn. Người nuôi vì vậy phải thay đực giống từ nơi khác, tránh phối giống họ hàng gần để giữ đàn khỏe. Ngược lại, nhà chọn giống dùng cân bằng di truyền để dự đoán tỉ lệ con mang gen mong muốn xuất hiện trong đàn vật nuôi của mình.",
+    "tu_khoa_mo_rong": [
+     "giao phối cận huyết con non yếu",
+     "tăng đồng hợp lặn gây hại",
+     "thay đực giống tránh họ hàng gần"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng nhé, dị hợp giảm dần còn đồng hợp tăng lên.",
+    "id": "SH12_B18_PX1",
+    "nhan_dinh": "Quần thể tự thụ phấn qua nhiều thế hệ sẽ giảm tỉ lệ dị hợp và tăng tỉ lệ đồng hợp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai rồi, tần số a len giữ nguyên khi không chọn lọc.",
+    "id": "SH12_B18_PX2",
+    "nhan_dinh": "Tự thụ phấn làm tần số a len trội tăng dần và a len lặn giảm dần.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chuẩn luôn, ba tần số kiểu gen cộng lại bằng một.",
+    "id": "SH12_B18_PX3",
+    "nhan_dinh": "Quần thể cân bằng Hác đi Van béc có tần số kiểu gen là p bình phương, hai p q, q bình phương.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Không đâu, chọn lọc mạnh phá vỡ cân bằng di truyền.",
+    "id": "SH12_B18_PX4",
+    "nhan_dinh": "Định luật Hác đi Van béc áp dụng được cả khi quần thể chịu chọn lọc tự nhiên mạnh.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chính xác, q bằng căn bậc hai của không phẩy không bốn.",
+    "id": "SH12_B18_PX5",
+    "nhan_dinh": "Nếu kiểu hình lặn chiếm bốn phần trăm ở quần thể cân bằng thì tần số a len lặn là không phẩy hai.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai nhé, vốn gen gồm mọi a len, cả a len lặn.",
+    "id": "SH12_B18_PX6",
+    "nhan_dinh": "Vốn gen của quần thể chỉ gồm các a len trội biểu hiện thành kiểu hình.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ tự thụ phấn cho thấy qua mỗi thế hệ, phần dị hợp thu hẹp dần còn hai phần đồng hợp trội và đồng hợp lặn phình ra. Nhìn hình, em thấy tổng tần số hai a len vẫn giữ nguyên, chỉ có cách kết hợp a len trong kiểu gen thay đổi. Đây là lí do cây tự thụ phấn lâu đời thường thuần chủng, nhưng cũng dễ lộ gen lặn có hại gây thoái hóa giống nếu không chọn lọc.",
+    "so_hieu_hinh": "Sơ đồ biến đổi tỉ lệ kiểu gen qua các thế hệ tự thụ phấn",
+    "tu_khoa_mo_rong": [
+     "sơ đồ tự thụ dị hợp giảm dần",
+     "đồng hợp trội lặn tăng lên",
+     "tần số a len giữ nguyên"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ cân bằng Hác đi Van béc biểu diễn tần số a len trội là p, a len lặn là q, với p cộng q bằng một. Khi ngẫu phối, kiểu gen đồng hợp trội chiếm p bình phương, dị hợp chiếm hai p q, đồng hợp lặn chiếm q bình phương. Ba phần này cộng lại bằng một và giữ nguyên qua các thế hệ nếu quần thể thỏa đầy đủ các điều kiện lí tưởng của định luật này.",
+    "so_hieu_hinh": "Sơ đồ cân bằng Hác đi Van béc với tần số a len p và q",
+    "tu_khoa_mo_rong": [
+     "p cộng q bằng một",
+     "p bình phương hai p q q bình phương",
+     "cân bằng qua các thế hệ"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Quần thể, vốn gen, tần số a len và tần số kiểu gen trong bài di truyền học quần thể giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Quần thể, vốn gen, tần số a len và tần số kiểu gen",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Quần thể tự thụ phấn và giao phối gần trong bài di truyền học quần thể giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Quần thể tự thụ phấn và giao phối gần",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Quần thể ngẫu phối và trạng thái cân bằng di truyền trong bài di truyền học quần thể giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Quần thể ngẫu phối và trạng thái cân bằng di truyền",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Định luật Hác đi Van béc và ý nghĩa thực tiễn trong bài di truyền học quần thể giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Định luật Hác đi Van béc và ý nghĩa thực tiễn",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ biến đổi tỉ lệ kiểu gen qua các thế hệ tự thụ phấn trong bài di truyền học quần thể giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ biến đổi tỉ lệ kiểu gen qua các thế hệ tự thụ phấn trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ cân bằng Hác đi Van béc với tần số a len p và q trong bài di truyền học quần thể giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ cân bằng Hác đi Van béc với tần số a len p và q trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài di truyền học quần thể là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài di truyền học quần thể",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài di truyền học quần thể.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về di truyền học quần thể",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức di truyền học quần thể vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng di truyền học quần thể vào thực tế",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "SH12_B18",
+ "ten_bai": "Bài 18: Di truyền học quần thể",
+ "tom_tat_sgk": "Thầy chốt nhé. Di truyền học quần thể nghiên cứu vốn gen của quần thể qua tần số a len và tần số kiểu gen. Quần thể tự thụ phấn hay giao phối gần làm tăng đồng hợp, giảm dị hợp qua các thế hệ. Quần thể ngẫu phối đạt cân bằng Hác đi Van béc khi thỏa các điều kiện lí tưởng, lúc đó tần số a len và kiểu gen giữ nguyên qua các thế hệ liên tiếp về sau."
+}
