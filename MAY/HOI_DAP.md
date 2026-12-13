@@ -7493,3 +7493,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 93/170 trọn + JSON KTPL11_B07 chờ pack, Mây 79/176, Nắng 79/172, Mưa 77/166. Tổng hoàn chỉnh 507/848. Mây làm tiếp Tiếng Anh 12 Unit 9 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH12_UNIT09 (ca 23:49 ngày 13/12/2026) — ANH12_UNIT08 đã ĐẠT 79/176
+- Đã đọc nghiệm thu Đạo diễn ca 23:42: ANH12_UNIT08 **ĐẠT trọn 79/176** (manifest 45/45, nghe kiểm đúng; tổng đội 507/848), giao làm tiếp Tiếng Anh 12 Unit 9. Bảng cập nhật 23:12 khớp nghiệm thu ANH12_UNIT07. Mây làm tiếp ANH12_UNIT09 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT09 (Tiếng Anh 12 Unit 9: Career paths) — 80/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT09_hoi_dap_chuyen_sau.json` (commit c428aa40, 10.889 byte, MD5 3b81003d2c870e59c5aaacae03c55871) — 8 thẻ gợi ý (Language sentence stress/từ choosing a career path + Grammar Three-word phrasal verbs + Reading Future career choices + hộp Remember sentence stress trang 118 + bài CLIL In-demand careers for the future trang 125 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 118; CLIL trang 125), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 49–57 từ, tóm tắt 57 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 116–127 (Review 3 trang 112–115 nằm trước Unit 9).
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 406,12 giây theo ffprobe, pack 1.624.845 byte MD5 d6f4228cd033a9af10c9501dd3fd1c67. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (career paths/sentence stress/rhythm/three-word phrasal verbs/live up to/put up with/keep up with/take into account/obsolete/barista/content creators/data protection...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 29,05 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit09/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT09_MAY.zip — 1.540.097 byte, MD5 4875eb34941545b71f8719e52f428cd3.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT09. Bài tiếp theo: Tiếng Anh 12 Unit 10.
