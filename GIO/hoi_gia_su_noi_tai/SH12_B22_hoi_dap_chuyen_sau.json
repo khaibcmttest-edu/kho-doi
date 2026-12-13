@@ -1,0 +1,225 @@
+{
+ "ma_bai": "SH12_B22",
+ "ten_bai": "Bài 22: Tiến hóa và quá trình phát sinh chủng loại",
+ "tom_tat_sgk": "Thầy chốt nhé. Tiến hóa lớn là quá trình biến đổi hình thành các nhóm phân loại trên loài và làm thay đổi đa dạng sinh giới. Phát sinh chủng loại là quá trình hình thành các nhóm ấy từ tổ tiên chung, biểu diễn bằng cây phát sinh chủng loại. Tiến hóa phân li tạo nhiều loài khác nhau, tiến hóa đồng quy tạo đặc điểm tương tự ở loài không họ hàng gần. Hóa thạch, giải phẫu so sánh, sinh học phân tử là bằng chứng.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 1. Tiến hóa lớn và phát sinh chủng loại",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 1. Tiến hóa lớn và phát sinh chủng loại trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 2. Tiến hóa phân li và tiến hóa đồng quy",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 2. Tiến hóa phân li và tiến hóa đồng quy trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 3. Cây phát sinh chủng loại",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 3. Cây phát sinh chủng loại trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 4. Bằng chứng và xu hướng tiến hóa lớn",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 4. Bằng chứng và xu hướng tiến hóa lớn trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Cây phát sinh chủng loại của các nhóm sinh vật",
+    "cau_hoi_kich_hoat": "Thầy giải thích Cây phát sinh chủng loại của các nhóm sinh vật trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ tiến hóa phân li và đồng quy tính trạng",
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ tiến hóa phân li và đồng quy tính trạng trong bài tiến hóa và quá trình phát sinh chủng loại giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài tiến hóa và quá trình phát sinh chủng loại",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài tiến hóa và quá trình phát sinh chủng loại là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về tiến hóa và quá trình phát sinh chủng loại",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài tiến hóa và quá trình phát sinh chủng loại."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng tiến hóa và quá trình phát sinh chủng loại vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức tiến hóa và quá trình phát sinh chủng loại vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Tiến hóa lớn và phát sinh chủng loại",
+    "loi_giai_thich_thai_son": "Tiến hóa lớn diễn ra trên quy mô lớn, trong thời gian địa chất dài, dẫn tới hình thành các nhóm phân loại trên loài như chi, họ, bộ, lớp, ngành. Quá trình phát sinh chủng loại là sự hình thành các nhóm phân loại ấy từ một tổ tiên chung qua phân li tính trạng. Hình thành loài mới thường được xem là ranh giới giữa tiến hóa nhỏ và tiến hóa lớn. Nhờ vậy sinh giới vừa đa dạng, vừa có quan hệ họ hàng với nhau.",
+    "tu_khoa_mo_rong": [
+     "tiến hóa lớn quy mô lớn thời gian dài",
+     "phát sinh chủng loại nhóm trên loài",
+     "tổ tiên chung phân li tính trạng"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "2. Tiến hóa phân li và tiến hóa đồng quy",
+    "loi_giai_thich_thai_son": "Tiến hóa phân li là từ một tổ tiên chung, các quần thể thích nghi với điều kiện sống khác nhau nên dần khác nhau, tạo nhiều loài mới có cơ quan tương đồng. Tiến hóa đồng quy là các loài không có họ hàng gần, sống trong môi trường tương tự, chịu áp lực chọn lọc giống nhau nên hình thành đặc điểm tương tự, gọi là cơ quan tương tự. Phân li nhấn mạnh nguồn gốc chung, đồng quy nhấn mạnh môi trường sống tương tự.",
+    "tu_khoa_mo_rong": [
+     "tiến hóa phân li tổ tiên chung cơ quan tương đồng",
+     "tiến hóa đồng quy môi trường tương tự cơ quan tương tự",
+     "phân li nguồn gốc đồng quy chọn lọc"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "3. Cây phát sinh chủng loại",
+    "loi_giai_thich_thai_son": "Cây phát sinh chủng loại biểu diễn quan hệ họ hàng tiến hóa giữa các nhóm sinh vật. Mỗi nút trên cây tượng trưng cho tổ tiên chung gần nhất của các nhánh xuất phát từ nút ấy, mỗi đầu nhánh là một nhóm sinh vật hiện nay hoặc đã tuyệt chủng. Hai nhóm càng gần nút chung thì quan hệ họ hàng càng gần. Đọc cây phải dựa vào nút tổ tiên chung, không dựa vào vị trí trái phải của đầu nhánh.",
+    "tu_khoa_mo_rong": [
+     "cây phát sinh chủng loại quan hệ họ hàng",
+     "nút tổ tiên chung gần nhất",
+     "đầu nhánh nhóm sinh vật hiện nay"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "4. Bằng chứng và xu hướng tiến hóa lớn",
+    "loi_giai_thich_thai_son": "Bằng chứng tiến hóa lớn gồm hóa thạch cho thấy sinh vật biến đổi qua các thời kì địa chất, cơ quan tương đồng, cơ quan thoái hóa, phôi sinh học so sánh và dữ liệu sinh học phân tử như trình tự DNA, protein. Xu hướng chung là sinh vật ngày càng đa dạng, tổ chức cơ thể phức tạp hơn, thích nghi với nhiều môi trường sống. Tuyệt chủng cũng là một phần tự nhiên của tiến hóa, nhường chỗ cho nhóm khác phát triển.",
+    "tu_khoa_mo_rong": [
+     "bằng chứng hóa thạch cơ quan tương đồng thoái hóa",
+     "sinh học phân tử trình tự DNA protein",
+     "đa dạng phức tạp thích nghi tuyệt chủng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Cây phát sinh chủng loại của các nhóm sinh vật",
+    "loi_giai_thich_thai_son": "Khi đọc cây phát sinh chủng loại, em hãy xác định đầu nhánh là nhóm sinh vật nào, rồi lần ngược về nút chung gần nhất của hai nhóm cần so sánh. Nút càng gần thời điểm hiện tại thì tổ tiên chung càng gần, quan hệ họ hàng càng gần. Xoay, lật các nhánh quanh một nút không làm thay đổi quan hệ họ hàng. Đừng kết luận hai loài họ hàng gần chỉ vì chúng nằm cạnh nhau trên hình vẽ.",
+    "tu_khoa_mo_rong": [
+     "đọc cây phát sinh nút chung gần nhất",
+     "xoay nhánh không đổi quan hệ họ hàng",
+     "không dựa vị trí cạnh nhau"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ tiến hóa phân li và đồng quy tính trạng",
+    "loi_giai_thich_thai_son": "Sơ đồ phân li cho thấy một tổ tiên chung rẽ thành nhiều nhánh thích nghi với môi trường khác nhau, như chi trước của các loài thú biến đổi thành chân, cánh, vây bơi nhưng vẫn cùng nguồn gốc. Sơ đồ đồng quy cho thấy các loài xa họ hàng cùng sống dưới nước nên có thân hình thoi, vây bơi giống nhau. So sánh hai sơ đồ, em phân biệt cơ quan tương đồng với cơ quan tương tự thật rõ.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ phân li tổ tiên chung nhiều nhánh",
+     "chi trước thú cơ quan tương đồng",
+     "đồng quy thân hình thoi cơ quan tương tự"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất cho rằng tiến hóa là sinh vật ngày càng tiến bộ, hoàn hảo theo một đường thẳng, loài hiện nay cao cấp hơn tổ tiên. Thật ra tiến hóa là thích nghi với điều kiện sống cụ thể, không có loài nào là đích đến cuối cùng. Vi khuẩn tồn tại hàng tỉ năm vẫn rất thành công. Khi đề hỏi xu hướng tiến hóa, em nói đa dạng, phức tạp, thích nghi rộng hơn, tránh khẳng định mọi loài đều hoàn hảo dần.",
+    "tu_khoa_mo_rong": [
+     "bẫy tiến hóa đường thẳng hoàn hảo",
+     "tiến hóa là thích nghi điều kiện cụ thể",
+     "vi khuẩn thành công không đích cuối"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai nhầm cơ quan tương đồng với cơ quan tương tự. Cơ quan tương đồng cùng nguồn gốc, có thể khác chức năng, là bằng chứng tiến hóa phân li, như cánh dơi và tay người. Cơ quan tương tự khác nguồn gốc, giống chức năng do môi trường tương tự, là kết quả tiến hóa đồng quy, như cánh chim và cánh côn trùng. Đề thường đổi hai khái niệm này, em hãy xét nguồn gốc trước tiên.",
+    "tu_khoa_mo_rong": [
+     "bẫy tương đồng tương tự xét nguồn gốc",
+     "cánh dơi tay người tương đồng",
+     "cánh chim cánh côn trùng tương tự"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba đọc cây phát sinh chủng loại bằng vị trí đầu nhánh, thấy hai loài nằm sát nhau liền kết luận họ hàng gần nhất. Quan hệ họ hàng phải xét nút tổ tiên chung gần nhất, vì thứ tự đầu nhánh có thể xoay quanh nút mà không đổi ý nghĩa. Ngoài ra, loài ở đầu nhánh không phải tổ tiên của loài bên cạnh; cả hai đều là hậu duệ của tổ tiên chung tại nút thật rõ nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy đọc cây theo vị trí đầu nhánh",
+     "xét nút tổ tiên chung gần nhất",
+     "đầu nhánh không phải tổ tiên nhau"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Vĩnh Long, các giống cây ăn trái như bưởi Năm Roi, cam sành, sầu riêng được chọn lọc, lai tạo từ nguồn gene chung rồi thích nghi với đất phù sa, mùa nước nổi. Đó là minh họa gần gũi cho phân li tính trạng dưới chọn lọc, dù chọn lọc nhân tạo khác chọn lọc tự nhiên. Giữ giống bản địa, vườn cây đa dạng giúp nông dân ứng phó sâu bệnh, biến đổi khí hậu tốt hơn.",
+    "tu_khoa_mo_rong": [
+     "Vĩnh Long bưởi Năm Roi cam sành sầu riêng",
+     "phân li tính trạng chọn lọc nhân tạo",
+     "giữ giống bản địa đa dạng gene"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Đồng bằng sông Cửu Long có nhiều loài cá, tôm thích nghi với nước ngọt, nước lợ, nước mặn; cá heo sông, cá biển xa họ hàng vẫn có thân hình thoi để bơi nhanh, gợi nhớ tiến hóa đồng quy. Hiểu phát sinh chủng loại giúp bảo tồn loài đặc hữu, loài nguy cấp ở rừng tràm, vùng ngập lũ, vì mất một nhánh tiến hóa là mất cả lịch sử thích nghi lâu dài cho thế hệ mai sau của quê hương.",
+    "tu_khoa_mo_rong": [
+     "Đồng bằng sông Cửu Long cá tôm nước lợ",
+     "thân hình thoi tiến hóa đồng quy",
+     "bảo tồn loài đặc hữu rừng tràm"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH12_B22_PX1",
+    "nhan_dinh": "Tiến hóa lớn hình thành các nhóm phân loại trên loài.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chuẩn rồi, đó là kết quả phát sinh chủng loại lâu dài."
+   },
+   {
+    "id": "SH12_B22_PX2",
+    "nhan_dinh": "Cơ quan tương tự có cùng nguồn gốc tiến hóa.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, tương tự khác nguồn gốc, giống chức năng thôi."
+   },
+   {
+    "id": "SH12_B22_PX3",
+    "nhan_dinh": "Cánh dơi và tay người là cơ quan tương đồng.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng ý rồi, cùng nguồn gốc chi trước của thú."
+   },
+   {
+    "id": "SH12_B22_PX4",
+    "nhan_dinh": "Hai loài nằm cạnh nhau trên cây chắc chắn họ hàng gần nhất.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Không đâu, phải xét nút tổ tiên chung gần nhất."
+   },
+   {
+    "id": "SH12_B22_PX5",
+    "nhan_dinh": "Tiến hóa đồng quy xảy ra ở loài không họ hàng gần.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chính xác, do môi trường sống và chọn lọc tương tự."
+   },
+   {
+    "id": "SH12_B22_PX6",
+    "nhan_dinh": "Mọi loài hiện nay đều hoàn hảo hơn tổ tiên của chúng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Chưa đâu, tiến hóa là thích nghi, không phải hoàn hảo."
+   }
+  ]
+ }
+}
