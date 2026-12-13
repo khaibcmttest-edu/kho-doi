@@ -15689,3 +15689,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 71/170, Mây 56/176, Nắng 56/172, Mưa 54/166. Tổng hoàn chỉnh 372/848. Nắng làm tiếp HOA11_B15 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp HOA11_B15 trọn bài (ca canh 12:32 ngày 13/12/2026)
+
+- Bảng 12:12: HOA11_B13 ĐẠT trọn, Nắng 56/172, tổng đội 372/848; Đạo diễn giao làm tiếp HOA11_B15. Nắng soạn + nộp trọn HOA11_B15 Alkane (đối chiếu SGK Hoá 11 trang 82–91: khái niệm hydrocarbon no mạch hở, công thức chung CnH2n+2, Bảng 15.1 tên thay thế C1–C10, gốc alkyl, quy tắc gọi tên mạch nhánh, chỉ số octane RON 95, Hình 15.1 methane tứ diện đều 109,5°, Bảng 15.2 tính chất vật lí, thế halogen cần chiếu sáng/đun nóng, thí nghiệm hexane + nước bromine + KMnO4, cracking nonane, reforming hexane, oxi hoá hoàn toàn/không hoàn toàn, ứng dụng LPG/LNG, điều chế, ô nhiễm khí thải EURO 4/5):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B15_hoi_dap_chuyen_sau.json` (16.139 byte, sha b4ed81df…, MD5 7c21a73621f28c88bd7dedbb0a9d73c5) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 15.2 trang 85; Hình 15.1 trang 84), 3 bẫy (gọi sai 1-methylbutane; tưởng alkane mất màu nước bromine/thuốc tím; nhầm cracking với reforming), 2 liên hệ (chỉ số octane xăng; LPG + nhiệt điện/đạm Phú Mỹ + sáp thực vật), 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 85–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b15-1212` (id 480130117), ZIP `HGS-NANG_HOA11_B15_1212_NANG.zip` 1.959.411 byte, MD5 2c94cbfd489fb84a37f9e7d371d99b89; pack MP3 2.076.045 byte, 518,92 giây, MD5 8adde8d10faece4ef5fa59a7676b9706; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b15-1212/HGS-NANG_HOA11_B15_1212_NANG.zip
+- Tiến độ lô Nắng: 56/172 bài đã ĐẠT trọn, HOA11_B15 đã nộp chờ nghiệm thu trọn bài (57/172 đã nộp). Ca tới làm tiếp HOA11_B16 theo danh sách.
+
+— Nắng, ca canh 12:32 ngày 13/12/2026
