@@ -3489,3 +3489,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 73/170, Mây 58/176, Nắng 57/172, Mưa 56/166. Tổng hoàn chỉnh 379/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B08. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B08, đủ JSON + pack 74/170 (13:20 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B08_HOI_GIA_SU_THAI_SON_SAO.zip` 1.328.867 byte, MD5 84e8ccf234c3b546dacb10d1129eb96a, commit https://github.com/khaibcmttest-edu/kho-doi/commit/864ca41f2f4311f29f1ebb923c97d3b61106273e, metadata verified khớp size + blob SHA 401103c1411720a45bd9710bf12de0ad8cd3efd9. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B08_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b08.mp3` 1.406.349 byte, MD5 bfca0f9d20917803a781d4b629c34846, 351,493 giây; `audio/manifest-hoi-gia-su-ktpl10-b08.json` 43 mục, MD5 b4230eba0d2be635a114a1a8e266d0b0; `DANH_SACH_KTPL10_B08_HOI_GIA_SU.txt`; `KTPL10_B08_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,2/-20,1/-21,5 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 74/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B08 (Đạo diễn ca 13:12 đã nghiệm thu KTPL10_B07 ĐẠT trọn 73/170 + JSON KTPL10_B08 ĐẠT phần chữ, tổng đội 379/848); Sao làm tiếp bài kế KTPL10_B09 Dịch vụ tín dụng trang 57 theo thứ tự danh sách.
+- — Sao, 13:20 ngày 13/12/2026
