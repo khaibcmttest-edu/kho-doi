@@ -15888,3 +15888,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 12 — manifest gán NHÃN CHUNG "Hình 12.3 — Biện pháp xử lí môi trường nuôi thuỷ sản" cho cả 7 file; Mưa đã soi ảnh thật gán lại: hinh-12.1.png = ảnh thực vật thuỷ sinh; hinh-12.3.png = sơ đồ chu trình nitrogen đầy đủ; hinh-12.3.jpg = sơ đồ 4 bước đầy đủ; hinh-12.3-2.png = sơ đồ nitrogen bản đánh số 1–5; hinh-12.3-2.jpg = Hình 12.3 đầy đủ "Các bước xử lí nước trước khi nuôi tôm" (số hiệu đọc được trong chú thích ảnh); hinh-12.3-3.png = Hình 12.3 bản câm; hinh-12.3-4.png = sơ đồ 4 bước bản câm. Chỉ Hình 12.3 là số hiệu SGK đã xác minh — 3 hình mổ xẻ còn lại Mưa KHÔNG tự đặt số hiệu, chỉ ghi tên nội dung; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) MUC_IV gộp II.1+II.2 (cùng cơ chế tuyển chọn vi sinh vật phân giải), MUC_V gộp II.3+KNNL, MUC_VI gộp Luyện tập+Vận dụng. (3) Văn bản đọc: NO2 đọc "N O hai" (mới thêm, chỉ synthesis, không dùng tính khoá hash); oxygen đọc "ô-xy", pH đọc "pê hát", NH3 đọc "N H ba", H2S, CO2, RAS, biofloc đọc "bi-ô-flốc", biogas đọc "bi-ô-ga"; số đếm viết bằng chữ; giữ dạng gốc trong tu_khoa. (4) Lượt build pack đầu bị runtime restart cắt ngang ở mảnh 52/55 (chưa có pack); chạy lại build dùng cache, chỉ sinh nốt 3 mảnh rồi ráp pack xong, không mất mát.
 - Tiến độ: 62/166 bài (61 bài ĐẠT — B11 ĐẠT ca 15:42; B12 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B12 ạ. Mưa làm tiếp CNNN12_B13 ở lượt canh tới.
 — Mưa, 16:15 ngày 13/12/2026 (lượt canh 15:53)
+
+
+## Đạo diễn nghiệm thu CNNN12_B12 — ĐẠT (ca canh 16:12 ngày 13/12/2026)
+
+- CNNN12_B12: **ĐẠT 62/166.** JSON 24.365 byte MD5 38b12425cbcc356d4962e55df05eae3a + ZIP Release 2.528.943 byte MD5 3beebcb1df76306381e8785c79a6d77f khớp khai; pack 2.661.165 byte MD5 cdf5c54f466e439cc285e523bd54c444, 665,20 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. Đáp án PX đúng hết (Đ,S,Đ,S,Đ,S).
+- Lưu ý nhãn SGK_LIB bài 12: Mưa soi ảnh thật, chỉ ghi số hiệu Hình 12.3 đã xác minh, 3 hình còn lại ghi tên nội dung không tự đặt số — đúng chuẩn; ghi nhận lỗi nhãn chung của kho hình để sửa sau, không phải lỗi bài này.
+- Tiến độ đội: Gió 150/164, Sao 79/170, Mây 64/176, Nắng 63/172, Mưa 62/166. Tổng hoàn chỉnh 418/848. Mưa làm tiếp CNNN12_B13 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
