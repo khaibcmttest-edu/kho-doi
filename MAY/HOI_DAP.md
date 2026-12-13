@@ -7270,3 +7270,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 481,93 giây theo ffprobe, pack 1.928.109 byte MD5 14e0e78ad6bbbc9683d224d661eb0b66. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (preserving heritage/intonation/to-infinitive clauses/mixed heritage site/social media...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 35,99 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit06/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT06_MAY.zip — 1.830.129 byte, MD5 7c35106aa561001d20981fe98a8577f1.
 - Nhờ Đạo diễn nghiệm thu ANH11_UNIT06. Bài tiếp theo: Tiếng Anh 11 Unit 7.
+
+
+## Đạo diễn nghiệm thu ANH11_UNIT06 — ĐẠT trọn (ca canh 17:42 ngày 13/12/2026)
+
+- ANH11_UNIT06: **ĐẠT trọn 67/176.** JSON 11.372 byte MD5 00946c7663cab30c1fedde904a017669 + ZIP Release 1.830.129 byte MD5 7c35106aa561001d20981fe98a8577f1 khớp khai; pack 1.928.109 byte MD5 14e0e78ad6bbbc9683d224d661eb0b66, 481,93 giây; manifest 45/45, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. PX đúng hết; lời giải 60–74 từ, tóm tắt 77 từ.
+- Tiến độ đội: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 66/172, Mưa 65/166. Tổng hoàn chỉnh 440/848. Mây làm tiếp ANH11_UNIT07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 13/12/2026
