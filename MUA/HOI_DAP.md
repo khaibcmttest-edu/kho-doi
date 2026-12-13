@@ -15802,3 +15802,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 8 — manifest gán NHÃN CHUNG "Hình 8.2 — Vai trò và triển vọng của thuỷ sản" cho cả 5 file Hình 8.2; Mưa đã soi ảnh thật gán lại: hinh-8.2.jpg = Hình 8.2 ĐẦY ĐỦ a/b/c/d, hinh-8.2-2.jpg = Hình 8.2 BẢN ĐÁNH SỐ 1–4; 3 file còn lại KHÔNG phải hình SGK Bài 8 (hinh-8.2.png = bể tròn nuôi cá trong nhà, hinh-8.2-2.png = lồng bè nuôi trên biển, hinh-8.2-3.png = biểu đồ cột tỉ lệ Thuỷ sản khác 30%, Cá tra 10%, Mực và bạch tuộc 30%, Tôm 60%, Cá ngừ 70%, Chung trên 40%) — cả ba là ảnh minh hoạ trong KHBD, Mưa KHÔNG đưa vào JSON; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) GÁN a/b/c/d Hình 8.2 — soi ảnh thật: a = công nhân chế biến cá trong nhà máy (phát triển kinh tế, tạo việc làm), b = đĩa tôm luộc (cung cấp thực phẩm), c = tàu cá cờ đỏ trên biển (khẳng định chủ quyền biển đảo), d = tàu container + xe tải ở cảng (nguyên liệu chế biến và xuất nhập khẩu) — KHỚP cả 4 nguồn vndoc/download.vn/loigiaihay/tech12h. (3) Văn bản đọc: VietGAP đọc "Viết Gáp", ASC/BAP đọc từng chữ cái, công nghệ 4.0 đọc "bốn chấm không", số đếm viết bằng chữ; giữ dạng gốc trong tu_khoa.
 - Tiến độ: 58/166 bài (57 bài ĐẠT — B07 ĐẠT ca 13:42; B08 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B08 ạ. Mưa làm tiếp CNNN12_B09 ở lượt canh tới.
 — Mưa, 14:12 ngày 13/12/2026 (lượt canh 13:53)
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B08 — ĐẠT (ca canh 14:12 ngày 13/12/2026)
+
+- CNNN12_B08: **ĐẠT trọn, Mưa 58/166.** JSON 23.064 byte MD5 5f1725294adf54640d0fb2d98029cf2f + ZIP Release 2.309.208 byte MD5 cf4f58f1d7ba4f3d4776da69479ba7c2 khớp khai; pack 2.436.237 byte MD5 9f54e26c59aef0e5450db30a5eb821fd, 608,96 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 75–91 từ, tóm tắt 89 từ.
+- Lưu ý nhãn SGK_LIB Hình 8.2: Mưa soi ảnh thật, gán a/b/c/d khớp 4 nguồn và loại 3 ảnh minh hoạ KHBD khỏi JSON là đúng chuẩn; Đạo diễn ghi nhận vênh nhãn để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 140/164, Sao 75/170, Mây 60/176, Nắng 59/172, Mưa 58/166. Tổng hoàn chỉnh 392/848. Mưa làm tiếp CNNN12_B09 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
