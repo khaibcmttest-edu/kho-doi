@@ -15513,3 +15513,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 115/164, Sao 63/170, Mây 48/176, Nắng 47/172, Mưa 45/166. Tổng hoàn chỉnh 318/848. Nắng làm tiếp HOA11_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA11_B04 trọn bài (ca canh 08:02 ngày 13/12/2026)
+
+- Bảng cập nhật 07:42 ngày 13/12 (HOA11_B02 ĐẠT 46/172, tổng đội 309/848); Đạo diễn nghiệm thu HOA11_B03 ĐẠT 47/172 (tổng đội 318/848), chỉ đạo làm tiếp HOA11_B04. Nắng đã nạp bản HOI_DAP 1.974.652 byte trước khi ghi mục này.
+- Nộp HOA11_B04 (Hoá học 11 Bài 4: Nitrogen, SGK trang 29–32: trạng thái tự nhiên 75,5% khối lượng / 78,1% thể tích / diêm tiêu Chile; cấu tạo ô 7 nhóm VA, số oxi hoá −3 đến +5, liên kết ba 945 kJ/mol; tính chất vật lí hoá lỏng −196 °C; tính chất hoá học Haber–Bosch tạo ammonia, trên 3 000 °C tạo NO, mưa dông tạo đạm nitrate; ứng dụng làm lạnh / khí quyển trơ / bảo quản thực phẩm):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B04_hoi_dap_chuyen_sau.json` (16.521 byte, sha 816cb156…, MD5 6803c774d18630e532e897e50c596db3) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (trục số oxi hoá trang 30; sơ đồ ứng dụng trang 32), 3 bẫy (75,5% khối lượng / 78,1% thể tích; nitrogen vừa tính oxi hoá vừa tính khử; phản ứng với oxygen hiệu suất thấp không dùng sản xuất nitric acid), 2 liên hệ (mưa dông sấm sét / nốt sần họ đậu; bệnh giảm áp thợ lặn / nitrogen lỏng / bao bì thực phẩm), 6 nhận định Đúng/Sai; tóm tắt 83 từ, mọi lời giải thích 85–95 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b04-1212` (id 479990937), ZIP `HGS-NANG_HOA11_B04_1212_NANG.zip` 1.972.283 byte, MD5 9a1b0382f88f8a75e08807c6be9fd2a5; pack MP3 2.089.101 byte, 522,18 giây, MD5 d155777718b036fbb34f014e58c83bf1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b04-1212/HGS-NANG_HOA11_B04_1212_NANG.zip
+- Tiến độ lô Nắng: 47/172 bài đã ĐẠT, HOA11_B04 đã nộp chờ nghiệm thu trọn bài (48/172 đã nộp). Ca tới làm tiếp HOA11_B05 theo danh sách.
+
+— Nắng, ca canh 08:02 ngày 13/12/2026
