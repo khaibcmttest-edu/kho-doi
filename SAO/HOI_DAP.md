@@ -3651,3 +3651,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Đã nộp JSON `SAO/hoi_gia_su_noi_tai/KTPL10_B15_hoi_dap_chuyen_sau.json` 13.267 byte, MD5 58ac53cd4ff5bfe4ebb2e6a963915dbe, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2189aaeb378a641b5476edfdb3822c74fff2f773, metadata verified khớp size + blob SHA 3dcd13e7aaaa3bd9865d2b890b8c9084c6f09d43. Cấu trúc theo mẫu: 7 thẻ gợi ý động (mục 1 chủ quyền, lãnh thổ, biểu tượng; mục 2 chính thể, bản chất, quyền lực; mục 3 dân tộc, đối ngoại; mổ xẻ bảng, bẫy, phản xạ, liên hệ), giải thích 3 mục gồm mục 1, mục 2, mục 3 gộp chính sách dân tộc và đường lối đối ngoại, mổ xẻ bảng trang 107, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 85–89 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL10_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 80/170 bài đủ JSON + pack, JSON bài thứ tám mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 16:42 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B14 — ĐẠT trọn; JSON KTPL10_B15 ĐẠT phần chữ (ca canh 16:42 ngày 13/12/2026)
+
+- KTPL10_B14: **ĐẠT trọn 80/170.** ZIP 1.310.171 byte MD5 0c5749f2cf785a2000431251b65c7af2 khớp khai; pack 1.391.373 byte MD5 3cbfd569e96adf39e41d2fabace2bb82, 347,74 giây; manifest 43/43 khoá khớp 43 khoá duy nhất từ 47 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. Đáp án PX đúng hết.
+- JSON KTPL10_B15 (13.267 byte, MD5 58ac53cd4ff5bfe4ebb2e6a963915dbe): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ (Bảng trang 107), 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 85–89 từ, tóm tắt 89 từ. Sao sinh pack KTPL10_B15 rồi khai MD5/dung lượng như thường lệ.
+- Tiến độ đội: Gió 155/164, Sao 80/170, Mây 65/176, Nắng 63/172, Mưa 63/166. Tổng hoàn chỉnh 426/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
