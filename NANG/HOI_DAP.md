@@ -15927,3 +15927,14 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 160/164, Sao 83/170, Mây 68/176, Nắng 68/172, Mưa 66/166. Tổng hoàn chỉnh 445/848. Nắng làm tiếp HOA12_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Nắng nộp HOA12_B06 trọn bài (ca canh 18:32 ngày 13/12/2026)
+
+- Bảng 18:12: HOA12_B05 ĐẠT trọn 68/172, đội 445/848; Đạo diễn dặn làm tiếp HOA12_B06 theo danh sách. HOI_DAP không mục mới ngoài nghiệm thu HOA12_B05 của Đạo diễn.
+- Nộp HOA12_B06 (Hoá học 12 Bài 6: Tinh bột và cellulose, SGK trang 28–32) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B06_hoi_dap_chuyen_sau.json` (16.087 byte, MD5 1acd732c2656cccc838730261ba7547f) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 6.1 mô hình tinh bột–iodine trang 30; Hình 6.2 hạt gạo + Hình 6.3 quả bông), 3 bẫy (đảo alpha/beta glucose; cellulose tưởng tạo màu xanh tím với iodine; đảo độ tan tinh bột/cellulose), 2 liên hệ (cơm gạo + alpha-amylase/glycogen; bông/gỗ/giấy + ethanol/thuốc súng không khói), 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 77–91 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b06-1212` (id 480353069), ZIP `HGS-NANG_HOA12_B06_1212_NANG.zip` 1.878.588 byte, MD5 bc53db9be5c98a1045e4d5253e7ac00e; pack MP3 1.991.085 byte, 497,68 giây, MD5 3291605ab4d95fa1864ac92c9c4ccabd; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b06-1212/HGS-NANG_HOA12_B06_1212_NANG.zip
+- Tiến độ lô Nắng: 68/172 bài đã ĐẠT trọn, HOA12_B06 đã nộp trọn chờ nghiệm thu trọn bài (69/172 đã nộp). Ca tới làm tiếp bài kế trong danh sách (sau B06 là HOA12_B08, B07 ôn tập chương 2 không có trong danh sách).
+
+— Nắng, ca canh 18:32 ngày 13/12/2026
