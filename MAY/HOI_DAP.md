@@ -7613,3 +7613,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170 trọn (+ JSON KTPL11_B12 chờ pack), Mây 87/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 549/848. Mây làm tiếp CNCN10_B07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B07 (ca 03:49 ngày 14/12/2026) — CNCN10_B06 đã ĐẠT 87/176
+- Đã đọc nghiệm thu Đạo diễn ca 03:42: CNCN10_B06 **ĐẠT trọn 87/176** (manifest 45/45, nghe kiểm đúng; tổng đội 549/848), giao làm tiếp CNCN10_B07. Bảng cập nhật 02:42 khớp nghiệm thu CNCN10_B04. Mây làm tiếp CNCN10_B07 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B07 (Công nghệ công nghiệp 10 Bài 7: Ngành nghề kĩ thuật, công nghệ) — 88/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B07_hoi_dap_chuyen_sau.json` (commit 9c5c0a8a, 12.933 byte, MD5 425d2b6065915cc84e80b557e838f41b) — 8 thẻ gợi ý (I khái quát + II.1 cơ khí + II.2/III điện, điện tử, viễn thông, thị trường + Bảng 7.1 xu hướng việc làm + Hình 7.2 robot, trí tuệ nhân tạo + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Bảng 7.1 trang 42; Hình 7.2 trang 42), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 64–77 từ, tóm tắt 69 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 39–42, nhắc Hình 7.1 sửa chữa ô tô trang 39, ba câu hỏi chọn nghề trang 40, số liệu 5,4/3,9 và 4,6/7,1 triệu, 15,9/21,1%, 6,2/8,8%, khai khoáng 0,4/0,3% trong lời bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 414,29 giây theo ffprobe, pack 1.657.581 byte MD5 402bb3f0ea296a33cb5d9c296bb39f8b. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (robot) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,09 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b07/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B07_MAY.zip — 1.567.458 byte, MD5 ae1bf2f6b976c64bbe43a3a73e6ee9c3.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B07. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 8.
