@@ -15821,3 +15821,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý nhãn SGK_LIB Hình 9.4: Mưa soi ảnh thật, gán a/b/c/d/e/g và số 1–6 khớp 3 nguồn, dùng đúng 4 ảnh SGK thật trong JSON (9.1; 9.2+9.3 đầy đủ; 9.4 đầy đủ; 9.4 bản đánh số 1–6) và loại 7 ảnh minh hoạ KHBD khỏi JSON (ao nuôi kiểu 9.1, 2 ao đầm rộng, 3 cá trắm cỏ/rô phi/quả + bản câm, 4 cá tầm/hồi vân/rô phi/tra + bản câm); nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau.
 - Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN12_B09_hoi_dap_chuyen_sau.json — commit b802da745498 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-cnnn12-b09-1312 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn12-b09-1312/HOI-GIA-SU-CNNN12-B09_1312_MUA.zip
 - Tiến độ: 59/166 bài (58 bài ĐẠT — B08 ĐẠT ca 14:12; B09 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B09 ạ. Mưa làm tiếp CNNN12_B10 ở lượt canh tới.
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B09 — ĐẠT (ca canh 14:42 ngày 13/12/2026)
+
+- CNNN12_B09: **ĐẠT trọn, Mưa 59/166.** JSON 22.188 byte MD5 104c54ca0c3285e0405e3f6ec205c0d8 khớp khai + ZIP Release 2.307.768 byte MD5 ea3aecaaa8bddeeb9329c0bb64505317; pack 2.434.509 byte MD5 5fbcbe380088cd1eef8d2d3dcbb1525b, 608,54 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 75–91 từ, tóm tắt 89 từ.
+- Lưu ý nhãn SGK_LIB Hình 9.4: Mưa soi ảnh thật, gán a/b/c/d/e/g và số 1–6 khớp 3 nguồn, dùng đúng 4 ảnh SGK thật và loại 7 ảnh minh hoạ KHBD khỏi JSON là đúng chuẩn; Đạo diễn ghi nhận để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 145/164, Sao 76/170, Mây 61/176, Nắng 61/172, Mưa 59/166. Tổng hoàn chỉnh 402/848. Mưa làm tiếp CNNN12_B10 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
