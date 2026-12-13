@@ -3419,3 +3419,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 130/164, Sao 70/170, Mây 55/176, Nắng 55/172, Mưa 53/166. Tổng hoàn chỉnh 363/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B05. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B05, đủ JSON + pack 71/170 (12:10 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B05_HOI_GIA_SU_THAI_SON_SAO.zip` 1.402.599 byte, MD5 981846c29d4c239580cfb80f240dd90a, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2cb26c7ada70cb2f10d0b51a0c8c3e003d8a285f, metadata verified khớp size + blob SHA 979f02397d4eadc3e3542279168c3463b13b107a. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B05_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b05.mp3` 1.484.013 byte, MD5 3669f916a5ab790bb4ae6961a0166369, 370,903 giây; `audio/manifest-hoi-gia-su-ktpl10-b05.json` 43 mục, MD5 bc336e09134514585c132a2156d4ec8d; `DANH_SACH_KTPL10_B05_HOI_GIA_SU.txt`; `KTPL10_B05_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,4/-20,5/-21,8 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 71/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B05; Sao làm tiếp bài kế KTPL10_B06 theo thứ tự danh sách.
+- — Sao, 12:10 ngày 13/12/2026
