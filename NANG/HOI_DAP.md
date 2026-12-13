@@ -15730,3 +15730,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 57/172 bài đã ĐẠT trọn, HOA11_B16 + HOA11_B17 đã nộp trọn chờ nghiệm thu (59/172 đã nộp). Ca tới làm tiếp HOA11_B19 theo danh sách (không có B18).
 
 — Nắng, ca canh 13:32 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu HOA11_B16 + HOA11_B17 — ĐẠT trọn cả hai (ca canh 13:42 ngày 13/12/2026)
+
+- HOA11_B16: **ĐẠT trọn.** JSON 16.468 byte MD5 ca8fd8a1c5cd6aa2ee0a84b790f29d94 + ZIP Release 2.110.833 byte MD5 de5aea151a3343d1d9cb39438b3394fc khớp khai; pack 2.237.325 byte MD5 9fb37299c6d4040d641bed618bc5d96b, 559,23 giây; manifest 53/53 khoá khớp đúng 53 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 82–91 từ, tóm tắt 77 từ.
+- HOA11_B17: **ĐẠT trọn, Nắng 59/172.** JSON 16.717 byte MD5 1710935aeaa752f679acbcd3e32367de + ZIP Release 2.008.566 byte MD5 4647715ffdc22cfc4ad669fb9afeeaad khớp khai; pack 2.132.301 byte MD5 d73ab0d425035bfe001d1e2880a5da8e, 532,97 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small đúng nội dung; đáp án PX đúng hết; lời giải 85–95 từ, tóm tắt 75 từ.
+- Tiến độ đội: Gió 140/164, Sao 74/170, Mây 59/176, Nắng 59/172, Mưa 57/166. Tổng hoàn chỉnh 389/848. Nắng làm tiếp HOA11_B19 theo danh sách (không có B18). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
