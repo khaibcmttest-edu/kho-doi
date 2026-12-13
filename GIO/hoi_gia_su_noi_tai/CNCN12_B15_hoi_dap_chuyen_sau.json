@@ -1,0 +1,225 @@
+{
+ "ma_bai": "CNCN12_B15",
+ "ten_bai": "Bài 15: Điện trở, tụ điện và cuộn cảm",
+ "tom_tat_sgk": "Thầy chốt nhé. Điện trở, tụ điện và cuộn cảm là ba linh kiện thụ động của mạch điện tử. Điện trở cản trở dòng điện, đơn vị là ôm, dùng để hạn dòng và phân áp. Tụ điện tích trữ điện tích, đơn vị là fara, dùng để lọc, ghép nối và tích trữ năng lượng. Cuộn cảm tích trữ năng lượng từ trường, đơn vị là henry, dùng để lọc và tạo mạch dao động. Hiểu thông số của chúng là bước đầu học điện tử.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Điện trở và các thông số cơ bản",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần điện trở và các thông số cơ bản trong bài điện trở, tụ điện và cuộn cảm giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Tụ điện và các thông số cơ bản",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tụ điện và các thông số cơ bản trong bài điện trở, tụ điện và cuộn cảm giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Cuộn cảm và các thông số cơ bản",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần cuộn cảm và các thông số cơ bản trong bài điện trở, tụ điện và cuộn cảm giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Ứng dụng của điện trở, tụ điện, cuộn cảm",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần ứng dụng của điện trở, tụ điện, cuộn cảm trong bài điện trở, tụ điện và cuộn cảm giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích bảng kí hiệu và hình dạng điện trở, tụ điện, cuộn cảm trong bài",
+    "cau_hoi_kich_hoat": "Thầy giải thích bảng kí hiệu và hình dạng điện trở, tụ điện, cuộn cảm của bài điện trở, tụ điện và cuộn cảm giúp em hiểu rõ."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ mạch lọc và mạch dao động dùng tụ điện, cuộn cảm trong bài",
+    "cau_hoi_kich_hoat": "Thầy phân tích sơ đồ mạch lọc và mạch dao động dùng tụ điện, cuộn cảm trong bài điện trở, tụ điện và cuộn cảm cho em với."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài điện trở, tụ điện và cuộn cảm",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài điện trở, tụ điện và cuộn cảm là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về điện trở, tụ điện và cuộn cảm",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài điện trở, tụ điện và cuộn cảm."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng điện trở, tụ điện và cuộn cảm vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức điện trở, tụ điện và cuộn cảm vào thực tế đời sống như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Điện trở",
+    "tu_khoa_mo_rong": [
+     "điện trở cản trở dòng điện đơn vị ôm",
+     "mã màu đọc trị số điện trở",
+     "công suất định mức sai số điện trở"
+    ],
+    "loi_giai_thich_thai_son": "Điện trở là linh kiện cản trở dòng điện, trị số đo bằng ôm, kí hiệu là chữ R. Thông số quan trọng gồm trị số điện trở, công suất định mức và sai số. Trị số ghi bằng mã màu trên thân điện trở, mỗi màu ứng với một chữ số, vạch cuối chỉ sai số. Trong mạch, điện trở dùng để hạn chế dòng điện, phân chia điện áp và tạo điện áp rơi cần thiết. Đây là linh kiện phổ biến nhất trong mạch điện tử."
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "2. Tụ điện",
+    "tu_khoa_mo_rong": [
+     "tụ điện tích trữ điện tích điện dung fara",
+     "tụ hóa phân cực tụ gốm không phân cực",
+     "điện áp định mức của tụ điện"
+    ],
+    "loi_giai_thich_thai_son": "Tụ điện là linh kiện tích trữ điện tích và năng lượng điện trường, khả năng tích trữ gọi là điện dung, đơn vị là fara, thường dùng các ước số microfara, nanofara, picofara. Thông số chính gồm điện dung và điện áp định mức, vượt quá điện áp này tụ dễ hỏng. Tụ hóa có phân cực, phải lắp đúng cực dương âm; tụ gốm, tụ giấy không phân cực. Tụ điện cho dòng xoay chiều đi qua theo cách riêng, nhưng ngăn dòng một chiều ổn định."
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "3. Cuộn cảm",
+    "tu_khoa_mo_rong": [
+     "cuộn cảm tích trữ năng lượng từ trường",
+     "độ tự cảm đơn vị henry",
+     "cuộn cảm cản trở dòng điện xoay chiều"
+    ],
+    "loi_giai_thich_thai_son": "Cuộn cảm là linh kiện tạo bởi dây dẫn quấn cuộn, tích trữ năng lượng dưới dạng từ trường khi có dòng điện chạy qua. Đại lượng đặc trưng là độ tự cảm, đơn vị là henry, thường dùng milihenry và microhenry. Cuộn cảm cản trở sự thay đổi của dòng điện, đặc biệt cản trở dòng xoay chiều tần số cao. Lõi sắt từ làm tăng độ tự cảm so với lõi không khí. Cuộn cảm xuất hiện trong mạch lọc, mạch dao động và các bộ nguồn xung."
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "4. Ứng dụng của điện trở, tụ điện và cuộn cảm",
+    "tu_khoa_mo_rong": [
+     "điện trở hạn dòng phân áp",
+     "tụ điện lọc nguồn ghép tín hiệu",
+     "mạch dao động LC cộng hưởng"
+    ],
+    "loi_giai_thich_thai_son": "Ba linh kiện thụ động phối hợp nhau tạo nên nhiều mạch cơ bản. Điện trở hạn dòng cho đèn LED, phân áp cho mạch đo. Tụ điện lọc nguồn, san phẳng điện áp sau chỉnh lưu, ghép tín hiệu giữa các tầng khuếch đại. Cuộn cảm kết hợp tụ điện tạo mạch dao động LC và mạch cộng hưởng chọn tần số trong radio. Nắm vững ba linh kiện này, em có nền tảng để học tiếp các linh kiện bán dẫn như đi ốt, transistor ở bài sau."
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Bảng kí hiệu và hình dạng điện trở, tụ điện, cuộn cảm",
+    "tu_khoa_mo_rong": [
+     "kí hiệu điện trở tụ điện cuộn cảm",
+     "hình dạng thực tế linh kiện thụ động",
+     "phân biệt ba linh kiện trên mạch"
+    ],
+    "loi_giai_thich_thai_son": "Bảng kí hiệu đặt cạnh hình dạng, kí hiệu của điện trở, tụ điện, cuộn cảm. Điện trở thân hình trụ có các vạch màu, kí hiệu là hình chữ nhật hoặc đường gấp khúc. Tụ điện có hai bản cực, kí hiệu là hai vạch song song. Cuộn cảm là cuộn dây quấn, kí hiệu là các vòng cung nối tiếp. Học bảng này giúp em đọc sơ đồ mạch và nhận diện linh kiện trên bo mạch. Đây là kĩ năng nền tảng học điện tử."
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ mạch lọc nguồn và mạch dao động LC",
+    "tu_khoa_mo_rong": [
+     "tụ điện lọc san phẳng điện áp",
+     "cuộn cảm tụ điện mạch dao động LC",
+     "cộng hưởng chọn tần số radio"
+    ],
+    "loi_giai_thich_thai_son": "Sơ đồ mạch lọc cho thấy tụ điện mắc song song với tải để san phẳng điện áp sau chỉnh lưu, nạp điện khi điện áp cao và phóng điện khi điện áp thấp. Sơ đồ mạch dao động LC nối cuộn cảm với tụ điện thành vòng kín, năng lượng chuyển qua lại giữa điện trường của tụ và từ trường của cuộn cảm, tạo dao động ở tần số cộng hưởng. Linh kiện thụ động đơn giản mà rất quan trọng."
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy nhầm đơn vị ôm fara henry",
+     "điện trở ôm tụ điện fara",
+     "cuộn cảm henry độ tự cảm"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm lẫn đơn vị của ba linh kiện. Điện trở đo bằng ôm, tụ điện đo điện dung bằng fara, cuộn cảm đo độ tự cảm bằng henry. Đề thi hay hoán đổi các đơn vị này trong nhận định để bẫy em, chẳng hạn nói điện dung đo bằng ôm. Cách nhớ đơn giản: gắn mỗi linh kiện với đại lượng đặc trưng của nó, cản trở thì ôm, tích điện thì fara, tự cảm thì henry. Nhớ theo cặp sẽ không bao giờ nhầm."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy lắp ngược cực tụ hóa",
+     "tụ hóa phân cực dương âm",
+     "lắp ngược tụ phồng nổ hỏng mạch"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là lắp tụ hóa không cần quan tâm cực tính. Thật ra tụ hóa có phân cực rõ ràng, chân dài thường là cực dương, thân tụ có vạch đánh dấu cực âm. Lắp ngược cực, tụ sẽ nóng, phồng và có thể nổ, làm hỏng mạch. Ngược lại tụ gốm không phân cực, lắp chiều nào cũng được. Đề thi hay trộn hai loại tụ này để kiểm tra em phân biệt. Khi thực hành, nhìn kĩ dấu cực trên tụ hóa trước khi hàn nhé."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy tụ điện cho dòng một chiều qua",
+     "tụ ngăn dòng một chiều ổn định",
+     "tụ cho tín hiệu xoay chiều truyền qua"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là nói tụ điện cho dòng điện một chiều chạy qua như dây dẫn. Thật ra khi đã nạp đầy, tụ điện ngăn dòng một chiều vì hai bản cực cách nhau bởi lớp điện môi cách điện. Tụ chỉ cho tín hiệu xoay chiều truyền qua theo cơ chế nạp phóng. Nhờ tính chất này, tụ được dùng để ghép tín hiệu xoay chiều giữa các tầng mà vẫn cách li điện áp một chiều. Hiểu sai tính chất này là hiểu sai mạch khuếch đại."
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "tu_khoa_mo_rong": [
+     "điện trở hạn dòng đèn LED trang trí",
+     "tính điện trở bảo vệ LED khỏi cháy",
+     "ứng dụng điện trở trong đồ chơi điện tử"
+    ],
+    "loi_giai_thich_thai_son": "Khi làm đèn LED trang trí cho lớp học hay mô hình, em luôn phải mắc nối tiếp một điện trở hạn dòng với đèn LED. Điện trở giữ dòng qua LED ở mức an toàn, thiếu nó LED sẽ sáng chói rồi cháy ngay. Chọn trị số điện trở phù hợp với điện áp nguồn là bài toán thực tế đầu tiên của người học điện tử. Chỉ một linh kiện nhỏ mà bảo vệ được cả mạch đèn. Lắp mạch LED là cách nhớ bài lâu nhất."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "tụ điện cuộn cảm trong nguồn điện gia đình",
+     "lọc nhiễu ổn định điện áp thiết bị",
+     "sửa chữa nhận diện linh kiện hỏng"
+    ],
+    "loi_giai_thich_thai_son": "Trong bộ nguồn của ti vi, máy tính, sạc điện thoại ở nhà đều có tụ điện và cuộn cảm làm nhiệm vụ lọc nhiễu, ổn định điện áp cho mạch hoạt động. Khi thiết bị hỏng nguồn, kĩ thuật viên thường kiểm tra tụ điện bị phồng, rò rỉ trước tiên vì đây là linh kiện hay hỏng nhất. Hiểu ba linh kiện cơ bản giúp em không bỡ ngỡ khi nhìn vào bo mạch thật. Học điện tử bắt đầu từ linh kiện nhỏ bé này."
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNCN12_B15_PX1",
+    "nhan_dinh": "Đơn vị đo điện trở là ôm, kí hiệu của điện trở là chữ R.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, điện trở cản trở dòng điện, đo bằng ôm."
+   },
+   {
+    "id": "CNCN12_B15_PX2",
+    "nhan_dinh": "Điện dung của tụ điện được đo bằng đơn vị henry.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, điện dung đo bằng fara, henry là của cuộn cảm."
+   },
+   {
+    "id": "CNCN12_B15_PX3",
+    "nhan_dinh": "Tụ hóa có phân cực nên khi lắp phải đúng cực dương và cực âm.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, lắp ngược cực tụ hóa có thể phồng và nổ."
+   },
+   {
+    "id": "CNCN12_B15_PX4",
+    "nhan_dinh": "Tụ điện cho dòng điện một chiều ổn định chạy qua như dây dẫn.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, tụ ngăn dòng một chiều, truyền tín hiệu xoay chiều."
+   },
+   {
+    "id": "CNCN12_B15_PX5",
+    "nhan_dinh": "Cuộn cảm tích trữ năng lượng dưới dạng từ trường khi có dòng điện qua.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, đó là nguyên lí hoạt động của cuộn cảm."
+   },
+   {
+    "id": "CNCN12_B15_PX6",
+    "nhan_dinh": "Điện trở chỉ dùng để trang trí mạch, không ảnh hưởng dòng điện.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, điện trở hạn dòng và phân áp trong mạch điện."
+   }
+  ]
+ }
+}
