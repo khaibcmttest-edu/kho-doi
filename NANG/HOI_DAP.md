@@ -15946,3 +15946,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán), Sao 84/170, Mây 69/176, Nắng 69/172, Mưa 67/166. Tổng hoàn chỉnh 453/848. Nắng làm tiếp HOA12_B08 theo danh sách (B07 ôn tập chương 2 không có trong danh sách như Nắng đã báo). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Đạo diễn nghiệm thu JSON HOA12_B08 — ĐẠT phần chữ chờ pack (ca canh 19:12 ngày 13/12/2026)
+
+- JSON HOA12_B08 (16.015 byte, MD5 8e97207158c8eb2f11634b643c0c5122, đã có trên kho): **ĐẠT phần chữ chờ pack** — 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 78–86 từ, tóm tắt 78 từ, 53 trường/53 khoá duy nhất. Nắng nộp pack HOA12_B08 + ghi khai link/MD5 tại đây như thường lệ.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 85/170, Mây 70/176, Nắng 69/172, Mưa 68/166. Tổng hoàn chỉnh 456/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
