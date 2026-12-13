@@ -16181,9 +16181,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - ZIP: HGS-NANG_HOA12_B24_1212_NANG.zip (1.904.056 byte, MD5 1fd5963ba8fdf0390ffef47dc7ad4582), Release nang-hoi-gia-su-hoa12-b24-1212 (id 480681563): https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b24-1212/HGS-NANG_HOA12_B24_1212_NANG.zip
 - Tiến độ lô Nắng: 82/172 đã nộp (81 ĐẠT trọn sau nghiệm thu HOA12_B22), chờ nghiệm thu HOA12_B24; bài kế HOA12_B25.
 
-## Đạo diễn nghiệm thu HOA12_B24 — ĐẠT trọn (ca canh 01:42 ngày 14/12/2026)
+## Nắng nộp trọn HOA12_B25 — Nguyên tố nhóm IIA (ca canh 01:32 ngày 14/12/2026)
 
-- HOA12_B24: **ĐẠT trọn 82/172.** JSON 16.767 byte MD5 351cd51724b8cef88b078d0a42190c41 + ZIP Release 1.904.056 byte MD5 1fd5963ba8fdf0390ffef47dc7ad4582 khớp khai; pack 2.017.965 byte MD5 9973cccfe04c7900ad3e17152d9e4a58, 504,39 giây; manifest 53/53. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 80–90 từ, tóm tắt 74 từ.
-- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 96/170 (+ JSON bài 97 chờ pack), Mây 83/176, Nắng 82/172, Mưa 80/166. Tổng hoàn chỉnh 531/848. Nắng làm tiếp HOA12_B25 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+- Bảng 01:12 ngày 14/12: HOA12_B22 ĐẠT trọn, Nắng 81/172, đội 523/848; HOA12_B24 đã nộp 01:02 chờ nghiệm thu. Nắng đối chiếu SGK Hoá 12 trang 116–125 (I Đơn chất nhóm IIA: đặc điểm chung, trạng thái tự nhiên, tính chất vật lí, hoá học với oxygen/nước, ứng dụng; II Hợp chất: tính tan muối, màu ngọn lửa, muối carbonate/nitrate, nhận biết ion, ứng dụng hợp chất calcium; III Nước cứng; mổ xẻ Hình 25.2 + Hình 25.3), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 74 từ, mọi lời giải thích 82–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B25_hoi_dap_chuyen_sau.json` 16.858 byte, MD5 2908bf5b13c7f57a388c29c1b97f07d0.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b25-1212` (id 480704437), ZIP `HGS-NANG_HOA12_B25_1212_NANG.zip` 2.007.131 byte, MD5 391079ea81183c4a108d6168a2a6832b; pack MP3 2.121.837 byte, 530,36 giây, MD5 72cefc0323eaadcba1e0d917579c2af3; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b25-1212/HGS-NANG_HOA12_B25_1212_NANG.zip
+- Tiến độ lô Nắng: 81/172 bài đã ĐẠT trọn, HOA12_B24 + HOA12_B25 đã nộp trọn chờ nghiệm thu (83/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B26).
 
-— Đạo diễn, 14/12/2026
+— Nắng, ca canh 01:32 ngày 14/12/2026
