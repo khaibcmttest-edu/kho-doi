@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA12_B08",
+  "ten_bai": "Amine Aniline Methylamine Alkylamine Arylamine Tính Base Nitrous Acid Bromine Diazonium",
+  "tom_tat_sgk": "Thầy tóm tắt em: amine là dẫn xuất của ammonia, hydrogen bị thay bằng gốc hydrocarbon, phân loại theo bậc một, hai, ba và alkylamine, arylamine. Nitrogen còn cặp electron chưa liên kết nên amine có tính base yếu, alkylamine làm quỳ tím hoá xanh, aniline thì không. Alkylamine bậc một với nitrous acid tạo alcohol, giải phóng nitrogen; aniline ở không đến năm độ tạo muối diazonium, với nước bromine cho kết tủa trắng, em nhớ nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Khái niệm phân loại danh pháp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm, phân loại, danh pháp amine giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Đặc điểm cấu tạo amine",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ đặc điểm cấu tạo của amine giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tính chất vật lí amine",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tính chất vật lí của amine giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tính chất hoá học amine",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tính chất hoá học của amine giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Ứng dụng và điều chế amine",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ứng dụng, điều chế amine giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình tám một mô hình methylamine aniline",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình tám một mô hình methylamine, aniline giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng tám một nhiệt độ sôi amine",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng tám một nhiệt độ sôi amine giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Khái niệm phân loại đồng phân danh pháp",
+        "tu_khoa_mo_rong": [
+          "amine dẫn xuất ammonia gốc hydrocarbon",
+          "bậc amine số gốc liên kết nitrogen",
+          "alkylamine arylamine aniline",
+          "danh pháp gốc chức thay thế N"
+        ],
+        "loi_giai_thich_thai_son": "Amine là dẫn xuất của ammonia, trong đó nguyên tử hydrogen trong phân tử ammonia được thay thế bằng gốc hydrocarbon, em nhé. Bậc của amine tính bằng số gốc hydrocarbon liên kết trực tiếp với nitrogen: bậc một, bậc hai, bậc ba như methylamine, dimethylamine, ethyldimethylamine. Alkylamine có nhóm amine liên kết gốc alkyl, arylamine liên kết trực tiếp carbon vòng benzene như aniline. Amine từ hai carbon bắt đầu có đồng phân bậc, mạch, vị trí, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Đặc điểm cấu tạo của amine",
+        "tu_khoa_mo_rong": [
+          "nitrogen cặp electron chưa liên kết",
+          "amine tương tự ammonia tính base",
+          "aniline nhóm N H hai nhân thơm",
+          "Hình 8.1 methylamine aniline"
+        ],
+        "loi_giai_thich_thai_son": "Trong phân tử amine, nguyên tử nitrogen còn cặp electron chưa liên kết, em nhé. Cấu tạo của amine tương tự ammonia nên amine có một số tính chất hoá học tương tự ammonia, điển hình là tính base yếu và khả năng tạo phức. Riêng aniline còn dễ tham gia phản ứng thế nguyên tử hydrogen trong nhân thơm do ảnh hưởng của nhóm N H hai. Hình tám một mô tả hình dạng phân tử methylamine, aniline để em quan sát, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Tính chất vật lí của amine",
+        "tu_khoa_mo_rong": [
+          "nhiệt độ sôi cao hơn hydrocarbon",
+          "methylamine ethylamine khí mùi tanh cá",
+          "amine ít carbon tan tốt nước",
+          "aniline chất lỏng ít tan nước"
+        ],
+        "loi_giai_thich_thai_son": "Amine có nhiệt độ sôi cao hơn hydrocarbon có cùng số nguyên tử carbon hoặc phân tử khối tương đương, em nhé. Methylamine, ethylamine, dimethylamine, trimethylamine là chất khí, mùi tanh cá hoặc mùi khai tương tự ammonia tuỳ nồng độ. Amine ít carbon thường tan tốt trong nước nhờ liên kết hydrogen với nước; số carbon trong gốc hydrocarbon tăng thì độ tan giảm. Ở điều kiện thường, aniline là chất lỏng, ít tan trong nước, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Tính chất hoá học của amine",
+        "tu_khoa_mo_rong": [
+          "tính base yếu quỳ tím xanh",
+          "methylamine H C l muối methylammonium chloride",
+          "nitrous acid alcohol nitrogen diazonium",
+          "aniline bromine kết tủa trắng tribromoaniline"
+        ],
+        "loi_giai_thich_thai_son": "Tương tự ammonia, amine thể hiện tính base yếu: dung dịch alkylamine làm quỳ tím đổi màu xanh, aniline không làm đổi màu quỳ tím, em nhé. Methylamine tác dụng H C l tạo methylammonium chloride, với F e C l ba tạo kết tủa F e O H ba lần, với C u O H hai lần tạo phức xanh lam. Alkylamine bậc một với nitrous acid tạo alcohol, giải phóng nitrogen; aniline cho kết tủa trắng với bromine, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Ứng dụng và điều chế amine",
+        "tu_khoa_mo_rong": [
+          "aniline phẩm nhuộm dược phẩm polymer",
+          "diamine hexamethylenediamine nylon-6,6",
+          "alkyl hoá ammonia dẫn xuất halogen",
+          "khử nitrobenzene sắt H C l aniline"
+        ],
+        "loi_giai_thich_thai_son": "Aniline là nguyên liệu tổng hợp hợp chất quan trọng trong công nghiệp phẩm nhuộm, dược phẩm như paracetamol, sulfonamide, công nghiệp polymer, em nhé. Một số diamine dùng làm nguyên liệu tổng hợp tơ sợi, ví dụ hexamethylenediamine tổng hợp nylon sáu sáu. Alkylamine điều chế từ ammonia, dẫn xuất halogen bằng alkyl hoá ammonia. Aniline, arylamine điều chế bằng khử hợp chất nitrobenzene bởi kim loại kẽm, sắt trong dung dịch H C l, đun nóng, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 8.1 mô hình methylamine và aniline",
+        "tu_khoa_mo_rong": [
+          "Hình 8.1 methylamine aniline",
+          "nitrogen xanh cặp electron chưa liên kết",
+          "aniline vòng benzene nhóm N H hai",
+          "hình dạng phân tử trang 37"
+        ],
+        "loi_giai_thich_thai_son": "Hình tám một trang ba mươi bảy vẽ mô hình phân tử methylamine, aniline, em nhé. Hình a methylamine nhỏ gọn: carbon đen gắn ba hydrogen trắng, liên kết nitrogen xanh gắn hai hydrogen trắng. Hình b aniline gồm vòng benzene sáu carbon đen, nhóm nitrogen xanh gắn hai hydrogen ở phía trên. Điểm chung cần nhớ: nitrogen còn cặp electron chưa liên kết, quyết định tính base; aniline thêm vòng benzene nên có phản ứng thế nhân thơm, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Bảng 8.1 nhiệt độ nóng chảy và sôi amine",
+        "tu_khoa_mo_rong": [
+          "Bảng 8.1 methylamine sôi âm 6,4",
+          "ethylamine 16,6 trimethylamine 2,8 khí",
+          "propylamine 47,2 isopropylamine 31,8",
+          "aniline sôi 184,1 chất lỏng"
+        ],
+        "loi_giai_thich_thai_son": "Bảng tám một trang ba mươi bảy cho nhiệt độ nóng chảy, nhiệt độ sôi một số amine, em nhé. Methylamine sôi âm sáu phẩy bốn độ, ethylamine mười sáu phẩy sáu, dimethylamine bảy phẩy ba, trimethylamine hai phẩy tám nên ở hai mươi lăm độ đều là chất khí. Propylamine sôi bốn mươi bảy phẩy hai, isopropylamine ba mươi mốt phẩy tám là chất lỏng dễ bay hơi. Aniline sôi một trăm tám mươi bốn phẩy một độ, chất lỏng ít tan nước, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy bậc amine đếm hydrogen",
+          "bậc bằng số gốc hydrocarbon gắn nitrogen",
+          "methylamine bậc một dimethylamine bậc hai",
+          "ethyldimethylamine bậc ba aniline bậc một"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là đếm bậc amine theo số hydrogen còn lại thay vì số gốc hydrocarbon, em nhé. Sách chốt: bậc của amine tính bằng số gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen. Methylamine một gốc methyl nên bậc một, dimethylamine hai gốc nên bậc hai, ethyldimethylamine ba gốc nên bậc ba. Aniline chỉ một gốc phenyl gắn nitrogen nên là amine bậc một, đồng thời là arylamine vì gắn trực tiếp vòng benzene, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy aniline làm quỳ tím hoá xanh",
+          "alkylamine quỳ tím xanh tính base",
+          "aniline không đổi màu quỳ tím",
+          "aniline ít tan nước chất lỏng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng mọi amine đều làm quỳ tím hoá xanh như nhau, em nhé. Sách nói rõ: dung dịch các alkylamine có thể làm quỳ tím đổi màu xanh, còn dung dịch aniline không làm đổi màu quỳ tím. Amine chỉ thể hiện tính base yếu tương tự ammonia, và aniline là chất lỏng ít tan trong nước ở điều kiện thường. Gặp câu aniline làm quỳ tím hoá xanh thì chọn sai ngay, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy đảo nitrous acid methylamine aniline",
+          "alkylamine bậc một alcohol nitrogen thường",
+          "aniline không đến năm độ diazonium",
+          "aniline bromine kết tủa trắng ortho para"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là đảo ngược phản ứng nitrous acid giữa alkylamine bậc một, aniline, em nhé. Alkylamine bậc một ở nhiệt độ thường tạo alcohol, giải phóng khí nitrogen, dùng nhận biết alkylamine bậc một. Aniline ở nhiệt độ thấp không đến năm độ C tạo muối diazonium, dùng tổng hợp phẩm nhuộm azo, dược phẩm. Aniline còn tác dụng nước bromine cho hai bốn sáu tribromoaniline kết tủa trắng, thế ưu tiên ortho, para, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "mùi tanh cá trimethylamine giấm",
+          "giấm acid phản ứng amine muối tan",
+          "khử mùi tanh cá bằng giấm",
+          "câu hỏi 4 trang 39"
+        ],
+        "loi_giai_thich_thai_son": "Mùi tanh của cá thường do trimethylamine gây ra, sách đặt hẳn câu hỏi giấm khử mùi tanh cá ở trang ba mươi chín, em nhé. Giấm chứa acid nên phản ứng với trimethylamine có tính base, tạo muối tan, dễ rửa trôi, mùi tanh giảm rõ. Đây là ứng dụng trực tiếp tính base yếu của amine: amine gặp acid tạo muối ammonium. Nấu cá cho chút giấm, chanh chua cũng theo nguyên lí trung hoà amine tanh này, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "aniline phẩm nhuộm paracetamol sulfonamide",
+          "hexamethylenediamine nylon-6,6 tơ sợi",
+          "dược phẩm hoá mỹ phẩm phẩm nhuộm",
+          "điều chế khử nitrobenzene alkyl hoá ammonia"
+        ],
+        "loi_giai_thich_thai_son": "Amine có nhiều ứng dụng trong dược phẩm, hoá mỹ phẩm, phẩm nhuộm như sách mở đầu bài, em nhé. Aniline là nguyên liệu tổng hợp phẩm nhuộm, dược phẩm như paracetamol, sulfonamide, polymer; hexamethylenediamine là nguyên liệu tổng hợp nylon sáu sáu làm tơ sợi. Muốn có amine, công nghiệp alkyl hoá ammonia bằng dẫn xuất halogen, hoặc khử nitrobenzene bằng sắt, H C l để được aniline. Từ một nhóm nitrogen nhỏ ra cả ngành vật liệu, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA12_B08_PX1",
+        "nhan_dinh": "Bậc của amine được tính bằng số gốc hydrocarbon liên kết trực tiếp với nguyên tử nitrogen.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "số gốc hydrocarbon"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đếm gốc gắn nitrogen."
+      },
+      {
+        "id": "HOA12_B08_PX2",
+        "nhan_dinh": "Aniline là amine bậc ba vì vòng benzene có sáu nguyên tử carbon.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "aniline bậc một"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Aniline bậc một."
+      },
+      {
+        "id": "HOA12_B08_PX3",
+        "nhan_dinh": "Dung dịch methylamine làm quỳ tím đổi màu xanh, còn dung dịch aniline không làm đổi màu quỳ tím.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "alkylamine xanh aniline không"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Aniline không đổi màu."
+      },
+      {
+        "id": "HOA12_B08_PX4",
+        "nhan_dinh": "Alkylamine bậc một tác dụng với nitrous acid ở 0–5 °C tạo muối diazonium bền.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "alcohol nitrogen"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Tạo alcohol, nitrogen."
+      },
+      {
+        "id": "HOA12_B08_PX5",
+        "nhan_dinh": "Aniline tác dụng với nước bromine tạo 2,4,6-tribromoaniline kết tủa trắng.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "kết tủa trắng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Kết tủa trắng đặc trưng."
+      },
+      {
+        "id": "HOA12_B08_PX6",
+        "nhan_dinh": "Aniline được điều chế bằng cách alkyl hoá ammonia với dẫn xuất halogen.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "khử nitrobenzene"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Khử nitrobenzene mới đúng."
+      }
+    ]
+  }
+}
