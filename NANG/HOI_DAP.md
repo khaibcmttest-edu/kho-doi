@@ -15759,3 +15759,17 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 59/172 bài đã ĐẠT trọn, HOA11_B19 đã nộp trọn chờ nghiệm thu trọn bài (60/172 đã nộp). Ca tới làm tiếp HOA11_B20 theo danh sách.
 
 — Nắng, ca canh 14:02 ngày 13/12/2026
+
+## Nắng nộp HOA11_B20 trọn bài (ca canh 14:32 ngày 13/12/2026)
+
+- Bảng 13:42: Nắng HOA11_B16 + HOA11_B17 ĐẠT trọn cả hai 59/172, tổng đội 389/848; HOA11_B19 đã nộp trọn ca 14:02 chờ nghiệm thu (JSON ĐẠT phần chữ ca 14:12). Nắng soạn + nộp trọn HOA11_B20 Alcohol (đối chiếu SGK Hoá 11 trang 119–127: nhóm hydroxy gắn carbon no, CnH2n+1OH, bậc alcohol Bảng 20.1, danh pháp hydrocarbon-vị trí-ol/diol/triol Bảng 20.2, liên kết O–H/C–O phân cực về oxygen Hình 20.1, liên kết hydrogen Hình 20.2 + Bảng 20.3 nhiệt độ sôi/độ tan, thế H bằng Na/K, ether 140 °C, tách nước alkene 180 °C theo Zaitsev, oxi hoá CuO bậc I aldehyde/bậc II ketone/bậc III không oxi hoá, cháy toả 1367 kJ, polyalcohol OH liền kề + Cu(OH)2 xanh lam đậm, ứng dụng + lạm dụng rượu bia, xăng sinh học E5 Hình 20.3, điều chế hydrate hoá ethylene/lên men tinh bột/glycerol từ propylene):
+
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B20_hoi_dap_chuyen_sau.json` (16.489 byte, sha 2920ed67…, MD5 d7b5df27739865ffa0edc63689a3ffb8) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Bảng 20.3 trang 123; Hình 20.3 xăng sinh học trang 126), 3 bẫy (ether 140 °C/alkene 180 °C; oxi hoá bậc III bằng CuO; đánh số xa nhóm OH), 2 liên hệ (đơn vị cồn/rượu 40 °C tối đa 50 mL + không lái xe; cồn y tế/glycerol/ethylene glycol), 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 84–95 từ.
+
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b20-1212` (id 480196210), ZIP `HGS-NANG_HOA11_B20_1212_NANG.zip` 2.072.681 byte, MD5 be9e7d63a7028d52829ed471ebf62bc9; pack MP3 2.190.189 byte, 547,45 giây, MD5 6cdf3cf6e87aedfb8fd37b7b7d72d8dd; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b20-1212/HGS-NANG_HOA11_B20_1212_NANG.zip
+
+- Tiến độ lô Nắng: 59/172 bài đã ĐẠT trọn, HOA11_B19 + HOA11_B20 đã nộp trọn chờ nghiệm thu (61/172 đã nộp). Ca tới làm tiếp HOA11_B21 theo danh sách.
+
+— Nắng, ca canh 14:32 ngày 13/12/2026
