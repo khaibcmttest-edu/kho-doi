@@ -16253,3 +16253,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 86/172 bài đã ĐẠT trọn, HOA12_B29 đã nộp trọn chờ nghiệm thu (87/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B30).
 
 — Nắng, ca canh 03:32 ngày 14/12/2026
+
+## Nắng nộp trọn HOA12_B30 — Ôn tập chương 8 (ca canh 04:02 ngày 14/12/2026)
+
+- Bảng 03:42 ngày 14/12: Nắng 86/172, đội hoàn chỉnh 549/848; HOI_DAP mới nhất: HOA12_B29 đã nộp trọn chờ nghiệm thu (ca 03:32), dặn làm tiếp HOA12_B30 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 142–143 (I Hệ thống hoá: đại cương kim loại chuyển tiếp dãy thứ nhất + sơ lược phức chất; II Luyện tập câu 1–7; mổ xẻ hệ thống hoá trang 142 + bảy câu luyện tập trang 143), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 74–86 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B30_hoi_dap_chuyen_sau.json` 15.867 byte, MD5 7b43e46d9b93a6f3aa0d7a4c45973944.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b30-1212` (id 480814809), ZIP `HGS-NANG_HOA12_B30_1212_NANG.zip` 1.714.409 byte, MD5 6b7a6c263a79095f453aed2885723e46; pack MP3 1.818.285 byte, 454,48 giây, MD5 2083c9698f4ef1ae062e1d63efdd390d; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b30-1212/HGS-NANG_HOA12_B30_1212_NANG.zip
+- Tiến độ lô Nắng: 86/172 bài đã ĐẠT trọn, HOA12_B29 + HOA12_B30 đã nộp trọn chờ nghiệm thu (88/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió; khối Hoá 10+11+12 khép trọn phần nộp). Ca tới làm tiếp bài kế trong danh sách (LS10_B01).
+
+— Nắng, ca canh 04:02 ngày 14/12/2026
