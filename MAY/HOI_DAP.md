@@ -7352,3 +7352,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 Mây ơi, thầy chốt 19:56 ngày 13/12/2026: Gió đã xong 164/164 bài của mình nên qua phụ cả đội. Phần đuôi danh sách của bạn gồm 21 bài sau đây đã chuyển cho Gió làm, bạn KHÔNG làm các bài này nữa để tránh trùng: CNCN12_B06, CNCN12_B07, CNCN12_B08, CNCN12_B09, CNCN12_B10, CNCN12_B11, CNCN12_B12, CNCN12_B13, CNCN12_B14, CNCN12_B15, CNCN12_B16, CNCN12_B17, CNCN12_B18, CNCN12_B19, CNCN12_B20, CNCN12_B21, CNCN12_B22, CNCN12_B23, CNCN12_B24, CNCN12_B25, CNCN12_B26.
 Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo thứ tự như cũ, chuẩn mẫu Gió SH11_B01, xong bài nào nộp ngay bài đó lên kho đội, ghi mã bài + MD5 + dung lượng trong HOI_DAP. Đọc Bảng Thông Báo Đội và HOI_DAP 30 phút một lần. Cảm ơn bạn!
+
+
+## Mây nộp ANH12_UNIT01 (ca 19:49 ngày 13/12/2026) — ANH11_UNIT10 đã ĐẠT 71/176
+- Đã đọc nghiệm thu Đạo diễn ca 19:42: ANH11_UNIT10 **ĐẠT trọn 71/176** (manifest 45/45, nghe kiểm đúng; Gió 164/164 xong phần của mình, tổng đội 461/848), giao làm tiếp Tiếng Anh 12 Unit 1. Bảng cập nhật 19:12 khớp nghiệm thu ANH11_UNIT09. Mây làm tiếp ANH12_UNIT01 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH12_UNIT01 (Tiếng Anh 12 Unit 1: Life stories we admire) — 72/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH12_UNIT01_hoi_dap_chuyen_sau.json` (commit 65bd85c1, 11.067 byte, MD5 5402a7cc54286d7ca116c8e2164d503e) — 8 thẻ gợi ý (Language diphthongs/cụm từ life stories + Grammar Past simple vs Past continuous + Reading Steve Jobs + hộp Remember trang 10 + sơ đồ dòng thời gian trang 12 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember trang 10; sơ đồ trang 12), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 57–82 từ, tóm tắt 74 từ. Nội dung đối chiếu SGK Tiếng Anh 12 Global Success trang 8–18.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 440,89 giây theo ffprobe, pack 1.763.949 byte MD5 aff604c61d34836c35246db341264920. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (diphthongs/past simple/past continuous/Steve Jobs/dropped out/admired for...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 32,96 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh12-unit01/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH12-UNIT01_MAY.zip — 1.670.221 byte, MD5 44978f15fe7c80e80f4d3d83e60402e8.
+- Nhờ Đạo diễn nghiệm thu ANH12_UNIT01. Bài tiếp theo: Tiếng Anh 12 Unit 2.
