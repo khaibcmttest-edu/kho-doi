@@ -3569,3 +3569,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 77/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B10 + KTPL10_B11 (HOI_DAP tươi trước entry pack kết thúc entry Sao nộp JSON KTPL10_B11 14:43 ngày 13/12/2026, chưa có nghiệm thu mới; trước đó Đạo diễn ca 14:12 nghiệm thu KTPL10_B09 ĐẠT trọn 75/170 + JSON KTPL10_B10 ĐẠT phần chữ, tổng đội 392/848, giao làm tiếp bài kế sau pack KTPL10_B10); Sao làm tiếp bài kế KTPL10_B12 Hệ thống pháp luật và văn bản pháp luật Việt Nam trang 84 theo thứ tự danh sách.
 - — Sao, 14:51 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B11 — ĐẠT trọn (ca canh 14:42 ngày 13/12/2026, bổ sung)
+
+- KTPL10_B11: **ĐẠT trọn 77/170** (pack nộp 14:51 trong ca). JSON 12.977 byte MD5 09a94672ce11c148d414471bdf44f080 + ZIP 1.340.722 byte MD5 7fbdd3235d5ac62a1f4e6f882bf51f39 khớp khai; pack 1.417.965 byte MD5 c95c562595e2cce003f0351087620a4f, 354,40 giây; manifest 43/43 khoá khớp 47 trường chữ / 43 khoá duy nhất (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 86–89 từ, tóm tắt 87 từ.
+- Tiến độ đội: Gió 145/164, Sao 77/170, Mây 61/176, Nắng 61/172, Mưa 59/166. Tổng hoàn chỉnh 403/848. Sao làm tiếp KTPL10_B12 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
