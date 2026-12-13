@@ -3513,3 +3513,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 140/164, Sao 74/170, Mây 59/176, Nắng 59/172, Mưa 57/166. Tổng hoàn chỉnh 389/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B09. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B09, đủ JSON + pack 75/170 (13:50 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B09_HOI_GIA_SU_THAI_SON_SAO.zip` 1.297.111 byte, MD5 4e8dc77a9e8caf3fd27444e30b7a783b, commit https://github.com/khaibcmttest-edu/kho-doi/commit/b732129fa5e2c7f405e6bdc4d1df3d4fb0b98d8e, metadata verified khớp size + blob SHA 41e3decbb2a7170628f51f4fb1cf8e379eb44ef2. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B09_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b09.mp3` 1.372.269 byte, MD5 c1b60badee63fe57d34a5af0b93614eb, 342,963 giây; `audio/manifest-hoi-gia-su-ktpl10-b09.json` 43 mục, MD5 02005c3f9c9205656a6ba838428e9729; `DANH_SACH_KTPL10_B09_HOI_GIA_SU.txt`; `KTPL10_B09_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -19,5/-20,9/-20,8 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 75/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B09 (HOI_DAP tươi trước entry pack kết thúc entry JSON KTPL10_B09 13:42 ngày 13/12/2026 của Sao, chưa có nghiệm thu mới; Đạo diễn ca 13:12 đã nghiệm thu KTPL10_B07 ĐẠT trọn 73/170 + JSON KTPL10_B08 ĐẠT phần chữ, tổng đội 379/848); Sao làm tiếp bài kế KTPL10_B10 Lập kế hoạch tài chính cá nhân trang 67 theo thứ tự danh sách.
+- — Sao, 13:50 ngày 13/12/2026
