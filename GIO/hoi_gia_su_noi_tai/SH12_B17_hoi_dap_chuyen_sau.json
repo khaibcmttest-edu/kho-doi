@@ -1,0 +1,225 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là kết luận cây ở lô tốt hơn có gen tốt hơn. Trong thí nghiệm này cây cùng một giống, kiểu gen coi như như nhau, nên chênh lệch chiều cao hay màu lá là do môi trường, không phải do gen. Nếu đề bài đổi thành các giống khác nhau trồng cùng điều kiện, khi đó chênh lệch mới liên quan đến gen. Em phải đọc kĩ yếu tố nào được giữ cố định, yếu tố nào thay đổi.",
+    "tu_khoa_mo_rong": [
+     "bẫy cây tốt hơn tưởng gen tốt hơn",
+     "cùng giống chênh lệch do môi trường",
+     "đọc yếu tố cố định và thay đổi"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng thường biến di truyền được cho đời sau, kiểu như cây mẹ cao do bón nhiều phân thì hạt của nó cũng cho cây cao. Thường biến chỉ là biến đổi kiểu hình trong đời cá thể, không làm thay đổi vật chất di truyền, nên không truyền cho thế hệ sau. Đem hạt của cây ở hai lô trồng lại trong cùng điều kiện, cây con sẽ sinh trưởng tương tự nhau như ban đầu.",
+    "tu_khoa_mo_rong": [
+     "bẫy thường biến di truyền cho đời sau",
+     "không đổi vật chất di truyền",
+     "trồng lại cùng điều kiện cây con tương tự"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là bố trí thí nghiệm mà thay đổi cùng lúc nhiều yếu tố, ví dụ lô một vừa đủ sáng vừa nhiều phân, lô hai vừa thiếu sáng vừa ít phân, rồi kết luận do ánh sáng. Như vậy không biết yếu tố nào gây ra chênh lệch. Thí nghiệm đúng phải chỉ thay đổi một yếu tố giữa các lô, các điều kiện còn lại giữ giống nhau, và đo trên nhiều cây lấy trung bình.",
+    "tu_khoa_mo_rong": [
+     "bẫy thay đổi nhiều yếu tố cùng lúc",
+     "chỉ đổi một yếu tố giữa các lô",
+     "đo nhiều cây lấy trung bình"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nguyên lí của bài thực hành là giữ nguyên kiểu gen, chỉ thay đổi một yếu tố môi trường để xem kiểu hình đổi theo ra sao. Vì vậy em phải dùng hạt hoặc cây con cùng một giống, càng đồng đều càng tốt, rồi chia thành các lô trồng ở điều kiện khác nhau. Nếu cây ở các lô sinh trưởng khác nhau rõ rệt, sự khác nhau ấy không do gen mà do môi trường gây ra, đúng bản chất của thường biến.",
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Mục đích và nguyên lí thí nghiệm thường biến",
+    "tu_khoa_mo_rong": [
+     "thường biến cùng kiểu gen khác môi trường",
+     "giữ nguyên gen chỉ đổi một yếu tố",
+     "kiểu hình khác nhau do môi trường"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Chuẩn bị gồm hạt giống hoặc cây con cùng giống, chậu và đất trồng như nhau, nước tưới, phân bón, thước đo, cân và sổ ghi chép. Các chậu được đánh dấu rõ từng lô, ví dụ lô đủ sáng, lô thiếu sáng, hoặc lô tưới đủ nước, lô ít nước. Điều quan trọng là ngoài yếu tố đang khảo sát, mọi điều kiện còn lại như đất, chậu, lượng hạt gieo phải giữ giống nhau giữa các lô thí nghiệm.",
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Chuẩn bị mẫu vật, dụng cụ và bố trí lô thí nghiệm",
+    "tu_khoa_mo_rong": [
+     "chuẩn bị hạt giống chậu đất thước cân",
+     "đánh dấu lô đủ sáng thiếu sáng",
+     "giữ các điều kiện còn lại giống nhau"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Khi tiến hành, em gieo hạt hoặc trồng cây con vào các chậu, đặt từng lô đúng điều kiện đã bố trí và chăm sóc theo lịch thống nhất. Sau thời gian quy định, em đo chiều cao cây, đếm số lá, quan sát màu sắc lá, có thể cân khối lượng tươi của cây ở mỗi lô. Mỗi chỉ tiêu nên đo trên nhiều cây rồi tính giá trị trung bình để kết quả đỡ bị sai lệch do từng cá thể.",
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Tiến hành trồng, chăm sóc và đo các chỉ tiêu sinh trưởng",
+    "tu_khoa_mo_rong": [
+     "đo chiều cao đếm số lá quan sát màu lá",
+     "cân khối lượng tươi từng lô",
+     "đo nhiều cây lấy trung bình"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Cuối buổi, em lập bảng so sánh các chỉ tiêu giữa các lô, vẽ biểu đồ nếu cần, rồi nhận xét lô nào cây sinh trưởng tốt hơn và vì sao. Báo cáo phải nêu rõ cây cùng giống nhưng kiểu hình khác nhau do môi trường, đó là thường biến, không làm thay đổi gen nên không di truyền. Em cũng cần chỉ ra những sai số có thể gặp như hạt nảy mầm không đều hay đo đạc chưa chính xác.",
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Xử lí số liệu, nhận xét và viết báo cáo thực hành",
+    "tu_khoa_mo_rong": [
+     "bảng so sánh và biểu đồ các lô",
+     "thường biến không di truyền",
+     "nêu sai số hạt nảy mầm đo đạc"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Vĩnh Long, cùng một giống lúa gieo trên ruộng đủ nước, đủ phân sẽ đẻ nhánh khỏe, lá xanh đậm, còn ruộng thiếu nước hay đất phèn mặn cây còi cọc, lá vàng. Nông dân hiểu đây là thường biến nên tập trung cải tạo điều kiện canh tác như giữ nước, bón phân cân đối, rửa phèn. Muốn đổi hẳn năng suất bền vững qua nhiều vụ, bà con vẫn cần chọn giống tốt phù hợp vùng đất.",
+    "tu_khoa_mo_rong": [
+     "lúa Vĩnh Long đủ nước đủ phân lá xanh",
+     "ruộng phèn mặn cây còi là thường biến",
+     "cải tạo canh tác và chọn giống"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Vườn cây ăn trái ở đồng bằng sông Cửu Long cũng cho thấy thường biến rất rõ: cây cùng giống trồng nơi đủ nắng, thoát nước tốt thì tán rộng, ra hoa nhiều; cây bị che bóng hoặc ngập úng lâu ngày thì lá nhỏ, ít trái. Vì vậy nhà vườn tỉa cành tạo tán, lên líp, đào mương thoát nước để cây biểu hiện hết tiềm năng của giống. Môi trường tốt giúp gen tốt phát huy tối đa.",
+    "tu_khoa_mo_rong": [
+     "cây ăn trái đủ nắng tán rộng nhiều hoa",
+     "che bóng ngập úng lá nhỏ ít trái",
+     "lên líp đào mương thoát nước"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng rồi, cùng gen mà kiểu hình đổi theo môi trường sống.",
+    "id": "SH12_B17_PX1",
+    "nhan_dinh": "Thường biến là biến đổi kiểu hình của cùng một kiểu gen do ảnh hưởng của môi trường.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai nhé, thường biến không đổi gen nên không di truyền đâu.",
+    "id": "SH12_B17_PX2",
+    "nhan_dinh": "Thường biến làm thay đổi gen nên di truyền được cho thế hệ sau.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chuẩn luôn, giữ gen như nhau chỉ đổi một yếu tố thôi.",
+    "id": "SH12_B17_PX3",
+    "nhan_dinh": "Trong thí nghiệm thường biến, các lô phải dùng cây cùng giống và chỉ thay đổi một yếu tố môi trường.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Không đúng, ưu thế do phân bón không truyền qua hạt giống.",
+    "id": "SH12_B17_PX4",
+    "nhan_dinh": "Cây bón nhiều phân cao lớn hơn thì hạt của nó chắc chắn cho cây con cao lớn hơn.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chính xác, lấy trung bình giảm sai lệch của từng cá thể.",
+    "id": "SH12_B17_PX5",
+    "nhan_dinh": "Đo chỉ tiêu trên nhiều cây rồi lấy trung bình giúp kết quả thí nghiệm đáng tin cậy hơn.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai rồi, giới hạn mức phản ứng do kiểu gen quy định.",
+    "id": "SH12_B17_PX6",
+    "nhan_dinh": "Mức phản ứng của một kiểu gen là do môi trường quyết định hoàn toàn, không liên quan đến gen.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Sơ đồ bố trí thí nghiệm cho thấy cùng một giống cây được chia thành các lô, mỗi lô đặt trong một điều kiện môi trường khác nhau, còn đất, chậu và cách chăm sóc giữ như nhau. Cách bố trí này giúp em tách riêng ảnh hưởng của yếu tố đang khảo sát, ví dụ ánh sáng hoặc nước tưới. Khi đọc sơ đồ, em hãy tìm yếu tố nào thay đổi giữa các lô và yếu tố nào được giữ cố định.",
+    "so_hieu_hinh": "Sơ đồ bố trí các lô cây cùng giống ở điều kiện khác nhau",
+    "tu_khoa_mo_rong": [
+     "sơ đồ các lô cùng giống khác điều kiện",
+     "một yếu tố thay đổi còn lại cố định",
+     "tách ảnh hưởng ánh sáng nước tưới"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bảng kết quả ghi các chỉ tiêu đo được ở từng lô như chiều cao trung bình, số lá trung bình và màu sắc lá sau thời gian trồng. Đọc bảng, em so sánh theo hàng ngang để thấy lô nào cây cao hơn, nhiều lá hơn, xanh hơn. Chênh lệch rõ rệt giữa các lô, trong khi cây cùng giống, là bằng chứng thực nghiệm cho thấy môi trường làm thay đổi kiểu hình, tức hiện tượng thường biến.",
+    "so_hieu_hinh": "Bảng ghi kết quả đo chiều cao, số lá của các lô",
+    "tu_khoa_mo_rong": [
+     "bảng chiều cao số lá màu lá",
+     "so sánh trung bình giữa các lô",
+     "chênh lệch chứng minh thường biến"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Mục đích và nguyên lí thí nghiệm thường biến trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Mục đích và nguyên lí thí nghiệm thường biến",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Chuẩn bị mẫu vật, dụng cụ và bố trí lô thí nghiệm trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Chuẩn bị mẫu vật, dụng cụ và bố trí lô thí nghiệm",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Tiến hành trồng, chăm sóc và đo các chỉ tiêu sinh trưởng trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Tiến hành trồng, chăm sóc và đo các chỉ tiêu sinh trưởng",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Xử lí số liệu, nhận xét và viết báo cáo thực hành trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Xử lí số liệu, nhận xét và viết báo cáo thực hành",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Sơ đồ bố trí các lô cây cùng giống ở điều kiện khác nhau trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ bố trí các lô cây cùng giống ở điều kiện khác nhau trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Bảng ghi kết quả đo chiều cao, số lá của các lô trong bài thực hành thí nghiệm về thường biến ở cây trồng giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Bảng ghi kết quả đo chiều cao, số lá của các lô trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài thực hành thí nghiệm về thường biến ở cây trồng là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài thực hành thí nghiệm về thường biến ở cây trồng",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài thực hành thí nghiệm về thường biến ở cây trồng.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về thực hành thí nghiệm về thường biến ở cây trồng",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức thực hành thí nghiệm về thường biến ở cây trồng vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng thực hành thí nghiệm về thường biến ở cây trồng vào thực tế",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "SH12_B17",
+ "ten_bai": "Bài 17: Thực hành: Thí nghiệm về thường biến ở cây trồng",
+ "tom_tat_sgk": "Thầy chốt nhé. Bài thực hành này cho cây cùng một giống, tức cùng kiểu gen, mọc trong các điều kiện môi trường khác nhau như ánh sáng, nước tưới hay dinh dưỡng. Sau một thời gian, em đo chiều cao, số lá, màu lá và khối lượng của cây ở từng lô. Cây khác nhau về kiểu hình dù gen như nhau, đó chính là thường biến, biến đổi không di truyền được cho đời sau của chúng đâu em nhé."
+}
