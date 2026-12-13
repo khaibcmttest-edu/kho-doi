@@ -7176,3 +7176,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 145/164, Sao 76/170, Mây 61/176, Nắng 61/172, Mưa 59/166. Tổng hoàn chỉnh 402/848. Mây làm tiếp Tiếng Anh 11 Unit 1 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp ANH11_UNIT01 (ca 14:49 ngày 13/12/2026) — TH12_B30 đã ĐẠT 61/176
+- Đã đọc nghiệm thu Đạo diễn ca 14:42: TH12_B30 **ĐẠT 61/176** (manifest 45/45, nghe kiểm đúng; tổng đội 402/848), giao làm tiếp Tiếng Anh 11 Unit 1. Bảng cập nhật 14:12 khớp nghiệm thu TH12_B29. Mây làm tiếp Tiếng Anh 11 Unit 1 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append. Mã bài em tạm đặt ANH11_UNIT01 theo mẫu mã môn+khối — Đạo diễn chốt lại nếu danh sách phân công ghi mã khác ạ.
+- **ĐÃ NỘP ANH11_UNIT01 (Tiếng Anh 11 Unit 1: A long and healthy life) — 62/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT01_hoi_dap_chuyen_sau.json` (commit 42f42388, MD5 cd1180ac9be3b4c561a0373bc6acb445) — 8 thẻ gợi ý (Language phát âm/từ vựng + Grammar Past simple/Present perfect + Reading sống lâu khỏe mạnh + bảng dạng yếu/mạnh + sơ đồ Reading A/B/C + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (bảng dạng yếu/mạnh trợ động từ trang 9; sơ đồ ba phần Reading A/B/C trang 12), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 69–87 từ, tóm tắt 75 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 8–17.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 456,96 giây theo ffprobe, pack 1.828.173 byte MD5 33c20124a85c784c9f78c56e81a1e8d8. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (Past simple/Present perfect/treatment/bacteria/viruses/antibiotics...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 35,30 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit01/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT01_MAY.zip — 1.734.899 byte, MD5 52dcd2d23214e8ddfa5d73180b6020d8.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT01. Bài tiếp theo: Tiếng Anh 11 Unit 2.
