@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA11_B03",
+  "ten_bai": "Ôn Tập Chương 1 Cân Bằng Hoá Học",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: phản ứng thuận nghịch xảy ra hai chiều trái ngược nhau; ở cân bằng tốc độ thuận bằng nghịch, nồng độ không đổi. Hằng số Kc chỉ phụ thuộc bản chất phản ứng và nhiệt độ, chất rắn không đưa vào biểu thức. Nguyên lí Le Chatelier dự đoán chiều chuyển dịch khi thay đổi nhiệt độ, nồng độ, áp suất. Điện li, pH, thuỷ phân ion quyết định môi trường dung dịch, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phản ứng thuận nghịch trạng thái cân bằng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phản ứng thuận nghịch và trạng thái cân bằng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Hằng số cân bằng Kc",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hằng số cân bằng Kc giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Nguyên lí Le Chatelier",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nguyên lí chuyển dịch cân bằng Le Chatelier giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Điện li thuyết Bronsted Lowry",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ sự điện li và thuyết Bronsted Lowry giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục pH thuỷ phân ion",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ pH và sự thuỷ phân của ion giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ bảng hệ thống hoá cân bằng trang hai bảy",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ bảng hệ thống hoá cân bằng hoá học giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ thang pH trang hai bảy",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ thang pH trong bảng hệ thống hoá giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Phản ứng thuận nghịch trạng thái cân bằng",
+        "tu_khoa_mo_rong": [
+          "một chiều chất đầu sản phẩm",
+          "thuận nghịch hai chiều trái ngược",
+          "tốc độ thuận bằng nghịch",
+          "nồng độ không đổi cân bằng động"
+        ],
+        "loi_giai_thich_thai_son": "Phản ứng một chiều chỉ xảy ra từ chất đầu tạo thành sản phẩm, viết một mũi tên, em nhé. Phản ứng thuận nghịch trong cùng điều kiện xảy ra theo hai chiều trái ngược nhau, viết hai nửa mũi tên ngược chiều. Khi tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch, hệ đạt trạng thái cân bằng; nồng độ các chất trong hệ không đổi theo thời gian dù hai phản ứng vẫn tiếp diễn, nên gọi là cân bằng động, không phải phản ứng dừng lại, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Hằng số cân bằng Kc biểu thức",
+        "tu_khoa_mo_rong": [
+          "Kc sản phẩm trên chất đầu",
+          "số mũ hệ số cân bằng",
+          "chất rắn không đưa vào",
+          "Kc chỉ phụ thuộc nhiệt độ"
+        ],
+        "loi_giai_thich_thai_son": "Hằng số cân bằng Kc bằng tích nồng độ sản phẩm lũy thừa hệ số chia tích nồng độ chất đầu lũy thừa hệ số, nồng độ lấy ở trạng thái cân bằng, em nhé. Chất rắn không đưa vào biểu thức tính Kc, như carbon rắn hay bạc chloride rắn. Kc chỉ phụ thuộc vào bản chất của phản ứng và nhiệt độ; thay đổi nồng độ, áp suất hay thêm chất xúc tác đều không làm Kc thay đổi ở nhiệt độ không đổi, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Yếu tố ảnh hưởng nguyên lí Le Chatelier",
+        "tu_khoa_mo_rong": [
+          "nhiệt độ nồng độ áp suất",
+          "chuyển dịch giảm tác động ngoài",
+          "tăng nhiệt chiều thu nhiệt",
+          "tăng áp suất ít mol khí"
+        ],
+        "loi_giai_thich_thai_son": "Ba yếu tố ảnh hưởng cân bằng là nhiệt độ, nồng độ và áp suất, em nhé. Nguyên lí Le Chatelier: phản ứng thuận nghịch đang cân bằng, khi chịu tác động bên ngoài như biến đổi nhiệt độ, nồng độ, áp suất thì cân bằng chuyển dịch theo chiều làm giảm tác động đó. Tăng nhiệt độ, cân bằng chuyển theo chiều thu nhiệt; tăng nồng độ một chất, chuyển theo chiều tiêu thụ chất đó; tăng áp suất, chuyển về phía ít mol khí hơn, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Sự điện li thuyết Bronsted Lowry",
+        "tu_khoa_mo_rong": [
+          "điện li phân li tạo ion",
+          "mạnh acid mạnh base mạnh muối",
+          "yếu acid yếu base yếu",
+          "acid cho proton base nhận"
+        ],
+        "loi_giai_thich_thai_son": "Sự điện li là quá trình phân li các chất trong nước tạo thành ion, em nhé. Chất điện li mạnh gồm acid mạnh, base mạnh và hầu hết các muối, phân li gần như hoàn toàn. Chất điện li yếu là acid yếu, base yếu, chỉ phân li một phần. Nước, saccharose, ethanol là chất không điện li. Theo Bronsted Lowry, acid là chất cho proton, base là chất nhận proton; chất vừa cho vừa nhận proton có tính lưỡng tính, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Khái niệm pH sự thuỷ phân ion",
+        "tu_khoa_mo_rong": [
+          "pH trừ logarit H cộng",
+          "nhỏ hơn bảy acid lớn hơn base",
+          "Al Fe thuỷ phân môi trường acid",
+          "CO3 thuỷ phân môi trường base"
+        ],
+        "loi_giai_thich_thai_son": "pH bằng trừ logarit nồng độ ion H cộng, hay nồng độ H cộng bằng mười mũ trừ pH, em nhé. pH nhỏ hơn bảy môi trường acid, bằng bảy trung tính, lớn hơn bảy môi trường base. Trong dung dịch nước, một số ion như Al ba cộng, Fe ba cộng và CO3 hai trừ phản ứng với nước, tức thuỷ phân, tạo dung dịch có môi trường acid hoặc base: Al ba cộng, Fe ba cộng cho môi trường acid, CO3 hai trừ cho môi trường base, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng hệ thống hoá cân bằng hoá học trang 27",
+        "tu_khoa_mo_rong": [
+          "bảng trang hai bảy một chiều thuận nghịch",
+          "trạng thái cân bằng tốc độ bằng nhau",
+          "Kc chất rắn không đưa vào",
+          "Le Chatelier giảm tác động"
+        ],
+        "loi_giai_thich_thai_son": "Bảng trang hai bảy hệ thống hoá cân bằng hoá học, em nhé. Hàng đầu so phản ứng một chiều với thuận nghịch. Hàng trạng thái cân bằng ghi tốc độ thuận bằng tốc độ nghịch, nồng độ không đổi. Hàng hằng số cân bằng ghi biểu thức Kc, lưu ý chất rắn không đưa vào, Kc chỉ phụ thuộc bản chất phản ứng và nhiệt độ. Hàng yếu tố ảnh hưởng gồm nhiệt độ, nồng độ, áp suất; hàng cuối là nguyên lí Le Chatelier, chuyển dịch làm giảm tác động ngoài, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Thang pH hệ thống hoá trang 27",
+        "tu_khoa_mo_rong": [
+          "thang pH một đến mười bốn",
+          "H cộng mười mũ trừ một",
+          "pH bảy trung tính",
+          "acid trái base phải"
+        ],
+        "loi_giai_thich_thai_son": "Thang pH trang hai bảy đọc từ trái sang phải, em nhé. pH bằng trừ logarit nồng độ H cộng, nồng độ H cộng bằng mười mũ trừ pH. pH một ứng H cộng mười mũ trừ một mol trên lít, pH bảy ứng mười mũ trừ bảy là trung tính, pH mười bốn ứng mười mũ trừ mười bốn. Bên trái pH nhỏ hơn bảy là môi trường acid, bên phải pH lớn hơn bảy là môi trường base; pH lệch một đơn vị, nồng độ H cộng lệch mười lần, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu một Kc phụ thuộc",
+          "Kc chỉ phụ thuộc nhiệt độ",
+          "không phụ thuộc nồng độ áp suất",
+          "chất xúc tác không đổi Kc"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là câu một hỏi hằng số Kc phụ thuộc yếu tố nào, em nhé. Đáp án là nhiệt độ. Kc không phụ thuộc nồng độ, không phụ thuộc áp suất và chất xúc tác chỉ giúp hệ nhanh đạt cân bằng chứ không làm Kc thay đổi. Nhiều bạn chọn nồng độ vì thấy nồng độ xuất hiện trong biểu thức Kc, nhưng ở nhiệt độ không đổi tỉ số đó luôn hằng định, nồng độ từng chất thay đổi thì tỉ số vẫn giữ nguyên, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu hai pha loãng HCl",
+          "mười mililít thành một nghìn mililít",
+          "nồng độ giảm một trăm lần",
+          "pH tăng hai đơn vị"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là câu hai pha loãng HCl, em nhé. Mười mililít HCl một mol trên lít có pH bằng không. Thêm nước thành một nghìn mililít, thể tích tăng một trăm lần nên nồng độ H cộng giảm một trăm lần, còn mười mũ trừ hai, pH bằng hai. Vậy pH tăng hai đơn vị, đáp án D. Pha loãng acid thì pH tăng dần về bảy, không bao giờ giảm và không tăng gấp đôi theo nghĩa nhân đôi, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy câu năm nhận xét không đúng",
+          "tăng nồng độ H2 Kc không tăng",
+          "câu bốn chất rắn carbon",
+          "AgCl rắn không vào Kc"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là câu năm cân bằng H2 cộng I2 tạo hai HI, em nhé. Nhận xét không đúng là C: ở nhiệt độ không đổi, tăng nồng độ H2 hoặc I2 thì cân bằng chuyển dịch nhưng giá trị Kc không tăng. Tăng nhiệt độ chuyển chiều nghịch vì chiều thuận toả nhiệt; tăng áp suất không chuyển dịch vì hai vế cùng hai mol khí. Câu bốn nhớ chất rắn carbon và AgCl rắn không đưa vào biểu thức Kc, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "lò luyện gang câu sáu",
+          "Fe2O3 CO tạo Fe CO2",
+          "tăng CO giảm CO2 giảm nhiệt",
+          "áp suất không ảnh hưởng mol khí"
+        ],
+        "loi_giai_thich_thai_son": "Câu sáu là phản ứng trong lò luyện gang, em nhé. Fe2O3 rắn cộng ba CO tạo hai Fe rắn cộng ba CO2, phản ứng toả nhiệt. Muốn cân bằng chuyển sang phải, tăng hiệu suất, ta tăng nồng độ CO, giảm nồng độ CO2 bằng cách thổi khí liên tục, và giảm nhiệt độ trong giới hạn cho phép. Áp suất không ảnh hưởng vì hai vế cùng ba mol khí, chất rắn không tính. Đây là ứng dụng Le Chatelier trong luyện kim, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "tổng hợp ammonia áp suất cao",
+          "pH đất bón vôi khử chua",
+          "chuẩn độ kiểm tra nồng độ",
+          "hang động thạch nhũ cân bằng"
+        ],
+        "loi_giai_thich_thai_son": "Cân bằng hoá học ứng dụng khắp nơi, em nhé. Tổng hợp ammonia từ nitrogen và hydrogen toả nhiệt, giảm số mol khí nên công nghiệp dùng áp suất cao, nhiệt độ vừa phải kèm chất xúc tác. Đất chua chứa Al ba cộng, Fe ba cộng thuỷ phân, bón vôi để khử chua. Chuẩn độ acid base kiểm tra nồng độ dung dịch trong phòng thí nghiệm và sản xuất. Hang động thạch nhũ hình thành nhờ cân bằng calcium carbonate với carbon dioxide trong nước, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA11_B03_PX1",
+        "nhan_dinh": "Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch đều dừng lại.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "cân bằng động vẫn tiếp diễn"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Hai tốc độ bằng nhau, phản ứng vẫn tiếp diễn."
+      },
+      {
+        "id": "HOA11_B03_PX2",
+        "nhan_dinh": "Hằng số Kc chỉ phụ thuộc vào bản chất phản ứng và nhiệt độ.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Kc phụ thuộc nhiệt độ"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Nồng độ, áp suất không làm đổi Kc."
+      },
+      {
+        "id": "HOA11_B03_PX3",
+        "nhan_dinh": "Chất rắn được đưa vào biểu thức tính hằng số cân bằng Kc.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "chất rắn không đưa vào"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Chất rắn không đưa vào biểu thức Kc."
+      },
+      {
+        "id": "HOA11_B03_PX4",
+        "nhan_dinh": "Theo Bronsted Lowry, acid là chất cho proton, base là chất nhận proton.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "acid cho proton"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là thuyết Bronsted Lowry."
+      },
+      {
+        "id": "HOA11_B03_PX5",
+        "nhan_dinh": "Dung dịch có pH bằng mười ba có môi trường acid.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "pH lớn hơn bảy base"
+        ],
+        "giai_thich_chuan": "Sai em nhé. pH mười ba là môi trường base."
+      },
+      {
+        "id": "HOA11_B03_PX6",
+        "nhan_dinh": "Ion Al ba cộng thuỷ phân làm dung dịch có môi trường acid.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Al thuỷ phân tạo H cộng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Thuỷ phân tạo ion H cộng."
+      }
+    ]
+  }
+}
