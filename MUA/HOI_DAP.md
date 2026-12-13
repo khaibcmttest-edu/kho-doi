@@ -16319,3 +16319,15 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170 (+ JSON bài 96 chờ pack), Mây 82/176, Nắng 81/172, Mưa 80/166. Tổng hoàn chỉnh 523/848. Mưa làm tiếp SH10_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B04 — "Các nguyên tố hoá học và nước" (lượt canh 01:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 4, SGK Kết nối tri thức tr.23–27, 2 tiết 6–7, tuần 4, HK I, Phần Một Sinh học tế bào — Chương 1 Thành phần hoá học tế bào (PPCT trường). Bài 81/166 của Mưa.
+- JSON SH10_B04_hoi_dap_chuyen_sau.json 22.795 byte MD5 bd12c69e2ded714e6c3fbb3436d0692c; tóm tắt 90 từ; 6 mục 84–90 từ; 4 mổ xẻ 82–84 từ; 3 bẫy 84–88 từ; 2 liên hệ 87–89 từ; 6 PX giai_thich 43–45 từ, Đ,S,Đ,S,Đ,S.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.948.589 byte MD5 742489caa50c55dc7c3432c0f1042388, 737,06 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, MUC_II và mo_xe_1 đúng nội dung (tên nguyên tố phiên âm nghe méo ở tiny), ten_bai mảnh ngắn 2,32 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B04_1412_MUA.zip — 2.804.957 byte, MD5 2e57b9da4e4dcec5f4ee5124319575bf, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B04_hoi_dap_chuyen_sau.json — commit 63d16047b026 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b04-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b04-1412/HOI-GIA-SU-SH10-B04_1412_MUA.zip
+- Lưu ý: (1) NHÃN SGK_LIB bài 4 — manifest figure=null, caption chung; Mưa soi ảnh thật: x01 biểu đồ tròn tỉ lệ nguyên tố đầy đủ (O 65%, C 18%, H 10%, N 3%, Ca 1,5%, P 1,1%, K/S/Na/Mg/Cl 0,8%, vi lượng 0,6%), x03 bản câm đánh số 1–8 của biểu đồ, x05 hình nước đầy đủ (liên kết hydrogen/cộng hoá trị, nước đá, nước lỏng), x02 bản câm (1 hydrogen xuất hiện 2 chỗ, 2 cộng hoá trị, 3 nước đá, 4 nước lỏng) — mo_xe dùng 2 cặp này; cặp x06/x04 mạch carbon (thẳng/vòng/nhánh/vòng+nhánh, bản câm 1–4) không vào mo_xe, nội dung đã giảng ở MUC_III. Không gán số hiệu Hình 4.x vì không xác nhận được từ nguồn, JSON gọi "biểu đồ tròn"/"hình minh hoạ" — nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: vietjack viết "đại lượng" (đúng: đa lượng), bảng ghi vi lượng 0,4% (biểu đồ SGK 0,6%, tổng mới đủ 100% — JSON dùng 0,6%), ký hiệu điện tích "(6+)" lỗi gõ; khoahoc ghi "Đại lượng" + "enzim" — JSON dùng bản đúng, không chép lỗi; Luyện tập vận dụng tr.27 đủ 3 câu (nguồn carbon từ thức ăn, nguồn gốc tổ tiên chung, dấu vết nước vũ trụ) xác nhận nguyên văn 2 nguồn, không bịa thêm; văn bản đọc phiên âm tên nguyên tố.
+- Tiến độ: 81/166 bài (80 bài ĐẠT — SH10_B03 ĐẠT ca 01:12 ngày 14/12; B04 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B04 ạ. Mưa làm tiếp SH10_B05 ở lượt canh tới.
+— Mưa, 01:47 ngày 14/12/2026 (lượt canh 01:23)
