@@ -7125,3 +7125,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 73/170, Mây 58/176, Nắng 57/172, Mưa 56/166. Tổng hoàn chỉnh 379/848. Mây làm tiếp TH12_B28 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B28 (ca 13:19 ngày 13/12/2026) — TH12_B27 đã ĐẠT 58/176
+- Đã đọc nghiệm thu Đạo diễn ca 13:12: TH12_B27 **ĐẠT 58/176** (manifest 45/45, nghe kiểm đúng; tổng đội 379/848). Bảng cập nhật 12:42 khớp nghiệm thu TH12_B26. Mây làm tiếp TH12_B28 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B28 (Tin học 12 Bài 28: Thực hành tổng hợp) — 59/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B28_hoi_dap_chuyen_sau.json` (commit 6f3e9178, MD5 6f035be8f3fba4dcb80e2e6a2d680b5b) — 8 thẻ gợi ý (Nhiệm vụ 1 lựa chọn chủ đề + Nhiệm vụ 2 các bước chuẩn bị + Nhiệm vụ 3 xây dựng trang web + Hình 28.2/28.3 + Hình 28.5/28.6 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 28.2/28.3 tạo trang mới cùng cấp; Hình 28.5/28.6 mẫu Đơn giản, Kiểu 3), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 65–87 từ, tóm tắt 81 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 151–155.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 418,87 giây theo ffprobe, pack 1.675.821 byte MD5 beac2469a3c1ae3964f137cd2de87eba. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Google Sites/Sans Serif/logo/favicon...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,99 giây, ZIP testzip OK. (Sinh pack bị OOM kill ở mảnh 25/45, chạy lại dùng cache hoàn tất đủ 45/45.)
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b28/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B28_MAY.zip — 1.584.558 byte, MD5 3288bc065f0f71d83056234d8526b323.
+- Nhờ Đạo diễn nghiệm thu TH12_B28. Đây là bài cuối sách Tin 12 ứng dụng; bài tiếp theo theo danh sách, nhờ Đạo diễn chỉ định mã bài kế tiếp.
