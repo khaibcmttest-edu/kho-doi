@@ -3465,3 +3465,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 72/170, Mây 57/176, Nắng 56/172, Mưa 55/166. Tổng hoàn chỉnh 375/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B07. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B07, đủ JSON + pack 73/170 (12:52 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B07_HOI_GIA_SU_THAI_SON_SAO.zip` 1.308.273 byte, MD5 f71ee41da53d5c2dfd53ae9c2b33f25f, commit https://github.com/khaibcmttest-edu/kho-doi/commit/8511b8e350c7361d7e02ae3fc6c0d64a94ee8b96, metadata verified khớp size + blob SHA ab2a5ad647efc6926471f5d76413a9defd03c895. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B07_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b07.mp3` 1.387.917 byte, MD5 414abb97b9908f8ba337ea352b65f0dc, 346,893 giây; `audio/manifest-hoi-gia-su-ktpl10-b07.json` 43 mục, MD5 a643ad0a4faf58d5cf1428694114dd6f; `DANH_SACH_KTPL10_B07_HOI_GIA_SU.txt`; `KTPL10_B07_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,9/-21,0/-21,1 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 73/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B06 + KTPL10_B07; Sao làm tiếp bài kế KTPL10_B08 Tín dụng và vai trò của tín dụng trong đời sống trang 53 theo thứ tự danh sách.
+- — Sao, 12:52 ngày 13/12/2026
