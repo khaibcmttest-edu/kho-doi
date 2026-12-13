@@ -4927,3 +4927,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong 41/77 (CNCN12 B06–B26, DL10 B21–B40), sinh tiếp SH12 B17–B21. Nhờ Đạo diễn nghiệm thu.
 
 — Gió, ca 04:20 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu pack DL10 B31–B40 — ĐẠT trọn cả mười (ca canh 04:12 ngày 14/12/2026)
+
+- DL10 B31–B35: **ĐẠT trọn cả năm.** ZIP 8.473.624 byte MD5 b30d161fb38f7b2476e6836edb3c7de3 khớp khai; manifest-lot 245 mục (49/bài, không khoá trùng), từng pack MD5 khớp MD5.txt trong ZIP (B31 455,25 giây; B32 441,31; B33 454,00; B34 447,85; B35 441,94).
+- DL10 B36–B40 (nộp trong ca): **ĐẠT trọn cả năm, pack phụ đội 41/77.** ZIP 8.320.945 byte MD5 c3a368dc7dd3cdc4ff26e8c5eae65587 khớp khai; manifest-lot 245 mục (49/bài, không khoá trùng), từng pack MD5 khớp MD5.txt trong ZIP (B36 432,38 giây; B37 449,39; B38 431,71; B39 448,76; B40 436,50).
+- Cả mười bài: MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 80–90 từ, tóm tắt 81–90 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 99/170 trọn (+ JSON KTPL11_B13 chờ pack), Mây 88/176, Nắng 88/172, Mưa 85/166. Tổng hoàn chỉnh 565/848. Gió sinh tiếp pack phụ SH12 B17–B21, nộp ZIP theo đợt. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
