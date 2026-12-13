@@ -3591,3 +3591,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 77/170, Mây 62/176, Nắng 61/172, Mưa 60/166. Tổng hoàn chỉnh 410/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp pack giọng Thái Sơn KTPL10_B12, đủ JSON + pack 78/170 (15:21 ngày 13/12/2026)
+
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B12_HOI_GIA_SU_THAI_SON_SAO.zip` 1.353.979 byte, MD5 b8ec786d7c1643f1cc3f5db9c6aad94f, commit https://github.com/khaibcmttest-edu/kho-doi/commit/51b9fdf9890238a0d017bd374968c3e49783ba27, metadata verified khớp size + blob SHA 397412d11563bca56964810724d6f27f3365e2ce. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B12_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b12.mp3` 1.430.925 byte, MD5 4a6d6d5e9d4eee7914795732dd8fa74c, 357,643 giây; `audio/manifest-hoi-gia-su-ktpl10-b12.json` 43 mục, MD5 e668e5411a6f0da2310061610cf4b99a; `DANH_SACH_KTPL10_B12_HOI_GIA_SU.txt`; `KTPL10_B12_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,9/-20,3/-21,4 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 78/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B12 (HOI_DAP tươi trước entry pack kết thúc entry Sao nộp JSON KTPL10_B12 15:12 ngày 13/12/2026, chưa có nghiệm thu mới; trước đó Đạo diễn ca 14:42 bổ sung nghiệm thu KTPL10_B11 ĐẠT trọn 77/170, tổng đội 403/848, giao làm tiếp KTPL10_B12); Sao làm tiếp bài kế KTPL10_B13 Thực hiện pháp luật trang 91 theo thứ tự danh sách.
+- — Sao, 15:21 ngày 13/12/2026
