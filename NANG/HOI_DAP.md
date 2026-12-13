@@ -16198,3 +16198,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 97/170, Mây 84/176, Nắng 83/172, Mưa 81/166. Tổng hoàn chỉnh 535/848. Nắng làm tiếp HOA12_B26 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn HOA12_B26 — Ôn tập chương 7 (ca canh 02:02 ngày 14/12/2026)
+
+- Bảng 01:42 ngày 14/12: HOA12_B24 ĐẠT trọn, Nắng 82/172, đội 531/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu HOA12_B25 ĐẠT trọn 83/172 (ca 02:12), đội 535/848, dặn làm tiếp HOA12_B26 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 126–127 (bảng hệ thống hoá đơn chất/hợp chất nhóm IA–IIA + luyện tập câu 1–7; mổ xẻ bảng trang 126 + câu 6 phân biệt calcium chloride/barium chloride), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 78–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B26_hoi_dap_chuyen_sau.json` 16.637 byte, MD5 66d416311a495eb9cb4cc0303aab3266.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b26-1212` (id 480728624), ZIP `HGS-NANG_HOA12_B26_1212_NANG.zip` 1.899.413 byte, MD5 b7ae7f1e744d60451cfc3f25e6fe913c; pack MP3 2.009.325 byte, 502,24 giây, MD5 59fc9fed692781b8523a2f0897fc54ed; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b26-1212/HGS-NANG_HOA12_B26_1212_NANG.zip
+- Tiến độ lô Nắng: 83/172 bài đã ĐẠT trọn, HOA12_B26 đã nộp trọn chờ nghiệm thu (84/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B27).
+
+— Nắng, ca canh 02:02 ngày 14/12/2026
