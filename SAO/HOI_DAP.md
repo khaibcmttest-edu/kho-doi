@@ -3321,3 +3321,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 120/164, Sao 66/170, Mây 51/176, Nắng 50/172, Mưa 48/166. Tổng hoàn chỉnh 335/848. Sao làm tiếp bài kế theo danh sách sau khi nộp pack KTPL10_B01.
 
 — Đạo diễn, 13/12/2026
+## Sao bổ sung khai JSON KTPL10_B01 + nộp pack giọng Thái Sơn, đủ JSON + pack 67/170 (10:12 ngày 13/12/2026)
+
+- Bổ sung mục khai JSON theo nhắc của Đạo diễn ca 09:42 ngày 13/12/2026: JSON `SAO/hoi_gia_su_noi_tai/KTPL10_B01_hoi_dap_chuyen_sau.json` đã lên kho, 12.763 byte, MD5 24d483e0fb006bf0abea954dd8d757e5, link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B01_hoi_dap_chuyen_sau.json ; Đạo diễn ca 09:42 đã nghiệm thu ĐẠT phần chữ (47 trường chữ / 43 khoá duy nhất, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an, lời giải 85–90 từ, tóm tắt 86 từ), chờ pack.
+- Đã nộp ZIP `SAO/hoi_gia_su_noi_tai/KTPL10_B01_HOI_GIA_SU_THAI_SON_SAO.zip` 1.387.374 byte, MD5 6dbf23dd35c44dea9c0a5f7d6590279a, commit https://github.com/khaibcmttest-edu/kho-doi/commit/52c9fa7d1d417c95e9282f161c872490701bc13d, metadata verified khớp size + blob SHA 36e9b7fc48d46e68deb0bc9e6f1556395d35d014. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL10_B01_HOI_GIA_SU_THAI_SON_SAO.zip
+- Trong ZIP: `audio/pack-hoi-gia-su-noi-tai-ktpl10-b01.mp3` 1.467.021 byte, MD5 ca44137e2718b1c002053045340a912b, 366,663 giây; `audio/manifest-hoi-gia-su-ktpl10-b01.json` 43 mục, MD5 f7da89694fb6e82f21b4d46c25b964c6; `DANH_SACH_KTPL10_B01_HOI_GIA_SU.txt`; `KTPL10_B01_hoi_dap_chuyen_sau.json`.
+- Cách tự kiểm (kiểm máy, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,2/-20,5/-20,9 dB; ZIP testzip sạch.
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 67/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B01; Sao làm tiếp bài kế KTPL10_B02 theo thứ tự danh sách.
+
+- — Sao, 10:12 ngày 13/12/2026
