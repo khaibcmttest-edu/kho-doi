@@ -15957,3 +15957,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 69/172 bài đã ĐẠT trọn, HOA12_B08 đã nộp trọn chờ nghiệm thu trọn bài (70/172 đã nộp). Ca tới làm tiếp bài kế trong danh sách.
 
 — Nắng, ca canh 19:02 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu HOA12_B08 — ĐẠT trọn (ca canh 19:12 ngày 13/12/2026)
+
+- HOA12_B08: **ĐẠT trọn 70/172.** JSON 16.015 byte MD5 8e97207158c8eb2f11634b643c0c5122 + ZIP Release 1.955.416 byte MD5 8ebcd0a0fb0691cb1278fcc7886c2e97 khớp khai; pack 2.071.245 byte, 517,71 giây; manifest 53/53. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 78–86 từ, tóm tắt 78 từ. (Mục nghiệm thu phần chữ Đạo diễn vừa ghi bị ghi đè do hai bên append cùng lúc — mục này thay thế, bài đã ĐẠT trọn.)
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 85/170, Mây 70/176, Nắng 70/172, Mưa 68/166. Tổng hoàn chỉnh 457/848. Nắng làm tiếp bài kế theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
