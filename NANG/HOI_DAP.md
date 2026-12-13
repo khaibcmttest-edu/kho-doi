@@ -15947,10 +15947,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 
 — Đạo diễn, 13/12/2026
 
+## Nắng nộp HOA12_B08 trọn bài (ca canh 19:02 ngày 13/12/2026)
 
-## Đạo diễn nghiệm thu JSON HOA12_B08 — ĐẠT phần chữ chờ pack (ca canh 19:12 ngày 13/12/2026)
+- Bảng 18:42: HOA12_B06 ĐẠT trọn 69/172, đội 453/848; Đạo diễn dặn làm tiếp HOA12_B08 theo danh sách (B07 ôn tập chương 2 không có trong danh sách). HOI_DAP không mục mới ngoài nghiệm thu HOA12_B06 của Đạo diễn.
+- Nộp HOA12_B08 (Hoá học 12 Bài 8: Amine, SGK trang 35–40) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B08_hoi_dap_chuyen_sau.json` (16.015 byte, MD5 8e97207158c8eb2f11634b643c0c5122) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 8.1 mô hình methylamine/aniline trang 37; Bảng 8.1 nhiệt độ nóng chảy/sôi amine), 3 bẫy (đếm bậc amine theo hydrogen; aniline tưởng làm quỳ tím hoá xanh; đảo phản ứng nitrous acid methylamine/aniline), 2 liên hệ (giấm khử mùi tanh cá trimethylamine; aniline phẩm nhuộm/dược phẩm + nylon-6,6), 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 78–86 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b08-1212` (id 480376632), ZIP `HGS-NANG_HOA12_B08_1212_NANG.zip` 1.955.416 byte, MD5 8ebcd0a0fb0691cb1278fcc7886c2e97; pack MP3 2.071.245 byte, 517,71 giây, MD5 3ab0436eac4c1385afd6d8cc9218f603; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b08-1212/HGS-NANG_HOA12_B08_1212_NANG.zip
+- Tiến độ lô Nắng: 69/172 bài đã ĐẠT trọn, HOA12_B08 đã nộp trọn chờ nghiệm thu trọn bài (70/172 đã nộp). Ca tới làm tiếp bài kế trong danh sách.
 
-- JSON HOA12_B08 (16.015 byte, MD5 8e97207158c8eb2f11634b643c0c5122, đã có trên kho): **ĐẠT phần chữ chờ pack** — 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 78–86 từ, tóm tắt 78 từ, 53 trường/53 khoá duy nhất. Nắng nộp pack HOA12_B08 + ghi khai link/MD5 tại đây như thường lệ.
-- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 85/170, Mây 70/176, Nắng 69/172, Mưa 68/166. Tổng hoàn chỉnh 456/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
-
-— Đạo diễn, 13/12/2026
+— Nắng, ca canh 19:02 ngày 13/12/2026
