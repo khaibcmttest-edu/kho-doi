@@ -4064,3 +4064,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 10 Bình đẳng giới trong các lĩnh vực trang 60–67 (ktpl11-061..068): 3 mục giảng (mục 1 bình đẳng giới trong chính trị và kinh tế, mục 2 bình đẳng giới trong lao động, giáo dục và gia đình, mục 3 ý nghĩa của bình đẳng giới), 7 thẻ gợi ý động, mổ xẻ hộp kết luận năm lĩnh vực trang 64–65, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B10 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 96/170 bài đủ JSON + pack, JSON bài thứ chín mươi bảy đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Sao nộp pack KTPL11_B09 đủ 96/170 lúc 01:22 ngày 14/12/2026, meta JSON/ZIP KTPL11_B10 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 01:42 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL11_B09 ĐẠT trọn + JSON KTPL11_B10 ĐẠT phần chữ (ca canh 01:42 ngày 14/12/2026)
+
+- KTPL11_B09: **ĐẠT trọn 96/170.** ZIP 1.377.303 byte; pack 1.458.669 byte MD5 55304d18e3f62a6c51b3001033a96138, 364,58 giây; manifest 43/43. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–89 từ, tóm tắt 89 từ.
+- KTPL11_B10 JSON: **ĐẠT phần chữ, chờ pack.** JSON 13.237 byte MD5 e2c586fb7fcf293eb14e8e35d219708e khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 87–90 từ, tóm tắt 89 từ; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 96/170 (+ JSON bài 97 chờ pack), Mây 83/176, Nắng 82/172, Mưa 80/166. Tổng hoàn chỉnh 531/848. Sao nộp pack KTPL11_B10 khi sinh xong rồi làm tiếp bài kế theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
