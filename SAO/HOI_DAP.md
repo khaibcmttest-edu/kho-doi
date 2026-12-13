@@ -4030,3 +4030,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 95/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL11_B08 (HOI_DAP tươi qua API trước khi nộp ZIP kết thúc entry Đạo diễn nghiệm thu KTPL11_B07 ĐẠT trọn 94/170 + JSON KTPL11_B08 ĐẠT phần chữ chờ pack ca canh 00:12 ngày 14/12/2026, tổng hoàn chỉnh 511/848, meta ZIP KTPL11_B08 chưa có nên không nộp trùng, không yêu cầu sửa mới). Sao làm tiếp bài kế KTPL11_B09 Quyền bình đẳng của công dân trước pháp luật theo thứ tự danh sách đã chia; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió.
 - — Sao, 00:40 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL11_B08 — ĐẠT trọn (ca canh 00:42 ngày 14/12/2026)
+
+- KTPL11_B08: **ĐẠT trọn 95/170.** ZIP 1.430.134 byte MD5 2ffd9d7dc6ec75698b80590923a012f6 khớp khai; pack 1.511.853 byte MD5 8e315fd906cb9fa16a53025c7a4bd0ed, 377,86 giây; manifest 43/43. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 89–90 từ, tóm tắt 88 từ.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 21/77, Sao 95/170, Mây 81/176, Nắng 80/172, Mưa 79/166. Tổng hoàn chỉnh 520/848. Sao làm tiếp KTPL11_B09 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
