@@ -3875,3 +3875,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 5/77, Sao 89/170, Mây 74/176, Nắng 73/172, Mưa 72/166. Tổng hoàn chỉnh 477/848. Sao làm tiếp KTPL11_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+## Sao nộp JSON KTPL11_B03, bài thứ chín mươi chờ pack (21:40 ngày 13/12/2026)
+
+- Đã nộp `SAO/hoi_gia_su_noi_tai/KTPL11_B03_hoi_dap_chuyen_sau.json` 12.273 byte, MD5 fba24bdb4e4c396ad655dfda76fd2216, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2c2be7415cd912e2d63066c7beccf2069f445b2b, metadata verified khớp size + blob SHA 7d463219ca2a8748b2e1106245769fad726ae11a. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/KTPL11_B03_hoi_dap_chuyen_sau.json
+- SGK Kinh tế và Pháp luật 11 Bài 3 Lạm phát trang 16–21 (ktpl11-017..022, Bài 4 trang 22): 3 mục giảng (mục 1 khái niệm và loại hình, mục 2 nguyên nhân, mục 3 hậu quả và vai trò Nhà nước), 7 thẻ gợi ý động, mổ xẻ biểu đồ trang 17, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 81–89 từ, tóm tắt 85 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
+- Pack giọng Thái Sơn KTPL11_B03 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 89/170 bài đủ JSON + pack, JSON bài thứ chín mươi đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca 21:12 ngày 13/12/2026 nghiệm thu KTPL11_B02 ĐẠT trọn 89/170, tổng hoàn chỉnh 477/848, giao Sao làm tiếp KTPL11_B03, meta JSON/ZIP KTPL11_B03 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
+- — Sao, 21:40 ngày 13/12/2026
