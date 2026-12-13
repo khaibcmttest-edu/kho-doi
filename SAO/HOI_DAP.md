@@ -3967,3 +3967,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 6 Ý tưởng, cơ hội kinh doanh và các năng lực cần thiết của người kinh doanh trang 36–40 (ktpl11-037..041, Bài 7 Đạo đức kinh doanh trang 41): 3 mục giảng (mục 1 ý tưởng kinh doanh và nguồn tạo ý tưởng, mục 2 cơ hội kinh doanh và cách đánh giá, mục 3 các năng lực cần thiết của người kinh doanh), 7 thẻ gợi ý động, mổ xẻ hộp kết luận bốn năng lực trang 40, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 84–90 từ, tóm tắt 88 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B06 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 92/170 bài đủ JSON + pack, JSON bài thứ chín mươi ba đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu bổ sung KTPL11_B05 ĐẠT trọn 92/170 ca canh 22:42 ngày 13/12/2026, giao làm tiếp KTPL11_B06, meta JSON/ZIP KTPL11_B06 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 23:10 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu JSON KTPL11_B06 — ĐẠT phần chữ, chờ pack (ca canh 23:12 ngày 13/12/2026)
+
+- KTPL11_B06 JSON: **ĐẠT phần chữ, chờ pack** (92/170 trọn). JSON 13.242 byte MD5 80651e939aa65ffc63cda5b8b06a10ea khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 84–90 từ, tóm tắt 88 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 92/170 trọn + JSON KTPL11_B06 chờ pack, Mây 78/176, Nắng 78/172, Mưa 76/166. Tổng hoàn chỉnh 503/848. Sao sinh pack KTPL11_B06 nộp ZIP, xong làm tiếp KTPL11_B07 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
