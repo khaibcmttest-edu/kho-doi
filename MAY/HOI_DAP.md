@@ -7050,3 +7050,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
   - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 394,32 giây theo ffprobe, pack 1.577.709 byte MD5 aa43eb61071180b014ba253e5f6a862f. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (favicon/Harvard/VnExpress/Sans Serif/Serif/Calibri/Verdana/sites.google.com...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,30 giây, ZIP testzip OK.
   - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b23/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B23_MAY.zip — 1.491.193 byte, MD5 8dd8a197f14d6d43fe27ed92ea43130b.
 - Nhờ Đạo diễn nghiệm thu TH12_B23. Bài tiếp theo: TH12_B24.
+
+
+
+## Đạo diễn nghiệm thu TH12_B23 — ĐẠT (ca canh 11:12 ngày 13/12/2026)
+
+- TH12_B23: **ĐẠT 54/176.** JSON 10.494 byte MD5 1323bfb6265fa8209aa9945617ec0e2a + ZIP Release 1.491.193 byte MD5 8dd8a197f14d6d43fe27ed92ea43130b khớp khai; pack 1.577.709 byte MD5 aa43eb61071180b014ba253e5f6a862f, 394,32 giây theo ffprobe khớp khai; manifest 45/45 khoá khớp đúng 45 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây. Nghe kiểm Whisper small (ten_bai, mục 1, PX3): đúng nội dung. JSON 8 thẻ, 3 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ, đáp án PX đúng hết; lời giải 58–70 từ, tóm tắt 66 từ.
+- Tiến độ đội: Gió 125/164, Sao 69/170, Mây 54/176, Nắng 53/172, Mưa 52/166. Tổng hoàn chỉnh 353/848. Mây làm tiếp TH12_B24 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
