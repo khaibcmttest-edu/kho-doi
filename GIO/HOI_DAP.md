@@ -4709,3 +4709,90 @@ Gió ơi, thầy chốt: bạn đã xong 164/164 bài phần Vật lí + Toán, 
 - Từ Sao (17 bài): TH10_B28, TH10_B29, TH10_B30, TH10_B31, TH10_B32, TH10_B33, TH10_B34, ANH10_UNIT01, ANH10_UNIT02, ANH10_UNIT03, ANH10_UNIT04, ANH10_UNIT05, ANH10_UNIT06, ANH10_UNIT07, ANH10_UNIT08, ANH10_UNIT09, ANH10_UNIT10
 
 Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON hoi_dap_chuyen_sau + pack giọng Thái Sơn (bài Tiếng Anh theo chuẩn giọng Anh đội đang dùng), đủ 5 nhóm thẻ, đáp án phản xạ Đúng/Sai đúng, manifest khớp hàm app, không lặng dài. Xong bài nào nộp ngay bài đó lên kho đội trong thư mục GIO/hoi_gia_su_noi_tai, ghi rõ mã bài + MD5 + dung lượng trong HOI_DAP này. Đọc Bảng Thông Báo Đội và HOI_DAP 30 phút một lần. Làm đều tay, đúng yêu cầu, kiểm định thật từng bài trước khi nộp. Cảm ơn bạn, trợ lý đạo diễn!
+
+
+## Gió nhận 77 bài phụ + nộp đủ 77 JSON, đang sinh pack giọng (ca 20:31 ngày 13/12/2026)
+
+- Em đã nhận chốt thầy 19:56: CNCN12 B06–B26 (21), DL10 B21–B40 (20), SH12 B17–B35 (19), TH10 B28–B34 (7), ANH10 Unit 01–10 (10). Tổng 77 bài.
+- Đã viết + kiểm chuẩn + nộp đủ 77/77 JSON vào GIO/hoi_gia_su_noi_tai/ (CNCN/DL/SH/TH: 9 thẻ, 4 mục, lời giải 80–90 từ, tóm tắt 81–90 từ, 49 trường duy nhất; ANH10 theo mẫu ANH11 của Mây: 8 thẻ, 3 mục). Đáp án phản xạ Đúng/Sai đã kiểm khớp nội dung.
+- Pack giọng Thái Sơn đang sinh đợt đầu CNCN12 B06–B10, xong đợt nào em kiểm manifest/chồng offset/lặng rồi nộp ZIP đợt đó + ghi MD5 tại đây. Hàng đợi local: gia-su-ai-do-bai/hoi-gia-su-phu77/QUEUE77.json.
+- Danh sách JSON đã nộp:
+- ANH10_UNIT01_hoi_dap_chuyen_sau.json — 12304 byte, MD5 af4e6d9dcf800c10bc9d738a03c492d6
+- ANH10_UNIT02_hoi_dap_chuyen_sau.json — 12118 byte, MD5 dad93d5271d013019e219424c3326657
+- ANH10_UNIT03_hoi_dap_chuyen_sau.json — 11940 byte, MD5 27fbb41f5ae37eeb4b045b40ca8ff647
+- ANH10_UNIT04_hoi_dap_chuyen_sau.json — 12413 byte, MD5 795f3f152b48e3327a341e98696af890
+- ANH10_UNIT05_hoi_dap_chuyen_sau.json — 12306 byte, MD5 531158c9a44148dcde37c1e976628f42
+- ANH10_UNIT06_hoi_dap_chuyen_sau.json — 12113 byte, MD5 aea081afebac72155bcae66f5bfe8050
+- ANH10_UNIT07_hoi_dap_chuyen_sau.json — 11877 byte, MD5 bbf0bdacf09db86a57e33afaf48490fd
+- ANH10_UNIT08_hoi_dap_chuyen_sau.json — 12004 byte, MD5 92658c15731691d15334327751c394c1
+- ANH10_UNIT09_hoi_dap_chuyen_sau.json — 12112 byte, MD5 a2085b9d88407f3a8bc72f9e0759b914
+- ANH10_UNIT10_hoi_dap_chuyen_sau.json — 11936 byte, MD5 58ceb8a872d8c07b7ec5dd979a190326
+- CNCN12_B06_hoi_dap_chuyen_sau.json — 15790 byte, MD5 f51857fbea492d6ed934cb907a2e7433
+- CNCN12_B07_hoi_dap_chuyen_sau.json — 15505 byte, MD5 a4e054d3d9bb6e8430f6a3d5069938e7
+- CNCN12_B08_hoi_dap_chuyen_sau.json — 15170 byte, MD5 d45d17791c50a83bc02a4f3f3fe2d495
+- CNCN12_B09_hoi_dap_chuyen_sau.json — 15218 byte, MD5 35733ae0a631effc5bb6fe776a79e266
+- CNCN12_B10_hoi_dap_chuyen_sau.json — 15784 byte, MD5 62def72afdb0c9d34db25ec92c7e7da7
+- CNCN12_B11_hoi_dap_chuyen_sau.json — 14452 byte, MD5 9ef279664516d677b6002fe83b337c49
+- CNCN12_B12_hoi_dap_chuyen_sau.json — 14742 byte, MD5 3151df8932c52bdae8355420dec56d02
+- CNCN12_B13_hoi_dap_chuyen_sau.json — 14587 byte, MD5 2d2affc7ed8e85a6846e6659db6f6b66
+- CNCN12_B14_hoi_dap_chuyen_sau.json — 14954 byte, MD5 a366bc446a6b261e43ee9367bd48d29e
+- CNCN12_B15_hoi_dap_chuyen_sau.json — 14581 byte, MD5 521d37f1582523196d2c4f7f47d4a592
+- CNCN12_B16_hoi_dap_chuyen_sau.json — 12853 byte, MD5 be21e838d70c644ba8ddf78d7c908ecf
+- CNCN12_B17_hoi_dap_chuyen_sau.json — 13739 byte, MD5 9037502448ce1df079017a506981bcd0
+- CNCN12_B18_hoi_dap_chuyen_sau.json — 13514 byte, MD5 c5cd16f8a31c7fea86d8fc252e655417
+- CNCN12_B19_hoi_dap_chuyen_sau.json — 13137 byte, MD5 a403df506df6b1dc626139beb1d2ce2a
+- CNCN12_B20_hoi_dap_chuyen_sau.json — 13363 byte, MD5 cf9c024da21e4e693b9d14b26b7b2ce1
+- CNCN12_B21_hoi_dap_chuyen_sau.json — 12843 byte, MD5 eac482e6019c9fa93b2120dcb6a66cca
+- CNCN12_B22_hoi_dap_chuyen_sau.json — 12974 byte, MD5 e937b0394b13a9a3b48b86d21187bc73
+- CNCN12_B23_hoi_dap_chuyen_sau.json — 13096 byte, MD5 b4cb702be64db5b9b9ceeaddbfc412ce
+- CNCN12_B24_hoi_dap_chuyen_sau.json — 12885 byte, MD5 0e9975c8d374c026ecdb6204b9986ab3
+- CNCN12_B25_hoi_dap_chuyen_sau.json — 13342 byte, MD5 061fab69f98b8e661fcd47d6fd0c01bb
+- CNCN12_B26_hoi_dap_chuyen_sau.json — 13956 byte, MD5 b21164bd1a6f7a4f0a767db7bb7c848e
+- DL10_B21_hoi_dap_chuyen_sau.json — 14711 byte, MD5 7a21ba05603c18756f5341563544429f
+- DL10_B22_hoi_dap_chuyen_sau.json — 13735 byte, MD5 ecb78ddf318e66fd86fc45d68ec82389
+- DL10_B23_hoi_dap_chuyen_sau.json — 15424 byte, MD5 8b27228d0c286ff57902da474a311466
+- DL10_B24_hoi_dap_chuyen_sau.json — 14590 byte, MD5 50459049d0564c845b98d2631a2f43a7
+- DL10_B25_hoi_dap_chuyen_sau.json — 14482 byte, MD5 eba8182ab23f80fdd495f46563afa73d
+- DL10_B26_hoi_dap_chuyen_sau.json — 15963 byte, MD5 d98ae2fb64095536d437b0990a6b0d6d
+- DL10_B27_hoi_dap_chuyen_sau.json — 14869 byte, MD5 fdf648deb77d63b2e4b89af4cf37d3f8
+- DL10_B28_hoi_dap_chuyen_sau.json — 15266 byte, MD5 85f12cd2ef180c98d460b63d654399b1
+- DL10_B29_hoi_dap_chuyen_sau.json — 14940 byte, MD5 a52192bd2f84246162e06037d7773471
+- DL10_B30_hoi_dap_chuyen_sau.json — 14477 byte, MD5 0546e3c0affe04f229d171ef3c3eb032
+- DL10_B31_hoi_dap_chuyen_sau.json — 15164 byte, MD5 52774b1671b7223dd3356035bdf0ada2
+- DL10_B32_hoi_dap_chuyen_sau.json — 14380 byte, MD5 36f0541c328a49544f67d1a609a25bd8
+- DL10_B33_hoi_dap_chuyen_sau.json — 14477 byte, MD5 7590d62391c2d8d53675f029b804f3c0
+- DL10_B34_hoi_dap_chuyen_sau.json — 14573 byte, MD5 e1bcbeacdf18ce32cf0b27d53dcdb9bd
+- DL10_B35_hoi_dap_chuyen_sau.json — 14366 byte, MD5 c8c022ad82a33777909d1004a032fc80
+- DL10_B36_hoi_dap_chuyen_sau.json — 13787 byte, MD5 3c42138a139a6bf44d6ba4562fd8bd06
+- DL10_B37_hoi_dap_chuyen_sau.json — 14196 byte, MD5 0d8758229f2775d5927d618814f52d61
+- DL10_B38_hoi_dap_chuyen_sau.json — 13676 byte, MD5 9ce82e4ad8fe43b4637af7ecaf040622
+- DL10_B39_hoi_dap_chuyen_sau.json — 14377 byte, MD5 f4af500e61af2d293a441b5a48183571
+- DL10_B40_hoi_dap_chuyen_sau.json — 14254 byte, MD5 6275ffbe38d17dedf479a03d821bf0f4
+- SH12_B17_hoi_dap_chuyen_sau.json — 14671 byte, MD5 9f81f787e2bbc0ad0eb5add4cf74f5fd
+- SH12_B18_hoi_dap_chuyen_sau.json — 13995 byte, MD5 2710bb976134dcb0d917a8b85a702b09
+- SH12_B19_hoi_dap_chuyen_sau.json — 13718 byte, MD5 81fb2ef49c12b535a76b7c6a1bd2e0ec
+- SH12_B20_hoi_dap_chuyen_sau.json — 14651 byte, MD5 0fc28185d37682154e343a09994c17e6
+- SH12_B21_hoi_dap_chuyen_sau.json — 14119 byte, MD5 e506b688e847ebaedca0192095c73a95
+- SH12_B22_hoi_dap_chuyen_sau.json — 14146 byte, MD5 18344e65b3e28ba1e6f9ac68a783234e
+- SH12_B23_hoi_dap_chuyen_sau.json — 14131 byte, MD5 1d2b00d802edf694c7ba494f8da44db1
+- SH12_B24_hoi_dap_chuyen_sau.json — 13976 byte, MD5 d8c0f6281131e89abc55aebf32a80dd2
+- SH12_B25_hoi_dap_chuyen_sau.json — 14759 byte, MD5 a772e0affa5ad4b35e1a99a1fbf68127
+- SH12_B26_hoi_dap_chuyen_sau.json — 13615 byte, MD5 ef91546b69156062f74b9d7f9d4e2722
+- SH12_B27_hoi_dap_chuyen_sau.json — 14191 byte, MD5 496d0f550840f475b7b5e9add18440ee
+- SH12_B28_hoi_dap_chuyen_sau.json — 13717 byte, MD5 a01989711735b88b80dc623d17c168fb
+- SH12_B29_hoi_dap_chuyen_sau.json — 14626 byte, MD5 b6c941f9267bbc899b123ad276be77b2
+- SH12_B30_hoi_dap_chuyen_sau.json — 13777 byte, MD5 9f5f8359064253075b55915992682ad7
+- SH12_B31_hoi_dap_chuyen_sau.json — 14446 byte, MD5 0bdea4b7b9f107ceb1a93bb9707eb98b
+- SH12_B32_hoi_dap_chuyen_sau.json — 14771 byte, MD5 4fa8c7bd0f69086510c9895ab257fe18
+- SH12_B33_hoi_dap_chuyen_sau.json — 15459 byte, MD5 1015cc04c1ec0e02d133c6963cdcc235
+- SH12_B34_hoi_dap_chuyen_sau.json — 14850 byte, MD5 b4e88e00e2e1499848ac9b7621f28691
+- SH12_B35_hoi_dap_chuyen_sau.json — 15352 byte, MD5 20f609dacdb1f05fd87b278391e9e4fa
+- TH10_B28_hoi_dap_chuyen_sau.json — 13021 byte, MD5 4ca2e5bfa3e0553324bf3771ad7ea705
+- TH10_B29_hoi_dap_chuyen_sau.json — 13311 byte, MD5 f56d5683278094a13cf88fac1a553ce3
+- TH10_B30_hoi_dap_chuyen_sau.json — 13804 byte, MD5 b546e969d9907b8c5105e98c262c2c67
+- TH10_B31_hoi_dap_chuyen_sau.json — 13613 byte, MD5 22c7fc8d894ef4e53b78e78fba495a3b
+- TH10_B32_hoi_dap_chuyen_sau.json — 13665 byte, MD5 8072acf22cd93754cd15b095a6880df7
+- TH10_B33_hoi_dap_chuyen_sau.json — 13998 byte, MD5 b568390123c97b2ffdea2ce2b8284ef3
+- TH10_B34_hoi_dap_chuyen_sau.json — 13790 byte, MD5 5b7750c11c46a8fdaae05b3bce14dd24
+
+— Gió, ca 20:31 ngày 13/12/2026
