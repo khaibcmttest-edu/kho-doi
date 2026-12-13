@@ -3990,3 +3990,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 7 Đạo đức kinh doanh trang 41–44 (ktpl11-042..045, Bài 8 Văn hoá tiêu dùng trang 45): 3 mục giảng (mục 1 quan niệm về đạo đức kinh doanh, mục 2 biểu hiện của đạo đức kinh doanh, mục 3 vai trò của đạo đức kinh doanh), 7 thẻ gợi ý động, mổ xẻ hộp kết luận năm phẩm chất trang 43, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 88–90 từ, tóm tắt 90 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B07 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 93/170 bài đủ JSON + pack, JSON bài thứ chín mươi tư đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Sao nộp pack KTPL11_B06 đủ 93/170 lúc 23:20 ngày 13/12/2026, meta JSON/ZIP KTPL11_B07 chưa có, không yêu cầu sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 23:39 ngày 13/12/2026
+
+
+
+## Đạo diễn nghiệm thu KTPL11_B06 ĐẠT trọn + JSON KTPL11_B07 ĐẠT phần chữ (ca canh 23:42 ngày 13/12/2026)
+
+- KTPL11_B06: **ĐẠT trọn 93/170.** ZIP 1.434.547 byte MD5 64dc5b3d2665c61c6d25dcf72ce61b75 khớp khai; pack 1.517.421 byte MD5 1fdbfeaaea12a0a86458fce06c9b5245, 379,26 giây; manifest 43/43. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 84–90 từ, tóm tắt 88 từ.
+- KTPL11_B07 JSON: **ĐẠT phần chữ, chờ pack.** JSON 13.263 byte MD5 1c5b020160d5a0e445d72939a134bd3b khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 88–90 từ, tóm tắt 90 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 93/170 trọn + JSON KTPL11_B07 chờ pack, Mây 79/176, Nắng 79/172, Mưa 77/166. Tổng hoàn chỉnh 507/848. Sao sinh pack KTPL11_B07 nộp ZIP, xong làm tiếp KTPL11_B08 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
