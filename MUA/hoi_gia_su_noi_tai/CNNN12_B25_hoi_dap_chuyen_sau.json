@@ -1,0 +1,562 @@
+{
+ "ma_bai": "CNNN12_B25",
+ "ten_bai": "Bài 25: Ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản",
+ "tom_tat_sgk": "Bài hai mươi lăm dạy em ứng dụng công nghệ sinh học trong phòng, trị bệnh thuỷ sản: chẩn đoán sớm bằng kĩ thuật P C R và kít chẩn đoán nhanh, sản xuất vắc-xin phòng bệnh, chế phẩm vi sinh và chế phẩm thảo dược. Em sẽ nắm các bước phát hiện vi-rút gây bệnh đốm trắng trên tôm, cách làm chế phẩm ba-xi-lút và men tỏi giàu a-li-xin, cùng cách dùng các chế phẩm ấy an toàn trong nuôi trồng thuỷ sản ở địa phương em nhé.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mở đầu: Công nghệ sinh học đã được ứng dụng thế nào trong phòng, trị bệnh thuỷ sản (Hình hai mươi lăm chấm một, nhân bản gen đích bằng kĩ thuật P C R)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu của bài này giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chẩn đoán sớm bệnh thuỷ sản bằng kĩ thuật P C R (Hình hai mươi lăm chấm ba, bốn bước phát hiện vi-rút đốm trắng trên tôm)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ chẩn đoán sớm bằng kĩ thuật P C R giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chẩn đoán nhanh bệnh thuỷ sản bằng kít chẩn đoán và một số kĩ thuật khác (ê-li-za, P C R thời gian thực)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ kít chẩn đoán nhanh giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Vắc-xin trong phòng bệnh thuỷ sản (vắc-xin vô hoạt và vắc-xin đê en a)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ vắc-xin phòng bệnh thuỷ sản giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chế phẩm vi sinh ba-xi-lút và chế phẩm thảo dược men tỏi giàu a-li-xin",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ chế phẩm vi sinh và chế phẩm thảo dược giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Luyện tập và Vận dụng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập và vận dụng của bài này giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi lăm chấm một: Nhân bản gen đích của tác nhân gây bệnh bằng kĩ thuật P C R (Mở đầu, trang một trăm hai mươi tám)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi lăm chấm một về nhân bản gen đích giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi lăm chấm ba: Các bước phát hiện vi-rút gây bệnh đốm trắng trên tôm bằng kĩ thuật P C R (trang một trăm hai mươi chín)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi lăm chấm ba về phát hiện vi-rút đốm trắng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích hình minh hoạ: Kít chẩn đoán nhanh bệnh thuỷ sản (sáu bước, đọc kết quả sau mười lăm phút)",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình minh hoạ kít chẩn đoán nhanh giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình hai mươi lăm chấm tám: Các bước tạo chế phẩm men tỏi giàu a-li-xin phòng, trị bệnh thuỷ sản (trang một trăm ba mươi hai)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình hai mươi lăm chấm tám về men tỏi giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Mở đầu: Công nghệ sinh học đã được ứng dụng thế nào trong phòng, trị bệnh thuỷ sản (Hình hai mươi lăm chấm một)",
+    "loi_giai_thich_thai_son": "Thầy mở đầu bài hai mươi lăm nhé. Hình hai mươi lăm chấm một chụp máy P C R nhân bản gen đích của tác nhân gây bệnh. Công nghệ sinh học giúp kiểm dịch đàn thuỷ sản bố mẹ và đàn giống trước khi thả nuôi, theo dõi sức khoẻ trong quá trình nuôi để phát hiện tác nhân gây bệnh. Nhân bản gen đích khuếch đại đê en a của tác nhân gây bệnh, giúp chẩn đoán nhanh và chính xác dù mầm bệnh rất ít, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "mở đầu",
+     "Hình 25.1",
+     "nhân bản gene đích",
+     "PCR",
+     "kỹ thuật PCR",
+     "tác nhân gây bệnh",
+     "kiểm dịch",
+     "đàn thuỷ sản bố mẹ",
+     "đàn giống",
+     "thả nuôi",
+     "theo dõi sức khoẻ",
+     "phát hiện sớm",
+     "khuếch đại DNA",
+     "chẩn đoán nhanh",
+     "chính xác",
+     "tr.128"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Chẩn đoán sớm bệnh thuỷ sản bằng kĩ thuật P C R (Hình hai mươi lăm chấm ba)",
+    "loi_giai_thich_thai_son": "Thầy giảng chẩn đoán sớm bằng kĩ thuật P C R nhé. Hình hai mươi lăm chấm ba gồm bốn bước phát hiện vi-rút gây bệnh đốm trắng trên tôm: thu mẫu tôm, tách chiết đê en a tổng số, nhân bản đoạn gen đặc hiệu bằng phản ứng P C R, rồi điện di kiểm tra sản phẩm P C R. Kĩ thuật này phát hiện mầm bệnh ngay ở mật độ thấp, giai đoạn nhiễm nhẹ, có độ nhạy và chính xác rất cao, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "chẩn đoán sớm",
+     "kỹ thuật PCR",
+     "Hình 25.3",
+     "virus gây bệnh đốm trắng",
+     "tôm",
+     "thu mẫu tôm",
+     "tách chiết DNA tổng số",
+     "nhân bản đoạn gene đặc hiệu",
+     "phản ứng PCR",
+     "điện di",
+     "kiểm tra sản phẩm PCR",
+     "mật độ thấp",
+     "giai đoạn nhiễm nhẹ",
+     "độ nhạy",
+     "chính xác",
+     "tr.129"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Chẩn đoán nhanh bệnh thuỷ sản bằng kít chẩn đoán và một số kĩ thuật khác",
+    "loi_giai_thich_thai_son": "Thầy giảng kít chẩn đoán nhanh nhé. Kít chẩn đoán gồm sáu bước: thu mẫu thuỷ sản, bổ sung dung dịch đệm, nghiền mẫu, hút mẫu dịch, cho mẫu vào kít tét nhanh, rồi đọc kết quả sau mười lăm phút: dương tính hay âm tính. Kít cho kết quả nhanh tại ao nuôi nên người nuôi xử lí kịp thời. Kết nối trang một trăm ba mươi còn giới thiệu kĩ thuật ê-li-za, P C R thời gian thực, kĩ thuật gen và sinh học phân tử, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "kít chẩn đoán",
+     "kit chẩn đoán nhanh",
+     "kit test nhanh",
+     "sáu bước",
+     "thu mẫu thuỷ sản",
+     "dung dịch đệm",
+     "nghiền mẫu",
+     "hút mẫu dịch",
+     "đọc kết quả sau 15 phút",
+     "dương tính",
+     "âm tính",
+     "ao nuôi",
+     "xử lí kịp thời",
+     "Kết nối năng lực",
+     "ELISA",
+     "Real-time PCR",
+     "kỹ thuật gen",
+     "sinh học phân tử",
+     "tr.130"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Vắc-xin trong phòng bệnh thuỷ sản (vắc-xin vô hoạt và vắc-xin đê en a)",
+    "loi_giai_thich_thai_son": "Thầy giảng vắc-xin phòng bệnh thuỷ sản nhé. Vắc-xin vô hoạt được dùng phổ biến nhưng chi phí sản xuất cao, thời gian bảo hộ ngắn nên phải nhắc lại thường xuyên. Nhờ công nghệ sinh học, vắc-xin đê en a ra đời với tính ổn định cao, chi phí thấp hơn, không chứa tác nhân gây bệnh nên an toàn cao hơn. Sơ đồ làm vắc-xin đê en a có bảy bước, từ phân lập mầm bệnh, gắn gen vào plát-mít, đến tiêm cho cá, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "vắc-xin",
+     "vaccine",
+     "vắc-xin vô hoạt",
+     "vắc-xin DNA",
+     "DNA vaccine",
+     "chi phí sản xuất cao",
+     "thời gian bảo hộ ngắn",
+     "nhắc lại",
+     "tính ổn định cao",
+     "không chứa tác nhân gây bệnh",
+     "an toàn",
+     "plasmid",
+     "phân lập mầm bệnh",
+     "gene mã hoá kháng nguyên",
+     "ngâm",
+     "cho ăn",
+     "tiêm",
+     "tr.131"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Chế phẩm vi sinh ba-xi-lút và chế phẩm thảo dược men tỏi giàu a-li-xin",
+    "loi_giai_thich_thai_son": "Thầy giảng chế phẩm vi sinh và thảo dược nhé. Chế phẩm ba-xi-lút làm qua bốn bước: phân lập, tuyển chọn chủng có ích; nuôi cấy và nhân sinh khối trong môi trường dinh dưỡng nu-tri-ên brót ở pê hát bảy đến bảy phẩy năm, nhiệt độ ba mươi đến ba mươi lăm độ C; phối trộn sinh khối với cơ chất; đóng gói, bảo quản và sử dụng. Chế phẩm men tỏi giàu a-li-xin trộn tỏi tươi xay nhuyễn với đường, dấm ăn và nước sạch, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "chế phẩm vi sinh",
+     "Bacillus sp.",
+     "Hình 25.7",
+     "phân lập",
+     "tuyển chọn chủng",
+     "nuôi cấy",
+     "nhân sinh khối",
+     "Nutrient Broth",
+     "pH 7-7,5",
+     "30-35 °C",
+     "phối trộn",
+     "cơ chất",
+     "maltodextrin",
+     "lactose",
+     "tinh bột bắp",
+     "đóng gói",
+     "bảo quản",
+     "chế phẩm thảo dược",
+     "men tỏi",
+     "allicin",
+     "Hình 25.8",
+     "tỏi tươi xay nhuyễn",
+     "đường kính",
+     "mật rỉ đường",
+     "dấm ăn",
+     "nước sạch",
+     "tr.131",
+     "tr.132"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Luyện tập và Vận dụng",
+    "loi_giai_thich_thai_son": "Thầy giảng phần luyện tập và vận dụng của bài hai mươi lăm nhé. Luyện tập trang một trăm ba mươi hai: trình bày các bước chẩn đoán nhanh bệnh thuỷ sản bằng kĩ thuật P C R và kít chẩn đoán; trình bày một số ứng dụng công nghệ sinh học trong phòng và trị bệnh thuỷ sản. Vận dụng: đề xuất một số loại thảo dược có thể sử dụng để sản xuất chế phẩm phòng, trị bệnh thuỷ sản như sả, gừng, nghệ và ổi, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "luyện tập",
+     "vận dụng",
+     "chẩn đoán nhanh",
+     "kỹ thuật PCR",
+     "kít chẩn đoán",
+     "ứng dụng công nghệ sinh học",
+     "phòng bệnh",
+     "trị bệnh",
+     "vắc-xin",
+     "chế phẩm vi sinh",
+     "chế phẩm thảo dược",
+     "đề xuất",
+     "thảo dược",
+     "dịch tỏi lên men",
+     "sả",
+     "gừng",
+     "nghệ",
+     "ổi",
+     "diệp hạ châu",
+     "mật gấu",
+     "chùm ngây",
+     "tr.132"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình hai mươi lăm chấm một: Nhân bản gen đích của tác nhân gây bệnh bằng kĩ thuật P C R (Mở đầu, trang một trăm hai mươi tám)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi lăm chấm một cùng em nhé. Ảnh chụp máy P C R, tay đeo găng đang đặt ống mẫu vào máy để nhân bản gen đích của tác nhân gây bệnh. Hình này đặt ở phần mở đầu trang một trăm hai mươi tám để em nêu vai trò của nhân bản gen đích trong phòng và trị bệnh thuỷ sản. Em nhớ giúp thầy: nhân bản gen đích khuếch đại đê en a, giúp chẩn đoán nhanh và chính xác, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 25.1",
+     "nhân bản gene đích",
+     "PCR",
+     "máy PCR",
+     "ống mẫu",
+     "tác nhân gây bệnh",
+     "khuếch đại DNA",
+     "mở đầu",
+     "chẩn đoán nhanh",
+     "chính xác",
+     "tr.128"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình hai mươi lăm chấm ba: Các bước phát hiện vi-rút gây bệnh đốm trắng trên tôm bằng kĩ thuật P C R (trang một trăm hai mươi chín)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi lăm chấm ba cùng em nhé. Sơ đồ vẽ tôm, đoạn đê en a, nhiều đoạn đê en a nhân bản và bản điện di có vạch sáng, minh hoạ bốn bước phát hiện vi-rút gây bệnh đốm trắng trên tôm bằng kĩ thuật P C R. Bốn bước là thu mẫu tôm, tách chiết đê en a tổng số, nhân bản đoạn gen đặc hiệu bằng phản ứng P C R, rồi điện di kiểm tra sản phẩm P C R, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 25.3",
+     "virus gây bệnh đốm trắng",
+     "tôm",
+     "DNA",
+     "nhân bản",
+     "điện di",
+     "vạch sáng",
+     "thu mẫu tôm",
+     "tách chiết DNA tổng số",
+     "nhân bản đoạn gene đặc hiệu",
+     "phản ứng PCR",
+     "kiểm tra sản phẩm PCR",
+     "tr.129"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình minh hoạ: Kít chẩn đoán nhanh bệnh thuỷ sản (sáu bước, đọc kết quả sau mười lăm phút)",
+    "loi_giai_thich_thai_son": "Thầy đọc hình minh hoạ kít chẩn đoán nhanh cùng em nhé. Sơ đồ vẽ sáu bước: thu mẫu thuỷ sản, bổ sung dung dịch đệm, nghiền mẫu, hút mẫu dịch, cho mẫu vào kít tét nhanh, rồi đọc kết quả sau mười lăm phút. Bên phải sơ đồ vẽ hai kết quả mẫu: dương tính và âm tính để em đối chiếu khi đọc kít. Em nhớ giúp thầy: kít cho kết quả nhanh tại ao nuôi, để xử lí kịp thời, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "kít chẩn đoán nhanh",
+     "kit test nhanh",
+     "sáu bước",
+     "thu mẫu thuỷ sản",
+     "dung dịch đệm",
+     "nghiền mẫu",
+     "hút mẫu dịch",
+     "đọc kết quả sau 15 phút",
+     "dương tính",
+     "âm tính",
+     "ao nuôi",
+     "xử lí kịp thời",
+     "tr.129",
+     "tr.132"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình hai mươi lăm chấm tám: Các bước tạo chế phẩm men tỏi giàu a-li-xin phòng, trị bệnh thuỷ sản (trang một trăm ba mươi hai)",
+    "loi_giai_thich_thai_son": "Thầy đọc Hình hai mươi lăm chấm tám cùng em nhé. Sơ đồ vẽ bốn thành phần trên cùng là tỏi tươi xay nhuyễn, đường kính hoặc mật rỉ đường, dấm ăn và nước sạch, rồi trộn đều thành hỗn hợp với tỉ lệ mười, một, một, mười sáu trong thùng chứa. Hỗn hợp ủ lên men khoảng mười đến mười lăm ngày nếu mùa hè, khoảng hai mươi lăm đến ba mươi ngày nếu mùa đông, rồi đóng gói, bảo quản và sử dụng, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "Hình 25.8",
+     "men tỏi",
+     "allicin",
+     "tỏi tươi xay nhuyễn",
+     "đường kính",
+     "mật rỉ đường",
+     "dấm ăn",
+     "nước sạch",
+     "tỉ lệ 10:1:1:16",
+     "trộn đều",
+     "thùng chứa",
+     "ủ lên men",
+     "10-15 ngày",
+     "mùa hè",
+     "25-30 ngày",
+     "mùa đông",
+     "dịch tỏi lên men",
+     "đóng gói",
+     "bảo quản",
+     "tr.132"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy một nhé. Nhiều bạn nhầm số bước của hai cách chẩn đoán nhanh khi làm bài. Em nhớ chắc: kĩ thuật P C R có bốn bước là thu mẫu, tách chiết đê en a tổng số, nhân bản đoạn gen đặc hiệu, rồi điện di kiểm tra sản phẩm. Kít chẩn đoán nhanh có sáu bước, từ thu mẫu, bổ sung dung dịch đệm, nghiền mẫu, hút mẫu dịch, cho mẫu vào kít, đến đọc kết quả sau mười lăm phút, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy số bước",
+     "chẩn đoán nhanh",
+     "kỹ thuật PCR",
+     "bốn bước",
+     "thu mẫu",
+     "tách chiết DNA tổng số",
+     "nhân bản đoạn gene đặc hiệu",
+     "điện di",
+     "kít chẩn đoán nhanh",
+     "sáu bước",
+     "dung dịch đệm",
+     "nghiền mẫu",
+     "hút mẫu dịch",
+     "đọc kết quả sau 15 phút",
+     "tr.129",
+     "tr.132"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy hai nhé. Nhiều bạn tưởng vắc-xin đê en a chứa tác nhân gây bệnh nên kém an toàn khi làm bài. Em nhớ chắc: vắc-xin đê en a không chứa tác nhân gây bệnh, tính ổn định cao, chi phí sản xuất thấp hơn vắc-xin vô hoạt nên an toàn cao hơn. Ngược lại, vắc-xin vô hoạt trong nuôi trồng thuỷ sản có chi phí sản xuất cao, thời gian bảo hộ ngắn nên phải nhắc lại thường xuyên, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy vắc-xin",
+     "vắc-xin DNA",
+     "vắc-xin vô hoạt",
+     "không chứa tác nhân gây bệnh",
+     "tính ổn định cao",
+     "chi phí sản xuất thấp",
+     "an toàn",
+     "chi phí sản xuất cao",
+     "thời gian bảo hộ ngắn",
+     "nhắc lại",
+     "tr.131"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy nhắc bẫy ba nhé. Nhiều bạn đảo ngược thời gian ủ men tỏi theo mùa khi làm bài. Em nhớ chắc: dịch tỏi lên men ủ khoảng mười đến mười lăm ngày nếu mùa hè, khoảng hai mươi lăm đến ba mươi ngày nếu mùa đông, với tỉ lệ mười, một, một, mười sáu. Chế phẩm ba-xi-lút nuôi cấy trong môi trường dinh dưỡng nu-tri-ên brót ở pê hát bảy đến bảy phẩy năm, nhiệt độ ba mươi đến ba mươi lăm độ C, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy thời gian ủ",
+     "men tỏi",
+     "ủ lên men",
+     "10-15 ngày",
+     "mùa hè",
+     "25-30 ngày",
+     "mùa đông",
+     "tỉ lệ 10:1:1:16",
+     "Bacillus sp.",
+     "Nutrient Broth",
+     "pH 7-7,5",
+     "30-35 °C",
+     "tr.131",
+     "tr.132"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ phòng bệnh thuỷ sản ở Mang Thít nhé. Dọc sông Cổ Chiên và sông Hậu, nhiều hộ nuôi tôm, cá tra, cá rô phi thường dùng kít chẩn đoán nhanh để kiểm tra tôm giống trước khi thả nuôi, phát hiện sớm mầm bệnh để xử lí kịp thời thay vì đợi tôm, cá có dấu hiệu bệnh. Nhiều hộ còn trộn dịch tỏi lên men vào thức ăn cho cá để phòng bệnh, vừa rẻ vừa an toàn, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "địa phương",
+     "Mang Thít",
+     "sông Cổ Chiên",
+     "sông Hậu",
+     "tôm",
+     "cá tra",
+     "cá rô phi",
+     "kít chẩn đoán nhanh",
+     "kiểm tra tôm giống",
+     "thả nuôi",
+     "phát hiện sớm",
+     "xử lí kịp thời",
+     "dịch tỏi lên men",
+     "thức ăn",
+     "phòng bệnh",
+     "vận dụng",
+     "tr.132"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thầy lấy ví dụ chế phẩm vi sinh ở địa phương nhé. Em hãy ra cửa hàng vật tư thuỷ sản gần nhà và hỏi thành phần chế phẩm vi sinh đang bán: vi khuẩn ba-xi-lút, lác-tô-ba-xi-lút, nấm tri-cô-đéc-ma, en-zim prô-te-a-zơ, a-mi-la-zơ, li-pa-zơ, cùng vi-ta-min C, vi-ta-min B một, can-xi và sắt. Vi sinh vật có lợi giúp cân bằng hệ vi sinh đường ruột và tăng cường miễn dịch cho vật nuôi. Em ghi lại thành phần rồi đối chiếu với bài học, em nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "địa phương",
+     "cửa hàng vật tư thuỷ sản",
+     "chế phẩm vi sinh",
+     "Bacillus",
+     "Lactobacillus",
+     "Trichoderma",
+     "Protease",
+     "Amylase",
+     "Lipase",
+     "vitamin C",
+     "vitamin B1",
+     "canxi",
+     "sắt",
+     "vi sinh vật có lợi",
+     "cân bằng hệ vi sinh",
+     "đường ruột",
+     "tăng cường miễn dịch",
+     "Kết nối năng lực",
+     "tr.131"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNNN12_B25_PX1",
+    "nhan_dinh": "Kĩ thuật P C R phát hiện vi-rút gây bệnh đốm trắng trên tôm qua bốn bước: thu mẫu tôm, tách chiết đê en a tổng số, nhân bản đoạn gen đặc hiệu của tác nhân gây bệnh bằng phản ứng P C R, rồi điện di và kiểm tra sản phẩm P C R.",
+    "giai_thich_chuan": "Đúng em nhé. Kĩ thuật P C R phát hiện vi-rút đốm trắng trên tôm qua bốn bước: thu mẫu, tách chiết đê en a tổng số, nhân bản đoạn gen đặc hiệu, rồi điện di kiểm tra sản phẩm, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "kỹ thuật PCR",
+     "virus gây bệnh đốm trắng",
+     "tôm",
+     "bốn bước",
+     "thu mẫu",
+     "tách chiết DNA tổng số",
+     "nhân bản đoạn gene đặc hiệu",
+     "phản ứng PCR",
+     "điện di",
+     "kiểm tra sản phẩm PCR",
+     "Hình 25.3",
+     "tr.129"
+    ]
+   },
+   {
+    "id": "CNNN12_B25_PX2",
+    "nhan_dinh": "Kít chẩn đoán nhanh bệnh thuỷ sản chỉ có bốn bước và cho kết quả ngay lập tức sau khi cho mẫu vào kít.",
+    "giai_thich_chuan": "Sai em nhé. Kít chẩn đoán nhanh có sáu bước: thu mẫu thuỷ sản, bổ sung dung dịch đệm, nghiền mẫu, hút mẫu dịch, cho mẫu dịch vào kít tét nhanh, rồi đọc kết quả sau mười lăm phút, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "kít chẩn đoán nhanh",
+     "kit test nhanh",
+     "sáu bước",
+     "thu mẫu thuỷ sản",
+     "dung dịch đệm",
+     "nghiền mẫu",
+     "hút mẫu dịch",
+     "đọc kết quả sau 15 phút",
+     "tr.132"
+    ]
+   },
+   {
+    "id": "CNNN12_B25_PX3",
+    "nhan_dinh": "Vắc-xin đê en a có tính ổn định cao, chi phí sản xuất thấp hơn vắc-xin vô hoạt, không chứa tác nhân gây bệnh nên an toàn cao hơn vắc-xin truyền thống.",
+    "giai_thich_chuan": "Đúng em nhé. Vắc-xin đê en a là bước đột phá lớn so với vắc-xin truyền thống: tính ổn định cao, chi phí sản xuất thấp hơn vắc-xin vô hoạt, không chứa tác nhân gây bệnh nên an toàn cao hơn, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "vắc-xin DNA",
+     "DNA vaccine",
+     "bước đột phá",
+     "tính ổn định cao",
+     "chi phí sản xuất thấp",
+     "vắc-xin vô hoạt",
+     "không chứa tác nhân gây bệnh",
+     "an toàn",
+     "tr.131"
+    ]
+   },
+   {
+    "id": "CNNN12_B25_PX4",
+    "nhan_dinh": "Vắc-xin vô hoạt có thời gian bảo hộ dài nên người nuôi không cần nhắc lại khi phòng bệnh cho thuỷ sản.",
+    "giai_thich_chuan": "Sai em nhé. Vắc-xin vô hoạt có thời gian bảo hộ ngắn nên phải nhắc lại thường xuyên, dù chi phí sản xuất cao. Em nhớ: vắc-xin đê en a ổn định cao, chi phí thấp hơn và an toàn cao hơn, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "vắc-xin vô hoạt",
+     "thời gian bảo hộ ngắn",
+     "nhắc lại",
+     "chi phí sản xuất cao",
+     "vắc-xin DNA",
+     "ổn định cao",
+     "chi phí thấp",
+     "an toàn",
+     "tr.131"
+    ]
+   },
+   {
+    "id": "CNNN12_B25_PX5",
+    "nhan_dinh": "Chế phẩm ba-xi-lút được sản xuất qua bốn bước: phân lập, tuyển chọn chủng; nuôi cấy và nhân sinh khối trong môi trường dinh dưỡng nu-tri-ên brót ở pê hát bảy đến bảy phẩy năm, nhiệt độ ba mươi đến ba mươi lăm độ C; phối trộn sinh khối với cơ chất; đóng gói, bảo quản và sử dụng.",
+    "giai_thich_chuan": "Đúng em nhé. Chế phẩm ba-xi-lút làm qua bốn bước: phân lập, tuyển chọn chủng có ích; nuôi cấy và nhân sinh khối trong môi trường nu-tri-ên brót; phối trộn sinh khối với cơ chất; đóng gói, bảo quản và sử dụng, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bacillus sp.",
+     "chế phẩm vi sinh",
+     "bốn bước",
+     "phân lập",
+     "tuyển chọn chủng",
+     "nuôi cấy",
+     "nhân sinh khối",
+     "Nutrient Broth",
+     "pH 7-7,5",
+     "30-35 °C",
+     "phối trộn",
+     "cơ chất",
+     "đóng gói",
+     "Hình 25.7",
+     "tr.131"
+    ]
+   },
+   {
+    "id": "CNNN12_B25_PX6",
+    "nhan_dinh": "Chế phẩm men tỏi giàu a-li-xin ủ lên men khoảng hai mươi lăm đến ba mươi ngày nếu mùa hè và khoảng mười đến mười lăm ngày nếu mùa đông.",
+    "giai_thich_chuan": "Sai em nhé. Men tỏi ủ lên men khoảng mười đến mười lăm ngày nếu mùa hè, khoảng hai mươi lăm đến ba mươi ngày nếu mùa đông. Nhận định trên đảo ngược hai mốc thời gian này nên sai, em nhớ nhé.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "men tỏi",
+     "allicin",
+     "ủ lên men",
+     "10-15 ngày",
+     "mùa hè",
+     "25-30 ngày",
+     "mùa đông",
+     "đảo ngược",
+     "Hình 25.8",
+     "tr.132"
+    ]
+   }
+  ]
+ }
+}
