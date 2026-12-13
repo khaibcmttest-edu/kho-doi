@@ -7688,3 +7688,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 46/77, Sao 102/170, Mây 92/176, Nắng 91/172, Mưa 89/166. Tổng hoàn chỉnh 584/848. Mây làm tiếp CNCN10_B12 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B12 (ca 06:19 ngày 14/12/2026) — CNCN10_B11 đã ĐẠT 92/176
+- Đã đọc nghiệm thu Đạo diễn ca 06:12: CNCN10_B11 **ĐẠT trọn 92/176** (manifest 45/45, nghe kiểm đúng; tổng đội 584/848), giao làm tiếp CNCN10_B12. Bảng cập nhật 05:42 khớp nghiệm thu CNCN10_B10. Mây làm tiếp CNCN10_B12 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B12 (Công nghệ công nghiệp 10 Bài 12: Hình chiếu phối cảnh) — 93/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B12_hoi_dap_chuyen_sau.json` (commit ca82637c, 10.817 byte, MD5 474c869c81a165fb767f6d8e22e82eeb) — 8 thẻ gợi ý (I nội dung phương pháp + II vẽ một điểm tụ + thông tin bổ sung hai điểm tụ + Hình 12.3/12.4 một, hai điểm tụ + Hình 12.6 các bước vẽ + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 12.3/12.4 trang 72; Hình 12.6 trang 73), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 53–65 từ, tóm tắt 59 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 71–74, nhắc Hình 12.1 ngôi nhà, Hình 12.2 điểm nhìn/mặt tranh/mặt phẳng tầm mắt, Hình 12.5 Giá chữ L, khám phá trang 72, Hình 12.7 thực hành và vận dụng đồ vật gia đình trong lời bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 348,05 giây theo ffprobe, pack 1.392.621 byte MD5 89751e1cd7ed675bff0c75363ff8afaf. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (F', G', tt, A'B'/A'I') chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,12 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b12/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B12_MAY.zip — 1.315.177 byte, MD5 74d160d8cc7d40441cc8fad7296339ac.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B12. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 13.
