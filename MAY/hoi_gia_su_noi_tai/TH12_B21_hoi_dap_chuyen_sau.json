@@ -1,0 +1,202 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhân lực chỉ trong ngành công nghệ thông tin em nhé. Sách nêu y tế cần quản lí bệnh án điện tử, cổng thông tin y tế, ứng dụng sức khoẻ số; công nghiệp cần triển khai, bảo mật hệ thống kĩ thuật số, mạng vạn vật, khai thác dữ liệu cải thiện sản xuất. Tài chính, ngân hàng, khoa học xã hội cũng cần.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhân lực ngoài ngành",
+     "y tế bệnh án điện tử công nghiệp mạng vạn vật"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là lẫn ban tổ chức với chủ toạ em nhé. Ban tổ chức bốn thành viên, đại diện từ mỗi nhóm, lo kế hoạch, danh sách khách mời, quy định, phổ biến thông tin. Chủ toạ ba thành viên do ban tổ chức chọn cử trong lớp, điều hành hội thảo cùng ban tổ chức và kết luận cuối buổi.",
+    "tu_khoa_mo_rong": [
+     "bẫy ban tổ chức chủ toạ",
+     "bốn thành viên ba thành viên điều hành"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là dàn ý bài trình bày em nhé. Năm phần đúng thứ tự, đúng thời lượng: giới thiệu lĩnh vực một phút, vai trò chuyên viên hai phút, cơ hội thách thức hai phút, thông tin đào tạo hai phút, kết luận đề xuất một phút. Bài không quá mười lăm trang chiếu: một giới thiệu, tối đa mười hai nội dung, một kết luận cảm ơn.",
+    "tu_khoa_mo_rong": [
+     "bẫy dàn ý năm phần",
+     "mười lăm trang chiếu một hai hai hai một phút"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một chuẩn bị hội thảo em nhé. Lớp thảo luận chọn lĩnh vực, chia bốn nhóm theo bốn lĩnh vực, bầu nhóm trưởng, thư kí, cử đại diện vào ban tổ chức bốn thành viên. Ban tổ chức hoàn thiện kế hoạch, lập danh sách chuyên gia, khách mời, quy định bài trình bày không quá mười lăm trang chiếu, nộp trước hội thảo hai ngày.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Nhiệm vụ 1: Chuẩn bị hội thảo",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ chuẩn bị hội thảo",
+     "bốn nhóm ban tổ chức mười lăm trang chiếu"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ hai xây dựng bài trình bày em nhé. Bốn bước: lập dàn ý năm phần; thu thập thông tin từ trang web chính thức, nghiên cứu, tin tuyển dụng, diễn đàn, chuyên gia; chọn lọc, tổng hợp, biểu diễn bằng bảng, biểu đồ, sơ đồ, nêu rõ nguồn; báo cáo thử, nhận góp ý, chỉnh sửa, hoàn thiện, nộp đúng hạn cho ban tổ chức.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Nhiệm vụ 2: Xây dựng bài trình bày",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ xây dựng bài trình bày",
+     "dàn ý thu thập chọn lọc báo cáo thử"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ ba tổ chức, đánh giá em nhé. Ban tổ chức và chủ toạ ba thành viên điều hành theo chương trình đã thống nhất. Các nhóm trình bày theo thứ tự, thảo luận, lắng nghe góp ý, hỏi đáp với chuyên gia. Giáo viên chấm điểm nhóm theo năm tiêu chí; điểm cá nhân bằng điểm nhóm nhân hệ số cá nhân.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ 3: Tổ chức hội thảo và đánh giá kết quả",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ tổ chức đánh giá hội thảo",
+     "chủ toạ năm tiêu chí hệ số cá nhân"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Phần Luyện tập em nhé. Tìm kiếm thông tin hướng nghiệp qua chương trình đào tạo, thông báo tuyển dụng nhân lực về ngành nghề em yêu thích. Nhớ đối chiếu nhiều nguồn chính thức, chọn lọc, kiểm chứng như Bước hai, Bước ba của Nhiệm vụ hai, để thông tin chính xác, chi tiết, có nguồn rõ ràng.",
+    "tu_khoa_mo_rong": [
+     "liên hệ thực tiễn",
+     "luyện tập tìm thông tin hướng nghiệp tuyển dụng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Phần Vận dụng em nhé. Chia sẻ thông tin hướng nghiệp về ngành nghề yêu thích với bạn bè, người thân qua mạng xã hội dưới dạng áp phích truyền thông hoặc video clip. Nội dung nên gọn như dàn ý năm phần: lĩnh vực, vai trò chuyên viên, cơ hội, thách thức, cơ sở đào tạo phù hợp.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thực tế",
+     "vận dụng áp phích video clip mạng xã hội"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Chủ đề là nhân lực công nghệ thông tin trong kỉ nguyên số.",
+    "id": "TH12_B21_PX1",
+    "nhan_dinh": "Hội thảo hướng nghiệp gợi ý thời lượng một tiết, bốn mươi lăm phút, tại phòng học của lớp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Ban tổ chức bốn thành viên; chủ toạ ba thành viên do ban tổ chức chọn cử.",
+    "id": "TH12_B21_PX2",
+    "nhan_dinh": "Ban tổ chức hội thảo gồm ba thành viên do chủ toạ chọn cử.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "bốn thành viên",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Ban tổ chức tập hợp, gửi trước cho giáo viên và chuyên gia.",
+    "id": "TH12_B21_PX3",
+    "nhan_dinh": "Mỗi bài trình bày không quá mười lăm trang chiếu và nộp trước hội thảo hai ngày.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Dàn ý năm phần, thêm vai trò chuyên viên, cơ hội thách thức, đào tạo.",
+    "id": "TH12_B21_PX4",
+    "nhan_dinh": "Dàn ý bài trình bày chỉ gồm giới thiệu lĩnh vực và kết luận.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "năm phần",
+     "không đúng"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Hệ số cá nhân bằng tổng điểm cá nhân chia cho một trăm phần trăm.",
+    "id": "TH12_B21_PX5",
+    "nhan_dinh": "Điểm cá nhân bằng điểm nhóm nhân với hệ số cá nhân.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Y tế, công nghiệp, tài chính, giáo dục đều cần nhân lực này.",
+    "id": "TH12_B21_PX6",
+    "nhan_dinh": "Nhân lực công nghệ thông tin chỉ cần trong các ngành nghề của lĩnh vực này.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "y tế",
+     "không đúng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Bảng chương trình gợi ý em nhé. Bốn nhóm trình bày cơ hội, thách thức nhân lực công nghệ thông tin trong y tế, giáo dục, tài chính kinh doanh, truyền thông giải trí, mỗi nhóm tám phút. Hai lượt thảo luận mỗi lượt năm phút với chủ toạ, chuyên gia. Kết luận ba phút do chủ toạ thực hiện. Tổng vừa một tiết bốn mươi lăm phút.",
+    "so_hieu_hinh": "Bảng chương trình hội thảo gợi ý",
+    "tu_khoa_mo_rong": [
+     "bảng chương trình hội thảo",
+     "y tế giáo dục tài chính truyền thông tám phút"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bảng đánh giá em nhé. Năm tiêu chí nhóm: nội dung, hình thức, tính chuyên nghiệp, báo cáo viên, thảo luận; mỗi tiêu chí Giỏi hai điểm, Khá một phẩy năm, Trung bình một, Chưa đạt không phẩy năm. Hệ số cá nhân tính theo thang một trăm: hoàn thành nhiệm vụ ba mươi, trách nhiệm hai mươi, ý kiến đóng góp hai mươi, phối kết hợp hai mươi, họp nhóm mười.",
+    "so_hieu_hinh": "Bảng tiêu chí đánh giá và hệ số cá nhân",
+    "tu_khoa_mo_rong": [
+     "bảng tiêu chí đánh giá hệ số cá nhân",
+     "nội dung hình thức chuyên nghiệp báo cáo viên thảo luận"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệm vụ chuẩn bị hội thảo giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1: Chuẩn bị hội thảo",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệm vụ xây dựng bài trình bày giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 2: Xây dựng bài trình bày",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ nhiệm vụ tổ chức hội thảo và đánh giá kết quả giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 3: Tổ chức hội thảo và đánh giá kết quả",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích bảng chương trình hội thảo gợi ý giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích bảng chương trình hội thảo gợi ý",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích bảng tiêu chí đánh giá nhóm và hệ số cá nhân giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích bảng tiêu chí đánh giá nhóm và hệ số cá nhân",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH12_B21",
+ "ten_bai": "Bài 21: Hội thảo hướng nghiệp",
+ "tom_tat_sgk": "Em nhớ ba ý chính nhé. Một, nhân lực công nghệ thông tin được dùng trong nhiều lĩnh vực như y tế, công nghiệp, tài chính, giáo dục, truyền thông. Hai, hội thảo hướng nghiệp gồm chuẩn bị, xây dựng bài trình bày và tổ chức, đánh giá kết quả. Ba, bài trình bày nêu lĩnh vực, vai trò chuyên viên, cơ hội, thách thức và thông tin đào tạo."
+}
