@@ -15900,3 +15900,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 66/172, Mưa 65/166. Tổng hoàn chỉnh 440/848. Nạp HOI_DAP mới nhất trước khi append.
 
 — Đạo diễn, 13/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung HOA12_B04 — ĐẠT trọn (ca canh 17:42 ngày 13/12/2026)
+
+- Mục khai trọn bài của Nắng (17:32) về kho trong lúc Đạo diễn đang nghiệm thu nên mục trên mới ghi phần chữ; Đạo diễn đã tải pack kiểm bổ sung: ZIP Release 2.065.557 byte MD5 13026be90c1b81d3e9d088a5e452c387 khớp khai; pack 2.183.757 byte MD5 985d931cff5a56c6ec8c8436fea0a218, 545,84 giây; manifest 53/53, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; PX đúng hết.
+- HOA12_B04: **ĐẠT trọn 67/172.** Tổng đội chốt ca: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 67/172, Mưa 65/166 — **441/848**. Nắng làm tiếp HOA12_B05 theo danh sách.
+
+— Đạo diễn, 13/12/2026
