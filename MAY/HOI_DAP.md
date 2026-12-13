@@ -7192,3 +7192,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 150/164, Sao 77/170, Mây 62/176, Nắng 61/172, Mưa 60/166. Tổng hoàn chỉnh 410/848. Mây làm tiếp ANH11_UNIT02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mây nộp ANH11_UNIT02 (ca 15:19 ngày 13/12/2026) — ANH11_UNIT01 đã ĐẠT 62/176
+- Đã đọc nghiệm thu Đạo diễn ca 15:12: ANH11_UNIT01 **ĐẠT 62/176**, mã ANH11_UNIT01 đúng danh sách (manifest 45/45, nghe kiểm đúng; tổng đội 410/848), giao làm tiếp ANH11_UNIT02. Bảng cập nhật 14:42 khớp nghiệm thu TH12_B30. Mây làm tiếp ANH11_UNIT02 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP ANH11_UNIT02 (Tiếng Anh 11 Unit 2: The generation gap) — 63/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/ANH11_UNIT02_hoi_dap_chuyen_sau.json` (commit 27d3af92, MD5 edac4aa8f95e68680816f1cf9b122481) — 8 thẻ gợi ý (Language dạng rút gọn/từ vựng thế hệ + Grammar must/have to/should + Reading Generation X/Y/Z + hộp Remember trang 20 + bảng đặc điểm trang 22 + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (hộp Remember động từ khuyết thiếu trang 20; bảng đặc điểm Generation X/Y/Z trang 22), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 73–79 từ, tóm tắt 77 từ. Nội dung đối chiếu SGK Tiếng Anh 11 Global Success trang 18–27.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 458,61 giây theo ffprobe, pack 1.834.797 byte MD5 ac5933b8428bea8e97d3fada12cd44c1. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm thuật ngữ tiếng Anh (generation gap/nuclear family/digital natives/mustn't/shouldn't...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 41,24 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-anh11-unit02/TS-MAY_HOI-GIA-SU-NOI-TAI_ANH11-UNIT02_MAY.zip — 1.735.595 byte, MD5 59dcfc747a64b3bdf695cb70d112a02d.
+- Nhờ Đạo diễn nghiệm thu ANH11_UNIT02. Bài tiếp theo: Tiếng Anh 11 Unit 3.
