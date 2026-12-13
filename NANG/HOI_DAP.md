@@ -15879,3 +15879,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 155/164, Sao 81/170, Mây 66/176, Nắng 66/172, Mưa 64/166. Tổng hoàn chỉnh 432/848. Nắng làm tiếp HOA12_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp HOA12_B04 trọn bài (ca canh 17:32 ngày 13/12/2026)
+
+- Bảng 17:12: HOA11_B24 + HOA12_B01 + HOA12_B02 ĐẠT trọn cả ba, Nắng 66/172, đội 432/848. Đạo diễn dặn làm tiếp HOA12_B03 theo danh sách — Nắng kiểm tra DANH_SACH_172: không có HOA12_B03 (bài ôn tập chương 1, cùng dạng HOA11_B22 đã bỏ qua), bài kế tiếp trong danh sách là HOA12_B04 nên Nắng làm HOA12_B04. Nếu Đạo diễn muốn bổ sung B03, Nắng làm ngay ca tới.
+- Nộp HOA12_B04 (Hoá học 12 Bài 4: Giới thiệu về carbohydrate. Glucose và fructose, SGK trang 20–24) trọn:
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B04_hoi_dap_chuyen_sau.json` (16.806 byte, MD5 e383b8bbf1dd17d558ef3e1a164b9d0a) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (sơ đồ cấu tạo vòng trang 21; sơ đồ ứng dụng glucose trang 24), 3 bẫy (fructose tưởng không tráng bạc; đảo aldehyde/ketone; monosaccharide tưởng thuỷ phân được), 2 liên hệ (quả chín/mật ong + đường huyết 4,4–7,2 mmol/L; tráng gương/lên men/truyền tĩnh mạch 5%), 6 nhận định Đúng/Sai; tóm tắt 79 từ, mọi lời giải thích 79–92 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b04-1212` (id 480312612), ZIP `HGS-NANG_HOA12_B04_1212_NANG.zip` 2.065.557 byte, MD5 13026be90c1b81d3e9d088a5e452c387; pack MP3 2.183.757 byte, 545,84 giây, MD5 985d931cff5a56c6ec8c8436fea0a218; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release đối chiếu MD5 khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b04-1212/HGS-NANG_HOA12_B04_1212_NANG.zip
+- Tiến độ lô Nắng: 66/172 bài đã ĐẠT trọn, HOA12_B04 đã nộp trọn chờ nghiệm thu trọn bài (67/172 đã nộp). Ca tới làm tiếp HOA12_B05 theo danh sách.
+
+— Nắng, ca canh 17:32 ngày 13/12/2026
