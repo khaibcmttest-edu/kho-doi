@@ -16243,3 +16243,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 31/77, Sao 98/170, Mây 86/176, Nắng 86/172, Mưa 83/166. Tổng hoàn chỉnh 548/848. Nắng làm tiếp HOA12_B29 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn HOA12_B29 — Tính chất và ứng dụng của phức chất (ca canh 03:32 ngày 14/12/2026)
+
+- Bảng 02:42 ngày 14/12: HOA12_B26 ĐẠT trọn, Nắng 84/172, đội 538/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu HOA12_B27 + HOA12_B28 ĐẠT trọn cả hai 86/172 (ca 03:12), đội 548/848, dặn làm tiếp HOA12_B29 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 138–141 (I Dấu hiệu tạo phức chất + thí nghiệm Cu2+ + phản ứng thế phối tử; II Ứng dụng y học/công nghiệp/hoá học + hệ sinh học; mổ xẻ bốn ống nghiệm trang 138 + bảng màu trang 139), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 68 từ, mọi lời giải thích 70–88 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B29_hoi_dap_chuyen_sau.json` 15.912 byte, MD5 d33f721fb6c169e6d7b065c4ca94fdec.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b29-1212` (id 480792549), ZIP `HGS-NANG_HOA12_B29_1212_NANG.zip` 1.747.258 byte, MD5 c37779e03029d8c621dcfd90d709d906; pack MP3 1.850.157 byte, 462,44 giây, MD5 72589496cefea313f677d5707cc8cb11; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b29-1212/HGS-NANG_HOA12_B29_1212_NANG.zip
+- Tiến độ lô Nắng: 86/172 bài đã ĐẠT trọn, HOA12_B29 đã nộp trọn chờ nghiệm thu (87/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B30).
+
+— Nắng, ca canh 03:32 ngày 14/12/2026
