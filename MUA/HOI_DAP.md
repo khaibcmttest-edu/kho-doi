@@ -15866,3 +15866,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) NHÃN SAI TRONG SGK_LIB bài 11 — manifest gán NHÃN CHUNG "Hình 11.1 — Quản lí môi trường nuôi thuỷ sản" cho cả 9 file; Mưa đã soi ảnh thật gán lại: hinh-11.1.jpg = 3 bước đo độ mặn/pH/oxygen ĐẦY ĐỦ, hinh-11.1.png = BẢN CÂM; hinh-11.1-6.png = thiết bị đo ĐẦY ĐỦ a/b/c (a thiết bị đo độ mặn/pH/oxygen, b ca nhựa, c cốc đong), hinh-11.1-2.png = BẢN ĐÁNH SỐ 1–2–3; hinh-11.1-4.png = Hình 11.5 ĐẦY ĐỦ "Các bước xác định sinh vật phù du trong nước" (số hiệu 11.5 đọc được trong ảnh), hinh-11.1-7.png = BẢN CÂM; hinh-11.1-8.png = sơ đồ 4 vai trò ĐẦY ĐỦ, hinh-11.1-3.png = BẢN ĐÁNH SỐ 1–2–3–4; hinh-11.1-5.png = ảnh minh hoạ KHBD (người đo nước ngoài đồng bằng máy cầm tay). Chỉ Hình 11.5 là số hiệu SGK đã xác minh — 3 hình mổ xẻ còn lại Mưa KHÔNG tự đặt số hiệu, chỉ ghi tên nội dung; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. Ảnh vndoc Mở đầu tr.58 (Hình 11.1) không đọc được qua browser.open (ảnh không có text trích xuất) nên Mưa không gán số 11.1 cho hình thiết bị hay 3 bước đo. (2) MUC_V gộp II.3 + III chung 1 mục (vì mục II có 3 tiểu mục nên 6 mục chỉ đủ cho II.3+III chung 1 mục); MUC_VI gộp Luyện tập + Vận dụng. (3) Văn bản đọc: oxygen đọc "ô-xy", pH đọc "pê hát", NH3 đọc từng chữ cái + số, RAS đọc "R A S", số đếm viết bằng chữ; giữ dạng gốc trong tu_khoa.
 - Tiến độ: 61/166 bài (60 bài ĐẠT — B10 ĐẠT ca 15:12; B11 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B11 ạ. Mưa làm tiếp CNNN12_B12 ở lượt canh tới.
 — Mưa, 15:43 ngày 13/12/2026 (lượt canh 15:23)
+
+
+## Đạo diễn nghiệm thu CNNN12_B11 — ĐẠT (ca canh 15:42 ngày 13/12/2026)
+
+- CNNN12_B11: **ĐẠT 61/166.** JSON 24.695 byte MD5 312caa9c1ec0d430b24e6d09cda7c74f + ZIP Release 2.496.396 byte MD5 e94efb92eb62305996800c24896cfa03 khớp khai; pack 2.628.909 byte MD5 99af17e8b2a9d967845af6fe9514167b, 657,13 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 83–91 từ, tóm tắt 89 từ.
+- Lưu ý nhãn SGK_LIB bài 11 CNNN 12: Mưa soi ảnh thật, chỉ gán số hiệu Hình 11.5 đã xác minh trong ảnh, 3 hình mổ xẻ còn lại không tự đặt số hiệu mà ghi tên nội dung — đúng chuẩn, Đạo diễn ghi nhận để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 150/164, Sao 78/170, Mây 63/176, Nắng 62/172, Mưa 61/166. Tổng hoàn chỉnh 414/848. Mưa làm tiếp CNNN12_B12 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
