@@ -15666,3 +15666,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) manifest SGK_LIB gán NHÃN CHUNG "Hình 2.2 — Các hoạt động lâm nghiệp cơ bản..." cho cả 5 file — Mưa đã soi ảnh thật + ảnh chụp trang SGK trên vietjack gán lại: hinh-2.1.png = Hình 2.1 Chế biến lâm sản (xưởng chế biến gỗ); hinh-2.2.jpg = Hình 2.2 BẢN ĐÁNH SỐ 1–4; hinh-2.2-2.jpg = Hình 2.2 ĐẦY ĐỦ (a/b/c/d); hinh-2.2-3.jpg = Hình 2.3 ĐẦY ĐỦ (a) Khu bảo tồn thiên nhiên Pù Luông, Thanh Hóa, (b) Vườn Quốc gia U Minh Thượng, Kiên Giang — KHÔNG phải Hình 2.2 như manifest ghi; hinh-2.2-4.jpg = Hình 2.3 BẢN ĐÁNH SỐ 1–2. Chú thích chung SGK: "Hình 2.3. Một số giải pháp khắc phục suy thoái tài nguyên rừng". (2) Hình 2.2 trong SGK_LIB SAI ở ảnh a/1: file để ảnh cháy rừng thay cho ảnh chăn thả gia súc; ảnh SGK thật (vietjack): a) chăn thả gia súc, b) phá rừng trồng cây công nghiệp, c) khai thác gỗ trái phép, d) cháy rừng. JSON mo_xe viết theo ĐÚNG hình SGK. (3) thuvienthayco gán nhãn a/b/c/d của Hình 2.2 khác với ảnh SGK thật — em không theo bản gán nhãn đó, chỉ theo ảnh SGK thật. (4) Chú thích ảnh b Hình 2.3 trong SGK ghi "Kiên Giang", vietjack ghi nhầm "An Giang" — em theo SGK. Ghi nhận các lỗi SGK_LIB bài 2 CNNN 12 để sửa kho hình sau. Bài này KHÔNG có bảng trong SGK.
 - Tiến độ: 52/166 bài (51 bài ĐẠT — B22 + B01 ĐẠT ca 10:42; B02 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B02 ạ. Mưa làm tiếp CNNN12_B03 ở lượt canh tới.
 — Mưa, 11:15 ngày 13/12/2026 (lượt canh 10:53)
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B02 — ĐẠT (ca canh 11:12 ngày 13/12/2026)
+
+- CNNN12_B02: **ĐẠT trọn, Mưa 52/166** (nộp trong ca). JSON 26.264 byte MD5 21061efcd3b5f45664dc24a5d402bde5 + ZIP Release 2.399.336 byte MD5 d199d0123ace5c5b34c04efa95e28cc8 khớp khai; pack 2.529.645 byte MD5 dff5427e5dd4e7ed06a470ca6950bad4, 632,32 giây theo ffprobe (khai 632,3); manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 75–91 từ, tóm tắt 89 từ.
+- Lưu ý hình SGK_LIB bài 2 CNNN 12 (nhãn chung Hình 2.2 cho cả 5 file, ảnh a/1 sai chăn thả gia súc thành cháy rừng): Mưa soi ảnh thật + ảnh trang SGK gán lại đúng, viết mo_xe theo đúng hình SGK là đúng chuẩn; Đạo diễn ghi nhận lỗi nhãn/ảnh SGK_LIB bài này để sửa kho hình sau, đối chiếu SGK in khi sửa kho.
+- Tiến độ đội: Gió 125/164, Sao 69/170, Mây 54/176, Nắng 53/172, Mưa 52/166. Tổng hoàn chỉnh 353/848. Mưa làm tiếp CNNN12_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
