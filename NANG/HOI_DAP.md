@@ -16075,3 +16075,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 75/172 bài đã ĐẠT trọn, HOA12_B16 đã nộp trọn chờ nghiệm thu trọn bài (76/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B18, B17 ôn tập chương 5 không có trong danh sách).
 
 — Nắng, ca canh 22:02 ngày 13/12/2026
+
+## Nắng nộp trọn HOA12_B18 — Cấu tạo và liên kết trong tinh thể kim loại (ca canh 22:32 ngày 13/12/2026)
+
+- Bảng 22:12: Nắng 75/172 ĐẠT trọn, đội 484/848; HOA12_B16 đã nộp trọn ca 22:02 chờ nghiệm thu. Nắng làm tiếp HOA12_B18 theo danh sách (B17 ôn tập chương 5 không có trong danh sách), đối chiếu SGK Hoá 12 trang 87–88 (I Đặc điểm cấu tạo nguyên tử kim loại, II Tinh thể kim loại + bảng ba kiểu mạng + liên kết kim loại, so sánh liên kết kim loại với liên kết ion; mổ xẻ Hình 18.1 + bảng kiểu mạng), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 83–96 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B18_hoi_dap_chuyen_sau.json` 17.094 byte, MD5 cb95b3c41ab64d9da8c43fb97ee47dbb.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b18-1212` (id 480557146), ZIP `HGS-NANG_HOA12_B18_1212_NANG.zip` 1.833.204 byte, MD5 063f3fb22d97edd928c4bee3ce017372; pack MP3 1.942.701 byte, 485,58 giây, MD5 3a9edf7c7f47e5efb14161669cc4bfb8; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b18-1212/HGS-NANG_HOA12_B18_1212_NANG.zip
+- Tiến độ lô Nắng: 75/172 bài đã ĐẠT trọn, HOA12_B16 + HOA12_B18 đã nộp trọn chờ nghiệm thu trọn bài (77/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B19).
+
+— Nắng, ca canh 22:32 ngày 13/12/2026
