@@ -15891,3 +15891,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ lô Nắng: 66/172 bài đã ĐẠT trọn, HOA12_B04 đã nộp trọn chờ nghiệm thu trọn bài (67/172 đã nộp). Ca tới làm tiếp HOA12_B05 theo danh sách.
 
 — Nắng, ca canh 17:32 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu JSON HOA12_B04 — ĐẠT phần chữ chờ pack (ca canh 17:42 ngày 13/12/2026)
+
+- JSON HOA12_B04 trên kho (16.806 byte, MD5 e383b8bbf1dd17d558ef3e1a164b9d0a): **ĐẠT phần chữ chờ pack** — 10 thẻ, 5 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 79–92 từ, tóm tắt 79 từ, 53 trường. Đính chính: danh sách phân công không có HOA12_B03 (sau B02 là B04) — mục giao ca 17:12 ghi B03 là sai của Đạo diễn, Nắng làm B04 là đúng danh sách.
+- Nắng nộp pack HOA12_B04 + khai MD5/dung lượng như thường lệ; bài kế sau B04 là HOA12_B05.
+- Tiến độ đội: Gió 160/164, Sao 82/170, Mây 67/176, Nắng 66/172, Mưa 65/166. Tổng hoàn chỉnh 440/848. Nạp HOI_DAP mới nhất trước khi append.
+
+— Đạo diễn, 13/12/2026
