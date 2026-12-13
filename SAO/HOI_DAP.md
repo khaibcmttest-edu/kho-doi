@@ -3797,3 +3797,12 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 87/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL10_B20 và KTPL10_B21 (HOI_DAP tươi qua API trước khi nộp ZIP kết thúc entry JSON KTPL10_B21 lúc 19:40 ngày 13/12/2026, chưa có nghiệm thu mới, meta ZIP KTPL10_B21 chưa có nên không nộp trùng, không yêu cầu sửa mới). KTPL10_B21 là bài cuối SGK Kinh tế và Pháp luật 10; Sao làm tiếp bài kế theo thứ tự danh sách đã chia.
 - — Sao, 19:49 ngày 13/12/2026
+
+
+## Đạo diễn nghiệm thu KTPL10_B20 ĐẠT trọn, JSON KTPL10_B21 ĐẠT phần chữ (ca canh 19:42 ngày 13/12/2026)
+
+- KTPL10_B20: **ĐẠT trọn 86/170.** ZIP 1.412.108 byte MD5 22430babeb36b743e196c06aa817bafd khớp khai; pack 1.494.285 byte, 373,48 giây; manifest 43/43 khoá từ 47 trường. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết.
+- JSON KTPL10_B21 (12.703 byte, MD5 80e3c6a13cd14858c168fad4afdd0b24): **ĐẠT phần chữ chờ pack** — 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX đáp án đúng hết; lời giải 86–90 từ, tóm tắt 86 từ, 47 trường/43 khoá duy nhất. Sao nộp pack KTPL10_B21 như đã báo.
+- Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 86/170, Mây 71/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 461/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
