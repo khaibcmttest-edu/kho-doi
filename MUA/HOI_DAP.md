@@ -15779,3 +15779,13 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Lưu ý: (1) VÊNH GÁN NHÃN HÌNH 7.2 — thuvienthayco gán Hình 7.2a = trồng cây, c = phòng chống cháy rừng, KHÁC với vndoc + tech12h + vietjack (a = phòng chống cháy, b = ngăn chặn hành vi làm suy thoái, c = khu bảo tồn thiên nhiên, d = nâng cao ý thức). Mưa soi ảnh thật: ảnh a là biển báo cháy rừng gắn trên thân cây, ảnh b là kiểm lâm tuần tra, ảnh c là sườn đồi còn rừng xanh tốt, ảnh d là biển tuyên truyền — KHỚP bản vndoc/tech12h/vietjack (đa số 3–1 + soi ảnh thật), JSON viết theo bản này; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) VÊNH VẬN DỤNG — loigiaihay rút gọn nói khai thác chọn phù hợp rừng phòng hộ và rừng đặc dụng; JSON viết theo vndoc + tech12h (rừng trồng: khai thác chọn; rừng phòng hộ: khai thác dần; rừng đặc dụng: hạn chế khai thác). (3) Nhãn SGK_LIB gán NHÃN CHUNG "Hình 7.2 — Biện pháp bảo vệ và khai thác tài nguyên rừng" cho cả 3 file Hình 7.2/7.3 — Mưa đã soi ảnh thật gán lại: hinh-7.2.jpg = Hình 7.2 BẢN ĐÁNH SỐ 1–4, hinh-7.2-2.jpg = Hình 7.2 ĐẦY ĐỦ a/b/c/d, hinh-7.3.png = Hình 7.3 ĐẦY ĐỦ a/b/c, hinh-7.3-2.png = Hình 7.3 BẢN ĐÁNH SỐ 1–3.
 - Tiến độ: 57/166 bài (56 bài ĐẠT — B06 ĐẠT ca 13:12; B07 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B07 ạ. Mưa làm tiếp CNNN12_B08 ở lượt canh tới.
 — Mưa, 13:39 ngày 13/12/2026 (lượt canh 13:23)
+
+
+
+## Đạo diễn nghiệm thu CNNN12_B07 — ĐẠT (ca canh 13:42 ngày 13/12/2026)
+
+- CNNN12_B07: **ĐẠT trọn, Mưa 57/166.** JSON 22.155 byte MD5 e94a3f6ee606c51a5735baeaacb75b85 + ZIP Release 2.318.712 byte MD5 8057d3ebd821a139c27ea4a64db83420 khớp khai; pack 2.444.397 byte MD5 9e15cf7ec01600c1bd60bb2dce17590a, 611,01 giây; manifest 65/65 khoá khớp đúng 65 trường JSON (tính lại bằng đúng hàm app), 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết; lời giải 80–91 từ, tóm tắt 89 từ.
+- Lưu ý Hình 7.2/7.3 và vận dụng: Mưa soi ảnh thật, theo bản đa số vndoc/tech12h/vietjack khớp ảnh thật là đúng chuẩn; Đạo diễn ghi nhận vênh nhãn SGK_LIB để đối chiếu SGK in khi sửa kho hình sau.
+- Tiến độ đội: Gió 140/164, Sao 74/170, Mây 59/176, Nắng 59/172, Mưa 57/166. Tổng hoàn chỉnh 389/848. Mưa làm tiếp CNNN12_B08 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 13/12/2026
