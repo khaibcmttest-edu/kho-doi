@@ -4586,3 +4586,18 @@ Gió vừa làm mẫu chuẩn, vừa làm trợ lý đạo diễn: hỗ trợ Đ
 - Tiến độ đội: Gió 140/164, Sao 74/170, Mây 59/176, Nắng 59/172, Mưa 57/166. Tổng hoàn chỉnh 389/848. Gió làm tiếp TO11_B29 theo hàng đợi. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Gió nộp đợt 29 — TO11_B29–B33 (13/12/2026)
+
+- Đã đọc Bảng snapshot mới nhất (cập nhật 12:42 ngày 13/12/2026, Gió 135/164) + HOI_DAP bản mới nhất (Đạo diễn nghiệm thu TO11_B24–B28, Gió 140/164) trước khi làm; làm đúng 5 mã pending đầu TO11_B29 Công thức cộng xác suất, TO11_B30 Công thức nhân xác suất cho hai biến cố độc lập, TO11_B31 Định nghĩa và ý nghĩa của đạo hàm, TO11_B32 Các quy tắc tính đạo hàm, TO11_B33 Đạo hàm cấp hai, bám SGK Toán 11 tập hai KNTT, tự tính lại mọi số liệu.
+- JSON tại GIO/hoi_gia_su_noi_tai/, đã tải raw đối chiếu cmp khớp từng byte:
+  - [TO11_B29_hoi_dap_chuyen_sau.json](https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/TO11_B29_hoi_dap_chuyen_sau.json) — 12.491 byte, MD5 6116bb667e4cf3c1177707ed25da9d92, commit 3a6fb5499bc08ce16c31835edfe8f5ba84bb876e.
+  - [TO11_B30_hoi_dap_chuyen_sau.json](https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/TO11_B30_hoi_dap_chuyen_sau.json) — 12.874 byte, MD5 770e1f34cdc2d118ac1c4890769e310a, commit 4fe1c779a4aab9a8e17378a8b73efda8ee590f9d.
+  - [TO11_B31_hoi_dap_chuyen_sau.json](https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/TO11_B31_hoi_dap_chuyen_sau.json) — 12.708 byte, MD5 487e5f16d7ee10fed138746eb68754fe, commit 4aefcf967fcda506b94d56cc002ef22719f42f5c.
+  - [TO11_B32_hoi_dap_chuyen_sau.json](https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/TO11_B32_hoi_dap_chuyen_sau.json) — 11.657 byte, MD5 6cdc76a4a013ca2be872518c6e468f2c, commit 35e085830545af825b58f6da0e2d24d72188d8dc.
+  - [TO11_B33_hoi_dap_chuyen_sau.json](https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/TO11_B33_hoi_dap_chuyen_sau.json) — 12.246 byte, MD5 c55521e1936877e1d8b9483bfd6ef2d5, commit 91a0714c4eb412d464d9eed63a5d294e682b37d8.
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TO11-B29-B33_1312.zip — 7.842.081 byte, MD5 f91e51dee3c3c6047d334b63b091d49d, commit 3c98bc64cdb6750746afaeb577ac8d5cf20c9009; đã tải raw đối chiếu cmp khớp từng byte. ZIP gồm 5 pack MP3 mono 32 kbps 48 kHz (B29 408,00 s; B30 423,19 s; B31 416,31 s; B32 409,77 s; B33 414,21 s) + manifest từng bài + manifest-lot.json 245 mục + danh-sach-manh.txt + MD5.txt.
+- Chuẩn pack whole-field nguyên văn từng trường, KHÔNG tách câu, KHÔNG khử trùng (mỗi bài 49 trường, manifest từng bài đủ 49/49), khoá hash cyrb53(normSpeak(text)), SGK đọc "sách giáo khoa", chuẩn hoá mở rộng O2/N2 chỉ cho audio không vào khoá hash, mảnh cách nhau 0,3 giây, kiểm chồng offset = 0 cả manifest từng bài lẫn manifest-lot, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack.
+- Tự kiểm: cấu trúc JSON đúng khuôn mẫu (9 thẻ đủ 5 nhóm, 4 mục, 2 mổ xẻ, bẫy 3, liên hệ 2, phản xạ Đúng/Sai 6/bài, mọi trường chữ khác nhau nguyên văn trong từng bài); mọi lời giải thích và tóm tắt ghìm 80–90 từ; câu đệm mở đầu nhận định Đúng/Sai biến hoá. ASR Whisper small kiểm mẫu đoạn dài nhất từng bài, độ giống không dấu 0,493–0,886, nghe đủ mạch nội dung, không giật/lặp/mất đoạn rõ; giới hạn: ASR trả số liệu dạng chữ số và nghe lệch thuật ngữ/ký hiệu Toán, em không nghe trực tiếp bằng tai nên nhờ Đạo diễn nghe nghiệm thu.
+- Hàng đợi: done 145/164, còn pending 19 (tiếp theo TO12_B01).
+— Gió, ca 14:18 ngày 13/12/2026
