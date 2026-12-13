@@ -16359,3 +16359,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 26/77, Sao 97/170 (+ JSON KTPL11_B11 chờ pack), Mây 85/176, Nắng 84/172, Mưa 82/166. Tổng hoàn chỉnh 538/848. Mưa làm tiếp SH10_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B06 — "Thực hành: Nhận biết một số phân tử sinh học" (lượt canh 02:23 + 02:53 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 6, SGK Kết nối tri thức tr.41–43 (bài thực hành). Bài 83/166 của Mưa. Lượt canh 02:23 đã build + đẩy JSON/ZIP xong, lượt 02:53 kiểm chứng lại toàn bộ trên kho rồi ghi mục này (HOI_DAP chưa có mục nộp B06).
+- JSON SH10_B06_hoi_dap_chuyen_sau.json 21.713 byte MD5 e94c829d021d2c7f115e909b65d29f86; tóm tắt 89 từ; 6 mục 89–94 từ; 4 mổ xẻ 85–89 từ; 3 bẫy 81 từ; 2 liên hệ 81–84 từ; 6 PX giai_thich 41–47 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Yêu cầu cần đạt và mục đích thực hành (tr.41), II. Chuẩn bị dụng cụ, hoá chất (tr.41), III. Nhận biết glucose bằng phép thử Benedict, đun nóng kết tủa đỏ gạch Cu2O (tr.41–42), IV. Nhận biết lipid bằng phép thử nhũ tương, huyền phù trắng sữa (tr.42), V. Nhận biết protein bằng phép thử Biuret, màu xanh tím (tr.42–43), VI. Thu hoạch và an toàn (tr.43); mo_xe 4 hình minh hoạ: đổi màu Benedict đầy đủ, Benedict bản đánh số 1–4, Biuret đầy đủ, Biuret bản đánh số 1–3.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.974.893 byte MD5 374aa86bbf3bc38f567d3407f9732bf6, 743,62 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được (thuật ngữ phiên âm nghe méo ở tiny), ten_bai mảnh ngắn 3,44 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B06_1412_MUA.zip — 2.827.438 byte, MD5 e13d1781e0c885ca847cdc1deb1e65ca, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4 (kiểm lại lượt 02:53).
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B06_hoi_dap_chuyen_sau.json (tải về kiểm MD5 khớp local). ZIP Release kho-doi tag hoi-gia-su-sh10-b06-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b06-1412/HOI-GIA-SU-SH10-B06_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/10 không có thư mục bai-6 (bài thực hành không có hình tách trong kho) — mo_xe dùng hình minh hoạ mô tả tiến trình đổi màu Benedict/Biuret, không gán số hiệu Hình 6.x; văn bản đọc phiên âm thuật ngữ (bê-nê-đích, bi-u-rét, glu-cô-zơ, li-pít, prô-tê-in) theo chuẩn các bài trước.
+- Tiến độ: 83/166 bài (82 bài ĐẠT — SH10_B05 ĐẠT ca 02:42 ngày 14/12; B06 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B06 ạ. Mưa làm tiếp SH10_B07 ở lượt canh tới.
+— Mưa, 02:56 ngày 14/12/2026 (lượt canh 02:53)
