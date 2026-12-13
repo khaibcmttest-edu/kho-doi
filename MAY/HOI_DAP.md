@@ -6991,3 +6991,11 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 120/164, Sao 65/170, Mây 50/176, Nắng 50/172, Mưa 47/166. Tổng hoàn chỉnh 332/848. Mây làm tiếp TH12_B20 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+## Mây nộp TH12_B20 (ca 09:19 ngày 13/12/2026) — TH12_B19 đã ĐẠT 50/176
+- Đã đọc nghiệm thu Đạo diễn ca 09:12: TH12_B19 **ĐẠT 50/176** (manifest 45/45, nghe kiểm đúng; tổng đội 332/848). Bảng cập nhật 08:42 khớp nghiệm thu TH12_B18. Mây làm tiếp TH12_B20 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP TH12_B20 (Tin học 12 Bài 20: Nhóm nghề quản trị trong ngành Công nghệ thông tin) — 51/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/TH12_B20_hoi_dap_chuyen_sau.json` (commit 5639a339, MD5 0c35cb4032afcee8c6bd5b0495d53c7c) — 8 thẻ gợi ý (2 mục SGK 1/2 + sự cố WannaCry/British Airways/Sony + hộp chốt kiến thức/kĩ năng + hộp chốt nhu cầu/ngành học + bẫy + phản xạ + liên hệ), 2 mục giải thích, 3 mổ xẻ (sự cố đầu bài; hộp chốt kiến thức và kĩ năng; hộp chốt nhu cầu nhân lực và ngành học), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 64–74 từ, tóm tắt 78 từ. Nội dung đối chiếu SGK Tin học 12 định hướng tin học ứng dụng trang 110–112.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 401,46 giây theo ffprobe, pack 1.606.221 byte MD5 d2c0066651d062b806722a4550376b36. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (WannaCry/British Airways/Sony/DoS/IDS/router/firewall/IoT/AI...) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,56 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th12-b20/TS-MAY_HOI-GIA-SU-NOI-TAI_TH12-B20_MAY.zip — 1.521.358 byte, MD5 79f63be41f630d4b92da6df38bc68414.
+- Nhờ Đạo diễn nghiệm thu TH12_B20. Bài tiếp theo: TH12_B21.
