@@ -1,0 +1,329 @@
+{
+ "ma_bai": "SH10_B10",
+ "ten_bai": "Bài 10: Trao đổi chất qua màng tế bào",
+ "tom_tat_sgk": "Bài mười mở chương ba, học cách tế bào lấy chất cần thiết, thải chất thừa qua màng sinh chất. Chất nhỏ đi thụ động xuôi chiều nồng độ, không tốn năng lượng, gồm khuếch tán đơn giản, khuếch tán tăng cường, thẩm thấu. Chất đi ngược chiều nồng độ phải vận chuyển chủ động nhờ bơm prô-tê-in, tốn a-tê-pê. Vật lớn, đại phân tử đi nhờ biến dạng màng: thực bào, ẩm bào đưa vào, xuất bào đưa ra khỏi tế bào, giữ cân bằng trong ngoài nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Khái niệm trao đổi chất qua màng tế bào (trang sáu mươi bốn)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu và khái niệm trao đổi chất qua màng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Khuếch tán đơn giản và khuếch tán tăng cường (trang sáu mươi bốn và sáu mươi lăm)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần vận chuyển thụ động, khuếch tán đơn giản và tăng cường giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ưu trương, đẳng trương, nhược trương (trang sáu mươi sáu)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thẩm thấu và ba loại môi trường giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ngược chiều nồng độ, tốn năng lượng (trang sáu mươi bảy và sáu mươi tám)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần vận chuyển chủ động và bơm natri kali giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Thực bào, ẩm bào và xuất bào (trang sáu mươi tám và sáu mươi chín)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thực bào, ẩm bào và xuất bào giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ướp muối, rau muống, xâm nhập mặn, dự trữ gli-cô-gen (trang bảy mươi)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập và vận dụng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình vận chuyển thụ động ba kiểu: Khuếch tán đơn giản, qua kênh prô-tê-in, qua prô-tê-in mang",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình vận chuyển thụ động ba kiểu giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình thẩm thấu ba môi trường: Hồng cầu, tế bào thực vật ở ưu trương, đẳng trương, nhược trương",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình thẩm thấu ba môi trường giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình bơm natri kali vận chuyển chủ động: Bơm ion ngược chiều nồng độ nhờ a-tê-pê",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình bơm natri kali giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình nhập bào và xuất bào: Thực bào, ẩm bào, ẩm bào qua thụ thể, xuất bào",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình nhập bào và xuất bào giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Mở đầu: Khái niệm trao đổi chất qua màng tế bào (trang sáu mươi bốn)",
+    "loi_giai_thich_thai_son": "Mở đầu là tế bào u sắc tố phát huỳnh quang xanh đang ẩm bào thuốc nhuộm hồng; nhiều bệnh liên quan rối loạn vận chuyển qua màng. Trao đổi chất qua màng là quá trình vận chuyển chất ra, vào tế bào qua màng tế bào. Tế bào lấy đường đơn, a-mi-nô a-xít, nu-clê-ô-tít, a-xít béo, nguyên tố vi lượng, thải chất phế thải. Phân tử nhỏ chủ yếu khuếch tán; phân tử lớn không khuếch tán được, cần cơ chế đặc biệt riêng nhé em.",
+    "tu_khoa_mo_rong": [
+     "khái niệm trao đổi chất",
+     "màng tế bào",
+     "ẩm bào",
+     "u sắc tố",
+     "tr.64"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Vận chuyển thụ động: Khuếch tán đơn giản và khuếch tán tăng cường (trang sáu mươi bốn và sáu mươi lăm)",
+    "loi_giai_thich_thai_son": "Vận chuyển thụ động là khuếch tán từ nơi nồng độ chất tan cao đến nơi thấp, xuôi chiều gra-đi-ên nồng độ, không tốn năng lượng. Khuếch tán đơn giản: chất nhỏ không phân cực như ô hai, cê ô hai, chất tan trong li-pít đi thẳng qua lớp kép phốt-pho-li-pít. Khuếch tán tăng cường: ion, chất phân cực như glu-cô-zơ, a-mi-nô a-xít qua kênh hoặc prô-tê-in mang chọn lọc, tốc độ phụ thuộc số kênh, tế bào điều chỉnh mở kênh theo nhu cầu của mình nhé em.",
+    "tu_khoa_mo_rong": [
+     "vận chuyển thụ động",
+     "khuếch tán đơn giản",
+     "khuếch tán tăng cường",
+     "phospholipid",
+     "gradient nồng độ",
+     "tr.64",
+     "tr.65"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Thẩm thấu và ba loại môi trường: Ưu trương, đẳng trương, nhược trương (trang sáu mươi sáu)",
+    "loi_giai_thich_thai_son": "Thẩm thấu là khuếch tán của phân tử nước qua màng tế bào, nước đi từ nơi nồng độ chất tan thấp đến nơi cao; tốc độ phụ thuộc áp suất thẩm thấu. Ưu trương: ngoài đậm hơn trong, nước ra, tế bào co. Đẳng trương: hai bên bằng nhau, nước ra vào cân bằng. Nhược trương: ngoài loãng hơn trong, nước vào, tế bào trương; hồng cầu có thể vỡ, tế bào thực vật có thành xen-lu-lô-zơ nên trương cứng, không vỡ nhé em.",
+    "tu_khoa_mo_rong": [
+     "thẩm thấu",
+     "ưu trương",
+     "đẳng trương",
+     "nhược trương",
+     "áp suất thẩm thấu",
+     "tr.66"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Vận chuyển chủ động và bơm natri kali: Ngược chiều nồng độ, tốn năng lượng (trang sáu mươi bảy và sáu mươi tám)",
+    "loi_giai_thich_thai_son": "Vận chuyển chủ động đưa chất từ nơi nồng độ thấp tới nơi cao, ngược chiều gra-đi-ên nồng độ, cần bơm prô-tê-in và năng lượng a-tê-pê. Bơm natri kali dùng a-tê-pê bơm ion natri ra, ion kali vào ngược chiều nồng độ. Tế bào thận dùng tới chín mươi phần trăm năng lượng lọc máu, bơm a-mi-nô a-xít, glu-cô-zơ từ nước tiểu về máu; niêm mạc dạ dày bơm ion hi-đrô, clo tạo môi trường a-xít tiêu hoá thức ăn, diệt vi sinh vật gây bệnh nhé em.",
+    "tu_khoa_mo_rong": [
+     "vận chuyển chủ động",
+     "bơm Na-K",
+     "ATP",
+     "ngược gradient",
+     "tế bào thận 90%",
+     "tr.67",
+     "tr.68"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Vận chuyển nhờ biến dạng màng: Thực bào, ẩm bào và xuất bào (trang sáu mươi tám và sáu mươi chín)",
+    "loi_giai_thich_thai_son": "Đại phân tử như prô-tê-in, đường đa, đê en a quá lớn, không qua prô-tê-in xuyên màng nên đi nhờ biến dạng màng, tốn năng lượng. Thực bào lấy chất rắn lớn, thậm chí cả tế bào; ẩm bào lấy chất lỏng, chất tan, như tế bào u sắc tố ẩm bào thuốc nhuộm. Xuất bào đưa sản phẩm tiết, chất độc, chất thải ra: túi vận chuyển dung hợp màng, giải phóng chất ra ngoài, như tiết hoóc-môn, enzim, thải chất độc nhé em.",
+    "tu_khoa_mo_rong": [
+     "biến dạng màng",
+     "thực bào",
+     "ẩm bào",
+     "xuất bào",
+     "túi vận chuyển",
+     "tr.68",
+     "tr.69"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Luyện tập và vận dụng: Ướp muối, rau muống, xâm nhập mặn, dự trữ gli-cô-gen (trang bảy mươi)",
+    "loi_giai_thich_thai_son": "Ướp muối tạo môi trường ưu trương, nước trong thực phẩm, vi khuẩn thẩm thấu ra, vi khuẩn mất nước không phân chia, thực phẩm lâu hỏng. Cuống rau muống chẻ ngâm nước nhược trương, tế bào trong thành mỏng hút nước trương mạnh hơn, sợi cuộn tròn. Xâm nhập mặn làm đất ưu trương, cây mất nước, không hút được nước, ion khoáng nên chết. Gli-cô-gen không tan, ít gây áp suất thẩm thấu hơn glu-cô-zơ tự do, huy động nhanh khi cơ thể cần năng lượng nhé em.",
+    "tu_khoa_mo_rong": [
+     "luyện tập vận dụng",
+     "ướp muối",
+     "rau muống",
+     "xâm nhập mặn",
+     "glycogen",
+     "glucose",
+     "tr.70"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình vận chuyển thụ động ba kiểu: Khuếch tán đơn giản, qua kênh prô-tê-in, qua prô-tê-in mang",
+    "loi_giai_thich_thai_son": "Hình gồm ba ô trên cùng lớp kép phốt-pho-li-pít, dịch ngoại bào trên, tế bào chất dưới. Ô a chất tím nhỏ đi thẳng qua lớp kép. Ô b chất đỏ qua kênh prô-tê-in xuyên màng. Ô c chất xanh được prô-tê-in mang giữ, đổi hình dạng đưa qua. Cả ba đều từ nơi nhiều đến nơi ít, xuôi chiều nồng độ, không tốn a-tê-pê, khác nhau ở con đường đi qua màng, nhớ đọc mũi tên từ dịch ngoại bào vào tế bào chất nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình vận chuyển thụ động",
+     "khuếch tán đơn giản",
+     "kênh protein",
+     "protein mang"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình thẩm thấu ba môi trường: Hồng cầu, tế bào thực vật ở ưu trương, đẳng trương, nhược trương",
+    "loi_giai_thich_thai_son": "Hình sáu ô xếp ba cột môi trường. Ưu trương nước ra: hồng cầu nhăn co, tế bào thực vật nguyên sinh co tách thành. Đẳng trương nước ra vào cân bằng: hồng cầu đĩa lõm bình thường, tế bào thực vật bình thường. Nhược trương nước vào: hồng cầu trương, có thể vỡ tan bào; tế bào thực vật không bào trương ép sát thành, căng cứng nhưng thành xen-lu-lô-zơ giữ không vỡ, đây là điểm phân biệt quan trọng nhất của hình này nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình thẩm thấu",
+     "ưu trương",
+     "đẳng trương",
+     "nhược trương",
+     "hồng cầu",
+     "tế bào thực vật"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình bơm natri kali vận chuyển chủ động: Bơm ion ngược chiều nồng độ nhờ a-tê-pê",
+    "loi_giai_thich_thai_son": "Hình bơm prô-tê-in xanh xuyên màng, dịch ngoại bào trên nhiều ion kali, ít natri; tế bào chất dưới nhiều natri. Bơm gắn ion natri trong tế bào, dùng a-tê-pê chuyển thành a-đê-pê, đổi hình dạng đẩy natri ra ngoài, đưa kali vào trong. Cả hai ion đều đi ngược chiều nồng độ nên phải tốn năng lượng, khác hẳn khuếch tán thụ động xuôi chiều, không tốn a-tê-pê, mũi tên vàng natri, mũi tên đỏ kali giúp em nhớ đúng chiều bơm của prô-tê-in này nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình bơm Na-K",
+     "vận chuyển chủ động",
+     "ATP",
+     "ADP",
+     "ngược gradient"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình nhập bào và xuất bào: Thực bào, ẩm bào, ẩm bào qua thụ thể, xuất bào",
+    "loi_giai_thich_thai_son": "Hình bốn ô: a thực bào màng lõm bọc vật rắn lớn tạo túi vận chuyển vào tế bào chất. B ẩm bào màng lõm lấy giọt chất lỏng, chất tan. C ẩm bào qua thụ thể, chất gắn thụ thể đặc hiệu rồi màng lõm tạo túi. D xuất bào túi chứa chất tiến tới dung hợp màng tế bào, mở ra giải phóng chất lớn ra bên ngoài, ba ô đầu đưa vào, ô cuối đưa ra, tất cả đều tốn năng lượng nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình nhập bào xuất bào",
+     "thực bào",
+     "ẩm bào",
+     "thụ thể",
+     "xuất bào"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy chiều nồng độ, năng lượng: thụ động xuôi chiều cao đến thấp, không tốn a-tê-pê; chủ động ngược chiều thấp đến cao, cần bơm, tốn a-tê-pê; thực bào, ẩm bào, xuất bào cũng tốn năng lượng. Đừng nói khuếch tán tăng cường tốn a-tê-pê vì có prô-tê-in, nó vẫn xuôi chiều. Đừng nói thẩm thấu là nước đi từ nơi chất tan cao đến thấp, nước đi ngược lại, từ nơi chất tan thấp đến nơi chất tan cao hơn nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy chiều nồng độ",
+     "thụ động",
+     "chủ động",
+     "ATP"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Ba cặp môi trường hay đảo: ưu trương ngoài đậm, nước ra, tế bào co; nhược trương ngoài loãng, nước vào, tế bào trương; đẳng trương bằng nhau, cân bằng. Hồng cầu nhược trương vỡ tan bào, tế bào thực vật có thành nên trương cứng không vỡ. Chất qua lớp kép là nhỏ không phân cực, tan li-pít; ion, glu-cô-zơ phân cực phải qua kênh, prô-tê-in mang chọn lọc, đừng gán cho chúng đường qua lớp kép phốt-pho-li-pít nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy ưu nhược trương",
+     "hồng cầu",
+     "thành tế bào",
+     "lớp kép phospholipid"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy vật lớn, dự trữ: prô-tê-in, đường đa, đê en a không qua kênh prô-tê-in, phải thực bào, ẩm bào vào, xuất bào ra nhờ biến dạng màng. Thực bào chất rắn, ẩm bào chất lỏng, đừng đảo. Dự trữ gli-cô-gen vì không tan, không làm tăng áp suất thẩm thấu như glu-cô-zơ tự do tan nhiều, hút nước làm tế bào trương, vỡ, nên cơ thể trữ dạng gli-cô-gen ở gan, cơ cho thật an toàn, bền vững nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy đại phân tử",
+     "thực bào ẩm bào",
+     "glycogen",
+     "áp suất thẩm thấu"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, ướp muối cá, làm mắm, muối dưa cải, phơi khô đều tạo môi trường ưu trương, rút nước khỏi thực phẩm, vi khuẩn mất nước khó phân chia, lâu hỏng. Chẻ rau muống ngâm nước sợi cuộn tròn vì nhược trương hút nước không đều. Rễ cây hút nước từ đất vì dịch tế bào rễ đậm chất tan hơn đất, nước thẩm thấu vào rễ nuôi cây, đất khô mặn quá thì rễ hút không nổi nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "ướp muối",
+     "rau muống",
+     "rễ hút nước"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Xâm nhập mặn ở đồng bằng sông Cửu Long làm đất, nước ưu trương, rễ cây mất nước, không hút được nước, ion khoáng, cây héo chết, khó trồng lại cây nhạy mặn. Hiểu thẩm thấu giúp tưới đúng, bón phân vừa, bón quá đậm làm đất ưu trương cháy rễ. Thuốc bao túi vận chuyển gắn thụ thể tế bào ung thư, tế bào ẩm bào qua thụ thể đưa thuốc vào đúng tế bào đích, giảm hại tế bào lành quanh đó nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "xâm nhập mặn",
+     "bón phân",
+     "thuốc ung thư",
+     "thụ thể"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH10_B10_PX1",
+    "nhan_dinh": "Vận chuyển thụ động xuôi chiều nồng độ, từ nơi cao đến nơi thấp, không tiêu tốn năng lượng.",
+    "giai_thich_chuan": "Nhận định này đúng. Gồm khuếch tán đơn giản qua lớp kép, khuếch tán tăng cường qua kênh, prô-tê-in mang, thẩm thấu của nước; cả ba không tốn a-tê-pê, chỉ dựa chênh lệch nồng độ, không cần bơm tiêu tốn năng lượng tế bào nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.65"
+    ]
+   },
+   {
+    "id": "SH10_B10_PX2",
+    "nhan_dinh": "Khuếch tán tăng cường tốn a-tê-pê vì chất phải đi qua kênh prô-tê-in xuyên màng tế bào.",
+    "giai_thich_chuan": "Nhận định này sai. Khuếch tán tăng cường vẫn xuôi chiều nồng độ, không tốn a-tê-pê; kênh, prô-tê-in mang chỉ tạo đường cho ion, chất phân cực qua chọn lọc, nhanh hơn, vẫn xuôi chiều nồng độ, không ngược như bơm chủ động nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.65"
+    ]
+   },
+   {
+    "id": "SH10_B10_PX3",
+    "nhan_dinh": "Thẩm thấu là nước đi từ nơi nồng độ chất tan thấp đến nơi nồng độ chất tan cao.",
+    "giai_thich_chuan": "Nhận định này đúng. Nước qua màng về phía đậm chất tan hơn; ưu trương nước ra tế bào co, nhược trương nước vào tế bào trương, đẳng trương nước ra vào cân bằng, tế bào giữ bình thường, không co, không trương nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.66"
+    ]
+   },
+   {
+    "id": "SH10_B10_PX4",
+    "nhan_dinh": "Hồng cầu, tế bào thực vật đưa vào nhược trương đều trương lên rồi vỡ tan bào như nhau.",
+    "giai_thich_chuan": "Nhận định này sai. Hồng cầu không thành nên trương, có thể vỡ; tế bào thực vật có thành xen-lu-lô-zơ cản, chỉ trương cứng, không bào ép sát thành, không tan bào, chỉ căng cứng nhờ thành, bẫy so sánh hay gặp nhất nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.66"
+    ]
+   },
+   {
+    "id": "SH10_B10_PX5",
+    "nhan_dinh": "Bơm natri kali dùng a-tê-pê bơm natri ra, kali vào ngược chiều gra-đi-ên nồng độ.",
+    "giai_thich_chuan": "Nhận định này đúng. Đó là vận chuyển chủ động qua bơm prô-tê-in, tốn năng lượng; tế bào thận còn bơm a-mi-nô a-xít, glu-cô-zơ từ nước tiểu trở lại máu, giữ chất cần thiết không bị thải mất ra ngoài cơ thể nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.68"
+    ]
+   },
+   {
+    "id": "SH10_B10_PX6",
+    "nhan_dinh": "Prô-tê-in lớn ra khỏi tế bào bằng cách khuếch tán đơn giản thẳng qua lớp kép phốt-pho-li-pít.",
+    "giai_thich_chuan": "Nhận định này sai. Prô-tê-in là đại phân tử, không qua lớp kép, kênh prô-tê-in; phải đóng túi vận chuyển, dung hợp màng tế bào, xuất bào giải phóng ra ngoài, tốn năng lượng, giống cách tế bào tiết hoóc-môn, enzim tiêu hoá nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.68"
+    ]
+   }
+  ]
+ }
+}
