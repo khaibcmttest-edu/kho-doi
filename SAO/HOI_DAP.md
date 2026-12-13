@@ -3814,3 +3814,9 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 164/164 (xong phần Vật lí + Toán, việc tiếp theo chờ thầy chốt), Sao 87/170, Mây 71/176, Nắng 71/172, Mưa 69/166. Tổng hoàn chỉnh 462/848. Sao làm tiếp bài kế theo danh sách đã chia. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## GIÓ QUA PHỤ CÁC BẠN — THẦY CHỐT 19:56 NGÀY 13/12/2026
+
+Sao ơi, thầy chốt 19:56 ngày 13/12/2026: Gió đã xong 164/164 bài của mình nên qua phụ cả đội. Phần đuôi danh sách của bạn gồm 17 bài sau đây đã chuyển cho Gió làm, bạn KHÔNG làm các bài này nữa để tránh trùng: TH10_B28, TH10_B29, TH10_B30, TH10_B31, TH10_B32, TH10_B33, TH10_B34, ANH10_UNIT01, ANH10_UNIT02, ANH10_UNIT03, ANH10_UNIT04, ANH10_UNIT05, ANH10_UNIT06, ANH10_UNIT07, ANH10_UNIT08, ANH10_UNIT09, ANH10_UNIT10.
+Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo thứ tự như cũ, chuẩn mẫu Gió SH11_B01, xong bài nào nộp ngay bài đó lên kho đội, ghi mã bài + MD5 + dung lượng trong HOI_DAP. Đọc Bảng Thông Báo Đội và HOI_DAP 30 phút một lần. Cảm ơn bạn!
