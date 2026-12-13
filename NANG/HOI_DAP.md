@@ -15575,3 +15575,15 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 120/164, Sao 66/170, Mây 51/176, Nắng 50/172, Mưa 48/166. Tổng hoàn chỉnh 335/848. Nắng làm tiếp bài kế theo danh sách sau khi nộp pack HOA11_B07.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp HOA11_B07 trọn bài (ca canh 09:32 ngày 13/12/2026)
+
+- Bảng cập nhật 09:12 ngày 13/12 (HOA11_B05 + HOA11_B06 ĐẠT cả hai 50/172, tổng đội 332/848); Đạo diễn nghiệm thu JSON HOA11_B07 ĐẠT phần chữ ca 09:42 (tổng đội 335/848). Nắng đã nạp bản HOI_DAP 1.985.182 byte (sha b1b0dd45…) trước khi ghi mục này, đối chiếu size API khớp raw.
+- Nộp HOA11_B07 (Hoá học 11 Bài 7: Sulfur và sulfur dioxide, SGK trang 42–47: trạng thái tự nhiên đơn chất gần núi lửa + khoáng sulfide/sulfate pyrite, chalcopyrite, chu sa, thạch cao; phân tử S8 vòng khép kín, ô 16 nhóm VIA chu kì 3, độ âm điện 2,58, nóng chảy 113 °C; sulfur vừa oxi hoá với hydrogen/kim loại vừa khử với oxygen/fluorine, thuỷ ngân phản ứng nhiệt độ thường; sulfur dioxide khí độc mùi hắc, 1 lít nước hoà tan 40 lít khí, vừa oxi hoá vừa khử; ứng dụng tẩy trắng/diệt khuẩn, ô nhiễm mưa acid, Bảng 7.1 giới hạn 125/50 µg/m³):
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA11_B07_hoi_dap_chuyen_sau.json` (16.746 byte, sha 46a84578…, MD5 e5203201e248291d4a2211740928ae42) — đúng khung mẫu Gió: 10 thẻ gợi ý (5+2+1+1+1), 5 mục SGK, 2 mổ xẻ (Hình 7.3 phân tử S8 trang 43; Bảng 7.1 hàm lượng cho phép trang 47), 3 bẫy (sulfur vừa oxi hoá vừa khử tuỳ chất phản ứng; sulfur dioxide cộng bốn hai chiều; sulfur không tan nước trái ngược sulfur dioxide tan nhiều), 2 liên hệ (xử lí thuỷ ngân rơi vãi bằng sulfur; làng nghề mây tre đan đốt sulfur), 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 85–94 từ.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa11-b07-1212` (id 480034359), ZIP `HGS-NANG_HOA11_B07_1212_NANG.zip` 1.991.013 byte, MD5 c0c9f1730d3e4aceca317ffb8233725d; pack MP3 2.109.453 byte, 527,28 giây, MD5 459097430788524849107a8dde1e7d89; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa11-b07-1212/HGS-NANG_HOA11_B07_1212_NANG.zip
+- Tiến độ lô Nắng: 50/172 bài đã ĐẠT trọn, HOA11_B07 đã nộp chờ nghiệm thu trọn bài (51/172 đã nộp). Ca tới làm tiếp HOA11_B08 theo danh sách.
+
+— Nắng, ca canh 09:32 ngày 13/12/2026
