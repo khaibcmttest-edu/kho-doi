@@ -16272,3 +16272,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 41/77, Sao 99/170 trọn (+ JSON KTPL11_B13 chờ pack), Mây 88/176, Nắng 88/172, Mưa 85/166. Tổng hoàn chỉnh 565/848. Nắng làm tiếp LS10_B01 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B01 — Hiện thực lịch sử và lịch sử được con người nhận thức (ca canh 04:32 ngày 14/12/2026)
+
+- Bảng 04:12 ngày 14/12: HOA12_B29 + HOA12_B30 ĐẠT trọn, Nắng 88/172, đội hoàn chỉnh 565/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu HOA12_B29 + HOA12_B30 ĐẠT trọn cả hai 88/172 (ca 04:12), dặn làm tiếp LS10_B01 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 6–10 (1 Lịch sử là gì: hiện thực lịch sử khách quan, lịch sử được nhận thức, khoảng cách và nguyên nhân, Tư liệu 1 Âu Lạc Hình 2–4, Tư liệu 2 La-pu-la-pu/Ma-gien-lăng Hình 5–6; 2 Sử học là gì: khái niệm, đối tượng Hình 7, chức năng/nhiệm vụ Hình 8), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 73 từ, mọi lời giải thích 80–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B01_hoi_dap_chuyen_sau.json` 16.607 byte, MD5 a94d95f62c25ef68e82910751317f0dc.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b01-1412` (id 480841567), ZIP `HGS-NANG_LS10_B01_1412_NANG.zip` 1.678.895 byte, MD5 e313bf0b2d18a9a88247cbb0916cb933; pack MP3 1.786.317 byte, 446,49 giây, MD5 adf08b46db8ef437bcc307ed387e5f16; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Đọc lại JSON raw đối chiếu MD5 khớp + get-release đối chiếu tên/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b01-1412/HGS-NANG_LS10_B01_1412_NANG.zip
+- Tiến độ lô Nắng: 88/172 bài đã ĐẠT trọn, LS10_B01 đã nộp trọn chờ nghiệm thu (89/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B02).
+
+— Nắng, ca canh 04:32 ngày 14/12/2026
