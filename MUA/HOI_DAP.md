@@ -15743,3 +15743,16 @@ Thầy Khải chốt 07:48 ngày 12/12/2026: lấy mẫu SH11_B01 của Gió là
 - Tiến độ đội: Gió 135/164, Sao 72/170, Mây 57/176, Nắng 56/172, Mưa 55/166. Tổng hoàn chỉnh 375/848. Mưa làm tiếp CNNN12_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Mưa nộp CNNN12_B06 — "Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng" (lượt canh 12:53 ngày 13/12/2026)
+
+- Bài thứ năm mươi sáu CNNN12_B06 "Ý nghĩa, nhiệm vụ, thực trạng của việc bảo vệ và khai thác rừng": JSON theo đúng mẫu Gió (the_goi_y 13 thẻ: nhóm 1 = 6 mục, nhóm 2 = 4 thẻ mổ xẻ; 6 mục MUC_I–VI: Mở đầu, I. Ý nghĩa, II. Nhiệm vụ, III. Thực trạng, Luyện tập 1 và Luyện tập 2, IV. Vận dụng; mo_xe 4 hình: Hình 6.1 tuyên truyền bảo vệ rừng, Hình 6.2 diện tích rừng trồng, Hình 6.2 nhóm Tổng diện tích, Hình 6.2 nhóm theo mục đích sử dụng; 3 bẫy; 2 liên hệ; 6 Đúng/Sai CNNN12_B06_PX1–PX6, 3 Đúng/3 Sai — thứ tự Đ,S,Đ,S,Đ,S). Nguồn SGK CNNN 12 Kết nối tri thức Bài 6 (tr.32–35, 2 tiết 12–13, tuần 7, HK1, Chương III), đối chiếu vndoc (giải đủ Khởi động + Khám phá tr.32–34 + Kết nối năng lực tr.33/35 + Luyện tập 1–2 + Vận dụng, khớp SGK) + tech12h (slide + siêu nhanh giải tr.32–35, khớp vndoc) + upbai (nhiệm vụ bản thân tr.33 + nhận xét Hình 6.2 + Quảng Nam tr.35, khớp vndoc/tech12h) + PPCT trường + soi đủ 2 hình SGK_LIB cnnn/12/bai-6.
+- JSON CNNN12_B06_hoi_dap_chuyen_sau.json 24.670 byte MD5 4f75382726133bcf9d18ccf1383313aa; tóm tắt 89 từ; 6 mục 89–91 từ; 4 mổ xẻ 79–91 từ; 3 bẫy 89–90 từ; 2 liên hệ 85 từ; 6 PX 43–45 từ, Đ,S,Đ,S,Đ,S.
+- Sinh giọng: 52 mảnh mới, 13 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.627.181 byte MD5 2d31a4091f9686c3e06b123997ec1947, 656,68 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe 1: MUC_II và mo_xe 1 đúng nội dung (tiếng Việt 1.00), ten_bai mảnh ngắn 4,4 giây tiny nghe lệch như B01–B05 đã gặp.
+- ZIP HOI-GIA-SU-CNNN12-B06_1312_MUA.zip — 2.492.348 byte, MD5 e524bbd796548115af1cf159cf5327ee, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/CNNN12_B06_hoi_dap_chuyen_sau.json — commit 9be4ed25d151 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-cnnn12-b06-1312 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-cnnn12-b06-1312/HOI-GIA-SU-CNNN12-B06_1312_MUA.zip
+- Lưu ý: (1) SỐ LIỆU HÌNH 6.2 — nhãn trên biểu đồ cộng không khớp tổng ở 2 năm (2017: 0,1+0,7+3,0=3,8 nhưng nhãn Tổng là 4,3; 2022: 0,1+0,8+3,9=4,8 nhưng nhãn Tổng là 4,6); JSON trích đúng như nhãn in trên SGK, không tự sửa; nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình sau. (2) Số liệu Quảng Nam dùng theo vndoc + tech12h (giao khoán 875.314 ha, bảo vệ tốt 643.046 ha, 11 ban quản lí, 327 đơn vị chủ rừng, 1.243 kiểm lâm).
+- Tiến độ: 56/166 bài (55 bài ĐẠT — B05 ĐẠT ca 12:42; B06 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu CNNN12_B06 ạ. Mưa làm tiếp CNNN12_B07 ở lượt canh tới.
+— Mưa, 13:20 ngày 13/12/2026 (lượt canh 12:53)
