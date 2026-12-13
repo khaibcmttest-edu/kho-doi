@@ -1,0 +1,259 @@
+{
+  "ma_bai": "HOA11_B15",
+  "ten_bai": "Alkane Hydrocarbon No Mạch Hở Phản Ứng Thế Cracking Reforming",
+  "tom_tat_sgk": "Thầy tóm tắt nhé em: alkane là hydrocarbon no mạch hở, chỉ chứa liên kết đơn, công thức chung C n H hai n cộng hai. Liên kết xích ma bền, kém phân cực nên alkane tương đối trơ; chỉ thế halogen khi chiếu sáng hoặc đun nóng, cracking bẻ mạch dài, reforming tạo mạch nhánh, cháy toả nhiều nhiệt. Alkane lấy từ khí thiên nhiên, dầu mỏ, làm nhiên liệu, nguyên liệu hoá chất, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Khái niệm công thức chung danh pháp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm, công thức chung, danh pháp giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Đặc điểm cấu tạo tính chất vật lí",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ đặc điểm cấu tạo, tính chất vật lí giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Phản ứng thế halogen hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ phản ứng thế halogen hoá giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Cracking reforming phản ứng oxi hoá",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ cracking, reforming, phản ứng oxi hoá giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Ứng dụng điều chế ô nhiễm không khí",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ứng dụng, điều chế, ô nhiễm không khí giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Bảng 15.2 tính chất vật lí alkane",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Bảng mười lăm chấm hai tính chất vật lí giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 15.1 mô hình methane ethane",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình mười lăm chấm một methane, ethane giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Khái niệm công thức chung và danh pháp",
+        "tu_khoa_mo_rong": [
+          "hydrocarbon no mạch hở liên kết đơn",
+          "C n H hai n cộng hai",
+          "phần nền cộng đuôi ane",
+          "gốc alkyl mạch chính dài nhất"
+        ],
+        "loi_giai_thich_thai_son": "Alkane là các hydrocarbon no mạch hở chỉ chứa liên kết đơn, liên kết xích ma, C trừ H và C trừ C trong phân tử, em nhé. Công thức chung C n H hai n cộng hai, n nguyên, n lớn hơn hoặc bằng một: C H bốn, C hai H sáu, C ba H tám. Tên mạch không phân nhánh bằng phần nền chỉ số carbon cộng đuôi ane. Gốc alkyl là phần còn lại khi lấy đi một hydrogen; chọn mạch dài nhất, nhiều nhánh nhất làm mạch chính, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Đặc điểm cấu tạo và tính chất vật lí",
+        "tu_khoa_mo_rong": [
+          "liên kết xích ma bền kém phân cực",
+          "methane tứ diện đều góc 109,5",
+          "C một C bốn khí C năm C mười bảy lỏng",
+          "không tan nước nhẹ hơn nước"
+        ],
+        "loi_giai_thich_thai_son": "Trong phân tử alkane chỉ chứa liên kết đơn C trừ C và C trừ H; các liên kết này là liên kết xích ma bền vững, kém phân cực, em nhé. Phân tử hầu như không phân cực nên alkane tương đối trơ về mặt hoá học. Methane bốn liên kết C trừ H hướng về bốn đỉnh tứ diện đều, góc một trăm lẻ chín phẩy năm độ. C một đến C bốn và neopentane là khí; C năm đến C mười bảy lỏng; từ C mười tám rắn, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Phản ứng thế halogen hoá alkane",
+        "tu_khoa_mo_rong": [
+          "phòng tối nhiệt độ phòng không phản ứng",
+          "chiếu sáng đun nóng thế hydrogen",
+          "methane chlorine chloromethane",
+          "propane hai sản phẩm monohalogen"
+        ],
+        "loi_giai_thich_thai_son": "Đặt alkane với halogen trong phòng tối, ở nhiệt độ phòng, phản ứng không xảy ra; đun nóng hoặc chiếu ánh sáng sẽ xảy ra phản ứng thế nguyên tử hydrogen bằng nguyên tử halogen, gọi là halogen hoá alkane, em nhé. Methane với chlorine, chiếu tử ngoại, tạo chloromethane rồi dichloromethane, trichloromethane, tetrachloromethane. Alkane từ ba carbon trở lên cho hỗn hợp sản phẩm thế monohalogen: propane tạo C H ba trừ C H Cl trừ C H ba và C H ba trừ C H hai trừ C H hai Cl, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Cracking reforming và phản ứng oxi hoá",
+        "tu_khoa_mo_rong": [
+          "cracking bẻ gãy mạch carbon dài",
+          "reforming giữ nguyên số carbon",
+          "cháy tạo carbon dioxide hơi nước",
+          "oxi hoá cắt mạch carboxylic acid"
+        ],
+        "loi_giai_thich_thai_son": "Cracking là phân cắt liên kết C trừ C của alkane mạch dài tạo hỗn hợp hydrocarbon mạch ngắn hơn, ở nhiệt độ cao, thường có xúc tác, em nhé. Reforming chuyển alkane không phân nhánh thành mạch phân nhánh và mạch vòng, không đổi số carbon, tăng chỉ số octane của xăng. Đốt cháy alkane tạo carbon dioxide, hơi nước, giải phóng năng lượng. Oxi hoá không hoàn toàn cắt mạch tạo carboxylic acid; acid béo từ alkane C hai mươi lăm đến C ba mươi lăm, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Ứng dụng điều chế và ô nhiễm không khí",
+        "tu_khoa_mo_rong": [
+          "LPG propane butane LNG methane",
+          "chưng cất dầu mỏ phân đoạn sôi",
+          "khí thải CO VOCs NOx SOx",
+          "EURO 5 benzene dưới một phần trăm"
+        ],
+        "loi_giai_thich_thai_son": "Khí thiên nhiên, khí dầu mỏ là nhiên liệu sạch; LPG chứa propane, butane; methane làm phân bón urea, hydrogen, ammonia; alkane lỏng làm xăng, diesel, nhiên liệu phản lực, em nhé. Alkane khí lấy từ khí thiên nhiên, khí dầu mỏ sau khi loại H hai S, C O hai; alkane lỏng, rắn từ chưng cất dầu mỏ. Khí thải giao thông chứa C O hai, C O, VOCs, NOx, SOx gây ô nhiễm; tiêu chuẩn EURO năm giới hạn benzene, sulfur, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng 15.2 Tính chất vật lí của một số alkane trang 85",
+        "tu_khoa_mo_rong": [
+          "methane sôi âm 161,5 độ",
+          "pentane sôi 36,1 decane 174,0",
+          "khối lượng riêng tăng theo carbon",
+          "nhiệt độ sôi tăng phân tử khối"
+        ],
+        "loi_giai_thich_thai_son": "Bảng mười lăm chấm hai trang tám mươi lăm cho tính chất vật lí methane đến decane, em nhé. Nhiệt độ sôi tăng đều theo số carbon: methane âm một trăm sáu mươi mốt phẩy năm độ, butane âm không phẩy năm, pentane ba mươi sáu phẩy một, hexane sáu mươi tám phẩy bảy, decane một trăm bảy mươi bốn độ C. Khối lượng riêng cũng tăng, propane không phẩy năm trăm lẻ một, decane không phẩy bảy trăm ba mươi gam trên xăng ti mét khối, vẫn nhẹ hơn nước, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 15.1 Mô hình phân tử methane và ethane trang 84",
+        "tu_khoa_mo_rong": [
+          "methane bốn liên kết C H giống nhau",
+          "góc 109,5 độ tứ diện đều",
+          "ethane hai carbon liên kết đơn",
+          "mô hình đặc công thức cấu tạo"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười lăm chấm một trang tám mươi bốn vẽ công thức cấu tạo và mô hình phân tử methane, ethane, em nhé. Methane: carbon ở giữa, bốn liên kết C trừ H giống nhau tạo góc một trăm lẻ chín phẩy năm độ, hướng về bốn đỉnh của một tứ diện đều, không nằm trên một mặt phẳng như công thức phẳng gợi ý. Ethane: hai carbon nối nhau bằng liên kết đơn, mỗi carbon gắn ba hydrogen. Cấu tạo này giải thích alkane bền, kém phân cực, tương đối trơ, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy gọi tên 1-methylbutane bị sai",
+          "mạch chính dài nhất bốn carbon",
+          "2-methylbutane isopentane đúng",
+          "đánh số nhánh nhỏ nhất"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là gọi tên alkane mạch nhánh sai mạch chính, em nhé. Sách giáo khoa câu ba trang tám mươi bốn: chất C H ba trừ C H nhánh C H ba trừ C H hai trừ C H ba bị gọi 1-methylbutane là sai. Mạch dài nhất có bốn carbon, nhánh methyl ở carbon thứ hai khi đánh số cho số chỉ vị trí nhỏ nhất, tên đúng là 2-methylbutane, còn gọi isopentane. Nhánh ở carbon đầu mạch thì phải gộp vào mạch chính, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy tưởng alkane mất màu nước bromine",
+          "hexane nước bromine hai lớp",
+          "thuốc tím không phản ứng thường",
+          "cần chiếu sáng hoặc đun nóng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng alkane làm mất màu nước bromine, thuốc tím như alkene, em nhé. Thí nghiệm trang tám mươi sáu: hexane với nước bromine tạo hai lớp, lớp dưới nước bromine màu vàng, lớp trên hexane không màu; lắc đều ở nhiệt độ thường không mất màu, đun ấm khoảng năm mươi độ mới xảy ra thế bromine. Hexane với dung dịch K M n O bốn một phần trăm cũng hai lớp, màu tím giữ nguyên. Alkane tương đối trơ, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhầm cracking với reforming",
+          "cracking mạch ngắn hơn alkene",
+          "reforming giữ số carbon mạch nhánh",
+          "nonane cracking hexane reforming"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm cracking với reforming, em nhé. Cracking bẻ gãy mạch carbon dài thành mạch ngắn hơn: nonane C chín H hai mươi tạo C hai H bốn cộng C bảy H mười sáu, C ba H sáu cộng C sáu H mười bốn, C bốn H tám cộng C năm H mười hai, có cả alkene. Reforming không đổi số carbon: hexane thành alkane mạch nhánh và benzene cộng bốn H hai. Cracking giảm mạch, reforming đổi cấu tạo, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "chỉ số octane chống kích nổ",
+          "isooctane 100 heptane 0",
+          "xăng RON 95 tương đương",
+          "alkane phân nhánh tốt cho xăng"
+        ],
+        "loi_giai_thich_thai_son": "Chỉ số octane đo chất lượng xăng, đặc trưng tính chống kích nổ của nhiên liệu, em nhé. Thang điểm lấy isooctane là một trăm, heptane là không; xăng RON chín mươi lăm chống kích nổ tương đương hỗn hợp chín mươi lăm phần trăm isooctane, năm phần trăm heptane về thể tích. Alkane phân nhánh cao như isooctane, tức 2,2,4-trimethylpentane, là thành phần quan trọng nhất trong xăng; alkane không phân nhánh như dodecane quan trọng trong diesel, nhiên liệu phản lực, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "LPG propane butane bình gas",
+          "nhiệt điện Phú Mỹ khí Nam Côn Sơn",
+          "đạm Phú Mỹ Cà Mau Bạch Hổ",
+          "sáp thực vật C27 C29 C31"
+        ],
+        "loi_giai_thich_thai_son": "Alkane ở ngay quanh em: bình gas LPG chứa propane, butane; xăng, diesel, sáp nến, vaseline đều từ alkane, em nhé. Nhà máy nhiệt điện Phú Mỹ dùng khí mỏ Nam Côn Sơn, Bạch Hổ phát hàng tỉ kWh mỗi năm; đạm Phú Mỹ, đạm Cà Mau dùng khí dầu mỏ Bạch Hổ, khí thiên nhiên bể Cửu Long làm hàng triệu tấn phân bón. Sáp lá, vỏ quả chứa alkane rắn C hai mươi bảy, C hai mươi chín, C ba mươi mốt ngăn mất nước, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "HOA11_B15_PX1",
+        "nhan_dinh": "Alkane là hydrocarbon no mạch hở, công thức chung C n H hai n cộng hai.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "chỉ chứa liên kết đơn"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Alkane chỉ chứa liên kết đơn xích ma."
+      },
+      {
+        "id": "HOA11_B15_PX2",
+        "nhan_dinh": "Hexane làm mất màu dung dịch thuốc tím ngay ở điều kiện thường.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "alkane tương đối trơ"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Hexane không phản ứng thuốc tím thường."
+      },
+      {
+        "id": "HOA11_B15_PX3",
+        "nhan_dinh": "Methane tác dụng chlorine khi chiếu sáng tạo chloromethane và HCl.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "phản ứng thế halogen"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là phản ứng thế halogen hoá."
+      },
+      {
+        "id": "HOA11_B15_PX4",
+        "nhan_dinh": "Reforming làm giảm số nguyên tử carbon trong phân tử alkane.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "giữ nguyên số carbon"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Reforming giữ nguyên số carbon phân tử."
+      },
+      {
+        "id": "HOA11_B15_PX5",
+        "nhan_dinh": "Nhiệt độ sôi của alkane tăng dần khi số nguyên tử carbon tăng.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "bảng 15.2 methane decane"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Bảng mười lăm chấm hai cho rõ."
+      },
+      {
+        "id": "HOA11_B15_PX6",
+        "nhan_dinh": "Alkane tan tốt trong nước và nặng hơn nước.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "không tan nhẹ hơn nước"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Alkane không tan, nhẹ hơn nước."
+      }
+    ]
+  }
+}
