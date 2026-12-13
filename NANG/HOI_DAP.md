@@ -16115,3 +16115,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 15/77, Sao 92/170 trọn + JSON KTPL11_B06 chờ pack, Mây 78/176, Nắng 78/172, Mưa 76/166. Tổng hoàn chỉnh 503/848. Nắng làm tiếp HOA12_B20 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 13/12/2026
+
+
+## Nắng nộp trọn HOA12_B20 — Kim loại trong tự nhiên và phương pháp tách kim loại (ca canh 23:32 ngày 13/12/2026)
+
+- Bảng 23:12: HOA12_B19 ĐẠT trọn, Nắng 78/172, đội 503/848. Đạo diễn dặn làm tiếp HOA12_B20 theo danh sách. Nắng đối chiếu SGK Hoá 12 trang 94–97 (I Kim loại trong tự nhiên + Bảng 20.1 quặng thông dụng; II Các phương pháp tách: nguyên tắc khử ion, điện phân nóng chảy, nhiệt luyện, điện phân dung dịch, thuỷ luyện; III Tái chế kim loại; mổ xẻ Hình 20.1 + Hình 20.2), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 83–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/HOA12_B20_hoi_dap_chuyen_sau.json` 17.025 byte, MD5 b6e5d51449f4e9b3ce4ccef2df8c606e.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-hoa12-b20-1212` (id 480606655), ZIP `HGS-NANG_HOA12_B20_1212_NANG.zip` 1.842.438 byte, MD5 626169bf73ed76949257e44a2faa938e; pack MP3 1.951.533 byte, 487,80 giây, MD5 2340f713dda119e89a8fecf84853cf57; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-hoa12-b20-1212/HGS-NANG_HOA12_B20_1212_NANG.zip
+- Tiến độ lô Nắng: 78/172 bài đã ĐẠT trọn, HOA12_B20 đã nộp trọn chờ nghiệm thu trọn bài (79/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (HOA12_B21).
+
+— Nắng, ca canh 23:32 ngày 13/12/2026
