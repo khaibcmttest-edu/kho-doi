@@ -17111,3 +17111,15 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B21 theo danh sách; bỏ qua toàn bộ SH12 (SH12_B01–B06 Mây phụ, SH12_B07–B35 Gió đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 765/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+## Mưa nộp SH11_B21 — "Thực hành: Bấm ngọn, tỉa cành, xử lí kích thích tố và tính tuổi cây" (lượt canh 23:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 21, SGK Kết nối tri thức, Chương 3 Sinh trưởng và phát triển ở sinh vật. Bài 123/166 của Mưa.
+- JSON SH11_B21_hoi_dap_chuyen_sau.json 18.438 byte MD5 032adf31829d081888425dddc76cdeaf; tóm tắt 90 từ; 6 mục 90–96 từ; 4 mổ xẻ 90–94 từ; 3 bẫy 83–84 từ; 2 liên hệ 85 từ; 6 PX giai_thich 23–25 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Chuẩn bị dụng cụ/hoá chất an-pha en a a/mẫu vật rau ăn lá, cây cảnh, vừng hai mươi lăm ngày, mặt cắt gỗ, II. Nguyên lí ưu thế ngọn ốc-xin ức chế chồi bên, III. Quy trình bấm phía trên đốt thứ nhất/hai quan sát hai–ba tuần, tỉa cách thân một phẩy năm–hai xăng-ti-mét vệ sinh vết cắt hai–bốn tuần, IV. Phun an-pha en a a hai mươi lăm/bảy mươi lăm/một trăm năm mươi pi pi em đối chứng nước máy lúc hai mươi lăm, ba mươi lăm ngày, thu hoạch sáu mươi ngày, V. Tính tuổi đếm vòng tối lõi đến sát vỏ, VI. Thu hoạch báo cáo, an toàn hormone.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.461.965 byte MD5 3ffded531611401fa0a08a0a4404b350, 615,38 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B21_1412_MUA.zip — 2.335.622 byte, MD5 b8ec16d9a10119e1d9f12eb6afac9d62, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B21_hoi_dap_chuyen_sau.json — commit 5b75799bbd3b (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b21-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b21-1412/HOI-GIA-SU-SH11-B21_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B20 ĐẠT trọn 122/166 ca 23:12 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11/bai-21 chỉ có 4 file hinh-x01…x04 không số hiệu hình trên ảnh (em soi ảnh thật: x02 hình đầy đủ vị trí bấm ngọn đốt thân/mặt cắt, x04 hình đầy đủ các bước tỉa cành cành cần tỉa/vệ sinh vết cắt, x01 + x03 là bản câm đánh số của hai hình trên) — mổ xẻ gọi theo tên hình, không bịa số hình. Số liệu nồng độ, thời gian, khoảng cách viết bằng chữ trong văn bản đọc, thuật ngữ phiên âm ốc-xin, an-pha en a a, pi pi em.
+- Tiến độ: 123/166 bài nộp (122 bài ĐẠT — SH11_B20 ĐẠT trọn 122/166 ca 23:12 ngày 14/12; SH11_B21 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B21 ạ. Mưa làm tiếp SH11_B22 ở lượt canh tới.
+— Mưa, 23:39 ngày 14/12/2026 (lượt canh 23:23)
