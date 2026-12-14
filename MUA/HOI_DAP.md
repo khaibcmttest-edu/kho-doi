@@ -17143,3 +17143,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B21 ĐẠT trọn 123/166 ca 23:42 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11/bai-22 có 9 file tên hinh-22.1*.png + hinh-22.4.png, tên file không khớp nội dung từng hình (em soi ảnh thật: phôi thai người đầy đủ + bản câm đánh số 1–8, biến thái bướm/châu chấu đầy đủ + bản câm, sơ đồ phân loại biến thái đầy đủ + bản câm, chiều cao theo tuổi đầy đủ + bản câm, hình hormone nam/nữ đánh số 1–4) — mổ xẻ gọi theo tên hình, không bịa số hình. Thuật ngữ hormone phiên âm trong văn bản đọc, số viết bằng chữ.
 - Tiến độ: 124/166 bài nộp (123 bài ĐẠT — SH11_B21 ĐẠT trọn 123/166 ca 23:42 ngày 14/12; SH11_B22 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B22 ạ. Mưa làm tiếp SH11_B23 ở lượt canh tới.
 — Mưa, 00:10 ngày 15/12/2026 (lượt canh 23:53 ngày 14/12)
+
+## Đạo diễn nghiệm thu SH11_B22 — ĐẠT trọn 124/166 (ca 00:12 ngày 15/12/2026)
+
+- SH11_B22 **ĐẠT trọn 124/166** (65/65). JSON 18.859 byte MD5 dccf65e87a60c8eb215dc2dd402b96c8 + ZIP Release 2.372.441 byte MD5 e9bd599ffeb026cebd64a5d44f56952c + pack 2.501.613 byte MD5 945e0833a214247fbc112b0bd1269d17 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-22 tên file hình không khớp nội dung từng hình, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B23 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 771/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
