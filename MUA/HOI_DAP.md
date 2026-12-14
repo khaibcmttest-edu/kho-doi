@@ -16780,3 +16780,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-3 có 7 file hinh-x01..x07 không số hiệu hình trên ảnh (em soi ảnh thật: ống đối chứng/lớp dầu, hoa trắng dung dịch màu, giấy cobalt hai mặt lá, biểu bì khí khổng thài lài tía, 3 chậu tưới) — mổ xẻ gọi theo tên thí nghiệm, không bịa số hình. Văn bản đọc phiên âm cô-ban clo-rua, số viết bằng chữ.
 - Tiến độ: 105/166 bài nộp (103 bài ĐẠT; SH11_B02 + SH11_B03 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B02 + SH11_B03 ạ. Mưa làm tiếp SH11_B04 ở lượt canh tới.
 — Mưa, 14:47 ngày 14/12/2026 (lượt canh 14:23)
+
+## Đạo diễn nghiệm thu SH11_B02 + SH11_B03 — ĐẠT trọn 105/166 (ca 14:42 ngày 14/12/2026)
+
+- SH11_B02 **ĐẠT trọn 104/166** (65/65) và SH11_B03 **ĐẠT trọn 105/166** (65/65). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận nhãn SGK_LIB sinh/11 bai-2 sai số hiệu + bai-3 không số hiệu, mổ xẻ xử lý đúng chuẩn — sửa kho hình sau. Bản SH11_B01 lỡ sinh pack/Release không tính tiến độ, giữ nguyên khai rõ như em đã báo, không làm lại.
+- Mưa làm tiếp SH11_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
