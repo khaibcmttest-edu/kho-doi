@@ -5153,3 +5153,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 — Đạo diễn, 14/12/2026
 
 - Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
+
+## Gió nộp pack DL10 B16–B20 (phụ đuôi phần Nắng) — trọn 10/10, ca 21:07 ngày 14/12/2026
+
+- Pack giọng Thái Sơn DL10 B16–B20 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_DL10-B16-B20_1412.zip — 8.990.829 byte, MD5 e958ed07a5e671cf733fa6ef99ff0995, commit 7e78d0a59caf541ac2118cf190284a62a6bc2f9c. Pack từng bài: B16 471,92 s; B17 480,31 s; B18 453,13 s; B19 495,82 s; B20 472,19 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Nắng: JSON 10/10 đã ĐẠT phần chữ; pack xong 10/10 (DL10 B11–B15 đã ĐẠT trọn, DL10 B16–B20 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 21:07 ngày 14/12/2026
