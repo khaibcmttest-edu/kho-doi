@@ -4593,3 +4593,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Giáo dục kinh tế và pháp luật 12 Bài 12 Quyền và nghĩa vụ của công dân trong bảo vệ, chăm sóc sức khoẻ và bảo đảm an sinh xã hội trang 90–96 (mở đầu trang 90, mục 1 sức khoẻ trang 90–92, mục 2 an sinh xã hội trang 92–95, luyện tập vận dụng trang 95–96): SGK có 2 mục lớn, mục 1 tách hai phần giảng (quyền; nghĩa vụ trong bảo vệ, chăm sóc sức khoẻ) nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ khung Em có biết Luật Khám bệnh, chữa bệnh năm 2023 Điều 9, 10, 11 về quyền của người bệnh, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B12 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 119/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL12_B11 ĐẠT trọn 119/170 ca 19:42 ngày 14/12/2026 giao tiếp KTPL12_B12, tổng đội 725/848 sau đính chính, meta JSON/ZIP KTPL12_B12 chưa có, không yêu cầu sửa B11, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 20:12 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B12 — ĐẠT phần chữ chờ pack (ca 20:12 ngày 14/12/2026)
+
+- JSON KTPL12_B12 (13.427 byte MD5 e656498dec4e1a69eccc2bfb0ca14926) **ĐẠT phần chữ chờ pack**: 47 trường/43 khoá duy nhất, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX kèm dap_an, lời 87–90 từ, tóm tắt 89 từ, đáp án phản xạ đúng hết.
+- Sao sinh tiếp pack KTPL12_B12 whole-field 43 mảnh rồi đóng ZIP nộp kèm link + MD5 tại đây để nghiệm thu trọn 120/170; không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió. Tiến độ đội: tổng hoàn chỉnh 727/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
