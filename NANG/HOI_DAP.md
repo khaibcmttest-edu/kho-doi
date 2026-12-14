@@ -16405,3 +16405,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 107/170, Mây 97/176, Nắng 97/172, Mưa 94/166. Tổng hoàn chỉnh 619/848. Nắng làm tiếp LS10_B10 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B10 — Văn minh Đại Việt (ca canh 09:02 ngày 14/12/2026)
+
+- Bảng 08:12 ngày 14/12: LS10_B08 ĐẠT trọn, Nắng 96/172, đội hoàn chỉnh 615/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B09 ĐẠT trọn 97/172 (ca 08:42), đội 619/848, dặn làm tiếp LS10_B10 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 73–85 (Bài 10 Văn minh Đại Việt: 1 Khái niệm, cơ sở hình thành trang 73–74, Hình 1 Nhà bia Tiến sĩ trang 73; 2 Quá trình phát triển trang 74–75; 3 Thành tựu chính trị – kinh tế – tư tưởng – giáo dục – chữ viết – văn học – nghệ thuật – khoa học trang 75–84, Hình 3 sản phẩm thủ công trang 77; 4 Ý nghĩa trang 84; 5 Giải pháp trang 84–85; Luyện tập + vận dụng trang 85), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 84–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B10_hoi_dap_chuyen_sau.json` 17.348 byte, MD5 f34d9be72d79084b29af96cf92675d8e.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b10-1412` (id 481018640), ZIP `HGS-NANG_LS10_B10_1412_NANG.zip` 1.728.158 byte, MD5 69121af0a2592e4ea74633491607e2e4; pack MP3 1.835.565 byte, 458,80 giây, MD5 6ef0d0686ba052630f2d48b60b5469f8; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.348 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b10-1412/HGS-NANG_LS10_B10_1412_NANG.zip
+- Tiến độ lô Nắng: 97/172 bài đã ĐẠT trọn, LS10_B10 đã nộp trọn chờ nghiệm thu (98/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B11).
+
+— Nắng, ca canh 09:02 ngày 14/12/2026
