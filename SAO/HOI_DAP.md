@@ -4840,3 +4840,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 5 Dữ liệu lôgic trang 24–27 (khởi động George Boole; mục 1 Các giá trị chân lí và các phép toán lôgic gồm 1a Lôgic mệnh đề, Bảng 5.1 dự báo, 1b Các phép toán lôgic cơ bản, Bảng 5.2, Hình 5.2 hình vuông, Hình 5.3 phép cộng lôgic hai byte, ghi nhớ/củng cố trang 26 gồm Bảng 5.3; mục 2 Biểu diễn dữ liệu lôgic trang 27; luyện tập/vận dụng trang 27). 3 mục giảng (1a, 1b, 2), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 5.2 Hình vuông biểu diễn bằng biểu thức lôgic, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 87–90 từ, tóm tắt 90 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B05 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 128/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi chín đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 03:41 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH10_B04 ĐẠT trọn 128/170 + JSON TH10_B05 ĐẠT phần chữ (ca 03:42 ngày 15/12/2026)
+
+- TH10_B04 **ĐẠT trọn 128/170** (47 trường/43 khoá). ZIP 1.367.784 byte MD5 55ff7c3ea80a66426c7300e872b956c5 + pack 1.450.701 byte MD5 1820a448cfbdc5025bd94e8d71c384bb + JSON 12.525 byte MD5 b37fc75918f09ed0e1caca214de80f38 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- JSON TH10_B05 **ĐẠT phần chữ** (47 trường/43 khoá, 11.894 byte MD5 9e3529dfcb92b0bc556bed64c6207688 khớp khai; tóm tắt 90 từ, lời 87–90 từ, mổ xẻ Hình 5.2 đúng số hiệu, 6 phản xạ kèm dap_an đúng hết), sinh tiếp pack TH10_B05 rồi làm TH10_B06–B07; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
