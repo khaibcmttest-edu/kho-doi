@@ -1,0 +1,293 @@
+{
+ "ma_bai": "SH11_B29",
+ "ten_bai": "Bài 29: Một số ngành nghề liên quan đến sinh học cơ thể",
+ "tom_tat_sgk": "Bài hai mươi chín một số ngành nghề liên quan đến sinh học cơ thể giúp em nối kiến thức đã học với lựa chọn nghề nghiệp tương lai. Sinh học cơ thể là nền tảng của y học, dược học, nuôi trồng thuỷ sản, trồng trọt, chăn nuôi, thú y, lâm nghiệp. Hiểu cấu tạo, hoạt động sống của cơ thể người, cây trồng, vật nuôi, cây rừng giúp chẩn đoán, điều trị bệnh, cải tạo giống, nâng cao năng suất, bảo vệ rừng, động vật quý hiếm nhé em. Đây là bài khép sách Sinh học mười một, mở hướng chọn nghề cho em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Cơ thể người là đối tượng trung tâm",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần sinh học cơ thể với y học, dược học giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Cải tạo giống, kiểm soát dịch bệnh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần sinh học cơ thể với nuôi trồng thuỷ sản giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chọn giống, tăng năng suất",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần trồng trọt, chăn nuôi, thú y giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chọn cây rừng, bảo vệ động vật quý hiếm",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần sinh học cơ thể với lâm nghiệp giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Tính toàn năng của tế bào",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần nuôi cấy mô tế bào giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Hiểu sinh học cơ thể để chọn đúng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần triển vọng, lựa chọn nghề giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ ngành y học, dược học: Bác sĩ, dược sĩ, kĩ thuật viên y học",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ ngành y học, dược học giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ ngành nuôi trồng thuỷ sản: Giống, thức ăn, nước nuôi, dịch bệnh",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ ngành nuôi trồng thuỷ sản giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ trồng trọt, chăn nuôi, thú y: Giống cây, giống vật nuôi, chăm sóc",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ trồng trọt, chăn nuôi, thú y giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ lâm nghiệp, nuôi cấy mô: Cây rừng, đô thị, tế bào toàn năng",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ lâm nghiệp, nuôi cấy mô giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Y học, dược học: Cơ thể người là đối tượng trung tâm",
+    "loi_giai_thich_thai_son": "Cơ thể con người là đối tượng của y học, dược học nên sinh học cơ thể là môn học không thể thiếu trong hiện tại, tương lai. Hiểu biết giải phẫu cơ thể, sinh lí học, sinh lí bệnh, lâm sàng là cơ sở chẩn đoán, điều trị bệnh, điều chế thuốc chữa bệnh, nâng cao sức khoẻ. Ứng dụng ở nhiều cấp độ, từ cơ thể đến phân tử: tế bào gốc tạo mô, cơ quan thay thế hư hỏng, thuốc hướng đích cấp độ na-nô, cơ quan nhân tạo tim, phổi, thận, da, xương nhé em.",
+    "tu_khoa_mo_rong": [
+     "sinh học cơ thể y học dược học",
+     "giải phẫu sinh lí bệnh chẩn đoán điều trị",
+     "Bài 29"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Nuôi trồng thuỷ sản: Cải tạo giống, kiểm soát dịch bệnh",
+    "loi_giai_thich_thai_son": "Nuôi trồng thuỷ sản nước ngọt, nước mặn, nước lợ là ngành nghề quan trọng của nước ta. Hiểu biết sinh học cơ thể của cá, tôm và các loài thuỷ sản giúp áp dụng kĩ thuật tiên tiến trong cải tạo giống, cải thiện điều kiện nuôi dưỡng như thức ăn, nước nuôi, kiểm soát dịch bệnh, nhằm nâng cao năng suất, chất lượng sản phẩm. Nghề liên quan có kĩ sư thuỷ sản, nghiên cứu viên, kĩ thuật viên thuỷ sản, làm việc ở trại giống, ao nuôi, cơ quan quản lí nhé em.",
+    "tu_khoa_mo_rong": [
+     "sinh học cơ thể nuôi trồng thuỷ sản",
+     "cải tạo giống thức ăn nước nuôi dịch bệnh",
+     "Bài 29"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Trồng trọt, chăn nuôi, thú y: Chọn giống, tăng năng suất",
+    "loi_giai_thich_thai_son": "Hiểu biết đặc điểm sinh học cơ thể giúp lựa chọn giống cây trồng, vật nuôi phù hợp, năng suất cao, áp dụng biện pháp kĩ thuật tăng năng suất cây trồng, vật nuôi. Tương lai tiếp tục ứng dụng công nghệ sinh học tiên tiến sản xuất cây trồng chất lượng cao, thuốc bảo vệ thực vật sinh học diệt sâu bệnh, thuốc chữa bệnh cho vật nuôi. Nghề liên quan có kĩ sư chăn nuôi, khoa học cây trồng, công nghệ sinh học, công nghệ thực phẩm, bác sĩ thú y chăm sóc sức khoẻ vật nuôi nhé em.",
+    "tu_khoa_mo_rong": [
+     "trồng trọt chăn nuôi thú y chọn giống",
+     "công nghệ sinh học thuốc bảo vệ thực vật sinh học",
+     "Bài 29"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Lâm nghiệp: Chọn cây rừng, bảo vệ động vật quý hiếm",
+    "loi_giai_thich_thai_son": "Hiểu biết đặc điểm sinh học của cây rừng giúp lựa chọn loại cây phù hợp trồng rừng, trồng trong đô thị, đề ra biện pháp sinh học bảo vệ rừng, động vật quý hiếm. Cây rừng khác nhau về tốc độ sinh trưởng, nhu cầu ánh sáng, nước, đất, khả năng chịu hạn, chịu mặn, nên trồng sai loài, sai nơi cây chậm lớn, rừng kém chất lượng. Nghề liên quan có kĩ sư lâm nghiệp, nghiên cứu viên, kĩ thuật viên lâm nghiệp, kiểm lâm bảo vệ rừng nhé em.",
+    "tu_khoa_mo_rong": [
+     "sinh học cơ thể lâm nghiệp cây rừng",
+     "trồng rừng đô thị bảo vệ động vật quý hiếm",
+     "Bài 29"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Nuôi cấy mô tế bào: Tính toàn năng của tế bào",
+    "loi_giai_thich_thai_son": "Công nghệ nuôi cấy mô tế bào thực hiện được nhờ hiểu biết cơ thể thực vật, động vật đều cấu tạo từ tế bào, các tế bào có cùng hệ gen nhưng biệt hoá khác nhau. Tế bào có tính toàn năng, có ở hầu hết tế bào thực vật, một số tế bào động vật, nuôi cấy trong môi trường thích hợp, đủ chất dinh dưỡng có thể phát triển thành cơ quan, cơ thể hoàn chỉnh. Đây là nền tảng nhân giống cây sạch bệnh, sản xuất cây chất lượng cao nhé em.",
+    "tu_khoa_mo_rong": [
+     "nuôi cấy mô tế bào tính toàn năng",
+     "hệ gen biệt hoá tế bào nhân giống sạch bệnh",
+     "Bài 29"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Triển vọng, chọn nghề: Hiểu sinh học cơ thể để chọn đúng",
+    "loi_giai_thich_thai_son": "Sinh học cơ thể liên quan nhiều ngành nghề: y, dược, trồng trọt, chăn nuôi, thú y, lâm nghiệp, thuỷ sản, nên hiểu biết này cần thiết cho lựa chọn ngành nghề. Em cần đối chiếu sở thích, năng lực học tập, sức khoẻ, điều kiện gia đình, nhu cầu xã hội, triển vọng tương lai của nghề. Nghề nào cũng đòi hỏi học tốt sinh học, hoá học, rèn tỉ mỉ, trung thực, trách nhiệm, an toàn, đạo đức nghề nghiệp, học tập suốt đời nhé em.",
+    "tu_khoa_mo_rong": [
+     "triển vọng ngành nghề sinh học cơ thể",
+     "lựa chọn nghề sở thích năng lực nhu cầu xã hội",
+     "Bài 29"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Sơ đồ ngành y học, dược học: Bác sĩ, dược sĩ, kĩ thuật viên y học",
+    "loi_giai_thich_thai_son": "Đọc sơ đồ ngành y, dược: ở trung tâm là cơ thể con người, xung quanh là bác sĩ chẩn đoán, điều trị, dược sĩ điều chế thuốc, bác sĩ pháp y tìm nguyên nhân bệnh, tử vong qua dấu hiệu tổn thương, nhiễm độc, kĩ thuật viên y học xét nghiệm, hỗ trợ điều trị. Tất cả dựa trên giải phẫu, sinh lí, sinh lí bệnh; hiểu cơ thể càng sâu, chẩn đoán càng chính xác, thuốc càng hiệu quả, an toàn cho người bệnh nhé em.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ y học dược học bác sĩ dược sĩ",
+     "pháp y kĩ thuật viên y học giải phẫu sinh lí",
+     "Bài 29"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ ngành nuôi trồng thuỷ sản: Giống, thức ăn, nước nuôi, dịch bệnh",
+    "loi_giai_thich_thai_son": "Đọc sơ đồ thuỷ sản theo bốn khâu: cải tạo giống chọn cá, tôm sinh trưởng nhanh, kháng bệnh; cải thiện thức ăn, nước nuôi đúng nhu cầu sinh lí từng giai đoạn; kiểm soát dịch bệnh bằng vệ sinh ao, cách li, vắc-xin; thu hoạch sản phẩm năng suất, chất lượng cao. Kĩ sư, kĩ thuật viên thuỷ sản theo dõi từng khâu, ghi số liệu trung thực, một khâu yếu như nước bẩn, bệnh bùng phát kéo theo cả vụ nuôi thất bại nhé em.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ nuôi trồng thuỷ sản giống dịch bệnh",
+     "thức ăn nước nuôi kĩ sư thuỷ sản",
+     "Bài 29"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ trồng trọt, chăn nuôi, thú y: Giống cây, giống vật nuôi, chăm sóc",
+    "loi_giai_thich_thai_son": "Đọc sơ đồ trồng trọt, chăn nuôi, thú y: khoa học cây trồng chọn giống cây năng suất, chất lượng cao, kĩ sư chăn nuôi chọn giống vật nuôi, phối hợp thức ăn, chuồng trại, bác sĩ thú y phòng, chữa bệnh vật nuôi. Công nghệ sinh học, công nghệ thực phẩm hỗ trợ sản xuất thuốc bảo vệ thực vật sinh học, chế biến nông sản. Ba nhánh cùng dựa trên hiểu biết sinh trưởng, phát triển, sinh sản của cây trồng, vật nuôi nhé em.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ trồng trọt chăn nuôi thú y",
+     "giống cây trồng vật nuôi công nghệ thực phẩm",
+     "Bài 29"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ lâm nghiệp, nuôi cấy mô: Cây rừng, đô thị, tế bào toàn năng",
+    "loi_giai_thich_thai_son": "Đọc sơ đồ lâm nghiệp, nuôi cấy mô: kĩ sư lâm nghiệp chọn cây phù hợp đất, khí hậu để trồng rừng, trồng cây đô thị, bảo vệ động vật quý hiếm bằng biện pháp sinh học. Bên cạnh, nuôi cấy mô lấy tế bào toàn năng nuôi trong môi trường đủ dinh dưỡng tạo cây con đồng đều, sạch bệnh đem trồng rừng, trồng sản xuất. Hai hướng gặp nhau ở nhân giống cây chất lượng cao, phục hồi rừng bền vững nhé em.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ lâm nghiệp nuôi cấy mô tế bào toàn năng",
+     "cây rừng đô thị bảo vệ động vật quý hiếm",
+     "Bài 29"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm sinh học cơ thể chỉ liên quan nghề bác sĩ: ngoài y, dược còn có thuỷ sản, trồng trọt, chăn nuôi, thú y, lâm nghiệp. Bẫy nhầm bác sĩ thú y thuộc nhóm y học người: thú y chăm sóc vật nuôi, thuộc nhóm chăn nuôi, thú y, thuỷ sản, tuy cùng dùng kiến thức giải phẫu, sinh lí, bệnh học. Nhớ đối tượng phục vụ để xếp đúng nhóm ngành nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy sinh học cơ thể nhiều ngành nghề",
+     "bác sĩ thú y nhóm chăn nuôi",
+     "Bài 29"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm nuôi cấy mô chỉ cần cắt một mảnh cây cắm xuống đất: nuôi cấy mô là nuôi tế bào, mô trong môi trường thích hợp, đủ dinh dưỡng, vô trùng, nhờ tính toàn năng mới phát triển thành cơ quan, cơ thể hoàn chỉnh. Bẫy nhầm mọi tế bào đều toàn năng như nhau: tính toàn năng có ở hầu hết tế bào thực vật, chỉ một số tế bào động vật nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy nuôi cấy mô tính toàn năng",
+     "tế bào thực vật động vật toàn năng",
+     "Bài 29"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm chọn nghề chỉ cần nghề đang hot, lương cao: cần đối chiếu sở thích, năng lực, sức khoẻ, nhu cầu xã hội, triển vọng dài hạn, vì nghề gắn bó nhiều năm. Bẫy nhầm học sinh học giỏi là đủ làm mọi nghề liên quan: còn cần hoá học, toán, kĩ năng thực hành, tỉ mỉ, trung thực số liệu, đạo đức, an toàn nghề nghiệp, học suốt đời nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy chọn nghề theo xu hướng",
+     "năng lực sở thích triển vọng nghề",
+     "Bài 29"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, nghề thuỷ sản, trồng trọt, chăn nuôi rất gần gũi: nuôi cá, tôm, trồng lúa, cây ăn trái, nuôi heo, gà, bò đều cần hiểu sinh trưởng, sinh sản, bệnh của cây trồng, vật nuôi. Em học tốt bài này sẽ hiểu vì sao bà con chọn giống tốt, giữ nước ao sạch, tiêm phòng cho vật nuôi, bón phân cân đối, từ đó định hướng học nghề nông nghiệp, thuỷ sản, thú y phục vụ quê hương nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "thuỷ sản trồng trọt chăn nuôi thú y"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, bệnh viện, trạm y tế, nhà thuốc, vườn cây, hàng cây đô thị cũng cần người giỏi sinh học cơ thể: bác sĩ, dược sĩ, điều dưỡng chăm sóc sức khoẻ, kĩ thuật viên xét nghiệm, người trồng, chăm sóc cây xanh chọn loài phù hợp đất, khí hậu. Em quan tâm nghề nào hãy tìm hiểu môn học cần thiết, trường đào tạo, công việc hằng ngày, rồi rèn nền tảng sinh học, hoá học từ bây giờ nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "y dược cây xanh đô thị Mang Thít",
+     "định hướng nghề nghiệp"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH11_B29_PX1",
+    "nhan_dinh": "Sinh học cơ thể là môn học không thể thiếu đối với ngành y học, dược học.",
+    "giai_thich_chuan": "Nhận định này đúng. Cơ thể người là đối tượng của y, dược Giải phẫu, sinh lí, sinh lí bệnh, lâm sàng là cơ sở chẩn đoán, điều trị bệnh, điều chế thuốc, ứng dụng từ cấp cơ thể đến phân tử, tế bào gốc, thuốc hướng đích na-nô. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 29"
+    ]
+   },
+   {
+    "id": "SH11_B29_PX2",
+    "nhan_dinh": "Bác sĩ thú y thuộc nhóm ngành y học chăm sóc sức khoẻ con người.",
+    "giai_thich_chuan": "Nhận định này sai. Thú y chăm sóc vật nuôi, thuộc chăn nuôi Bác sĩ thú y phòng, chữa bệnh cho heo, gà, bò, cá, tôm, dùng kiến thức sinh lí, bệnh học động vật, xếp nhóm chăn nuôi, thú y, thuỷ sản, không xếp y học người. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 29"
+    ]
+   },
+   {
+    "id": "SH11_B29_PX3",
+    "nhan_dinh": "Nuôi trồng thuỷ sản dùng hiểu biết sinh học để cải tạo giống, kiểm soát dịch bệnh.",
+    "giai_thich_chuan": "Nhận định này đúng. Nhờ đó năng suất, chất lượng sản phẩm tăng Kĩ thuật tiên tiến còn cải thiện thức ăn, nước nuôi đúng nhu cầu từng giai đoạn, nâng năng suất, chất lượng cá, tôm nước ngọt, nước mặn, nước lợ. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 29"
+    ]
+   },
+   {
+    "id": "SH11_B29_PX4",
+    "nhan_dinh": "Nuôi cấy mô thực hiện được vì mọi tế bào động vật đều có tính toàn năng.",
+    "giai_thich_chuan": "Nhận định này sai. Chỉ một số tế bào động vật toàn năng Tính toàn năng có ở hầu hết tế bào thực vật, nuôi cấy trong môi trường thích hợp, đủ dinh dưỡng, vô trùng mới thành cơ quan, cơ thể hoàn chỉnh, sạch bệnh. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 29"
+    ]
+   },
+   {
+    "id": "SH11_B29_PX5",
+    "nhan_dinh": "Hiểu đặc điểm cây rừng giúp chọn cây phù hợp trồng rừng, trồng đô thị.",
+    "giai_thich_chuan": "Nhận định này đúng. Đồng thời bảo vệ rừng, động vật quý hiếm Cây rừng khác nhau tốc độ sinh trưởng, nhu cầu ánh sáng, nước, đất, chịu hạn, chịu mặn, trồng sai loài, sai nơi cây chậm lớn, rừng kém chất lượng, tốn công chăm sóc. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 29"
+    ]
+   },
+   {
+    "id": "SH11_B29_PX6",
+    "nhan_dinh": "Chọn nghề liên quan sinh học cơ thể chỉ cần nhìn nghề đang hot hiện nay.",
+    "giai_thich_chuan": "Nhận định này sai. Cần xét sở thích, năng lực, triển vọng Nghề gắn bó nhiều năm, cần đối chiếu sức khoẻ, điều kiện gia đình, nhu cầu xã hội, môn học nền sinh học, hoá học, rèn tỉ mỉ, trung thực, đạo đức nghề nghiệp. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 29"
+    ]
+   }
+  ]
+ }
+}
