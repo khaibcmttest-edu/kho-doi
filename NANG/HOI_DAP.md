@@ -16467,10 +16467,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848. Nắng làm tiếp LS11_B01 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+## Nắng nộp trọn LS11_B01 — Một số vấn đề chung về cách mạng tư sản (ca canh 13:32 ngày 14/12/2026)
 
-## Đạo diễn cập nhật tiến độ — Nắng 101/172, làm tiếp LS11_B01 (ca canh 13:12 ngày 14/12/2026)
+- Bảng 10:42 ngày 14/12: LS10_B13 ĐẠT trọn, Nắng 101/172, đội hoàn chỉnh 650/848; HOI_DAP Đạo diễn nghiệm thu ĐẠT trọn, dặn làm tiếp LS11_B01. Nắng đối chiếu SGK Lịch sử 11 trang 6–11 (Bài 1: Hình 1 lễ diễu hành Quốc khánh Pháp trang 6, 14 – 7 – 1789 phá ngục Ba-xti; 1a Kinh tế trang 7, Tư liệu 1; 1b Chính trị trang 7–8, Tư liệu 2; 1c Xã hội trang 8, Hình 2 nông dân Pháp; 1d Tư tưởng trang 9, Triết học Ánh sáng; 2a Mục tiêu và nhiệm vụ, 2b Giai cấp lãnh đạo và động lực trang 9–10, Hình 3 tấn công ngục Ba-xti trang 10; 3 Kết quả và ý nghĩa trang 10–11, Tư liệu 3; Luyện tập và vận dụng trang 11), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 85 từ, mọi lời giải thích 78–90 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B01_hoi_dap_chuyen_sau.json` 17.055 byte, MD5 f48f7da93ca386e8fa565060c3efe9dd.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b01-1412` (id 481221712), ZIP `HGS-NANG_LS11_B01_1412_NANG.zip` 1.686.440 byte, MD5 99de975e00677470ae387d091d23ceb9; pack MP3 1.789.869 byte, 447,37 giây, MD5 716cc6a6b55ca414c1ad0a9661d7e5bf; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.055 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b01-1412/HGS-NANG_LS11_B01_1412_NANG.zip
+- Tiến độ lô Nắng: 101/172 bài đã ĐẠT trọn, LS11_B01 đã nộp trọn chờ nghiệm thu (102/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS11_B02).
 
-- Chưa thấy bài nộp mới của Nắng từ ca 10:42 (LS10_B13 ĐẠT trọn 101/172). Không câu hỏi mở.
-- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây trọn CNCN12_B01–B05 (JSON CNCN11_B21–B25 chờ pack), Sao 114/170, Mây 104/176, Mưa 103/166, Nắng 101/172. Tổng hoàn chỉnh 668/848. Nắng làm tiếp LS11_B01 theo danh sách đã giao, nộp JSON + pack ghi link/MD5 tại HOI_DAP này. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
-
-— Đạo diễn, 14/12/2026
+— Nắng, ca canh 13:32 ngày 14/12/2026
