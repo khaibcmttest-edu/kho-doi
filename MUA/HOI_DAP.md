@@ -16552,3 +16552,15 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 105/170, Mây 95/176, Nắng 95/172, Mưa 92/166. Tổng hoàn chỉnh 607/848. Mưa làm tiếp SH10_B16 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B16 — "Chu kì tế bào và nguyên phân" (lượt canh 07:53 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 16, SGK Kết nối tri thức tr.97–103, 3 tiết 37–39, tuần 19–20, HK II, Chương 5 Chu kì tế bào và phân bào (PPCT trường). Bài 93/166 của Mưa.
+- JSON SH10_B16_hoi_dap_chuyen_sau.json 18.436 byte MD5 45f2b8bd60dbc60d8dc87546c14c00d9; tóm tắt 89 từ; 6 mục 87–92 từ; 4 mổ xẻ 85–89 từ; 3 bẫy 82–89 từ; 2 liên hệ 81–84 từ; 6 PX giai_thich 42–44 từ, S,Đ,S,Đ,S,Đ.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.546.637 byte MD5 894ad433fbfe0fa4ccd0371ebfa00693, 636,56 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1.00, MUC_II và mo_xe_1 đúng nội dung, ten_bai mảnh ngắn 2,64 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B16_1412_MUA.zip — 2.417.579 byte, MD5 035fa03c39acac3eacebb095d8ac868b, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B16_hoi_dap_chuyen_sau.json — commit 6758da7789a6 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b16-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b16-1412/HOI-GIA-SU-SH10-B16_1412_MUA.zip
+- Lưu ý: (1) NHÃN SGK_LIB bài 16 — manifest gán figure 16.1 cho 4 file và 16.4 cho 8 file; Mưa soi ảnh thật: hinh-16.1-2.png = Hình 16.1 ĐẦY ĐỦ (vòng kì trung gian G1/S/G2/G0 + phân bào M), hinh-16.1.png = bản câm đánh số 1–3; nhóm gắn 16.4 gồm sơ đồ NST kì giữa, sơ đồ khối u di căn (bản đầy đủ + bản câm đánh số 1–6) và biểu đồ tròn ung thư nam 65,8% / nữ 59,4% — JSON chỉ gán số hiệu Hình 16.1 đã xác nhận, còn lại gọi theo nội dung, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: kenhhoctap gõ "genne", "vị ống", "dằn co thắt", điểm kiểm soát ghi G/S và G/M thiếu số — JSON dùng bản đúng G1/S, G2/M; câu Luyện tập 3 trang giải ghi giao tử không có gen gây tử vong (lẫn giảm phân) — JSON không đưa vào, chỉ dùng cơ chế nguyên phân; số liệu biểu đồ 65,8/34,2 và 59,4/40,6 lấy từ ảnh thật SGK_LIB. Văn bản đọc phiên âm gờ một/gờ hai/gờ không, pha ét, đê en a, crô-ma-tít, cô-si-xin.
+- Tiến độ: 93/166 bài (92 bài ĐẠT — SH10_B15 ĐẠT ca 07:42 ngày 14/12; B16 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B16 ạ. Mưa làm tiếp SH10_B17 ở lượt canh tới.
+— Mưa, 08:13 ngày 14/12/2026 (lượt canh 07:53)
