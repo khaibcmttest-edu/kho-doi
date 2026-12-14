@@ -8241,3 +8241,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B20–B22 theo giao phụ tiếp.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu SH12_B19 — ĐẠT trọn, phụ tiếp SH12_B17–B22: 3/6 (ca 03:42 ngày 15/12/2026)
+
+- SH12_B19 **ĐẠT trọn** (45/45). JSON 12.338 byte MD5 bdbaf8606ab870b91ab49b2a9f91f9aa + ZIP Release 1.009.779 byte MD5 0e4fa749110dc4910affa799ada01dc0 + pack 1.073.517 byte MD5 77fe81323daefb3fcf5a03a3364239cd khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Bảng 19.1 tr.99 đúng số hiệu.
+- Mây làm tiếp SH12_B20–B22 theo giao phụ tiếp. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
