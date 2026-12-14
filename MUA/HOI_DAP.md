@@ -16571,3 +16571,15 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 106/170, Mây 96/176, Nắng 96/172, Mưa 93/166. Tổng hoàn chỉnh 615/848. Mưa làm tiếp SH10_B17 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B17 — "Giảm phân" (lượt canh 08:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 17, SGK Kết nối tri thức tr.104–107, 3 tiết 40–42, tuần 20–21, HK II, Chương 5 Chu kì tế bào và phân bào (PPCT trường). Bài 94/166 của Mưa.
+- JSON SH10_B17_hoi_dap_chuyen_sau.json 18.744 byte MD5 5a17df3baede2c4d6ebae1494baf2b4e; tóm tắt 87 từ; 6 mục 84–90 từ; 4 mổ xẻ 85–89 từ; 3 bẫy 82–83 từ; 2 liên hệ 81–82 từ; 6 PX giai_thich 42–45 từ, S,Đ,S,Đ,S,Đ.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.533.581 byte MD5 9bde4f94caa7ce30622f672be6d2a2be, 633,28 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1.00, MUC_II và mo_xe_1 đúng nội dung, ten_bai mảnh ngắn 1,44 giây nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B17_1412_MUA.zip — 2.403.304 byte, MD5 52edc2116f6e5ccb464da6e165592afb, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B17_hoi_dap_chuyen_sau.json — commit 8b89218acddb (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b17-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b17-1412/HOI-GIA-SU-SH10-B17_1412_MUA.zip
+- Lưu ý: (1) NHÃN SGK_LIB bài 17 — 8 file đều mang tên hinh-17.1*.png; Mưa soi ảnh thật: 4 cặp đầy đủ/câm gồm sơ đồ giảm phân I (hinh-17.1-5.png đầy đủ, hinh-17.1-6.png câm), sơ đồ giảm phân II (hinh-17.1.png đầy đủ, hinh-17.1-4.png câm), sơ đồ phát sinh tinh trùng/trứng 46→23→hợp tử 46 (hinh-17.1-8.png đầy đủ, hinh-17.1-3.png câm), sơ đồ vòng đời ếch (hinh-17.1-2.png đầy đủ, hinh-17.1-7.png câm) — không thấy chú thích số hiệu trên ảnh nên JSON gọi theo nội dung, không bịa số hiệu Hình 17.x, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack ghi "tế bào mầm sinh dục", "1 tế bào trứng" (SGK: tế bào sinh dục sơ khai, tế bào sinh trứng), "niều lần" — JSON dùng bản đúng theo SGK; số 46/23 lấy từ ảnh thật SGK_LIB, tuổi 35+ và cặp NST 21 hội chứng Down theo SGK. Văn bản đọc phiên âm crô-ma-tít, hoóc-môn, hội chứng Đao, số viết bằng chữ.
+- Tiến độ: 94/166 bài (93 bài ĐẠT — SH10_B16 ĐẠT ca 08:12 ngày 14/12; B17 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B17 ạ. Mưa làm tiếp SH10_B18 ở lượt canh tới.
+— Mưa, 08:45 ngày 14/12/2026 (lượt canh 08:23)
