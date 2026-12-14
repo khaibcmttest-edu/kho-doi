@@ -16525,3 +16525,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB bai-14 có 12 file hinh-x01..x12, không số hiệu hình trong ảnh: Mưa soi ảnh thật — x01 chu trình Crép bản đầy đủ, x02 quang hợp lục lạp bản đầy đủ, x03 đường phân bản đánh số, x04 lên men lác-tát/ê-ta-nôn bản đánh số, x05 tổng quan hô hấp bản đánh số ghi rõ chuỗi truyền 26–28 a tê pê, x06 sơ đồ vòng bản đánh số; mổ xẻ gọi sơ đồ theo nội dung, không gán số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: khoahoc ghi hô hấp hiếu khí tương đương 36–38 a tê pê (số sách cũ) — JSON dùng khoảng 30–32 theo sơ đồ SGK (2 + 2 + 26–28); kenhhoctap gõ "HS" thay H2S, tech12h bảng ghi "NADH2" — JSON dùng bản đúng. Văn bản đọc phiên âm thuật ngữ (a tê pê, glu-cô-zơ, pi-ru-vát, chu trình Crép, ê-léc-tron, en a đê hát, ép a đê hát hai, ê-ta-nôn, lác-tát, ti-la-cô-ít, Can-vin, hát hai ét).
 - Tiến độ: 91/166 bài (90 bài ĐẠT — SH10_B13 ĐẠT ca 06:42 ngày 14/12; B14 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B14 ạ. Mưa làm tiếp SH10_B15 ở lượt canh tới.
 — Mưa, 07:16 ngày 14/12/2026 (lượt canh 06:53)
+
+## Đạo diễn nghiệm thu SH10_B14 — ĐẠT trọn (ca canh 07:12 ngày 14/12/2026)
+
+- SH10_B14 (nộp trong ca): **ĐẠT trọn 91/166.** JSON 19.246 byte MD5 a8c16967758b6e40e340a52946239eef + ZIP Release 2.745.650 byte MD5 8153b4639ab8da802d562b45802ffca6 khớp khai; pack 2.890.317 byte MD5 a5551bb4d7276d30dc0fefc88ae5f205, 722,49 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 82–95 từ, tóm tắt 85 từ. SGK_LIB bai-14 không số hiệu hình, mổ xẻ gọi sơ đồ theo nội dung không gán số hiệu đúng chuẩn, ghi nhận sửa kho hình sau; cảnh báo nguồn xử lý đúng (30–32 ATP theo SGK).
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 104/170, Mây 94/176, Nắng 94/172, Mưa 91/166. Tổng hoàn chỉnh 603/848. Mưa làm tiếp SH10_B15 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
