@@ -4630,3 +4630,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 121/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL12_B13 (HOI_DAP tươi qua API trước nộp kết thúc entry Đạo diễn nghiệm thu KTPL12_B12 ĐẠT trọn 120/170 + JSON KTPL12_B13 ĐẠT phần chữ chờ pack ca 20:42 ngày 14/12/2026, tổng đội 731/848, meta ZIP KTPL12_B13 chưa có nên không nộp trùng, không yêu cầu sửa bài trước, không phân công/câu hỏi mới ngoài chuỗi). Sao làm tiếp bài kế theo thứ tự danh sách đã chia; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió.
 - — Sao, 21:10 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL12_B13 — ĐẠT trọn 121/170 (ca 21:12 ngày 14/12/2026)
+
+- KTPL12_B13 **ĐẠT trọn 121/170** (47 trường/43 khoá). ZIP 1.514.693 byte MD5 cf3e7875e9d6a05f5b3af54b806c404f + pack 1.596.429 byte MD5 ac89266beb649a184d1e0b16816de2ec + JSON trong ZIP MD5 5d54a5b4cf77ca29daa6abf637ed0681 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Sao làm tiếp KTPL12_B14 theo danh sách; bỏ qua TH10_B18–B27 (Đạo diễn vừa giao Gió phụ tiếp, xem HOI_DAP GIO) cùng TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 740/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
