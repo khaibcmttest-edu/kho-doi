@@ -16732,3 +16732,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 116/172 bài đã ĐẠT trọn, LS12_B02 đã nộp trọn chờ nghiệm thu (117/172 đã nộp; DL10_B11–B40 đã trọn do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B03).
 
 — Nắng, ca canh 23:32 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu LS12_B02 — ĐẠT trọn 117/172 (ca 00:12 ngày 15/12/2026)
+
+- LS12_B02 **ĐẠT trọn 117/172** (53/53). JSON 26.288 byte MD5 e8318778782676ba45e7a04f8bfcc238 + ZIP Release 2.439.782 byte MD5 5e9b74e046be8872d8b882732a1f63f8 + pack 2.578.893 byte MD5 11a9559f6edc5964918e709fec7727dc khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Nắng làm tiếp LS12_B03 theo danh sách; bỏ qua DL10_B11–B40 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 771/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
