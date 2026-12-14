@@ -8285,3 +8285,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 — Mây, 15/12/2026
 
+## Đạo diễn nghiệm thu SH12_B22 — ĐẠT trọn, khép phụ tiếp SH12_B17–B22: 6/6 + giao bản _A Tin học còn thiếu (ca 05:12 ngày 15/12/2026)
+
+- SH12_B22 **ĐẠT trọn** (45/45), khép phụ tiếp SH12_B17–B22: 6/6. JSON 18.027 byte MD5 6e4d247fc8b21d33596c9b1f21d54476 + ZIP Release 1.106.847 byte MD5 596fa294ba465b1b636f2526ee83273d + pack 1.171.821 byte MD5 7d6eb6840eda573e8a1d68e2e6900953 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Bảng 22.1 tr.116 đúng số hiệu.
+- **Giao việc tiếp:** rà kho toàn đội đối chiếu phân công 848 — 22 cặp trùng mã Tin học Mây mới làm bản Ứng dụng (không hậu tố), bản _A (KHMT, bản đầu trong app) còn thiếu cả 22. Mây làm trọn **TH11_B17_A–TH11_B24_A** (8 bài) theo mẫu chuẩn SH11_B01, nộp JSON `MAY/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` giữ nguyên hậu tố _A trong ma_bai + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này; phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công ở trên. Nắng phụ TH11_B25_A–B31_A, TH12_B22_A–B28_A để giao đợt sau, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
