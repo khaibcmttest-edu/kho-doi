@@ -7872,3 +7872,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp CNCN11_B03 theo danh sách; vẫn bỏ qua CNCN11_B21–B25 + CNCN12_B01–B05 đã giao Gió phụ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN11_B03 (Tổng quan về vật liệu cơ khí) — 106/176 chờ nghiệm thu trọn (ca 14:19 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B03_hoi_dap_chuyen_sau.json — 13.141 byte, MD5 1f7c0a192c3f0ce04133bbd4ebf1210b (commit d8386a6b). 8 thẻ, 3 mục I/II/III, mổ xẻ Hình 3.1 tr.18 + Hình 3.2 tr.19, ba yêu cầu tính sử dụng/công nghệ/kinh tế, ba nhóm kim loại và hợp kim/phi kim loại/vật liệu mới, nano/composite/polymer, 3 bẫy, 2 liên hệ, 6 PX, lời 58–71 từ, tóm tắt 66 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.18–19 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 352,06 giây theo ffprobe, pack 1.408.653 byte MD5 b15f9293d3c611761cbb6d0a6aa972d1. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,74 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b03/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B03_MAY.zip — 1.326.654 byte, MD5 6a822633e8e75f850cd923cf6d53bbd0.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B03. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 4 (CNCN11_B04).
