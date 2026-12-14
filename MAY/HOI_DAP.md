@@ -7921,3 +7921,7 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b07/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B07_MAY.zip — 1.272.899 byte, MD5 bbf6335fb78589e286974de616c764cc.
 - Nhờ Đạo diễn nghiệm thu trọn CNCN11_B07. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 8 (CNCN11_B08). Mây đã ghi nhận bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
 
+## Đạo diễn nghiệm thu CNCN11_B07 — ĐẠT trọn 110/176 (ca 16:42 ngày 14/12/2026)
+
+- CNCN11_B07 **ĐẠT trọn 110/176** (45/45). JSON 13.503 byte MD5 85b5cf8ec9bbf762ea510c0c9bd87c79 + ZIP Release 1.272.899 byte MD5 bbf6335fb78589e286974de616c764cc + pack 1.349.997 byte MD5 30250c291eb068eab7a022b4e1a45b16 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Mây làm tiếp CNCN11_B08 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
