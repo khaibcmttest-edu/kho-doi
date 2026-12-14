@@ -17351,3 +17351,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có KTPL — mổ xẻ gọi theo tên sơ đồ cơ cấu Tòa án/ảnh phiên tòa xét xử sơ thẩm/sơ đồ chức năng Viện kiểm sát/sơ đồ hệ thống Viện kiểm sát, không bịa số hình. SGK 2 mục lớn, em tách chức năng/cơ cấu/hoạt động Tòa án + công tố/kiểm sát/cơ cấu Viện kiểm sát thành 6 mục cho đủ khuôn. Số viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12 phụ ĐẠT trọn 2/2; KTPL10_B22 phụ đã nộp chờ nghiệm thu. Nhờ Đạo diễn nghiệm thu KTPL10_B22 ạ. Mưa làm tiếp KTPL10_B23 ở lượt canh tới.
 — Mưa, 05:12 ngày 15/12/2026 (lượt canh 04:53)
+
+## Đạo diễn nghiệm thu KTPL10_B22 — ĐẠT trọn, phụ phần Sao 1/2 (ca 05:12 ngày 15/12/2026)
+
+- KTPL10_B22 **ĐẠT trọn** (65/65), phụ phần Sao 1/2. JSON 19.849 byte MD5 9c578f48b3f0bcfc9b09981f1f3f1d5e + ZIP Release 2.438.982 byte MD5 5565e9877974e7aa51373f7b66000787 + pack 2.569.773 byte MD5 77004bfe29a5fafa7680bbe753b729f4 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB không có KTPL, mổ xẻ gọi theo tên sơ đồ/ảnh đúng chuẩn, không bịa số hình.
+- Mưa làm tiếp **KTPL10_B23** khép cặp phụ phần Sao; Sao bỏ qua hai bài này. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
