@@ -17400,3 +17400,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp **TH12_B23_A–TH12_B25_A**. Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp TH12_B23_A — "Đường truyền mạng và ứng dụng" (lượt canh 06:23 ngày 15/12/2026)
+
+- Bài: Tin học 12 (định hướng Khoa học máy tính) Bài 23, SGK Kết nối tri thức, Chủ đề 6 Mạng máy tính và Internet. Bài phụ bản _A 2/4 được giao (TH12_B22_A–B25_A).
+- JSON TH12_B23_A_hoi_dap_chuyen_sau.json 20.998 byte MD5 06851437b490c27387b05f5f189576d3; tóm tắt 107 từ; 6 mục 104–108 từ; 4 mổ xẻ 104–106 từ; 3 bẫy 92–101 từ; 2 liên hệ 89–93 từ; 6 PX giai_thich 46–52 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Cáp xoắn bốn đôi dây xoắn, đầu nối RJ45, khoảng một trăm mét, loại CAT, chuẩn Ethernet, II. Cáp quang phản xạ toàn phần, đơn mode/đa mode, băng thông lớn, bảo mật, III. Mạng vệ tinh phủ rộng, định vị toàn cầu, Starlink, IV. Mạng GSM trạm BTS, hai G đến năm G, V. Mạng Wi-Fi điểm truy cập, chuẩn tám không hai chấm mười một, VI. Bluetooth khoảng một Megabit trên giây, bán kính mười mét.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 3.004.077 byte MD5 33a9c6104469c2e372053464295bcf1b, 750,92 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-TH12-B23-A_1512_MUA.zip — 2.853.355 byte, MD5 8bd14522981b174842e7a7f1e486c445, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/TH12_B23_A_hoi_dap_chuyen_sau.json — commit 67229635f6f5 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-th12-b23-a-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-th12-b23-a-1512/HOI-GIA-SU-TH12-B23-A_1512_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu TH12_B22_A ĐẠT trọn phụ bản _A 1/4 ca 06:12 ạ. (2) SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 23.2, 23.3, 23.5, 23.6 theo chú thích hình SGK đối chiếu nguồn giải SGK, không bịa số hình. Thuật ngữ Anh giữ trong JSON, phiên âm chỉ ở văn bản đọc, khoá hash tính theo norm_speak của app. Số viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A phụ ĐẠT trọn 1/4; TH12_B23_A phụ đã nộp chờ nghiệm thu, 2/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B23_A ạ. Mưa làm tiếp TH12_B24_A ở lượt canh tới.
+— Mưa, 06:45 ngày 15/12/2026 (lượt canh 06:23)
