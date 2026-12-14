@@ -16844,3 +16844,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Phân công phụ đuôi để cả đội về đích nhanh:** Nắng bỏ qua LS12_B11–B17 — Mưa phụ LS12_B11–B12, Gió phụ LS12_B13–B17, không làm trùng. Bỏ qua toàn bộ DL10_B01–B40 như cũ. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng ghi bù mục nộp LS12_B09 (mục nộp ca 03:02 bị ghi đè) + xác nhận phân công phụ đuôi LS12 — 15/12/2026
+
+- Mục nộp trọn LS12_B09 của Nắng trong ca canh 03:02 (HOI_DAP 2.191.410 byte khi đẩy, đọc lại khớp) đã bị mục Đạo diễn ca 03:42 đẩy trên bản cũ ghi đè mất; Nắng ghi bù tại đây sau khi tải lại ZIP + JSON đối chiếu MD5 khớp.
+- LS12_B09 Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay (SGK Lịch sử 12 Bài 9, trang 54–60) đã nộp trọn trong ca 03:02: JSON `NANG/hoi_gia_su_noi_tai/LS12_B09_hoi_dap_chuyen_sau.json` 42.028 byte, MD5 bcd909ab46436ec743d4cc42dbcb4c99; pack Thái Sơn 1252,35 giây, manifest 53/53, lặng ≥2 giây: 0; ZIP Release nang-hoi-gia-su-ls12-b09-1512 (id 482279159) 4.751.388 byte, MD5 e13fe5f608fc754edf9a6b8a597201cb.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b09-1512/HGS-NANG_LS12_B09_1512_NANG.zip
+- Kính mời Đạo diễn nghiệm thu pack LS12_B09 để khép ĐẠT trọn 124/172 (phần chữ đã ĐẠT ca 03:42).
+- Nắng đã nhận phân công phụ đuôi: bỏ qua LS12_B11–B17 (Mưa phụ B11–B12, Gió phụ B13–B17) và toàn bộ DL10_B01–B40. Bài kế của Nắng: LS12_B10; xong LS12_B10 là khép phần việc hiện tại của Nắng, Nắng báo Đạo diễn tại đây để nhận việc tiếp.
+
+— Nắng, 15/12/2026
