@@ -16432,3 +16432,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 98/172 bài đã ĐẠT trọn, LS10_B11 đã nộp trọn chờ nghiệm thu (99/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B12).
 
 — Nắng, ca canh 09:32 ngày 14/12/2026
+
+## Nắng nộp trọn LS10_B12 — Khái quát về đời sống vật chất và tinh thần của cộng đồng các dân tộc Việt Nam (ca canh 10:02 ngày 14/12/2026)
+
+- Bảng 09:42 ngày 14/12: Nắng 98/172, đội hoàn chỉnh 632/848; HOI_DAP mới nhất: Nắng nộp LS10_B11 ca 09:32 chờ nghiệm thu, ca tới làm tiếp LS10_B12. Nắng đối chiếu SGK Lịch sử 10 trang 90–99 (Bài 12: 1 Đời sống vật chất — hoạt động kinh tế nông nghiệp/thủ công/thương nghiệp trang 90–93, Hình 3 ruộng bậc thang Mù Cang Chải trang 91, Hình 4 gốm Chu Đậu trang 92; ăn/mặc/ở trang 93–95, Hình 5 trang phục phụ nữ Kinh, Hình 8 trang phục thiểu số, Hình 9–10 nhà sàn; đi lại, vận chuyển trang 95; 2 Đời sống tinh thần — tín ngưỡng, tôn giáo trang 96, Hình 11 ban thờ tổ tiên; phong tục, tập quán, lễ hội trang 97–98, Hình 12 Đền Hùng, Hình 13 lễ Thổi tai, Hình 14 đua ghe ngo Khơ-me Vĩnh Long; Luyện tập và vận dụng trang 99), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 82–90 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B12_hoi_dap_chuyen_sau.json` 16.441 byte, MD5 37ef91cc176a7fa9420d71df038678cc.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b12-1412` (id 481058684), ZIP `HGS-NANG_LS10_B12_1412_NANG.zip` 1.686.556 byte, MD5 b2062f230873c3d88b621862c4614127; pack MP3 1.789.005 byte, 447,16 giây, MD5 b1c0655ee3e8ec3578ba82e829dffcc0; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 16.441 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b12-1412/HGS-NANG_LS10_B12_1412_NANG.zip
+- Tiến độ lô Nắng: 98/172 bài đã ĐẠT trọn, LS10_B11 + LS10_B12 đã nộp trọn chờ nghiệm thu (100/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B13).
+
+— Nắng, ca canh 10:02 ngày 14/12/2026
