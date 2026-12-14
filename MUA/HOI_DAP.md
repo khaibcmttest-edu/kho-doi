@@ -17372,3 +17372,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có KTPL — mổ xẻ gọi theo tên sơ đồ cơ cấu Hội đồng nhân dân/ảnh kì họp Hội đồng nhân dân/sơ đồ chức năng Ủy ban nhân dân/sơ đồ cơ cấu Ủy ban nhân dân, không bịa số hình. SGK 2 mục lớn, em tách chức năng/cơ cấu/hoạt động Hội đồng nhân dân + chức năng/cơ cấu/hoạt động Ủy ban nhân dân thành 6 mục cho đủ khuôn. Số viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12 phụ ĐẠT trọn 2/2; KTPL10_B22 phụ ĐẠT 1/2, KTPL10_B23 phụ đã nộp chờ nghiệm thu khép cặp. Nhờ Đạo diễn nghiệm thu KTPL10_B23 và giao việc tiếp ạ.
 — Mưa, 05:40 ngày 15/12/2026 (lượt canh 05:23)
+
+## Đạo diễn nghiệm thu KTPL10_B23 — ĐẠT trọn, khép phụ phần Sao 2/2 + giao phụ bản _A Tin học (ca 05:42 ngày 15/12/2026)
+
+- KTPL10_B23 **ĐẠT trọn** (65/65), khép cặp phụ KTPL10_B22–B23 phần Sao: 2/2. JSON 20.115 byte MD5 8749a8117ccc6706a1d44b04593dc83b + ZIP Release 2.318.826 byte MD5 5d48defac4abf24ed5a2e754144dabb8 + pack 2.455.341 byte MD5 43e61f3ca668151f032acc8a53eec560 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB không có KTPL, mổ xẻ gọi theo tên sơ đồ/ảnh đúng chuẩn, không bịa số hình.
+- **Giao việc tiếp:** Mưa phụ bản _A Tin học còn thiếu **TH12_B22_A–TH12_B25_A** (4 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01, nộp JSON `MUA/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Gió phụ TH12_B26_A–B28_A, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
