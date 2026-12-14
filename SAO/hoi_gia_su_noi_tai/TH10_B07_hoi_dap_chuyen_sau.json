@@ -1,0 +1,206 @@
+{
+  "ma_bai": "TH10_B07",
+  "ten_bai": "Bài 7: Thực hành sử dụng thiết bị số thông dụng",
+  "tom_tat_sgk": "Trợ thủ số cá nhân PDA là thiết bị tích hợp nhiều chức năng, ứng dụng hữu ích, nhỏ gọn, kết nối mạng như điện thoại thông minh, máy tính bảng, đồng hồ thông minh. Điện thoại và máy tính bảng phần lớn chạy iOS hoặc Android, kết nối USB, thẻ nhớ, Bluetooth, Wi-Fi. Màn hình chính gồm thanh trạng thái, biểu tượng ứng dụng, thanh truy cập nhanh, thanh điều hướng. Quản lí tệp giúp mở, sao chép, di chuyển, chia sẻ, xoá tệp em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Trợ thủ số cá nhân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ trợ thủ số cá nhân giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ nhiệm vụ một, hai: nút bấm và màn hình chính",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nút bấm và màn hình chính giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ nhiệm vụ ba, bốn: ứng dụng và quản lí tệp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ ứng dụng và quản lí tệp giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 7.3 Màn hình chính",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 7.3 màn hình chính giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Trợ thủ số cá nhân",
+        "tu_khoa_mo_rong": [
+          "PDA trợ thủ số cá nhân",
+          "iOS Apple Android Google",
+          "USB Bluetooth Wi-Fi thẻ nhớ"
+        ],
+        "loi_giai_thich_thai_son": "Trợ thủ số cá nhân, gọi tắt PDA, là thiết bị tích hợp nhiều chức năng, ứng dụng hữu ích em nhé. Ban đầu có sổ lịch, đồng hồ, danh bạ, ghi nhớ, máy tính bỏ túi; nay thêm nghe nhạc, ghi âm, xem phim, gọi điện, chụp ảnh, quay phim, tìm đường, điều khiển thiết bị từ xa. PDA phổ biến là điện thoại thông minh, máy tính bảng, đồng hồ thông minh, máy đọc sách, nhỏ gọn, kết nối mạng, chạy iOS của Apple hoặc Android của Google."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Nhiệm vụ một, hai: nút bấm và màn hình chính",
+        "tu_khoa_mo_rong": [
+          "nút khoá tăng giảm âm lượng",
+          "thanh trạng thái truy cập nhanh",
+          "thanh điều hướng Quay lại Tổng quan"
+        ],
+        "loi_giai_thich_thai_son": "Nhiệm vụ một quan sát nút hai bên thân máy em nhé: nút khoá bật máy, tắt màn hình, nút tăng giảm âm lượng, một số máy có nút bật tắt âm thanh; bấm nút khoá khởi động, nhận biết hệ điều hành. Nhiệm vụ hai làm quen màn hình chính gồm thanh trạng thái, biểu tượng ứng dụng, thanh truy cập nhanh lặp lại cuối mọi trang, thanh điều hướng Android với nút ảo Quay lại và Tổng quan. Thao tác Home, vuốt trái phải lên, Tổng quan."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "2. Nhiệm vụ ba, bốn: ứng dụng và quản lí tệp",
+        "tu_khoa_mo_rong": [
+          "gọi điện nhắn tin danh bạ",
+          "chợ phần mềm Zoom đám mây",
+          "chạm giữ lâu di chuyển sao chép xoá"
+        ],
+        "loi_giai_thich_thai_son": "Nhiệm vụ ba quan sát biểu tượng Hình bảy chấm bốn em nhé. Chức năng thiết yếu là gọi điện, nhắn tin, quản lí danh bạ; ứng dụng có sẵn gồm chụp ảnh, kho ảnh, trình duyệt, thư điện tử, máy tính, lịch, hẹn giờ. Cài thêm từ chợ phần mềm chương trình học trực tuyến, dịch vụ lưu trữ đám mây. Nhiệm vụ bốn tìm ứng dụng quản lí tệp, mở thư mục ảnh xem tệp, chạm giữ lâu để di chuyển, sao chép, chia sẻ hoặc xoá."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 7.3. Màn hình chính",
+        "tu_khoa_mo_rong": [
+          "hình bảy chấm ba màn hình chính",
+          "thanh trạng thái pin kết nối",
+          "truy cập nhanh điều hướng ảo"
+        ],
+        "loi_giai_thich_thai_son": "Hình bảy chấm ba là màn hình chính điện thoại em nhé. Trên cùng thanh trạng thái hiển thị kết nối, thời gian hiện tại, tỉ lệ phần trăm pin còn lại. Giữa màn hình là biểu tượng ứng dụng cài sẵn hoặc người dùng cài thêm. Thanh truy cập nhanh chứa ứng dụng hay dùng, lặp lại ở cuối tất cả các trang. Dưới cùng thanh điều hướng Android thay nút Home vật lí bằng nút ảo Quay lại, Tổng quan hiển thị ứng dụng đang chạy."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy hồng ngoại không phổ biến",
+          "PDA nhỏ gọn kết nối mạng",
+          "iOS Apple Android Google"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất kết nối PDA em nhé. Cổng giao tiếp phổ biến hiện nay là USB, thẻ nhớ, Bluetooth, Wi-Fi; hồng ngoại không phải kết nối phổ biến, sách hỏi đúng ở mục một trang ba mươi bốn. Đừng chọn hồng ngoại chỉ vì điều khiển từ xa nghe quen tai. PDA phải nhỏ gọn, tích hợp nhiều chức năng, có khả năng kết nối mạng; điện thoại, máy tính bảng phần lớn chạy iOS của Apple hoặc Android của Google, đừng đảo ngược hai hãng này nhé em."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy thanh trạng thái pin",
+          "truy cập nhanh lặp lại mọi trang",
+          "Tổng quan ứng dụng đang chạy"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai các thanh màn hình chính em nhé. Thanh trạng thái hiển thị kết nối, thời gian, tỉ lệ pin; thanh truy cập nhanh chứa ứng dụng hay dùng, lặp lại cuối mọi trang, không hiển thị pin. Thanh điều hướng Android gồm nút ảo Quay lại và Tổng quan; Tổng quan hiển thị danh sách ứng dụng đang chạy, không phải quay về màn hình chính hay tắt nguồn. Nhớ vị trí trên, giữa, dưới Hình bảy chấm ba là phân biệt được ngay em."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy điện thoại thông minh luyện tập",
+          "cài ứng dụng truy cập Internet",
+          "chạm giữ lâu xoá tệp ảnh"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba luyện tập trang ba mươi bảy em nhé. Điện thoại thông minh khác điện thoại thường ở cả ba ý: thực hiện tính toán phức tạp, cài đặt phần mềm ứng dụng, truy cập Internet, hiển thị dữ liệu đa phương tiện, hệ điều hành thông minh hơn, nên đáp án tất cả các đáp án trên. Chụp ảnh xong vào quản lí tệp tìm thư mục ảnh, mở xem, chạm giữ lâu chọn xoá; chạm nhẹ chỉ mở xem, chưa xoá được tệp em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ học trực tuyến Zoom",
+          "lưu trữ đám mây Drive OneDrive",
+          "chợ phần mềm cài ứng dụng"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ học tập trên điện thoại em nhé: cài thêm từ chợ phần mềm chương trình hỗ trợ học trực tuyến như Zoom, Microsoft Teams để mở buổi học thầy cô thiết lập, đăng kí dịch vụ lưu trữ đám mây như Google Drive, OneDrive để lưu ảnh, tài liệu. Sách nhiệm vụ ba yêu cầu thực hành đúng hai việc này. Nhớ phân biệt ứng dụng có sẵn như trình duyệt, lịch, máy tính với ứng dụng người dùng cài thêm sau này trên cùng màn hình chính."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ sao chép ảnh máy tính",
+          "vận dụng lưu ảnh đám mây",
+          "gửi ảnh qua Zoom"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ vận dụng trang ba mươi bảy em nhé: kết nối điện thoại với máy tính sao chép ảnh chụp vào thư mục máy tính, lưu trữ ảnh trên dịch vụ đám mây, rồi gửi ảnh qua phần mềm học trực tuyến như Zoom. Muốn làm được phải biết ứng dụng quản lí tệp, thư mục ảnh, thao tác chọn, sao chép, chia sẻ bằng chạm giữ lâu. Đây là kĩ năng dùng thiết bị số thông dụng trong học tập và đời sống hằng ngày của em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "TH10_B07_PX1",
+        "nhan_dinh": "PDA là thiết bị tích hợp nhiều chức năng và phần mềm ứng dụng hữu ích cho người dùng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "trợ thủ số cá nhân"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách định nghĩa ở mục một."
+      },
+      {
+        "id": "TH10_B07_PX2",
+        "nhan_dinh": "Hồng ngoại là kết nối phổ biến nhất trên các PDA hiện nay.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "USB Bluetooth Wi-Fi"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Hồng ngoại không còn phổ biến."
+      },
+      {
+        "id": "TH10_B07_PX3",
+        "nhan_dinh": "Thanh trạng thái hiển thị tình trạng kết nối, thời gian hiện tại và tỉ lệ pin còn lại.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "thanh trạng thái màn hình"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách nêu ở nhiệm vụ hai."
+      },
+      {
+        "id": "TH10_B07_PX4",
+        "nhan_dinh": "Thanh truy cập nhanh hiển thị tỉ lệ pin và chỉ xuất hiện ở trang đầu màn hình.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "ứng dụng hay dùng mọi trang"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nó lặp lại cuối mọi trang."
+      },
+      {
+        "id": "TH10_B07_PX5",
+        "nhan_dinh": "Chạm và giữ lâu vào tệp sẽ hiện nút di chuyển, sao chép, chia sẻ hoặc xoá.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "chạm giữ lâu quản lí tệp"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách hướng dẫn nhiệm vụ bốn."
+      },
+      {
+        "id": "TH10_B07_PX6",
+        "nhan_dinh": "Điện thoại thông minh không cài thêm được phần mềm ứng dụng từ chợ phần mềm.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "cài thêm ứng dụng học tập"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Cài thêm được nhiều ứng dụng."
+      }
+    ]
+  }
+}
