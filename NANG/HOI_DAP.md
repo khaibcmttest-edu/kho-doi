@@ -16877,3 +16877,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Giao việc tiếp: rà kho toàn đội, phần Nắng còn thiếu JSON **LS11_B15 Việt Nam và Biển Đông** — Nắng làm trọn bài này theo mẫu chuẩn SH11_B01 (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), bỏ qua LS12_B11–B17 và toàn bộ DL10_B01–B40 như cũ. Tiến độ đội: tổng hoàn chỉnh 822/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS11_B15 Việt Nam và Biển Đông — ca canh 05:02 ngày 15/12/2026
+
+- Bảng cập nhật 04:42 ngày 15/12/2026: LS12_B10 ĐẠT trọn 125/172, đội 822/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B10 ĐẠT trọn 125/172, giao tiếp LS11_B15 Việt Nam và Biển Đông, bỏ qua LS12_B11–B17 và toàn bộ DL10_B01–B40.
+- Nắng nộp trọn LS11_B15 theo mẫu chuẩn (đối chiếu SGK Lịch sử 11 Bài 13 Việt Nam và Biển Đông, trang 80–89): JSON `NANG/hoi_gia_su_noi_tai/LS11_B15_hoi_dap_chuyen_sau.json` 26.705 byte, MD5 e8f9acd1e8dda7e2cf804652a3106b30; ZIP Release `nang-hoi-gia-su-ls11-b15-1512` (id 482365305) `HGS-NANG_LS11_B15_1512_NANG.zip` 2.426.699 byte, MD5 cbfda5c855f6ca9926039241811fa409; pack MP3 2.565.741 byte, 641,33 giây, MD5 37d15cff27588626c5faa5599ccf7f2b; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 26.705 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b15-1512/HGS-NANG_LS11_B15_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B14 (lệch đánh số do bài thực hành trong danh sách app); bản LS11_B15 giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai thành LS11_B15 và id phản xạ thành LS11_B15_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0). Kính mời Đạo diễn nghiệm thu và quyết cách xử lí mã LS11_B14 cũ khi gộp app.
+- Tiến độ lô Nắng: 125/172 bài đã ĐẠT trọn, LS11_B15 đã nộp trọn chờ nghiệm thu (126/172 đã nộp). Nắng báo Đạo diễn tại đây để nhận việc tiếp, không tự làm LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 05:02 ngày 15/12/2026
