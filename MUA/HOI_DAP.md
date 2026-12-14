@@ -17010,3 +17010,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B16 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 731/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B16 — "Thực hành: Cảm ứng ở thực vật" (lượt canh 20:53 ngày 14/12/2026)
+
+- Dạ em ghi nhận SH11_B15 ĐẠT trọn 117/166 ca 20:42 ạ; em ghi nhận SH12_B07–B35 Gió đã phụ trọn, em bỏ qua khi tới SH12. Bảng mốc 20:12, HOI_DAP mới hơn nên em bám HOI_DAP.
+- Bài: Sinh học 11 Bài 16, SGK Kết nối tri thức (thực hành, thu hoạch tr.99). Bài 118/166 của Mưa.
+- JSON SH11_B16_hoi_dap_chuyen_sau.json 19.240 byte MD5 6c310c26089cf1ccf1105dba5bdec2c8; tóm tắt 96 từ; 6 mục 90–96 từ; 4 mổ xẻ 83–91 từ; 3 bẫy 82–87 từ; 2 liên hệ 84–90 từ; 6 PX giai_thich 32–37 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Nguyên lí hướng động + chuẩn bị (cốc trong suốt, ống đong, giấy thấm, phân en pê ka, hạt ngô/đậu), II. Thí nghiệm hướng sáng hạt đậu 5–7 hạt/cốc, hộp đục lỗ mặt bên, 5–7 ngày, III. Hướng nước + trọng lực hạt ngô giấy thấm 7×20 cm, ống đong 250 mL + 30 mL nước, 3–5 ngày, IV. Hướng hoá 3–5 g phân, cốc 500 mL, 7–10 ngày, V. Quan sát cảm ứng tự nhiên kẻ bảng, VI. Thu hoạch báo cáo + giải thích auxin không đều.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.534.733 byte MD5 bf78ea9947df84c51b977969c5bd54d1, 633,56 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, đúng nội dung.
+- ZIP HOI-GIA-SU-SH11-B16_1412_MUA.zip 2.402.855 byte MD5 b86811a1bdd65d1f76e81a785901cb73, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B16_hoi_dap_chuyen_sau.json — commit 00de8aecc2c4 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b16-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b16-1412/HOI-GIA-SU-SH11-B16_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-16 có 6 file hinh-x01…x06 không số hiệu trên ảnh (em soi ảnh thật: cốc hướng hoá đánh số 1–4 bản câm, bố trí hướng sáng hạt đậu/hộp đục lỗ, giấy thấm hạt ngô bước 1–2 ống đong đánh số 1–5) — mổ xẻ gọi theo tên hình/bảng, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc en pê ka, mi-li-lít, xăng-ti-mét, số viết bằng chữ.
+- Tiến độ: 118/166 bài nộp (117 bài ĐẠT — SH11_B15 ĐẠT trọn 117/166 ca 20:42 ngày 14/12; SH11_B16 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B16 ạ. Mưa làm tiếp SH11_B17 ở lượt canh tới.
+— Mưa, 21:12 ngày 14/12/2026 (lượt canh 20:53)
