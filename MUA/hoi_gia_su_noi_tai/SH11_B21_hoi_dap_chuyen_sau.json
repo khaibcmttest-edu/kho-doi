@@ -1,0 +1,293 @@
+{
+ "ma_bai": "SH11_B21",
+ "ten_bai": "Bài 21: Thực hành: Bấm ngọn, tỉa cành, xử lí kích thích tố và tính tuổi cây",
+ "tom_tat_sgk": "Bài hai mươi mốt thực hành bấm ngọn, tỉa cành, xử lí kích thích tố và tính tuổi cây giúp em quan sát tác dụng của bấm ngọn, tỉa cành, phun hormone lên cây và đếm vòng gỗ tính tuổi. Em nắm nguyên lí ưu thế ngọn do ốc-xin, quy trình bấm phía trên đốt thân, tỉa cách thân một phẩy năm đến hai xăng-ti-mét, phun an-pha en a a cho cây vừng, đếm vòng tối tính tuổi Đây là bài thực hành nối tiếp bài hai mươi. nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Dụng cụ, hoá chất, mẫu vật",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần chuẩn bị thực hành bấm ngọn, tỉa cành giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ưu thế ngọn, ốc-xin",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần nguyên lí bấm ngọn, tỉa cành giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Đốt thân, vệ sinh vết cắt",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần quy trình bấm ngọn, tỉa cành giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần An-pha en a a, cây vừng",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần đánh giá ảnh hưởng hormone lên cây vừng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Vòng gỗ sáng, tối, tầng sinh mạch",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tính tuổi cây bằng vòng gỗ giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Báo cáo, an toàn hormone",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thu hoạch và ứng dụng thực hành giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình vị trí bấm ngọn: Đốt thân, mặt cắt phía trên đốt",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình vị trí bấm ngọn, đốt thân giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình các bước tỉa cành: Cành cần tỉa, cắt, vệ sinh vết cắt",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình các bước tỉa cành giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình câm bấm ngọn: Số một mặt cắt, số hai đốt thân",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình câm bấm ngọn đánh số giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình câm tỉa cành: Số một cành cần tỉa, số hai vệ sinh vết cắt",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình câm tỉa cành đánh số giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Chuẩn bị thực hành: Dụng cụ, hoá chất, mẫu vật",
+    "loi_giai_thich_thai_son": "Chuẩn bị dụng cụ gồm kéo cắt cành, thước dây, cân điện tử, cốc, ống đong, bút chì, giấy nhám. Hoá chất là an-pha en a a, chất điều hoà sinh trưởng thuộc nhóm ốc-xin tổng hợp. Mẫu vật gồm cây rau ăn lá như rau muống, mồng tơi, rau đay có ba đến bốn đốt thân, chưa phân nhánh; chậu cây cảnh nhỏ như chuỗi ngọc, hoa hồng; mười hai đến hai mươi chậu vừng hai mươi lăm ngày tuổi; mặt cắt ngang gỗ có vòng tuổi nhé em.",
+    "tu_khoa_mo_rong": [
+     "chuẩn bị thực hành bấm ngọn tỉa cành",
+     "dụng cụ hoá chất mẫu vật alpha NAA",
+     "Bài 21"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Nguyên lí bấm ngọn, tỉa cành: Ưu thế ngọn, ốc-xin",
+    "loi_giai_thich_thai_son": "Đỉnh sinh trưởng là nơi sản sinh ốc-xin, duy trì ưu thế đỉnh, ức chế chồi bên phát triển. Cắt bỏ chồi đỉnh làm hàm lượng ốc-xin giảm, loại bỏ ưu thế ngọn, kích thích chồi bên bật lên, cây phân nhánh nhiều hơn. Khi chồi bên quá nhiều, cây phân nhánh quá mức, cần tỉa bỏ cành cũ, cành sâu bệnh, hạn chế sâu bệnh, dồn dinh dưỡng thúc đẩy chồi mới hình thành, tán thoáng sáng, cây sinh trưởng cân đối, năng suất cao hơn Nhớ ốc-xin ở đỉnh là chìa khoá. nhé em.",
+    "tu_khoa_mo_rong": [
+     "nguyên lí bấm ngọn tỉa cành",
+     "ưu thế ngọn auxin chồi bên",
+     "Bài 21"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Quy trình bấm ngọn, tỉa cành: Đốt thân, vệ sinh vết cắt",
+    "loi_giai_thich_thai_son": "Bấm ngọn ba bước: đánh dấu vị trí phía trên đốt thân thứ nhất hoặc thứ hai, bấm cắt bỏ chồi ngọn tại vị trí đã đánh dấu, quan sát phân cành sau hai đến ba tuần. Tỉa cành ba bước: chọn cây có cành cần cắt tỉa, cắt cành cách phần tiếp giáp thân chính, nơi đốt thân phát sinh cành khoảng một phẩy năm đến hai xăng-ti-mét, vệ sinh vết cắt, quan sát kết quả sau hai đến bốn tuần thực hiện Ghi ngày bấm, tỉa để theo dõi đúng tuần. nhé em.",
+    "tu_khoa_mo_rong": [
+     "quy trình bấm ngọn tỉa cành",
+     "đốt thân vệ sinh vết cắt quan sát",
+     "Bài 21"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Đánh giá ảnh hưởng hormone: An-pha en a a, cây vừng",
+    "loi_giai_thich_thai_son": "Nguyên lí là theo dõi chỉ tiêu tăng trưởng, năng suất sau xử lí hormone ngoại sinh. Pha an-pha en a a ba nồng độ hai mươi lăm, bảy mươi lăm, một trăm năm mươi pi pi em, đối chứng dùng nước máy. Phun ướt lá lượng bằng nhau lúc hai mươi lăm và ba mươi lăm ngày sau trồng, mỗi công thức ba đến năm cây vừng. Thu hoạch khoảng sáu mươi ngày, đo chiều cao, số lá, hoa, quả, hạt mỗi quả, lập bảng so sánh bốn công thức nhé em.",
+    "tu_khoa_mo_rong": [
+     "đánh giá ảnh hưởng hormone thực vật",
+     "alpha NAA cây vừng nồng độ ppm",
+     "Bài 21"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Tính tuổi cây: Vòng gỗ sáng, tối, tầng sinh mạch",
+    "loi_giai_thich_thai_son": "Hằng năm tầng sinh mạch thuộc mô phân sinh bên tạo lớp tế bào mạch gỗ mới. Mùa mưa sinh trưởng thuận lợi, tế bào lớn, màu sáng; mùa khô tế bào màu đậm. Hai lớp sáng, đậm tạo vòng gỗ của một năm, đếm số vòng tính tuổi cây. Chà mịn mặt cắt bằng giấy nhám, xác định lõi trung tâm, đếm vòng tối đầu tiên quanh lõi đến vòng tối cuối sát vỏ, dùng kính lúp, bút chì đánh dấu tránh nhầm Thân chính đếm vòng chính xác nhất. nhé em.",
+    "tu_khoa_mo_rong": [
+     "tính tuổi cây vòng gỗ",
+     "tầng sinh mạch lớp sáng tối",
+     "Bài 21"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Thu hoạch, ứng dụng: Báo cáo, an toàn hormone",
+    "loi_giai_thich_thai_son": "Thu hoạch viết báo cáo trình bày kết quả bấm ngọn, tỉa cành, phun chất điều hoà sinh trưởng, tính tuổi cây, kèm bảng số liệu, nhận xét nguyên nhân. Sau bấm ngọn chồi bên phát triển nhiều hơn; tỉa cành giúp phần còn lại nhận dinh dưỡng tốt hơn. Hormone ngoại sinh phải đúng liều, nồng độ, thời điểm, tránh lạm dụng gây tồn dư, mất an toàn. Đếm vòng trên mặt cắt thân chính chính xác nhất, hơn đo chu vi, đếm vòng cành Báo cáo có số liệu mới thuyết phục. nhé em.",
+    "tu_khoa_mo_rong": [
+     "thu hoạch báo cáo thực hành",
+     "ứng dụng an toàn hormone tuổi cây",
+     "Bài 21"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình vị trí bấm ngọn: Đốt thân, mặt cắt phía trên đốt",
+    "loi_giai_thich_thai_son": "Hình cây trong chậu có hai đốt thân đánh dấu đỏ, vòng tròn phóng to cho thấy mặt cắt nằm phía trên đốt thân, hai chồi bên nhỏ ở nách lá hai phía. Bấm bỏ chồi ngọn đúng vị trí này làm giảm ốc-xin từ đỉnh, chồi bên thoát ức chế, bật lên thành cành mới. Nếu bấm quá thấp, dưới đốt cần giữ, cây mất phần thân, chồi bên không còn đủ để quan sát phân cành sau hai đến ba tuần Chồi bên hai phía là nơi cành mới mọc. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình vị trí bấm ngọn đốt thân",
+     "mặt cắt chồi bên ưu thế ngọn",
+     "Bài 21"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình các bước tỉa cành: Cành cần tỉa, cắt, vệ sinh vết cắt",
+    "loi_giai_thich_thai_son": "Sơ đồ ba khung nối mũi tên: khung đầu chỉ cành cần tỉa mọc thấp, yếu ở thân chính; khung giữa dùng kéo cắt cành tại vị trí cách chỗ tiếp giáp thân khoảng một phẩy năm đến hai xăng-ti-mét; khung cuối ghi vệ sinh vết cắt, cây còn tán cân đối, thoáng sáng. Tỉa đúng giúp hạn chế sâu bệnh, dồn dinh dưỡng cho chồi mới, phần cây phía trên phát triển tốt hơn sau hai đến bốn tuần Vết cắt sạch giúp cây nhanh liền sẹo. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình các bước tỉa cành",
+     "cành cần tỉa vệ sinh vết cắt",
+     "Bài 21"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình câm bấm ngọn: Số một mặt cắt, số hai đốt thân",
+    "loi_giai_thich_thai_son": "Bản hình câm đánh số một ở vòng tròn phóng to phía trên, số hai ở chấm đỏ phía dưới. Số một là mặt cắt sau khi bấm ngọn, nằm trên đốt thân, hai bên là chồi bên ở nách lá. Số hai là đốt thân, mốc xác định vị trí bấm phía trên đốt thứ nhất hoặc thứ hai. Điền đúng hai số này chứng tỏ em hiểu bấm ngọn phải giữ đốt, chồi bên mới bật lên được Hai mốc này hay hỏi nhất trong hình câm. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình câm bấm ngọn đánh số",
+     "mặt cắt đốt thân chồi bên",
+     "Bài 21"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình câm tỉa cành: Số một cành cần tỉa, số hai vệ sinh vết cắt",
+    "loi_giai_thich_thai_son": "Bản hình câm tỉa cành che hai nhãn: số một ở khung đầu chỉ cành cần tỉa mọc thấp, yếu, chen trong tán; số hai ở khung cuối chỉ vết cắt đã vệ sinh trên thân chính sau khi cắt bỏ cành. Khung giữa là thao tác dùng kéo cắt cách thân một phẩy năm đến hai xăng-ti-mét. Thứ tự chọn cành, cắt, vệ sinh vết cắt là quy trình chuẩn, quan sát kết quả hai đến bốn tuần Ba khung đúng thứ tự thao tác thực hành. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình câm tỉa cành đánh số",
+     "cành cần tỉa vệ sinh vết cắt",
+     "Bài 21"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm bấm ngọn làm cây cao nhanh hơn: bấm ngọn bỏ ưu thế đỉnh, chồi bên bật nhiều, cây phân nhánh, thường thấp hơn cây không bấm nhưng nhiều cành, lá, hoa, quả hơn. Bẫy nhầm bấm càng thấp càng tốt: phải bấm phía trên đốt thân thứ nhất hoặc thứ hai, giữ chồi bên; bấm dưới đốt cần giữ thì không quan sát được phân cành Cây lấy lá, quả cần nhánh nhiều; cây lấy gỗ cần thân thẳng, cao. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy bấm ngọn cây cao nhanh",
+     "bấm phía trên đốt thân chồi bên",
+     "Bài 21"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm phun hormone càng đặc cây càng tốt: an-pha en a a phải đúng nồng độ hai mươi lăm, bảy mươi lăm, một trăm năm mươi pi pi em để so sánh, quá liều ức chế sinh trưởng, tồn dư mất an toàn. Bẫy nhầm không cần đối chứng: công thức nước máy, phun lượng bằng nhau, cùng thời điểm mới kết luận được tác dụng hormone Ba nồng độ, hai lần phun, một đối chứng là bộ số cần nhớ. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy hormone càng đặc càng tốt",
+     "alpha NAA đối chứng nước máy",
+     "Bài 21"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm đếm vòng gỗ trên cành chính xác như thân chính: thân chính hình thành từ khi cây đâm chồi, tầng sinh mạch hoạt động liên tục hằng năm; cành hình thành muộn hơn nên ít vòng hơn, tuổi tính thấp hơn thật. Đếm vòng tối từ lõi đến sát vỏ, một cặp sáng, tối là một năm, không đếm riêng từng lớp Lõi ở giữa, vỏ ở ngoài, đếm đúng vòng tối từ lõi ra sát vỏ là đủ. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy đếm vòng gỗ cành thân chính",
+     "cặp sáng tối một năm tuổi cây",
+     "Bài 21"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, rau muống, mồng tơi, rau đay bấm ngọn kích thích chồi bên, tăng nhánh, thu nhiều lá hơn; cây ăn quả, hoa hồng, chuỗi ngọc tỉa cành cũ, cành sâu bệnh giúp tán thoáng, giảm sâu bệnh, chồi mới khoẻ. Cây lấy gỗ thẳng, cao thì không bấm ngọn, giữ ưu thế đỉnh để thân thẳng, ít phân nhánh, giá trị gỗ cao hơn Quan sát vườn nhà, ruộng rau quanh Mang Thít giúp em nhớ nguyên lí rất lâu. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "bấm ngọn rau tỉa cành cây ăn quả"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ sản xuất địa phương: phun chất điều hoà sinh trưởng cho vừng, cây trồng phải đúng liều, nồng độ, thời điểm, ghi chép đối chứng mới đánh giá hiệu quả thật. Đếm vòng gỗ thân chính giúp ước tuổi cây gỗ trong vườn, rừng trồng, lập kế hoạch khai thác hợp lí, tránh chặt cây non, bảo vệ nguồn gỗ lâu dài cho địa phương Dùng hormone có ghi chép, có đối chứng là làm nông nghiệp khoa học, an toàn. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "hormone đúng liều đối chứng",
+     "vòng gỗ tuổi cây gỗ"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH11_B21_PX1",
+    "nhan_dinh": "Bấm ngọn loại bỏ ưu thế đỉnh, kích thích chồi bên phát triển.",
+    "giai_thich_chuan": "Nhận định này đúng. Đỉnh sản sinh ốc-xin ức chế chồi bên, cắt đỉnh làm ốc-xin giảm Chồi bên bật lên rõ rệt. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 21"
+    ]
+   },
+   {
+    "id": "SH11_B21_PX2",
+    "nhan_dinh": "Bấm ngọn phía dưới đốt thân cần giữ vẫn quan sát tốt phân cành.",
+    "giai_thich_chuan": "Nhận định này sai. Phải bấm phía trên đốt thứ nhất hoặc thứ hai, giữ chồi bên Giữ đốt mới có chồi bên. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 21"
+    ]
+   },
+   {
+    "id": "SH11_B21_PX3",
+    "nhan_dinh": "Tỉa cành cắt cách thân một phẩy năm đến hai xăng-ti-mét, vệ sinh vết cắt.",
+    "giai_thich_chuan": "Nhận định này đúng. Đó là quy trình chuẩn, quan sát kết quả hai đến bốn tuần Đừng cắt sát thân quá. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 21"
+    ]
+   },
+   {
+    "id": "SH11_B21_PX4",
+    "nhan_dinh": "Phun an-pha en a a càng đặc, cây vừng sinh trưởng càng tốt vô hạn.",
+    "giai_thich_chuan": "Nhận định này sai. Hormone đúng liều mới tốt, quá liều ức chế, tồn dư mất an toàn Đúng liều mới hiệu quả. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 21"
+    ]
+   },
+   {
+    "id": "SH11_B21_PX5",
+    "nhan_dinh": "Một cặp lớp gỗ sáng, tối tạo thành vòng gỗ của một năm.",
+    "giai_thich_chuan": "Nhận định này đúng. Mùa mưa lớp sáng, mùa khô lớp đậm, đếm vòng tính tuổi Vòng tối là mốc đếm. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 21"
+    ]
+   },
+   {
+    "id": "SH11_B21_PX6",
+    "nhan_dinh": "Đếm vòng gỗ trên cành cho tuổi cây chính xác hơn thân chính.",
+    "giai_thich_chuan": "Nhận định này sai. Thân chính có từ khi đâm chồi, cành hình thành muộn hơn Thân chính luôn nhiều vòng hơn. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 21"
+    ]
+   }
+  ]
+ }
+}
