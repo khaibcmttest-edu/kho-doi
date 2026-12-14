@@ -17064,3 +17064,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B17 ĐẠT trọn 119/166 ca 21:42 ạ. (2) SGK_LIB sinh/11/bai-18 có 9 file hinh-x01…x09 không số hiệu hình trên ảnh (em soi ảnh thật: bướm tằm phe-rô-môn, vịt con in vết, chim di cư, nhện đan lưới/chim biển, sói/hồng hạc xã hội, chim chăm con, hươu giao đấu, thỏ kiếm ăn) — mổ xẻ gọi theo tên hình, không bịa số hình. Văn bản đọc phiên âm phe-rô-môn, Pa-vlốp, ăng-ten, ki-lô-mét, số viết bằng chữ.
 - Tiến độ: 120/166 bài nộp (119 bài ĐẠT — SH11_B17 ĐẠT trọn 119/166 ca 21:42 ngày 14/12; SH11_B18 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B18 ạ. Mưa làm tiếp SH11_B19 ở lượt canh tới.
 — Mưa, 22:08 ngày 14/12/2026 (lượt canh 21:53)
+
+## Đạo diễn nghiệm thu SH11_B18 — ĐẠT trọn 120/166 (ca 22:12 ngày 14/12/2026)
+
+- SH11_B18 **ĐẠT trọn 120/166** (65/65). JSON 18.118 byte MD5 752a35b9004cb4b5a90e33a5f311f78a + ZIP Release 2.262.238 byte MD5 bb46e056e656b67ef9ec37d41055c7e4 + pack 2.385.933 byte MD5 59064a98b7efbc7cf7546b4c218e5ebd khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-18 có 9 file hinh-x01…x09 không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B19 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 747/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
