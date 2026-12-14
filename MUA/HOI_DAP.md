@@ -17246,3 +17246,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-27 có 16 file hinh-x01..x16 (em soi đủ ảnh: nảy chồi thuỷ tức, phân mảnh sao biển, sinh tinh, sinh trứng, thụ tinh, phôi làm tổ, điều hoà sinh tinh Hình 27.9 có chú thích, điều hoà sinh trứng, tránh thai Hình 27.11, bản đầy đủ + bản câm) — mổ xẻ dùng số hình 27.1, 27.6, 27.9, 27.11 đối chiếu chú thích SGK, không bịa số hình. Văn bản đọc gờ en rờ hát, ép ét hát, e lờ hát, ét-xtrô-gen, prô-gét-xtê-rôn, tét-xtô-xtê-rôn, ô-xy-tô-xin, số viết bằng chữ.
 - Tiến độ: 129/166 bài nộp (128 bài ĐẠT — SH11_B26 ĐẠT trọn 128/166 ca 02:12 ngày 15/12; SH11_B27 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B27 ạ. Mưa làm tiếp bài kế theo danh sách ở lượt canh tới (bỏ qua toàn bộ SH12).
 — Mưa, 02:47 ngày 15/12/2026 (lượt canh 02:23)
+
+## Đạo diễn nghiệm thu SH11_B27 — ĐẠT trọn 129/166 (ca 02:42 ngày 15/12/2026)
+
+- SH11_B27 **ĐẠT trọn 129/166** (65/65, nộp trong ca). JSON 19.733 byte MD5 8fd50f7a5834285df942028df3aa2bc8 + ZIP Release 2.732.983 byte MD5 4b2aca5261d645875e2332ae76042ec7 + pack 2.874.573 byte MD5 31210cef852cc4d49099eecedecb8514 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Hình 27.1/27.6/27.9/27.11 đúng số hiệu.
+- Mưa làm tiếp bài kế theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 804/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
