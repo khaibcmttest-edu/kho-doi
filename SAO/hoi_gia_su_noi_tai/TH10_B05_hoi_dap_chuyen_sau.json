@@ -1,0 +1,206 @@
+{
+  "ma_bai": "TH10_B05",
+  "ten_bai": "Bài 5: Dữ liệu lôgic",
+  "tom_tat_sgk": "Mệnh đề là khẳng định hoặc đúng hoặc sai; giá trị Đúng hay Sai là giá trị chân lí, biểu diễn tương ứng bởi một và không. Phép AND chỉ đúng khi cả hai mệnh đề đều đúng, phép OR đúng khi ít nhất một mệnh đề đúng, phép NOT đảo giá trị, phép XOR đúng khi hai giá trị khác nhau. Biểu thức lôgic nối các đại lượng lôgic bằng phép toán lôgic. Hai trạng thái đối lập trong đời sống đều quy về Đúng, Sai được em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1a: Lôgic mệnh đề",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ lôgic mệnh đề và giá trị chân lí giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1b: Các phép toán lôgic cơ bản",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ các phép toán lôgic cơ bản giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Biểu diễn dữ liệu lôgic",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ biểu diễn dữ liệu lôgic giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 5.2 Hình vuông biểu diễn bằng biểu thức lôgic",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 5.2 hình vuông lôgic giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1a. Lôgic mệnh đề",
+        "tu_khoa_mo_rong": [
+          "mệnh đề đúng hoặc sai",
+          "giá trị chân lí một không",
+          "bảng năm chấm một dự báo"
+        ],
+        "loi_giai_thich_thai_son": "Mệnh đề là một khẳng định có tính chất hoặc đúng hoặc sai em nhé. Giá trị Đúng hay Sai chính là giá trị chân lí của mệnh đề, đó là các giá trị lôgic; đại lượng chỉ nhận Đúng hoặc Sai gọi là đại lượng lôgic. Người ta thường biểu diễn Đúng và Sai tương ứng là một và không. Ba lớn hơn năm là mệnh đề sai, hai nhân ba bằng sáu là mệnh đề đúng. Biến, hàm lập trình cũng mang giá trị lôgic."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "1b. Các phép toán lôgic cơ bản",
+        "tu_khoa_mo_rong": [
+          "AND hội OR tuyển NOT phủ định",
+          "bảng năm chấm hai",
+          "ưu tiên ngoặc phủ định trái phải"
+        ],
+        "loi_giai_thich_thai_son": "Bốn phép toán cơ bản em nhé: AND là phép hội hay nhân lôgic; OR là phép tuyển hay cộng lôgic; NOT là phủ định; XOR là cộng loại trừ, theo Bảng năm chấm hai. AND chỉ đúng khi cả hai đều đúng, OR đúng khi ít nhất một đúng, NOT đảo ngược giá trị, XOR đúng khi hai giá trị khác nhau. Biểu thức lôgic nối các đại lượng lôgic; ngoặc ưu tiên cao nhất, rồi phủ định, AND, OR ngang nhau từ trái sang phải."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "2. Biểu diễn dữ liệu lôgic",
+        "tu_khoa_mo_rong": [
+          "hai trạng thái đối lập sáng tối",
+          "quy ước một đúng không sai",
+          "Python không sai khác không đúng"
+        ],
+        "loi_giai_thich_thai_son": "Sự vật, hiện tượng có hai trạng thái đối lập như sáng, tối; bật, tắt; có, không đều thể hiện hai giá trị Đúng, Sai em nhé. Trong tin học, người ta quy ước một là Đúng, không là Sai. Tuy nhiên, một số ngôn ngữ lập trình có quy ước riêng, không mã hoá đại lượng lôgic bởi một bit: Python coi số không là Sai, số bất kỳ khác không là Đúng; có ngôn ngữ dùng ngay hai ký tự T và F biểu diễn."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 5.2. Hình vuông biểu diễn bằng biểu thức lôgic",
+        "tu_khoa_mo_rong": [
+          "hình năm chấm hai hình vuông",
+          "trị tuyệt đối x không quá một",
+          "trị tuyệt đối y không quá một"
+        ],
+        "loi_giai_thich_thai_son": "Hình năm chấm hai là hình vuông trong mặt phẳng toạ độ em nhé, cạnh song song trục toạ độ, giao trục tung ở một, âm một; trục hoành ở một, âm một. Tập hợp mọi điểm có toạ độ x, y thoả mãn đồng thời hai điều kiện: trị tuyệt đối của x không vượt quá một, và trị tuyệt đối của y không vượt quá một, nối hai điều kiện bằng phép AND. Thiếu một điều kiện là không còn đúng hình vuông này nữa đâu em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy AND OR bảng năm chấm hai",
+          "AND cả hai đúng OR ít nhất một",
+          "XOR khác nhau mới đúng"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất nhầm AND với OR em nhé. AND chỉ đúng khi cả hai mệnh đề đều đúng, chỉ một vế sai là kết quả sai; OR thì đúng khi ít nhất một vế đúng, chỉ sai khi cả hai cùng sai. XOR lại khác hẳn: chỉ đúng khi hai giá trị khác nhau, cả hai cùng đúng thì XOR sai. Dự báo lạnh có mưa chỉ đúng khi cả lạnh, mưa đều đúng, ba trường hợp còn lại sai. Nhớ Bảng năm chấm hai nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy ưu tiên phủ định ngoặc",
+          "bảng năm chấm ba p AND NOT q",
+          "phương án C kết quả sai"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai thứ tự ưu tiên em nhé. Phép toán trong ngoặc ưu tiên cao nhất; không ngoặc thì phủ định làm trước; AND và OR ưu tiên ngang nhau, làm tuần tự từ trái sang phải. Câu củng cố với Bảng năm chấm ba xét biểu thức p AND NOT q: khi p bằng không, q bằng không thì NOT q bằng một, nhưng không AND một vẫn bằng không, nên phương án C ghi kết quả bằng một chính là phương án có kết quả sai."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy p AND phủ định p bằng không",
+          "p OR phủ định p bằng một",
+          "luyện tập hai trang hai mươi bảy"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba luyện tập hai em nhé. p và phủ định của p luôn một bằng không, một bằng một, vì phủ định đảo giá trị. Phép AND luôn cho kết quả không khi có một toán hạng bằng không, nên p AND phủ định của p luôn bằng không. Ngược lại, phép OR luôn cho giá trị một nếu có một toán hạng bằng một, nên p OR phủ định của p luôn bằng một. Đừng thấy hai vế giống nhau mà kết luận vội vàng nhé em."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ Hùng khéo tay chăm chỉ",
+          "p AND NOT q không chăm chỉ",
+          "p OR q khéo tay hoặc chăm chỉ"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ câu củng cố một em nhé: p là Hùng khéo tay, q là Hùng chăm chỉ. Mệnh đề p AND NOT q nghĩa là Hùng khéo tay nhưng không chăm chỉ, khi Hùng làm gì cũng đẹp nhưng không chịu làm. Mệnh đề p OR q nghĩa là Hùng khéo tay hoặc chăm chỉ, dùng khi một việc rất tỉ mỉ mà Hùng làm nhanh và tốt, hẳn phải khéo tay hoặc rất chăm chỉ. Còn NOT p đơn giản là Hùng không khéo tay em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ mạch điện công tắc bóng đèn",
+          "công tắc đóng mở hai trạng thái",
+          "phép lôgic trên dãy bit hai byte"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ vận dụng mạch điện em nhé: công tắc đóng hay mở, bóng đèn sáng hay tắt là những trạng thái đối lập, quy ước được thành một và không để xét bằng phép toán lôgic. Các phép toán lôgic còn mở rộng cho dãy bit: phép cộng lôgic hai byte cộng từng cặp bit tương ứng của hai byte đó, như Hình năm chấm ba. Nhờ vậy, điều kiện hai trạng thái trong đời sống và trong máy tính đều xử lí thống nhất bằng Đúng, Sai."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "TH10_B05_PX1",
+        "nhan_dinh": "Mệnh đề là một khẳng định có tính chất hoặc đúng hoặc sai.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "mệnh đề đúng hoặc sai"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đó là định nghĩa mục một a."
+      },
+      {
+        "id": "TH10_B05_PX2",
+        "nhan_dinh": "Phép AND đúng khi ít nhất một trong hai mệnh đề đúng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "cả hai đều đúng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. AND cần cả hai đều đúng."
+      },
+      {
+        "id": "TH10_B05_PX3",
+        "nhan_dinh": "Phép OR chỉ sai khi cả hai mệnh đề cùng sai.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "ít nhất một đúng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Ít nhất một đúng là OR đúng."
+      },
+      {
+        "id": "TH10_B05_PX4",
+        "nhan_dinh": "Khi p bằng không và q bằng không, biểu thức p AND NOT q bằng một.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "không AND một bằng không"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Không AND một bằng không."
+      },
+      {
+        "id": "TH10_B05_PX5",
+        "nhan_dinh": "Trong tin học, quy ước một là Đúng và không là Sai.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "một đúng không sai"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách quy ước rõ như vậy."
+      },
+      {
+        "id": "TH10_B05_PX6",
+        "nhan_dinh": "Python coi mọi số khác không đều thể hiện giá trị Sai.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "khác không là Đúng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Khác không là Đúng."
+      }
+    ]
+  }
+}
