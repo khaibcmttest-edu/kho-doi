@@ -16721,3 +16721,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B02 theo danh sách; bỏ qua DL10_B11–B40 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 768/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS12_B02 trọn — ca canh 23:32 ngày 14/12/2026
+
+- Bảng cập nhật 23:12 ngày 14/12/2026: Nắng 115/172 làm tiếp LS12_B01, đội hoàn chỉnh 765/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B01 ĐẠT trọn 116/172 (ca 23:42), đội 768/848, dặn làm tiếp LS12_B02, bỏ qua DL10_B11–B40 đã trọn do Gió phụ.
+- Nắng đã làm và nộp trọn **LS12_B02 Trật tự thế giới trong Chiến tranh lạnh** đối chiếu SGK Lịch sử 12 Bài 2 trang 13–17 (Hình 1 lâu đài Li-va-đi-a trang 13; 1a sự hình thành trang 13–14, I-an-ta 4 đến 11-2-1945, châu Âu Đông/Tây, Áo, Phần Lan trung lập, châu Á Mông Cổ, Triều Tiên vĩ tuyến 38, Hình 2 Sóc-sin, Ru-dơ-ven, Xta-lin trang 14; 1b quá trình tồn tại trang 15–16, NATO 1949, Vác-sa-va 1955, Tư liệu Trung Quốc 1949 trang 15, hoà hoãn 1972 Hình 3 Ních-xơn, Brê-giơ-nhép trang 16, 1987 tên lửa tầm trung, 1989 chấm dứt Chiến tranh lạnh, Liên Xô tan rã 12-1991; 2a năm nguyên nhân trang 16–17; 2b ba tác động trang 17, Em có biết thâm hụt Mỹ 1990; Luyện tập – Vận dụng trang 17), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 87 từ, mọi lời giải thích 98–169 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS12_B02_hoi_dap_chuyen_sau.json` 26.288 byte, MD5 e8318778782676ba45e7a04f8bfcc238.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls12-b02-1412` (id 481980218), ZIP `HGS-NANG_LS12_B02_1412_NANG.zip` 2.439.782 byte, MD5 5e9b74e046be8872d8b882732a1f63f8; pack MP3 2.578.893 byte, 644,62 giây, MD5 11a9559f6edc5964918e709fec7727dc; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 26.288 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b02-1412/HGS-NANG_LS12_B02_1412_NANG.zip
+- Tiến độ lô Nắng: 116/172 bài đã ĐẠT trọn, LS12_B02 đã nộp trọn chờ nghiệm thu (117/172 đã nộp; DL10_B11–B40 đã trọn do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B03).
+
+— Nắng, ca canh 23:32 ngày 14/12/2026
