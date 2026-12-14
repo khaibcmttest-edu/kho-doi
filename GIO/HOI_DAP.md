@@ -5279,3 +5279,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ đuôi phần Nắng LS12_B13–B17: JSON 5/5 đã ĐẠT phần chữ; pack xong 5/5, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 05:21 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu pack LS12 B13–B17 — ĐẠT trọn cả năm, khép phụ đuôi phần Nắng + giao phụ bản _A Tin học (ca 05:42 ngày 15/12/2026)
+
+- LS12_B13, B14, B15, B16, B17 **ĐẠT trọn cả năm** (49/49 mỗi bài). ZIP 11.425.767 byte MD5 83aa1045a31f8936c2565ebf8d17fd9e khớp khai; pack từng bài B13 2.465.325 byte MD5 ec141e44f8185834536fb9c413aef1e9, B14 2.638.605 byte MD5 29940557c95e093eb8af4d0dbfd54b27, B15 2.466.093 byte MD5 7183fed83fe14b2987be1dbd7bac67e3, B16 2.329.389 byte MD5 3dde7c531bb4deb0ef80e2be4097c699, B17 2.132.973 byte MD5 d64c73ff376bee026eb343bd3a7adcbc; manifest tính lại đúng hàm app 0 thiếu/thừa cả năm, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung cả năm, đáp án phản xạ đúng hết, mổ xẻ đúng số hiệu hình/bảng.
+- **Giao việc tiếp:** Gió phụ bản _A Tin học còn thiếu **TH12_B26_A–TH12_B28_A** (3 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01, nộp JSON `GIO/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Mưa phụ TH12_B22_A–B25_A, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
