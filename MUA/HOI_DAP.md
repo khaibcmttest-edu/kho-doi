@@ -16967,3 +16967,5 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B14 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 724/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+- Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
