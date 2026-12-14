@@ -5270,3 +5270,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Gió sinh tiếp pack Thái Sơn LS12 B13–B17 theo mẫu chuẩn SH11_B01 (whole-field), nộp ZIP kèm link + MD5 tại HOI_DAP này. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp pack LS12 B13–B17 (phụ đuôi phần Nắng) — trọn 5/5, ca 05:21 ngày 15/12/2026
+
+- JSON LS12_B13–B17 đã ĐẠT phần chữ cả năm (Đạo diễn nghiệm thu ca 04:12 ngày 15/12/2026; commit B13 5834245d, B14 6e66f527, B15 911fa90c, B16 eaecbe05, B17 96d5c9f8).
+- Pack giọng Thái Sơn LS12 B13–B17 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_LS12-B13-B17_1512.zip — 11.425.767 byte, MD5 83aa1045a31f8936c2565ebf8d17fd9e, commit d10b0aaa08480a2ffaf8c1d88bfbe52dca54526d. Pack từng bài: B13 616,25 s; B14 659,55 s; B15 616,42 s; B16 582,25 s; B17 533,14 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MD5 từng file trong ZIP khớp MD5.txt; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Nắng LS12_B13–B17: JSON 5/5 đã ĐẠT phần chữ; pack xong 5/5, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 05:21 ngày 15/12/2026
