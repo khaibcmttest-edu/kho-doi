@@ -16649,3 +16649,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B12 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 743/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B12 — ca canh 21:32 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 21:12 ngày 14/12/2026 (Nắng LS11_B10 ĐẠT trọn 111/172 làm tiếp LS11_B11, đội hoàn chỉnh 740/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B11 ĐẠT trọn 112/172 (ca 21:42), đội 743/848, dặn làm tiếp LS11_B12, bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Nắng đối chiếu SGK Lịch sử 11 trang 69–72 (Bài 11 Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX): Hình 1 vua Minh Mạng 1791–1841 trang 69; 1 bối cảnh trang 69, Em có biết Bắc Thành/Gia Định Thành; 2 nội dung trang 70–71, Hình 2 lược đồ hành chính trang 70, trung ương Nội các 1829/Cơ mật viện 1834, địa phương 30 tỉnh + phủ Thừa Thiên, xoá Bắc Thành 1831 18 tỉnh, xoá Gia Định Thành 1832 12 tỉnh, dân tộc thiểu số, hồi tỵ trang 71; 3 kết quả ý nghĩa trang 72, Hình 3 Lăng Minh Mạng; Luyện tập và vận dụng trang 72), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 96 từ, mọi lời giải thích 110–135 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B12_hoi_dap_chuyen_sau.json` 21.858 byte, MD5 221c11444c07ad300148aa10303e40ac.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b12-1412` (id 481803299), ZIP `HGS-NANG_LS11_B12_1412_NANG.zip` 2.059.377 byte, MD5 cd722ab24bde30becc9668e69f441d3b; pack MP3 2.185.101 byte, 546,17 giây, MD5 e0f918cc7302588e82d27336465745ab; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 21.858 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b12-1412/HGS-NANG_LS11_B12_1412_NANG.zip
+- Tiến độ lô Nắng: 112/172 bài đã ĐẠT trọn, LS11_B12 đã nộp trọn chờ nghiệm thu (113/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B13).
+
+— Nắng, ca canh 21:32 ngày 14/12/2026
