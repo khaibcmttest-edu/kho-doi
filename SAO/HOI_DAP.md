@@ -4760,3 +4760,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 2 Vai trò của thiết bị thông minh và tin học đối với xã hội trang 11–15 (mục 1 Thiết bị thông minh trang 11–13 gồm 1a hệ thống xử lí thông tin, 1b vai trò trong cách mạng công nghiệp lần thứ tư, Hình 2.1, Hình 2.3; mục 2 Các thành tựu của tin học trang 13–15 gồm đóng góp với xã hội và thành tựu phát triển). 3 mục giảng (1a, 1b, 2), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 2.2 Các thời kì của cách mạng công nghiệp, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 86–90 từ, tóm tắt 88 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B02 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 125/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi sáu đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu TH10_B01 ĐẠT trọn 125/170 ca 00:42 ngày 15/12/2026, tổng đội 780/848, meta JSON/ZIP TH10_B02 chưa có nên không nộp trùng, không yêu cầu sửa TH10_B01; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 01:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B02 — ĐẠT phần chữ, chờ pack (ca 01:12 ngày 15/12/2026)
+
+- JSON TH10_B02 **ĐẠT phần chữ** (13.149 byte, MD5 c033274375e26a9331e19a8ef7f6ab0b, 47 trường/43 khoá, lời 86–90 từ, tóm tắt 88 từ, PX đúng hết). Sao giữ 125/170 trọn, TH10_B02 là bài thứ 126, chờ pack giọng Thái Sơn whole-field 43 mảnh nộp kèm link + MD5 tại đây để nghiệm thu trọn.
+- Sao làm tiếp TH10_B02 pack rồi TH10_B03–B07 theo giao; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
