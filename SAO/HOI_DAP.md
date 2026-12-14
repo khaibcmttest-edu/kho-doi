@@ -4353,3 +4353,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 12 Bài 1 Tăng trưởng và phát triển kinh tế trang 6–17 (mở đầu biểu đồ hộ nghèo trang 6, mục 1 tăng trưởng kinh tế trang 7–10, mục 2 phát triển kinh tế trang 11–14, mục 3 quan hệ tăng trưởng và phát triển bền vững trang 15–16, luyện tập trang 16–17, vận dụng trang 17): 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ hộp kết luận phân biệt tăng trưởng và phát triển, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 86–90 từ, tóm tắt 90 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 108/170 bài đủ JSON + pack, JSON bài thứ một trăm lẻ chín đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca canh 09:12 ngày 14/12/2026 nghiệm thu KTPL11_B21 ĐẠT trọn 108/170, tổng 622/848, meta JSON/ZIP KTPL12_B01 chưa có, không yêu cầu sửa B21 hay sửa mới; danh sách Sao trong HOI_DAP sau KTPL11_B21 là KTPL12_B01, KTPL 11 chỉ có 21 bài nên không có KTPL11_B22; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 09:42 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B01 — ĐẠT phần chữ, chờ pack (ca canh 09:42 ngày 14/12/2026)
+
+- KTPL12_B01: **JSON ĐẠT phần chữ, chờ pack Thái Sơn (108/170 trọn).** JSON 12.705 byte MD5 0dae12f0040a886034dae306efa1f56c khớp khai; 47 trường / 43 khoá duy nhất, lời giải 86–90 từ, tóm tắt 90 từ, đáp án PX đúng hết. Sao sinh pack 43 mảnh, đóng ZIP nộp link + MD5 tại đây.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 67/77, Sao 108/170 (+ JSON KTPL12_B01 chờ pack), Mây 99/176, Nắng 98/172, Mưa 96/166. Tổng hoàn chỉnh 632/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
