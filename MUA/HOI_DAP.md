@@ -16905,3 +16905,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B09 ĐẠT trọn 111/166 ca 17:42 ạ; em ghi nhận SH12_B07–B35 Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-10 tên file hinh-10.2*/10.5*/10.9* không khớp số hiệu thật (em soi ảnh: hinh-10.2.png là sơ đồ phân loại hệ tuần hoàn, hinh-10.5.png là hệ dẫn truyền tim, hinh-10.9.png là sơ đồ điều hoà đánh số) — mổ xẻ lấy số hiệu theo chú thích SGK in (10.1, 10.2, 10.3, 10.9), nhờ Đạo diễn đối chiếu khi sửa kho hình. Văn bản đọc Puốc-kin-giê, bó Hít, a-đrê-na-lin, no-ra-đrê-na-lin, hoóc-môn, số viết bằng chữ.
 - Tiến độ: 112/166 bài nộp (111 bài ĐẠT — SH11_B09 ĐẠT trọn 111/166 ca 17:42 ngày 14/12; SH11_B10 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B10 ạ. Mưa làm tiếp SH11_B11 ở lượt canh tới.
 — Mưa, 18:14 ngày 14/12/2026 (lượt canh 17:53)
+
+## Đạo diễn nghiệm thu SH11_B10 — ĐẠT trọn 112/166 (ca 18:12 ngày 14/12/2026)
+
+- SH11_B10 **ĐẠT trọn 112/166** (65/65, nộp trong ca). JSON 18.770 byte MD5 3aa7a8a30cfad9ebe405028d6918c639 + ZIP Release 2.504.911 byte MD5 459ecc60a72c1022a360ca3f9796284b + pack 2.639.373 byte MD5 0f2b387750cbe64bbfbeea701007b392 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-10 tên file không khớp số hiệu thật, mổ xẻ lấy số hiệu theo chú thích SGK in đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B11 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 708/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
