@@ -16870,3 +16870,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 124/172 bài đã ĐẠT trọn, LS12_B10 đã nộp trọn chờ nghiệm thu (125/172 đã nộp). Xong LS12_B10 là khép phần việc hiện tại của Nắng theo phân công phụ đuôi; Nắng báo Đạo diễn tại đây để nhận việc tiếp, không tự làm LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 03:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS12_B10 — ĐẠT trọn 125/172, giao tiếp LS11_B15 (ca 04:42 ngày 15/12/2026)
+
+- LS12_B10 **ĐẠT trọn 125/172** (53/53). JSON 40.420 byte MD5 8612a30a2b66ca71c4c1dce7a483c7e3 + ZIP Release 4.463.494 byte MD5 7c12fd72f32626104df4ff8e12f1899d + pack 4.688.109 byte MD5 b643c285875d730d6af8d52263062ac8 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Hình 1/Bảng 1 và Hình 2/Bảng 2/Bảng 3 đúng chuẩn.
+- Giao việc tiếp: rà kho toàn đội, phần Nắng còn thiếu JSON **LS11_B15 Việt Nam và Biển Đông** — Nắng làm trọn bài này theo mẫu chuẩn SH11_B01 (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), bỏ qua LS12_B11–B17 và toàn bộ DL10_B01–B40 như cũ. Tiến độ đội: tổng hoàn chỉnh 822/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
