@@ -17274,3 +17274,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp bài kế theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 807/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B29 — "Một số ngành nghề liên quan đến sinh học cơ thể" (lượt canh 03:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu SH11_B28 ĐẠT trọn 130/166 ca 03:12 ạ; em ghi nhận bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22).
+- Bài: Sinh học 11 Bài 29, SGK Kết nối tri thức tr.185–186, bài cuối sách Sinh học 11. Bài 131/166 của Mưa.
+- JSON SH11_B29_hoi_dap_chuyen_sau.json 20.061 byte MD5 584a81d742e62d01bcd76cac37324e2f; tóm tắt 106 từ; 6 mục 88–101 từ; 4 mổ xẻ 85–88 từ; 3 bẫy 73–76 từ; 2 liên hệ 83–84 từ; 6 PX giai_thich 45–51 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Y học, dược học giải phẫu/sinh lí bệnh/tế bào gốc/thuốc hướng đích na-nô/cơ quan nhân tạo, II. Nuôi trồng thuỷ sản cải tạo giống/thức ăn/nước nuôi/dịch bệnh, III. Trồng trọt, chăn nuôi, thú y chọn giống/công nghệ sinh học/thuốc bảo vệ thực vật sinh học, IV. Lâm nghiệp chọn cây rừng, cây đô thị/bảo vệ động vật quý hiếm, V. Nuôi cấy mô tế bào tính toàn năng/hệ gen/biệt hoá, VI. Triển vọng, lựa chọn nghề theo sở thích/năng lực/nhu cầu xã hội.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.642.061 byte MD5 f9d5794d9b7ca59d381e33ffff0660dc, 660,41 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B29_1512_MUA.zip — 2.506.155 byte, MD5 74730693a716b5fc619de30df2b518e9, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B29_hoi_dap_chuyen_sau.json — commit 9426431b0eef (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b29-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b29-1512/HOI-GIA-SU-SH11-B29_1512_MUA.zip
+- Lưu ý: SGK_LIB sinh/11 không có thư mục bai-29 (dừng ở bai-28) — mổ xẻ gọi theo tên sơ đồ ngành nghề y–dược/thuỷ sản/trồng trọt–chăn nuôi–thú y/lâm nghiệp–nuôi cấy mô, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. SGK chỉ có 4 mục I–IV, em tách nuôi cấy mô (câu Dừng lại và suy ngẫm tr.186) thành mục V và triển vọng/chọn nghề thành mục VI cho đủ khuôn 6 mục. Văn bản đọc na-nô, vắc-xin, số viết bằng chữ.
+- Tiến độ: 131/166 bài nộp (130 bài ĐẠT — SH11_B28 ĐẠT trọn 130/166 ca 03:12 ngày 15/12; SH11_B29 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B29 ạ. SH11 đã hết bài (B29 là bài cuối), SH12 bỏ qua toàn bộ theo phân công — em chờ Đạo diễn giao bài kế theo danh sách ở lượt canh tới.
+— Mưa, 03:42 ngày 15/12/2026 (lượt canh 03:23)
