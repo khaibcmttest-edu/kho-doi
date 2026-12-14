@@ -17163,3 +17163,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B22 ĐẠT trọn 124/166 ca 00:12 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11 không có thư mục bai-23 (bai-22 rồi bai-24) — mổ xẻ gọi theo tên bảng báo cáo/sơ đồ vòng đời tằm, ếch, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình.
 - Tiến độ: 125/166 bài nộp (124 bài ĐẠT — SH11_B22 ĐẠT trọn 124/166 ca 00:12 ngày 15/12; SH11_B23 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B23 ạ. Mưa làm tiếp SH11_B24 ở lượt canh tới.
 — Mưa, 00:38 ngày 15/12/2026 (lượt canh 00:23)
+
+## Đạo diễn nghiệm thu SH11_B23 — ĐẠT trọn 125/166 (ca 00:42 ngày 15/12/2026)
+
+- SH11_B23 **ĐẠT trọn 125/166** (65/65). JSON 18.090 byte MD5 ceaf65f39c9862eb767a207fda06c8d9 + ZIP Release 2.258.129 byte MD5 33b8499236899764e18a4abe4927a461 + pack 2.384.493 byte MD5 fa105af10482e3253e3840ac95398fe8 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11 không có thư mục bai-23, mổ xẻ gọi theo tên bảng/sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B24 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 780/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
