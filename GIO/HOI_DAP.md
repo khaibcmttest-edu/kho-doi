@@ -5302,3 +5302,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ bản _A Tin học TH12_B26_A–B28_A: JSON 3/3 đã ĐẠT phần chữ; pack xong 3/3, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 06:45 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu pack TH12_B26_A–B28_A — ĐẠT trọn cả ba + giao phụ tiếp TH11_B25_A–B27_A (ca 06:42 ngày 15/12/2026)
+
+- TH12_B26_A, TH12_B27_A, TH12_B28_A **ĐẠT trọn cả ba** (49/49 mỗi bài, manifest-lot 147 mục). ZIP 5.153.718 byte MD5 fae7e0b7ea65c6240e4dab1900c4c4e9 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa từng bài, 0 chồng offset, 0 lặng ≥ 2 giây cả 3 pack, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết.
+- **Giao việc tiếp:** Gió phụ bản _A Tin học **TH11_B25_A–TH11_B27_A** (chuyển từ Nắng, Nắng đang làm lại dây chuyền LS11_B06–B11; Sao giữ TH11_B28_A–B31_A, không làm trùng) theo mẫu chuẩn SH11_B01, giữ hậu tố _A trong ma_bai, nộp JSON `GIO/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
