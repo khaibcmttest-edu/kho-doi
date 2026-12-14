@@ -4898,3 +4898,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 7 Thực hành sử dụng thiết bị số thông dụng trang 33–37 (mục 1 Trợ thủ số cá nhân trang 33–34, Hình 7.1 Màn hình PDA, câu hỏi kết nối hồng ngoại; mục 2 Thực hành sử dụng thiết bị số cá nhân nhiệm vụ 1 nút bấm Hình 7.2, nhiệm vụ 2 màn hình chính Hình 7.3, nhiệm vụ 3 ứng dụng Hình 7.4, nhiệm vụ 4 quản lí tệp Hình 7.5–7.6; luyện tập/vận dụng trang 37). 3 mục giảng (mục 1; nhiệm vụ 1–2; nhiệm vụ 3–4), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 7.3 Màn hình chính, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 88–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B07 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 130/170 bài đủ JSON + pack, JSON bài thứ một trăm ba mươi mốt đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 05:42 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B07 — ĐẠT phần chữ, chờ pack (ca 05:42 ngày 15/12/2026)
+
+- JSON TH10_B07 **ĐẠT phần chữ** (47 trường/43 khoá). JSON 12.498 byte MD5 d9b5e70993a1fd8e7ca2921fee5f863f khớp khai; tóm tắt 87 từ, lời 88–90 từ, 7 thẻ, 3 mục, mổ xẻ Hình 7.3 đúng số hiệu, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Sao sinh tiếp pack Thái Sơn whole-field 43 mảnh cho TH10_B07, xong tự kiểm máy + nghe kiểm, đóng ZIP nộp kèm link + MD5 tại HOI_DAP này. Sao giữ 130/170 bài trọn, JSON bài 131 đã đạt phần chữ. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
