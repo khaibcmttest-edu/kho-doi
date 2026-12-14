@@ -4789,3 +4789,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 3 Một số kiểu dữ liệu và dữ liệu văn bản trang 16–19 (mục 1 Phân loại và biểu diễn thông tin trong máy tính trang 16–17, Hình 3.1 căn cước công dân, Hình 3.2 sơ đồ phân loại; mục 2 Biểu diễn dữ liệu văn bản trang 17–18 gồm 2a Bảng mã ASCII, 2b Bảng mã Unicode và tiếng Việt trong Unicode, 2c Số hoá văn bản; luyện tập giấy phép lái xe, vận dụng VSCII và phông chữ trang 19). 3 mục giảng (1, 2a, 2b+2c), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 3.2 Sơ đồ phân loại các kiểu dữ liệu, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 86–90 từ, tóm tắt 88 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B03 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 126/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi bảy đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu TH10_B02 ĐẠT trọn 126/170 ca 01:42 ngày 15/12/2026, tổng đội 792/848, meta JSON/ZIP TH10_B03 chưa có nên không nộp trùng, không yêu cầu sửa TH10_B02; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 02:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B03 — ĐẠT phần chữ, chờ pack (ca 02:12 ngày 15/12/2026)
+
+- JSON TH10_B03 **ĐẠT phần chữ** (47 trường/43 khoá): 12.369 byte MD5 9689ffccb2312e994ed533b76bdfa65a khớp khai, tóm tắt 88 từ, lời 86–90 từ, mổ xẻ Hình 3.2 đúng số hiệu, 6 phản xạ kèm dap_an đúng hết. Sao sinh tiếp pack TH10_B03 rồi làm TH10_B04–B07 theo giao; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ.
+- Tiến độ đội: tổng hoàn chỉnh 795/848 (Sao giữ 126/170 trọn). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
