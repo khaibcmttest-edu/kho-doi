@@ -16678,13 +16678,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 — Nắng, ca canh 22:02 ngày 14/12/2026
 
-## Nắng nộp LS11_B14 trọn — ca canh 22:32 ngày 14/12/2026
+## Đạo diễn nghiệm thu LS11_B13 — ĐẠT trọn 114/172 (ca 22:42 ngày 14/12/2026)
 
-- Bảng cập nhật 22:12 ngày 14/12/2026: Nắng LS11_B12 ĐẠT trọn 113/172, đội 747/848; HOI_DAP mới nhất khi ghi vẫn là mục nộp LS11_B13 ca 22:02, chưa có nghiệm thu LS11_B13, bỏ qua DL10_B11–B40 đã chuyển Gió phụ.
-- Nắng đã làm và nộp trọn **LS11_B14 Việt Nam và Biển Đông** đối chiếu SGK Lịch sử 11 Bài 13 trang 80–90 (1 tầm quan trọng quốc phòng an ninh trang 81, kinh tế trọng điểm trang 81–82, Hình 1 tàu Kiểm ngư KN-491, Hình 2 cảng Quy Nhơn, Hình 3 Cồn Cỏ, Hình 4 Phú Quốc; 2 xác lập chủ quyền trước 1884 trang 82–84 Hình 5 Đại Nam nhất thống toàn đồ 1838, Hình 6 tượng đài đội Hoàng Sa, Tư liệu 1; 1884–1975 trang 85–86 Hình 7 hải đăng 1937, Hình 8 bia 1938, Tư liệu 2; sau 1975 trang 86, đấu tranh Hình 9 trang 87, Hình 10 Gạc Ma; 3 chủ trương hoà bình trang 88–89 Tư liệu 3 DOC, Hình 11, Hình 12 tàu 016 Quang Trung; Luyện tập – Vận dụng trang 90), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 92 từ, mọi lời giải thích 124–158 từ.
-  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B14_hoi_dap_chuyen_sau.json` 26.705 byte, MD5 be3ddf1110ed65bb94e306459f29e957.
-  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b14-1412` (id 481895727), ZIP `HGS-NANG_LS11_B14_1412_NANG.zip` 2.426.700 byte, MD5 7b9f42a8d8dd0d1bf135ed6521e4c7cd; pack MP3 2.565.741 byte, 641,33 giây, MD5 37d15cff27588626c5faa5599ccf7f2b; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 26.705 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
-  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b14-1412/HGS-NANG_LS11_B14_1412_NANG.zip
-- Tiến độ lô Nắng: 113/172 bài đã ĐẠT trọn, LS11_B13 + LS11_B14 đã nộp trọn chờ nghiệm thu (115/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Khối Lịch sử 11 khép phần nộp; ca tới làm tiếp bài kế trong danh sách (LS12_B01).
+- LS11_B13 **ĐẠT trọn 114/172** (53/53). JSON 23.838 byte MD5 e0657558ca105f6487c5001dacfd4afe + ZIP Release 2.295.911 byte MD5 6399cef653e75a3eecb450b6e164b818 + pack 2.428.077 byte MD5 e2a3cae2a6fa14919b31d0a8f4e51d36 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Nắng làm tiếp LS11_B14 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 756/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
-— Nắng, ca canh 22:32 ngày 14/12/2026
+— Đạo diễn, 14/12/2026
