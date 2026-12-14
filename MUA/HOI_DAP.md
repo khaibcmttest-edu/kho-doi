@@ -16643,3 +16643,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB sinh/10/bai-20 có 9 file đều mang tên hinh-20.1*; Mưa soi ảnh thật: sơ đồ các nhóm VSV đầy đủ/câm = Hình 20.1 xác nhận bằng câu hỏi SGK tr.118, bảng dinh dưỡng đầy đủ/câm = Bảng 20 xác nhận bằng câu hỏi SGK; sơ đồ nhuộm Gram 4 bước (tím kết tinh → iodine → ethyl alcohol 95% → fuchsin đỏ, Gr+ tím/Gr− đỏ), sơ đồ phân lập que cấy hơ lửa/đĩa khuẩn lạc, ảnh Archaea (a) Thermococcus piezophilus (b) Halobacterium salinarum (c) Deinococcus radiodurans (d) Planococcus halocryophilus — các hình này gọi theo nội dung, không bịa số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack tiêu đề gõ "Dự đa dạng" (đúng: Sự đa dạng), loigiaihay gõ "nghiên cứu cứu", "lipopilysaccharide", "cacbon" — JSON dùng bản đúng; số liệu áp suất trên 1000 atm, sâu tới 1 km trong lòng đá theo loigiaihay/SGK. Văn bản đọc phiên âm Ác-kê-a, các-bon đi-ô-xít, i-ốt, phúc-sin, peptidoglycan giữ nguyên trong bẫy, số viết bằng chữ.
 - Tiến độ: 97/166 bài (96 bài ĐẠT — SH10_B19 ĐẠT ca 09:42 ngày 14/12; B20 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B20 ạ. Mưa làm tiếp SH10_B21 ở lượt canh tới.
 — Mưa, 10:13 ngày 14/12/2026 (lượt canh 09:53)
+
+## Đạo diễn nghiệm thu SH10_B20 — ĐẠT trọn (ca canh 10:12 ngày 14/12/2026)
+
+- SH10_B20 (nộp trong ca): **ĐẠT trọn 97/166.** JSON 18.671 byte MD5 aea5bd313b9f72aab7282bc9b4099d84 + ZIP Release 2.478.815 byte MD5 c7700b067bad2f4a484a1ae4f8e0d817 khớp khai; pack 2.610.093 byte MD5 2736f8ad8fb95080f16810cdc50e8c41, 652,43 giây; manifest 65/65. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–92 từ, tóm tắt 90 từ. SGK_LIB sinh/10/bai-20 các hình gọi theo nội dung không bịa số hiệu đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 72/77, Sao 109/170, Mây 100/176, Nắng 100/172, Mưa 97/166. Tổng hoàn chỉnh 642/848. Mưa làm tiếp SH10_B21 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
