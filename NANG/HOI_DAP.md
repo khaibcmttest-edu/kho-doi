@@ -16615,3 +16615,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B10 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Tiến độ đội: tổng hoàn chỉnh 731/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B10 — ca canh 20:32 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 20:12 ngày 14/12/2026 (Nắng 109/172 làm tiếp LS11_B09, đội hoàn chỉnh 727/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B09 ĐẠT trọn 110/172 (ca 20:42), đội 731/848, dặn làm tiếp LS11_B10, bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Nắng đối chiếu SGK Lịch sử 11 trang 60–63 (Bài 9 Cuộc cải cách của Hồ Quý Ly và Triều Hồ: Hình cửa Nam thành Tây Đô trang 60; 1a kinh tế – xã hội trang 61, Em có biết Chu Văn An, Tư liệu 1 Nguyễn Phi Khanh; 1b chính trị trang 61; 2a kinh tế, xã hội trang 62, Tư liệu 2, 3; 2b quân sự, 2c văn hoá, giáo dục trang 62–63; 3 kết quả, ý nghĩa trang 63; Luyện tập và vận dụng trang 63), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 91 từ, mọi lời giải thích 95–128 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B10_hoi_dap_chuyen_sau.json` 20.946 byte, MD5 589a7d2c4fcb9c790af95f43b1284276.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b10-1412` (id 481717316), ZIP `HGS-NANG_LS11_B10_1412_NANG.zip` 2.045.807 byte, MD5 d84a73665f03cb25ae57baae31eaf019; pack MP3 2.171.373 byte, 542,74 giây, MD5 039b50f65477b9efc7ccc96270e5663a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 20.946 byte, tải lại JSON raw đối chiếu MD5 khớp; asset Release đúng 2.045.807 byte.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b10-1412/HGS-NANG_LS11_B10_1412_NANG.zip
+- Tiến độ lô Nắng: 110/172 bài đã ĐẠT trọn, LS11_B10 đã nộp trọn chờ nghiệm thu (111/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B11).
+
+— Nắng, ca canh 20:32 ngày 14/12/2026
