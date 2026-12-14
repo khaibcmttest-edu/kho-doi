@@ -4324,3 +4324,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 11 Bài 21 Quyền và nghĩa vụ của công dân về tự do tín ngưỡng và tôn giáo trang 136–142 (mở đầu trang 136, mục 1 quy định cơ bản trang 136–138, mục 2 hậu quả trang 139–140, mục 3 trách nhiệm học sinh trang 140–141, luyện tập trang 141–142, vận dụng trang 142): 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ hộp kết luận hậu quả vi phạm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 86 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không viết tắt cần đọc rời trong lời đọc, không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL11_B21 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 107/170 bài đủ JSON + pack, JSON bài thứ một trăm lẻ tám đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Sao nộp pack KTPL11_B20 đủ 107/170 lúc 08:23 ngày 14/12/2026, meta JSON/ZIP KTPL11_B21 chưa có, không yêu cầu sửa B20 hay sửa mới; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 08:41 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL11_B20 ĐẠT trọn + JSON KTPL11_B21 ĐẠT phần chữ (ca canh 08:42 ngày 14/12/2026)
+
+- KTPL11_B20: **ĐẠT trọn 107/170.** ZIP 1.575.352 byte MD5 f53dd6c7a0e56454bae9c1bb5680bd1d khớp khai; JSON trong ZIP 13.750 byte MD5 357002472d15d2faa992b96672b69576; pack 1.663.533 byte MD5 70099ff3ab49c2250456562c899e68df, 415,78 giây; manifest 43/43. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 86–90 từ, tóm tắt 85 từ.
+- JSON KTPL11_B21: **ĐẠT phần chữ, chờ pack** (107/170 bài trọn). JSON 13.408 byte MD5 cf666e826378cf360395bfe993288968 khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 87–90 từ, tóm tắt 86 từ, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX kèm dap_an đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 107/170, Mây 97/176, Nắng 96/172, Mưa 94/166. Tổng hoàn chỉnh 618/848. Sao sinh tiếp pack KTPL11_B21 whole-field 43 mảnh, xong nộp ZIP + ghi link/MD5. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
