@@ -1,0 +1,294 @@
+{
+ "ma_bai": "SH11_B08",
+ "ten_bai": "Bài 8: Dinh dưỡng và tiêu hoá ở động vật",
+ "tom_tat_sgk": "Bài tám dinh dưỡng và tiêu hoá ở động vật giúp em hiểu quá trình dinh dưỡng gồm bốn giai đoạn: lấy thức ăn, tiêu hoá thức ăn, hấp thụ chất dinh dưỡng và đồng hoá các chất. Động vật lấy thức ăn theo kiểu ăn lọc, ăn hút hoặc ăn thức ăn rắn. Tiêu hoá biến chất phức tạp thành phân tử nhỏ đơn giản, chủ yếu hấp thụ ở ruột non rồi đồng hoá thành chất sống của cơ thể Ăn uống khoa học giúp phòng bệnh tiêu hoá. nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Ăn lọc, ăn hút, ăn thức ăn rắn",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần quá trình dinh dưỡng, ba kiểu lấy thức ăn giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Nội bào, ngoại bào, túi tiêu hoá ở thuỷ tức",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tiêu hoá nội bào, ngoại bào, túi tiêu hoá giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Khoang miệng, dạ dày của người",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tiêu hoá ở khoang miệng, dạ dày người giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Lông ruột, vi nhung mao",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tiêu hoá ở ruột non, hấp thụ chất dinh dưỡng giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Đủ năng lượng, đủ sáu nhóm chất",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần đồng hoá, chế độ ăn uống khoa học giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Nguyên nhân và cách phòng tránh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thực phẩm sạch, bệnh tiêu hoá, phòng tránh giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình các kiểu lấy thức ăn: trai ăn lọc, muỗi ăn hút, hổ ăn thức ăn rắn",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình trai ăn lọc, muỗi ăn hút, hổ ăn rắn giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình tiêu hoá trong túi tiêu hoá ở thuỷ tức: miệng, túi tiêu hoá, tế bào thành túi",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình tiêu hoá trong túi tiêu hoá ở thuỷ tức giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình ống tiêu hoá và tuyến tiết dịch tiêu hoá ở người: miệng đến hậu môn",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình ống tiêu hoá, tuyến tiêu hoá ở người giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình cấu tạo ruột non, lông ruột, tế bào niêm mạc ruột: vi nhung mao hấp thụ",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình ruột non, lông ruột, vi nhung mao giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Quá trình dinh dưỡng, lấy thức ăn: Ăn lọc, ăn hút, ăn thức ăn rắn",
+    "loi_giai_thich_thai_son": "Dinh dưỡng là quá trình lấy chất dinh dưỡng cần thiết dưới dạng thức ăn và tổng hợp thành chất sống của cơ thể, đảm bảo cơ thể tồn tại và phát triển. Bốn giai đoạn là lấy thức ăn, tiêu hoá, hấp thụ và đồng hoá. Lấy thức ăn có ba kiểu: ăn lọc như trai, hàu, sò, cá voi; ăn hút dịch lỏng như muỗi, rệp, nhện, ong; ăn thức ăn rắn kích cỡ khác nhau như voi, hổ nhé em.",
+    "tu_khoa_mo_rong": [
+     "quá trình dinh dưỡng",
+     "ăn lọc ăn hút",
+     "Bài 8"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Tiêu hoá thức ăn: Nội bào, ngoại bào, túi tiêu hoá ở thuỷ tức",
+    "loi_giai_thich_thai_son": "Tiêu hoá là quá trình biến đổi thức ăn chứa chất dinh dưỡng cấu tạo phức tạp thành phân tử nhỏ, đơn giản mà cơ thể hấp thụ được. Nội bào diễn ra trong tế bào, chỉ tiêu hoá thức ăn nhỏ. Ngoại bào diễn ra ngoài tế bào, tiêu hoá thức ăn kích cỡ khác nhau. Chưa có cơ quan tiêu hoá thì tiêu hoá nội bào; ruột khoang, giun dẹp có túi tiêu hoá, kết hợp cả hai nhé em.",
+    "tu_khoa_mo_rong": [
+     "tiêu hoá nội bào",
+     "túi tiêu hoá",
+     "Bài 8"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Tiêu hoá trong ống tiêu hoá: Khoang miệng, dạ dày của người",
+    "loi_giai_thich_thai_son": "Ống tiêu hoá có ở hầu hết động vật không xương sống và có xương sống, thức ăn được tiêu hoá ngoại bào, cơ học và hoá học, điều khiển bởi hệ thần kinh và hoóc-môn. Ở khoang miệng, miệng và lưỡi làm nhỏ thức ăn, trộn nước bọt; en-zim a-mi-la-dơ thuỷ phân tinh bột thành đường man-tô-dơ. Ở dạ dày, cơ co bóp trộn thức ăn với dịch vị; en-zim pep-sin cùng a-xít hi-đrô-clô-ríc phân giải prô-tê-in thành các pep-tít nhé em.",
+    "tu_khoa_mo_rong": [
+     "ống tiêu hoá",
+     "amylase pepsin",
+     "Bài 8"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Tiêu hoá ở ruột non, hấp thụ chất dinh dưỡng: Lông ruột, vi nhung mao",
+    "loi_giai_thich_thai_son": "Ở ruột non, nhu động nhào trộn thức ăn với dịch tuỵ, dịch mật, dịch ruột. En-zim thuỷ phân các-bô-hi-đrát thành đường đơn, prô-tê-in thành a-mi-nô a-xít; dịch mật làm giọt li-pít lớn thành giọt nhỏ, en-zim li-pa-dơ thuỷ phân li-pít. Hấp thụ chủ yếu ở ruột non nhờ nếp gấp, lông ruột, vi nhung mao tạo diện tích hai trăm năm mươi đến ba trăm mét vuông, theo vận chuyển chủ động và thụ động nhé em.",
+    "tu_khoa_mo_rong": [
+     "ruột non hấp thụ",
+     "lipase dịch mật",
+     "Bài 8"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Đồng hoá, chế độ ăn uống khoa học: Đủ năng lượng, đủ sáu nhóm chất",
+    "loi_giai_thich_thai_son": "Chất dinh dưỡng đã hấp thụ được hệ tuần hoàn vận chuyển đến tế bào, đồng hoá thành chất sống của cơ thể, tạo tế bào mới, sửa chữa mô hư hỏng, dự trữ và cung cấp năng lượng. Chế độ ăn khoa học phải đủ năng lượng theo độ tuổi, giới tính, trạng thái sinh lí; một gam các-bô-hi-đrát hoặc prô-tê-in cho bốn phẩy một ki-lô-ca-lo, một gam li-pít cho chín phẩy ba. Cần đủ sáu nhóm chất và đủ nước nhé em.",
+    "tu_khoa_mo_rong": [
+     "đồng hoá",
+     "chế độ ăn khoa học",
+     "Bài 8"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Thực phẩm sạch, bệnh tiêu hoá: Nguyên nhân và cách phòng tránh",
+    "loi_giai_thich_thai_son": "Thực phẩm sạch cung cấp chất dinh dưỡng cần thiết, an toàn cho người dùng, tránh bệnh do tác nhân sinh học, hoá học, vật lí trong thức ăn, nâng cao năng suất lao động, giảm chi phí y tế. Bệnh tiêu hoá như tiêu chảy, viêm loét dạ dày tá tràng, ung thư đại tràng do ăn uống không đúng cách, mất cân đối, thực phẩm không vệ sinh, rượu bia, thuốc lá. Phòng tránh bằng ăn đủ chất, đủ lượng, điều độ, vệ sinh nhé em.",
+    "tu_khoa_mo_rong": [
+     "thực phẩm sạch",
+     "bệnh tiêu hoá",
+     "Bài 8"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình các kiểu lấy thức ăn: trai ăn lọc, muỗi ăn hút, hổ ăn thức ăn rắn",
+    "loi_giai_thich_thai_son": "Hình gồm ba kiểu lấy thức ăn. Trai dùng tấm mang lọc sinh vật rất nhỏ trong nước, nước vào, nước ra, thức ăn bị cuốn vào miệng, đó là ăn lọc. Muỗi cái dùng vòi chích lỗ, hút máu qua da người và động vật, đó là ăn hút. Hổ cắn chết con mồi, dùng răng cắt từng miếng thịt rồi nuốt, đó là ăn thức ăn rắn kích cỡ khác nhau Ba kiểu lấy thức ăn phản ánh sự thích nghi với nguồn thức ăn trong môi trường sống. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình lấy thức ăn",
+     "trai muỗi hổ",
+     "Bài 8"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình tiêu hoá trong túi tiêu hoá ở thuỷ tức: miệng, túi tiêu hoá, tế bào thành túi",
+    "loi_giai_thich_thai_son": "Hình thuỷ tức có miệng ở đầu, thức ăn qua miệng vào túi tiêu hoá, chất thải cũng qua miệng ra ngoài. Tế bào trên thành túi tiêu hoá tiết en-zim phân giải thức ăn thành các mảnh nhỏ, đó là tiêu hoá ngoại bào. Các mảnh thức ăn tiếp tục được tế bào thành túi thực bào, tiêu hoá nội bào. Túi chỉ có một lỗ nên vừa nhận thức ăn vừa thải bã Một lỗ duy nhất là hạn chế của túi tiêu hoá so với ống tiêu hoá hai đầu riêng biệt. nhé em.",
+    "tu_khoa_mo_rong": [
+     "thuỷ tức",
+     "túi tiêu hoá",
+     "Bài 8"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình ống tiêu hoá và tuyến tiết dịch tiêu hoá ở người: miệng đến hậu môn",
+    "loi_giai_thich_thai_son": "Hình ống tiêu hoá người gồm miệng, tuyến nước bọt, thực quản, dạ dày, gan, túi mật, tuyến tuỵ, ruột non, ruột già, trực tràng, hậu môn. Thức ăn đi một chiều từ miệng xuống hậu môn, mỗi đoạn tiêu hoá cơ học, hoá học riêng. Gan tiết dịch mật chứa ở túi mật, tuyến tuỵ tiết dịch tuỵ, cùng đổ vào ruột non, nơi tiêu hoá hoá học hoàn tất Tiêu hoá cơ học, hoá học phối hợp dọc ống, điều khiển bởi thần kinh và hoóc-môn. nhé em.",
+    "tu_khoa_mo_rong": [
+     "ống tiêu hoá người",
+     "tuyến tiêu hoá",
+     "Bài 8"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình cấu tạo ruột non, lông ruột, tế bào niêm mạc ruột: vi nhung mao hấp thụ",
+    "loi_giai_thich_thai_son": "Hình ruột non có nhiều nếp gấp, lông ruột và vi nhung mao trên tế bào niêm mạc ruột, tạo diện tích hấp thụ rất lớn hai trăm năm mươi đến ba trăm mét vuông. Trong lông ruột có mạch máu và mao mạch bạch huyết nhận chất dinh dưỡng đã hấp thụ. Tĩnh mạch đưa máu về tĩnh mạch cửa gan. Cấu tạo này giúp ruột non là nơi hấp thụ chủ yếu Diện tích càng lớn, hấp thụ càng hiệu quả, chất dinh dưỡng vào máu, bạch huyết càng nhiều. nhé em.",
+    "tu_khoa_mo_rong": [
+     "lông ruột",
+     "vi nhung mao",
+     "Bài 8"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm túi tiêu hoá chỉ tiêu hoá ngoại bào: động vật có túi tiêu hoá như thuỷ tức tiêu hoá ngoại bào trong túi rồi tiếp tục nội bào trong tế bào thành túi. Bẫy nhầm động vật chưa có cơ quan tiêu hoá tiêu hoá ngoại bào: chúng chỉ tiêu hoá nội bào, thức ăn nhỏ được tế bào thực bào, en-zim li-dô-dôm phân giải bên trong tế bào Đề thi hay gài hai bẫy này, em nhớ túi tiêu hoá kết hợp cả hai hình thức. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy túi tiêu hoá",
+     "nội bào ngoại bào",
+     "Bài 8"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy dịch mật có en-zim tiêu hoá li-pít: dịch mật do gan sản xuất chỉ làm giảm sức căng bề mặt, biến giọt li-pít lớn thành giọt nhỏ, tăng diện tích tác động; en-zim li-pa-dơ trong dịch tuỵ, dịch ruột mới thuỷ phân li-pít. Bẫy dạ dày là nơi hấp thụ chính: hấp thụ chất dinh dưỡng chủ yếu diễn ra ở ruột non, dạ dày chủ yếu tiêu hoá prô-tê-in Hai bẫy này rất hay gặp, em phân biệt rõ vai trò dịch mật, dạ dày, ruột non. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy dịch mật",
+     "lipase",
+     "ruột non",
+     "Bài 8"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy a-mi-la-dơ nước bọt thuỷ phân tinh bột thành glu-cô-dơ: ở khoang miệng, a-mi-la-dơ chỉ thuỷ phân tinh bột thành đường man-tô-dơ, xuống ruột non mới thành đường đơn. Bẫy ăn càng nhiều càng đủ dinh dưỡng: chế độ ăn khoa học phải đủ năng lượng, đủ sáu nhóm chất, đủ khối lượng mỗi chất, thừa năng lượng gây béo phì, thiếu chất gây suy dinh dưỡng Nhớ sản phẩm từng đoạn ống tiêu hoá và nguyên tắc đủ năng lượng, đủ chất nhé em. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy amylase",
+     "maltose",
+     "Bài 8"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, học sinh ăn sáng đủ chất với cơm, trứng, sữa, rau xanh, trái cây vườn nhà giúp đủ năng lượng học tập, tránh béo phì, suy dinh dưỡng. Chọn thực phẩm sạch, rửa tay trước khi ăn, ăn chín uống sôi, hạn chế nước ngọt, đồ chiên xào, ăn điều độ đúng giờ là cách bảo vệ hệ tiêu hoá ngay trong đời sống hằng ngày Thói quen ăn uống điều độ, vệ sinh là biện pháp phòng bệnh tiêu hoá đơn giản nhất. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "thực phẩm sạch"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ chăn nuôi ở địa phương: trâu, bò ăn cỏ, rơm cần khẩu phần đủ năng lượng, đủ prô-tê-in, khoáng, nước sạch để sinh trưởng tốt; heo, gà ăn thức ăn rắn phải nghiền nhỏ, trộn đều giúp tiêu hoá, hấp thụ hiệu quả. Hiểu dinh dưỡng động vật giúp người nuôi xây dựng khẩu phần hợp lí, giảm bệnh tiêu hoá, tăng năng suất Khẩu phần cân đối giúp vật nuôi khoẻ mạnh, lớn nhanh, ít bệnh đường tiêu hoá. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "chăn nuôi",
+     "khẩu phần"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH11_B08_PX1",
+    "nhan_dinh": "Quá trình dinh dưỡng ở động vật gồm bốn giai đoạn: lấy thức ăn, tiêu hoá, hấp thụ, đồng hoá.",
+    "giai_thich_chuan": "Nhận định này đúng. Bốn giai đoạn nối tiếp nhau biến thức ăn thành chất sống, cung cấp năng lượng cho cơ thể theo đúng thứ tự trong sách giáo khoa, không đảo ngược các giai đoạn với nhau đâu em. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 8"
+    ]
+   },
+   {
+    "id": "SH11_B08_PX2",
+    "nhan_dinh": "Ở thuỷ tức, thức ăn chỉ được tiêu hoá ngoại bào trong túi tiêu hoá, không có nội bào.",
+    "giai_thich_chuan": "Nhận định này sai. Thuỷ tức tiêu hoá ngoại bào trong túi, rồi tế bào thành túi tiếp tục tiêu hoá nội bào các mảnh thức ăn nhỏ tiếp tục được tế bào thành túi thực bào tiêu hoá bên trong. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 8"
+    ]
+   },
+   {
+    "id": "SH11_B08_PX3",
+    "nhan_dinh": "Dịch mật chứa en-zim li-pa-dơ thuỷ phân li-pít thành gli-xê-rôn và a-xít béo.",
+    "giai_thich_chuan": "Nhận định này sai. Dịch mật chỉ nhũ tương hoá giọt li-pít; li-pa-dơ ở dịch tuỵ, dịch ruột mới thuỷ phân dịch mật không có en-zim, chỉ làm giọt li-pít lớn vỡ thành nhiều giọt nhỏ thôi. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 8"
+    ]
+   },
+   {
+    "id": "SH11_B08_PX4",
+    "nhan_dinh": "Ruột non là nơi hấp thụ chất dinh dưỡng chủ yếu nhờ nếp gấp, lông ruột, vi nhung mao.",
+    "giai_thich_chuan": "Nhận định này đúng. Cấu trúc này tạo diện tích hấp thụ hai trăm năm mươi đến ba trăm mét vuông nên phần lớn chất dinh dưỡng đơn giản được hấp thụ tại ruột non vào máu, bạch huyết. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 8"
+    ]
+   },
+   {
+    "id": "SH11_B08_PX5",
+    "nhan_dinh": "Một gam li-pít cung cấp năng lượng bằng một gam các-bô-hi-đrát, đều bốn phẩy một ki-lô-ca-lo.",
+    "giai_thich_chuan": "Nhận định này sai. Một gam li-pít cho chín phẩy ba ki-lô-ca-lo, hơn gấp đôi các-bô-hi-đrát, prô-tê-in vì vậy ăn nhiều chất béo dễ thừa năng lượng, gây béo phì nếu không vận động đủ. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 8"
+    ]
+   },
+   {
+    "id": "SH11_B08_PX6",
+    "nhan_dinh": "Ăn uống khoa học cần đủ năng lượng, đủ sáu nhóm chất dinh dưỡng và đủ nước cho cơ thể.",
+    "giai_thich_chuan": "Nhận định này đúng. Thiếu hoặc thừa đều gây bệnh như suy dinh dưỡng, béo phì, ảnh hưởng sức khoẻ đồng thời đảm bảo vệ sinh an toàn thực phẩm trong mọi bữa ăn hằng ngày của em. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 8"
+    ]
+   }
+  ]
+ }
+}
