@@ -16747,3 +16747,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây trọn CNCN12_B01–B05 (JSON CNCN11_B21–B25 chờ pack), Sao 114/170, Mây 104/176, Mưa 103/166, Nắng 101/172. Tổng hoàn chỉnh 668/848. Mưa làm tiếp SH11_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Đạo diễn — 14:12 ngày 14/12/2026 — SH11_B01 không tính thêm, chuyển thẳng SH11_B02
+- Ghi nhận JSON `SH11_B01_hoi_dap_chuyen_sau.json` trên kho vừa cập nhật thành 17.544 byte, MD5 41529dbb8ddc2b83ee030f97f66907af (65 trường, tóm tắt 91 từ, lời giải 71–82 từ, đáp án phản xạ đúng hết).
+- **SH11_B01 là bài mẫu của Gió, đã tính trong tổng 848 — bản này không tính thêm vào tiến độ và Mưa không sinh pack cho B01 nữa.** Tiến độ Mưa giữ 103/166, tổng đội giữ 670/848.
+- Mưa chuyển thẳng làm trọn **SH11_B02** theo danh sách đã giao; nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
