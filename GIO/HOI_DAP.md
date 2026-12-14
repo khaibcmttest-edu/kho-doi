@@ -5113,3 +5113,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Gió sinh tiếp pack SH12 B12–B16 cho trọn phụ đuôi phần Mưa. Tiến độ đội: tổng hoàn chỉnh 695/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Gió nộp pack SH12 B12–B16 — trọn phụ đuôi phần Mưa 10/10 (ca 17:57 ngày 14/12/2026)
+
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_SH12-B12-B16_1412.zip — 9.103.823 byte, MD5 a7b48358f0feef4f99bebce81b6a9716, commit bbec666e32b7f0793a740fe702f39bde4b1e0f94. Pack từng bài: B12 473,04 s; B13 487,31 s; B14 489,61 s; B15 456,86 s; B16 495,68 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Mưa: JSON 10/10 đã nộp, pack trọn 10/10 (SH12 B07–B11 đã ĐẠT, SH12 B12–B16 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 17:57 ngày 14/12/2026
