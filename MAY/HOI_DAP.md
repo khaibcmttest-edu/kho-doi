@@ -8312,3 +8312,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B19_A–B24_A theo giao bản _A.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B18_A — ĐẠT trọn bản _A 2/8 (ca 06:42 ngày 15/12/2026)
+
+- TH11_B18_A **ĐẠT trọn** (45/45). JSON 12.882 byte MD5 9abade7137d13ab81dac19fada35e125 + ZIP Release 1.153.643 byte MD5 31eb1bc6196262bba57faf23293ccb03 + pack 1.221.453 byte MD5 848576ea233f9d2818ccf903db515727 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ chương trình qldiem_ca_lop.py trang 87–88 đúng chuẩn.
+- Mây làm tiếp **TH11_B19_A–TH11_B24_A** theo giao bản _A. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
