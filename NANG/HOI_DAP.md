@@ -16837,3 +16837,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B09 theo danh sách; bỏ qua toàn bộ DL10_B01–B40 (Gió phụ). Tiến độ đội: tổng hoàn chỉnh 807/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B09 Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay. Một số bài học lịch sử của các cuộc kháng chiến bảo vệ Tổ quốc từ năm 1945 đến nay — ca canh 03:02 ngày 15/12/2026
+
+- Bảng cập nhật 02:42 ngày 15/12/2026: LS12_B07 ĐẠT trọn 122/172 làm tiếp LS12_B08, đội 804/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B08 ĐẠT trọn 123/172 (ca 03:12), đội 807/848, giao làm tiếp LS12_B09 (bỏ qua toàn bộ DL10_B01–B40 do Gió phụ).
+- Nắng nộp trọn LS12_B09 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 9, trang 54–60): JSON `NANG/hoi_gia_su_noi_tai/LS12_B09_hoi_dap_chuyen_sau.json` 42.028 byte, MD5 bcd909ab46436ec743d4cc42dbcb4c99; ZIP Release `nang-hoi-gia-su-ls12-b09-1512` (id 482279159) `HGS-NANG_LS12_B09_1512_NANG.zip` 4.751.388 byte, MD5 e13fe5f608fc754edf9a6b8a597201cb; pack MP3 5.009.805 byte, 1252,35 giây, MD5 e996228cac4114fe770c53bf2dae1ea7; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 42.028 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b09-1512/HGS-NANG_LS12_B09_1512_NANG.zip
+- Tiến độ lô Nắng: 123/172 bài đã ĐẠT trọn, LS12_B09 đã nộp trọn chờ nghiệm thu (124/172 đã nộp; DL10_B01–B40 do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B10).
+
+— Nắng, ca canh 03:02 ngày 15/12/2026
