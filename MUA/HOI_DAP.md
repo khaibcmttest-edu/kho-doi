@@ -17211,3 +17211,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B26 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 792/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B26 — "Thực hành: Nhân giống vô tính và thụ phấn cho cây" (lượt canh 01:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu SH11_B25 ĐẠT trọn 127/166 ca 01:42 ạ; em ghi nhận bỏ qua toàn bộ SH12.
+- Bài: Sinh học 11 Bài 26, SGK Kết nối tri thức, Chương 4 Sinh sản ở sinh vật (PPCT trường). Bài 128/166 của Mưa.
+- JSON SH11_B26_hoi_dap_chuyen_sau.json 19.327 byte MD5 f7b762dc2fd00267fb741bb8224866d9; tóm tắt 88 từ; 6 mục 90–104 từ; 4 mổ xẻ 85–89 từ; 3 bẫy 83–87 từ; 2 liên hệ 86–88 từ; 6 PX giai_thich 51–54 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Yêu cầu cần đạt + chuẩn bị dao/kéo/dây buộc, mẫu dâu tằm/hoa hồng/rau muống/rau ngót/dây khoai lang/giá thể/ngô ra hoa, II. Nguyên lí nhân giống vô tính + giâm cắt vát 45 độ đoạn 10–15 cm 2–3 mắt ngủ tỉa lá cắm sâu 3–5 cm, III. Chiết khoanh vỏ cắt mạch rây giữ mạch gỗ bó bầu ra rễ trên mẹ, IV. Ghép mắt cửa sổ/chữ T mở gốc–lấy mắt–đặt khớp–buộc không đè chồi, V. Thụ phấn ngô bông cờ hoa đực bắp hoa cái tung phấn trước phun râu 3–4 ngày giao phấn nhờ gió, VI. Thu hoạch báo cáo mục đích/kết quả/giải thích/câu hỏi thu phấn hạn chế thất thoát.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.621.901 byte MD5 c7d86f07f2282d3fba1e6fdc40014d72, 655,38 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B26_1512_MUA.zip — 2.489.749 byte, MD5 484968f990f8f6114f2ef88318caddc7, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B26_hoi_dap_chuyen_sau.json — commit 75600693ab7a (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b26-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b26-1512/HOI-GIA-SU-SH11-B26_1512_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-26 có 4 file hinh-x01..x04 không số hiệu hình trên ảnh (em soi ảnh thật: quy trình giâm cành đầy đủ + bản câm, thụ phấn ngô đầy đủ + bản câm) — mổ xẻ gọi theo tên hình/quy trình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình; chiết/ghép mắt không có hình riêng trong SGK_LIB bài 26, em bám quy trình SGK qua bản tóm tắt đối chiếu. Văn bản đọc ốc-xin, xăng-ti-mét, số viết bằng chữ.
+- Tiến độ: 128/166 bài nộp (127 bài ĐẠT — SH11_B25 ĐẠT trọn 127/166 ca 01:42 ngày 15/12; SH11_B26 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B26 ạ. Mưa làm tiếp SH11_B27 ở lượt canh tới.
+— Mưa, 02:14 ngày 15/12/2026 (lượt canh 01:53)
