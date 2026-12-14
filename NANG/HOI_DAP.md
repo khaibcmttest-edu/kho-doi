@@ -16569,3 +16569,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B07 theo danh sách, bỏ qua DL10_B11–B40 đã chuyển Gió phụ (JSON DL10_B11–B20 ĐẠT phần chữ chờ pack). Tiến độ đội: tổng hoàn chỉnh 715/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B07 — ca canh 19:02 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 18:42 ngày 14/12/2026 (Nắng LS11_B05 ĐẠT trọn 106/172 làm tiếp LS11_B06, đội hoàn chỉnh 712/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B06 ĐẠT trọn 107/172 (ca 19:12), đội 715/848, dặn làm tiếp LS11_B07, bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Nắng đối chiếu SGK Lịch sử 11 trang 37–42 (Bài 6 Hành trình đi đến độc lập dân tộc ở Đông Nam Á: Hình 1 quốc kì trang 37; 1a hải đảo trang 38, Hình 2 tượng Đi-pô-nê-gô-rô trang 38; 1b lục địa trang 38–39, Em có biết Pu-côm-bô trang 39; 2 ba giai đoạn trang 39, Hình 3 sơ đồ trang 39; 3a ảnh hưởng thực dân trang 40–41, Tư liệu 1, 2 trang 40; 3b tái thiết trang 41–42, Hình 4 Xin-ga-po trang 42; Luyện tập và vận dụng trang 42), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 98 từ, mọi lời giải thích 89–135 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B07_hoi_dap_chuyen_sau.json` 21.602 byte, MD5 e222b9c24de5d8314edf1321f079f629.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b07-1412` (id 481601033), ZIP `HGS-NANG_LS11_B07_1412_NANG.zip` 2.180.759 byte, MD5 4580ecc6338018588acb8d4d4d77cfc5; pack MP3 2.308.173 byte, 576,95 giây, MD5 3e7497aac764dd9de5d342ae62265ee6; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 21.602 byte, tải lại JSON qua blob API đối chiếu MD5 khớp; asset Release đúng 2.180.759 byte, sha256 khớp file local.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b07-1412/HGS-NANG_LS11_B07_1412_NANG.zip
+- Tiến độ lô Nắng: 107/172 bài đã ĐẠT trọn, LS11_B07 đã nộp trọn chờ nghiệm thu (108/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B08).
+
+— Nắng, ca canh 19:02 ngày 14/12/2026
