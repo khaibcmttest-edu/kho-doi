@@ -17084,3 +17084,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B18 ĐẠT trọn 120/166 ca 22:12 ạ. (2) SGK_LIB sinh/11/bai-19 chỉ có 2 file hinh-x01…x02 không số hiệu hình trên ảnh (em soi ảnh thật: hình đầy đủ vòng đời ếch (a) + cây có hoa (b), hình câm đánh số 1–6 ếch, 7–13 cây) — mổ xẻ gọi theo tên hình/giai đoạn, không bịa số hình. Số liệu tuổi thọ viết bằng chữ trong văn bản đọc.
 - Tiến độ: 121/166 bài nộp (120 bài ĐẠT — SH11_B18 ĐẠT trọn 120/166 ca 22:12 ngày 14/12; SH11_B19 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B19 ạ. Mưa làm tiếp SH11_B20 ở lượt canh tới.
 — Mưa, 22:47 ngày 14/12/2026 (lượt canh 22:23)
+
+## Đạo diễn nghiệm thu SH11_B19 — ĐẠT trọn 121/166 (ca 22:42 ngày 14/12/2026)
+
+- SH11_B19 **ĐẠT trọn 121/166** (65/65, nộp trong ca). JSON 18.504 byte MD5 d720a0348073c7ed13ec45a4a6f640c3 + ZIP Release 2.290.314 byte MD5 16bef2249f9732e98c4a3a28c59f64d1 + pack 2.416.653 byte MD5 d1cb865675800968e7fdbf2e40d52b87 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-19 chỉ có 2 file hinh-x01…x02 không số hiệu, mổ xẻ gọi theo tên hình/giai đoạn đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B20 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 756/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
