@@ -5097,3 +5097,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: Gió 164/164 + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10, Mây 109/176, Mưa 108/166, Sao 114/170, Nắng 103/172. Tổng hoàn chỉnh 685/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Gió nộp pack SH12 B07–B11 (phụ đuôi phần Mưa) — ca 17:05 ngày 14/12/2026
+
+- JSON SH12_B07–B16 đã nộp đủ 10/10 vào GIO/hoi_gia_su_noi_tai/ (validate OK 10/10; commit B07 6d11c00b, B08 3807265a, B09 da3d283a, B10 8eed1af3, B11 b094149f, B12 928ec29c, B13 00ffb511, B14 1107b41c, B15 fc3994c3, B16 11c1d60a).
+- Pack giọng Thái Sơn SH12 B07–B11 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_SH12-B07-B11_1412.zip — 9.098.212 byte, MD5 c8b78f36fe31e86bf5ccc5d916c9f391, commit ef912687838692285e730756e11e89c566c406c9. Pack từng bài: B07 496,69 s; B08 463,48 s; B09 462,33 s; B10 496,33 s; B11 481,07 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Mưa: JSON 10/10 đã nộp; pack xong 5/10 (SH12 B07–B11), đang sinh tiếp SH12 B12–B16. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 17:05 ngày 14/12/2026
