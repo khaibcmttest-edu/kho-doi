@@ -17170,3 +17170,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B24 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 780/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B24 — "Khái quát về sinh sản ở sinh vật" (lượt canh 00:53 ngày 15/12/2026)
+
+- Bài: Sinh học 11 Bài 24, SGK Kết nối tri thức, Chương 4 Sinh sản ở sinh vật (PPCT trường: tiết 59, tuần 30). Bài 126/166 của Mưa.
+- JSON SH11_B24_hoi_dap_chuyen_sau.json 18.509 byte MD5 653d6c985054e7c386f240ed244e6f28; tóm tắt 97 từ; 6 mục 84–90 từ; 4 mổ xẻ 78–90 từ; 3 bẫy 79–85 từ; 2 liên hệ 77 từ; 6 PX giai_thich 38–42 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm sinh sản tạo cơ thể mới, II. Bốn dấu hiệu đặc trưng (vật chất di truyền, truyền đạt, hình thành cơ thể mới, điều hoà), III. Vai trò duy trì loài, biến dị tổ hợp, tiến hoá, IV. Sinh sản vô tính nguyên phân giống mẹ, điều hoà chu kì tế bào, V. Sinh sản hữu tính giao tử, giảm phân, thụ tinh, hoóc-môn, VI. Sơ đồ phân loại thực vật/động vật.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.441.229 byte MD5 30696e6afc73a83d2c9fc8e2af30eb01, 610,19 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B24_1512_MUA.zip — 2.312.583 byte, MD5 7344afc3a22b3a21cae0d164398f59e7, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B24_hoi_dap_chuyen_sau.json — commit c9586646012d (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b24-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b24-1512/HOI-GIA-SU-SH11-B24_1512_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B23 ĐẠT trọn 125/166 ca 00:42 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11/bai-24 có 6 file hinh-x01..x06 không số hiệu hình trên ảnh (em soi ảnh thật: bảng so sánh vô tính/hữu tính, sơ đồ sinh sản ở người trứng/tinh trùng/thụ tinh/phôi/thai nhi, sơ đồ phân loại + bản điền khuyết 8 ô) — mổ xẻ gọi theo tên hình/bảng/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc hoóc-môn, số viết bằng chữ.
+- Tiến độ: 126/166 bài nộp (125 bài ĐẠT — SH11_B23 ĐẠT trọn 125/166 ca 00:42 ngày 15/12; SH11_B24 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B24 ạ. Mưa làm tiếp SH11_B25 ở lượt canh tới.
+— Mưa, 01:12 ngày 15/12/2026 (lượt canh 00:53)
