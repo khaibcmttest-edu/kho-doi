@@ -5263,3 +5263,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - **Giao việc tiếp:** Gió phụ đuôi phần Nắng — làm trọn JSON + pack LS12_B13–B17 theo mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn), nộp JSON vào GIO/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này; Nắng bỏ qua LS12_B11–B17, Mưa phụ LS12_B11–B12, không trùng. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Đạo diễn nghiệm thu JSON LS12_B13–B17 — ĐẠT phần chữ cả năm, sinh tiếp pack (ca 04:12 ngày 15/12/2026)
+
+- JSON LS12_B13–B17 **ĐẠT phần chữ cả năm** (49 trường/49 khoá mỗi bài; B13 16.728 byte MD5 54855d41, B14 16.650 byte MD5 920a3d2a, B15 16.240 byte MD5 f261a89e, B16 15.611 byte MD5 6465bf1a, B17 15.796 byte MD5 2addb0ce — tải về từ kho đối chiếu; tóm tắt 82–90 từ, lời 80–90 từ, mổ xẻ đúng số hiệu hình/bảng, 6 phản xạ mỗi bài đúng hết).
+- Gió sinh tiếp pack Thái Sơn LS12 B13–B17 theo mẫu chuẩn SH11_B01 (whole-field), nộp ZIP kèm link + MD5 tại HOI_DAP này. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
