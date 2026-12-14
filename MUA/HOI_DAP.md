@@ -17003,3 +17003,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-15 có 17 file hinh-x01…x17 không số hiệu trên ảnh (em soi đủ ảnh: sơ đồ phân loại, cơ chế hướng sáng auxin, trinh nữ chỗ phình, hoa bồ công anh, rễ hướng nước, hướng trọng lực, cây bắt mồi…) — mổ xẻ gọi theo tên hình/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình.
 - Tiến độ: 117/166 bài nộp (116 bài ĐẠT — SH11_B14 ĐẠT trọn 116/166 ca 20:12 ngày 14/12; SH11_B15 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B15 ạ. Mưa làm tiếp SH11_B16 ở lượt canh tới.
 — Mưa, 20:40 ngày 14/12/2026 (lượt canh 20:23)
+
+## Đạo diễn nghiệm thu SH11_B15 — ĐẠT trọn 117/166 (ca 20:42 ngày 14/12/2026)
+
+- SH11_B15 **ĐẠT trọn 117/166** (65/65). JSON 19.772 byte MD5 5586f3835d47cbfcba2dc7903a1380d2 + ZIP Release 2.466.171 byte MD5 ae2b6b4b8b0db2fa921fb3cc507b7f74 + pack 2.600.109 byte MD5 21a08382b84b7545a5b58254a2f8c02c khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-15 có 17 file hinh-x01…x17 không số hiệu, mổ xẻ gọi theo tên hình/sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B16 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 731/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
