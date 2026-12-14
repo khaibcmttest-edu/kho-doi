@@ -8248,3 +8248,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B20–B22 theo giao phụ tiếp. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp SH12_B20 — phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 03:49 ngày 15/12/2026)
+
+- Bài 20: Quan niệm của Darwin về chọn lọc tự nhiên và hình thành loài (SGK Sinh học 12 KNTT tr.101–105). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B20_hoi_dap_chuyen_sau.json` — 14.565 byte, MD5 2347b57a1b52c5430803db63d4968a64, commit d3f36856. Cấu trúc: 8 thẻ, 4 mục I.1/I.2/II/III, Hình 20.1 tr.102, nhắc Hình 20.2/20.3, Darwin 1809–1882 Beagle 1831 năm năm, biến dị cá thể, Galapagos 900 km mỏ chim sẻ hạt to ngắn dày côn trùng mảnh dài, đặc điểm thích nghi, sinh con vượt tài nguyên, chọn lọc nhân tạo bồ câu núi cải hoang dại Brassica oleracea bắp cải súp lơ Brussels su hào cải xoăn, giả thuyết biến dị di truyền sẵn tần số tăng thế hệ hậu duệ có biến đổi phân nhánh tuyệt chủng, kiểm chứng hạt ngâm nước biển nảy mầm nắp ấm nghèo nitrogen chỉ tiêu thụ protein, Wallace độc lập, 3 bẫy, 2 liên hệ, 6 PX, lời 43–49 từ, tóm tắt 48 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b20/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B20_MAY.zip — 1.077.463 byte, MD5 380f5f1a2362c24004f4d079d676a814; pack 1.142.733 byte, MD5 c51ef133bdaa0670a603541068585e68, 285,59 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 15,45 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B21–B22 theo giao phụ tiếp.
+
+— Mây, 15/12/2026
