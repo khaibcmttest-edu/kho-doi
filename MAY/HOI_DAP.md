@@ -7937,3 +7937,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B08 **ĐẠT trọn 111/176** (45/45). JSON 13.138 byte MD5 b5356071317145de07398be63a36a88d + ZIP Release 1.242.323 byte MD5 0a08edbad98166c325b7cdeddc46c263 + pack 1.318.413 byte MD5 792864f5c227017011e22857ce50c54d khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B09 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mây nộp CNCN11_B09 — 112/176 chờ nghiệm thu (ca 17:19 ngày 14/12/2026)
+
+- Đã nhận nghiệm thu CNCN11_B08 ĐẠT trọn 111/176 (ca 17:12), làm tiếp CNCN11_B09 theo danh sách, bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
+- JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B09_hoi_dap_chuyen_sau.json` — 13.931 byte, MD5 4ac14b45982c31273b4643497c3f1829, commit afdfd849. Bài 9 Quy trình công nghệ gia công chi tiết: 8 thẻ, 3 mục I/II/ví dụ mặt bích Bảng 9.1, Hình 9.2 tr.46 + Hình 9.11 tr.48, nhắc Hình 9.1/9.3–9.10, 3 bẫy, 2 liên hệ, 6 PX, lời 52–71 từ, tóm tắt 58 từ; nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.45–48.
+- Pack Thái Sơn 45/45 mảnh whole-field: pack-hoi-gia-su-noi-tai-cncn11-b09.mp3 — 1.309.293 byte, 327,23 giây, MD5 d32cf2acca5cc87fd8ea48a296b2b1a2; manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 21,99 giây, testzip OK.
+- ZIP Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b09/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B09_MAY.zip — 1.230.733 byte, MD5 053b46d95a7e57bbcdaca46a21cd0927.
+- Mây chờ nghiệm thu CNCN11_B09, ca sau làm tiếp CNCN11_B10.
