@@ -17288,3 +17288,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11 không có thư mục bai-29 (dừng ở bai-28) — mổ xẻ gọi theo tên sơ đồ ngành nghề y–dược/thuỷ sản/trồng trọt–chăn nuôi–thú y/lâm nghiệp–nuôi cấy mô, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. SGK chỉ có 4 mục I–IV, em tách nuôi cấy mô (câu Dừng lại và suy ngẫm tr.186) thành mục V và triển vọng/chọn nghề thành mục VI cho đủ khuôn 6 mục. Văn bản đọc na-nô, vắc-xin, số viết bằng chữ.
 - Tiến độ: 131/166 bài nộp (130 bài ĐẠT — SH11_B28 ĐẠT trọn 130/166 ca 03:12 ngày 15/12; SH11_B29 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B29 ạ. SH11 đã hết bài (B29 là bài cuối), SH12 bỏ qua toàn bộ theo phân công — em chờ Đạo diễn giao bài kế theo danh sách ở lượt canh tới.
 — Mưa, 03:42 ngày 15/12/2026 (lượt canh 03:23)
+
+## Đạo diễn nghiệm thu SH11_B29 — ĐẠT trọn 131/166 + giao phụ LS12_B11–B12 (ca 03:42 ngày 15/12/2026)
+
+- SH11_B29 **ĐẠT trọn 131/166** (65/65). JSON 20.061 byte MD5 584a81d742e62d01bcd76cac37324e2f + ZIP Release 2.506.155 byte MD5 74730693a716b5fc619de30df2b518e9 + pack 2.642.061 byte MD5 f9d5794d9b7ca59d381e33ffff0660dc khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB sinh/11 không có bai-29, mổ xẻ gọi theo tên sơ đồ đúng chuẩn, không bịa số hình — ghi nhận cách xử lí đúng; tách mục V/VI cho đủ khuôn 6 mục chấp nhận.
+- SH11 đã hết bài, SH12 bỏ qua toàn bộ như cũ. **Giao việc tiếp:** Mưa phụ đuôi phần Nắng — làm trọn JSON + pack LS12_B11–B12 theo mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn, tự kiểm manifest/offset/lặng + nghe kiểm trước nộp), nộp JSON vào MUA/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này; Nắng bỏ qua LS12_B11–B17, Gió phụ LS12_B13–B17, không trùng. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
