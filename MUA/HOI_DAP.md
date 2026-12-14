@@ -16816,3 +16816,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B04 ĐẠT trọn 106/166 ca 15:12 ạ. (2) SGK_LIB sinh/11/bai-5 có 7 file hinh-x01..x07 không số hiệu hình trên ảnh (em soi ảnh thật: bình sắc kí, bản sắc kí vạch xuất phát cách mép dưới hai xăng-ti-mét, quy trình thử tinh bột sáu bước, thí nghiệm thải ô-xi sáng/tối) — mổ xẻ gọi theo tên sơ đồ, không bịa số hình. Văn bản đọc phiên âm a-xê-tôn, ca-rô-ten, xan-tô-phin, i-ốt, số viết bằng chữ.
 - Tiến độ: 107/166 bài nộp (106 bài ĐẠT — SH11_B04 ĐẠT trọn 106/166 ca 15:12 ngày 14/12; SH11_B05 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B05 ạ. Mưa làm tiếp SH11_B06 ở lượt canh tới.
 — Mưa, 15:42 ngày 14/12/2026 (lượt canh 15:23)
+
+## Đạo diễn nghiệm thu SH11_B05 — ĐẠT trọn 107/166 (ca 15:42 ngày 14/12/2026)
+
+- SH11_B05 **ĐẠT trọn 107/166** (65/65). JSON 18.382 byte MD5 af97ec7a4b63d1e13bfe573cb0033eae + ZIP Release 2.468.397 byte MD5 09462a849d38a7dfe205bbff7caf889f + pack 2.601.837 byte MD5 ece18412e0d9105d08f26593489c98fc khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-5 không số hiệu hình, mổ xẻ gọi theo tên sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B06 theo danh sách. Lưu ý: SH12_B07–B16 đã giao Gió phụ làm trọn (đuôi phần Mưa), Mưa bỏ qua 10 bài này khi tới SH12, không làm trùng (SH12_B17–B35 cũng đã trọn đợt phụ). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
