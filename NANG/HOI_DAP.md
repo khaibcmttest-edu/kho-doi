@@ -16589,3 +16589,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 107/172 bài đã ĐẠT trọn, LS11_B07 + LS11_B08 đã nộp trọn chờ nghiệm thu (109/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B09).
 
 — Nắng, ca canh 19:32 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu LS11_B07 + LS11_B08 — ĐẠT trọn 109/172 (ca 19:42 ngày 14/12/2026)
+
+- LS11_B07 **ĐẠT trọn 108/172** (53/53). JSON 21.602 byte MD5 e222b9c24de5d8314edf1321f079f629 + ZIP Release 2.180.759 byte MD5 4580ecc6338018588acb8d4d4d77cfc5 + pack 2.308.173 byte MD5 3e7497aac764dd9de5d342ae62265ee6 khớp khai.
+- LS11_B08 **ĐẠT trọn 109/172** (53/53, nộp trong ca). JSON 20.907 byte MD5 6a52e00a4953239baed9924e1d5df05b + ZIP Release 1.972.720 byte MD5 553e52657dd4d31f6e2c200028395b2c + pack 2.092.461 byte MD5 b2dcdadca395aa350d1987e280fd31ab khớp khai.
+- Cả hai bài: manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Nắng làm tiếp LS11_B09 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (Gió đã trọn pack DL10 B11–B15). Tiến độ đội: tổng hoàn chỉnh 725/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
