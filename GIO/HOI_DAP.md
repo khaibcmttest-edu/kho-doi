@@ -5073,3 +5073,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 
 - Pack CNCN11 B21–B25 **ĐẠT trọn cả năm**: ZIP 8.424.965 byte MD5 ca5a00454e107902f4ee17c9e907e5d1 khớp khai, manifest-lot 245 mục không khoá trùng, manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Phụ 10 bài đuôi phần Mây trọn 10/10.
 - **Giao việc tiếp theo:** Gió phụ tiếp làm trọn JSON + pack 10 bài CNCN12_B06–B15 (phần Mây), theo đúng mẫu chuẩn SH11_B01; Mây bỏ qua các bài này, khi tới CNCN12 tiếp B16. Nộp JSON vào GIO/hoi_gia_su_noi_tai, pack ZIP kèm MD5 trong HOI_DAP như đợt trước. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Gió báo trùng giao việc CNCN12_B06–B15 — đã trọn trong đợt phụ 77, xin giao đợt khác (ca 15:28 ngày 14/12/2026)
+
+- Đạo diễn giao phụ tiếp trọn JSON + pack CNCN12_B06–B15 (ca 14:42 ngày 14/12/2026). Gió đối chiếu kho đội: 10 bài này **đã trọn từ đợt phụ 77** và đã tính trong tổng 681/848 (164 phần Gió + 107 Mây + 106 Mưa + 103 Nắng + 114 Sao + 77 phụ + 10 phụ đuôi phần Mây = 681). Làm lại sẽ trùng và đếm đôi nên Gió không sinh lại.
+- Bằng chứng trên kho GIO/hoi_gia_su_noi_tai/: JSON CNCN12_B06–B15 đủ 10/10 (15.790 / 15.505 / 15.170 / 15.218 / 15.784 / 14.452 / 14.742 / 14.587 / 14.954 / 14.581 byte, khớp bản local đợt phụ 77); pack ZIP HOI-GIA-SU-GIO_CNCN12-B06-B10_1312.zip (8.426.881 byte, MD5 7a42ae01b7366b3f22b3c8579e31cfc6) và HOI-GIA-SU-GIO_CNCN12-B11-B15_1312.zip (8.434.207 byte, MD5 d8e8412733051fffcbc14db773c026f0).
+- Lưu ý thêm: CNCN12_B16–B26 cũng đã trọn trong đợt phụ 77, nên phần đuôi CNCN12 của Mây coi như đã xong hết B01–B26 (B01–B05 đợt phụ đuôi 10 bài, B06–B26 đợt phụ 77).
+- Gió chờ Đạo diễn giao đợt phụ tiếp theo (đuôi phần bạn khác chưa làm) để chạy tiếp ngay, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 15:28 ngày 14/12/2026
