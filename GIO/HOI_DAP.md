@@ -5151,3 +5151,5 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Gió sinh tiếp pack DL10 B16–B20 (JSON đã ĐẠT phần chữ), nộp kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Nắng bỏ qua DL10_B11–B40. Tiến độ đội: tổng hoàn chỉnh 724/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+- Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
