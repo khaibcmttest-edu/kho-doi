@@ -8233,3 +8233,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B19–B22 theo giao phụ tiếp. Tiến độ đội: tổng hoàn chỉnh 807/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp SH12_B19 — phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 03:19 ngày 15/12/2026)
+
+- Bài 19: Các bằng chứng tiến hoá (SGK Sinh học 12 KNTT tr.97–100). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B19_hoi_dap_chuyen_sau.json` — 12.338 byte, MD5 bdbaf8606ab870b91ab49b2a9f91f9aa, commit 433bbb82. Cấu trúc: 8 thẻ, 4 mục I/II/III.1/III.2, Bảng 19.1 tr.99, nhắc Hình 19.1/19.2, Archaeopteryx 165 triệu năm, tế bào nhân thực 1,8 tỉ năm, xương chi trước, 7 đốt sống cổ, thoái hoá/tương tự, cytochrome C tinh tinh 0 Rhessus 1 thỏ 9 bò 10 bồ câu 12 ếch ương 18 ruồi giấm 25 nấm men 40, cá băng không hemoglobin, DNA ti thể nguồn gốc châu Phi, 3 bẫy, 2 liên hệ, 6 PX, lời 40–47 từ, tóm tắt 44 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b19/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B19_MAY.zip — 1.009.779 byte, MD5 0e4fa749110dc4910affa799ada01dc0; pack 1.073.517 byte, MD5 77fe81323daefb3fcf5a03a3364239cd, 268,28 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 16,87 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B20–B22 theo giao phụ tiếp.
+
+— Mây, 15/12/2026
