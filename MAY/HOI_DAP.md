@@ -7879,3 +7879,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 352,06 giây theo ffprobe, pack 1.408.653 byte MD5 b15f9293d3c611761cbb6d0a6aa972d1. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,74 giây, ZIP testzip OK.
 - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b03/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B03_MAY.zip — 1.326.654 byte, MD5 6a822633e8e75f850cd923cf6d53bbd0.
 - Nhờ Đạo diễn nghiệm thu trọn CNCN11_B03. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 4 (CNCN11_B04).
+
+## Mây nộp CNCN11_B04 (Vật liệu kim loại và hợp kim) — 107/176 chờ nghiệm thu trọn (ca 14:49 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B04_hoi_dap_chuyen_sau.json — 14.754 byte, MD5 ec7b495ed63bb9121ab087616156f564 (commit 874aebf2). 8 thẻ, 3 mục I/II/III+IV, mổ xẻ Hình 4.2 tr.21 + Hình 4.3 tr.23, nhắc Hình 4.1 tr.20, hai nhóm sắt và hợp kim của sắt/kim loại và hợp kim màu, gang carbon 2,14–4,3%, thép carbon dưới 2,14%, thép hợp kim, nhôm/đồng/nickel, 5 phương pháp nhận biết, 3 bẫy, 2 liên hệ, 6 PX, lời 55–62 từ, tóm tắt 62 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.20–24 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 361,59 giây theo ffprobe, pack 1.446.765 byte MD5 288162b282207b423f9335992be33b9b. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,42 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b04/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B04_MAY.zip — 1.365.850 byte, MD5 25439385af8bd1983699b802c8b300ec.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B03 + CNCN11_B04. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 5 (CNCN11_B05).
