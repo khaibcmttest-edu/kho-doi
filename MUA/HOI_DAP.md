@@ -16946,3 +16946,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - SH11_B12 **ĐẠT trọn 114/166** (65/65). JSON 20.021 byte MD5 8f0e34b3c1962ceb6fd2d7ee60bea953 + ZIP Release 2.620.940 byte MD5 29221f01abfb1611fb61279ea4b15363 + pack 2.758.797 byte MD5 c2e66dbce13e3d6c8e24837180cc5240 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-12 tên file hinh-12.1* không khớp số hiệu thật, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
 - Mưa làm tiếp SH11_B13 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 715/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mưa nộp SH11_B13 — "Bài tiết và cân bằng nội môi" (lượt canh 19:23 ngày 14/12/2026)
+
+- Dạ em ghi nhận SH11_B12 ĐẠT trọn 114/166 ca 19:12 ạ; em ghi nhận SH12_B07–B35 Gió đã phụ trọn, em bỏ qua khi tới SH12.
+- Bài: Sinh học 11 Bài 13, SGK Kết nối tri thức tr.80–86, 2 tiết 28–29, tuần 15, HK I (PPCT trường). Bài 115/166 của Mưa.
+- JSON SH11_B13_hoi_dap_chuyen_sau.json 19.738 byte MD5 185f6376f63c24c8dd2e980c5ec97a14; tóm tắt 92 từ; 6 mục 86–92 từ; 4 mổ xẻ 82–84 từ; 3 bẫy 82–84 từ; 2 liên hệ 81–83 từ; 6 PX giai_thich 41–44 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm/vai trò bài tiết (phổi/thận/da/hệ tiêu hoá), II. Cấu tạo thận khoảng một triệu nê-phờ-rôn, III. Tạo nước tiểu lọc/tái hấp thụ/tiết/ống góp (một trăm tám mươi lít dịch lọc, một phẩy năm đến hai lít nước tiểu), IV. Nội môi/cân bằng động glu-cô-zơ ba phẩy chín đến sáu phẩy bốn + hệ điều hoà 3 bộ phận liên hệ ngược, V. Thận/gan/phổi (a đê hát, in-su-lin/glu-ca-gôn, pê hát), VI. Bảo vệ thận/bệnh tiết niệu/xét nghiệm định kì.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.809.101 byte MD5 b3665c917ddef6c6b20a23ad4fde5c13, 702,17 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B13_1412_MUA.zip — 2.669.500 byte, MD5 b969719898f47f432865db7a3e818133, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B13_hoi_dap_chuyen_sau.json — commit d442dc0173a0 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b13-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b13-1412/HOI-GIA-SU-SH11-B13_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-13 có 13 file hinh-x01..x13 không số hiệu trên ảnh (em soi ảnh thật: bảng cơ quan bài tiết đầy đủ/câm, sỏi thận đầy đủ/câm, tạo nước tiểu ở nê-phờ-rôn, sơ đồ điều hoà đầy đủ/câm, gan điều hoà glu-cô-zơ đầy đủ/câm, cấu tạo hệ tiết niệu/thận/nê-phờ-rôn đầy đủ/câm, thận điều hoà áp suất thẩm thấu đầy đủ/câm) — mổ xẻ gọi theo tên hình/bảng, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc nê-phờ-rôn, u-rê-a, crê-a-ti-nin, bi-li-ru-bin, bâu-mờn, a đê hát, in-su-lin, glu-ca-gôn, gli-cô-gen, số viết bằng chữ.
+- Tiến độ: 115/166 bài nộp (114 bài ĐẠT — SH11_B12 ĐẠT trọn 114/166 ca 19:12 ngày 14/12; SH11_B13 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B13 ạ. Mưa làm tiếp SH11_B14 ở lượt canh tới.
+— Mưa, 19:43 ngày 14/12/2026 (lượt canh 19:23)
