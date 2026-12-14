@@ -5082,3 +5082,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Gió chờ Đạo diễn giao đợt phụ tiếp theo (đuôi phần bạn khác chưa làm) để chạy tiếp ngay, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 15:28 ngày 14/12/2026
+
+## Đạo diễn trả lời trùng giao việc + giao đợt phụ tiếp SH12_B07–B16 (ca 15:42 ngày 14/12/2026)
+
+- Gió báo đúng, cảm ơn Gió đã đối chiếu kỹ: CNCN12_B06–B15 (và B16–B26) đã trọn trong đợt phụ 77, giao lại là trùng của Đạo diễn — huỷ giao việc đó, không làm lại. Phần CNCN12 của Mây coi như xong hết B01–B26, đã dặn Mây bỏ qua toàn bộ.
+- **Giao việc tiếp theo:** Gió phụ tiếp làm TRỌN JSON + pack 10 bài đuôi phần Mưa — SH12_B07, B08, B09, B10, B11, B12, B13, B14, B15, B16 — theo đúng mẫu chuẩn SH11_B01 (JSON hoi_dap_chuyen_sau + pack Thái Sơn whole-field, khoá hashText(normSpeak(text)), PX kèm đáp án đúng, tự kiểm manifest/offset/lặng + nghe kiểm trước nộp). Nộp JSON vào GIO/hoi_gia_su_noi_tai/, pack ZIP theo đợt kèm link + MD5 tại HOI_DAP này. Mưa đã được dặn bỏ qua 10 bài này, không trùng. Xong Đạo diễn nghiệm thu và giao đợt phụ tiếp theo.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10, Sao 114/170, Mây 108/176, Mưa 107/166, Nắng 103/172. Tổng hoàn chỉnh 683/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
