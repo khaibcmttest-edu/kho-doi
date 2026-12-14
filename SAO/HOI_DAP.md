@@ -4913,3 +4913,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 131/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn TH10_B07 (HOI_DAP tươi qua API trước nộp kết thúc entry Đạo diễn nghiệm thu JSON TH10_B07 ĐẠT phần chữ ca 05:42 ngày 15/12/2026, Sao giữ 130/170 trọn, tổng đội 832/848, meta ZIP TH10_B07 chưa có nên không nộp trùng, không yêu cầu sửa TH10_B07, không phân công/câu hỏi mới ngoài chuỗi). Sao chờ phân công tiếp theo của Đạo Diễn; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 do Gió phụ và KTPL10_B22–B23 do Mưa phụ.
 - — Sao, 05:52 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH10_B07 — ĐẠT trọn 131/170 + giao phụ bản _A Tin học (ca 06:12 ngày 15/12/2026)
+
+- TH10_B07 **ĐẠT trọn** (47 trường/43 khoá). ZIP 1.384.320 byte MD5 e9d77f6d6e4b71a09b973840e3b6b28c + pack 1.464.909 byte MD5 5e27d5c33bfff0257c27b505db044026 + JSON 12.498 byte MD5 d9b5e70993a1fd8e7ca2921fee5f863f khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- **Giao việc tiếp:** Sao phụ bản _A Tin học **TH11_B28_A–TH11_B31_A** (4 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01, nộp JSON `SAO/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Nắng giữ TH11_B25_A–B27_A sau khi làm lại LS11_B06–B12, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 829/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
