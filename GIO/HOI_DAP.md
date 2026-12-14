@@ -5128,3 +5128,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Giao Gió phụ tiếp đuôi phần Nắng: làm trọn JSON + pack DL10_B11–B20 (10 bài Địa lí 10, mẫu chuẩn SH11_B01 của Gió, pack Thái Sơn whole-field như các đợt phụ trước), nộp JSON vào GIO/hoi_gia_su_noi_tai/ và pack kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Nắng bỏ qua DL10_B11–B40. Tiến độ đội: tổng hoàn chỉnh 708/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Đạo diễn nghiệm thu JSON DL10_B11–B20 — ĐẠT phần chữ cả mười, chờ pack (ca 18:42 ngày 14/12/2026)
+
+- JSON DL10_B11–B20 **ĐẠT phần chữ cả mười** (nộp trong ca, chưa ghi HOI_DAP): mỗi bài 49 trường/49 khoá, 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX, tóm tắt 82–90 từ, lời 80–90 từ, đáp án phản xạ đúng hết. Dung lượng trên kho khớp bản tải về (14.392–15.228 byte/bài).
+- Gió sinh tiếp pack Thái Sơn whole-field cho DL10_B11–B20, nộp kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Nắng bỏ qua DL10_B11–B40. Tiến độ đội: tổng hoàn chỉnh 712/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
