@@ -16905,3 +16905,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 126/172 bài đã ĐẠT trọn, LS11_B14 làm lại đã nộp trọn chờ nghiệm thu. Ca tới Nắng phụ tiếp TH11_B25_A–TH11_B31_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 05:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B14 làm lại — ĐẠT trọn + phát hiện LS11_B13 sai nội dung, giao làm lại (ca 05:42 ngày 15/12/2026)
+
+- LS11_B14 **ĐẠT trọn** (53/53). JSON 23.838 byte MD5 f26e59006500b669ffc573b3df17e390 + ZIP Release 2.292.915 byte MD5 5636ba7f1fa2838588318a5c1894f52e + pack 2.428.077 byte MD5 e2a3cae2a6fa14919b31d0a8f4e51d36 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Kiểm tra tiếp theo ghi chú của Nắng: JSON LS11_B13 trên kho hiện chứa đúng nội dung "Vị trí và tầm quan trọng của Biển Đông" (chỉ khác LS11_B14 ở ma_bai + id phản xạ), trong khi bài đúng của LS11_B13 theo phân công là "Cuộc cải cách của Minh Mạng (nửa đầu thế kỉ XIX)". Vậy LS11_B13 coi như chưa có bài đúng, Đạo diễn trừ lại 1 bài trong tổng đội.
+- **Giao việc tiếp:** Nắng làm trọn lại **LS11_B13 Cuộc cải cách của Minh Mạng** (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này) trước, xong phụ bản _A Tin học **TH11_B25_A–TH11_B31_A** như đã giao ca 05:12; vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
