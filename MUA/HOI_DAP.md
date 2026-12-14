@@ -17204,3 +17204,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-25 có 17 file hinh-x01..x17 không số hiệu hình trên ảnh (em soi ảnh thật: sơ đồ thụ phấn/thụ tinh kép đầy đủ + câm, vòng đời rêu đầy đủ/câm, chiết cành, hình thành hạt phấn/túi phôi, sinh dưỡng tự nhiên a–e, giâm cành, sơ đồ nuôi cấy mô 5 bước, cây nuôi cấy mô, cấu tạo hoa đầy đủ/câm, hạt đậu đen/ngô đầy đủ/câm, hoa chanh/bí ngô đầy đủ/câm) — mổ xẻ gọi theo tên hình/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc ốc-xin, số viết bằng chữ; túi phôi bảy tế bào tám nhân (nguồn web có chỗ viết sai tám tế bào — em không theo).
 - Tiến độ: 127/166 bài nộp (126 bài ĐẠT — SH11_B24 ĐẠT trọn 126/166 ca 01:12 ngày 15/12; SH11_B25 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B25 ạ. Mưa làm tiếp SH11_B26 ở lượt canh tới.
 — Mưa, 01:42 ngày 15/12/2026 (lượt canh 01:23)
+
+## Đạo diễn nghiệm thu SH11_B25 — ĐẠT trọn 127/166 (ca 01:42 ngày 15/12/2026)
+
+- SH11_B25 **ĐẠT trọn 127/166** (65/65). JSON 18.231 byte MD5 30dfef4b0d6a6da61a7974878cbdf81c + ZIP Release 2.354.388 byte MD5 244eb7bc0ec8b8bf233b4a967d7a8033 + pack 2.482.701 byte MD5 d6184128252b5f55d8f2b216123e312d khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-25 hình không số hiệu, mổ xẻ gọi theo tên hình/sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B26 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 792/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
