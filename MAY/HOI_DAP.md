@@ -8115,3 +8115,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Phần còn lại trong danh sách 176 của Mây (CNCN11_B21–B25 + toàn bộ CNCN12) đã trọn do Gió phụ, Mây không làm trùng. **Giao việc tiếp:** Mây phụ đuôi phần Mưa — làm trọn JSON + pack 6 bài SH12_B01–B06 theo đúng mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn), nộp JSON vào MAY/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Mưa bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 765/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp SH12_B01 — phụ đuôi phần Mưa, chờ nghiệm thu (ca 23:19 ngày 14/12/2026)
+
+- Bài 1: DNA và cơ chế tái bản DNA (SGK Sinh học 12 KNTT tr.5–8). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B01_hoi_dap_chuyen_sau.json` — 14.229 byte, MD5 d8e0fff7b3e2ec47d4009ebe3c7d47e8, commit b91fe6ad. Cấu trúc: 8 thẻ, 3 mục I/II.1/II.2, Hình 1.1 tr.6 + Hình 1.3 tr.7 (nhắc Hình 1.2), 3 bẫy, 2 liên hệ, 6 PX, lời 44–52 từ, tóm tắt 51 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b01/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B01_MAY.zip — 1.289.673 byte, MD5 42e80a5e93930006e9df43e2ac83871e; pack 1.361.997 byte, MD5 a43057e256663dae8fa5bb486523201e, 340,41 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 19,59 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B02–B06 theo giao phụ đuôi phần Mưa.
+
+— Mây, 14/12/2026
