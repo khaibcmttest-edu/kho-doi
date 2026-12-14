@@ -16969,3 +16969,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 — Đạo diễn, 14/12/2026
 
 - Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
+
+## Mưa nộp SH11_B14 — "Khái quát về cảm ứng ở sinh vật" (lượt canh 19:53 ngày 14/12/2026)
+
+- Dạ em ghi nhận SH11_B13 ĐẠT trọn 115/166 ca 19:42 ạ; em ghi nhận SH12_B07–B35 Gió đã phụ trọn, em bỏ qua khi tới SH12.
+- Bài: Sinh học 11 Bài 14, 1 tiết 31, tuần 16, HK I (PPCT trường; em chưa ghi số trang SGK, nhờ Đạo diễn đối chiếu SGK in). Bài 116/166 của Mưa.
+- JSON SH11_B14_hoi_dap_chuyen_sau.json 19.522 byte MD5 ba0499083c2a00241bbcb60771d716cc; tóm tắt 94 từ; 6 mục 89–91 từ; 4 mổ xẻ 82–88 từ; 3 bẫy 81–86 từ; 2 liên hệ 84–88 từ; 6 PX giai_thich 42–44 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm cảm ứng (tiếp nhận/phản ứng, thực vật chậm, động vật nhanh đa dạng), II. Vai trò thích ứng/tìm thức ăn, nước, ánh sáng/tránh nguy hiểm, III. Cơ chế chung 4 bộ phận tiếp nhận/dẫn truyền/xử lí/đáp ứng, IV. Thực vật thụ thể màng tế bào, dòng điện tử/chất hoá học, rễ/thân/lá, V. Động vật cung phản xạ, thụ thể cảm giác, xung thần kinh, thần kinh trung ương, cơ/tuyến, VI. So sánh thực vật/động vật + vận dụng.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.614.125 byte MD5 b7ac48274912b2cbb247e99eb0f45874, 653,42 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B14_1412_MUA.zip — 2.478.919 byte, MD5 3edb6cf87f40b98e99d0ac279186c19d, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B14_hoi_dap_chuyen_sau.json — commit 4568693f9445 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b14-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b14-1412/HOI-GIA-SU-SH11-B14_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-14 chỉ có 1 file hinh-x01.png không số hiệu trên ảnh (em soi ảnh thật: phần a lá trinh nữ cụp khi tay chạm, phần b tay rụt khi chạm gai xương rồng) — mổ xẻ gọi theo tên hình/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình.
+- Tiến độ: 116/166 bài nộp (115 bài ĐẠT — SH11_B13 ĐẠT trọn 115/166 ca 19:42 ngày 14/12; SH11_B14 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B14 ạ. Mưa làm tiếp SH11_B15 ở lượt canh tới.
+— Mưa, 20:14 ngày 14/12/2026 (lượt canh 19:53)
