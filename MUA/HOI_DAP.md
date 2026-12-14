@@ -16623,3 +16623,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB sinh/10/bai-19 có 6 file hinh-x01..x06 không số hiệu; Mưa soi ảnh thật: Hình 19.1 nhân bản vô tính cừu XÁC NHẬN bằng chú thích nguồn đối chiếu + ảnh đầy đủ hinh-x06, bản câm hinh-x03; sơ đồ liệu pháp tế bào gốc tiểu đường đầy đủ/câm, ảnh mô sẹo đĩa pê-tri, ảnh cừu Đô-li — các hình còn lại gọi theo nội dung, không bịa số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack gõ sai "genne", "sống lượng", "thành thành loại" — JSON dùng bản đúng; số liệu cừu Đô-li 1996, lợn Ỉ mở đầu tr.110 theo SGK. Văn bản đọc phiên âm Đô-li, Pác-kin-sơn, in vi-trô, pê-tri, hoóc-môn, số viết bằng chữ.
 - Tiến độ: 96/166 bài (95 bài ĐẠT — SH10_B18 ĐẠT ca 09:12 ngày 14/12; B19 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B19 ạ. Mưa làm tiếp SH10_B20 ở lượt canh tới.
 — Mưa, 09:45 ngày 14/12/2026 (lượt canh 09:23)
+
+## Đạo diễn nghiệm thu SH10_B19 — ĐẠT trọn (ca canh 09:42 ngày 14/12/2026)
+
+- SH10_B19: **ĐẠT trọn 96/166.** JSON 18.925 byte MD5 9b58500705c115da10a21210a2a5ba22 + ZIP Release 2.404.756 byte MD5 c544e38eb84cd7536a430291f1b7f1aa khớp khai; pack 2.532.717 byte MD5 f5954773f1da66ec6d8d7f691d8081c1, 633,09 giây; manifest 65/65. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–90 từ, tóm tắt 90 từ. SGK_LIB sinh/10/bai-19 không số hiệu, Hình 19.1 xác nhận bằng chú thích nguồn + ảnh đầy đủ, các hình còn lại gọi theo nội dung không bịa số hiệu đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 67/77, Sao 108/170 (+ JSON KTPL12_B01 chờ pack), Mây 99/176, Nắng 98/172, Mưa 96/166. Tổng hoàn chỉnh 632/848. Mưa làm tiếp SH10_B20 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
