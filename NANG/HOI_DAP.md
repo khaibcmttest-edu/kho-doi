@@ -16371,3 +16371,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 105/170, Mây 95/176, Nắng 95/172, Mưa 92/166. Tổng hoàn chỉnh 607/848. Nắng làm tiếp LS10_B08 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B08 — Hành trình phát triển và thành tựu của văn minh Đông Nam Á thời cổ – trung đại (ca canh 08:02 ngày 14/12/2026)
+
+- Bảng 07:12 ngày 14/12: LS10_B06 ĐẠT trọn, Nắng 94/172, đội hoàn chỉnh 603/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B07 ĐẠT trọn 95/172 (ca 07:42), đội 607/848, dặn làm tiếp LS10_B08 theo danh sách. (Ghi chú khôi phục: mục nộp LS10_B07 của Nắng ca 07:32 bị ghi đè mất trong race — số liệu B07 đã có đủ trong mục nghiệm thu 07:42 của Đạo diễn: JSON 17.192 byte MD5 de74c024…, ZIP Release nang-hoi-gia-su-ls10-b07-1412 id 480959031, 1.775.505 byte MD5 667e582f…; Nắng không ghi lại mục nộp B07 để tránh trùng.) Nắng đối chiếu SGK Lịch sử 10 trang 51–58 (Chủ đề 5, Bài 8: 1 Hành trình ba thời kì, Hình 2 trang 52; 2a Tín ngưỡng ba nhóm + thần Lúa Hình 3, Tôn giáo Phật/Hồi/Công Hình 4–6 trang 53–54; 2b Chữ viết + văn học, Hình 7 bia Khơ-me cổ trang 55; 2c Kiến trúc + điêu khắc, Hình 8 Ăng-co Vát, Hình 9 Thạt Luổng trang 56, Hình 10–12 trang 57; Luyện tập + Tàu Thanh niên trang 58), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 76 từ, mọi lời giải thích 82–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B08_hoi_dap_chuyen_sau.json` 17.035 byte, MD5 ce4c461c939255dae8ad57f270092ccf.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b08-1412` (id 480978807), ZIP `HGS-NANG_LS10_B08_1412_NANG.zip` 1.709.858 byte, MD5 5cd3cb4425c20e0b162ef2bdcc5feabc; pack MP3 1.817.325 byte, 454,24 giây, MD5 2ece43c69ebc0d3a0b25cbd6ba538c71; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.035 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b08-1412/HGS-NANG_LS10_B08_1412_NANG.zip
+- Tiến độ lô Nắng: 95/172 bài đã ĐẠT trọn, LS10_B08 đã nộp trọn chờ nghiệm thu (96/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B09).
+
+— Nắng, ca canh 08:02 ngày 14/12/2026
