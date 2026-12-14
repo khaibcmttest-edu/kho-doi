@@ -1,0 +1,205 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là thứ tự ba bước em nhé. Tìm hiểu chi tiết và dạng sản xuất trước, chọn phôi thứ hai, xác định trình tự gia công cuối cùng. Thiết bị, đồ gá, lượng dư, chế độ cắt, thời gian đều tính trong bước ba, đừng đưa lên bước một nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy thứ tự ba bước lập quy trình công nghệ",
+     "bước một tìm hiểu chi tiết dạng sản xuất bước hai chọn phôi phương pháp chế tạo phôi bước ba trình tự gia công thiết bị đồ gá dụng cụ lượng dư chế độ cắt thời gian"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là kích thước phôi em nhé. Đường kính phôi phải lớn hơn đường kính lớn nhất của chi tiết, chiều dài phôi lớn hơn chiều dài chi tiết. Chọn phôi bằng đúng kích thước chi tiết là sai, vì còn lượng dư để gia công cắt gọt nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy kích thước phôi đường kính chiều dài lượng dư",
+     "đường kính phôi lớn hơn đường kính lớn nhất chi tiết chiều dài phôi lớn hơn chiều dài chi tiết chọn đúng vật liệu độ bền yêu cầu sử dụng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là dao và máy trong Bảng chín chấm một em nhé. Tiện khoả mặt đầu, vát mép dùng dao đầu cong; tiện trụ dùng dao vai; khoan bốn lỗ phi chín dùng mũi khoan; khoan lỗ bậc phi mười bốn dùng mũi khoan bậc. Sáu bước tiện rồi mới hai bước khoan nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy dao máy Bảng 9.1 mặt bích dao đầu cong dao vai",
+     "tiện khoả mặt đầu dao đầu cong tiện trụ một trăm dao vai vát mép dao đầu cong đảo đầu tiện mặt đầu thứ hai tiện trụ năm mươi tiện vai bậc vát mép hai đầu trụ lấy dấu khoan bốn lỗ phi chín mũi khoan khoan lỗ bậc phi mười bốn sâu chín mũi khoan bậc khám phá Hình 9.3 đến 9.8 mấy loại dao tiện thông tin bổ sung bước một hai ba giữ nguyên máy tiện gá đặt kẹp chặt phôi tránh sai số gá đặt"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Sau bản vẽ, trước gia công em nhé. Lập quy trình công nghệ là một phần của quy trình chế tạo cơ khí sau khi đã có bản vẽ kĩ thuật. Chọn phôi, trình tự gia công, thiết bị, dụng cụ cắt, dụng cụ đo, gá lắp, chế độ cắt, định mức thời gian, bậc thợ, để chất lượng đúng bản vẽ, chi phí ít nhất, năng suất cao nhé em.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "I. Khái niệm về lập quy trình công nghệ gia công chi tiết",
+    "tu_khoa_mo_rong": [
+     "khái niệm lập quy trình công nghệ gia công chi tiết Hình 9.1",
+     "lập quy trình công nghệ gia công chi tiết một phần quy trình chế tạo cơ khí sau khi có bản vẽ kĩ thuật mục đích chọn phôi liệu phù hợp hình dạng kích thước điều kiện sản xuất xác định trình tự gia công hợp lí bề mặt chi tiết chọn thiết bị dụng cụ cắt dụng cụ đo gá lắp chế độ cắt định mức thời gian bậc thợ phù hợp thiết bị điều kiện sản xuất bảo đảm chất lượng sản phẩm yêu cầu bản vẽ chi phí ít nhất năng suất cao hiệu quả kinh tế"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Ba bước chính em nhé. Bước một: tìm hiểu chi tiết cần gia công, xác định dạng sản xuất. Bước hai: chọn phôi và phương pháp chế tạo phôi. Bước ba: xác định trình tự các bước gia công, chọn thiết bị, đồ gá, dụng cụ, tính lượng dư, chế độ cắt và thời gian nhé em.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "II. Các bước lập quy trình công nghệ gia công chi tiết",
+    "tu_khoa_mo_rong": [
+     "các bước lập quy trình công nghệ gia công chi tiết",
+     "bước một tìm hiểu chi tiết cần gia công xác định dạng sản xuất bước hai chọn phôi phương pháp chế tạo phôi bước ba xác định trình tự các bước gia công chi tiết lựa chọn thiết bị đồ gá dụng cụ gia công tính toán lượng dư gia công chế độ cắt tính toán thời gian"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mặt bích thép C45, hai cái em nhé. Bước một: hai phần đường kính khác nhau, bốn lỗ khoan bậc, sản xuất đơn chiếc. Bước hai: phôi đường kính và chiều dài đều lớn hơn chi tiết. Bước ba theo Bảng chín chấm một: sáu bước tiện, hai bước khoan, đủ tám bước nhé em.",
+    "ma_muc": "MUC_VI_DU",
+    "tieu_de_muc": "Ví dụ: Lập quy trình công nghệ gia công chi tiết mặt bích",
+    "tu_khoa_mo_rong": [
+     "ví dụ mặt bích Bảng 9.1 Hình 9.2 thép C45",
+     "lập quy trình công nghệ gia công chi tiết mặt bích Hình 9.2 số lượng hai cái vật liệu thép C45 bước một chi tiết thép hai phần đường kính khác nhau đường kính lớn bốn lỗ khoan bậc dạng sản xuất đơn chiếc bước hai chọn đúng vật liệu độ bền yêu cầu sử dụng đường kính phôi lớn hơn đường kính lớn nhất chi tiết chiều dài phôi lớn hơn chiều dài chi tiết bước ba Bảng 9.1 các bước gia công chi tiết tiện khoả mặt đầu dao đầu cong tiện trụ một trăm dài hai mươi dao vai vát mép đảo đầu tiện mặt đầu thứ hai cách bậc hai mươi tiện trụ năm mươi dài hai mươi tiện vai bậc vát mép hai đầu trụ lấy dấu khoan bốn lỗ phi chín mũi khoan khoan lỗ bậc phi mười bốn sâu chín mũi khoan bậc"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Liên hệ Hình chín chấm một em nhé. Chi tiết phi hai mươi, phi mười lăm, phi mười, dài ba mươi, phôi trụ phi hai mươi lăm dài bốn mươi. Phôi lớn hơn chi tiết cả đường kính lẫn chiều dài, rồi tiện từng bậc, vát mép hai nhân bốn mươi lăm độ nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ Hình 9.1 bản vẽ chi tiết phôi trụ",
+     "Hình 9.1 bản vẽ chi tiết bước gia công phôi hình trụ đường kính hai mươi lăm dài bốn mươi bậc phi hai mươi phi mười lăm phi mười dài ba mươi vát mép hai nhân bốn mươi lăm độ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ vận dụng và nghề nghiệp em nhé. Quan sát xưởng cơ khí nơi em sống, chọn chi tiết đơn giản, kể trình tự các bước gia công. Kĩ sư công nghệ chế tạo máy phân tích thiết kế, lập quy trình chế tạo sản phẩm, khuôn mẫu cơ khí, tư vấn nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ vận dụng xưởng cơ khí kết nối nghề nghiệp kĩ sư",
+     "vận dụng quan sát xưởng gia công cơ khí nơi em sống lựa chọn chi tiết quy trình đơn giản kể tên trình tự các bước gia công kết nối nghề nghiệp kĩ sư công nghệ chế tạo máy tốt nghiệp đại học trường kĩ thuật phòng kĩ thuật xưởng sản xuất phân tích thiết kế chi tiết lập quy trình công nghệ chế tạo sản phẩm khuôn mẫu cơ khí tư vấn"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. Một phần chế tạo cơ khí.",
+    "id": "CNCN11_B09_PX1",
+    "nhan_dinh": "Lập quy trình công nghệ gia công chi tiết được thực hiện sau khi đã có bản vẽ kĩ thuật.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "lập quy trình công nghệ",
+     "bản vẽ kĩ thuật"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Tìm hiểu chi tiết trước.",
+    "id": "CNCN11_B09_PX2",
+    "nhan_dinh": "Bước đầu tiên khi lập quy trình là chọn phôi và phương pháp chế tạo phôi.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "bước một",
+     "tìm hiểu chi tiết dạng sản xuất"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Chiều dài phôi cũng lớn hơn.",
+    "id": "CNCN11_B09_PX3",
+    "nhan_dinh": "Đường kính phôi phải lớn hơn đường kính lớn nhất của chi tiết.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chọn phôi",
+     "đường kính phôi lớn hơn"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Đơn chiếc, hai cái.",
+    "id": "CNCN11_B09_PX4",
+    "nhan_dinh": "Chi tiết mặt bích trong ví dụ có dạng sản xuất hàng loạt lớn.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "mặt bích",
+     "sản xuất đơn chiếc"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Tiện sáu bước trước.",
+    "id": "CNCN11_B09_PX5",
+    "nhan_dinh": "Trong Bảng 9.1, khoan bốn lỗ phi chín thực hiện trước khi tiện trụ.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "Bảng 9.1",
+     "tiện trước khoan sau"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Bước tám, bước cuối.",
+    "id": "CNCN11_B09_PX6",
+    "nhan_dinh": "Khoan lỗ bậc phi mười bốn sâu chín dùng mũi khoan bậc trên máy khoan.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "khoan lỗ bậc",
+     "mũi khoan bậc"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình chín chấm hai trang bốn mươi sáu em nhé. Mặt bích dài bốn mươi, bậc lớn đường kính một trăm dài hai mươi, bậc nhỏ đường kính năm mươi. Trên bậc lớn có bốn lỗ phi chín, tâm nằm trên vòng phi bảy mươi lăm, lỗ bậc phi mười bốn sâu chín, vát mép một nhân bốn mươi lăm độ nhé em.",
+    "so_hieu_hinh": "Hình 9.2. Hình vẽ chi tiết mặt bích, trang 46",
+    "tu_khoa_mo_rong": [
+     "Hình 9.2 hình vẽ chi tiết mặt bích trang 46",
+     "mặt bích chiều dài bốn mươi bậc lớn đường kính một trăm dài hai mươi bậc nhỏ đường kính năm mươi bốn lỗ phi chín vòng tâm phi bảy mươi lăm lỗ bậc phi mười bốn sâu chín vát mép một nhân bốn mươi lăm độ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình chín chấm mười một trang bốn mươi tám em nhé. Chi tiết chốt thép C45, mười cái: bậc lớn phi hai mươi lăm, bậc nhỏ phi hai mươi dài hai mươi lăm, tổng dài bốn mươi, vát mép hai nhân bốn mươi lăm độ. Thực hành lập quy trình như ví dụ mặt bích nhé em.",
+    "so_hieu_hinh": "Hình 9.11. Hình vẽ chi tiết chốt, trang 48",
+    "tu_khoa_mo_rong": [
+     "Hình 9.11 hình vẽ chi tiết chốt trang 48 thực hành",
+     "lập quy trình công nghệ gia công chi tiết chốt Hình 9.11 vật liệu thép C45 số lượng mười cái bậc lớn phi hai mươi lăm bậc nhỏ phi hai mươi dài hai mươi lăm tổng dài bốn mươi vát mép hai nhân bốn mươi lăm độ"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ khái niệm lập quy trình công nghệ gia công chi tiết giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ I: Khái niệm lập quy trình công nghệ",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ ba bước lập quy trình công nghệ gia công chi tiết giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ II: Ba bước lập quy trình công nghệ",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ ví dụ lập quy trình gia công chi tiết mặt bích giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ ví dụ mặt bích Bảng 9.1 tám bước",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 9.2 chi tiết mặt bích giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 9.2 Chi tiết mặt bích",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 9.11 chi tiết chốt trong phần thực hành giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 9.11 Chi tiết chốt thực hành",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "CNCN11_B09",
+ "ten_bai": "Bài 9: Quy trình công nghệ gia công chi tiết",
+ "tom_tat_sgk": "Em nhớ nhé: lập quy trình công nghệ là sau khi có bản vẽ kĩ thuật, chọn phôi, trình tự gia công, thiết bị, dụng cụ, chế độ cắt cho chất lượng đúng bản vẽ, chi phí ít nhất. Ba bước chính: tìm hiểu chi tiết, chọn phôi, xác định trình tự các bước gia công nhé em."
+}
