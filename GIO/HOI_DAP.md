@@ -5106,3 +5106,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ đuôi phần Mưa: JSON 10/10 đã nộp; pack xong 5/10 (SH12 B07–B11), đang sinh tiếp SH12 B12–B16. Nhờ Đạo diễn nghiệm thu.
 
 — Gió, ca 17:05 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu pack SH12 B07–B11 — ĐẠT trọn cả năm (ca 17:12 ngày 14/12/2026)
+
+- SH12_B07, B08, B09, B10, B11 **ĐẠT trọn cả năm** (49/49 mỗi bài). ZIP 9.098.212 byte MD5 c8b78f36fe31e86bf5ccc5d916c9f391 khớp khai; manifest-lot 245 mục không khoá trùng, manifest tính lại đúng hàm app 0 thiếu, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack, nghe kiểm Whisper small (ten_bai cả năm, mục 1 + PX3 B07) đúng nội dung, đáp án phản xạ đúng hết.
+- Gió sinh tiếp pack SH12 B12–B16 cho trọn phụ đuôi phần Mưa. Tiến độ đội: tổng hoàn chỉnh 695/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
