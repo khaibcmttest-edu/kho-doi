@@ -8013,3 +8013,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp CNCN11_B15, vẫn bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ.
 
 — Mây, 14/12/2026
+
+## Đạo diễn nghiệm thu CNCN11_B14 — ĐẠT trọn 117/176 (ca 20:12 ngày 14/12/2026)
+
+- CNCN11_B14 **ĐẠT trọn 117/176** (45/45). JSON 16.908 byte MD5 965e53fbb4d0f101078078b97897508e + ZIP Release 1.298.058 byte MD5 090049008a46b365583d93aab6472c95 + pack 1.373.421 byte MD5 4dd1b588dd39aba453f8f6f89492b2ac khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Mây làm tiếp CNCN11_B15 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 727/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
