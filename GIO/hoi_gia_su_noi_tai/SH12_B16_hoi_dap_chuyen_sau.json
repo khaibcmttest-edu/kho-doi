@@ -1,0 +1,225 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nói tính trạng được di truyền trực tiếp từ bố mẹ cho con, hoặc kiểu hình di truyền nguyên vẹn. Thực ra, bố mẹ truyền cho con kiểu gene, không truyền kiểu hình; kiểu hình hình thành do kiểu gene tương tác với môi trường sống của chính cá thể. Cây cao lớn do bón phân tốt không truyền chiều cao ấy qua hạt giống. Phân biệt rõ kiểu gene và kiểu hình là chìa khóa của bài này đấy em.",
+    "tu_khoa_mo_rong": [
+     "bẫy kiểu hình di truyền trực tiếp",
+     "bố mẹ truyền kiểu gene không truyền kiểu hình",
+     "cây cao do phân không truyền qua hạt"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là cho rằng môi trường quyết định hoàn toàn mức phản ứng, giống tốt trồng ở đâu cũng cho năng suất như nhau. Giới hạn mức phản ứng do kiểu gene quy định, nên giống năng suất cao vẫn cần điều kiện canh tác phù hợp mới phát huy hết tiềm năng; ngược lại, chăm sóc tốt đến đâu cũng không vượt quá giới hạn di truyền của giống. Chọn giống tốt và tạo môi trường tốt phải đi cùng nhau.",
+    "tu_khoa_mo_rong": [
+     "bẫy môi trường quyết định hoàn toàn mức phản ứng",
+     "giới hạn mức phản ứng do kiểu gene",
+     "giống tốt cần môi trường tốt"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là nhầm chọn giống với tạo giống, hoặc nghĩ lai hữu tính chỉ là lai hai cá thể bất kì. Chọn giống là phát hiện, giữ lại cá thể có đặc điểm di truyền thích hợp trong quần thể; tạo giống bằng lai hữu tính gồm tạo các dòng thuần chủng khác nhau, lai các dòng tìm tổ hợp mong muốn, rồi nhân giống và chọn lọc qua nhiều thế hệ. Thiếu khâu chọn lọc, giống mới không ổn định được.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhầm chọn giống tạo giống",
+     "lai hữu tính dòng thuần lai nhân chọn lọc",
+     "thiếu chọn lọc giống không ổn định"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Kiểu gene tương tác với môi trường quy định kiểu hình. Gene cung cấp thông tin chỉ dẫn bộ máy phân tử của tế bào tạo ra các protein, các protein này tương tác với phân tử khác hình thành đặc điểm kiểu hình. Môi trường cung cấp nguyên liệu, đồng thời cung cấp tín hiệu điều hòa biểu hiện gene. Cùng một kiểu gene, trong môi trường khác nhau, có thể cho ra kiểu hình khác nhau, như hoa phù dung đổi màu theo thời gian trong ngày.",
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Sự tương tác giữa kiểu gene và môi trường",
+    "tu_khoa_mo_rong": [
+     "kiểu hình tương tác kiểu gene môi trường",
+     "môi trường điều hòa biểu hiện gene",
+     "hoa phù dung đổi màu trong ngày"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Mức phản ứng là tập hợp các kiểu hình của cùng một kiểu gene tương ứng với các môi trường khác nhau; giới hạn mức phản ứng do kiểu gene quy định. Hiểu mức phản ứng giúp y học điều chỉnh chế độ ăn cho người bệnh phenylketonuria, nông nghiệp xác định môi trường thích hợp để giống cho năng suất tối ưu, giáo dục tạo môi trường học tập phù hợp phát huy năng lực mỗi học sinh. Kiểu hình không trực tiếp di truyền cho thế hệ sau.",
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Mức phản ứng của kiểu gene và vận dụng thực tiễn",
+    "tu_khoa_mo_rong": [
+     "mức phản ứng giới hạn do kiểu gene",
+     "phenylketonuria điều chỉnh chế độ ăn",
+     "môi trường thích hợp giống năng suất tối ưu"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Giống cây trồng là quần thể cây trồng có thể phân biệt được với quần thể cây trồng khác thông qua sự biểu hiện của ít nhất một đặc tính di truyền, được công nhận để sản xuất. Giống vật nuôi là quần thể vật nuôi cùng loài, cùng nguồn gốc, có ngoại hình, cấu trúc di truyền tương tự, hình thành, củng cố, phát triển do tác động của con người. Lai hữu tính tạo dòng thuần, lai các dòng, nhân và chọn lọc giống thuần chủng mong muốn.",
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Khái niệm, vai trò của chọn, tạo giống bằng lai hữu tính",
+    "tu_khoa_mo_rong": [
+     "giống cây trồng quần thể phân biệt được",
+     "giống vật nuôi cùng nguồn gốc con người tạo",
+     "lai hữu tính dòng thuần nhân chọn lọc"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Thành tựu vật nuôi có giống lợn Đông Tao ở Hưng Yên được công nhận giống quốc gia, lợn Landrace, lợn Blanc-Blue-Belgium siêu nạc tăng trưởng nhanh. Cây trồng nổi bật là lúa ST25 ở Sóc Trăng, gạo ngon nhất thế giới năm hai nghìn mười chín, cùng các giống lúa ST, lúa kháng bệnh, lúa lai năng suất cao, nhãn lồng Hưng Yên, bưởi da xanh, cam sành. Đây là sản phẩm của quá trình chọn, tạo giống lâu dài, bền bỉ.",
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Một số thành tựu chọn, tạo giống vật nuôi, cây trồng",
+    "tu_khoa_mo_rong": [
+     "lợn Đông Tao Landrace Blanc-Blue-Belgium",
+     "lúa ST25 Sóc Trăng ngon nhất thế giới",
+     "nhãn lồng bưởi da xanh cam sành"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Vĩnh Long, cùng giống cam sành, vườn đủ nắng, thoát nước tốt, bón phân cân đối cho trái to, ngọt; vườn ngập úng, thiếu dinh dưỡng trái nhỏ, chua, dù kiểu gene như nhau. Bà con vì vậy lên líp, đào mương, tỉa cành tạo tán để giống phát huy hết mức phản ứng. Đồng thời, chọn cây đầu dòng trái ngon làm giống vẫn là khâu quyết định chất lượng vườn cây lâu dài của gia đình mình.",
+    "tu_khoa_mo_rong": [
+     "cam sành Vĩnh Long đủ nắng thoát nước trái ngọt",
+     "lên líp đào mương tỉa cành tạo tán",
+     "chọn cây đầu dòng làm giống"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Lúa ST25 trồng ở vùng lúa tôm Sóc Trăng, Bạc Liêu cho gạo thơm ngon nổi tiếng, nhưng đem trồng nơi đất phèn nặng, thiếu nước ngọt, chất lượng và năng suất đều giảm. Bài học cho nông dân đồng bằng sông Cửu Long là chọn giống phù hợp điều kiện địa phương, canh tác đúng quy trình, mới giữ được thương hiệu gạo ngon. Kiểu gene tốt cộng môi trường tốt mới tạo sản phẩm tốt bền vững được.",
+    "tu_khoa_mo_rong": [
+     "ST25 vùng lúa tôm Sóc Trăng Bạc Liêu",
+     "đất phèn thiếu nước ngọt giảm chất lượng",
+     "giống phù hợp địa phương đúng quy trình"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng rồi, gene và môi trường cùng tạo kiểu hình.",
+    "id": "SH12_B16_PX1",
+    "nhan_dinh": "Kiểu hình là kết quả tương tác giữa kiểu gene với môi trường.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai nhé, bố mẹ truyền kiểu gene, không truyền kiểu hình.",
+    "id": "SH12_B16_PX2",
+    "nhan_dinh": "Bố mẹ truyền trực tiếp kiểu hình của mình cho con cái.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chuẩn luôn, gene đặt giới hạn, môi trường chọn kiểu hình cụ thể.",
+    "id": "SH12_B16_PX3",
+    "nhan_dinh": "Giới hạn mức phản ứng của một kiểu gene do chính kiểu gene đó quy định.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Không đâu, giống tốt cần môi trường canh tác phù hợp.",
+    "id": "SH12_B16_PX4",
+    "nhan_dinh": "Giống năng suất cao trồng trong điều kiện nào cũng cho năng suất cao như nhau.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Chính xác, ST25 là niềm tự hào của lúa gạo Việt Nam.",
+    "id": "SH12_B16_PX5",
+    "nhan_dinh": "Gạo ST25 của Sóc Trăng được công nhận là gạo ngon nhất thế giới năm 2019.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai rồi, chọn giống khác tạo giống lai hữu tính.",
+    "id": "SH12_B16_PX6",
+    "nhan_dinh": "Chọn giống và tạo giống bằng lai hữu tính là hai khái niệm hoàn toàn giống nhau.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Hình 16.1 cho thấy hoa phù dung trên cùng một cây, cùng kiểu gene, buổi sáng có màu trắng, đến chiều hoa chuyển sang màu hồng. Sự đổi màu này không phải do gene thay đổi mà do môi trường, ánh sáng và nhiệt độ trong ngày, tác động lên sự biểu hiện gene tạo sắc tố. Đây là ví dụ sinh động trong sách giáo khoa về tương tác giữa kiểu gene với môi trường tạo nên kiểu hình cụ thể.",
+    "so_hieu_hinh": "Hình 16.1: Hoa phù dung đổi màu từ trắng buổi sáng sang hồng buổi chiều",
+    "tu_khoa_mo_rong": [
+     "hình 16.1 hoa phù dung trắng sáng hồng chiều",
+     "cùng kiểu gene môi trường đổi biểu hiện",
+     "ánh sáng nhiệt độ tạo sắc tố"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hình 16.3 giới thiệu gạo ST25, giống lúa được lai tạo và chọn lọc ở Sóc Trăng, đồng bằng sông Cửu Long, cho hạt gạo dài, thơm, cơm dẻo ngon, được công nhận là gạo ngon nhất thế giới năm hai nghìn mười chín. ST25 là thành tựu chọn, tạo giống cây trồng bằng lai hữu tính kết hợp chọn lọc nhiều thế hệ, gắn với điều kiện đất đai, khí hậu vùng lúa tôm ven biển quê mình, rất đáng tự hào.",
+    "so_hieu_hinh": "Hình 16.3: Gạo ST25 được công nhận là gạo ngon nhất thế giới năm 2019",
+    "tu_khoa_mo_rong": [
+     "hình 16.3 gạo ST25 Sóc Trăng",
+     "gạo ngon nhất thế giới 2019",
+     "lai hữu tính chọn lọc nhiều thế hệ"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Sự tương tác giữa kiểu gene và môi trường trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Sự tương tác giữa kiểu gene và môi trường",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Mức phản ứng của kiểu gene và vận dụng thực tiễn trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Mức phản ứng của kiểu gene và vận dụng thực tiễn",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Khái niệm, vai trò của chọn, tạo giống bằng lai hữu tính trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Khái niệm, vai trò của chọn, tạo giống bằng lai hữu tính",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Một số thành tựu chọn, tạo giống vật nuôi, cây trồng trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: Một số thành tựu chọn, tạo giống vật nuôi, cây trồng",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 16.1: Hoa phù dung đổi màu từ trắng buổi sáng sang hồng buổi chiều trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 16.1: Hoa phù dung đổi màu từ trắng buổi sáng sang hồng buổi chiều trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 16.3: Gạo ST25 được công nhận là gạo ngon nhất thế giới năm 2019 trong bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 16.3: Gạo ST25 được công nhận là gạo ngon nhất thế giới năm 2019 trong bài",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài tương tác giữa kiểu gene với môi trường và thành tựu chọn giống.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về tương tác giữa kiểu gene với môi trường và thành tựu chọn giống",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức tương tác giữa kiểu gene với môi trường và thành tựu chọn giống vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng tương tác giữa kiểu gene với môi trường và thành tựu chọn giống vào thực tế",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "SH12_B16",
+ "ten_bai": "Bài 16: Tương tác giữa kiểu gene với môi trường và thành tựu chọn giống",
+ "tom_tat_sgk": "Thầy chốt nhé. Kiểu hình là kết quả tương tác giữa kiểu gene với môi trường: gene quy định mức phản ứng, môi trường quyết định kiểu hình cụ thể trong giới hạn ấy. Hiểu điều này giúp ứng dụng trong y học, nông nghiệp, giáo dục. Chọn, tạo giống bằng lai hữu tính đã cho nhiều thành tựu vật nuôi, cây trồng, nổi bật là gạo ST25 của Sóc Trăng được công nhận gạo ngon nhất thế giới năm hai nghìn mười chín."
+}
