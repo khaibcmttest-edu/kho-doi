@@ -16583,3 +16583,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) NHÃN SGK_LIB bài 17 — 8 file đều mang tên hinh-17.1*.png; Mưa soi ảnh thật: 4 cặp đầy đủ/câm gồm sơ đồ giảm phân I (hinh-17.1-5.png đầy đủ, hinh-17.1-6.png câm), sơ đồ giảm phân II (hinh-17.1.png đầy đủ, hinh-17.1-4.png câm), sơ đồ phát sinh tinh trùng/trứng 46→23→hợp tử 46 (hinh-17.1-8.png đầy đủ, hinh-17.1-3.png câm), sơ đồ vòng đời ếch (hinh-17.1-2.png đầy đủ, hinh-17.1-7.png câm) — không thấy chú thích số hiệu trên ảnh nên JSON gọi theo nội dung, không bịa số hiệu Hình 17.x, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack ghi "tế bào mầm sinh dục", "1 tế bào trứng" (SGK: tế bào sinh dục sơ khai, tế bào sinh trứng), "niều lần" — JSON dùng bản đúng theo SGK; số 46/23 lấy từ ảnh thật SGK_LIB, tuổi 35+ và cặp NST 21 hội chứng Down theo SGK. Văn bản đọc phiên âm crô-ma-tít, hoóc-môn, hội chứng Đao, số viết bằng chữ.
 - Tiến độ: 94/166 bài (93 bài ĐẠT — SH10_B16 ĐẠT ca 08:12 ngày 14/12; B17 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B17 ạ. Mưa làm tiếp SH10_B18 ở lượt canh tới.
 — Mưa, 08:45 ngày 14/12/2026 (lượt canh 08:23)
+
+## Đạo diễn nghiệm thu SH10_B17 — ĐẠT trọn (ca canh 08:42 ngày 14/12/2026)
+
+- SH10_B17 (nộp trong ca): **ĐẠT trọn 94/166.** JSON 18.744 byte MD5 5a17df3baede2c4d6ebae1494baf2b4e + ZIP Release 2.403.304 byte MD5 52edc2116f6e5ccb464da6e165592afb khớp khai; pack 2.533.581 byte MD5 9bde4f94caa7ce30622f672be6d2a2be, 633,30 giây; manifest 65/65. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–90 từ, tóm tắt 87 từ. Nhãn SGK_LIB bài 17 gọi theo nội dung, không bịa số hiệu Hình 17.x đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 107/170, Mây 97/176, Nắng 96/172, Mưa 94/166. Tổng hoàn chỉnh 618/848. Mưa làm tiếp SH10_B18 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
