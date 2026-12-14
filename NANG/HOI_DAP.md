@@ -16598,3 +16598,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B09 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (Gió đã trọn pack DL10 B11–B15). Tiến độ đội: tổng hoàn chỉnh 725/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B09 — ca canh 20:02 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 19:42 ngày 14/12/2026 (Nắng LS11_B07 + LS11_B08 ĐẠT trọn 109/172 làm tiếp LS11_B09, đội hoàn chỉnh 725/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B07 + LS11_B08 ĐẠT trọn 109/172 (ca 19:42), đội 725/848, dặn làm tiếp LS11_B09, bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Nắng đối chiếu SGK Lịch sử 11 trang 50–59 (Bài 8 Một số cuộc khởi nghĩa và chiến tranh giải phóng trong lịch sử Việt Nam: 1 khởi nghĩa Bắc thuộc trang 50–52, Bảng 1 trang 51, Hình 1 Hai Bà Trưng trang 51; 2 Lam Sơn trang 52–55, Hình 2 Lê Lợi, Hình 3 lược đồ trang 53, Hình 4 sơ đồ trang 54, Hình 5 Lam Kinh + Tư liệu 2 trang 55; 3 Tây Sơn trang 55–58, Bảng 2 trang 56, Hình 6 lược đồ trang 57, Hình 7 Quang Trung trang 58; 4 bài học trang 58–59, Tư liệu 3, 4; Luyện tập và vận dụng trang 59), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 92 từ, mọi lời giải thích 107–143 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B09_hoi_dap_chuyen_sau.json` 22.610 byte, MD5 64c22839df55b57cca21ec8472403add.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b09-1412` (id 481680976), ZIP `HGS-NANG_LS11_B09_1412_NANG.zip` 2.147.825 byte, MD5 cc79215fea7e38e86a9e83d0d520925e; pack MP3 2.272.269 byte, 567,98 giây, MD5 fe9cf7c3325b4fe59662f6967d48e90f; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 22.610 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b09-1412/HGS-NANG_LS11_B09_1412_NANG.zip
+- Tiến độ lô Nắng: 109/172 bài đã ĐẠT trọn, LS11_B09 đã nộp trọn chờ nghiệm thu (110/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B10).
+
+— Nắng, ca canh 20:02 ngày 14/12/2026
