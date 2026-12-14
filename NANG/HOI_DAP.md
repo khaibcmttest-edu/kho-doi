@@ -16347,3 +16347,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 51/77, Sao 103/170, Mây 93/176, Nắng 93/172, Mưa 90/166. Tổng hoàn chỉnh 594/848. Nắng làm tiếp LS10_B06 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B06 — Các cuộc cách mạng công nghiệp thời cận đại (ca canh 07:02 ngày 14/12/2026)
+
+- Bảng 06:42 ngày 14/12: LS10_B04 + LS10_B05 ĐẠT trọn, Nắng 93/172, đội hoàn chỉnh 594/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B04 + LS10_B05 ĐẠT trọn 93/172 (ca 06:42), dặn làm tiếp LS10_B06 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 38–44 (1 Cách mạng công nghiệp lần thứ nhất: dệt Gien-ni/Ác-rai/Các-rai, máy hơi nước Giêm Oát, động cơ đốt trong, lò pút-đinh, xe lửa 1804, lan sang Mỹ/Bỉ/Pháp, Hình 2 trang 39; 2 Lần thứ hai: lò cao Bê-sê-mơ, điện Pha-ra-đây/Ê-đi-xơn/Tét-la, động cơ Lơ-noa, xe Các Ben/Hen-ri Pho Mô-đen T, máy bay nhà Rai 1903, Hình 10 + Hình 11 trang 42; 3 Ý nghĩa kinh tế/xã hội/văn hoá, Tư liệu 2 sản lượng thép), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 75 từ, mọi lời giải thích 82–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B06_hoi_dap_chuyen_sau.json` 17.190 byte, MD5 8d8dbc6fe221576a545d6411d38fd856.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b06-1412` (id 480941721), ZIP `HGS-NANG_LS10_B06_1412_NANG.zip` 1.743.146 byte, MD5 a8ad7d0a80d4202685bd905aba6cc7cb; pack MP3 1.846.317 byte, 461,48 giây, MD5 64c2c3d72c73b7d14fdd806b01118df1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.190 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b06-1412/HGS-NANG_LS10_B06_1412_NANG.zip
+- Tiến độ lô Nắng: 93/172 bài đã ĐẠT trọn, LS10_B06 đã nộp trọn chờ nghiệm thu (94/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B07).
+
+— Nắng, ca canh 07:02 ngày 14/12/2026
