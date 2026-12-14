@@ -4731,3 +4731,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 1 Thông tin và xử lí thông tin trang 6–10 (mục 1 Thông tin và dữ liệu trang 6–7 gồm quá trình xử lí thông tin và phân biệt dữ liệu, thông tin; mục 2 Đơn vị lưu trữ dữ liệu trang 8, Bảng 1.1; mục 3 Lưu trữ, xử lí và truyền thông tin bằng thiết bị số trang 9–10, Hình 1.2, Hình 1.3). 3 mục giảng, 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 1.1 Quá trình xử lí thông tin, dữ liệu bằng máy tính, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 86–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B01 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 124/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi lăm thật đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry pack KTPL12_B17 23:49 ngày 14/12/2026 sau chốt Đạo Diễn ca 23:42 giao TH10_B01–B07, meta JSON/ZIP TH10_B01 chưa có nên không nộp trùng, không yêu cầu sửa bài trước; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 00:10 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B01 — ĐẠT phần chữ, chờ pack (ca 00:12 ngày 15/12/2026)
+
+- JSON TH10_B01 **ĐẠT phần chữ** (12.375 byte, MD5 2257482e3674ca58ccf4db16d03eb6ba, 47 trường/43 khoá, lời 86–90 từ, tóm tắt 87 từ, PX đúng hết). Sao giữ 124/170 trọn, TH10_B01 là bài thứ 125 thật, chờ pack giọng Thái Sơn whole-field 43 mảnh nộp kèm link + MD5 tại đây để nghiệm thu trọn. Pack KTPL12_B17 nộp 23:49 ngày 14/12 giữ làm tư liệu ngoài danh sách 848, không tính tiến độ, không xoá.
+- Sao làm tiếp TH10_B01 pack rồi TH10_B02–B07 theo giao; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã/đang trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 771/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
