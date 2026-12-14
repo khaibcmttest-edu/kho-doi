@@ -1,0 +1,297 @@
+{
+ "ma_bai": "SH10_B24",
+ "ten_bai": "Bài 24: Khái quát về virus",
+ "tom_tat_sgk": "Bài hai mươi bốn khái quát về vi-rút giúp em hiểu vi-rút là thực thể chưa có cấu tạo tế bào, kích thước hai mươi đến ba trăm na-nô-mét, chỉ nhân lên trong tế bào sinh vật sống. Em nắm cấu tạo lõi nu-clê-íc a-xít, vỏ cáp-xít, vỏ ngoài, gai gli-cô-prô-tê-in; bốn dạng hình xoắn, đa diện, cầu, phức tạp; năm giai đoạn hấp phụ, xâm nhập, tổng hợp, lắp ráp, giải phóng; phân biệt chu kì sinh tan, tiềm tan của thể thực khuẩn, vận dụng bảo quản rau quả nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Thực thể chưa có cấu tạo tế bào (trang một trăm bốn mươi mốt)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần khái niệm vi-rút giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Kích thước, lõi nucleic acid, vỏ capsid (trang một trăm bốn mươi hai)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần đặc điểm chung của vi-rút giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Xoắn, đa diện, cầu, phức tạp (trang một trăm bốn mươi hai)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần cấu tạo, hình dạng vi-rút giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Hấp phụ, xâm nhập, tổng hợp (trang một trăm bốn mươi ba)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần quá trình nhân lên của vi-rút giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chu kì sinh tan, tiềm tan (trang một trăm bốn mươi bốn)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần chu kì sinh tan, tiềm tan giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Chế phẩm thể thực khuẩn, ngăn virus nhân lên (trang một trăm bốn mươi bốn)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần vận dụng thể thực khuẩn giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 24.1 Cấu tạo, hình dạng virus: Xoắn, đa diện, cầu, phức tạp",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình hai mươi bốn chấm một giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 24.2 Chu kì sinh tan: Hấp phụ đến giải phóng phá vỡ tế bào",
+    "cau_hoi_kich_hoat": "Thầy giải thích chu kì sinh tan hình hai mươi bốn chấm hai giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 24.2 Chu kì tiềm tan: Tích hợp DNA, nhân lên cùng tế bào",
+    "cau_hoi_kich_hoat": "Thầy giải thích chu kì tiềm tan hình hai mươi bốn chấm hai giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ năm giai đoạn nhân lên: Hấp phụ, xâm nhập, tổng hợp, lắp ráp, giải phóng",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ năm giai đoạn nhân lên giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Khái niệm virus: Thực thể chưa có cấu tạo tế bào (trang một trăm bốn mươi mốt)",
+    "loi_giai_thich_thai_son": "Vi-rút là thực thể chưa có cấu tạo tế bào, kích thước vô cùng nhỏ bé, chỉ được nhân lên trong tế bào của sinh vật sống. Ngoài tế bào, vi-rút không sinh sản, không chuyển hoá vì chưa có đầy đủ thành phần của tế bào, nên không được xem là vật sống hoàn chỉnh mà là vật kí sinh bắt buộc trong tế bào. Vi-rút kí sinh ở mọi nhóm sinh vật, từ vi khuẩn đến thực vật, động vật, con người nhé em.",
+    "tu_khoa_mo_rong": [
+     "khái niệm virus",
+     "kí sinh bắt buộc",
+     "tr.141"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Đặc điểm chung: Kích thước, lõi nucleic acid, vỏ capsid (trang một trăm bốn mươi hai)",
+    "loi_giai_thich_thai_son": "Đặc điểm chung của vi-rút: kích thước hai mươi đến ba trăm na-nô-mét; chưa có cấu tạo tế bào, gồm hai thành phần chính là lõi nu-clê-íc a-xít chứa vật chất di truyền, vỏ prô-tê-in cáp-xít bao bọc bảo vệ lõi. Vật chất di truyền mỗi vi-rút là đê-en-a hoặc a-en-a, mạch kép hay mạch đơn, thường ngắn. Vi-rút a-en-a còn mang en-zim sao chép ngược, tích hợp hệ gen, lắp ráp, giải phóng ra khỏi tế bào chủ bị nhiễm nhé em ơi.",
+    "tu_khoa_mo_rong": [
+     "đặc điểm chung",
+     "capsid",
+     "DNA RNA",
+     "tr.142"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Cấu tạo, hình dạng virus: Xoắn, đa diện, cầu, phức tạp (trang một trăm bốn mươi hai)",
+    "loi_giai_thich_thai_son": "Một số vi-rút có thêm vỏ ngoài là màng kép phốt-pho-li-pít, trên vỏ ngoài có gai gli-cô-prô-tê-in giúp bám đặc hiệu vào thụ thể tế bào chủ. Hình dạng vi-rút gồm hình xoắn, hình đa diện, hình cầu, dạng phức tạp như thể thực khuẩn có đầu chứa đê-en-a, vỏ đuôi, sợi đuôi. Vật trung gian truyền bệnh vi-rút ở người có muỗi, ruồi, ve, chuột, chó dại, cần phòng tránh muỗi đốt, tiêm va-xin phòng bệnh đầy đủ, đúng lịch nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình 24.1",
+     "vỏ ngoài",
+     "glycoprotein",
+     "tr.142"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Quá trình nhân lên: Hấp phụ, xâm nhập, tổng hợp (trang một trăm bốn mươi ba)",
+    "loi_giai_thich_thai_son": "Quá trình nhân lên của vi-rút gồm năm giai đoạn. Hấp phụ: gai gli-cô-prô-tê-in hoặc prô-tê-in bề mặt bám đặc hiệu vào thụ thể tế bào chủ. Xâm nhập: vật chất di truyền vào tế bào chủ; thể thực khuẩn tiêm đê-en-a qua vỏ đuôi, vi-rút động vật đưa cả cáp-xít vào rồi giải phóng nu-clê-íc a-xít, vi-rút thực vật qua vết thương, côn trùng truyền bệnh. Tổng hợp: tế bào chủ phiên mã, dịch mã tạo prô-tê-in, nhân bản vật chất di truyền vi-rút nhé em.",
+    "tu_khoa_mo_rong": [
+     "hấp phụ",
+     "xâm nhập",
+     "tổng hợp",
+     "tr.143"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Lắp ráp, giải phóng: Chu kì sinh tan, tiềm tan (trang một trăm bốn mươi bốn)",
+    "loi_giai_thich_thai_son": "Lắp ráp: lõi nu-clê-íc a-xít lắp vào vỏ cáp-xít tạo hạt vi-rút hoàn chỉnh. Giải phóng: vi-rút thoát khỏi tế bào chủ phá vỡ tế bào hoặc nảy chồi mang theo màng. Chu kì sinh tan: vi-rút độc nhân lên độc lập, tạo nhiều vi-rút mới, làm tan tế bào chủ. Chu kì tiềm tan: vi-rút ôn hoà tích hợp đê-en-a vào hệ gen vi khuẩn, nhân lên cùng phân chia tế bào, gặp stress chuyển sang sinh tan nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình 24.2",
+     "sinh tan",
+     "tiềm tan",
+     "tr.144"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Vận dụng: Chế phẩm thể thực khuẩn, ngăn virus nhân lên (trang một trăm bốn mươi bốn)",
+    "loi_giai_thich_thai_son": "Chế phẩm thể thực khuẩn phun lên rau quả giúp bảo quản lâu hơn vì thể thực khuẩn kí sinh, tiêu diệt vi khuẩn gây hỏng, thối trên bề mặt rau quả, đặc hiệu, an toàn hơn hoá chất. Muốn ngăn vi-rút nhân lên, ta chặn từng giai đoạn: ngăn hấp phụ bằng kháng thể, va-xin; ngăn xâm nhập, tổng hợp bằng thuốc kháng vi-rút ức chế en-zim; vệ sinh, khử khuẩn, diệt vật trung gian truyền bệnh, cách li nguồn bệnh nhé em.",
+    "tu_khoa_mo_rong": [
+     "thể thực khuẩn",
+     "chế phẩm",
+     "phòng bệnh",
+     "tr.144"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 24.1 Cấu tạo, hình dạng virus: Xoắn, đa diện, cầu, phức tạp",
+    "loi_giai_thich_thai_son": "Hình hai mươi bốn chấm một gồm bốn dạng vi-rút. Hình xoắn: a-en-a xoắn trong vỏ cáp-xít xếp chồng. Hình đa diện: đê-en-a trong vỏ cáp-xít đa diện, gai gli-cô-prô-tê-in nhô ra. Hình cầu: a-en-a, cáp-xít bên trong vỏ ngoài phốt-pho-li-pít, gai gli-cô-prô-tê-in trên bề mặt. Dạng phức tạp thể thực khuẩn: đầu chứa đê-en-a, vỏ đuôi, sợi đuôi giúp bám, tiêm đê-en-a vào vi khuẩn. Điểm chung mọi vi-rút đều có lõi nu-clê-íc a-xít, vỏ cáp-xít prô-tê-in bảo vệ nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình 24.1",
+     "cấu tạo virus",
+     "tr.142"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 24.2 Chu kì sinh tan: Hấp phụ đến giải phóng phá vỡ tế bào",
+    "loi_giai_thich_thai_son": "Hình hai mươi bốn chấm hai phía trái là chu kì sinh tan của thể thực khuẩn: một hấp phụ, vi-rút gắn vào tế bào vi khuẩn; hai xâm nhập, tiêm đê-en-a vào tế bào, vỏ cáp-xít ở ngoài; ba tổng hợp prô-tê-in, đê-en-a vi-rút nhờ bộ máy tế bào chủ; bốn lắp ráp các bộ phận tạo vi-rút mới; năm giải phóng, phá vỡ tế bào vi khuẩn, vi-rút mới lây sang tế bào khác, gây tan hàng loạt nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình 24.2",
+     "chu kì sinh tan",
+     "tr.144"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 24.2 Chu kì tiềm tan: Tích hợp DNA, nhân lên cùng tế bào",
+    "loi_giai_thich_thai_son": "Hình hai mươi bốn chấm hai phía phải là chu kì tiềm tan: đê-en-a vi-rút ôn hoà tích hợp vào hệ gen vi khuẩn, trở thành một phần của tế bào chủ; khi vi khuẩn phân chia, đê-en-a vi-rút nhân lên cùng sự phân chia, truyền cho tế bào con mà không làm tan tế bào. Khi tế bào bị stress, cảm ứng đê-en-a: vi-rút thoát khỏi hệ gen tế bào, gen vi-rút biểu hiện, chuyển sang chu kì sinh tan nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình 24.2",
+     "chu kì tiềm tan",
+     "tr.144"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ năm giai đoạn nhân lên: Hấp phụ, xâm nhập, tổng hợp, lắp ráp, giải phóng",
+    "loi_giai_thich_thai_son": "Sơ đồ năm giai đoạn nhân lên của vi-rút: hấp phụ bám đặc hiệu thụ thể tế bào chủ nhờ gai gli-cô-prô-tê-in; xâm nhập đưa vật chất di truyền vào trong; tổng hợp prô-tê-in, nhân bản đê-en-a hoặc a-en-a bằng en-zim, nguyên liệu tế bào chủ; lắp ráp lõi nu-clê-íc a-xít vào cáp-xít thành hạt hoàn chỉnh; giải phóng thoát ra phá vỡ tế bào hoặc nảy chồi. Thiếu tế bào chủ sống, vi-rút không tự nhân lên được nhé em.",
+    "tu_khoa_mo_rong": [
+     "nhân lên",
+     "năm giai đoạn",
+     "tr.143"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy vi-rút là sinh vật hoàn chỉnh: vi-rút chưa có cấu tạo tế bào, ngoài tế bào không chuyển hoá, không sinh sản, chỉ nhân lên trong tế bào sống, là vật kí sinh bắt buộc. Đừng gọi vi-rút là vi khuẩn nhỏ: vi khuẩn có tế bào, tự chuyển hoá, phân đôi; vi-rút chỉ có lõi nu-clê-íc a-xít, vỏ cáp-xít, một số có vỏ ngoài. Kích thước vi-rút hai mươi đến ba trăm na-nô-mét, nhỏ hơn vi khuẩn rất nhiều nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy virus",
+     "kí sinh bắt buộc",
+     "tr.141"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy đê-en-a, a-en-a, vỏ ngoài: mỗi vi-rút chỉ mang đê-en-a hoặc a-en-a, mạch đơn hay mạch kép, không mang cả hai như tế bào. Vỏ cáp-xít prô-tê-in có ở mọi vi-rút, vỏ ngoài phốt-pho-li-pít chỉ một số vi-rút mới có, gai gli-cô-prô-tê-in giúp bám thụ thể đặc hiệu. Vi-rút a-en-a mang thêm en-zim sao chép ngược, en-zim tích hợp hệ gen, en-zim lắp ráp, giải phóng, vì tế bào chủ thường không có sẵn các en-zim đặc biệt này đâu nhé em ơi.",
+    "tu_khoa_mo_rong": [
+     "bẫy DNA RNA",
+     "vỏ ngoài",
+     "tr.142"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy sinh tan, tiềm tan đảo ngược: sinh tan vi-rút độc nhân lên độc lập, tạo nhiều vi-rút mới, phá vỡ, làm tan tế bào chủ, không chuyển thành tiềm tan. Tiềm tan vi-rút ôn hoà tích hợp đê-en-a vào hệ gen vi khuẩn, nhân lên cùng phân chia tế bào, không làm tan tế bào, khi stress mới chuyển sang sinh tan. Thể thực khuẩn xâm nhập chỉ tiêm đê-en-a vào vi khuẩn, vỏ cáp-xít rỗng ở lại bên ngoài tế bào chủ nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy sinh tan tiềm tan",
+     "tr.144"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, bệnh sốt xuất huyết do vi-rút Dengue qua muỗi vằn, bệnh dại qua chó cắn, cúm, sởi lây qua đường hô hấp đều là bệnh vi-rút quen thuộc. Phòng bệnh: diệt muỗi, lăng quăng, ngủ màn, tiêm va-xin, rửa tay, đeo khẩu trang, cách li người bệnh. Kháng sinh không diệt được vi-rút, chỉ dùng khi có nhiễm khuẩn thứ phát theo chỉ định bác sĩ, tuyệt đối không tự ý mua thuốc, dùng thuốc khi chưa khám bệnh nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "sốt xuất huyết"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ nông nghiệp địa phương: bệnh khảm lá, xoăn lá cây trồng do vi-rút qua côn trùng chích hút, giống nhiễm bệnh; phòng bằng giống sạch bệnh, diệt côn trùng truyền bệnh, nhổ bỏ cây bệnh. Chế phẩm thể thực khuẩn bảo quản rau quả, thuốc trừ sâu vi-rút đặc hiệu sâu hại là hướng ứng dụng an toàn. Học sinh tuyên truyền tiêm va-xin, vệ sinh trường lớp, bảo vệ sức khoẻ bản thân, gia đình, cộng đồng nơi em sinh sống nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "nông nghiệp",
+     "thể thực khuẩn"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH10_B24_PX1",
+    "nhan_dinh": "Virus chưa có cấu tạo tế bào, chỉ nhân lên trong tế bào sống.",
+    "giai_thich_chuan": "Nhận định này đúng. Vi-rút là thực thể chưa có cấu tạo tế bào, kích thước hai mươi đến ba trăm na-nô-mét, ngoài tế bào không chuyển hoá, không sinh sản, là vật kí sinh bắt buộc trong tế bào sinh vật sống nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.141"
+    ]
+   },
+   {
+    "id": "SH10_B24_PX2",
+    "nhan_dinh": "Mỗi virus mang cả DNA và RNA làm vật chất di truyền.",
+    "giai_thich_chuan": "Nhận định này sai. Vật chất di truyền mỗi vi-rút chỉ là đê-en-a hoặc a-en-a, mạch kép hay mạch đơn; tế bào mới chứa cả hai loại nu-clê-íc a-xít, vi-rút chỉ có một loại trong lõi nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.142"
+    ]
+   },
+   {
+    "id": "SH10_B24_PX3",
+    "nhan_dinh": "Gai glycoprotein giúp virus bám đặc hiệu vào thụ thể tế bào chủ.",
+    "giai_thich_chuan": "Nhận định này đúng. Gai gli-cô-prô-tê-in trên vỏ ngoài hoặc prô-tê-in bề mặt vi-rút tương tác đặc hiệu với thụ thể tế bào chủ ở giai đoạn hấp phụ, quyết định vi-rút kí sinh loại tế bào nào nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.143"
+    ]
+   },
+   {
+    "id": "SH10_B24_PX4",
+    "nhan_dinh": "Chu kì tiềm tan làm tan tế bào chủ ngay khi virus xâm nhập.",
+    "giai_thich_chuan": "Nhận định này sai. Tiềm tan đê-en-a vi-rút ôn hoà tích hợp vào hệ gen vi khuẩn, nhân lên cùng phân chia tế bào, không làm tan tế bào; sinh tan mới phá vỡ, làm tan tế bào chủ nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.144"
+    ]
+   },
+   {
+    "id": "SH10_B24_PX5",
+    "nhan_dinh": "Thể thực khuẩn tiêm DNA vào vi khuẩn, vỏ capsid ở ngoài.",
+    "giai_thich_chuan": "Nhận định này đúng. Ở giai đoạn xâm nhập, thể thực khuẩn bám sợi đuôi lên vi khuẩn, tiêm đê-en-a qua vỏ đuôi vào trong tế bào, vỏ cáp-xít rỗng ở lại bên ngoài tế bào chủ nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.143"
+    ]
+   },
+   {
+    "id": "SH10_B24_PX6",
+    "nhan_dinh": "Kháng sinh diệt virus cúm hiệu quả như diệt vi khuẩn.",
+    "giai_thich_chuan": "Nhận định này sai. Kháng sinh tác động lên vi khuẩn, không diệt được vi-rút kí sinh trong tế bào; phòng cúm bằng tiêm va-xin, vệ sinh, khẩu trang, thuốc kháng vi-rút theo chỉ định bác sĩ nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.144"
+    ]
+   }
+  ]
+ }
+}
