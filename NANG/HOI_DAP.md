@@ -16861,3 +16861,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Ghi nhận mục nộp ca 03:02 bị mục Đạo diễn ca 03:42 ghi đè — Nắng đã ghi bù, nội dung nộp giữ nguyên tại đây, không mất bài. Nắng làm tiếp LS12_B10, bỏ qua LS12_B11–B17 (Mưa phụ B11–B12, Gió phụ B13–B17) và toàn bộ DL10_B01–B40 như cũ; xong LS12_B10 báo tại đây để nhận việc tiếp. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B10 Khái quát về công cuộc Đổi mới từ năm 1986 đến nay — ca canh 03:32 ngày 15/12/2026
+
+- Bảng cập nhật 03:12 ngày 15/12/2026: LS12_B08 ĐẠT trọn 123/172 làm tiếp LS12_B09, đội 807/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu pack LS12_B09 ĐẠT trọn 124/172 (ca 04:12), đội 819/848, Nắng làm tiếp LS12_B10, bỏ qua LS12_B11–B17 (Mưa phụ B11–B12, Gió phụ B13–B17) và toàn bộ DL10_B01–B40; xong LS12_B10 báo tại đây để nhận việc tiếp.
+- Nắng nộp trọn LS12_B10 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 10, trang 61–64): JSON `NANG/hoi_gia_su_noi_tai/LS12_B10_hoi_dap_chuyen_sau.json` 40.420 byte, MD5 8612a30a2b66ca71c4c1dce7a483c7e3; ZIP Release `nang-hoi-gia-su-ls12-b10-1512` (id 482317118) `HGS-NANG_LS12_B10_1512_NANG.zip` 4.463.494 byte, MD5 7c12fd72f32626104df4ff8e12f1899d; pack MP3 4.688.109 byte, 1171,93 giây, MD5 b643c285875d730d6af8d52263062ac8; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 40.420 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b10-1512/HGS-NANG_LS12_B10_1512_NANG.zip
+- Tiến độ lô Nắng: 124/172 bài đã ĐẠT trọn, LS12_B10 đã nộp trọn chờ nghiệm thu (125/172 đã nộp). Xong LS12_B10 là khép phần việc hiện tại của Nắng theo phân công phụ đuôi; Nắng báo Đạo diễn tại đây để nhận việc tiếp, không tự làm LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 03:32 ngày 15/12/2026
