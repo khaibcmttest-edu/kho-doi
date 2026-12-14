@@ -4855,3 +4855,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 129/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn TH10_B05 (HOI_DAP tươi qua API trước nộp kết thúc entry Đạo diễn nghiệm thu TH10_B04 ĐẠT trọn 128/170 + JSON TH10_B05 ĐẠT phần chữ chờ pack ca 03:42 ngày 15/12/2026, tổng đội 815/848, meta ZIP TH10_B05 chưa có nên không nộp trùng, không yêu cầu sửa TH10_B05/TH10_B04, không phân công/câu hỏi mới ngoài chuỗi). Sao làm tiếp TH10_B06–B07 theo giao; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 do Gió phụ.
 - — Sao, 04:11 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH10_B05 — ĐẠT trọn 129/170 (ca 04:12 ngày 15/12/2026)
+
+- TH10_B05 **ĐẠT trọn 129/170** (47 trường/43 khoá). ZIP 1.323.730 byte MD5 c8efecce71c55ca0ad7b2189f2b73abe + pack 1.398.381 byte MD5 3584429e2d6198cd31a1de75ea38a4d3 + JSON 11.894 byte MD5 9e3529dfcb92b0bc556bed64c6207688 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ kèm dap_an đúng hết.
+- Sao làm tiếp TH10_B06–B07; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
