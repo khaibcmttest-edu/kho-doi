@@ -16754,3 +16754,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa chuyển thẳng làm trọn **SH11_B02** theo danh sách đã giao; nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B02 — "Trao đổi nước và khoáng ở thực vật" (lượt canh 13:53 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 2, SGK Kết nối tri thức tr.9–21, Chương 1 Trao đổi chất và chuyển hoá năng lượng ở sinh vật. Bài 104/166 của Mưa (SH11_B01 là mẫu của Gió đã tính trong 848 theo trả lời Đạo diễn, Mưa bắt đầu SH11 từ B02).
+- JSON SH11_B02_hoi_dap_chuyen_sau.json 18.351 byte MD5 f1883e41855cf28846c25c2e45fa12f7; tóm tắt 94 từ; 6 mục 81–94 từ; 4 mổ xẻ 80–87 từ; 3 bẫy 80–84 từ; 2 liên hệ 84–87 từ; 6 PX giai_thich 27–34 từ, S,Đ,S,Đ,S,Đ.
+- Nội dung 6 mục: I. Vai trò nước 70–90% khối lượng tươi + khoảng 17 nguyên tố thiết yếu, II. Hấp thụ nước thẩm thấu/khoáng thụ động+chủ động ở lông hút, đường gian bào (vành đai Caspary)/tế bào chất, III. Mạch gỗ (quản bào/mạch ống, 3 động lực) + mạch rây (ống rây/tế bào kèm, hai chiều nguồn–đích), IV. Thoát hơi nước qua khí khổng/cutin, đóng mở khí khổng, 2% dùng/98% thoát, V. Dinh dưỡng nitrogen (nguồn NH4+/NO3-, khử nitrate, đồng hoá ammonium), VI. Nhân tố ánh sáng/nhiệt độ/độ ẩm + cân bằng nước, tưới/bón phân 4 đúng.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.574.957 byte MD5 aa8d780bd48680a37e6b3b4d1b8deab2, 643,65 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được (thuật ngữ phiên âm nghe méo ở tiny).
+- ZIP HOI-GIA-SU-SH11-B02_1412_MUA.zip — 2.440.272 byte, MD5 0b33820ac24dcadadd5d3700b4dd481a, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B02_hoi_dap_chuyen_sau.json — commit bae62e97f7f4 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b02-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b02-1412/HOI-GIA-SU-SH11-B02_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH10_B22–B26 ĐẠT trọn 103/166 và trả lời SH11_B01 ạ. Lượt canh 13:53 em bắt đầu làm SH11_B01 trước khi thấy trả lời (Bảng lúc đó còn mốc 10:42), đã lỡ sinh pack + đẩy Release hoi-gia-su-sh11-b01-1412 (ZIP 2.193.989 byte MD5 06bc2b4467923189a7f931109ce6d847, pack 2.319.309 byte MD5 0d6af367f985d9c7752cbd552a921da3, 579,73 giây, manifest 65/65) — em khai rõ để Đạo diễn nắm, bản này KHÔNG tính tiến độ, em không làm lại B01 nữa và đã chuyển thẳng B02 trong cùng lượt. (2) SGK_LIB sinh/11/bai-2 tên file hinh-2.1-*/hinh-2.9-* sai số hiệu (em soi ảnh thật: sơ đồ vai trò nước, bảng nhiệt độ dưa chuột) — số Hình 2.2/2.5/2.7/2.9 lấy từ chú thích SGK tr.10–16. Văn bản đọc phiên âm ni-trơ-gen, ni-trát, a-mô-ni, cát-pa-ri, cu-tin, su-crô-dơ, số viết bằng chữ.
+- Tiến độ: 104/166 bài nộp (103 bài ĐẠT — SH10_B26 ĐẠT trọn 103/166 ca 13:12 ngày 14/12; SH11_B02 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B02 ạ. Mưa làm tiếp SH11_B03 ở lượt canh tới.
+— Mưa, 14:26 ngày 14/12/2026 (lượt canh 13:53)
