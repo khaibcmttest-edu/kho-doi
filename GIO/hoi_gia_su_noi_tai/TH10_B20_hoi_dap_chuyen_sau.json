@@ -1,0 +1,225 @@
+{
+ "ma_bai": "TH10_B20",
+ "ten_bai": "Bài 20: Câu lệnh lặp for",
+ "tom_tat_sgk": "Thầy chốt nhé. Câu lệnh lặp pho cho phép thực hiện một khối lệnh nhiều lần khi biết trước số lần lặp. Biến chạy lần lượt nhận từng giá trị trong dãy do hàm rên tạo ra, bắt đầu từ số không nếu không chỉ định khác. Hàm rên có thể nhận một, hai hoặc ba đối số để quy định điểm bắt đầu, điểm dừng và bước nhảy. Khối lệnh lặp phải thụt lề đều sau dấu hai chấm. Em luyện thêm một ví dụ nhé.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1. Cấu trúc câu lệnh lặp for",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1. Cấu trúc câu lệnh lặp for trong câu lệnh lặp for giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2. Hàm range tạo dãy số",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2. Hàm range tạo dãy số trong câu lệnh lặp for giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3. Dùng biến chạy trong khối lệnh lặp",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3. Dùng biến chạy trong khối lệnh lặp trong câu lệnh lặp for giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4. Lặp lồng nhau và lưu ý thụt lề",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 4. Lặp lồng nhau và lưu ý thụt lề trong câu lệnh lặp for giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích sơ đồ khối vòng lặp for trong bài",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ khối vòng lặp for trong bài trong bài giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích ví dụ tính tổng bằng vòng lặp for",
+    "cau_hoi_kich_hoat": "Thầy giải thích ví dụ tính tổng bằng vòng lặp for trong bài giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài câu lệnh lặp for",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài câu lệnh lặp for là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về câu lệnh lặp for",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài câu lệnh lặp for."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng câu lệnh lặp for vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức câu lệnh lặp for vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Cấu trúc câu lệnh lặp for",
+    "loi_giai_thich_thai_son": "Câu lệnh pho gồm biến chạy, dãy giá trị và khối lệnh thụt lề, dòng đầu kết thúc bằng dấu hai chấm. Mỗi vòng lặp, biến chạy nhận một giá trị tiếp theo trong dãy rồi khối lệnh được thực hiện một lần. Dãy hết giá trị thì vòng lặp kết thúc, chương trình đi tiếp xuống dưới. Nhờ vậy, việc in mười dòng chữ giống nhau chỉ cần một vòng lặp ngắn thay vì mười lệnh in. Em luyện thêm một ví dụ nhé.",
+    "tu_khoa_mo_rong": [
+     "for biến chạy dãy giá trị khối lệnh",
+     "mỗi vòng biến nhận giá trị tiếp theo",
+     "hết dãy vòng lặp kết thúc"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "2. Hàm range tạo dãy số",
+    "loi_giai_thich_thai_son": "Hàm rên tạo dãy số nguyên để biến chạy đi qua. Với một đối số, dãy bắt đầu từ số không và dừng trước giá trị đã cho. Với hai đối số, dãy bắt đầu từ số thứ nhất và dừng trước số thứ hai. Thêm đối số thứ ba là bước nhảy, có thể âm để đếm ngược. Điểm phải nhớ là giá trị dừng không bao giờ thuộc dãy, muốn lặp đủ mười lần em viết rên mười. Em đối chiếu với sách giáo khoa nhé.",
+    "tu_khoa_mo_rong": [
+     "range một hai ba đối số",
+     "bắt đầu từ không dừng trước giá trị cuối",
+     "bước nhảy âm đếm ngược"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "3. Dùng biến chạy trong khối lệnh lặp",
+    "loi_giai_thich_thai_son": "Biến chạy không chỉ để đếm vòng mà còn dùng trong tính toán của mỗi vòng. Ví dụ in bảng cửu chương, biến chạy nhân với số cố định cho từng dòng kết quả. Tính tổng các số từ một đến một trăm, mỗi vòng cộng thêm giá trị của biến chạy vào biến tổng khởi tạo bằng không trước vòng lặp. Mẫu khởi tạo biến tích lũy trước, cập nhật trong vòng lặp sẽ theo em suốt nhiều bài. Em tự lấy ví dụ kiểm chứng nhé.",
+    "tu_khoa_mo_rong": [
+     "biến chạy dùng trong tính toán",
+     "ví dụ bảng cửu chương",
+     "biến tích lũy khởi tạo trước vòng lặp"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "4. Lặp lồng nhau và lưu ý thụt lề",
+    "loi_giai_thich_thai_son": "Một vòng lặp pho có thể nằm trong vòng lặp pho khác, tạo thành lặp lồng nhau, thường dùng để in bảng số hay xử lí dữ liệu dạng hàng và cột. Vòng trong chạy trọn một lượt cho mỗi giá trị của vòng ngoài, nên tổng số lần thực hiện bằng tích số vòng của hai vòng. Thụt lề phải phân cấp, mỗi cấp lồng thụt thêm một mức, nếu không chương trình sẽ hiểu sai cấu trúc lặp. Em luyện thêm một ví dụ nhé.",
+    "tu_khoa_mo_rong": [
+     "for lồng nhau hàng và cột",
+     "vòng trong chạy trọn mỗi vòng ngoài",
+     "tổng số lần bằng tích hai vòng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Sơ đồ khối vòng lặp for trong bài",
+    "loi_giai_thich_thai_son": "Sơ đồ vòng lặp vẽ một đường quay ngược lên trên, thể hiện khối lệnh được thực hiện lặp lại cho tới khi dãy giá trị cạn hết. Nhìn sơ đồ, em thấy biến chạy được cấp giá trị mới ở đầu mỗi vòng và điều kiện còn giá trị hay không quyết định đi tiếp hay thoát ra. Phác sơ đồ này trước khi viết giúp em xác định đúng số vòng lặp cho bài toán của mình. Em luyện thêm một ví dụ nhé.",
+    "tu_khoa_mo_rong": [
+     "sơ đồ đường quay ngược vòng lặp",
+     "biến chạy cấp giá trị đầu mỗi vòng",
+     "hết giá trị thì thoát vòng lặp"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Ví dụ tính tổng bằng vòng lặp for",
+    "loi_giai_thich_thai_son": "Ví dụ tính tổng khởi tạo biến tổng bằng không, rồi vòng pho cho biến chạy đi qua từng số, mỗi vòng cộng số ấy vào biến tổng, hết vòng mới in kết quả. Em tự chạy tay với dãy ngắn vài số, ghi lại biến tổng sau mỗi vòng sẽ thấy nó lớn dần đều đặn. Cách chạy tay này là kĩ năng gỡ lỗi khi chương trình cho kết quả lệch khỏi đáp án tính bằng công thức. Em luyện thêm một ví dụ nhé.",
+    "tu_khoa_mo_rong": [
+     "ví dụ tổng khởi tạo bằng không",
+     "mỗi vòng cộng thêm biến chạy",
+     "chạy tay ghi biến tổng từng vòng"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là tưởng giá trị dừng của hàm rên cũng thuộc dãy. Muốn in các số từ một đến mười mà viết rên bắt đầu một dừng mười thì chỉ in tới chín, thiếu mất số cuối. Đây là lỗi thiếu một vòng. Em nhớ quy tắc dừng trước giá trị cuối, muốn lấy cả số mười thì giá trị dừng phải là mười một. Kiểm tra bằng dãy ngắn vài số sẽ phát hiện ngay lỗi này. Em đối chiếu với sách giáo khoa nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy range không gồm giá trị dừng",
+     "thiếu một vòng số cuối",
+     "muốn lấy mười dừng mười một"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là quên khởi tạo biến tích lũy trước vòng lặp, hoặc khởi tạo lại ngay bên trong vòng lặp. Quên khởi tạo thì máy báo biến chưa có giá trị, còn đặt lại bằng không trong mỗi vòng thì tổng cuối cùng chỉ bằng số hạng cuối. Biến tổng, biến đếm luôn khởi tạo một lần trước vòng lặp, trong vòng chỉ cập nhật thêm. Sau vòng lặp mới in kết quả cuối cùng ra màn hình. Em ghi nhớ ý này nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy quên khởi tạo biến tích lũy",
+     "khởi tạo trong vòng tổng sai",
+     "khởi tạo trước cập nhật trong vòng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là thụt lề sai khiến lệnh in kết quả nằm trong vòng lặp, chương trình in ra một dãy kết quả trung gian thay vì một kết quả cuối. Ngược lại, lệnh cần lặp mà thụt lề thiếu lại chỉ chạy một lần sau vòng lặp. Viết xong, em kiểm tra từng dòng: dòng nào phải lặp thì nằm trong khối, dòng nào chỉ làm một lần thì lùi ra ngoài thẳng hàng với dòng pho. Em ghi nhớ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy in kết quả trong vòng lặp",
+     "lệnh cần lặp thụt lề thiếu",
+     "kiểm tra dòng trong ngoài khối lặp"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Vòng lặp pho xuất hiện trong mọi việc lặp lại có số lần xác định: in danh sách học sinh của lớp, tính tổng điểm của bốn mươi bạn, in bảng cửu chương cho em nhỏ học thuộc. Thay vì viết bốn mươi dòng lệnh giống nhau, một vòng lặp làm thay tất cả và sửa một chỗ là sửa cho mọi vòng. Đó là sức mạnh đầu tiên của lập trình mà em cảm nhận ở bài này. Em tự lấy ví dụ kiểm chứng nhé.",
+    "tu_khoa_mo_rong": [
+     "in danh sách tổng điểm cả lớp",
+     "bảng cửu chương cho em nhỏ",
+     "một vòng lặp thay nhiều dòng giống nhau"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Trong trò chơi và đồ hoạ, vòng lặp vẽ hàng loạt ngôi sao, viên gạch hay nhân vật giống nhau trên màn hình. Trong xử lí dữ liệu, vòng lặp duyệt từng dòng của bảng điểm để tìm điểm cao nhất. Hiểu vòng pho, em bắt đầu thấy máy tính mạnh ở chỗ làm việc lặp lại nhanh và không biết mệt, còn con người lo phần nghĩ ra quy luật cho nó. Phần này rất hay gặp trong bài kiểm tra đấy em.",
+    "tu_khoa_mo_rong": [
+     "vẽ hàng loạt hình giống nhau",
+     "duyệt bảng điểm tìm điểm cao nhất",
+     "máy lặp nhanh người nghĩ quy luật"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "TH10_B20_PX1",
+    "nhan_dinh": "Vòng lặp pho thường dùng khi biết trước số lần lặp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng rồi, biết trước số lần lặp thì dùng pho nhé."
+   },
+   {
+    "id": "TH10_B20_PX2",
+    "nhan_dinh": "Hàm rên mười tạo dãy gồm cả số mười ở cuối.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, rên dừng trước giá trị cuối, không gồm mười."
+   },
+   {
+    "id": "TH10_B20_PX3",
+    "nhan_dinh": "Biến chạy nhận lần lượt từng giá trị trong dãy của vòng lặp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chuẩn rồi, mỗi vòng biến chạy nhận một giá trị mới."
+   },
+   {
+    "id": "TH10_B20_PX4",
+    "nhan_dinh": "Biến tổng nên khởi tạo lại bằng không ở đầu mỗi vòng lặp.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Không đâu, khởi tạo lại mỗi vòng thì tổng sai hết."
+   },
+   {
+    "id": "TH10_B20_PX5",
+    "nhan_dinh": "Bước nhảy của hàm rên có thể là số âm để đếm ngược.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng ý rồi, bước nhảy âm cho dãy giảm dần nhé em."
+   },
+   {
+    "id": "TH10_B20_PX6",
+    "nhan_dinh": "Khối lệnh của vòng pho không cần thụt lề vẫn chạy đúng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Chưa đâu, không thụt lề máy không nhận khối lệnh lặp."
+   }
+  ]
+ }
+}
