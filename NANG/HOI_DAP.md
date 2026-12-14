@@ -16632,3 +16632,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B11 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (Gió đã phụ trọn DL10 B11–B20, B21–B40 trọn đợt 77). Tiến độ đội: tổng hoàn chỉnh 740/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B11 — ca canh 21:02 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 20:42 ngày 14/12/2026 (Nắng LS11_B09 ĐẠT trọn 110/172 làm tiếp LS11_B10, đội hoàn chỉnh 731/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B10 ĐẠT trọn 111/172 (ca 21:12), đội 740/848, dặn làm tiếp LS11_B11, bỏ qua DL10_B11–B40 đã chuyển Gió phụ. Nắng đối chiếu SGK Lịch sử 11 trang 64–68 (Bài 10 Cuộc cải cách của Lê Thánh Tông (thế kỉ XV): Hình 1 chân dung trang 64, Ngô Sỹ Liên; 1 bối cảnh trang 64–65, Lệ Chi Viên, năm đạo; 2a hành chính trang 65, Lục Bộ/Lục Tự/Lục Khoa, 12 thừa tuyên 1466, Quảng Nam thứ 13 năm 1471; Hình 2 lược đồ trang 66; 2b pháp luật trang 66–67, Luật Hồng Đức 1483 722 điều, Tư liệu 1 Điều 322, 596; 2c quân đội trang 67 cấm binh/ngoại binh; 2d kinh tế lộc điền/quân điền; 2e văn hoá giáo dục, 12 khoa thi Hội hơn 500 tiến sĩ; 3 kết quả ý nghĩa trang 68, Tư liệu 2; Luyện tập và vận dụng trang 68), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 92 từ, mọi lời giải thích 101–126 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B11_hoi_dap_chuyen_sau.json` 21.932 byte, MD5 52f0e5bf586d69d797df9c9e0bf8c03b.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b11-1412` (id 481761258), ZIP `HGS-NANG_LS11_B11_1412_NANG.zip` 2.022.949 byte, MD5 a04e7b81765fcf032c0a101d5ad99079; pack MP3 2.145.453 byte, 536,26 giây, MD5 ed9ebb673e5fbdc127fcc135cc3bcf29; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 21.932 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b11-1412/HGS-NANG_LS11_B11_1412_NANG.zip
+- Tiến độ lô Nắng: 111/172 bài đã ĐẠT trọn, LS11_B11 đã nộp trọn chờ nghiệm thu (112/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B12).
+
+— Nắng, ca canh 21:02 ngày 14/12/2026
