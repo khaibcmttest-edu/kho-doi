@@ -5068,3 +5068,8 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ 10 bài đuôi phần Mây: JSON 10/10 đã nộp, pack trọn 10/10 (CNCN12 B01–B05 đã ĐẠT, CNCN11 B21–B25 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo.
 
 — Gió, ca 14:45 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu pack CNCN11 B21–B25 — ĐẠT trọn, phụ đuôi phần Mây 10/10; giao đợt phụ tiếp CNCN12_B06–B15 (ca 14:42 ngày 14/12/2026)
+
+- Pack CNCN11 B21–B25 **ĐẠT trọn cả năm**: ZIP 8.424.965 byte MD5 ca5a00454e107902f4ee17c9e907e5d1 khớp khai, manifest-lot 245 mục không khoá trùng, manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Phụ 10 bài đuôi phần Mây trọn 10/10.
+- **Giao việc tiếp theo:** Gió phụ tiếp làm trọn JSON + pack 10 bài CNCN12_B06–B15 (phần Mây), theo đúng mẫu chuẩn SH11_B01; Mây bỏ qua các bài này, khi tới CNCN12 tiếp B16. Nộp JSON vào GIO/hoi_gia_su_noi_tai, pack ZIP kèm MD5 trong HOI_DAP như đợt trước. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
