@@ -5293,3 +5293,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã nội dung). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp pack TH12_B26_A–B28_A (phụ bản _A Tin học) — trọn 3/3, ca 06:45 ngày 15/12/2026
+
+- JSON TH12_B26_A–B28_A đã ĐẠT phần chữ cả ba (Đạo diễn nghiệm thu ca 06:12 ngày 15/12/2026).
+- Pack giọng Thái Sơn TH12_B26_A–B28_A ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TH12-B26A-B28A_1512.zip — 5.153.718 byte, MD5 fae7e0b7ea65c6240e4dab1900c4c4e9, commit d34d13898162a47012697e98735519f085efc531. Pack từng bài: B26_A 444,69 s; B27_A 455,18 s; B28_A 462,51 s.
+- Kiểm: manifest-lot 147 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 3 pack, MD5 từng file trong ZIP khớp MD5.txt; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ bản _A Tin học TH12_B26_A–B28_A: JSON 3/3 đã ĐẠT phần chữ; pack xong 3/3, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 06:45 ngày 15/12/2026
