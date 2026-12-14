@@ -8305,3 +8305,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp **TH11_B18_A–TH11_B24_A** theo giao bản _A. Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã nội dung — xem HOI_DAP Nắng). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Mây nộp TH11_B18_A — bản _A KHMT 2/8 (TH11_B17_A–B24_A), chờ nghiệm thu (ca 06:19 ngày 15/12/2026)
+
+- Bài 18: Thực hành dữ liệu mảng một chiều và hai chiều (SGK Tin học 11 định hướng Khoa học máy tính KNTT tr.86–88). JSON: `MAY/hoi_gia_su_noi_tai/TH11_B18_A_hoi_dap_chuyen_sau.json` — 12.882 byte, MD5 9abade7137d13ab81dac19fada35e125, commit 5e04c67a. Cấu trúc: 8 thẻ, 4 mục Nhiệm vụ 1 nhập điểm/thống kê qldiem.py/Nhiệm vụ 2 nhập cả lớp/thống kê cả lớp, mổ xẻ chương trình qldiem_ca_lop.py tr.87–88, marks float split dấu cách từ hai đầu điểm, total/Min/Max marks[0], len, names/marks_all append range n, max_avg/index_max_avg/Min marks_all[0][0], avg từng hàng, 3 bẫy, 2 liên hệ, 6 PX, lời 46–53 từ, tóm tắt 50 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b18-a/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B18-A_MAY.zip — 1.153.643 byte, MD5 31eb1bc6196262bba57faf23293ccb03; pack 1.221.453 byte, MD5 848576ea233f9d2818ccf903db515727, 305,27 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 19,63 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B19_A–B24_A theo giao bản _A.
+
+— Mây, 15/12/2026
