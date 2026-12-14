@@ -16923,3 +16923,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 126/172 bài đã ĐẠT trọn (LS11_B14 làm lại đã tính ĐẠT, LS11_B13 cũ bị trừ), LS11_B13 làm lại đã nộp trọn chờ nghiệm thu. Ca tới Nắng phụ tiếp TH11_B25_A–TH11_B31_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 06:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B13 làm lại — ĐẠT trọn + rà dây chuyền LS11_B06–B12 lệch mã, giao làm lại (ca 06:12 ngày 15/12/2026)
+
+- LS11_B13 **ĐẠT trọn** (53/53). JSON 21.858 byte MD5 a019882eee7686233eea049e8fc495b8 + ZIP Release 2.059.377 byte MD5 52f97b3b236cbb2b8151ac289f8a3a0f + pack 2.185.101 byte MD5 e0f918cc7302588e82d27336465745ab khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Đạo diễn rà tiếp dây chuyền lệch mã theo ghi chú của Nắng, đối chiếu phân công 848: LS11_B06 trên kho chứa nội dung B07 (Quá trình xâm lược... Đông Nam Á), B07 chứa B08, B08 chứa B09, B09 chứa B10, B10 chứa B11 (Hồ Quý Ly), B11 chứa B12 (Lê Thánh Tông), B12 chứa B13 (Minh Mạng). Bài đúng LS11_B06 Thực hành Chủ đề 2 chưa có nội dung ở mã nào. Vậy trừ lại 7 bài LS11_B06–B12 trong tổng đội.
+- **Giao việc tiếp:** Nắng làm trọn lại **LS11_B06–LS11_B12** đúng bài theo phân công (B06 Thực hành Chủ đề 2 làm mới; B07–B12 nội dung đã có ở mã liền trước, sửa ma_bai + id phản xạ đúng mã, dựng lại pack whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), xong phụ bản _A **TH11_B25_A–TH11_B27_A** (Sao phụ TH11_B28_A–B31_A, không làm trùng); vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 829/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
