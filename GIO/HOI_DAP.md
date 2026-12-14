@@ -5232,3 +5232,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - **Giao việc tiếp:** Gió phụ tiếp đuôi phần Nắng — làm trọn JSON + pack 10 bài DL10_B01–B10 theo đúng mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn), nộp JSON vào GIO/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Nắng bỏ qua toàn bộ DL10_B01–B40 không làm trùng. Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp JSON 10/10 + pack DL10 B01–B05 (phụ đuôi phần Nắng) — ca 02:35 ngày 15/12/2026
+
+- JSON DL10_B01–B10 đã nộp đủ 10/10 vào GIO/hoi_gia_su_noi_tai/ (validate OK 10/10, mỗi bài 49 trường; commit B01 c50eda67, B02 66e808d6, B03 9e70c837, B04 b0d38b84, B05 270cb00d, B06 95796ade, B07 96b2e7fe, B08 892b391d, B09 58d784dc, B10 e90293bf).
+- Pack giọng Thái Sơn DL10 B01–B05 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_DL10-B01-B05_1412.zip — 8.994.524 byte, MD5 b2065d0b068fb8d0ede47e8b339877ed, commit 8f6027558c4af455ec425516288c5233dc92019f. Pack từng bài: B01 460,85 s; B02 445,06 s; B03 525,33 s; B04 473,13 s; B05 470,38 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Nắng DL10_B01–B10: JSON 10/10 đã nộp; pack xong 5/10 (DL10 B01–B05), đang sinh tiếp DL10 B06–B10. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 02:35 ngày 15/12/2026
