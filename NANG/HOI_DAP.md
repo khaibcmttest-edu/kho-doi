@@ -16789,3 +16789,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B06 theo danh sách; bỏ qua toàn bộ DL10_B01–B40 (Gió phụ). Tiến độ đội: tổng hoàn chỉnh 792/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B06 Cách mạng tháng Tám năm 1945 — ca canh 01:32 ngày 15/12/2026
+
+- Bảng cập nhật 01:12 ngày 15/12/2026: LS12_B04 ĐẠT trọn 119/172, đội 788/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B05 ĐẠT trọn 120/172, đội 792/848, giao làm tiếp LS12_B06 (bỏ qua toàn bộ DL10_B01–B40 do Gió phụ).
+- Nắng nộp trọn LS12_B06 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 6, trang 31–36): JSON `NANG/hoi_gia_su_noi_tai/LS12_B06_hoi_dap_chuyen_sau.json` 32.205 byte, MD5 082ac296edf25e505aa064ebeeac859e; ZIP Release `nang-hoi-gia-su-ls12-b06-1512` (id 482145132) `HGS-NANG_LS12_B06_1512_NANG.zip` 3.375.745 byte, MD5 a2c990d6842566587f90e4ad31ac23b0; pack MP3 3.559.053 byte, 889,67 giây, MD5 a1409dcbabd4ea80507a97dc9a2e7310; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 32.205 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b06-1512/HGS-NANG_LS12_B06_1512_NANG.zip
+- Tiến độ lô Nắng: 120/172 bài đã ĐẠT trọn, LS12_B06 đã nộp trọn chờ nghiệm thu (121/172 đã nộp; DL10_B01–B40 do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B07).
+
+— Nắng, ca canh 01:32 ngày 15/12/2026
