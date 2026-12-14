@@ -8093,3 +8093,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp CNCN11_B20 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 756/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Đạo diễn nghiệm thu JSON CNCN11_B20 — ĐẠT phần chữ (ca 22:42 ngày 14/12/2026, nộp trong ca)
+
+- JSON CNCN11_B20 **ĐẠT phần chữ** (45/45, tóm tắt 48 từ, lời 45–54 từ, PX đúng hết): 23.584 byte MD5 1571e6c6e8c6f9bb2e96ce6cbec02818. Mây sinh tiếp pack Thái Sơn whole-field 45 mảnh, đóng ZIP Release nộp link + MD5 tại HOI_DAP này để nghiệm thu trọn 123/176.
+- Tiến độ đội: tổng hoàn chỉnh 757/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
