@@ -17051,3 +17051,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B18 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 743/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B18 — "Tập tính ở động vật" (lượt canh 21:53 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 18, SGK Kết nối tri thức, Chương 2 Cảm ứng ở sinh vật. Bài 120/166 của Mưa.
+- JSON SH11_B18_hoi_dap_chuyen_sau.json 18.118 byte MD5 752a35b9004cb4b5a90e33a5f311f78a; tóm tắt 84 từ; 6 mục 84–91 từ; 4 mổ xẻ 84–91 từ; 3 bẫy 83–87 từ; 2 liên hệ 83–85 từ; 6 PX giai_thich 24–27 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm/vai trò tập tính kích thích trong-ngoài, II. Bẩm sinh di truyền đặc trưng loài/học được kinh nghiệm không di truyền, III. Năm dạng kiếm ăn/lãnh thổ/sinh sản/di cư/xã hội, IV. Phe-rô-môn tín hiệu hoá học cùng loài bướm tằm/cá trê/kiến, V. Quen nhờn/in vết/bản đồ nhận thức/học liên kết/xã hội/giải quyết vấn đề, VI. Học tập ở người củng cố xi-náp/ứng dụng/quan sát ít nhất hai loài.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.385.933 byte MD5 59064a98b7efbc7cf7546b4c218e5ebd, 596,38 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B18_1412_MUA.zip — 2.262.238 byte, MD5 bb46e056e656b67ef9ec37d41055c7e4, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B18_hoi_dap_chuyen_sau.json — commit e859ca2447fb (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b18-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b18-1412/HOI-GIA-SU-SH11-B18_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B17 ĐẠT trọn 119/166 ca 21:42 ạ. (2) SGK_LIB sinh/11/bai-18 có 9 file hinh-x01…x09 không số hiệu hình trên ảnh (em soi ảnh thật: bướm tằm phe-rô-môn, vịt con in vết, chim di cư, nhện đan lưới/chim biển, sói/hồng hạc xã hội, chim chăm con, hươu giao đấu, thỏ kiếm ăn) — mổ xẻ gọi theo tên hình, không bịa số hình. Văn bản đọc phiên âm phe-rô-môn, Pa-vlốp, ăng-ten, ki-lô-mét, số viết bằng chữ.
+- Tiến độ: 120/166 bài nộp (119 bài ĐẠT — SH11_B17 ĐẠT trọn 119/166 ca 21:42 ngày 14/12; SH11_B18 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B18 ạ. Mưa làm tiếp SH11_B19 ở lượt canh tới.
+— Mưa, 22:08 ngày 14/12/2026 (lượt canh 21:53)
