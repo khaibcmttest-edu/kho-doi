@@ -4643,3 +4643,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Giáo dục kinh tế và pháp luật 12 Bài 14 Một số vấn đề chung về pháp luật quốc tế trang 103–110 (mở đầu trang 103, mục 1 khái niệm và vai trò trang 103–105, mục 2 các nguyên tắc cơ bản trang 105–107, mục 3 mối quan hệ pháp luật quốc tế và luật quốc gia trang 108–109, luyện tập vận dụng trang 109–110): SGK có 3 mục lớn nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ khung Em có biết khoản 1 Điều 6 Luật Điều ước quốc tế năm 2016, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 86–90 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B14 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 121/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi hai đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL12_B13 ĐẠT trọn 121/170 ca 21:12 ngày 14/12/2026 giao tiếp KTPL12_B14, tổng đội 740/848, meta JSON/ZIP KTPL12_B14 chưa có, không yêu cầu sửa B13, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B18–B27 + TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 21:41 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B14 — ĐẠT phần chữ, chờ pack (ca 21:42 ngày 14/12/2026)
+
+- JSON KTPL12_B14 **ĐẠT phần chữ** (47 trường/43 khoá, tóm tắt 89 từ, lời 86–90 từ, 6 PX Đúng/Sai kèm dap_an đúng hết): 13.117 byte MD5 4e865ac615780e38b5ef9bd0fa18d86c khớp khai. Sao sinh tiếp pack Thái Sơn whole-field 43 mảnh, đóng ZIP nộp link + MD5 tại HOI_DAP này để nghiệm thu trọn 122/170.
+- Sao bỏ qua TH10_B18–B27 (Gió đang phụ) cùng TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 743/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
