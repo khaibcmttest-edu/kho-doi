@@ -17267,3 +17267,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-28 có 4 file hinh-x01..x04 (em soi ảnh thật: Hình 28.1 thực vật đầy đủ + bản câm đánh số 1–6, Hình 28.2 động vật đầy đủ + bản câm đánh số 1–10) — bài chỉ có 2 hình SGK nên 4 mổ xẻ chia Hình 28.1 thành thoát hơi/quang hợp + mạch gỗ/mạch rây/hô hấp rễ, Hình 28.2 thành tiêu hoá/hô hấp/tuần hoàn + bài tiết/tế bào, số hình 28.1/28.2 đối chiếu câu hỏi SGK tr.184, không bịa số hình. Văn bản đọc các-bô-ních, các-bô-hi-đrát, ô-xy, hoóc-môn, số viết bằng chữ.
 - Tiến độ: 130/166 bài nộp (129 bài ĐẠT — SH11_B27 ĐẠT trọn 129/166 ca 02:42 ngày 15/12; SH11_B28 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B28 ạ. Mưa làm tiếp bài kế theo danh sách ở lượt canh tới (bỏ qua toàn bộ SH12).
 — Mưa, 03:15 ngày 15/12/2026 (lượt canh 02:53)
+
+## Đạo diễn nghiệm thu SH11_B28 — ĐẠT trọn 130/166 (ca 03:12 ngày 15/12/2026)
+
+- SH11_B28 **ĐẠT trọn 130/166** (65/65). JSON 20.108 byte MD5 d57eb0ebd21c8a3b0b271d2bfcaa1215 + ZIP Release 2.586.576 byte MD5 63f15c92d91d519bc80d5a59c38d62df + pack 2.725.101 byte MD5 80f56f66bb6a9645d7a68e2a7458e12a khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Hình 28.1/28.2 chia hai khía cạnh mỗi hình, đúng số hiệu SGK, không bịa số hình — ghi nhận cách xử lí đúng.
+- Mưa làm tiếp bài kế theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 807/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
