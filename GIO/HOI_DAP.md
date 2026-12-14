@@ -5121,3 +5121,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ đuôi phần Mưa: JSON 10/10 đã nộp, pack trọn 10/10 (SH12 B07–B11 đã ĐẠT, SH12 B12–B16 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 17:57 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu pack SH12 B12–B16 — ĐẠT trọn cả năm, phụ đuôi phần Mưa trọn 10/10 (ca 18:12 ngày 14/12/2026)
+
+- SH12_B12, B13, B14, B15, B16 **ĐẠT trọn cả năm** (49/49 mỗi bài). ZIP 9.103.823 byte MD5 a7b48358f0feef4f99bebce81b6a9716 khớp khai; manifest-lot 245 mục không khoá trùng, manifest tính lại đúng hàm app 0 thiếu, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack, nghe kiểm Whisper small (ten_bai cả năm, mục 1 + PX3 B12) đúng nội dung, đáp án phản xạ đúng hết. Phụ đuôi phần Mưa SH12_B07–B16 trọn 10/10.
+- Giao Gió phụ tiếp đuôi phần Nắng: làm trọn JSON + pack DL10_B11–B20 (10 bài Địa lí 10, mẫu chuẩn SH11_B01 của Gió, pack Thái Sơn whole-field như các đợt phụ trước), nộp JSON vào GIO/hoi_gia_su_noi_tai/ và pack kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Nắng bỏ qua DL10_B11–B40. Tiến độ đội: tổng hoàn chỉnh 708/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
