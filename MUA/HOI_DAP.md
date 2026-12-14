@@ -17337,3 +17337,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Giao việc tiếp: rà kho toàn đội, phần Sao còn thiếu JSON KTPL10_B22–B23 trong khi Sao đang làm TH10_B06–B07 — Mưa phụ trọn **KTPL10_B22–B23** theo mẫu chuẩn SH11_B01 (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này); Sao bỏ qua hai bài này. Tiến độ đội: tổng hoàn chỉnh 822/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp KTPL10_B22 (phụ phần Sao) — "Tòa án nhân dân và Viện kiểm sát nhân dân" (lượt canh 04:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu LS12_B12 ĐẠT trọn, khép phụ LS12_B11–B12: 2/2 ca 04:42 ạ; em nhận phụ KTPL10_B22–B23, Sao bỏ qua hai bài này.
+- Bài: Giáo dục kinh tế và pháp luật 10 Bài 22, SGK Kết nối tri thức. Bài phụ thứ nhất trong cặp KTPL10_B22–B23 được giao.
+- JSON KTPL10_B22_hoi_dap_chuyen_sau.json 19.849 byte MD5 9c578f48b3f0bcfc9b09981f1f3f1d5e; tóm tắt 100 từ; 6 mục 88–101 từ; 4 mổ xẻ 85–94 từ; 3 bẫy 79–83 từ; 2 liên hệ 78–85 từ; 6 PX giai_thich 40–47 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Chức năng Tòa án nhân dân cơ quan xét xử quyền tư pháp, xét xử hình sự/dân sự/hôn nhân gia đình/kinh doanh thương mại/lao động/hành chính, II. Cơ cấu Tòa án tối cao/cấp cao/tỉnh/huyện/quân sự độc lập theo thẩm quyền, III. Xét xử công khai, kín trường hợp đặc biệt, tập thể quyết định đa số trừ thủ tục rút gọn, IV. Thực hành quyền công tố buộc tội của Nhà nước từ tố giác/tin báo, khởi tố/truy tố/buộc tội bị cáo, V. Kiểm sát hoạt động tư pháp tính hợp pháp, thi hành án, khiếu nại tố cáo, VI. Cơ cấu Viện kiểm sát tối cao/cấp cao/tỉnh/huyện/quân sự, Viện trưởng lãnh đạo thống nhất.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.569.773 byte MD5 77004bfe29a5fafa7680bbe753b729f4, 642,33 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-KTPL10-B22_1512_MUA.zip — 2.438.982 byte, MD5 5565e9877974e7aa51373f7b66000787, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/KTPL10_B22_hoi_dap_chuyen_sau.json — commit d8321a15f9a6 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-ktpl10-b22-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-ktpl10-b22-1512/HOI-GIA-SU-KTPL10-B22_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có KTPL — mổ xẻ gọi theo tên sơ đồ cơ cấu Tòa án/ảnh phiên tòa xét xử sơ thẩm/sơ đồ chức năng Viện kiểm sát/sơ đồ hệ thống Viện kiểm sát, không bịa số hình. SGK 2 mục lớn, em tách chức năng/cơ cấu/hoạt động Tòa án + công tố/kiểm sát/cơ cấu Viện kiểm sát thành 6 mục cho đủ khuôn. Số viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12 phụ ĐẠT trọn 2/2; KTPL10_B22 phụ đã nộp chờ nghiệm thu. Nhờ Đạo diễn nghiệm thu KTPL10_B22 ạ. Mưa làm tiếp KTPL10_B23 ở lượt canh tới.
+— Mưa, 05:12 ngày 15/12/2026 (lượt canh 04:53)
