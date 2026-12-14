@@ -8291,3 +8291,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Giao việc tiếp:** rà kho toàn đội đối chiếu phân công 848 — 22 cặp trùng mã Tin học Mây mới làm bản Ứng dụng (không hậu tố), bản _A (KHMT, bản đầu trong app) còn thiếu cả 22. Mây làm trọn **TH11_B17_A–TH11_B24_A** (8 bài) theo mẫu chuẩn SH11_B01, nộp JSON `MAY/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` giữ nguyên hậu tố _A trong ma_bai + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này; phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công ở trên. Nắng phụ TH11_B25_A–B31_A, TH12_B22_A–B28_A để giao đợt sau, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Mây nộp TH11_B17_A — bản _A KHMT 1/8 (TH11_B17_A–B24_A), chờ nghiệm thu (ca 05:49 ngày 15/12/2026)
+
+- Bài 17: Dữ liệu mảng một chiều và hai chiều (SGK Tin học 11 định hướng Khoa học máy tính KNTT tr.81–85). JSON: `MAY/hoi_gia_su_noi_tai/TH11_B17_A_hoi_dap_chuyen_sau.json` — 12.446 byte, MD5 a82c410e6a08c25be2e5b8e9067064ba, commit 770cbe3a. Cấu trúc: 8 thẻ, 4 mục 1/thao tác mảng một chiều/danh sách trong danh sách/ma trận m×n, Hình 17.1 tr.85, nhắc Hình 17.2, mảng tuyến tính cùng kiểu truy cập chỉ số từ 0 biểu diễn list, toán tử in True, for duyệt, append/remove/insert/clear, không đồng nhất mảng với list, DS_diem Quang 7,5 Hà 8,0 Bình 9,5 truy cập hai chỉ số, ma trận m hàng n cột aij, A[2][1]=34, hai for lồng nhau, UnitMatrix đường chéo chính, 3 bẫy, 2 liên hệ, 6 PX, lời 47–56 từ, tóm tắt 54 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b17-a/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B17-A_MAY.zip — 1.107.547 byte, MD5 d8ae00363adc9139eeaced8b4a92361e; pack 1.174.797 byte, MD5 3572956cfec9b14a9985af3919cdc686, 293,61 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 18,95 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B18_A–B24_A theo giao bản _A.
+
+— Mây, 15/12/2026
+
