@@ -1,0 +1,225 @@
+{
+ "ma_bai": "DL10_B17",
+ "ten_bai": "Bài 17: Vỏ địa lí, quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+ "tom_tat_sgk": "Thầy chốt nhé. Vỏ địa lí là lớp vỏ của Trái Đất gồm khí quyển, thạch quyển, thuỷ quyển và sinh quyển xâm nhập, tác động lẫn nhau tạo thành thể tổng hợp tự nhiên thống nhất và hoàn chỉnh, dày khoảng ba mươi đến ba mươi lăm ki lô mét. Trong vỏ địa lí, các thành phần không tồn tại độc lập, một thành phần thay đổi sẽ kéo theo sự thay đổi của các thành phần còn lại và toàn bộ lãnh thổ.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 1. Vỏ địa lí: khái niệm",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 1. Vỏ địa lí: khái niệm trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 2. Vỏ địa lí: giới hạn và phân biệt với vỏ Trái Đất",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 2. Vỏ địa lí: giới hạn và phân biệt với vỏ Trái Đất trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 3. Quy luật thống nhất và hoàn chỉnh: khái niệm và nguyên nhân",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 3. Quy luật thống nhất và hoàn chỉnh: khái niệm và nguyên nhân trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 4. Quy luật thống nhất và hoàn chỉnh: biểu hiện và ý nghĩa thực tiễn",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 4. Quy luật thống nhất và hoàn chỉnh: biểu hiện và ý nghĩa thực tiễn trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 17.1. Sơ đồ lớp vỏ địa lí của Trái Đất",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 17.1. Sơ đồ lớp vỏ địa lí của Trái Đất trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 17.2. Thực vật xuất hiện ở một phần hoang mạc A-ta-ca-ma khi có mưa",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 17.2. Thực vật xuất hiện ở một phần hoang mạc A-ta-ca-ma khi có mưa trong bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức vỏ địa lí và quy luật thống nhất và hoàn chỉnh của vỏ địa lí vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Vỏ địa lí: khái niệm",
+    "loi_giai_thich_thai_son": "Vỏ địa lí là lớp vỏ của Trái Đất bao gồm các lớp vỏ thành phần là khí quyển, thạch quyển, thuỷ quyển và sinh quyển xâm nhập và tác động lẫn nhau, tạo nên thể tổng hợp tự nhiên thống nhất và hoàn chỉnh. Đây là đối tượng nghiên cứu của địa lí tự nhiên, bộ phận phức tạp nhất của Trái Đất về vật chất và cấu trúc. Em nhớ đủ bốn thành phần và mối quan hệ xâm nhập, tác động lẫn nhau giữa chúng.",
+    "tu_khoa_mo_rong": [
+     "khái niệm vỏ địa lí bốn thành phần",
+     "khí quyển thạch quyển thuỷ quyển sinh quyển",
+     "xâm nhập tác động lẫn nhau thống nhất"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "2. Vỏ địa lí: giới hạn và phân biệt với vỏ Trái Đất",
+    "loi_giai_thich_thai_son": "Vỏ địa lí gồm toàn bộ thuỷ quyển, sinh quyển, bộ phận phía trên của thạch quyển cùng phần khí quyển bên dưới lớp ô dôn, chiều dày khoảng ba mươi đến ba mươi lăm ki lô mét. Vỏ Trái Đất là lớp vỏ cứng gồm đất, vỏ phong hoá, tầng trầm tích, tầng granit và tầng badan, mỏng hơn ở đại dương, dày hơn ở lục địa. Vỏ địa lí rộng hơn vỏ Trái Đất vì còn gồm cả khí quyển, thuỷ quyển, sinh quyển.",
+    "tu_khoa_mo_rong": [
+     "giới hạn vỏ địa lí dưới lớp ô dôn",
+     "chiều dày ba mươi đến ba mươi lăm ki lô mét",
+     "phân biệt vỏ địa lí và vỏ Trái Đất"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "3. Quy luật thống nhất và hoàn chỉnh: khái niệm và nguyên nhân",
+    "loi_giai_thich_thai_son": "Quy luật thống nhất và hoàn chỉnh của vỏ địa lí là quy luật về mối quan hệ quy định lẫn nhau giữa các thành phần và mỗi bộ phận lãnh thổ trong vỏ địa lí. Nguyên nhân là mọi thành phần không tồn tại, phát triển độc lập mà luôn tác động, trao đổi vật chất và năng lượng với nhau, tạo nên thể thống nhất và hoàn chỉnh. Nhờ trao đổi ấy, vỏ địa lí vận hành như một hệ thống sống động, gắn kết chặt chẽ.",
+    "tu_khoa_mo_rong": [
+     "khái niệm quy luật thống nhất hoàn chỉnh",
+     "mối quan hệ quy định lẫn nhau thành phần",
+     "trao đổi vật chất và năng lượng"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "4. Quy luật thống nhất và hoàn chỉnh: biểu hiện và ý nghĩa thực tiễn",
+    "loi_giai_thich_thai_son": "Biểu hiện của quy luật là bất cứ lãnh thổ nào cũng gồm nhiều thành phần tác động, phụ thuộc lẫn nhau, một thành phần thay đổi sẽ dẫn tới sự thay đổi của các thành phần còn lại và toàn bộ lãnh thổ. Nhờ tính thống nhất ấy, con người có thể dự báo trước thay đổi khi sử dụng tự nhiên. Trước khi khai thác, phải nghiên cứu tỉ mỉ lãnh thổ, cải tạo tự nhiên hợp lí.",
+    "tu_khoa_mo_rong": [
+     "biểu hiện một thành phần thay đổi kéo theo",
+     "ý nghĩa dự báo thay đổi tự nhiên",
+     "nghiên cứu tỉ mỉ trước khi khai thác"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 17.1. Sơ đồ lớp vỏ địa lí của Trái Đất",
+    "loi_giai_thich_thai_son": "Hình 17.1 vẽ mặt cắt từ đại dương lên lục địa, phía trên là tầng đối lưu, tầng bình lưu và lớp ô dôn, phía dưới là đất và vỏ phong hoá, tầng trầm tích, tầng granit, tầng badan, rồi lớp manti. Hai móc ngoặc hai bên cho thấy vỏ địa lí ở đại dương và ở lục địa đều nằm trong khoảng từ dưới lớp ô dôn xuống phần trên thạch quyển, hẹp hơn nhiều so với vỏ Trái Đất ở lục địa.",
+    "tu_khoa_mo_rong": [
+     "hình 17.1 sơ đồ lớp vỏ địa lí",
+     "tầng đối lưu bình lưu lớp ô dôn",
+     "vỏ địa lí hẹp hơn vỏ Trái Đất"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 17.2. Thực vật xuất hiện ở một phần hoang mạc A-ta-ca-ma khi có mưa",
+    "loi_giai_thich_thai_son": "Hình 17.2 chụp một phần hoang mạc A ta ca ma phủ đầy hoa tím khi có mưa. A ta ca ma vốn khô cằn nhất thế giới do dòng biển lạnh Pê ru, nhưng cứ khoảng tám đến mười hai năm, dòng biển nóng tiến sâu xuống phía nam gây mưa rào. Mưa làm thực vật, sâu bọ xuất hiện, lòng cạn thành dòng sông khoảng bốn tháng, rồi mọi thứ lại khô cằn. Một thành phần nước thay đổi kéo theo cả lãnh thổ đổi thay.",
+    "tu_khoa_mo_rong": [
+     "hình 17.2 hoang mạc A ta ca ma có mưa",
+     "dòng biển lạnh Pê ru dòng biển nóng",
+     "nước thay đổi kéo theo thực vật sâu bọ"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là đồng nhất vỏ địa lí với vỏ Trái Đất. Vỏ Trái Đất chỉ là lớp vỏ cứng gồm trầm tích, granit, badan, còn vỏ địa lí gồm thêm khí quyển dưới lớp ô dôn, toàn bộ thuỷ quyển và sinh quyển. Đề hỏi phân biệt hai khái niệm này rất thường xuyên. Em nhớ vỏ địa lí là thể tổng hợp của bốn thành phần xâm nhập lẫn nhau, không phải chỉ là phần đá cứng dưới chân chúng ta.",
+    "tu_khoa_mo_rong": [
+     "bẫy đồng nhất vỏ địa lí vỏ Trái Đất",
+     "vỏ Trái Đất chỉ là lớp vỏ cứng",
+     "vỏ địa lí gồm bốn thành phần"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là nói vỏ địa lí gồm toàn bộ khí quyển và toàn bộ thạch quyển. Đúng ra khí quyển chỉ lấy phần bên dưới lớp ô dôn, thạch quyển chỉ lấy bộ phận phía trên, còn thuỷ quyển và sinh quyển mới lấy toàn bộ. Chiều dày vỏ địa lí khoảng ba mươi đến ba mươi lăm ki lô mét. Nhớ sai giới hạn này, em sẽ mất điểm ở câu hỏi trực tiếp về phạm vi của vỏ địa lí.",
+    "tu_khoa_mo_rong": [
+     "bẫy giới hạn vỏ địa lí toàn bộ khí quyển",
+     "khí quyển dưới ô dôn thạch quyển phần trên",
+     "thuỷ quyển sinh quyển lấy toàn bộ"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là cho rằng các thành phần tự nhiên tồn tại độc lập, thay đổi thành phần này không ảnh hưởng thành phần khác. Quy luật thống nhất và hoàn chỉnh khẳng định ngược lại: khí hậu, nước, đất, sinh vật, địa hình luôn tác động, quy định lẫn nhau. Chặt phá rừng đầu nguồn làm đất xói mòn, sông cạn lũ lớn là ví dụ điển hình. Khi phân tích, em phải chỉ ra chuỗi tác động dây chuyền giữa các thành phần.",
+    "tu_khoa_mo_rong": [
+     "bẫy thành phần tự nhiên tồn tại độc lập",
+     "tác động dây chuyền khí hậu nước đất sinh vật",
+     "chặt rừng đầu nguồn xói mòn lũ lụt"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Vĩnh Long, nếu thượng nguồn sông Mê Kông thay đổi dòng chảy hoặc phù sa giảm, nước sông Tiền, sông Hậu sẽ đổi theo, kéo theo đất vườn, cây ăn trái, nguồn cá tôm và đời sống người dân cùng biến động. Đó là quy luật thống nhất và hoàn chỉnh ngay trên quê em. Vì vậy khi làm đê, đào kênh hay chuyển đổi cây trồng, phải tính tác động tới nước, đất, sinh vật và sinh kế xung quanh.",
+    "tu_khoa_mo_rong": [
+     "Vĩnh Long sông Mê Kông phù sa thay đổi",
+     "nước đất cây ăn trái cá tôm biến động",
+     "tính tác động dây chuyền khi làm đê kênh"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Hiện tượng nóng lên toàn cầu cũng minh hoạ rõ quy luật này: nhiệt độ khí quyển tăng làm băng tan, mực nước biển dâng, xâm nhập mặn sâu vào Đồng bằng sông Cửu Long, đất nông nghiệp và sinh vật đều bị ảnh hưởng. Chỉ một thành phần khí hậu thay đổi đã kéo theo thuỷ quyển, thạch quyển, sinh quyển cùng đổi thay. Hiểu quy luật giúp em dự báo và thích ứng sớm với biến đổi khí hậu.",
+    "tu_khoa_mo_rong": [
+     "nóng lên toàn cầu băng tan nước biển dâng",
+     "xâm nhập mặn Đồng bằng sông Cửu Long",
+     "khí hậu thay đổi kéo theo các quyển"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "DL10_B17_PX1",
+    "nhan_dinh": "Vỏ địa lí gồm khí quyển, thạch quyển, thuỷ quyển và sinh quyển xâm nhập lẫn nhau.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng rồi, đủ bốn thành phần xâm nhập, tác động lẫn nhau."
+   },
+   {
+    "id": "DL10_B17_PX2",
+    "nhan_dinh": "Vỏ địa lí và vỏ Trái Đất là hai khái niệm hoàn toàn giống nhau.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, vỏ địa lí rộng hơn vỏ Trái Đất nhiều."
+   },
+   {
+    "id": "DL10_B17_PX3",
+    "nhan_dinh": "Chiều dày của vỏ địa lí khoảng ba mươi đến ba mươi lăm ki lô mét.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chuẩn rồi, đó là giới hạn sách giáo khoa đã nêu."
+   },
+   {
+    "id": "DL10_B17_PX4",
+    "nhan_dinh": "Vỏ địa lí gồm toàn bộ khí quyển lên tới đỉnh khí quyển.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Không đâu, chỉ phần khí quyển bên dưới lớp ô dôn."
+   },
+   {
+    "id": "DL10_B17_PX5",
+    "nhan_dinh": "Một thành phần thay đổi có thể kéo theo thay đổi của toàn bộ lãnh thổ.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chính xác, đó là biểu hiện của quy luật thống nhất."
+   },
+   {
+    "id": "DL10_B17_PX6",
+    "nhan_dinh": "Các thành phần của vỏ địa lí tồn tại và phát triển hoàn toàn độc lập.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Chưa đúng, chúng luôn tác động, trao đổi với nhau."
+   }
+  ]
+ }
+}
