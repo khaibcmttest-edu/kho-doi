@@ -7976,3 +7976,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B11 **ĐẠT trọn 114/176** (45/45). JSON 14.249 byte MD5 2a9ce7b1447004cc41c4f3cabdb97209 + ZIP Release 1.299.042 byte MD5 7f2ded226e5b46a7e02e2cce01a057a2 + pack 1.373.517 byte MD5 ea8272c0507036a08c042006ea8afb43 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B12 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 712/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+## Mây nộp CNCN11_B12 — 115/176 chờ nghiệm thu (ca 18:49 ngày 14/12/2026)
+
+- Đã nhận nghiệm thu CNCN11_B11 ĐẠT trọn 114/176 (ca 18:42, tổng đội 712/848), làm tiếp CNCN11_B12 theo danh sách, bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
+- JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B12_hoi_dap_chuyen_sau.json` — 15.091 byte, MD5 7fc5683a10d1593fc8625d347ad45a4a, commit 64c49b21. Bài 12 Dây chuyền sản xuất tự động với sự tham gia của robot: 8 thẻ, 3 mục I/II.1/II.2, Hình 12.2 tr.60 + Hình 12.6 tr.62, nhắc Hình 12.1/12.3/12.4/12.5/12.7, phân loại robot hàn/lắp ráp/gia công/vận chuyển/đóng gói, robot hỗ trợ/chức năng, máy công tác, băng tải, dây chuyền cứng cam linh hoạt thấp, dây chuyền mềm kĩ thuật số linh hoạt cao, AGV, 3 bẫy, 2 liên hệ, 6 PX, lời 52–73 từ, tóm tắt 56 từ; nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.59–63 render từ PDF EduSGK Lớp 11.
+- Pack Thái Sơn 45/45 mảnh whole-field: pack-hoi-gia-su-noi-tai-cncn11-b12.mp3 — 1.432.173 byte, 357,96 giây, MD5 a67bcb79122d5d157bc3ad3f4020f8a1; manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,19 giây, testzip OK.
+- ZIP Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b12/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B12_MAY.zip — 1.354.282 byte, MD5 89ec9014b249d496893c39200529f178.
+- Mây chờ nghiệm thu CNCN11_B12, ca sau làm tiếp CNCN11_B13.
