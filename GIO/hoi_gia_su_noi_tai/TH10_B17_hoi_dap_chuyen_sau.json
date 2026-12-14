@@ -1,0 +1,225 @@
+{
+ "ma_bai": "TH10_B17",
+ "ten_bai": "Bài 17: Biến và lệnh gán",
+ "tom_tat_sgk": "Thầy chốt nhé. Biến là tên của một vùng nhớ dùng để lưu trữ giá trị, giá trị ấy thay đổi được khi chương trình chạy. Lệnh gán viết tên biến, dấu bằng, rồi giá trị hoặc biểu thức ở phía phải; pai thon tính biểu thức trước rồi mới gán kết quả cho biến. Tên biến chỉ gồm chữ cái, chữ số và dấu gạch dưới, không bắt đầu bằng chữ số, phân biệt chữ hoa chữ thường và không trùng từ khoá.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1. Biến và lệnh gán",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1. Biến và lệnh gán trong biến và lệnh gán giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2. Quy tắc đặt tên biến và từ khoá",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2. Quy tắc đặt tên biến và từ khoá trong biến và lệnh gán giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3. Kiểu dữ liệu và các phép toán",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3. Kiểu dữ liệu và các phép toán trong biến và lệnh gán giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4. Gán biểu thức và gán đồng thời nhiều biến",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 4. Gán biểu thức và gán đồng thời nhiều biến trong biến và lệnh gán giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích ví dụ gán giá trị và tính biểu thức với biến",
+    "cau_hoi_kich_hoat": "Thầy giải thích ví dụ gán giá trị và tính biểu thức với biến trong bài giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích ví dụ hoán đổi hai biến bằng gán đồng thời",
+    "cau_hoi_kich_hoat": "Thầy giải thích ví dụ hoán đổi hai biến bằng gán đồng thời trong bài giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài biến và lệnh gán",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài biến và lệnh gán là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về biến và lệnh gán",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài biến và lệnh gán."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng biến và lệnh gán vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức biến và lệnh gán vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Biến và lệnh gán",
+    "loi_giai_thich_thai_son": "Biến là tên của một vùng nhớ dùng để lưu trữ giá trị dữ liệu, giá trị đó có thể thay đổi trong quá trình thực hiện chương trình. Trong pai thon, biến được tạo ra ngay khi em thực hiện lệnh gán đầu tiên, không cần khai báo trước. Cú pháp lệnh gán gồm tên biến ở bên trái, dấu bằng ở giữa và giá trị hay biểu thức ở bên phải; máy tính phía phải trước rồi gán kết quả cho biến.",
+    "tu_khoa_mo_rong": [
+     "biến tên vùng nhớ lưu trữ giá trị",
+     "biến tạo ra khi gán lần đầu không khai báo",
+     "lệnh gán biến dấu bằng biểu thức"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "2. Quy tắc đặt tên biến và từ khoá",
+    "loi_giai_thich_thai_son": "Tên biến chỉ gồm các chữ cái tiếng Anh, các chữ số và kí tự gạch dưới, không bắt đầu bằng chữ số và phân biệt chữ hoa với chữ thường, nên hai tên khác nhau chỉ ở chữ hoa là hai biến khác nhau. Tên biến không được trùng với từ khoá của pai thon như các từ dành riêng cho cấu trúc chương trình, đặt trùng sẽ bị báo lỗi. Em nên đặt tên gợi nhớ ý nghĩa dữ liệu.",
+    "tu_khoa_mo_rong": [
+     "tên biến chữ cái chữ số gạch dưới",
+     "không bắt đầu chữ số phân biệt hoa thường",
+     "không trùng từ khoá đặt tên gợi nhớ"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "3. Kiểu dữ liệu và các phép toán",
+    "loi_giai_thich_thai_son": "Giá trị gán cho biến thuộc một kiểu dữ liệu nhất định: số nguyên đọc là in, số thực đọc là phờ lốt, xâu kí tự đọc là ét ti a và kiểu đúng sai. Pai thon tự nhận biết kiểu theo giá trị được gán, một biến có thể nhận giá trị khác kiểu ở các thời điểm khác nhau. Trên số em dùng phép cộng, trừ, nhân, chia, chia lấy nguyên, lấy dư và lũy thừa; trên xâu dùng phép nối và phép lặp.",
+    "tu_khoa_mo_rong": [
+     "kiểu số nguyên số thực xâu đúng sai",
+     "Python tự nhận kiểu theo giá trị gán",
+     "phép toán số chia nguyên lấy dư lũy thừa"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "4. Gán biểu thức và gán đồng thời nhiều biến",
+    "loi_giai_thich_thai_son": "Bên phải dấu bằng có thể là một biểu thức chứa các biến đã có giá trị, pai thon tính biểu thức rồi gán kết quả cho biến bên trái, kể cả khi biến ấy cũng xuất hiện trong biểu thức để cập nhật giá trị mới. Pai thon còn cho phép gán đồng thời nhiều giá trị cho nhiều biến trong một lệnh, rất tiện khi hoán đổi giá trị hai biến mà không cần biến trung gian. Em ghi nhớ ý này nhé.",
+    "tu_khoa_mo_rong": [
+     "gán biểu thức tính trước rồi gán kết quả",
+     "biến tự cập nhật giá trị mới",
+     "gán đồng thời hoán đổi không cần biến trung gian"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Ví dụ gán giá trị và tính biểu thức với biến",
+    "loi_giai_thich_thai_son": "Ví dụ trong bài gán cho một biến một số nguyên, rồi gán cho biến khác một biểu thức chứa biến thứ nhất, in cả hai ra màn hình để thấy kết quả. Sau đó biến thứ nhất được gán lại bằng biểu thức dùng chính nó, giá trị mới thay thế giá trị cũ. Em theo dõi từng lệnh theo thứ tự từ trên xuống sẽ thấy biến thay đổi ra sao. Em hãy tự lấy một ví dụ nhỏ để kiểm chứng nhé.",
+    "tu_khoa_mo_rong": [
+     "ví dụ gán số nguyên gán biểu thức in kết quả",
+     "biến gán lại dùng chính nó giá trị mới",
+     "theo dõi lệnh từ trên xuống biến thay đổi"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Ví dụ hoán đổi hai biến bằng gán đồng thời",
+    "loi_giai_thich_thai_son": "Ví dụ hoán đổi giá trị hai biến cho thấy chỉ một lệnh gán đồng thời, giá trị hai biến đổi chỗ cho nhau gọn gàng, không cần biến tạm như nhiều ngôn ngữ khác. Máy tính toàn bộ phía phải trước rồi mới gán lần lượt cho các biến phía trái, nên không giá trị nào bị ghi đè mất. Đây là nét tiện lợi đặc trưng của pai thon em nên nhớ. Em hãy tự lấy một ví dụ nhỏ để kiểm chứng nhé.",
+    "tu_khoa_mo_rong": [
+     "ví dụ hoán đổi hai biến gán đồng thời",
+     "không cần biến tạm gọn gàng",
+     "tính phía phải trước không ghi đè mất"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là đọc lệnh gán như đẳng thức toán học hai vế bằng nhau. Dấu bằng trong lệnh gán nghĩa là gán giá trị phía phải cho biến phía trái, nên một lệnh mà biến vừa ở hai phía vẫn hoàn toàn hợp lệ để tăng giá trị biến lên. Ngược lại, viết biểu thức ở phía trái dấu bằng là sai cú pháp, vì phía trái bắt buộc phải là tên biến nhận giá trị. Em ghi nhớ ý này nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy đọc lệnh gán như đẳng thức toán học",
+     "dấu bằng gán phải cho biến trái",
+     "phía trái bắt buộc tên biến"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là đặt tên biến bắt đầu bằng chữ số, chứa khoảng trắng hay trùng từ khoá của pai thon. Những tên như vậy bị báo lỗi cú pháp ngay khi chạy, dù phần còn lại của chương trình đúng hết. Em đặt tên bắt đầu bằng chữ cái hoặc dấu gạch dưới, chỉ dùng chữ, số, gạch dưới và tránh các từ khoá dành riêng của ngôn ngữ. Em hãy tự lấy một ví dụ nhỏ để kiểm chứng nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy tên biến bắt đầu chữ số khoảng trắng",
+     "trùng từ khoá báo lỗi cú pháp",
+     "bắt đầu chữ cái gạch dưới tránh từ khoá"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là dùng một biến chưa từng được gán giá trị trong biểu thức tính toán. Pai thon không tự cho biến giá trị mặc định, chương trình sẽ báo lỗi tên chưa được định nghĩa. Em luôn gán giá trị khởi tạo cho biến trước khi dùng, và kiểm tra lại chính tả tên biến vì chỉ khác một chữ hoa cũng thành biến khác hẳn. Em nên ghi lại ý chính này vào vở và tự luyện thêm một ví dụ nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy dùng biến chưa gán giá trị",
+     "báo lỗi tên chưa được định nghĩa",
+     "gán khởi tạo kiểm tra chính tả tên biến"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Trong chương trình tính điểm, biến lưu điểm từng môn, điểm trung bình và xếp loại, giá trị thay đổi theo từng học sinh mà công thức giữ nguyên. Biến giúp chương trình viết một lần dùng cho nhiều dữ liệu, thay số liệu đầu vào là có kết quả mới. Đây là lí do biến là khái niệm nền tảng của mọi chương trình. Khi làm bài, em cứ bình tĩnh đối chiếu từng ý với ví dụ trong sách giáo khoa nhé.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng biến lưu điểm trung bình xếp loại",
+     "viết một lần dùng nhiều dữ liệu",
+     "biến khái niệm nền tảng mọi chương trình"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Khi đổi số giây thành ngày, giờ, phút, giây hay tính tiền điện theo số điện tiêu thụ, em dùng biến lưu dữ liệu đầu vào và các kết quả trung gian. Đặt tên biến gợi nhớ như số điện, đơn giá, thành tiền giúp chương trình dễ đọc, dễ sửa. Thói quen đặt tên tốt theo em suốt quá trình học lập trình về sau. Khi làm bài, em cứ bình tĩnh đối chiếu từng ý với ví dụ trong sách giáo khoa nhé.",
+    "tu_khoa_mo_rong": [
+     "liên hệ đổi giây tính tiền điện biến đầu vào",
+     "kết quả trung gian đặt tên gợi nhớ",
+     "thói quen đặt tên tốt học lập trình"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "TH10_B17_PX1",
+    "nhan_dinh": "Biến là tên của một vùng nhớ lưu trữ giá trị.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng rồi, biến là tên vùng nhớ lưu giá trị nhé em."
+   },
+   {
+    "id": "TH10_B17_PX2",
+    "nhan_dinh": "Tên biến được phép bắt đầu bằng một chữ số.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, tên biến không bắt đầu bằng chữ số đâu."
+   },
+   {
+    "id": "TH10_B17_PX3",
+    "nhan_dinh": "Pai thon tự nhận biết kiểu dữ liệu theo giá trị được gán.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chuẩn rồi, gán giá trị nào biến nhận kiểu ấy nhé."
+   },
+   {
+    "id": "TH10_B17_PX4",
+    "nhan_dinh": "Tên biến trùng từ khoá của pai thon vẫn dùng bình thường.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Không đâu, trùng từ khoá sẽ bị báo lỗi ngay nhé em."
+   },
+   {
+    "id": "TH10_B17_PX5",
+    "nhan_dinh": "Một lệnh gán đồng thời được nhiều biến cùng lúc.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng ý rồi, gán đồng thời nhiều biến một lệnh nhé em."
+   },
+   {
+    "id": "TH10_B17_PX6",
+    "nhan_dinh": "Dùng biến chưa gán giá trị pai thon tự cho bằng không.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Chưa đâu, biến chưa gán dùng sẽ báo lỗi đấy em."
+   }
+  ]
+ }
+}
