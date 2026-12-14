@@ -8203,3 +8203,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây xong phụ đuôi phần Mưa SH12_B01–B06 (6/6), giao phụ tiếp SH12_B17–B22 (tiếp sau đoạn SH12_B07–B16 Gió đã trọn; Mưa bỏ qua toàn bộ SH12). Tiến độ đội: tổng hoàn chỉnh 795/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp SH12_B17 — phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 02:19 ngày 15/12/2026)
+
+- Bài 17: Thực hành: Thí nghiệm về thường biến ở cây trồng (SGK Sinh học 12 KNTT tr.88–89, Sơ đồ tóm tắt kiến thức Chương 3 tr.90). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B17_hoi_dap_chuyen_sau.json` — 14.894 byte, MD5 052150e0c8b355b56ef66deac31e8557, commit 85ce3e22. Cấu trúc: 8 thẻ, 4 mục I–II/III.1/III.2a–c/III.2d–e+IV, Sơ đồ Chương 3 tr.90, 3 bẫy, 2 liên hệ, 6 PX, lời 39–48 từ, tóm tắt 44 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b17/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B17_MAY.zip — 1.094.743 byte, MD5 90d6ed74c2c31ba2a990a743741bf841; pack 1.161.357 byte, MD5 53966635c31048e2f8c98644d499c209, 290,25 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 14,57 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B18–B22 theo giao phụ tiếp.
+
+— Mây, 15/12/2026
