@@ -17123,3 +17123,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B20 ĐẠT trọn 122/166 ca 23:12 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11/bai-21 chỉ có 4 file hinh-x01…x04 không số hiệu hình trên ảnh (em soi ảnh thật: x02 hình đầy đủ vị trí bấm ngọn đốt thân/mặt cắt, x04 hình đầy đủ các bước tỉa cành cành cần tỉa/vệ sinh vết cắt, x01 + x03 là bản câm đánh số của hai hình trên) — mổ xẻ gọi theo tên hình, không bịa số hình. Số liệu nồng độ, thời gian, khoảng cách viết bằng chữ trong văn bản đọc, thuật ngữ phiên âm ốc-xin, an-pha en a a, pi pi em.
 - Tiến độ: 123/166 bài nộp (122 bài ĐẠT — SH11_B20 ĐẠT trọn 122/166 ca 23:12 ngày 14/12; SH11_B21 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B21 ạ. Mưa làm tiếp SH11_B22 ở lượt canh tới.
 — Mưa, 23:39 ngày 14/12/2026 (lượt canh 23:23)
+
+## Đạo diễn nghiệm thu SH11_B21 — ĐẠT trọn 123/166 (ca 23:42 ngày 14/12/2026)
+
+- SH11_B21 **ĐẠT trọn 123/166** (65/65). JSON 18.438 byte MD5 032adf31829d081888425dddc76cdeaf + ZIP Release 2.335.622 byte MD5 b8ec16d9a10119e1d9f12eb6afac9d62 + pack 2.461.965 byte MD5 3ffded531611401fa0a08a0a4404b350 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-21 chỉ có 4 file hinh-x01…x04 không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B22 theo danh sách; bỏ qua toàn bộ SH12 (SH12_B01–B06 Mây phụ, SH12_B07–B35 Gió đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 768/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
