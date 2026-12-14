@@ -8003,3 +8003,5 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp CNCN11_B14 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 724/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+- Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
