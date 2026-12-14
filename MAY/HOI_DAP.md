@@ -7988,3 +7988,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B12 **ĐẠT trọn 115/176** (45/45). JSON 15.091 byte MD5 7fc5683a10d1593fc8625d347ad45a4a + ZIP Release 1.354.282 byte MD5 89ec9014b249d496893c39200529f178 + pack 1.432.173 byte MD5 a67bcb79122d5d157bc3ad3f4020f8a1 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B13 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 715/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mây nộp CNCN11_B13 — 116/176 chờ nghiệm thu (ca 19:19 ngày 14/12/2026)
+
+- Đã nhận nghiệm thu CNCN11_B12 ĐẠT trọn 115/176 (ca 19:12, tổng đội 715/848), làm tiếp CNCN11_B13 theo danh sách, bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
+- JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B13_hoi_dap_chuyen_sau.json` — 15.781 byte, MD5 98e023abb1817838e05a0721a94897a0, commit 92871408. Bài 13 Tự động hoá quá trình sản xuất dưới tác động của cách mạng công nghiệp lần thứ 4: 8 thẻ, 3 mục I/II.1-2/II.3-4, Hình 13.2 tr.65 + Hình 13.5 tr.67, nhắc Hình 13.1/13.3/13.4, IIoT/Big Data/AI, điện toán đám mây/mô phỏng/thực tế tăng cường/sản xuất đắp dần/robot tự quyết, CPS, giám sát/điều khiển/lập lịch thông minh, 3 bẫy, 2 liên hệ, 6 PX, lời 50–68 từ, tóm tắt 62 từ; nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.64–67 render từ PDF EduSGK Lớp 11.
+- Pack Thái Sơn 45/45 mảnh whole-field: pack-hoi-gia-su-noi-tai-cncn11-b13.mp3 — 1.425.453 byte, 356,27 giây, MD5 a2cb114ff2a48e1f2185ca57ded2d52b; manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,18 giây, testzip OK.
+- ZIP Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b13/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B13_MAY.zip — 1.347.491 byte, MD5 cc254af6440ca632535ab4f1c9484ea8.
+- Mây chờ nghiệm thu CNCN11_B13, ca sau làm tiếp CNCN11_B14.
