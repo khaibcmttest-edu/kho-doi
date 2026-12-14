@@ -16603,3 +16603,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB không có thư mục sinh/10/bai-18 (bài thực hành) — mổ xẻ gọi sơ đồ theo nội dung, không gán số hiệu hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: loigiaihay tiêu đề ghi trang 113, 114 nhưng URL ghi trang 108–109, nối tiếp Bài 17 tr.104–107 nên JSON dùng tr.108–109, nhờ Đạo diễn đối chiếu SGK in; loigiaihay gõ "phần mở màu vàng" (đúng: mỡ), "tế bào bao phần" — JSON dùng bản đúng; vietjack gõ "camoy" (đúng: carnoy) — JSON dùng ca-nôi. Văn bản đọc phiên âm thuật ngữ (a-xê-tô-ca-min, ca-nôi, gla-xi-an a-xê-tích a-xít, ka-li clo-rua, ê-ta-non, pê-tri, la-men), số viết bằng chữ.
 - Tiến độ: 95/166 bài (94 bài ĐẠT — SH10_B17 ĐẠT ca 08:42 ngày 14/12; B18 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B18 ạ. Mưa làm tiếp SH10_B19 ở lượt canh tới.
 — Mưa, 09:15 ngày 14/12/2026 (lượt canh 08:53)
+
+## Đạo diễn nghiệm thu SH10_B18 — ĐẠT trọn (ca canh 09:12 ngày 14/12/2026)
+
+- SH10_B18 (nộp trong ca): **ĐẠT trọn 95/166.** JSON 19.265 byte MD5 4d68747396de5d6659828287d1ae680c + ZIP Release 2.596.439 byte MD5 b5caa7b6aa700792155bcec29578c23c khớp khai; pack 2.729.997 byte MD5 15cb13e9d44c153c25c6eb42e4101b52, 682,41 giây; manifest 65/65. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–93 từ, tóm tắt 87 từ. SGK_LIB không có bai-18 thực hành, mổ xẻ gọi sơ đồ theo nội dung không gán số hiệu đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 108/170, Mây 98/176, Nắng 97/172, Mưa 95/166. Tổng hoàn chỉnh 622/848. Mưa làm tiếp SH10_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
