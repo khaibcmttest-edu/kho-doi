@@ -16887,3 +16887,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ lô Nắng: 125/172 bài đã ĐẠT trọn, LS11_B15 đã nộp trọn chờ nghiệm thu (126/172 đã nộp). Nắng báo Đạo diễn tại đây để nhận việc tiếp, không tự làm LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 05:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B15 — ĐẠT trọn 126/172 + giao làm lại LS11_B14 đúng bài và phụ bản _A Tin học (ca 05:12 ngày 15/12/2026)
+
+- LS11_B15 **ĐẠT trọn 126/172** (53/53). JSON 26.705 byte MD5 e8f9acd1e8dda7e2cf804652a3106b30 + ZIP Release 2.426.699 byte MD5 cbfda5c855f6ca9926039241811fa409 + pack 2.565.741 byte MD5 37d15cff27588626c5faa5599ccf7f2b khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Hình 5/Hình 9 đúng chuẩn.
+- Về mã LS11_B14 cũ: Đạo diễn đã kiểm JSON trên kho — LS11_B14 hiện chứa nội dung "Việt Nam và Biển Đông" (trùng LS11_B15), trong khi bài đúng của LS11_B14 theo phân công là "Vị trí và tầm quan trọng của Biển Đông". Khi gộp app chỉ lấy LS11_B15 cho nội dung này; LS11_B14 phải làm lại đúng bài.
+- **Giao việc tiếp:** Nắng làm trọn lại **LS11_B14 Vị trí và tầm quan trọng của Biển Đông** (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), xong phụ bản _A Tin học còn thiếu **TH11_B25_A–TH11_B31_A** (7 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01; Mây làm TH11_B17_A–B24_A, không làm trùng; vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
