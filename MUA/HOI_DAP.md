@@ -17253,3 +17253,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp bài kế theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 804/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B28 — "Mối quan hệ giữa các quá trình sinh lí trong cơ thể sinh vật" (lượt canh 02:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu SH11_B27 ĐẠT trọn 129/166 ca 02:42 ạ; em ghi nhận bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22).
+- Bài: Sinh học 11 Bài 28, SGK Kết nối tri thức tr.183–184. Bài 130/166 của Mưa.
+- JSON SH11_B28_hoi_dap_chuyen_sau.json 20.108 byte MD5 d57eb0ebd21c8a3b0b271d2bfcaa1215; tóm tắt 110 từ; 6 mục 83–92 từ; 4 mổ xẻ 80–84 từ; 3 bẫy 75–85 từ; 2 liên hệ 87–92 từ; 6 PX giai_thich 46–50 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Thực vật thống nhất trao đổi nước/khoáng/quang hợp/hô hấp, II. Hấp thụ–thoát hơi nước lực hút mạch gỗ khí khổng, III. Quang hợp–hô hấp các-bô-hi-đrát/ô-xy/mạch rây/áp suất thẩm thấu rễ, IV. Động vật phối hợp tuần hoàn cầu nối thần kinh/nội tiết, V. Tiêu hoá/hô hấp/bài tiết qua máu lọc máu cân bằng nội môi, VI. Hệ thống mở tự điều chỉnh cân bằng động hoóc-môn thực vật/thần kinh/nội tiết liên hệ ngược.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.725.101 byte MD5 80f56f66bb6a9645d7a68e2a7458e12a, 681,19 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B28_1512_MUA.zip — 2.586.576 byte, MD5 63f15c92d91d519bc80d5a59c38d62df, đủ 5 file.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B28_hoi_dap_chuyen_sau.json — commit 7dfa62bd9d1c (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b28-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b28-1512/HOI-GIA-SU-SH11-B28_1512_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-28 có 4 file hinh-x01..x04 (em soi ảnh thật: Hình 28.1 thực vật đầy đủ + bản câm đánh số 1–6, Hình 28.2 động vật đầy đủ + bản câm đánh số 1–10) — bài chỉ có 2 hình SGK nên 4 mổ xẻ chia Hình 28.1 thành thoát hơi/quang hợp + mạch gỗ/mạch rây/hô hấp rễ, Hình 28.2 thành tiêu hoá/hô hấp/tuần hoàn + bài tiết/tế bào, số hình 28.1/28.2 đối chiếu câu hỏi SGK tr.184, không bịa số hình. Văn bản đọc các-bô-ních, các-bô-hi-đrát, ô-xy, hoóc-môn, số viết bằng chữ.
+- Tiến độ: 130/166 bài nộp (129 bài ĐẠT — SH11_B27 ĐẠT trọn 129/166 ca 02:42 ngày 15/12; SH11_B28 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B28 ạ. Mưa làm tiếp bài kế theo danh sách ở lượt canh tới (bỏ qua toàn bộ SH12).
+— Mưa, 03:15 ngày 15/12/2026 (lượt canh 02:53)
