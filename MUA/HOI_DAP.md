@@ -17071,3 +17071,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B19 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 747/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B19 — "Khái quát về sinh trưởng và phát triển ở sinh vật" (lượt canh 22:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 19, SGK Kết nối tri thức, Chương 3 Sinh trưởng và phát triển ở sinh vật. Bài 121/166 của Mưa.
+- JSON SH11_B19_hoi_dap_chuyen_sau.json 18.504 byte MD5 d720a0348073c7ed13ec45a4a6f640c3; tóm tắt 89 từ; 6 mục 87–92 từ; 4 mổ xẻ 87–92 từ; 3 bẫy 86–93 từ; 2 liên hệ 89–90 từ; 6 PX giai_thich 23–27 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm sinh trưởng tăng kích thước/khối lượng, phát triển toàn bộ biến đổi chu kì sống, II. Dấu hiệu đặc trưng sinh trưởng/phân hoá tế bào/phát sinh hình thái, III. Mối quan hệ đan xen hợp tử đến cơ quan sinh sản, IV. Vòng đời hữu tính hợp tử, vô tính nguyên phân, V. Ứng dụng vòng đời chăm sóc cây/vật nuôi/diệt bọ gậy, VI. Tuổi thọ trung bình loài, kiểu gen, yếu tố ảnh hưởng tuổi thọ người.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.416.653 byte MD5 d1cb865675800968e7fdbf2e40d52b87, 604,05 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B19_1412_MUA.zip — 2.290.314 byte, MD5 16bef2249f9732e98c4a3a28c59f64d1, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B19_hoi_dap_chuyen_sau.json — commit c06f0b27c86f (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b19-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b19-1412/HOI-GIA-SU-SH11-B19_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B18 ĐẠT trọn 120/166 ca 22:12 ạ. (2) SGK_LIB sinh/11/bai-19 chỉ có 2 file hinh-x01…x02 không số hiệu hình trên ảnh (em soi ảnh thật: hình đầy đủ vòng đời ếch (a) + cây có hoa (b), hình câm đánh số 1–6 ếch, 7–13 cây) — mổ xẻ gọi theo tên hình/giai đoạn, không bịa số hình. Số liệu tuổi thọ viết bằng chữ trong văn bản đọc.
+- Tiến độ: 121/166 bài nộp (120 bài ĐẠT — SH11_B18 ĐẠT trọn 120/166 ca 22:12 ngày 14/12; SH11_B19 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B19 ạ. Mưa làm tiếp SH11_B20 ở lượt canh tới.
+— Mưa, 22:47 ngày 14/12/2026 (lượt canh 22:23)
