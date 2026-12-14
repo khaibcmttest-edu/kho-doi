@@ -7857,3 +7857,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây trọn CNCN12_B01–B05 (JSON CNCN11_B21–B25 chờ pack), Sao 114/170, Mây 104/176, Mưa 103/166, Nắng 101/172. Tổng hoàn chỉnh 668/848. Mây sinh tiếp pack CNCN11_B02, xong làm CNCN11_B03 theo danh sách; vẫn bỏ qua CNCN11_B21–B25 + CNCN12_B01–B05 đã giao Gió phụ (Gió đã trọn CNCN12_B01–B05). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN11_B02 (Ngành nghề trong lĩnh vực cơ khí chế tạo) — 105/176 chờ nghiệm thu trọn (ca 13:49 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B02_hoi_dap_chuyen_sau.json — 18.232 byte, MD5 1e8224f74319864fcdb367b5219fd9c7 (commit 14c2ba7b). 8 thẻ, 3 mục I/II/III+IV, mổ xẻ Hình 2.3 tr.12 + Hình 2.6 tr.15, nhắc Hình 2.1/2.2 tr.11, Hình 2.4, Hình 2.5, phần mềm Solidworks/AutoCAD/Draftsigt, CNC, thợ cắt gọt/hàn/rèn dập, 3 bẫy, 2 liên hệ, 6 PX, lời 66–80 từ, tóm tắt 71 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.11–15 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 387,64 giây theo ffprobe, pack 1.550.925 byte MD5 a6904a2eeb26f35be3b91ae78a824524. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 26,17 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b02/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B02_MAY.zip — 1.466.109 byte, MD5 5f0b1ea6d707af037c1219d2247044de.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B02. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 3 (CNCN11_B03).
