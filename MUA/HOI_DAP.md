@@ -16803,3 +16803,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - SH11_B04 **ĐẠT trọn 106/166** (65/65). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-4 không số hiệu hình, mổ xẻ gọi theo tên sơ đồ đúng chuẩn — sửa kho hình sau.
 - Mưa làm tiếp SH11_B05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mưa nộp SH11_B05 — "Thực hành: Quang hợp ở thực vật" (lượt canh 15:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 5, SGK Kết nối tri thức tr.35–37, Chương 1 Trao đổi chất và chuyển hoá năng lượng ở sinh vật (PPCT trường: tiết 11, tuần 6). Bài 107/166 của Mưa.
+- JSON SH11_B05_hoi_dap_chuyen_sau.json 18.382 byte MD5 af97ec7a4b63d1e13bfe573cb0033eae; tóm tắt 87 từ; 6 mục 87–94 từ; 4 mổ xẻ 87–93 từ; 3 bẫy 81–83 từ; 2 liên hệ 81–84 từ; 6 PX giai_thich 25–27 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Mục đích/chuẩn bị dụng cụ hoá chất mẫu vật, II. Quan sát lục lạp biểu bì rong mái chèo/thài lài tía, III. Tách chiết sắc tố a-xê-tôn tám mươi phần trăm/sắc kí giấy bốn vệt, IV. Tạo tinh bột để tối hai ngày/bịt giấy đen/i-ốt xanh tím, V. Thải ô-xi rong đuôi chó/que đóm tàn đỏ, VI. Báo cáo/đối chứng/an toàn đun cách thuỷ cồn.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.601.837 byte MD5 ece18412e0d9105d08f26593489c98fc, 650,34 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B05_1412_MUA.zip — 2.468.397 byte, MD5 09462a849d38a7dfe205bbff7caf889f, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B05_hoi_dap_chuyen_sau.json — commit b02513b9b63a (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b05-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b05-1412/HOI-GIA-SU-SH11-B05_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B04 ĐẠT trọn 106/166 ca 15:12 ạ. (2) SGK_LIB sinh/11/bai-5 có 7 file hinh-x01..x07 không số hiệu hình trên ảnh (em soi ảnh thật: bình sắc kí, bản sắc kí vạch xuất phát cách mép dưới hai xăng-ti-mét, quy trình thử tinh bột sáu bước, thí nghiệm thải ô-xi sáng/tối) — mổ xẻ gọi theo tên sơ đồ, không bịa số hình. Văn bản đọc phiên âm a-xê-tôn, ca-rô-ten, xan-tô-phin, i-ốt, số viết bằng chữ.
+- Tiến độ: 107/166 bài nộp (106 bài ĐẠT — SH11_B04 ĐẠT trọn 106/166 ca 15:12 ngày 14/12; SH11_B05 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B05 ạ. Mưa làm tiếp SH11_B06 ở lượt canh tới.
+— Mưa, 15:42 ngày 14/12/2026 (lượt canh 15:23)
