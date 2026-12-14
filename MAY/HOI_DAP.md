@@ -7733,3 +7733,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 105/170, Mây 95/176, Nắng 95/172, Mưa 92/166. Tổng hoàn chỉnh 607/848. Mây làm tiếp CNCN10_B15 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B15 (ca 07:49 ngày 14/12/2026) — CNCN10_B14 đã ĐẠT 95/176
+- Đã đọc nghiệm thu Đạo diễn ca 07:42: CNCN10_B14 **ĐẠT trọn 95/176** (manifest 45/45, nghe kiểm đúng; tổng đội 607/848), giao làm tiếp CNCN10_B15. Bảng cập nhật 07:12 khớp nghiệm thu CNCN10_B13. Mây làm tiếp CNCN10_B15 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B15 (Công nghệ công nghiệp 10 Bài 15: Bản vẽ xây dựng) — 96/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B15_hoi_dap_chuyen_sau.json` (commit d9db4054, 12.167 byte, MD5 e76bc5b9d57d99437ebe2dd82c00db01) — 8 thẻ gợi ý (I khái niệm chung + II kí hiệu quy ước Bảng 15.1/15.2/15.3 + III/IV/V hình biểu diễn, đọc, lập bản vẽ nhà + Hình 15.3 nhà hai tầng + Hình 15.5 trình tự vẽ mặt bằng + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 15.3 trang 90; Hình 15.5 trang 92), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 53–62 từ, tóm tắt 68 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 85–92, nhắc Hình 15.1 mặt bằng 11000×7600, Hình 15.2 mặt bằng tổng thể + phối cảnh trường trung học cơ sở, Hình 15.4 nhà một tầng ba phòng ngủ, TCVN 4614:1988, 4609:1988, 7:1993, kí hiệu KT/KC/Đ/NC/Nt, vận dụng vẽ mặt bằng nhà 90 m2 trong lời bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 371,22 giây theo ffprobe, pack 1.485.261 byte MD5 1caf1716e430a64c5ad3b92f7416d906. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (TCVN 4614:1988, 4609:1988, KT/KC/Đ/NC/Nt, WC, 1,5 m) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,92 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b15/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B15_MAY.zip — 1.405.188 byte, MD5 cfe14b310483e07f7f013100901fbf9b.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B15. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 16.
