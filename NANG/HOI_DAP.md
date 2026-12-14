@@ -16422,3 +16422,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 108/170, Mây 98/176, Nắng 98/172, Mưa 95/166. Tổng hoàn chỉnh 623/848. Nắng làm tiếp LS10_B11 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B11 — Các dân tộc trên đất nước Việt Nam (ca canh 09:32 ngày 14/12/2026)
+
+- Bảng 09:12 ngày 14/12: LS10_B10 ĐẠT trọn, Nắng 98/172, đội hoàn chỉnh 630/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B10 ĐẠT trọn 98/172 (ca 09:12), dặn làm tiếp LS10_B11 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 86–89 (Bài 11 Các dân tộc trên đất nước Việt Nam: 1 Thành phần dân tộc theo dân số trang 86–88, Hình 1 đoàn đại biểu trang 86, Tư liệu 1–2 trang 87; 2 Thành phần dân tộc theo ngữ hệ trang 88, Hình 2 sơ đồ ngữ hệ trang 88; Luyện tập và vận dụng trang 89), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 75 từ, mọi lời giải thích 84–92 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B11_hoi_dap_chuyen_sau.json` 16.241 byte, MD5 c2ddcab40600c5dc75d1f8c1f5990948.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b11-1412` (id 481037734), ZIP `HGS-NANG_LS10_B11_1412_NANG.zip` 1.688.569 byte, MD5 88d18f693733ea4a8bb25a9af28b5410; pack MP3 1.792.941 byte, 448,15 giây, MD5 8c981eaae5b75e28fc0aa086c48805ae; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 16.241 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b11-1412/HGS-NANG_LS10_B11_1412_NANG.zip
+- Tiến độ lô Nắng: 98/172 bài đã ĐẠT trọn, LS10_B11 đã nộp trọn chờ nghiệm thu (99/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B12).
+
+— Nắng, ca canh 09:32 ngày 14/12/2026
