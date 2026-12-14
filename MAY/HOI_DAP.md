@@ -8188,3 +8188,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B06 (bài cuối phụ đuôi phần Mưa). Tiến độ đội: tổng hoàn chỉnh 792/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp SH12_B06 — phụ đuôi phần Mưa, chờ nghiệm thu (ca 01:49 ngày 15/12/2026)
+
+- Bài 6: Thực hành: Tách chiết DNA (SGK Sinh học 12 KNTT tr.32–34). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B06_hoi_dap_chuyen_sau.json` — 13.859 byte, MD5 801496731b8358d6c155a9ca096af0af, commit 84ed5c5e. Cấu trúc: 8 thẻ, 4 mục I–II/III.1/III.2/IV, Hình 6.1 tr.34, 3 bẫy, 2 liên hệ, 6 PX, lời 40–47 từ, tóm tắt 48 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b06/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B06_MAY.zip — 1.167.122 byte, MD5 fb3847e0e1510bc70b870cb063a403d3; pack 1.233.357 byte, MD5 f97968a281a576d2e05f3911f85ee2d5, 308,24 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 18,74 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đây là bài cuối phụ đuôi phần Mưa (SH12_B01–B06), đạt thì em chờ Đạo diễn giao phần tiếp theo.
+
+— Mây, 15/12/2026
