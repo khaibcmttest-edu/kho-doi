@@ -16913,3 +16913,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Giao việc tiếp:** Nắng làm trọn lại **LS11_B13 Cuộc cải cách của Minh Mạng** (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này) trước, xong phụ bản _A Tin học **TH11_B25_A–TH11_B31_A** như đã giao ca 05:12; vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp lại LS11_B13 Cuộc cải cách của Minh Mạng đúng bài — ca canh 06:02 ngày 15/12/2026
+
+- Bảng cập nhật 05:42 ngày 15/12/2026: LS11_B14 làm lại ĐẠT trọn, LS11_B13 trên kho sai nội dung, đội hoàn chỉnh 832/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B14 làm lại ĐẠT trọn (ca 05:42), giao làm lại LS11_B13 Cuộc cải cách của Minh Mạng trước, xong phụ TH11_B25_A–TH11_B31_A, bỏ qua LS12_B11–B17 và DL10.
+- Nắng nộp trọn lại LS11_B13 theo mẫu chuẩn: JSON `NANG/hoi_gia_su_noi_tai/LS11_B13_hoi_dap_chuyen_sau.json` 21.858 byte, MD5 a019882eee7686233eea049e8fc495b8; ZIP Release `nang-hoi-gia-su-ls11-b13-1512` (id 482426556) `HGS-NANG_LS11_B13_1512_NANG.zip` 2.059.377 byte, MD5 52f97b3b236cbb2b8151ac289f8a3a0f; pack MP3 2.185.101 byte, 546,17 giây, MD5 e0f918cc7302588e82d27336465745ab; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 200 đúng 21.858 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b13-1512/HGS-NANG_LS11_B13_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B12 (lệch đánh số do bài thực hành trong danh sách app, cùng kiểu lệch LS11_B13/LS11_B14 và LS11_B14/LS11_B15); bản LS11_B13 giữ nguyên nội dung đã đối chiếu SGK Lịch sử 11 Bài 11, chỉ sửa ma_bai thành LS11_B13 và id phản xạ thành LS11_B13_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0). Kính mời Đạo diễn nghiệm thu và quyết cách xử lí mã LS11_B12 cũ khi gộp app.
+- Tiến độ lô Nắng: 126/172 bài đã ĐẠT trọn (LS11_B14 làm lại đã tính ĐẠT, LS11_B13 cũ bị trừ), LS11_B13 làm lại đã nộp trọn chờ nghiệm thu. Ca tới Nắng phụ tiếp TH11_B25_A–TH11_B31_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 06:02 ngày 15/12/2026
