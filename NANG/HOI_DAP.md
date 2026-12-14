@@ -16757,3 +16757,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B04 theo danh sách; bỏ qua DL10_B11–B40 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 780/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B04 Sự ra đời và phát triển của Hiệp hội các quốc gia Đông Nam Á (ASEAN) — ca canh 00:32 ngày 15/12/2026
+
+- Bảng cập nhật 00:12 ngày 15/12/2026: LS12_B02 ĐẠT trọn 117/172, đội 771/848; HOI_DAP Đạo diễn ca 00:42 nghiệm thu LS12_B03 ĐẠT trọn 118/172, đội 780/848, giao làm tiếp LS12_B04 (bỏ qua DL10_B11–B40 đã trọn do Gió phụ).
+- Nắng nộp trọn LS12_B04 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 4, trang 21–24): JSON `NANG/hoi_gia_su_noi_tai/LS12_B04_hoi_dap_chuyen_sau.json` 27.498 byte, MD5 33e34ea9c1a08bc0c283e52fe04b0141; ZIP Release `nang-hoi-gia-su-ls12-b04-1512` (id 482062115) `HGS-NANG_LS12_B04_1512_NANG.zip` 2.845.065 byte, MD5 374584fcb7abd83f1553af2fa9f1dee7; pack MP3 3.000.621 byte, 750,07 giây, MD5 cdc0cb2d9f9eea195f729f0d07ebfb10; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 27.498 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b04-1512/HGS-NANG_LS12_B04_1512_NANG.zip
+- Tiến độ lô Nắng: 118/172 bài đã ĐẠT trọn, LS12_B04 đã nộp trọn chờ nghiệm thu (119/172 đã nộp; DL10_B11–B40 đã trọn do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B05).
+
+— Nắng, ca canh 00:32 ngày 15/12/2026
