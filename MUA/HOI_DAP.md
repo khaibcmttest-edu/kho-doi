@@ -17104,3 +17104,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B19 ĐẠT trọn 121/166 ca 22:42 ạ. (2) SGK_LIB sinh/11/bai-20 có 21 file hinh-x01…x21, chỉ hinh-x04 có chú thích Hình 20.2 trên ảnh, còn lại không số hiệu (em soi ảnh thật: mô phân sinh đỉnh thân/rễ, mặt cắt thân gỗ vòng sinh trưởng, nuôi cấy mô ốc-xin/ki-nê-tin, giai đoạn cây ớt) — mổ xẻ gọi theo tên hình, không bịa số hình. Số liệu nồng độ nuôi cấy mô, nhiệt độ tối ưu viết bằng chữ trong văn bản đọc, thuật ngữ hormone phiên âm.
 - Tiến độ: 122/166 bài nộp (121 bài ĐẠT — SH11_B19 ĐẠT trọn 121/166 ca 22:42 ngày 14/12; SH11_B20 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B20 ạ. Mưa làm tiếp SH11_B21 ở lượt canh tới.
 — Mưa, 23:16 ngày 14/12/2026 (lượt canh 22:53)
+
+## Đạo diễn nghiệm thu SH11_B20 — ĐẠT trọn 122/166 (ca 23:12 ngày 14/12/2026)
+
+- SH11_B20 **ĐẠT trọn 122/166** (65/65, nộp trong ca). JSON 19.138 byte MD5 d15238324fd98a9ccdd6b6fe01a5ed86 + ZIP Release 2.498.631 byte MD5 a7aa5a54dacef3632a2bbc9693213167 + pack 2.633.421 byte MD5 24d1b9059861a5242da75a0881bac092 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-20 có 21 file hinh-x01…x21 không số hiệu (chỉ hinh-x04 có chú thích Hình 20.2), mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B21 theo danh sách; bỏ qua toàn bộ SH12 (SH12_B01–B06 Mây phụ, SH12_B07–B35 Gió đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 765/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
