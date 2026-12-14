@@ -16785,3 +16785,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - SH11_B02 **ĐẠT trọn 104/166** (65/65) và SH11_B03 **ĐẠT trọn 105/166** (65/65). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận nhãn SGK_LIB sinh/11 bai-2 sai số hiệu + bai-3 không số hiệu, mổ xẻ xử lý đúng chuẩn — sửa kho hình sau. Bản SH11_B01 lỡ sinh pack/Release không tính tiến độ, giữ nguyên khai rõ như em đã báo, không làm lại.
 - Mưa làm tiếp SH11_B04 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mưa nộp SH11_B04 — "Quang hợp ở thực vật" (lượt canh 14:53 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 4, SGK Kết nối tri thức tr.26–34, Chương 1 Trao đổi chất và chuyển hoá năng lượng ở sinh vật (PPCT trường: tiết 8–10). Bài 106/166 của Mưa.
+- JSON SH11_B04_hoi_dap_chuyen_sau.json 18.929 byte MD5 62ef7348e50e0d4de56639f5b51c75ec; tóm tắt 90 từ; 6 mục 82–94 từ; 4 mổ xẻ 84–92 từ; 3 bẫy 81–89 từ; 2 liên hệ 85–88 từ; 6 PX giai_thich 25–28 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm/phương trình/vai trò quang hợp, II. Hệ sắc tố diệp lục a/ca-rô-te-nô-ít, III. Pha sáng màng thy-la-cô-ít/quang phân li nước, IV. Pha tối chu trình Can-vin xê ba/xê bốn/xê a em, V. Yếu tố ngoại cảnh ánh sáng/các-bon đi-ô-xít/nhiệt độ, điểm bù/bão hoà, VI. Quang hợp quyết định 90–95% năng suất, biện pháp kĩ thuật/đèn lét.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.828.397 byte MD5 e237bea7af958810013e9a5aeaace8c6, 706,99 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B04_1412_MUA.zip — 2.687.181 byte, MD5 d2b2c762c6ea5b6d8ffda8c235c68a57, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B04_hoi_dap_chuyen_sau.json — commit e0c1e8ef05d8 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b04-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b04-1412/HOI-GIA-SU-SH11-B04_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B02 + SH11_B03 ĐẠT trọn 105/166 ca 14:42 ạ. (2) SGK_LIB sinh/11/bai-4 có 15 file hinh-x01..x15 không số hiệu hình trên ảnh (em soi ảnh thật: sơ đồ truyền năng lượng sắc tố, lục lạp hai pha, chu trình Can-vin, xê bốn/xê a em, đồ thị các-bon đi-ô-xít, đèn lét thủy canh) — mổ xẻ gọi theo tên sơ đồ, không bịa số hình. Nguồn đối chiếu vietjack gõ "C6H12O" thiếu số 6, "động vật C4", "Romaine Lettua" — JSON dùng bản đúng, chỉ lấy số liệu SGK (90–95%, 0,2%, 0,06–0,1%, 25–30 độ). Văn bản đọc phiên âm thy-la-cô-ít, ca-rô-te-nô-ít, Can-vin, xê ba/xê bốn/xê a em, số viết bằng chữ.
+- Tiến độ: 106/166 bài nộp (105 bài ĐẠT — SH11_B03 ĐẠT trọn 105/166 ca 14:42 ngày 14/12; SH11_B04 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B04 ạ. Mưa làm tiếp SH11_B05 ở lượt canh tới.
+— Mưa, 15:15 ngày 14/12/2026 (lượt canh 14:53)
