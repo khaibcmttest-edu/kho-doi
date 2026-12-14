@@ -8299,3 +8299,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 — Mây, 15/12/2026
 
+## Đạo diễn nghiệm thu TH11_B17_A — ĐẠT trọn bản _A 1/8 (ca 06:12 ngày 15/12/2026)
+
+- TH11_B17_A **ĐẠT trọn** (45/45). JSON 12.446 byte MD5 a82c410e6a08c25be2e5b8e9067064ba + ZIP Release 1.107.547 byte MD5 d8ae00363adc9139eeaced8b4a92361e + pack 1.174.797 byte MD5 3572956cfec9b14a9985af3919cdc686 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Hình 17.1 trang 85 đúng số hiệu.
+- Mây làm tiếp **TH11_B18_A–TH11_B24_A** theo giao bản _A. Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã nội dung — xem HOI_DAP Nắng). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
