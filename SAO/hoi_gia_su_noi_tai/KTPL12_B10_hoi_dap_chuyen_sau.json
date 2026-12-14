@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL12_B10",
+  "ten_bai": "Bài 10: Quyền và nghĩa vụ của công dân trong hôn nhân và gia đình",
+  "tom_tat_sgk": "Công dân có quyền tự do kết hôn khi nam đủ hai mươi tuổi, nữ đủ mười tám tuổi, tự nguyện, không thuộc trường hợp cấm, đăng kí tại cơ quan có thẩm quyền; có quyền yêu cầu li hôn theo pháp luật. Vợ chồng bình đẳng về nhân thân, tài sản, yêu thương, chung thuỷ, tôn trọng, giúp đỡ nhau phát triển. Cha mẹ, con, ông bà, cháu, anh chị em yêu thương, chăm sóc, nuôi dưỡng, giáo dục, phụng dưỡng nhau theo đúng pháp luật hôm nay.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Quyền và nghĩa vụ của công dân trong hôn nhân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ quyền và nghĩa vụ của công dân trong hôn nhân giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Quyền và nghĩa vụ giữa vợ và chồng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ quyền và nghĩa vụ giữa vợ và chồng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2 tiếp: Quyền và nghĩa vụ giữa cha mẹ và con, giữa các thành viên khác trong gia đình",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ quyền và nghĩa vụ giữa cha mẹ và con, giữa các thành viên khác trong gia đình giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ thông tin Điều ba mươi sáu Hiến pháp và Điều năm Luật Hôn nhân và Gia đình",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ thông tin Điều ba mươi sáu Hiến pháp và Điều năm Luật Hôn nhân và Gia đình giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Quyền và nghĩa vụ của công dân trong hôn nhân",
+        "tu_khoa_mo_rong": [
+          "nam hai mươi nữ mười tám",
+          "tự nguyện một vợ một chồng",
+          "đăng kí kết hôn li hôn"
+        ],
+        "loi_giai_thich_thai_son": "Kết hôn đủ điều kiện em nhé: nam đủ hai mươi tuổi, nữ đủ mười tám tuổi, hai bên tự nguyện quyết định, không ép buộc, lừa dối, không thuộc trường hợp bị cấm và đăng kí tại cơ quan nhà nước có thẩm quyền, không đăng kí thì không có giá trị. Khi mục đích hôn nhân không đạt được, công dân có quyền yêu cầu li hôn; chồng không được yêu cầu khi vợ đang có thai, sinh con hoặc nuôi con dưới mười hai tháng tuổi."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Quyền và nghĩa vụ giữa vợ và chồng",
+        "tu_khoa_mo_rong": [
+          "vợ chồng bình đẳng nhân thân",
+          "tài sản chung tài sản riêng",
+          "yêu thương chung thuỷ tôn trọng"
+        ],
+        "loi_giai_thich_thai_son": "Vợ chồng bình đẳng về mọi mặt em nhé. Về nhân thân, cùng lựa chọn nơi cư trú, tôn trọng danh dự, nhân phẩm, uy tín, quyền tự do tín ngưỡng, tôn giáo, tạo điều kiện giúp nhau phát triển nghề nghiệp, học tập, bàn bạc kế hoạch hoá gia đình. Về tài sản, bình đẳng tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung, không phân biệt lao động gia đình với lao động có thu nhập; mỗi người vẫn có tài sản riêng của mình."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "2. Quyền và nghĩa vụ giữa cha mẹ và con, giữa các thành viên khác trong gia đình",
+        "tu_khoa_mo_rong": [
+          "cha mẹ nuôi dưỡng giáo dục con",
+          "con hiếu thảo phụng dưỡng",
+          "ông bà cháu anh chị em"
+        ],
+        "loi_giai_thich_thai_son": "Các thành viên gia đình bình đẳng, yêu thương, quan tâm, chăm sóc, giúp đỡ, tôn trọng nhau em nhé. Cha mẹ thương yêu, tôn trọng ý kiến con, chăm lo học tập, giáo dục, nuôi dưỡng, bảo vệ quyền lợi hợp pháp của con, không phân biệt đối xử, lạm dụng sức lao động. Con kính trọng, biết ơn, hiếu thảo, phụng dưỡng cha mẹ, nhất là khi ốm đau, già yếu. Ông bà, cháu, anh chị em cũng chăm sóc, nuôi dưỡng, giúp đỡ nhau theo quy định."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Thông tin Điều 36 Hiến pháp năm 2013 và Điều 5 Luật Hôn nhân và Gia đình năm 2014 về bảo vệ chế độ hôn nhân",
+        "tu_khoa_mo_rong": [
+          "Điều ba mươi sáu Hiến pháp",
+          "Điều năm Luật Hôn nhân",
+          "hành vi bị cấm kết hôn"
+        ],
+        "loi_giai_thich_thai_son": "Hộp thông tin nối Hiến pháp với Luật Hôn nhân, Gia đình em nhé. Điều ba mươi sáu Hiến pháp khẳng định nam, nữ có quyền kết hôn, li hôn, hôn nhân tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng, tôn trọng lẫn nhau. Điều năm của Luật cấm kết hôn, li hôn giả tạo, tảo hôn, cưỡng ép, lừa dối, cản trở kết hôn, li hôn, đang có vợ chồng mà chung sống với người khác, kết hôn cùng dòng máu, họ ba đời."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy đủ tuổi là kết hôn",
+          "tự nguyện đăng kí kết hôn",
+          "đám cưới chưa đăng kí"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nghĩ đủ tuổi, tổ chức đám cưới là hôn nhân hợp pháp em nhé. Còn phải tự nguyện, không thuộc trường hợp bị cấm kết hôn và đăng kí tại cơ quan nhà nước có thẩm quyền; không đăng kí thì việc kết hôn không có giá trị pháp lí, quan hệ hôn nhân không được Nhà nước thừa nhận, bảo vệ. Bạn S tròn mười sáu tuổi đã cưới anh họ còn vi phạm tảo hôn, kết hôn trong phạm vi ba đời."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chồng yêu cầu li hôn",
+          "vợ có thai con nhỏ",
+          "cản trở li hôn đe doạ"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nghĩ vợ hoặc chồng lúc nào cũng yêu cầu li hôn được em nhé. Khi vợ đang có thai, sinh con hoặc đang nuôi con dưới mười hai tháng tuổi thì chồng không có quyền yêu cầu li hôn. Ngược lại, bố mẹ ngăn cản chị H li hôn vì sợ mất thanh danh, anh B bạo hành, đe doạ làm hại vợ con là cản trở quyền li hôn, xâm phạm quyền, lợi ích hợp pháp của chị H trong gia đình."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy ở nhà không có tài sản",
+          "lao động gia đình bình đẳng",
+          "phân biệt con trai con gái"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là nghĩ ở nhà nội trợ, không làm ra tiền thì không có quyền tài sản chung em nhé. Pháp luật không phân biệt lao động trong gia đình với lao động có thu nhập, vợ chồng bình đẳng tạo lập, chiếm hữu, sử dụng, định đoạt tài sản chung. Anh Đ chỉ chia chị Q năm mươi triệu vì chị ở nhà là sai. Cha mẹ phân biệt đối xử con trai, con gái như ông A, bà G cũng bị pháp luật cấm rõ."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ anh D chung sống",
+          "li hôn giả vay tiền",
+          "chị K anh M"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ hai trường hợp trong sách em nhé. Anh D đang có vợ chị A mà chung sống như vợ chồng với chị O, chụp ảnh cưới, tổ chức đám cưới là vi phạm nguyên tắc một vợ, một chồng. Anh M bàn chị K li hôn giả để vay tiền mua nhà là hành vi bị cấm, lợi dụng quyền li hôn trái pháp luật; sau đó anh đăng kí kết hôn với người phụ nữ khác càng xâm phạm quyền, lợi ích hợp pháp của chị K."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ gia đình bốn thế hệ",
+          "anh K phản ứng ông bà",
+          "đùn đẩy phụng dưỡng mẹ"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ phần gia đình, luyện tập em nhé. Gia đình M bốn thế hệ hoà thuận, nêu gương, hiếu thảo, đóng góp công sức, tài chính theo năng lực là thực hiện đúng quyền, nghĩa vụ thành viên gia đình. Anh K gắt gỏng, phản ứng ông bà, bố mẹ khuyên bảo là chưa kính trọng, hiếu thảo. Các con bà H đùn đẩy, không phụng dưỡng mẹ già yếu, không đi lại được là vi phạm nghĩa vụ chăm sóc, nuôi dưỡng cha mẹ."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL12_B10_PX1",
+        "nhan_dinh": "Nam đủ hai mươi tuổi, nữ đủ mười tám tuổi, tự nguyện và đăng kí kết hôn tại cơ quan có thẩm quyền mới là kết hôn hợp pháp.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "đủ tuổi tự nguyện đăng kí"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đủ tuổi, tự nguyện, đăng kí."
+      },
+      {
+        "id": "KTPL12_B10_PX2",
+        "nhan_dinh": "Chỉ cần tổ chức đám cưới trước gia đình, bạn bè thì việc kết hôn đã có giá trị pháp lí dù chưa đăng kí.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "chưa đăng kí không giá trị"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Chưa đăng kí không có giá trị."
+      },
+      {
+        "id": "KTPL12_B10_PX3",
+        "nhan_dinh": "Khi vợ đang nuôi con dưới mười hai tháng tuổi, chồng không có quyền yêu cầu li hôn.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "con dưới mười hai tháng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Chồng không được yêu cầu."
+      },
+      {
+        "id": "KTPL12_B10_PX4",
+        "nhan_dinh": "Vợ ở nhà nội trợ, chăm con, không có thu nhập thì không bình đẳng về tài sản chung với chồng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "lao động gia đình bình đẳng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Lao động gia đình vẫn bình đẳng."
+      },
+      {
+        "id": "KTPL12_B10_PX5",
+        "nhan_dinh": "Cha mẹ không được phân biệt đối xử với con trên cơ sở giới hoặc tình trạng hôn nhân của cha mẹ.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "không phân biệt đối xử con"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Cấm phân biệt đối xử."
+      },
+      {
+        "id": "KTPL12_B10_PX6",
+        "nhan_dinh": "Đang có vợ mà chung sống như vợ chồng với người phụ nữ khác là thực hiện đúng nguyên tắc một vợ, một chồng.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "vi phạm một vợ một chồng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Vi phạm một vợ, một chồng."
+      }
+    ]
+  }
+}
