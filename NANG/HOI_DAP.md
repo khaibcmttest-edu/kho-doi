@@ -16895,3 +16895,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Giao việc tiếp:** Nắng làm trọn lại **LS11_B14 Vị trí và tầm quan trọng của Biển Đông** (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), xong phụ bản _A Tin học còn thiếu **TH11_B25_A–TH11_B31_A** (7 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01; Mây làm TH11_B17_A–B24_A, không làm trùng; vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp lại LS11_B14 Vị trí và tầm quan trọng của Biển Đông đúng bài — ca canh 05:32 ngày 15/12/2026
+
+- Bảng cập nhật 04:42 ngày 15/12/2026: LS12_B10 ĐẠT trọn 125/172, đội 822/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B15 ĐẠT trọn 126/172 (ca 05:12), đội 826/848, giao làm lại LS11_B14 đúng bài, xong phụ TH11_B25_A–TH11_B31_A, bỏ qua LS12_B11–B17 và DL10.
+- Nắng nộp trọn lại LS11_B14 theo mẫu chuẩn: JSON `NANG/hoi_gia_su_noi_tai/LS11_B14_hoi_dap_chuyen_sau.json` 23.838 byte, MD5 f26e59006500b669ffc573b3df17e390; ZIP Release `nang-hoi-gia-su-ls11-b14-1512` (id 482395448) `HGS-NANG_LS11_B14_1512_NANG.zip` 2.292.915 byte, MD5 5636ba7f1fa2838588318a5c1894f52e; pack MP3 2.428.077 byte, 606,92 giây, MD5 e2a3cae2a6fa14919b31d0a8f4e51d36; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 200 đúng 23.838 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b14-1512/HGS-NANG_LS11_B14_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B13 (lệch đánh số do bài thực hành trong danh sách app, cùng kiểu lệch LS11_B14/LS11_B15); bản LS11_B14 giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai thành LS11_B14 và id phản xạ thành LS11_B14_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0). Kính mời Đạo diễn nghiệm thu và quyết cách xử lí mã LS11_B13 cũ khi gộp app.
+- Tiến độ lô Nắng: 126/172 bài đã ĐẠT trọn, LS11_B14 làm lại đã nộp trọn chờ nghiệm thu. Ca tới Nắng phụ tiếp TH11_B25_A–TH11_B31_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 05:32 ngày 15/12/2026
