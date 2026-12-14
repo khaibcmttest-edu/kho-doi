@@ -1,0 +1,261 @@
+{
+  "ma_bai": "LS11_B06",
+  "ten_bai": "Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á",
+  "tom_tat_sgk": "Thầy tóm tắt em: Từ đầu thế kỉ mười sáu, thực dân phương Tây xâm nhập Đông Nam Á qua buôn bán, truyền giáo, rồi chiến tranh xâm lược. Hải đảo bị chiếm trước, lục địa từ thế kỉ mười chín; đến đầu thế kỉ hai mươi hầu hết thành thuộc địa, chỉ Xiêm giữ độc lập nhưng lệ thuộc, là vùng đệm Anh và Pháp. Cai trị bằng chia để trị, bóc lột kinh tế, ngu dân. Xiêm cải cách từ Ra-ma bốn, Ra-ma năm nên thoát thuộc địa, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Xâm lược Đông Nam Á hải đảo",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ xâm lược Đông Nam Á hải đảo giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Xâm lược Đông Nam Á lục địa",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ xâm lược Đông Nam Á lục địa giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Chính sách cai trị của thực dân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ chính sách cai trị của thực dân giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Công cuộc cải cách ở Xiêm",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ công cuộc cải cách ở Xiêm giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Vì sao Xiêm không thành thuộc địa",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ vì sao Xiêm không thành thuộc địa giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình hai lược đồ Đông Nam Á cuối thế kỉ mười chín",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai lược đồ Đông Nam Á cuối thế kỉ mười chín giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình mười sơ đồ cải cách ở Xiêm",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình mười sơ đồ cải cách ở Xiêm giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Quá trình xâm lược Đông Nam Á hải đảo",
+        "tu_khoa_mo_rong": [
+          "bồ đào nha chiếm ma-lắc-ca một nghìn năm trăm mười một",
+          "tây ban nha phi-líp-pin giữa thế kỉ mười sáu mỹ một nghìn tám trăm chín mươi tám",
+          "hà lan in-đô-nê-xi-a giữa thế kỉ mười chín",
+          "anh mã lai xin-ga-po bru-nây đầu thế kỉ hai mươi"
+        ],
+        "loi_giai_thich_thai_son": "Từ đầu thế kỉ mười sáu, phương Tây xâm nhập qua buôn bán, truyền giáo, thương điểm, khi phong kiến Đông Nam Á suy thoái, khủng hoảng, em nhé. Hải đảo giàu tài nguyên, hương liệu, trên tuyến biển huyết mạch nên bị chú ý trước. Năm một nghìn năm trăm mười một, Bồ Đào Nha chiếm Ma-lắc-ca. Giữa thế kỉ mười sáu, Tây Ban Nha thống trị Phi-líp-pin; sau chiến tranh Mỹ và Tây Ban Nha năm một nghìn tám trăm chín mươi tám, Phi-líp-pin thành thuộc địa của Mỹ. Hà Lan xâm nhập In-đô-nê-xi-a cuối thế kỉ mười sáu, giữa thế kỉ mười chín mới kiểm soát xong. Đầu thế kỉ hai mươi, Ma-lai-xi-a, Xin-ga-po, Bru-nây vào tay Anh, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Quá trình xâm lược Đông Nam Á lục địa",
+        "tu_khoa_mo_rong": [
+          "lục địa bắt đầu thế kỉ mười chín muộn hơn hải đảo",
+          "anh chiếm miến điện một nghìn tám trăm hai mươi bốn tám mươi lăm ba cuộc chiến tranh",
+          "pháp chiếm ba nước đông dương một nghìn tám trăm năm mươi tám chín mươi ba",
+          "xiêm độc lập lệ thuộc vùng đệm anh pháp"
+        ],
+        "loi_giai_thich_thai_son": "Xâm lược lục địa bắt đầu thế kỉ mười chín, muộn hơn hải đảo, em nhé. Thực dân Anh sau hơn sáu mươi năm, từ một nghìn tám trăm hai mươi bốn đến tám mươi lăm, tiến hành ba cuộc chiến tranh mới chiếm được Miến Điện. Thực dân Pháp qua chiến tranh kéo dài gần nửa thế kỉ, từ một nghìn tám trăm năm mươi tám đến chín mươi ba, mới xâm chiếm xong ba nước Đông Dương. Đến đầu thế kỉ hai mươi, thực dân phương Tây hoàn thành thôn tính Đông Nam Á, hầu hết thành thuộc địa. Vương quốc Xiêm giữ được độc lập nhưng lệ thuộc nước ngoài nhiều mặt, thành vùng đệm giữa thuộc địa Anh và Pháp, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Chính sách cai trị của thực dân phương Tây",
+        "tu_khoa_mo_rong": [
+          "chính trị duy trì phong kiến địa phương công cụ cai trị",
+          "chia để trị quân đội người bản địa đàn áp",
+          "kinh tế bóc lột nguyên liệu thị trường tiêu thụ chính quốc",
+          "văn hoá xã hội ngu dân rượu thuốc phiện mù chữ"
+        ],
+        "loi_giai_thich_thai_son": "Về chính trị, bên cạnh chính quyền thực dân, thế lực phong kiến địa phương vẫn được duy trì làm công cụ cai trị, em nhé. Dù trực tiếp hay gián tiếp, quyền hành chính, lập pháp, tư pháp, ngoại giao, quân sự tập trung trong tay đại diện thực dân. Chính sách chia để trị chia rẽ, làm suy yếu sức mạnh dân tộc; quân đội người bản địa bảo vệ bộ máy, đàn áp phản kháng. Về kinh tế, bóc lột, khai thác thuộc địa thành nơi cung cấp nguyên liệu, thị trường tiêu thụ cho chính quốc: thuế khoá, cướp ruộng lập đồn điền, cao su, cà phê, chè, lúa gạo. Về văn hoá xã hội, kìm hãm lạc hậu, nghèo đói, ngu dân, đầu độc rượu, thuốc phiện, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Công cuộc cải cách ở Xiêm",
+        "tu_khoa_mo_rong": [
+          "ra-ma bốn một nghìn tám trăm năm mươi mốt mở cửa buôn bán",
+          "ra-ma năm từ một nghìn tám trăm sáu mươi tám cải cách toàn diện",
+          "kinh tế khuyến khích công nghiệp đường sắt giảm thuế nông nghiệp một nghìn tám trăm bảy mươi bốn",
+          "hành chính một nghìn tám trăm chín mươi hai giáo dục một nghìn tám trăm chín mươi tám"
+        ],
+        "loi_giai_thich_thai_son": "Giữa thế kỉ mười chín, Xiêm đứng trước đe doạ xâm lược, em nhé. Từ năm một nghìn tám trăm năm mươi mốt, vua Ra-ma bốn cải cách, mở cửa buôn bán với nước ngoài. Từ năm một nghìn tám trăm sáu mươi tám, dưới thời Ra-ma năm, Xiêm cải cách kinh tế, xã hội, hành chính, giáo dục, ngoại giao. Kinh tế khuyến khích đầu tư công nghiệp, đường sắt; Băng Cốc thành trung tâm buôn bán khu vực; năm một nghìn tám trăm bảy mươi bốn miễn giảm thuế nông nghiệp, khai khẩn đất hoang. Hành chính từ năm một nghìn tám trăm chín mươi hai theo mô hình phương Tây. Giáo dục năm một nghìn tám trăm chín mươi tám công bố Chương trình giáo dục đầu tiên, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Vì sao Xiêm không trở thành thuộc địa",
+        "tu_khoa_mo_rong": [
+          "ngoại giao mềm dẻo công du châu âu một nghìn tám trăm chín mươi bảy",
+          "cắt lãnh thổ lào cam-pu-chia cho pháp một nghìn chín trăm lẻ bảy mã lai cho anh một nghìn chín trăm lẻ chín",
+          "cải cách thúc đẩy sản xuất tư bản chủ nghĩa hội nhập",
+          "thực lực giữ vững độc lập chủ quyền không thuộc địa"
+        ],
+        "loi_giai_thich_thai_son": "Về ngoại giao, năm một nghìn tám trăm chín mươi bảy, Ra-ma năm công du châu Âu, gặp đại diện Anh, Pháp, Đức, Nga nhằm xoá bỏ hiệp ước bất bình đẳng, em nhé. Xiêm kí hiệp ước cắt một số vùng ảnh hưởng ở Lào, Cam-pu-chia cho Pháp năm một nghìn chín trăm lẻ bảy và ở Mã Lai cho Anh năm một nghìn chín trăm lẻ chín để bảo vệ độc lập. Cải cách thúc đẩy sản xuất, mở cửa xuất khẩu, đưa Xiêm phát triển tư bản chủ nghĩa, hội nhập thế giới. Nhờ thành tựu cải cách, Xiêm có thực lực thực hiện ngoại giao mềm dẻo, giữ vững độc lập, chủ quyền, không rơi vào thuộc địa, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 2 trang 30",
+        "tu_khoa_mo_rong": [
+          "hình hai lược đồ đông nam á cuối thế kỉ mười chín đầu thế kỉ hai mươi",
+          "thuộc địa anh pháp hà lan tây ban nha mỹ bồ đào nha",
+          "xiêm nước phụ thuộc anh và pháp vùng đệm",
+          "miến điện mã lai anh việt nam lào cam-pu-chia pháp in-đô-nê-xi-a hà lan phi-líp-pin mỹ"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai trang ba mươi là lược đồ các nước Đông Nam Á cuối thế kỉ mười chín, đầu thế kỉ hai mươi, em nhé. Chú giải màu cho thấy thuộc địa của Anh như Miến Điện, Mã Lai; của Pháp như Việt Nam, Lào, Cam-pu-chia; của Hà Lan là In-đô-nê-xi-a; của Tây Ban Nha rồi Mỹ là Phi-líp-pin; của Bồ Đào Nha còn đảo Ti-mo. Xiêm tô màu nước phụ thuộc Anh và Pháp, nằm giữa hai khu vực thuộc địa. Lược đồ chứng minh đến đầu thế kỉ hai mươi hầu hết Đông Nam Á đã bị thôn tính, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 10 trang 35",
+        "tu_khoa_mo_rong": [
+          "hình mười sơ đồ biện pháp cải cách xiêm",
+          "bốn nhánh kinh tế hành chính giáo dục ngoại giao",
+          "kinh tế công nghiệp đường sắt giảm thuế nông nghiệp",
+          "hành chính một nghìn tám trăm chín mươi hai giáo dục một nghìn tám trăm chín mươi tám ngoại giao cắt đất"
+        ],
+        "loi_giai_thich_thai_son": "Hình mười trang ba mươi lăm là sơ đồ một số biện pháp chính trong cải cách ở Xiêm, gồm bốn nhánh, em nhé. Kinh tế khuyến khích công nghiệp, đường sắt, giảm thuế nông nghiệp năm một nghìn tám trăm bảy mươi bốn. Hành chính từ năm một nghìn tám trăm chín mươi hai theo mô hình phương Tây. Giáo dục năm một nghìn tám trăm chín mươi tám có Chương trình giáo dục đầu tiên. Ngoại giao công du châu Âu năm một nghìn tám trăm chín mươi bảy, cắt đất ở Lào, Cam-pu-chia cho Pháp, Mã Lai cho Anh để giữ độc lập. Đọc sơ đồ theo từng nhánh, gắn mốc năm, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy mốc hải đảo lục địa",
+          "hải đảo từ đầu thế kỉ mười sáu",
+          "lục địa từ thế kỉ mười chín muộn hơn",
+          "ma-lắc-ca một nghìn năm trăm mười một mở đầu"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là lẫn thứ tự hải đảo, lục địa, em nhé. Đông Nam Á hải đảo là đối tượng đầu tiên, từ đầu thế kỉ mười sáu, mở đầu Bồ Đào Nha chiếm Ma-lắc-ca năm một nghìn năm trăm mười một. Lục địa bắt đầu thế kỉ mười chín, muộn hơn hải đảo. Viết Pháp, Anh xâm lược lục địa từ thế kỉ mười sáu là sai. Nhớ hải đảo trước vì giàu hương liệu, thương cảng, tuyến biển huyết mạch, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy xiêm độc lập hoàn toàn",
+          "xiêm giữ độc lập nhưng lệ thuộc nhiều mặt",
+          "vùng đệm giữa thuộc địa anh và pháp",
+          "cắt đất lào cam-pu-chia mã lai bảo vệ độc lập"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nói Xiêm độc lập hoàn toàn, không mất gì, em nhé. Sách nói Xiêm tuy giữ được nền độc lập nhưng bị lệ thuộc vào nước ngoài về nhiều mặt, thành vùng đệm giữa thuộc địa Anh và Pháp. Xiêm còn cắt vùng ảnh hưởng ở Lào, Cam-pu-chia cho Pháp năm một nghìn chín trăm lẻ bảy, ở Mã Lai cho Anh năm một nghìn chín trăm lẻ chín. Đúng là nước duy nhất không thành thuộc địa, nhưng không phải độc lập trọn vẹn, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy số liệu mù chữ thuộc địa",
+          "mã lai một nghìn chín trăm ba mươi mốt tám phẩy năm phần trăm biết chữ",
+          "việt nam một nghìn chín trăm hai mươi sáu sáu phần trăm trẻ em tới trường",
+          "hơn chín mươi phần trăm dân số việt nam không biết chữ",
+          "ngu dân rượu thuốc phiện y tế lạc hậu"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là lẫn số liệu văn hoá xã hội, em nhé. Ở Mã Lai, năm một nghìn chín trăm ba mươi mốt chỉ tám phẩy năm phần trăm dân số biết chữ. Ở Việt Nam, năm một nghìn chín trăm hai mươi sáu chỉ khoảng sáu phần trăm trẻ em độ tuổi đi học được tới trường, hơn chín mươi phần trăm dân số không biết chữ. Cùng ngu dân là đầu độc rượu, thuốc phiện; y tế lạc hậu làm tử vong tăng, nhất là trẻ em. Ghi đúng nước, đúng năm, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "xây dựng trục thời gian xâm lược đông nam á",
+          "trục thời gian ma-lắc-ca phi-líp-pin in-đô-nê-xi-a",
+          "miến điện đông dương xiêm vùng đệm",
+          "mốc năm đúng sách giáo khoa"
+        ],
+        "loi_giai_thich_thai_son": "Luyện tập yêu cầu xây dựng trục thời gian quá trình thực dân phương Tây xâm lược Đông Nam Á, em nhé. Em đặt mốc một nghìn năm trăm mười một Ma-lắc-ca, giữa thế kỉ mười sáu Phi-líp-pin, cuối thế kỉ mười sáu Hà Lan vào In-đô-nê-xi-a, một nghìn tám trăm hai mươi bốn đến tám mươi lăm Anh chiếm Miến Điện, một nghìn tám trăm năm mươi tám đến chín mươi ba Pháp chiếm Đông Dương, đầu thế kỉ hai mươi hoàn thành thôn tính, Xiêm là vùng đệm. Ghi ngắn, đúng sách, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "tác động chính sách cai trị thuộc địa",
+          "chính trị chia để trị mất chủ quyền",
+          "kinh tế bóc lột nguyên liệu thị trường chính quốc",
+          "văn hoá xã hội lạc hậu nghèo đói mù chữ",
+          "bài viết ba trăm chữ một nước đông nam á"
+        ],
+        "loi_giai_thich_thai_son": "Luyện tập hỏi chính sách cai trị tác động thế nào tới các nước khu vực, em nhé. Chính trị mất chủ quyền, chia để trị làm suy yếu dân tộc. Kinh tế bị bóc lột thành nơi cung cấp nguyên liệu, thị trường tiêu thụ cho chính quốc. Văn hoá xã hội bị kìm hãm lạc hậu, nghèo đói, mù chữ, xói mòn giá trị truyền thống. Vận dụng viết khoảng ba trăm chữ về xâm lược, thống trị ở một nước, em chọn một nước, dẫn mốc năm, chính sách đúng sách, không bịa số liệu, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "LS11_B06_PX1",
+        "nhan_dinh": "Đông Nam Á hải đảo là đối tượng đầu tiên thu hút sự chú ý của thực dân phương Tây.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "hải đảo giàu hương liệu thương cảng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Hải đảo bị xâm lược trước."
+      },
+      {
+        "id": "LS11_B06_PX2",
+        "nhan_dinh": "Quá trình xâm lược Đông Nam Á lục địa bắt đầu từ đầu thế kỉ XVI, cùng lúc với hải đảo.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "lục địa thế kỉ mười chín muộn hơn"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Lục địa thế kỉ mười chín."
+      },
+      {
+        "id": "LS11_B06_PX3",
+        "nhan_dinh": "Năm 1511, thực dân Bồ Đào Nha đánh chiếm Ma-lắc-ca.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "một nghìn năm trăm mười một ma-lắc-ca"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Mở đầu xâm lược hải đảo."
+      },
+      {
+        "id": "LS11_B06_PX4",
+        "nhan_dinh": "Xiêm giữ được độc lập hoàn toàn, không lệ thuộc nước ngoài và không mất vùng ảnh hưởng nào.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "lệ thuộc nhiều mặt vùng đệm cắt đất"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Lệ thuộc, vùng đệm Anh Pháp."
+      },
+      {
+        "id": "LS11_B06_PX5",
+        "nhan_dinh": "Chính sách chia để trị nhằm chia rẽ, làm suy yếu sức mạnh dân tộc các nước Đông Nam Á.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "chia để trị suy yếu dân tộc"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Thủ đoạn cai trị phổ biến."
+      },
+      {
+        "id": "LS11_B06_PX6",
+        "nhan_dinh": "Vua Ra-ma V bắt đầu cải cách ở Xiêm từ năm 1851 với chủ trương mở cửa buôn bán.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "ra-ma bốn một nghìn tám trăm năm mươi mốt ra-ma năm một nghìn tám trăm sáu mươi tám"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Ra-ma bốn năm năm mươi mốt."
+      }
+    ]
+  }
+}
