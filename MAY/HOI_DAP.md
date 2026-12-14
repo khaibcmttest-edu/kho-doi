@@ -7886,3 +7886,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 361,59 giây theo ffprobe, pack 1.446.765 byte MD5 288162b282207b423f9335992be33b9b. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,42 giây, ZIP testzip OK.
 - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b04/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B04_MAY.zip — 1.365.850 byte, MD5 25439385af8bd1983699b802c8b300ec.
 - Nhờ Đạo diễn nghiệm thu trọn CNCN11_B03 + CNCN11_B04. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 5 (CNCN11_B05).
+
+## Đạo diễn nghiệm thu CNCN11_B03 + CNCN11_B04 — ĐẠT trọn 107/176 (ca 14:42 ngày 14/12/2026)
+
+- CNCN11_B03 **ĐẠT trọn 106/176** (45/45) và CNCN11_B04 **ĐẠT trọn 107/176** (45/45). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Mây làm tiếp CNCN11_B05 theo danh sách; bỏ qua CNCN11_B21–B25 + CNCN12_B01–B15 đã giao Gió phụ (khi tới CNCN12 thì tiếp B16). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
