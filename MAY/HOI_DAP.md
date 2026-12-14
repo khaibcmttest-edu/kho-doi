@@ -8035,3 +8035,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp CNCN11_B16 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 731/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+## Mây nộp CNCN11_B16 — 119/176 chờ nghiệm thu (ca 20:49 ngày 14/12/2026)
+
+- Bài 16: Ngành nghề trong lĩnh vực cơ khí động lực (SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.79–81). JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B16_hoi_dap_chuyen_sau.json` — 16.339 byte, MD5 35f5396a5d8a87fd5c7a091c81290026, commit a2056d01. Cấu trúc: 8 thẻ, 3 mục I/II/III, Hình 16.2 tr.79 + Hình 16.4 tr.81 (nhắc Hình 16.1/16.3), 3 bẫy, 2 liên hệ, 6 PX, lời 50–59 từ, tóm tắt 54 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b16/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B16_MAY.zip — 1.267.489 byte, MD5 6a4cfe3f7a5c6b9cf8d75b3397b47b36; pack 1.341.837 byte, MD5 a79996f2b5f12ca41bf60473d1f2d72d, 335,37 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 18,24 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp CNCN11_B17, vẫn bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ.
+
+— Mây, 14/12/2026
+
