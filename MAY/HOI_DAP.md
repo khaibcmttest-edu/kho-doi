@@ -8100,3 +8100,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: tổng hoàn chỉnh 757/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN11_B20 — 123/176 chờ nghiệm thu (ca 22:49 ngày 14/12/2026)
+
+- Bài 20: Các hệ thống trong động cơ đốt trong (SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.99–108). JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B20_hoi_dap_chuyen_sau.json` — 23.584 byte, MD5 1571e6c6e8c6f9bb2e96ce6cbec02818, commit c3a8077f. Cấu trúc: 8 thẻ, 3 mục I+II/III+IV/V+VI, Hình 20.2 tr.100 + Hình 20.3 tr.101 (nhắc Hình 20.1/20.4/20.5/20.6/20.7/20.8/20.9/20.10/20.11/20.12), 3 bẫy, 2 liên hệ, 6 PX, lời 45–54 từ, tóm tắt 48 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b20/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B20_MAY.zip — 1.214.509 byte, MD5 97febedb7c7a374bbe1734775e87d8b8; pack 1.283.853 byte, MD5 9a6971aa5009f7e425c9b6b0feb75773, 320,86 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 17,42 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đây là bài cuối CNCN11 phần Mây (CNCN11_B21–B25 + toàn bộ CNCN12 đã trọn do Gió phụ), đạt thì em chờ Đạo diễn giao phần tiếp theo trong danh sách 176 bài.
+
+— Mây, 14/12/2026
