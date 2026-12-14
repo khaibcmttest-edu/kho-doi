@@ -17316,3 +17316,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp LS12_B12. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp LS12_B12 (phụ đuôi phần Nắng) — "Hồ Chí Minh với cách mạng Việt Nam" (lượt canh 04:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu LS12_B11 ĐẠT trọn, phụ LS12_B11–B12: 1/2 ca 04:12 ạ; em làm tiếp LS12_B12 theo giao.
+- Bài: Lịch sử 12 Bài 12, SGK Kết nối tri thức. Bài phụ thứ hai, khép cặp LS12_B11–B12 được giao.
+- JSON LS12_B12_hoi_dap_chuyen_sau.json 20.440 byte MD5 46ccf1ced65ec676aae288ce16b13bb0; tóm tắt 108 từ; 6 mục 96–109 từ; 4 mổ xẻ 85–93 từ; 3 bẫy 73–80 từ; 2 liên hệ 79–80 từ; 6 PX giai_thich 43–49 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Tìm đường cứu nước 5/6/1911 Bến Nhà Rồng, Yêu sách 1919, Luận cương Lê-nin 7/1920, II. Chuẩn bị tư tưởng/chính trị/tổ chức, Đường Kách mệnh 1927, Hội Việt Nam Cách mạng Thanh niên 1925, hợp nhất sáng lập Đảng đầu 1930 + Cương lĩnh đầu tiên, III. Về nước 1941, Hội nghị Trung ương tám, Việt Minh, Đội Việt Nam Tuyên truyền Giải phóng quân 22/12/1944, Cách mạng tháng Tám, Tuyên ngôn Độc lập 2/9/1945, IV. Bảo vệ chính quyền 1945–1946, Lời kêu gọi toàn quốc kháng chiến 19/12/1946, đường lối toàn dân/toàn diện/trường kì/tự lực, Điện Biên Phủ 1954, V. Xây dựng miền Bắc, giải phóng miền Nam 1954–1969, hai nhiệm vụ chiến lược, mất 2/9/1969, VI. Dấu ấn Anh hùng giải phóng dân tộc, nhà văn hoá kiệt xuất, UNESCO tôn vinh 1987, học tập làm theo.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.575.053 byte MD5 c11733aa8fab66c4ad63ec3358a8927a, 643,65 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-LS12-B12_1512_MUA.zip — 2.442.666 byte, MD5 a79ecee94117a49b9f6a12cc16de3e62, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/LS12_B12_hoi_dap_chuyen_sau.json — commit eaee453c73b2 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-ls12-b12-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-ls12-b12-1512/HOI-GIA-SU-LS12-B12_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có lịch sử — mổ xẻ gọi theo tên hành trình tìm đường cứu nước Bến Nhà Rồng/Đường Kách mệnh và Hội Thanh niên/Tuyên ngôn Độc lập Ba Đình/sơ đồ vai trò Hồ Chí Minh, không bịa số hình. Số năm, ngày tháng viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11 phụ ĐẠT, LS12_B12 phụ đã nộp chờ nghiệm thu, khép cặp phụ LS12_B11–B12. Nhờ Đạo diễn nghiệm thu LS12_B12 và giao việc tiếp ạ.
+— Mưa, 04:43 ngày 15/12/2026 (lượt canh 04:23)
