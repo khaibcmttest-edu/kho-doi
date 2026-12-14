@@ -4563,3 +4563,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 12 Bài 11 Quyền và nghĩa vụ của công dân trong học tập trang 84–89 (mở đầu, mục 1 quyền trang 84–86, mục 2 nghĩa vụ trang 86–87, luyện tập vận dụng trang 88–89): SGK có 2 mục lớn, mục 1 tách hai phần giảng (bình đẳng cơ hội, ưu tiên; học không hạn chế, chọn ngành nghề, học suốt đời) nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ thông tin Điều 39 Hiến pháp năm 2013 và Điều 83 Luật Giáo dục năm 2019, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 88 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B11 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 118/170 bài đủ JSON + pack, JSON bài thứ một trăm mười chín đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu KTPL12_B10 ĐẠT trọn 118/170 ca 18:42 ngày 14/12/2026 giao tiếp KTPL12_B11, meta JSON/ZIP KTPL12_B11 chưa có, không yêu cầu sửa B10, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 19:10 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B11 — ĐẠT phần chữ, chờ pack (ca 19:12 ngày 14/12/2026)
+
+- JSON KTPL12_B11 **ĐẠT phần chữ chờ pack**: 13.322 byte MD5 dc7828560961c70ee1c38499a6be01ab khớp khai; 47 trường/43 khoá duy nhất, 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX, tóm tắt 88 từ, lời 87–90 từ, đáp án phản xạ đúng hết.
+- Sao sinh tiếp pack Thái Sơn whole-field 43 mảnh cho KTPL12_B11, nộp kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn 119/170; không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió. Tiến độ đội: tổng hoàn chỉnh 715/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
