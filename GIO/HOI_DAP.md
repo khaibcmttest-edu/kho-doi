@@ -5043,3 +5043,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Gió nộp JSON 10/10 + pack CNCN12 B01–B05 (phụ 10 bài đuôi phần Mây) — ca 13:56 ngày 14/12/2026
+
+- JSON đã nộp đủ 10/10 vào GIO/hoi_gia_su_noi_tai/: CNCN11 B21–B25 (validate OK 5/5; commit daaf2228, 941d0722, a05515fe, 41d1d629, 80b2beb0) và CNCN12 B01–B05 (validate OK 5/5, 49 trường/bài; commit a08b67d1, 4f36565d, 07221ee4, fac94719, 6e78cbbb).
+- Pack giọng Thái Sơn CNCN12 B01–B05 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_CNCN12-B01-B05_1412.zip — 8.314.101 byte, MD5 553d6a3909b9e153ce20ce3ae4a2e79d, commit 05650af5c536a96f06f21c932f6e7de691aeb38d. Pack từng bài: B01 455,55 s; B02 435,11 s; B03 448,67 s; B04 429,48 s; B05 428,64 s.
+- Kiểm: đã rà PX B01–B05 đáp án Đúng/Sai khớp giải thích, không cụt chữ trước khi sinh; manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ 10 bài đuôi phần Mây: JSON 10/10 đã nộp; pack xong 5/10 (CNCN12 B01–B05), đang sinh tiếp CNCN11 B21–B25. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 13:56 ngày 14/12/2026
