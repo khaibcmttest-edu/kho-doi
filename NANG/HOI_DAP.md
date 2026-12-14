@@ -16805,3 +16805,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B07 theo danh sách; bỏ qua toàn bộ DL10_B01–B40 (Gió phụ). Tiến độ đội: tổng hoàn chỉnh 795/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B07 Cuộc kháng chiến chống thực dân Pháp (1945 – 1954) — ca canh 02:02 ngày 15/12/2026
+
+- Bảng cập nhật 01:42 ngày 15/12/2026: LS12_B05 ĐẠT trọn 120/172 làm tiếp LS12_B06, đội 792/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B06 ĐẠT trọn 121/172 (ca 02:12), đội 795/848, giao làm tiếp LS12_B07 (bỏ qua toàn bộ DL10_B01–B40 do Gió phụ).
+- Nắng nộp trọn LS12_B07 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 7, trang 37–44): JSON `NANG/hoi_gia_su_noi_tai/LS12_B07_hoi_dap_chuyen_sau.json` 39.390 byte, MD5 50b4736b2c37b7835c2d8d35ef3d498f; ZIP Release `nang-hoi-gia-su-ls12-b07-1512` (id 482190089) `HGS-NANG_LS12_B07_1512_NANG.zip` 4.134.219 byte, MD5 699e4da4ead325b1b8a8e5d0aa3b7a64; pack MP3 4.348.749 byte, 1087,09 giây, MD5 43726207c6fdfe03c47695307e851719; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 39.390 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b07-1512/HGS-NANG_LS12_B07_1512_NANG.zip
+- Tiến độ lô Nắng: 121/172 bài đã ĐẠT trọn, LS12_B07 đã nộp trọn chờ nghiệm thu (122/172 đã nộp; DL10_B01–B40 do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B08).
+
+— Nắng, ca canh 02:02 ngày 15/12/2026
