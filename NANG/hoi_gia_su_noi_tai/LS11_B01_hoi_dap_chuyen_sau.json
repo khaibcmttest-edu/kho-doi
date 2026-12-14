@@ -1,0 +1,259 @@
+{
+  "ma_bai": "LS11_B01",
+  "ten_bai": "Một số vấn đề chung về cách mạng tư sản",
+  "tom_tat_sgk": "Thầy tóm tắt em: Cách mạng tư sản bùng nổ từ giữa thế kỉ mười sáu đến đầu thế kỉ hai mươi trên tiền đề kinh tế, chính trị, xã hội, tư tưởng, nhằm xoá bỏ rào cản phong kiến, thực dân, mở đường cho chủ nghĩa tư bản phát triển. Giai cấp tư sản và đồng minh lãnh đạo, quần chúng nhân dân là động lực quyết định. Thắng lợi lật đổ quân chủ chuyên chế hoặc giành độc lập dân tộc, em nhé.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tiền đề kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tiền đề kinh tế giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tiền đề chính trị xã hội",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tiền đề chính trị, xã hội giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Tiền đề tư tưởng",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ tiền đề tư tưởng giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Mục tiêu nhiệm vụ lãnh đạo động lực",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục tiêu, nhiệm vụ, lãnh đạo, động lực giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục Kết quả và ý nghĩa",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ kết quả và ý nghĩa giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình hai nông dân Pháp trước cách mạng",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai nông dân Pháp giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình ba tấn công ngục Ba-xti",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình ba tấn công ngục Ba-xti giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_I",
+        "tieu_de_muc": "Tiền đề kinh tế của các cuộc cách mạng tư sản",
+        "tu_khoa_mo_rong": [
+          "kinh tế tư bản trong lòng phong kiến thuộc địa",
+          "anh giữa thế kỉ mười sáu than bốn phần năm châu âu",
+          "mười ba thuộc địa bắc mỹ nguyên liệu thị trường",
+          "pháp công thương nghiệp máy hơi nước luyện kim"
+        ],
+        "loi_giai_thich_thai_son": "Kinh tế tư bản chủ nghĩa ra đời, phát triển trong lòng chế độ phong kiến hoặc chế độ thuộc địa, em nhé. Ở Anh, từ giữa thế kỉ mười sáu, nông nghiệp sản xuất hàng hoá, luyện sắt, thiếc, đóng tàu phát triển nhanh; trước năm một nghìn sáu trăm bốn mươi, than Anh chiếm bốn phần năm tổng sản lượng châu Âu. Mười ba thuộc địa Bắc Mỹ cung cấp nguyên liệu, thị trường; Pháp công thương nghiệp phát triển mạnh, cần xoá bỏ rào cản, em nhé."
+      },
+      {
+        "ma_muc": "MUC_II",
+        "tieu_de_muc": "Tiền đề chính trị và xã hội",
+        "tu_khoa_mo_rong": [
+          "chính sách cai trị phong kiến thực dân bất mãn",
+          "anh vua độc đoán đánh thuế thanh giáo",
+          "pháp vương quyền chuyên chế mật lệnh ấn vua",
+          "tư sản giàu kinh tế không quyền lực chính trị"
+        ],
+        "loi_giai_thich_thai_son": "Chính sách cai trị phong kiến, thực dân gây bất mãn ngày càng lớn cho tư sản và các tầng lớp khác, em nhé. Ở Anh, nhà vua nắm mọi quyền lực, cai trị độc đoán, tự ý đánh thuế, đàn áp tín đồ Thanh giáo. Ở Pháp, vương quyền chuyên chế, mật lệnh có ấn vua bắt, tù đày hàng trăm người. Về xã hội, tư sản giàu kinh tế nhưng không có quyền lực chính trị tương xứng, nông dân, công nhân khổ cực, em nhé."
+      },
+      {
+        "ma_muc": "MUC_III",
+        "tieu_de_muc": "Tiền đề tư tưởng",
+        "tu_khoa_mo_rong": [
+          "hệ tư tưởng chống phong kiến bảo thủ",
+          "ngọn cờ tôn giáo cải cách hà lan anh",
+          "triết học ánh sáng pháp mông-te-xki-ơ vôn-te rút-xô",
+          "hạn chế quyền vua cộng hoà"
+        ],
+        "loi_giai_thich_thai_son": "Để tập hợp quần chúng, giai cấp tư sản cần hệ tư tưởng chống lại hệ tư tưởng phong kiến bảo thủ, em nhé. Các cuộc cách mạng nổ ra sớm ở Nê-đéc-lan, Anh mượn ngọn cờ tôn giáo cải cách: đạo Tin Lành ở Hà Lan, Thanh giáo ở Anh. Ở Pháp, nền tảng là Triết học Ánh sáng với Mông-te-xki-ơ hạn chế quyền vua, Vôn-te quân chủ sáng suốt, tự do tín ngưỡng, Rút-xô xoá bỏ quân chủ, lập cộng hoà, em nhé."
+      },
+      {
+        "ma_muc": "MUC_IV",
+        "tieu_de_muc": "Mục tiêu, nhiệm vụ, giai cấp lãnh đạo và động lực",
+        "tu_khoa_mo_rong": [
+          "xoá bỏ rào cản mở đường chủ nghĩa tư bản",
+          "hai nhiệm vụ dân tộc dân chủ",
+          "lãnh đạo tư sản đồng minh quý tộc mới chủ nô",
+          "quần chúng nhân dân động lực quyết định thắng lợi"
+        ],
+        "loi_giai_thich_thai_son": "Mục tiêu chung là xoá bỏ rào cản kìm hãm kinh tế tư bản chủ nghĩa, mở đường cho chủ nghĩa tư bản phát triển, em nhé. Hai nhiệm vụ cơ bản: dân tộc xoá bỏ phong kiến cát cứ, hình thành thị trường thống nhất hoặc giải phóng dân tộc; dân chủ xoá bỏ phong kiến chuyên chế, xác lập dân chủ tư sản. Lãnh đạo là tư sản và đồng minh; quần chúng nhân dân tham gia đông đảo là động lực quyết định thắng lợi, em nhé."
+      },
+      {
+        "ma_muc": "MUC_V",
+        "tieu_de_muc": "Kết quả và ý nghĩa của các cuộc cách mạng tư sản",
+        "tu_khoa_mo_rong": [
+          "lật đổ quân chủ chuyên chế giành độc lập dân tộc",
+          "đầu thập kỉ bảy mươi thế kỉ mười chín xác lập thế giới",
+          "anh quân chủ lập hiến bắc mỹ nhà nước đầu tiên ngoài châu âu",
+          "pháp cách mạng vĩ đại ảnh hưởng quốc tế"
+        ],
+        "loi_giai_thich_thai_son": "Thắng lợi lật đổ quân chủ chuyên chế hoặc giành độc lập dân tộc, mở đường cho chủ nghĩa tư bản; đầu thập kỉ bảy mươi thế kỉ mười chín, chủ nghĩa tư bản xác lập trên phạm vi thế giới, em nhé. Anh thiết lập quân chủ lập hiến; Bắc Mỹ lập nhà nước đầu tiên ở ngoài châu Âu. Pháp được đánh giá là cuộc cách mạng vĩ đại, giải quyết triệt để nhiệm vụ, ảnh hưởng sâu rộng, ý nghĩa quốc tế lớn lao, em nhé."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 2 trang 8",
+        "tu_khoa_mo_rong": [
+          "hình hai tình cảnh nông dân pháp trước cách mạng",
+          "tranh biếm hoạ tăng lữ quý tộc cưỡi trên lưng",
+          "nông dân đa số nộp tô thuế nghĩa vụ",
+          "mâu thuẫn tăng lữ quý tộc với tư sản nhân dân"
+        ],
+        "loi_giai_thich_thai_son": "Hình hai trang tám là tranh biếm hoạ tình cảnh người nông dân Pháp trước cách mạng, em nhé. Nông dân chiếm đa số, phải nộp nhiều loại tô, thuế cho lãnh chúa, chịu nghĩa vụ khác với Nhà nước và nhà thờ. Công nhân thành thị ngày làm việc kéo dài, lương thấp; bình dân sống tạm bợ, chen chúc ngoại ô. Hình minh hoạ mâu thuẫn giữa tăng lữ, quý tộc phong kiến với tư sản và các tầng lớp nhân dân ngày càng sâu sắc, em nhé."
+      },
+      {
+        "so_hieu_hinh": "Hình 3 trang 10",
+        "tu_khoa_mo_rong": [
+          "hình ba cuộc tấn công ngục ba-xti",
+          "ngày mười bốn tháng bảy một nghìn bảy trăm tám mươi chín",
+          "cách mạng tư sản pháp quần chúng nhân dân",
+          "quốc khánh pháp đại lộ cham ê-li-dê"
+        ],
+        "loi_giai_thich_thai_son": "Hình ba trang mười là cuộc tấn công ngục Ba-xti ngày mười bốn tháng bảy năm một nghìn bảy trăm tám mươi chín trong Cách mạng tư sản Pháp, em nhé. Ngày này mở đầu cách mạng, sau được chọn là ngày Quốc khánh của nước Pháp, như Hình một lễ diễu hành trên Đại lộ Cham Ê-li-dê năm hai nghìn mười hai. Hình chứng minh quần chúng nhân dân tham gia đông đảo, liên tục thì thắng lợi càng triệt để, em nhé."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy lãnh đạo cách mạng tư sản anh",
+          "liên minh tư sản quý tộc mới",
+          "vai trò quan trọng thuộc quý tộc mới",
+          "pháp tư sản độc quyền lãnh đạo"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là nói Cách mạng tư sản Anh do tư sản độc quyền lãnh đạo, em nhé. Sách viết Anh diễn ra dưới sự lãnh đạo của liên minh tư sản và quý tộc mới, song vai trò quan trọng thuộc về quý tộc mới. Bắc Mỹ là liên minh tư sản và chủ nô. Chỉ Cách mạng tư sản Pháp cuối thế kỉ mười tám, giai cấp tư sản mới giành độc quyền lãnh đạo cách mạng, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy hai nhiệm vụ dân tộc dân chủ",
+          "dân tộc thị trường thống nhất giải phóng dân tộc",
+          "dân chủ xoá bỏ phong kiến chuyên chế",
+          "đức i-ta-li-a thống nhất chia cắt lãnh thổ"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là đảo ngược hai nhiệm vụ dân tộc và dân chủ, em nhé. Nhiệm vụ dân tộc nhằm xoá bỏ tình trạng phong kiến cát cứ, hình thành thị trường dân tộc thống nhất hoặc giải phóng dân tộc. Nhiệm vụ dân chủ nhằm xoá bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản. Thống nhất Đức, I-ta-li-a xoá bỏ phân tán chính trị, chia cắt lãnh thổ thuộc nhiệm vụ dân tộc, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy triết học ánh sáng ba đại diện",
+          "mông-te-xki-ơ hạn chế quyền vua",
+          "vôn-te quân chủ sáng suốt tự do tín ngưỡng",
+          "rút-xô xoá bỏ quân chủ lập cộng hoà"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là gán nhầm chủ trương của ba đại diện Triết học Ánh sáng, em nhé. Mông-te-xki-ơ chủ trương hạn chế quyền của vua, đảm bảo quyền tự do của công dân. Vôn-te chủ trương chính quyền quân chủ sáng suốt, bảo vệ tự do tín ngưỡng, khẳng định quyền tư hữu. Rút-xô cho rằng phải xoá bỏ triệt để nền quân chủ, thành lập chế độ cộng hoà. Nhớ đúng người, đúng ý, em nhé."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "lập bảng tóm tắt nét chính cách mạng tư sản",
+          "mục tiêu nhiệm vụ lãnh đạo động lực kết quả ý nghĩa",
+          "vì sao pháp đại cách mạng",
+          "luyện tập trang mười một"
+        ],
+        "loi_giai_thich_thai_son": "Luyện tập trang mười một: lập bảng tóm tắt mục tiêu, nhiệm vụ, giai cấp lãnh đạo, động lực, kết quả, ý nghĩa, rồi trả lời vì sao Cách mạng tư sản Pháp cuối thế kỉ mười tám được coi là đại cách mạng, em nhé. Dẫn chứng: tư sản độc quyền lãnh đạo, nông dân, dân nghèo thành thị tham gia tích cực, sáng tạo, nhiệm vụ giải quyết triệt để, thiết lập dân chủ tư sản, ảnh hưởng quốc tế lớn lao, em nhé."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "sưu tầm tư liệu đoạn văn khoảng hai trăm chữ",
+          "cuộc cách mạng tư sản ấn tượng nhất",
+          "sách báo internet giới thiệu",
+          "vận dụng trang mười một"
+        ],
+        "loi_giai_thich_thai_son": "Vận dụng trang mười một: sưu tầm tư liệu từ sách, báo, internet về một cuộc cách mạng tư sản em ấn tượng nhất và viết đoạn văn ngắn khoảng hai trăm chữ giới thiệu cuộc cách mạng đó, em nhé. Chỉ viết điều em tra cứu thật, gắn đủ tiền đề, mục tiêu, lãnh đạo, động lực, kết quả, ý nghĩa theo khung bài học. Chọn Anh, Bắc Mỹ hoặc Pháp đều được, miễn dẫn chứng khớp sách, em nhé."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "LS11_B01_PX1",
+        "nhan_dinh": "Các cuộc cách mạng tư sản bùng nổ và giành thắng lợi từ giữa thế kỉ XVI đến đầu thế kỉ XX.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "giữa thế kỉ mười sáu đầu thế kỉ hai mươi"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách nêu đúng khoảng thời gian đó."
+      },
+      {
+        "id": "LS11_B01_PX2",
+        "nhan_dinh": "Trong Cách mạng tư sản Anh, giai cấp tư sản giành độc quyền lãnh đạo cách mạng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "quý tộc mới vai trò quan trọng"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Vai trò quan trọng thuộc quý tộc mới."
+      },
+      {
+        "id": "LS11_B01_PX3",
+        "nhan_dinh": "Nhiệm vụ dân chủ của cách mạng tư sản nhằm xoá bỏ chế độ phong kiến chuyên chế, xác lập nền dân chủ tư sản.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "nhiệm vụ dân chủ xoá bỏ chuyên chế"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Sách định nghĩa đúng như vậy."
+      },
+      {
+        "id": "LS11_B01_PX4",
+        "nhan_dinh": "Rút-xô chủ trương xây dựng chính quyền quân chủ sáng suốt, bảo vệ quyền tự do tín ngưỡng.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "vôn-te quân chủ sáng suốt"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đó là chủ trương của Vôn-te."
+      },
+      {
+        "id": "LS11_B01_PX5",
+        "nhan_dinh": "Quần chúng nhân dân tham gia đông đảo, liên tục thì thắng lợi của cách mạng càng triệt để.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "quần chúng động lực quyết định"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Pháp là ví dụ tiêu biểu."
+      },
+      {
+        "id": "LS11_B01_PX6",
+        "nhan_dinh": "Ngày 14 – 7 – 1789, ngày phá ngục Ba-xti, sau này được chọn là ngày Quốc khánh của nước Pháp.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "phá ngục ba-xti quốc khánh pháp"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Mở đầu Cách mạng tư sản Pháp."
+      }
+    ]
+  }
+}
