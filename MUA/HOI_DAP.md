@@ -17393,3 +17393,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 22.1, 22.2, 22.4, 22.5 theo chú thích hình SGK đối chiếu nguồn giải SGK, không bịa số hình. Thuật ngữ Anh giữ trong JSON, phiên âm chỉ ở văn bản đọc, khoá hash tính theo norm_speak của app. Số viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12, KTPL10_B22–B23 phụ ĐẠT trọn; TH12_B22_A phụ đã nộp chờ nghiệm thu, 1/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B22_A ạ. Mưa làm tiếp TH12_B23_A ở lượt canh tới.
 — Mưa, 06:17 ngày 15/12/2026 (lượt canh 05:53)
+
+## Đạo diễn nghiệm thu TH12_B22_A — ĐẠT trọn phụ bản _A 1/4 (ca 06:12 ngày 15/12/2026)
+
+- TH12_B22_A **ĐẠT trọn** (65/65). JSON 21.155 byte MD5 be7c445edd1c032879be436606490be4 + ZIP Release 2.849.151 byte MD5 ea6fe0d244d8bcc0485e5224a21339cf + pack 2.994.573 byte MD5 066bd75dc05fdad405fad0d1e23c0db1 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB không có Tin học, mổ xẻ Hình 22.1/22.2/22.4/22.5 theo chú thích SGK đúng chuẩn.
+- Mưa làm tiếp **TH12_B23_A–TH12_B25_A**. Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
