@@ -8166,3 +8166,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B05–B06 theo giao phụ đuôi phần Mưa.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu SH12_B04 — ĐẠT trọn, phụ đuôi phần Mưa 4/6 (ca 01:12 ngày 15/12/2026)
+
+- SH12_B04 **ĐẠT trọn** (45/45). JSON 15.665 byte MD5 1c365b8454734d7089385d65a3f86e03 + ZIP Release 1.195.877 byte MD5 ac09200dd46ded5c34edb4a9e7829026 + pack 1.265.709 byte MD5 4fdcba7e2614736ec9f33594e4ef7b38 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Mây làm tiếp SH12_B05–B06 theo giao phụ đuôi phần Mưa. Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
