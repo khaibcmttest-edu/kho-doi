@@ -1,0 +1,296 @@
+{
+ "ma_bai": "SH11_B05",
+ "ten_bai": "Bài 5: Thực hành: Quang hợp ở thực vật",
+ "tom_tat_sgk": "Bài năm thực hành quang hợp ở thực vật giúp em quan sát lục lạp trong tế bào lá, tách chiết diệp lục a, diệp lục b, ca-rô-ten, xan-tô-phin bằng sắc kí giấy. Em thiết kế thí nghiệm chứng minh lá tạo tinh bột, thải ô-xi khi có ánh sáng, biết dùng mẫu đối chứng, ghi kết quả, giải thích đúng nguyên lí từng thí nghiệm thật chắc Nhớ đúng số liệu, thứ tự bước, mẫu đối chứng để trả lời câu hỏi thực hành. nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Dụng cụ, hoá chất, mẫu vật (trang ba mươi lăm)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mục đích, chuẩn bị thực hành quang hợp giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Biểu bì lá rong mái chèo, thài lài tía (trang ba mươi lăm)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần quan sát lục lạp trong tế bào lá giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần A-xê-tôn, sắc kí giấy, bốn vệt màu (trang ba mươi sáu)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tách chiết sắc tố bằng sắc kí giấy giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Để tối, bịt giấy đen, thử i-ốt (trang ba mươi sáu, ba mươi bảy)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thí nghiệm tạo tinh bột ở lá giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Rong đuôi chó, phễu, ống nghiệm, que đóm (trang ba mươi bảy)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần thí nghiệm thải ô-xi của rong đuôi chó giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Đối chứng, đun cách thuỷ cồn (trang ba mươi bảy)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần báo cáo, giải thích, an toàn thực hành giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ bình sắc kí: bản sắc kí, dung môi, vết sắc tố trên cùng",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ bình sắc kí tách sắc tố giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ bản sắc kí: vạch xuất phát cách mép dưới hai xăng-ti-mét",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ bản sắc kí, vạch xuất phát giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ quy trình thử tinh bột: để tối, bịt lá, đun cồn, nhỏ i-ốt",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ quy trình thử tinh bột ở lá giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ thí nghiệm thải ô-xi: cốc sáng có bọt khí, cốc tối không ô-xi",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ thí nghiệm thải ô-xi, đối chứng tối giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Mục đích, chuẩn bị thực hành: Dụng cụ, hoá chất, mẫu vật (trang ba mươi lăm)",
+    "loi_giai_thich_thai_son": "Bài thực hành gồm bốn thí nghiệm: quan sát lục lạp, tách chiết sắc tố, chứng minh tạo tinh bột, thải ô-xi trong quang hợp. Dụng cụ gồm kính hiển vi, kim mũi mác, lam kính, la-men, bình tam giác, giấy sắc kí, ống ép-pen-đóp, đĩa pê-tri, đèn cồn, que đóm. Hoá chất gồm a-xê-tôn tám mươi phần trăm, dung môi sắc kí, cồn chín mươi độ, dung dịch i-ốt. Mẫu vật lá rong mái chèo, thài lài tía, khoai tây, rong đuôi chó Chuẩn bị đủ giúp thí nghiệm đúng giờ. nhé em.",
+    "tu_khoa_mo_rong": [
+     "mục đích thực hành",
+     "dụng cụ hoá chất",
+     "tr.35"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Quan sát lục lạp: Biểu bì lá rong mái chèo, thài lài tía (trang ba mươi lăm)",
+    "loi_giai_thich_thai_son": "Cuốn phiến lá rong mái chèo quanh ngón tay trỏ, dùng kim mũi mác bóc lớp biểu bì, đặt lên lam kính, nhỏ giọt nước, đậy la-men, quan sát kính hiển vi vật kính mười lần, bốn mươi lần. Trong tế bào biểu bì thấy nhiều lục lạp hình bầu dục, màu xanh lục, chứa diệp lục quang hợp. Lá thài lài tía làm tương tự, lục lạp nổi rõ trên nền tím của tế bào Lục lạp chuyển động theo dòng chất nguyên sinh, tránh ánh sáng quá mạnh chiếu vào. nhé em.",
+    "tu_khoa_mo_rong": [
+     "quan sát lục lạp",
+     "rong mái chèo",
+     "thài lài tía",
+     "tr.35"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Tách chiết sắc tố: A-xê-tôn, sắc kí giấy, bốn vệt màu (trang ba mươi sáu)",
+    "loi_giai_thich_thai_son": "Cân khoảng hai gam lá tươi bỏ cuống, gân chính, cắt nhỏ cho vào bình tam giác, đổ khoảng hai mươi mi-li-lít a-xê-tôn tám mươi phần trăm ngập mẫu, sau một giờ thu dung dịch sắc tố. Chấm dịch sắc tố đậm đặc lên vạch xuất phát bản sắc kí, nhúng vào dung môi pê-trô-li-um ê-te, ê-tha-nôn tỉ lệ mười bốn trên một. Sau khoảng mười phút tách bốn vệt: ca-rô-ten, xan-tô-phin, diệp lục a, diệp lục b Đậy kín bình giữ dung môi không bay hơi. nhé em.",
+    "tu_khoa_mo_rong": [
+     "tách chiết sắc tố",
+     "sắc kí giấy",
+     "acetone 80%",
+     "tr.36"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Tạo tinh bột: Để tối, bịt giấy đen, thử i-ốt (trang ba mươi sáu, ba mươi bảy)",
+    "loi_giai_thich_thai_son": "Đặt chậu khoai tây trong bóng tối hai ngày để lá dùng hết tinh bột cũ, dùng băng giấy đen bịt kín một phần lá cả hai mặt, đem cây ra nắng bốn đến sáu giờ. Ngắt lá, bỏ giấy đen, đun cách thuỷ trong cồn chín mươi độ tẩy diệp lục, rửa nước ấm, nhúng dung dịch i-ốt. Phần lá được sáng xanh tím chứng tỏ có tinh bột; phần bị che không đổi màu Ánh sáng là điều kiện cần tạo tinh bột. nhé em.",
+    "tu_khoa_mo_rong": [
+     "tinh bột",
+     "iodine xanh tím",
+     "giấy đen",
+     "tr.37"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Thải ô-xi: Rong đuôi chó, phễu, ống nghiệm, que đóm (trang ba mươi bảy)",
+    "loi_giai_thich_thai_son": "Cho hai cành rong đuôi chó vào hai phễu thuỷ tinh, ngọn rong hướng về miệng phễu, úp ngược phễu vào hai cốc nước, úp ống nghiệm đầy nước lên cuống phễu. Một cốc đặt ngoài ánh sáng, một cốc để bóng tối làm đối chứng. Cốc sáng xuất hiện bọt khí dồn lên ống nghiệm; đưa que đóm còn tàn đỏ vào miệng ống, que đóm bùng cháy chứng tỏ khí là ô-xi Bọt khí càng nhiều khi nắng càng mạnh, chứng tỏ cường độ quang hợp tăng theo sáng. nhé em.",
+    "tu_khoa_mo_rong": [
+     "thải oxygen",
+     "rong đuôi chó",
+     "que đóm",
+     "tr.37"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Báo cáo, giải thích, an toàn: Đối chứng, đun cách thuỷ cồn (trang ba mươi bảy)",
+    "loi_giai_thich_thai_son": "Báo cáo thực hành ghi mục đích, cách tiến hành, kết quả, giải thích từng thí nghiệm kèm hình vẽ lục lạp, vệt sắc tố. Mẫu đối chứng giúp khẳng định ánh sáng quyết định tạo tinh bột, thải ô-xi, không phải yếu tố khác. Cồn, a-xê-tôn dễ cháy, bay hơi nên đun cách thuỷ, đậy kín ống sắc tố, tránh lửa trần. Vệ sinh dụng cụ, rửa tay sau khi dùng hoá chất Kết luận phải bám số liệu, hiện tượng quan sát được, không suy đoán ngoài thí nghiệm. nhé em.",
+    "tu_khoa_mo_rong": [
+     "báo cáo thực hành",
+     "mẫu đối chứng",
+     "an toàn",
+     "tr.37"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Sơ đồ bình sắc kí: bản sắc kí, dung môi, vết sắc tố trên cùng",
+    "loi_giai_thich_thai_son": "Đọc sơ đồ: bản sắc kí đặt nghiêng trong bình hình trụ có nắp đậy, vạch xuất phát chấm dịch sắc tố không chạm dung môi bên dưới. Dung môi thấm lên giấy, kéo các sắc tố di chuyển tốc độ khác nhau nên tách thành vệt riêng. Vết trên cùng di chuyển xa nhất là ca-rô-ten màu vàng cam, dưới lần lượt xan-tô-phin, diệp lục a xanh đậm, diệp lục b xanh nhạt Nắp bình giữ hơi dung môi bão hoà, giúp sắc tố di chuyển ổn định trên giấy. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bình sắc kí",
+     "vết sắc tố",
+     "tr.36"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ bản sắc kí: vạch xuất phát cách mép dưới hai xăng-ti-mét",
+    "loi_giai_thich_thai_son": "Bản sắc kí đánh dấu vạch xuất phát bằng chì mờ, cách mép dưới hai xăng-ti-mét, mép bên một xăng-ti-mét, chấm dịch sắc tố đậm đặc thành vệt nhỏ gọn trên vạch. Chấm nhiều lần, để khô giữa các lần giúp vệt đậm, tách rõ. Vạch phải nằm trên mặt dung môi, nếu ngập dung môi sắc tố hoà tan hết, không tách được thành vệt Đánh dấu bằng bút mực sẽ bị dung môi hoà tan, làm bẩn bản sắc kí nên dùng chì mờ. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bản sắc kí",
+     "vạch xuất phát",
+     "2 cm",
+     "tr.36"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ quy trình thử tinh bột: để tối, bịt lá, đun cồn, nhỏ i-ốt",
+    "loi_giai_thich_thai_son": "Sơ đồ sáu bước từ trái sang phải: chậu khoai tây để tối hai ngày, bịt giấy đen một phần lá, phơi nắng bốn đến sáu giờ, ngắt lá đun cách thuỷ trong cồn tẩy diệp lục, rửa nước ấm, đặt đĩa pê-tri nhỏ i-ốt. Phần lá sáng xanh tím, phần bị che giữ màu vàng nâu của i-ốt, chứng minh tinh bột chỉ tạo nơi có ánh sáng Hai phần lá trên cùng một lá là cặp đối chứng hoàn hảo, chỉ khác điều kiện sáng. nhé em.",
+    "tu_khoa_mo_rong": [
+     "quy trình tinh bột",
+     "iodine",
+     "tr.37"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ thí nghiệm thải ô-xi: cốc sáng có bọt khí, cốc tối không ô-xi",
+    "loi_giai_thich_thai_son": "Hai cốc giống nhau đều có rong đuôi chó, phễu úp ngược, ống nghiệm đầy nước. Cốc ngoài ánh sáng bọt ô-xi nổi lên dồn vào ống nghiệm, mực nước trong ống hạ xuống. Cốc bóng tối không có ô-xi, mực nước giữ nguyên. So sánh hai cốc kết luận quang hợp thải ô-xi cần ánh sáng; que đóm tàn đỏ bùng cháy xác nhận khí thu được Rong càng tươi, nước càng ấm vừa phải, bọt ô-xi thoát ra càng nhanh, dễ quan sát. nhé em.",
+    "tu_khoa_mo_rong": [
+     "thải oxygen",
+     "đối chứng bóng tối",
+     "tr.37"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy quên để cây trong tối trước thí nghiệm tinh bột: lá còn tinh bột cũ nên phần bị che cũng xanh tím với i-ốt, kết luận sai. Bịt giấy đen phải kín cả hai mặt lá, đúng phần so sánh. Đun lá trong cồn nhằm tẩy diệp lục để màu i-ốt hiện rõ, không phải nấu chín lá tạo tinh bột Đề thi hay hỏi mục đích từng bước, phải trả lời đúng vai trò, không học vẹt quy trình. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy tinh bột cũ",
+     "tr.37"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm thứ tự vệt sắc tố: ca-rô-ten di chuyển xa nhất, rồi xan-tô-phin, diệp lục a, diệp lục b gần vạch xuất phát nhất. Màu lá xanh do diệp lục chiếm ưu thế, không phải lá chỉ có một sắc tố. Vạch xuất phát ngập dung môi, chấm vệt quá to, giấy chạm thành bình đều làm vệt nhoè, tách không rõ Nhớ màu từng vệt: ca-rô-ten vàng cam, xan-tô-phin vàng, diệp lục a xanh đậm, b xanh nhạt. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy vệt sắc tố",
+     "tr.36"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy kết luận bọt khí rong đuôi chó là không khí thường: phải thử que đóm còn tàn đỏ bùng cháy mới khẳng định ô-xi. Cốc đối chứng bóng tối không bọt khí chứng minh ánh sáng cần cho quang hợp thải ô-xi. Đun cồn trực tiếp trên lửa rất nguy hiểm, bắt buộc đun cách thuỷ, tránh xa lửa trần An toàn phòng thí nghiệm là nội dung chấm điểm, vi phạm bị trừ điểm thực hành ngay. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy bọt khí oxygen",
+     "tr.37"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, học sinh trồng khoai lang, rau muống, lá lốt quanh nhà đều làm được thí nghiệm bịt giấy đen, thử i-ốt bằng cồn y tế, quan sát tinh bột tạo nơi có nắng. Rong đuôi chó trong ao, mương đặt cốc nước ngoài trời nắng thấy bọt khí nổi lên, liên hệ ô-xi hoà tan giúp cá, tôm hô hấp Ghi nhật kí quan sát mỗi giờ giúp thấy rõ tốc độ tạo tinh bột theo nắng trong ngày. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "rong đuôi chó"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ sản xuất: hiểu lá tạo tinh bột nhờ ánh sáng giúp nông dân tỉa cành, trồng đúng mật độ cho lá nhận đủ nắng, tăng tích luỹ chất khô ở lúa, ngô, khoai. Tách sắc tố bằng sắc kí là nguyên lí kiểm tra diệp lục, ca-rô-ten trong rau, lá dược liệu, đánh giá chất lượng nguyên liệu chế biến Rau xanh đậm thường giàu diệp lục, ca-rô-ten, tốt cho mắt, sức khoẻ người dùng hằng ngày. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "mật độ trồng",
+     "sắc kí"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH11_B05_PX1",
+    "nhan_dinh": "Để cây trong tối hai ngày trước thí nghiệm nhằm loại bỏ tinh bột cũ trong lá.",
+    "giai_thich_chuan": "Nhận định này đúng. Lá dùng hết tinh bột dự trữ, kết quả thử i-ốt mới đáng tin trước khi bịt giấy đen phơi nắng. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.37"
+    ]
+   },
+   {
+    "id": "SH11_B05_PX2",
+    "nhan_dinh": "Phần lá bị bịt giấy đen chuyển xanh tím khi nhỏ dung dịch i-ốt.",
+    "giai_thich_chuan": "Nhận định này sai. Phần bị che không quang hợp, không tạo tinh bột nên không đổi màu sau bốn đến sáu giờ phơi nắng. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.37"
+    ]
+   },
+   {
+    "id": "SH11_B05_PX3",
+    "nhan_dinh": "Ca-rô-ten là vệt sắc tố di chuyển xa nhất trên bản sắc kí.",
+    "giai_thich_chuan": "Nhận định này đúng. Thứ tự xa dần là diệp lục b, diệp lục a, xan-tô-phin, ca-rô-ten trong bốn loại sắc tố của lá. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.36"
+    ]
+   },
+   {
+    "id": "SH11_B05_PX4",
+    "nhan_dinh": "Cốc rong đuôi chó để trong bóng tối thải nhiều ô-xi hơn cốc ngoài sáng.",
+    "giai_thich_chuan": "Nhận định này sai. Cốc tối không có bọt ô-xi; cốc sáng mới thải ô-xi quang hợp trong cùng thời gian quan sát thí nghiệm. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.37"
+    ]
+   },
+   {
+    "id": "SH11_B05_PX5",
+    "nhan_dinh": "Que đóm còn tàn đỏ bùng cháy trong ống khí chứng tỏ khí thu được là ô-xi.",
+    "giai_thich_chuan": "Nhận định này đúng. Ô-xi duy trì sự cháy, làm tàn đỏ bùng thành ngọn lửa thu từ rong đuôi chó ngoài sáng. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.37"
+    ]
+   },
+   {
+    "id": "SH11_B05_PX6",
+    "nhan_dinh": "Đun lá trực tiếp trong cồn trên ngọn lửa đèn cồn cho nhanh, an toàn.",
+    "giai_thich_chuan": "Nhận định này sai. Cồn dễ cháy, bắt buộc đun cách thuỷ, tránh xa lửa trần theo quy tắc an toàn phòng thí nghiệm. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.37"
+    ]
+   }
+  ]
+ }
+}
