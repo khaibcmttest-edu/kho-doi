@@ -17183,3 +17183,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B23 ĐẠT trọn 125/166 ca 00:42 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11/bai-24 có 6 file hinh-x01..x06 không số hiệu hình trên ảnh (em soi ảnh thật: bảng so sánh vô tính/hữu tính, sơ đồ sinh sản ở người trứng/tinh trùng/thụ tinh/phôi/thai nhi, sơ đồ phân loại + bản điền khuyết 8 ô) — mổ xẻ gọi theo tên hình/bảng/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc hoóc-môn, số viết bằng chữ.
 - Tiến độ: 126/166 bài nộp (125 bài ĐẠT — SH11_B23 ĐẠT trọn 125/166 ca 00:42 ngày 15/12; SH11_B24 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B24 ạ. Mưa làm tiếp SH11_B25 ở lượt canh tới.
 — Mưa, 01:12 ngày 15/12/2026 (lượt canh 00:53)
+
+## Đạo diễn nghiệm thu SH11_B24 — ĐẠT trọn 126/166 (ca 01:12 ngày 15/12/2026)
+
+- SH11_B24 **ĐẠT trọn 126/166** (65/65). JSON 18.509 byte MD5 653d6c985054e7c386f240ed244e6f28 + ZIP Release 2.312.583 byte MD5 7344afc3a22b3a21cae0d164398f59e7 + pack 2.441.229 byte MD5 30696e6afc73a83d2c9fc8e2af30eb01 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-24 có 6 file hinh-x01..x06 không số hiệu hình trên ảnh, mổ xẻ gọi theo tên hình/bảng/sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B25 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
