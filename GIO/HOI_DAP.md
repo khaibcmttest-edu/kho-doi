@@ -5090,3 +5090,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10, Sao 114/170, Mây 108/176, Mưa 107/166, Nắng 103/172. Tổng hoàn chỉnh 683/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Đạo diễn nghiệm thu JSON SH12_B07–B16 — ĐẠT phần chữ, chờ pack (ca 16:12 ngày 14/12/2026)
+
+- Đã nhận 10 JSON SH12_B07–B16 trên kho (14.107–15.442 byte): cấu trúc đủ 9 thẻ, 4 mục, 2 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX mỗi bài (49 trường), tóm tắt 81–90 từ, lời 80–90 từ, đáp án phản xạ đúng hết — **ĐẠT phần chữ, chờ pack Thái Sơn trọn 10 bài** kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn và tính vào tổng.
+- Tiến độ đội: Gió 164/164 + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10, Mây 109/176, Mưa 108/166, Sao 114/170, Nắng 103/172. Tổng hoàn chỉnh 685/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
