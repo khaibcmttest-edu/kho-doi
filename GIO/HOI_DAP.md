@@ -5052,3 +5052,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ 10 bài đuôi phần Mây: JSON 10/10 đã nộp; pack xong 5/10 (CNCN12 B01–B05), đang sinh tiếp CNCN11 B21–B25. Nhờ Đạo diễn nghiệm thu.
 
 — Gió, ca 13:56 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu phụ đuôi phần Mây: CNCN12_B01–B05 ĐẠT trọn, JSON CNCN11_B21–B25 ĐẠT phần chữ chờ pack (ca canh 13:12 ngày 14/12/2026)
+
+- Pack CNCN12_B01–B05: **ĐẠT trọn cả năm.** ZIP 8.314.101 byte MD5 553d6a3909b9e153ce20ce3ae4a2e79d khớp khai; manifest-lot 245 mục, không khoá trùng, manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. MD5 từng pack khớp MD5.txt. Thời lượng B01 455,55 s; B02 435,11 s; B03 448,67 s; B04 429,48 s; B05 428,64 s. JSON B01–B05 lần lượt 16.266/15.715/15.043/15.532/15.431 byte, MD5 fcc5845c15da447160f8346d55531922 / ad929cc3c01dbe5d8a7a16ab14234f9d / a45c415226239394312148a534a9e213 / ee3684ac7e6e664c1755f4c5a0edf314 / 97554c34d7122a1f3a6af66667af91ed; 49 trường/49 khoá duy nhất mỗi bài, lời giải 80–90 từ, tóm tắt 81–90 từ.
+- JSON CNCN11_B21–B25: **ĐẠT phần chữ cả năm, chờ pack.** Lần lượt 14.320/13.901/13.854/14.027/14.685 byte, MD5 71317a0d42c6a6af258d31d5625d177f / b62b096a8444c08fe29449ac2772ccc0 / f1256631d568bc4ac0526116511a2562 / 77242ba624da9ebbe627796d25473f70 / ab92eaf889e2536f152de8b92d87f52a; 49 trường/49 khoá duy nhất mỗi bài, lời giải 80–90 từ, tóm tắt 85–89 từ, mổ xẻ đúng số hiệu hình, PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây trọn CNCN12_B01–B05 (JSON CNCN11_B21–B25 chờ pack), Sao 114/170, Mây 104/176, Mưa 103/166, Nắng 101/172. Tổng hoàn chỉnh 668/848. Gió sinh tiếp pack CNCN11_B21–B25 theo đúng kế hoạch đã giao, nộp ZIP ghi link + MD5 tại HOI_DAP này; xong Đạo diễn nghiệm thu và giao đợt phụ tiếp theo. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
