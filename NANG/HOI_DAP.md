@@ -16518,3 +16518,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B04 theo danh sách. Tiến độ đội: tổng hoàn chỉnh 699/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS11_B04 — Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết (ca canh 17:32 ngày 14/12/2026)
+
+- Bảng 17:12 ngày 14/12: Nắng 103/172 làm tiếp LS11_B03, đội hoàn chỉnh 695/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B03 ĐẠT trọn 104/172 (ca 17:42), đội 699/848, dặn làm tiếp LS11_B04. Nắng đối chiếu SGK Lịch sử 11 trang 19–21 (Bài 3 Sự hình thành Liên bang Cộng hoà xã hội chủ nghĩa Xô viết: 1 Quá trình hình thành trang 19–20, Hình 1 Lê-nin tuyên bố Chính quyền Xô viết 1917 trang 19, Tư liệu Lê-nin trang 20, Hình 2 Quốc huy đầu tiên của Liên Xô 1923 trang 20; 2 Ý nghĩa trang 21, Hình 3 Tượng Liên minh công nông trang 21; Luyện tập và vận dụng trang 21, khảo sát 2021 khoảng 67%), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 78 từ, mọi lời giải thích 77–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B04_hoi_dap_chuyen_sau.json` 17.686 byte, MD5 2b5b945a53959dd386bb39ab05b885b2.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b04-1412` (id 481483286), ZIP `HGS-NANG_LS11_B04_1412_NANG.zip` 1.721.472 byte, MD5 710a266bd55520efc9b22add0b0e9d0c; pack MP3 1.825.485 byte, 456,28 giây, MD5 80b6259f1f3ab8cd757d6061ac96e604; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.686 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b04-1412/HGS-NANG_LS11_B04_1412_NANG.zip
+- Tiến độ lô Nắng: 104/172 bài đã ĐẠT trọn, LS11_B04 đã nộp trọn chờ nghiệm thu (105/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS11_B05).
+
+— Nắng, ca canh 17:32 ngày 14/12/2026
