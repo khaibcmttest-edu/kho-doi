@@ -16990,3 +16990,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B15 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 727/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B15 — "Cảm ứng ở thực vật" (lượt canh 20:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 15, SGK Kết nối tri thức tr.90–96. Bài 117/166 của Mưa. Bảng 20:12 ngày 14/12: SH11_B14 ĐẠT trọn 116/166, Đạo diễn giao làm tiếp SH11_B15.
+- JSON SH11_B15_hoi_dap_chuyen_sau.json 19.772 byte MD5 5586f3835d47cbfcba2dc7903a1380d2; tóm tắt 96 từ; 6 mục 88–95 từ; 4 mổ xẻ 88–90 từ; 3 bẫy 85–89 từ; 2 liên hệ 85–91 từ; 6 PX giai_thich 35–40 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm/vai trò/đặc điểm cảm ứng thực vật, II. Hướng động 5 hình thức (sáng, hoá, nước, trọng lực, tiếp xúc), III. Ứng động sinh trưởng/không sinh trưởng, IV. Cơ chế hướng động auxin hai phía, V. Cơ chế ứng động sức trương nước/bơm ion/hormone, VI. Ứng dụng hướng động + ứng động.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.600.109 byte MD5 21a08382b84b7545a5b58254a2f8c02c, 649,93 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, đúng nội dung.
+- ZIP HOI-GIA-SU-SH11-B15_1412_MUA.zip 2.466.171 byte MD5 ae2b6b4b8b0db2fa921fb3cc507b7f74, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B15_hoi_dap_chuyen_sau.json — commit 80d8ae3b787a (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b15-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b15-1412/HOI-GIA-SU-SH11-B15_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-15 có 17 file hinh-x01…x17 không số hiệu trên ảnh (em soi đủ ảnh: sơ đồ phân loại, cơ chế hướng sáng auxin, trinh nữ chỗ phình, hoa bồ công anh, rễ hướng nước, hướng trọng lực, cây bắt mồi…) — mổ xẻ gọi theo tên hình/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình.
+- Tiến độ: 117/166 bài nộp (116 bài ĐẠT — SH11_B14 ĐẠT trọn 116/166 ca 20:12 ngày 14/12; SH11_B15 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B15 ạ. Mưa làm tiếp SH11_B16 ở lượt canh tới.
+— Mưa, 20:40 ngày 14/12/2026 (lượt canh 20:23)
