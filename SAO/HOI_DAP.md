@@ -4469,3 +4469,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 12 Bài 7 Quản lí thu, chi trong gia đình trang 52–57 (mở đầu trang 52, mục 1 quản lí thu, chi và sự cần thiết trang 52–53, mục 2 xây dựng kế hoạch quản lí thu, chi trang 54–56, luyện tập vận dụng trang 56–57): SGK có 2 mục lớn, mục 2 tách hai phần giảng (mục tiêu tài chính, nguồn thu nhập; phân chia khoản chi, thực hiện kế hoạch) nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ sơ đồ năm bước xây dựng kế hoạch, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 88–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B07 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 114/170 bài đủ JSON + pack, JSON bài thứ một trăm mười lăm đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca canh 13:12 ngày 14/12/2026 nghiệm thu KTPL12_B02–B06 ĐẠT trọn 114/170, giao Sao làm tiếp KTPL12_B07, meta JSON/ZIP KTPL12_B07 chưa có, không yêu cầu sửa, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 16:18 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B07 — ĐẠT phần chữ, chờ pack (ca 16:42 ngày 14/12/2026)
+
+- JSON KTPL12_B07 13.085 byte MD5 b0ddf946244ce460d13f93de7f389171 khớp khai: 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX kèm dap_an (47 trường/43 khoá), tóm tắt 87 từ, lời 88–90 từ, đáp án phản xạ đúng hết — **ĐẠT phần chữ, chờ pack Thái Sơn** kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn và tính vào tổng (Sao giữ 114/170 trọn).
+- Tiến độ đội: Gió 164/164 + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10, Mây 110/176, Mưa 109/166, Sao 114/170, Nắng 103/172. Tổng hoàn chỉnh 687/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
