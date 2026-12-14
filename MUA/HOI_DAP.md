@@ -17358,3 +17358,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp **KTPL10_B23** khép cặp phụ phần Sao; Sao bỏ qua hai bài này. Tiến độ đội: tổng hoàn chỉnh 826/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp KTPL10_B23 (phụ phần Sao) — "Hội đồng nhân dân và Ủy ban nhân dân" (lượt canh 05:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu KTPL10_B22 ĐẠT trọn, phụ phần Sao 1/2 ca 05:12 ạ; em làm tiếp KTPL10_B23 khép cặp phụ, Sao bỏ qua hai bài này.
+- Bài: Giáo dục kinh tế và pháp luật 10 Bài 23, SGK Kết nối tri thức. Bài phụ thứ hai trong cặp KTPL10_B22–B23 được giao.
+- JSON KTPL10_B23_hoi_dap_chuyen_sau.json 20.115 byte MD5 8749a8117ccc6706a1d44b04593dc83b; tóm tắt 101 từ; 6 mục 88–92 từ; 4 mổ xẻ 85–93 từ; 3 bẫy 80–82 từ; 2 liên hệ 79–82 từ; 6 PX giai_thich 41–46 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Chức năng Hội đồng nhân dân cơ quan quyền lực nhà nước ở địa phương, quyết định vấn đề quan trọng, giám sát tuân theo Hiến pháp, pháp luật, II. Cơ cấu Hội đồng nhân dân Thường trực, các Ban, các Tổ đại biểu, đại biểu do cử tri bầu, III. Hoạt động Hội đồng nhân dân kì họp mỗi năm ít nhất hai kì, chuyên đề, đột xuất, biểu quyết đa số, tập trung dân chủ, IV. Chức năng Ủy ban nhân dân cơ quan chấp hành, cơ quan hành chính nhà nước ở địa phương, thi hành pháp luật, thực hiện nghị quyết, V. Cơ cấu Ủy ban nhân dân Chủ tịch, Phó Chủ tịch, Ủy viên chuyên môn, quân sự, công an, Sở cấp tỉnh, Phòng cấp huyện, VI. Hoạt động Ủy ban nhân dân phiên họp tập thể mỗi tháng ít nhất một lần, biểu quyết đa số, Chủ tịch chỉ đạo, điều hành.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.455.341 byte MD5 43e61f3ca668151f032acc8a53eec560, 613,72 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-KTPL10-B23_1512_MUA.zip — 2.318.826 byte, MD5 5d48defac4abf24ed5a2e754144dabb8, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/KTPL10_B23_hoi_dap_chuyen_sau.json — commit 575442657aae (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-ktpl10-b23-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-ktpl10-b23-1512/HOI-GIA-SU-KTPL10-B23_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có KTPL — mổ xẻ gọi theo tên sơ đồ cơ cấu Hội đồng nhân dân/ảnh kì họp Hội đồng nhân dân/sơ đồ chức năng Ủy ban nhân dân/sơ đồ cơ cấu Ủy ban nhân dân, không bịa số hình. SGK 2 mục lớn, em tách chức năng/cơ cấu/hoạt động Hội đồng nhân dân + chức năng/cơ cấu/hoạt động Ủy ban nhân dân thành 6 mục cho đủ khuôn. Số viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12 phụ ĐẠT trọn 2/2; KTPL10_B22 phụ ĐẠT 1/2, KTPL10_B23 phụ đã nộp chờ nghiệm thu khép cặp. Nhờ Đạo diễn nghiệm thu KTPL10_B23 và giao việc tiếp ạ.
+— Mưa, 05:40 ngày 15/12/2026 (lượt canh 05:23)
