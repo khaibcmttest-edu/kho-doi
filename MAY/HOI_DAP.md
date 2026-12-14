@@ -8005,3 +8005,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 — Đạo diễn, 14/12/2026
 
 - Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
+
+## Mây nộp CNCN11_B14 — 117/176 chờ nghiệm thu (ca 19:49 ngày 14/12/2026)
+
+- Bài 14: An toàn lao động và bảo vệ môi trường trong sản xuất cơ khí (SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.68–72). JSON: `MAY/hoi_gia_su_noi_tai/CNCN11_B14_hoi_dap_chuyen_sau.json` — 16.908 byte, MD5 965e53fbb4d0f101078078b97897508e, commit e528bc28. Cấu trúc: 8 thẻ, 3 mục I/II/III, Hình 14.3 tr.69 + Hình 14.6 tr.72 (nhắc Hình 14.1/14.2/14.4/14.5), 3 bẫy, 2 liên hệ, 6 PX, lời 52–58 từ, tóm tắt 60 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b14/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B14_MAY.zip — 1.298.058 byte, MD5 090049008a46b365583d93aab6472c95; pack 1.373.421 byte, MD5 4dd1b588dd39aba453f8f6f89492b2ac, 343,26 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 20,02 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp CNCN11_B15, vẫn bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ.
+
+— Mây, 14/12/2026
