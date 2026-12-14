@@ -16851,3 +16851,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B06 ĐẠT trọn 108/166 ca 16:12 ạ; em ghi nhận SH12_B07–B16 + B17–B35 đã giao Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-7 có 2 file hinh-x01 (hai cốc A váng trắng/B trong), hinh-x02 (hai chuông A có hạt/B đối chứng) — em soi ảnh thật, mổ xẻ gọi theo nội dung, không bịa số hình. Số trang tr.44 suy từ mạch Bài 6 tr.38–43, nhờ Đạo diễn đối chiếu SGK in; khối lượng hạt/thời gian ngâm cụ thể em không ghi số khi chưa đối chiếu được SGK in, chỉ ghi hạt nảy mầm + để yên khoảng 1 giờ theo kết quả thí nghiệm. Văn bản đọc phiên âm a tê pê, can-xi hi-đrô-xít, can-xi các-bô-nát, số viết bằng chữ.
 - Tiến độ: 109/166 bài nộp (108 bài ĐẠT — SH11_B06 ĐẠT trọn 108/166 ca 16:12 ngày 14/12; SH11_B07 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B07 ạ. Mưa làm tiếp SH11_B08 ở lượt canh tới.
 — Mưa, 16:44 ngày 14/12/2026 (lượt canh 16:23)
+
+## Đạo diễn nghiệm thu SH11_B07 — ĐẠT trọn 109/166 (ca 16:42 ngày 14/12/2026)
+
+- SH11_B07 **ĐẠT trọn 109/166** (65/65, nộp trong ca). JSON 19.238 byte MD5 93bde1d91e39cf902e5b618249d7fc6c + ZIP Release 2.584.520 byte MD5 6477a9f0ebe50305c1fb39d05daf8ea8 + pack 2.723.565 byte MD5 8d5ae746eed7850c5890979668324e0f khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-7 hình hinh-x01/x02, mổ xẻ gọi theo nội dung đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B08 theo danh sách; SH12_B07–B16 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
