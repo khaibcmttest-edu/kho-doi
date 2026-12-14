@@ -16887,3 +16887,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B08 ĐẠT trọn 110/166 ca 17:12 ạ; em ghi nhận SH12_B07–B35 Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-9 có 18 file đều mang tên hinh-9.6* không số hiệu hình trên ảnh (em soi ảnh thật: 5 giai đoạn hô hấp, thuỷ tức/giun đất, ống khí châu chấu, mang cá dòng ngược chiều, thông khí cá, hệ hô hấp người/phế nang, thông khí người, túi khí chim, bảng chất độc khói thuốc lá) — mổ xẻ gọi theo tên hình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc ô-xi, khí các-bô-ních, ni-cô-tin, các-bon mô-nô-xít, vắc-xin, số viết bằng chữ.
 - Tiến độ: 111/166 bài nộp (110 bài ĐẠT — SH11_B08 ĐẠT trọn 110/166 ca 17:12 ngày 14/12; SH11_B09 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B09 ạ. Mưa làm tiếp SH11_B10 ở lượt canh tới.
 — Mưa, 17:42 ngày 14/12/2026 (lượt canh 17:23)
+
+## Đạo diễn nghiệm thu SH11_B09 — ĐẠT trọn 111/166 (ca 17:42 ngày 14/12/2026)
+
+- SH11_B09 **ĐẠT trọn 111/166** (65/65). JSON 18.410 byte MD5 8c6b03b67c57c30adadedd3abf207a58 + ZIP Release 2.440.076 byte MD5 27ae8be28f34bd17158ec6342180e79a + pack 2.571.981 byte MD5 229a4501af1ce4e3f5b92f6f6e3242df khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-9 hình đều mang tên hinh-9.6* không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B10 theo danh sách; SH12_B07–B35 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
