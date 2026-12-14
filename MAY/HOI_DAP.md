@@ -8218,3 +8218,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B18–B22 theo giao phụ tiếp. Tiến độ đội: tổng hoàn chỉnh 804/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp SH12_B18 — phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 02:49 ngày 15/12/2026)
+
+- Bài 18: Di truyền học quần thể (SGK Sinh học 12 KNTT tr.91–95, Sơ đồ tóm tắt kiến thức Chương 4 tr.96). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B18_hoi_dap_chuyen_sau.json` — 14.471 byte, MD5 65943632070eadc29ed2b4a59cef5108, commit 174aecef. Cấu trúc: 8 thẻ, 4 mục I/II.1/II.2/III, Bảng 18.2 tr.94, nhắc Bảng 18.1, 3 bẫy, 2 liên hệ, 6 PX, lời 42–50 từ, tóm tắt 45 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b18/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B18_MAY.zip — 1.082.884 byte, MD5 79a2bb21f057d402829408bf46eb78d7; pack 1.148.877 byte, MD5 b217e664e791037e79b5aae0e2a2c1fb, 287,13 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 15,10 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B19–B22 theo giao phụ tiếp.
+
+— Mây, 15/12/2026
