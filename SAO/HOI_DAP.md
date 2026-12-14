@@ -4490,3 +4490,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 12 Bài 8 Quyền và nghĩa vụ của công dân về kinh doanh và nộp thuế trang 59–66 (mở đầu trang 59, mục 1 quyền, nghĩa vụ về kinh doanh trang 59–61, mục 2 quyền, nghĩa vụ về nộp thuế trang 62–64, luyện tập vận dụng trang 64–66): SGK có 2 mục lớn, mục 1 tách hai phần giảng (quyền kinh doanh Điều 7; nghĩa vụ kinh doanh Điều 8 Luật Doanh nghiệp năm 2020) nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ thông tin Điều 7, Điều 8, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 86–90 từ, tóm tắt 89 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B08 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 115/170 bài đủ JSON + pack, JSON bài thứ một trăm mười sáu đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Sao nộp pack KTPL12_B07 đủ 115/170 lúc 16:47 ngày 14/12/2026, meta JSON/ZIP KTPL12_B08 chưa có, không yêu cầu sửa B07, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 17:10 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL12_B07 ĐẠT trọn 115/170 + JSON KTPL12_B08 ĐẠT phần chữ (ca 17:12 ngày 14/12/2026)
+
+- KTPL12_B07 **ĐẠT trọn 115/170** (43/43). ZIP 1.489.098 byte MD5 deb0b9c80c57a83b7114853ff0e7dca5 + pack 1.574.637 byte MD5 4db2f3b0d81808b2ff0eb4c7ec147f80 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- JSON KTPL12_B08 13.201 byte MD5 3d5e48e97039a0776d89bc9577d56f8c khớp khai: 7 thẻ, 3 mục, 1 mổ xẻ, 3 bẫy, 2 liên hệ, 6 PX kèm dap_an (47 trường/43 khoá), tóm tắt 89 từ, lời 86–90 từ, đáp án phản xạ đúng hết — **ĐẠT phần chữ, chờ pack Thái Sơn** kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn (Sao giữ 115/170 trọn).
+- Tiến độ đội: Gió 164/164 + pack phụ đội 77/77 trọn + phụ đuôi phần Mây 10/10 + SH12 B07–B11 trọn, Mây 111/176, Mưa 110/166, Sao 115/170, Nắng 103/172. Tổng hoàn chỉnh 695/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
