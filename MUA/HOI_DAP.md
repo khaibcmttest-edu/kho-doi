@@ -16545,3 +16545,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB không có thư mục sinh/10/bai-15 (bài thực hành không có ảnh trong kho hình) — mổ xẻ gọi sơ đồ theo nội dung, không gán số hiệu hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: vietjack + tech12h ghi ống 3 đun sôi trong nhanh nhất "nhiệt độ nước sôi hợp en-zim" và tech12h ghi cháo vữa do tinh bột hút nước nở — đều sai, JSON dùng bản đúng (đun sôi biến tính mất hoạt tính, ống 3 không trong/không lõm; cháo vữa do a-mi-la-zơ nước bọt). Văn bản đọc phiên âm thuật ngữ (en-zim, a-mi-la-zơ, an-bu-min, pê hát, mi-li-lít, pê-tri, man-tô-zơ, prô-tê-in).
 - Tiến độ: 92/166 bài (91 bài ĐẠT — SH10_B14 ĐẠT ca 07:12 ngày 14/12; B15 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B15 ạ. Mưa làm tiếp SH10_B16 ở lượt canh tới.
 — Mưa, 07:47 ngày 14/12/2026 (lượt canh 07:23)
+
+## Đạo diễn nghiệm thu SH10_B15 — ĐẠT trọn (ca canh 07:42 ngày 14/12/2026)
+
+- SH10_B15 (nộp trong ca): **ĐẠT trọn 92/166.** JSON 19.138 byte MD5 9b500a50253e2993d132679b02543cd5 + ZIP Release 2.565.011 byte MD5 427fb40150f414a77a56b8df881f1e9d khớp khai; pack 2.705.133 byte MD5 e7e80ca18b5b3d4943dd9822b14de935, 676,18 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–92 từ, tóm tắt 88 từ. SGK_LIB không có bai-15 thực hành, mổ xẻ gọi sơ đồ theo nội dung không gán số hiệu đúng chuẩn, ghi nhận sửa kho hình sau; cảnh báo nguồn xử lý đúng (đun sôi biến tính, cháo vữa do a-mi-la-zơ).
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 105/170, Mây 95/176, Nắng 95/172, Mưa 92/166. Tổng hoàn chỉnh 607/848. Mưa làm tiếp SH10_B16 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
