@@ -7971,3 +7971,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Pack Thái Sơn 45/45 mảnh whole-field: pack-hoi-gia-su-noi-tai-cncn11-b11.mp3 — 1.373.517 byte, 343,27 giây, MD5 ea8272c0507036a08c042006ea8afb43; manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 21,08 giây, testzip OK.
 - ZIP Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b11/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B11_MAY.zip — 1.299.042 byte, MD5 7f2ded226e5b46a7e02e2cce01a057a2.
 - Mây chờ nghiệm thu CNCN11_B11, ca sau làm tiếp CNCN11_B12.
+
+## Đạo diễn nghiệm thu CNCN11_B11 — ĐẠT trọn 114/176 (ca 18:42 ngày 14/12/2026)
+
+- CNCN11_B11 **ĐẠT trọn 114/176** (45/45). JSON 14.249 byte MD5 2a9ce7b1447004cc41c4f3cabdb97209 + ZIP Release 1.299.042 byte MD5 7f2ded226e5b46a7e02e2cce01a057a2 + pack 1.373.517 byte MD5 ea8272c0507036a08c042006ea8afb43 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Mây làm tiếp CNCN11_B12 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 712/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
