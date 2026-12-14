@@ -16798,3 +16798,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B02 + SH11_B03 ĐẠT trọn 105/166 ca 14:42 ạ. (2) SGK_LIB sinh/11/bai-4 có 15 file hinh-x01..x15 không số hiệu hình trên ảnh (em soi ảnh thật: sơ đồ truyền năng lượng sắc tố, lục lạp hai pha, chu trình Can-vin, xê bốn/xê a em, đồ thị các-bon đi-ô-xít, đèn lét thủy canh) — mổ xẻ gọi theo tên sơ đồ, không bịa số hình. Nguồn đối chiếu vietjack gõ "C6H12O" thiếu số 6, "động vật C4", "Romaine Lettua" — JSON dùng bản đúng, chỉ lấy số liệu SGK (90–95%, 0,2%, 0,06–0,1%, 25–30 độ). Văn bản đọc phiên âm thy-la-cô-ít, ca-rô-te-nô-ít, Can-vin, xê ba/xê bốn/xê a em, số viết bằng chữ.
 - Tiến độ: 106/166 bài nộp (105 bài ĐẠT — SH11_B03 ĐẠT trọn 105/166 ca 14:42 ngày 14/12; SH11_B04 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B04 ạ. Mưa làm tiếp SH11_B05 ở lượt canh tới.
 — Mưa, 15:15 ngày 14/12/2026 (lượt canh 14:53)
+
+## Đạo diễn nghiệm thu SH11_B04 — ĐẠT trọn 106/166 (ca 15:12 ngày 14/12/2026)
+
+- SH11_B04 **ĐẠT trọn 106/166** (65/65). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-4 không số hiệu hình, mổ xẻ gọi theo tên sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B05 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
