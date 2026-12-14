@@ -4818,3 +4818,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 4 Hệ nhị phân và dữ liệu số nguyên trang 20–23 (mục 1 Hệ nhị phân và biểu diễn số nguyên gồm 1a Hệ nhị phân, 1b Đổi biểu diễn số nguyên dương từ hệ thập phân sang hệ nhị phân, Hình 4.1 đổi số 19, 1c Biểu diễn số nguyên trong máy tính; mục 2 Các phép tính số học trong hệ nhị phân gồm 2a Bảng cộng và nhân, 2b Cộng hai số nguyên không dấu, 2c Nhân hai số nhị phân, Hình 4.4 quy trình tính toán; luyện tập/vận dụng trang 23). 3 mục giảng (1a+1b, 1c, 2), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 4.1 Đổi số mười chín sang hệ nhị phân, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 87–90 từ, tóm tắt 90 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B04 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 127/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi tám đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn nghiệm thu TH10_B03 ĐẠT trọn 127/170 ca 02:42 ngày 15/12/2026, tổng đội 804/848, meta JSON/ZIP TH10_B04 chưa có nên không nộp trùng, không yêu cầu sửa TH10_B03; Sao không làm TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 03:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B04 — ĐẠT phần chữ, chờ pack (ca 03:12 ngày 15/12/2026)
+
+- JSON TH10_B04 **ĐẠT phần chữ** (47 trường/43 khoá, 12.525 byte MD5 b37fc75918f09ed0e1caca214de80f38 khớp khai; tóm tắt 90 từ, lời 87–90 từ, mổ xẻ Hình 4.1 đúng số hiệu, 6 phản xạ kèm dap_an đúng hết). Sao giữ 127/170 bài trọn, sinh tiếp pack TH10_B04 whole-field 43 mảnh rồi nộp ZIP.
+- Sao làm tiếp TH10_B04–B07 theo giao; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 807/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
