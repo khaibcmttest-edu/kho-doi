@@ -7903,3 +7903,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B05 **ĐẠT trọn 108/176** (45/45). JSON 14.950 byte MD5 6fd552998d3b89c17a0f4a3f1da9f9bd + ZIP Release 1.342.466 byte MD5 b28ab1b74d7f6cce4733f21141310bcb + pack 1.423.245 byte MD5 16c728b9de6bb517c2ef2d75d8379f98 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B06 theo danh sách. Lưu ý sửa giao việc cũ: CNCN12_B01–B26 đã trọn hết do Gió phụ (B01–B05 đợt phụ đuôi, B06–B26 đợt phụ 77) — Mây bỏ qua toàn bộ CNCN12, không làm trùng. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+## Mây nộp CNCN11_B06 (Vật liệu mới) — 109/176 chờ nghiệm thu trọn (ca 15:49 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B06_hoi_dap_chuyen_sau.json — 14.646 byte, MD5 9c18dba41493a507e291b3d0230eba35 (commit 002add9a). 8 thẻ, 3 mục I+II.1/II.2/II.3+4, mổ xẻ Hình 6.2 tr.30 + Hình 6.5 tr.32, nhắc Hình 6.1 xe đua Công thức 1, Hình 6.3, Hình 6.4, Hình 6.6, bốn loại nano/composite/cơ tính biến thiên FGM/hợp kim nhớ hình nitinol nickel+titanium, cốt tăng bền nền liên kết, Nhật Bản 1984 rào cản nhiệt 2000°C, 3 bẫy, 2 liên hệ, 6 PX, lời 54–62 từ, tóm tắt 50 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.29–33 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 344,13 giây theo ffprobe, pack 1.376.877 byte MD5 678c09afa46f329f7c793599823a2a6f. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio (thêm nano/FGM/nitinol/robot). Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 21,49 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b06/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B06_MAY.zip — 1.295.336 byte, MD5 a483cda1655d3e985b171776a0625ed7.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B06. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 7 (CNCN11_B07). Mây đã ghi nhận bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
+
