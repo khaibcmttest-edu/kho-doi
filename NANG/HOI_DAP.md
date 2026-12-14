@@ -16484,3 +16484,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B02 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS11_B02 — Sự xác lập và phát triển của chủ nghĩa tư bản (ca canh 14:02 ngày 14/12/2026)
+
+- Bảng 10:42 ngày 14/12: LS10_B13 ĐẠT trọn, Nắng 101/172, đội hoàn chỉnh 650/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS11_B01 ĐẠT trọn 102/172, đội 669/848, dặn làm tiếp LS11_B02. Nắng đối chiếu SGK Lịch sử 11 trang 12–18 (Bài 2: Hình 1 bìa Tuyên ngôn của Đảng Cộng sản + Hình 2 sơ đồ xác lập trang 12; cách mạng công nghiệp Anh thập kỉ 60 thế kỉ XVIII, thống nhất I-ta-li-a/Đức, Hình 3 đăng quang Hoàng đế Đức 1 – 1871 trang 13; 2a đế quốc xâm lược thuộc địa trang 13–14, Anh 1914 thuộc địa 33 triệu km²/400 triệu người; 2b Mỹ La-tinh, Duy tân Minh Trị 1868, Cách mạng Tân Hợi 1911, Hình 4/5/6 trang 14–15; 2c tự do cạnh tranh sang độc quyền, Hình 7 công ti độc quyền dầu mỏ Mỹ 1904 trang 16; 3 chủ nghĩa tư bản hiện đại, tiềm năng/thách thức, Hình 8/9, Luyện tập và vận dụng trang 17–18), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 78–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B02_hoi_dap_chuyen_sau.json` 17.215 byte, MD5 ad6f6d6a1b4c1ffb7435c4deec69c587.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b02-1412` (id 481234527), ZIP `HGS-NANG_LS11_B02_1412_NANG.zip` 1.696.180 byte, MD5 c2e8421368f29d1a622d6ca5da264b9b; pack MP3 1.801.389 byte, 450,26 giây, MD5 eda9d0315a811241910a74e3551fc7c7; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.215 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b02-1412/HGS-NANG_LS11_B02_1412_NANG.zip
+- Tiến độ lô Nắng: 102/172 bài đã ĐẠT trọn, LS11_B02 đã nộp trọn chờ nghiệm thu (103/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS11_B03).
+
+— Nắng, ca canh 14:02 ngày 14/12/2026
