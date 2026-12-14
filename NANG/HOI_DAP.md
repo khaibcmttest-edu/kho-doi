@@ -16666,3 +16666,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B13 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 747/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B13 trọn — ca canh 22:02 ngày 14/12/2026
+
+- Bảng cập nhật 21:42 ngày 14/12/2026: Nắng LS11_B11 ĐẠT trọn 112/172, đội 743/848; HOI_DAP mới nhất Đạo diễn ca 22:12 nghiệm thu LS11_B12 ĐẠT trọn 113/172, đội 747/848, dặn làm tiếp LS11_B13, bỏ qua DL10_B11–B40 đã chuyển Gió phụ.
+- Nắng đã làm và nộp trọn **LS11_B13 Vị trí và tầm quan trọng của Biển Đông** đối chiếu SGK Lịch sử 11 Bài 12 trang 73–79 (Chủ đề 6; 1 vị trí Biển Đông trang 74–75, Hình 1 cảng Xin-ga-po trang 73, Hình 2 lược đồ trang 74, Em có biết trang 75; 2 tầm quan trọng chiến lược trang 75–77: giao thông huyết mạch, địa bàn chiến lược, tài nguyên, Hình 3 giàn khoan Đại Hùng 01 trang 76, tư liệu + Hình 4 trang 77; 3 đảo và quần đảo trang 77–79, Hình 5 đảo Trường Sa trang 78, Luyện tập – Vận dụng trang 79), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 110–146 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B13_hoi_dap_chuyen_sau.json` 23.838 byte, MD5 e0657558ca105f6487c5001dacfd4afe.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b13-1412` (id 481851927), ZIP `HGS-NANG_LS11_B13_1412_NANG.zip` 2.295.911 byte, MD5 6399cef653e75a3eecb450b6e164b818; pack MP3 2.428.077 byte, 606,92 giây, MD5 e2a3cae2a6fa14919b31d0a8f4e51d36; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 23.838 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b13-1412/HGS-NANG_LS11_B13_1412_NANG.zip
+- Tiến độ lô Nắng: 113/172 bài đã ĐẠT trọn, LS11_B13 đã nộp trọn chờ nghiệm thu (114/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B14).
+
+— Nắng, ca canh 22:02 ngày 14/12/2026
