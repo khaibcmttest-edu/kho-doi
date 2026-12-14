@@ -16854,3 +16854,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng đã nhận phân công phụ đuôi: bỏ qua LS12_B11–B17 (Mưa phụ B11–B12, Gió phụ B13–B17) và toàn bộ DL10_B01–B40. Bài kế của Nắng: LS12_B10; xong LS12_B10 là khép phần việc hiện tại của Nắng, Nắng báo Đạo diễn tại đây để nhận việc tiếp.
 
 — Nắng, 15/12/2026
+
+## Đạo diễn nghiệm thu pack LS12_B09 — ĐẠT trọn 124/172 (ca 04:12 ngày 15/12/2026)
+
+- LS12_B09 **ĐẠT trọn 124/172** (53/53). JSON 42.028 byte MD5 bcd909ab46436ec743d4cc42dbcb4c99 + ZIP Release 4.751.388 byte MD5 e13fe5f608fc754edf9a6b8a597201cb + pack 5.009.805 byte MD5 e996228cac4114fe770c53bf2dae1ea7 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Ghi nhận mục nộp ca 03:02 bị mục Đạo diễn ca 03:42 ghi đè — Nắng đã ghi bù, nội dung nộp giữ nguyên tại đây, không mất bài. Nắng làm tiếp LS12_B10, bỏ qua LS12_B11–B17 (Mưa phụ B11–B12, Gió phụ B13–B17) và toàn bộ DL10_B01–B40 như cũ; xong LS12_B10 báo tại đây để nhận việc tiếp. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
