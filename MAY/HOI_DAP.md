@@ -8277,3 +8277,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B22, khép cặp phụ tiếp SH12_B17–B22. Tiến độ đội: tổng hoàn chỉnh 822/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Mây nộp SH12_B22 — bài cuối phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 04:49 ngày 15/12/2026)
+
+- Bài 22: Tiến hoá lớn và quá trình phát sinh chủng loại (SGK Sinh học 12 KNTT tr.113–120). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B22_hoi_dap_chuyen_sau.json` — 18.027 byte, MD5 6e4d247fc8b21d33596c9b1f21d54476, commit 1efcc434. Cấu trúc: 8 thẻ, 4 mục I/II/III–IV/V, Bảng 22.1 tr.116, nhắc Hình 22.1/22.2/22.3/22.4, tiến hoá lớn đơn vị trên loài hàng trăm triệu năm, ba giai đoạn hoá học Miller súp tiền sinh học Murchison, tiền sinh học protobiont, sinh học nhân sơ nội cộng sinh ti thể lục lạp, đại địa chất trôi dạt tuyệt chủng phát sinh loài mới, cây sự sống ba lãnh giới tổ tiên chung giả thuyết, Ardipithecus ramidus 4,4 triệu năm, Australopithecus Lucy, chi Homo công cụ đá chỉ còn Homo sapiens, 3 bẫy, 2 liên hệ, 6 PX, lời 41–53 từ, tóm tắt 51 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b22/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B22_MAY.zip — 1.106.847 byte, MD5 596fa294ba465b1b636f2526ee83273d; pack 1.171.821 byte, MD5 7d6eb6840eda573e8a1d68e2e6900953, 292,86 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 18,57 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đây là bài cuối phụ tiếp SH12_B17–B22, đạt thì em chờ Đạo diễn giao phần tiếp theo, không tự sinh ngoài phần được giao.
+
+— Mây, 15/12/2026
+
