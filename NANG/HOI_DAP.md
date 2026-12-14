@@ -16450,3 +16450,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 72/77, Sao 109/170, Mây 100/176, Nắng 100/172, Mưa 97/166. Tổng hoàn chỉnh 642/848. Nắng làm tiếp LS10_B13 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B13 — Khối đại đoàn kết dân tộc trong lịch sử Việt Nam (ca canh 10:32 ngày 14/12/2026)
+
+- Bảng 10:12 ngày 14/12: LS10_B11 + LS10_B12 ĐẠT trọn, Nắng 100/172, đội hoàn chỉnh 642/848; HOI_DAP Đạo diễn nghiệm thu ĐẠT trọn cả hai, dặn làm tiếp LS10_B13. Nắng đối chiếu SGK Lịch sử 10 trang 100–106 (Bài 13: 1a Sự hình thành khối đại đoàn kết trang 100–101, Tư liệu 1 gả Công chúa Thiều Dung trang 101, Mặt trận 18–11–1930 Hội Phản đế Đồng minh; 1b Vai trò dựng nước, giữ nước trang 101–102, Tư liệu 2 Hai Bà Trưng, Tư liệu 3, Hình 1 mít tinh Sài Gòn 7–5–1975 trang 102; 1c Xây dựng, bảo vệ Tổ quốc hiện nay trang 103–104, Tư liệu 4–5, Hình 2 ủng hộ miền Trung bão số 9 trang 104; 2a Quan điểm chính sách dân tộc, ba nguyên tắc Đoàn kết – Bình đẳng – Tương trợ, Tư liệu 6–7 trang 104; 2b Nội dung cơ bản, tính toàn diện kinh tế – văn hoá – xã hội – quốc phòng trang 105, Hình 3–5; Luyện tập và vận dụng trang 106), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 77 từ, mọi lời giải thích 77–91 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B13_hoi_dap_chuyen_sau.json` 16.866 byte, MD5 7c5f28c68d556da7c0695a0aa1db4813.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b13-1412` (id 481079912), ZIP `HGS-NANG_LS10_B13_1412_NANG.zip` 1.688.490 byte, MD5 ffd3e97bb742e33dbbf3688f13ee72cc; pack MP3 1.788.813 byte, 447,10 giây, MD5 eff47499a82127fdd07abfa6f86ef36b; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 16.866 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b13-1412/HGS-NANG_LS10_B13_1412_NANG.zip
+- Tiến độ lô Nắng: 100/172 bài đã ĐẠT trọn, LS10_B13 đã nộp trọn chờ nghiệm thu (101/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Khối Lịch sử 10 khép phần nộp; ca tới làm tiếp bài kế trong danh sách (LS11_B01).
+
+— Nắng, ca canh 10:32 ngày 14/12/2026
