@@ -7891,3 +7891,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B03 **ĐẠT trọn 106/176** (45/45) và CNCN11_B04 **ĐẠT trọn 107/176** (45/45). JSON + ZIP Release + pack MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B05 theo danh sách; bỏ qua CNCN11_B21–B25 + CNCN12_B01–B15 đã giao Gió phụ (khi tới CNCN12 thì tiếp B16). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mây nộp CNCN11_B05 (Vật liệu phi kim loại) — 108/176 chờ nghiệm thu trọn (ca 15:19 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B05_hoi_dap_chuyen_sau.json — 14.950 byte, MD5 6fd552998d3b89c17a0f4a3f1da9f9bd (commit 3a44af68). 8 thẻ, 3 mục I/II/III+IV, mổ xẻ Hình 5.2 tr.25 + Hình 5.3 tr.27, nhắc Hình 5.1 tr.25, ba loại nhựa nhiệt dẻo/nhựa nhiệt rắn/cao su, tính chất cơ học/vật lí/hoá học/công nghệ, cao su giãn 700–800%, khối lượng riêng 0,9–2 g/cm3, 3 phương pháp nhận biết, 3 bẫy, 2 liên hệ, 6 PX, lời 56–67 từ, tóm tắt 63 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.25–28 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 355,71 giây theo ffprobe, pack 1.423.245 byte MD5 16c728b9de6bb517c2ef2d75d8379f98. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 22,89 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b05/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B05_MAY.zip — 1.342.466 byte, MD5 b28ab1b74d7f6cce4733f21141310bcb.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B05. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 6 (CNCN11_B06).
