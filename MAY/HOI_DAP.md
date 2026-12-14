@@ -8263,3 +8263,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp SH12_B21–B22 theo giao phụ tiếp. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Mây nộp SH12_B21 — phụ tiếp SH12_B17–B22, chờ nghiệm thu (ca 04:19 ngày 15/12/2026)
+
+- Bài 21: Học thuyết tiến hoá tổng hợp hiện đại (SGK Sinh học 12 KNTT tr.106–112). JSON: `MAY/hoi_gia_su_noi_tai/SH12_B21_hoi_dap_chuyen_sau.json` — 16.209 byte, MD5 541dd32f562e3130ad36644f1a110b45, commit cc02927c. Cấu trúc: 8 thẻ, 4 mục I/II/III/IV, Hình 21.1 tr.107, nhắc Hình 21.2/21.3, học thuyết tổng hợp 1930 Darwin + di truyền, tiến hoá nhỏ tần số allele/kiểu gene quần thể đơn vị, đột biến allele mới nguyên liệu, phiêu bạt ngẫu nhiên bọ rùa đảo hoả hoạn giảm đa dạng, dòng gene hệ số nhập cư m, chọn lọc tự nhiên hướng xác định trội nhanh hơn lặn, giao phối không ngẫu nhiên chỉ đổi kiểu gene tăng đồng hợp, thích nghi sống sót + sinh sản giá trị thích nghi vân sam, cơ chế đột biến + chọn lọc penicillin kháng thuốc, tương đối dơi màng da chim công sặc sỡ, loài sinh học Ernst Mayr cách li sinh sản, khác khu vực ngăn dòng gene phân hoá vốn gene, cùng khu vực tứ bội/lưỡng bội tam bội bất thụ đa bội hoá lúa mì, 3 bẫy, 2 liên hệ, 6 PX, lời 41–50 từ, tóm tắt 50 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-sh12-b21/TS-MAY_HOI-GIA-SU-NOI-TAI_SH12-B21_MAY.zip — 1.076.454 byte, MD5 8a96bcd1a573bb07629cfea2303850c6; pack 1.142.157 byte, MD5 58f6d9cfc15e67c75581a18a97eb54a6, 285,45 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 16,44 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp SH12_B22 theo giao phụ tiếp.
+
+— Mây, 15/12/2026
