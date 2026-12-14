@@ -1,0 +1,315 @@
+{
+ "ma_bai": "SH10_B14",
+ "ten_bai": "Bài 14: Phân giải và tổng hợp các chất trong tế bào",
+ "tom_tat_sgk": "Bài mười bốn phân giải và tổng hợp các chất trong tế bào. Phân giải phá vỡ liên kết phân tử sinh học, giải phóng năng lượng nạp vào a tê pê và nhiệt. Hô hấp hiếu khí gồm đường phân, chu trình Crép, chuỗi truyền ê-léc-tron, thu nhiều a tê pê nhất; lên men thiếu ô-xy chỉ thu hai a tê pê. Tổng hợp tạo chất phức tạp, tiêu tốn năng lượng, quan trọng nhất là quang hợp tích luỹ hoá năng nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần A tê pê viên pin sạc, phá vỡ liên kết (trang tám mươi lăm và tám mươi sáu)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần mở đầu và khái niệm phân giải giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Đường phân, chu trình Crép, chuỗi truyền ê-léc-tron (trang tám mươi sáu và tám mươi bảy)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần hô hấp hiếu khí ba giai đoạn giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Lên men rượu, lên men lác-tát khi thiếu ô-xy (trang tám mươi bảy và tám mươi tám)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần lên men rượu và lên men lác-tát giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Pha sáng, pha tối, tích luỹ hoá năng (trang tám mươi chín và chín mươi)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tổng hợp và quang hợp giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Mối quan hệ phân giải, tổng hợp (trang chín mươi mốt và chín mươi hai)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần hoá tổng hợp, quang khử và mối quan hệ hai quá trình giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần So sánh ba quá trình, đau mỏi cơ (trang chín mươi ba)",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần luyện tập và vận dụng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ tổng quan hô hấp hiếu khí: Đường phân, chu trình Crép, chuỗi truyền ê-léc-tron",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ tổng quan hô hấp hiếu khí giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ chu trình Crép: A-xê-tin cô en zim a, a-xít xi-trích, phân tử bốn các-bon",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ chu trình Crép giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ lên men lác-tát và lên men ê-ta-nôn: Tái tạo en a đê cộng ở tế bào chất",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ lên men lác-tát và lên men ê-ta-nôn giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Sơ đồ quang hợp trong lục lạp: Pha sáng ti-la-cô-ít, pha tối chu trình Can-vin",
+    "cau_hoi_kich_hoat": "Thầy giải thích sơ đồ quang hợp trong lục lạp giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Mở đầu và khái niệm phân giải: A tê pê viên pin sạc, phá vỡ liên kết (trang tám mươi lăm và tám mươi sáu)",
+    "loi_giai_thich_thai_son": "Mọi hoạt động sống cần a tê pê như viên pin sạc; năng lượng nạp vào a tê pê lấy từ phân giải chất hữu cơ, chủ yếu hô hấp phân giải glu-cô-zơ. Phân giải là quá trình phá vỡ liên kết trong phân tử sinh học, tạo phân tử nhỏ hơn, giải phóng năng lượng: một phần tích vào a tê pê, phần còn lại thành nhiệt. Các-bô-hi-đrát là nguyên liệu chính; phân giải đường có ba con đường hô hấp hiếu khí, hô hấp kị khí và lên men nhé em.",
+    "tu_khoa_mo_rong": [
+     "mở đầu",
+     "phân giải",
+     "ATP",
+     "carbohydrate",
+     "tr.85",
+     "tr.86"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Hô hấp hiếu khí: Đường phân, chu trình Crép, chuỗi truyền ê-léc-tron (trang tám mươi sáu và tám mươi bảy)",
+    "loi_giai_thich_thai_son": "Hô hấp hiếu khí phân giải hoàn toàn glu-cô-zơ thành các-bon đi-ô-xít, nước, a tê pê, nhiệt, ba giai đoạn. Đường phân ở tế bào chất, không cần ô-xy: glu-cô-zơ sáu các-bon thành hai pi-ru-vát ba các-bon, thu hai a tê pê, hai en a đê hát. Chu trình Crép ở chất nền ti thể thải các-bon đi-ô-xít, tạo en a đê hát, ép a đê hát hai, ít a tê pê. Chuỗi truyền ê-léc-tron ở màng trong ti thể cần ô-xy, thu hai mươi sáu đến hai mươi tám a tê pê nhé em.",
+    "tu_khoa_mo_rong": [
+     "hô hấp hiếu khí",
+     "đường phân",
+     "chu trình Krebs",
+     "chuỗi truyền electron",
+     "tr.86",
+     "tr.87"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Lên men: Lên men rượu, lên men lác-tát khi thiếu ô-xy (trang tám mươi bảy và tám mươi tám)",
+    "loi_giai_thich_thai_son": "Lên men là phân giải không hoàn toàn đường, không có ô-xy, không có chuỗi truyền ê-léc-tron, gồm hai giai đoạn đường phân và lên men, đều ở tế bào chất. Đường phân tạo hai pi-ru-vát, hai a tê pê; sau đó en a đê hát truyền ê-léc-tron cho chất hữu cơ, tái tạo en a đê cộng để đường phân tiếp tục. Lên men rượu ở nấm men tạo ê-ta-nôn, các-bon đi-ô-xít; lên men lác-tát ở vi khuẩn lác-tích, tế bào cơ tạo lác-tát, không thải các-bon đi-ô-xít nhé em.",
+    "tu_khoa_mo_rong": [
+     "lên men",
+     "lên men rượu",
+     "lên men lactate",
+     "ethanol",
+     "tr.87",
+     "tr.88"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Tổng hợp và quang hợp: Pha sáng, pha tối, tích luỹ hoá năng (trang tám mươi chín và chín mươi)",
+    "loi_giai_thich_thai_son": "Tổng hợp là hình thành chất phức tạp từ chất đơn giản, tiêu tốn năng lượng, xây dựng tế bào: prô-tê-in từ a-mi-nô a-xít, a-xít nu-clê-ích từ nu-clê-ô-tít, li-pít từ a-xít béo, gli-xê-rôn. Quang hợp quan trọng nhất: sinh vật tự dưỡng chuyển quang năng thành hoá năng trong chất hữu cơ nhờ lục lạp chứa diệp lục. Pha sáng ở màng ti-la-cô-ít tạo a tê pê, en a đê pê hát, giải phóng ô-xy; pha tối ở chất nền lục lạp cố định các-bon đi-ô-xít thành đường nhé em.",
+    "tu_khoa_mo_rong": [
+     "tổng hợp",
+     "quang hợp",
+     "pha sáng",
+     "pha tối",
+     "thylakoid",
+     "tr.89",
+     "tr.90"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Hoá tổng hợp, quang khử: Mối quan hệ phân giải, tổng hợp (trang chín mươi mốt và chín mươi hai)",
+    "loi_giai_thich_thai_son": "Hoá tổng hợp ở vi khuẩn dùng năng lượng ô-xy hoá chất vô cơ đồng hoá các-bon đi-ô-xít, không ánh sáng, không thải ô-xy. Quang khử ở vi khuẩn dùng ánh sáng nhưng chất cho ê-léc-tron là hát hai ét, lưu huỳnh, hát hai, chất hữu cơ, không dùng nước nên không giải phóng ô-xy. Phân giải và tổng hợp trái ngược mà thống nhất: sản phẩm tổng hợp là nguyên liệu phân giải; năng lượng, sản phẩm trung gian của phân giải dùng cho tổng hợp trong cùng tế bào nhé em.",
+    "tu_khoa_mo_rong": [
+     "hoá tổng hợp",
+     "quang khử",
+     "quan hệ phân giải tổng hợp",
+     "tr.91",
+     "tr.92"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Luyện tập và vận dụng: So sánh ba quá trình, đau mỏi cơ (trang chín mươi ba)",
+    "loi_giai_thich_thai_son": "Câu một, ba quá trình đều khử các-bon đi-ô-xít tạo chất hữu cơ; khác nguồn năng lượng, chất cho ê-léc-tron, thải ô-xy hay không. Câu hai bảng: đường phân tế bào chất, Crép chất nền ti thể, chuỗi truyền màng trong ti thể cần ô-xy. Câu ba, quang hợp tích luỹ hoá năng, hô hấp giải phóng a tê pê, nhiệt, chứng minh chuyển hoá vật chất luôn kèm chuyển hoá năng lượng. Câu bốn, vận động nhiều cơ thiếu ô-xy, lên men lác-tát tích a-xít lác-tích gây đau mỏi nhé em.",
+    "tu_khoa_mo_rong": [
+     "luyện tập vận dụng",
+     "đau mỏi cơ",
+     "lactic acid",
+     "tr.93"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Sơ đồ tổng quan hô hấp hiếu khí: Đường phân, chu trình Crép, chuỗi truyền ê-léc-tron",
+    "loi_giai_thich_thai_son": "Sơ đồ tổng quan vẽ tế bào, ti thể bên trong: ngoài ti thể, glu-cô-zơ qua đường phân thành hai pi-ru-vát, thu hai a tê pê, hai en a đê hát. Pi-ru-vát vào chất nền ti thể thành a-xê-tin cô en zim a, chu trình Crép thải bốn các-bon đi-ô-xít, thu hai a tê pê, sáu en a đê hát, hai ép a đê hát hai. Chuỗi truyền ở màng trong thu hai mươi sáu đến hai mươi tám a tê pê, tổng khoảng ba mươi đến ba mươi hai a tê pê nhé em.",
+    "tu_khoa_mo_rong": [
+     "hô hấp hiếu khí",
+     "đường phân",
+     "Krebs",
+     "26-28 ATP"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ chu trình Crép: A-xê-tin cô en zim a, a-xít xi-trích, phân tử bốn các-bon",
+    "loi_giai_thich_thai_son": "Sơ đồ chu trình Crép: pi-ru-vát ba các-bon mất các-bon đi-ô-xít, gắn cô-en-zim a thành a-xê-tin cô en zim a hai các-bon, tạo en a đê hát. A-xê-tin kết hợp phân tử bốn các-bon thành a-xít xi-trích sáu các-bon, rồi qua phân tử năm các-bon, bốn các-bon, thải hai các-bon đi-ô-xít, tạo ba en a đê hát, một ép a đê hát hai, một a tê pê mỗi vòng; hai pi-ru-vát chạy hai vòng, thải bốn các-bon đi-ô-xít, thu hai a tê pê nhé em.",
+    "tu_khoa_mo_rong": [
+     "chu trình Krebs",
+     "acetyl-CoA",
+     "citric acid"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ lên men lác-tát và lên men ê-ta-nôn: Tái tạo en a đê cộng ở tế bào chất",
+    "loi_giai_thich_thai_son": "Sơ đồ lên men hai con đường: hộp một là đường phân, glu-cô-zơ thành hai pi-ru-vát, thu a tê pê, en a đê hát. Đường a lên men lác-tát: pi-ru-vát nhận ê-léc-tron từ en a đê hát thành lác-tát ba các-bon, tái tạo en a đê cộng, không thải các-bon đi-ô-xít. Đường b lên men ê-ta-nôn: pi-ru-vát thải các-bon đi-ô-xít thành a-xê-tan-đê-hít hai các-bon, nhận ê-léc-tron thành ê-ta-nôn, tái tạo en a đê cộng, đường phân tiếp tục tạo a tê pê nhé em.",
+    "tu_khoa_mo_rong": [
+     "lên men lactate",
+     "lên men ethanol",
+     "NAD+"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Sơ đồ quang hợp trong lục lạp: Pha sáng ti-la-cô-ít, pha tối chu trình Can-vin",
+    "loi_giai_thich_thai_son": "Sơ đồ lục lạp màng kép: pha sáng ở chồng ti-la-cô-ít nhận ánh sáng, nước, giải phóng ô-xy, tạo a tê pê, en a đê pê hát. Pha tối chu trình Can-vin ở chất nền lục lạp nhận các-bon đi-ô-xít, dùng a tê pê, en a đê pê hát cố định thành đường, trả a đê pê, en a đê pê cộng về pha sáng. Hai pha nối nhau bằng a tê pê, en a đê pê hát: pha sáng nạp năng lượng, pha tối tích vào đường nhé em.",
+    "tu_khoa_mo_rong": [
+     "quang hợp",
+     "pha sáng",
+     "pha tối",
+     "chu trình Calvin",
+     "lục lạp"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy số a tê pê: đường phân thu thuần hai, chu trình Crép hai, chuỗi truyền hai mươi sáu đến hai mươi tám, tổng một glu-cô-zơ khoảng ba mươi đến ba mươi hai a tê pê, không phải ba mươi sáu, ba mươi tám của sách cũ. Chu trình Crép không tạo nhiều a tê pê nhất; chuỗi truyền mới là nơi thu phần lớn a tê pê, cần ô-xy nhận ê-léc-tron cuối tạo nước ở màng trong ti thể, nhớ đúng vị trí từng giai đoạn nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy số ATP",
+     "30-32 ATP",
+     "chuỗi truyền electron"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy lên men: lên men chỉ ở tế bào chất, không vào ti thể, không có chuỗi truyền ê-léc-tron, một glu-cô-zơ chỉ thu hai a tê pê, kém hô hấp hiếu khí khoảng mười lăm lần vì phần lớn hoá năng còn nằm trong ê-ta-nôn, lác-tát. Lên men rượu thải các-bon đi-ô-xít, lên men lác-tát không thải; đảo hai sản phẩm này là lỗi kinh điển, cơ đau mỏi do a-xít lác-tích tích luỹ khi thiếu ô-xy, vận động quá sức, nghỉ ngơi mới hết nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy lên men",
+     "2 ATP",
+     "lactate",
+     "ethanol"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy tổng hợp: quang hợp dùng nước cho ê-léc-tron nên thải ô-xy; quang khử dùng hát hai ét, lưu huỳnh, hát hai nên không thải ô-xy, đừng gán ô-xy cho quang khử. Hoá tổng hợp không cần ánh sáng, lấy năng lượng ô-xy hoá chất vô cơ. Tổng hợp tiêu tốn a tê pê, tích luỹ hoá năng; phân giải giải phóng a tê pê, nhiệt: đảo chiều năng lượng hai quá trình là sai căn bản, thi cử hay bẫy đúng chỗ này nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy tổng hợp",
+     "quang khử",
+     "hoá tổng hợp"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, ủ rượu gạo, làm giấm, muối dưa, làm sữa chua đều nhờ lên men: nấm men lên men rượu tạo ê-ta-nôn, các-bon đi-ô-xít làm bánh nở; vi khuẩn lác-tích lên men lác-tát làm dưa chua, sữa chua. Đậy kín, thiếu ô-xy thì lên men mạnh; mở thoáng, có ô-xy nấm men hô hấp hiếu khí thu nhiều a tê pê, sinh khối nhanh nhưng ít rượu, người nấu rượu phải canh kín, đúng nhiệt, sạch men mới đạt nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "lên men rượu",
+     "sữa chua"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Trồng lúa, cây ăn trái ở đồng bằng sông Cửu Long là dùng quang hợp tích luỹ hoá năng thành tinh bột, đường, quả; bón phân, tưới nước, giữ lá xanh giúp pha sáng, pha tối mạnh. Học sinh chạy bền phải thở đều cấp ô-xy cho hô hấp hiếu khí thu ba mươi a tê pê; chạy nước rút thiếu ô-xy cơ lên men lác-tát, a-xít lác-tích tích luỹ gây đau mỏi, khởi động, giãn cơ, nghỉ hợp lí nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "quang hợp",
+     "đau mỏi cơ",
+     "ĐBSCL"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH10_B14_PX1",
+    "nhan_dinh": "Chu trình Crép là giai đoạn tạo nhiều a tê pê nhất trong hô hấp hiếu khí.",
+    "giai_thich_chuan": "Nhận định này sai. Chu trình Crép chỉ thu hai a tê pê mỗi glu-cô-zơ; chuỗi truyền ê-léc-tron ở màng trong ti thể thu hai mươi sáu đến hai mươi tám a tê pê nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.87"
+    ]
+   },
+   {
+    "id": "SH10_B14_PX2",
+    "nhan_dinh": "Đường phân xảy ra ở tế bào chất và không cần ô-xy.",
+    "giai_thich_chuan": "Nhận định này đúng. Đường phân biến glu-cô-zơ thành hai pi-ru-vát, thu hai a tê pê, hai en a đê hát, diễn ra cả khi hiếu khí lẫn lên men nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.87"
+    ]
+   },
+   {
+    "id": "SH10_B14_PX3",
+    "nhan_dinh": "Lên men diễn ra trong ti thể nên thu nhiều a tê pê như hô hấp hiếu khí.",
+    "giai_thich_chuan": "Nhận định này sai. Lên men chỉ ở tế bào chất, không có chuỗi truyền ê-léc-tron, một glu-cô-zơ chỉ thu hai a tê pê, kém hiếu khí khoảng mười lăm lần nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.88"
+    ]
+   },
+   {
+    "id": "SH10_B14_PX4",
+    "nhan_dinh": "Lên men rượu tạo ê-ta-nôn và các-bon đi-ô-xít, lên men lác-tát tạo lác-tát.",
+    "giai_thich_chuan": "Nhận định này đúng. Nấm men lên men rượu thải các-bon đi-ô-xít; vi khuẩn lác-tích, tế bào cơ lên men lác-tát không thải các-bon đi-ô-xít nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.88"
+    ]
+   },
+   {
+    "id": "SH10_B14_PX5",
+    "nhan_dinh": "Quang khử ở vi khuẩn dùng nước làm chất cho ê-léc-tron nên giải phóng ô-xy.",
+    "giai_thich_chuan": "Nhận định này sai. Quang khử dùng hát hai ét, lưu huỳnh, hát hai hoặc chất hữu cơ cho ê-léc-tron, không dùng nước nên không giải phóng ô-xy nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "tr.92"
+    ]
+   },
+   {
+    "id": "SH10_B14_PX6",
+    "nhan_dinh": "Sản phẩm tổng hợp là nguyên liệu phân giải, năng lượng phân giải dùng cho tổng hợp.",
+    "giai_thich_chuan": "Nhận định này đúng. Hai quá trình trái ngược mà thống nhất, nối nhau bằng a tê pê, sản phẩm trung gian trong cùng tế bào sống nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "tr.92"
+    ]
+   }
+  ]
+ }
+}
