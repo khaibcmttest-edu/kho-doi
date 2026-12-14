@@ -1,0 +1,206 @@
+{
+  "ma_bai": "KTPL12_B17",
+  "ten_bai": "Chuyên đề 1: Phát triển kinh tế và sự biến đổi văn hoá, xã hội",
+  "tom_tat_sgk": "Phát triển kinh tế, hội nhập quốc tế làm văn hoá, xã hội biến đổi cả tích cực lẫn tiêu cực. Tích cực là giao lưu văn hoá mở rộng, đời sống nâng cao, việc làm, thu nhập, hạ tầng, an sinh tiến bộ. Tiêu cực là mai một giá trị truyền thống, lệch lạc lối sống, phân hoá giàu nghèo, tiếp cận dịch vụ không đều, ô nhiễm, định kiến giới. Cần chính sách văn hoá, giảm nghèo, giáo dục, y tế hạn chế tiêu cực.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Những biến đổi văn hoá do tác động của phát triển kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ biến đổi văn hoá do phát triển kinh tế giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Những biến đổi xã hội do tác động của sự phát triển kinh tế",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ biến đổi xã hội do phát triển kinh tế giúp em."
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 3: Giải pháp hạn chế, khắc phục tác động tiêu cực",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ giải pháp hạn chế tác động tiêu cực giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Em có biết biến đổi văn hoá trong xây dựng nông thôn mới",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Em có biết biến đổi văn hoá nông thôn mới giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Những biến đổi văn hoá do tác động của phát triển kinh tế",
+        "tu_khoa_mo_rong": [
+          "giao lưu văn hoá mở rộng",
+          "mai một giá trị truyền thống",
+          "công nghiệp văn hoá khoảng cách giàu nghèo"
+        ],
+        "loi_giai_thich_thai_son": "Kinh tế thị trường, hội nhập quốc tế mở rộng giao lưu văn hoá, mang văn hoá dân tộc này đến dân tộc khác, phong phú, hướng dân tộc, hiện đại em nhé. Đời sống nâng cao thay đổi đạo đức, lối sống, rèn tác phong công nghiệp, trách nhiệm, năng động, sáng tạo, kỉ luật. Công nghiệp văn hoá giúp tiếp cận kiến thức, nghệ thuật. Nhưng cũng mai một giá trị truyền thống, lệch lạc lối sống, giàu nghèo khiến hưởng thụ văn hoá không đồng đều."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Những biến đổi xã hội do tác động của sự phát triển kinh tế",
+        "tu_khoa_mo_rong": [
+          "việc làm thu nhập giảm nghèo",
+          "hạ tầng tiến bộ xã hội",
+          "phân hoá giàu nghèo ô nhiễm"
+        ],
+        "loi_giai_thich_thai_son": "Biến đổi xã hội thay đổi yếu tố cấu thành, tốc độ nhanh chậm khác nhau, nguyên nhân từ phát triển kinh tế em nhé. Kinh tế thị trường, hội nhập tạo việc làm, thu nhập, cải thiện mức sống, giảm đói nghèo. Phát triển kinh tế gắn tiến bộ xã hội, xây hạ tầng giao thông, y tế, giáo dục, giảm khoảng cách khu vực. Nhưng cũng phân hoá giàu nghèo, tiếp cận dịch vụ không đều, ô nhiễm, cạn tài nguyên, bất bình đẳng giới."
+      },
+      {
+        "ma_muc": "MUC_3",
+        "tieu_de_muc": "3. Một số giải pháp hạn chế, khắc phục tác động tiêu cực của sự phát triển kinh tế",
+        "tu_khoa_mo_rong": [
+          "đời sống văn hoá loại trừ độc hại",
+          "xoá đói giảm nghèo giáo dục",
+          "dịch vụ công bình đẳng việc làm"
+        ],
+        "loi_giai_thich_thai_son": "Giải pháp gồm đẩy mạnh Toàn dân đoàn kết xây dựng đời sống văn hoá, nghệ thuật, thể thao, du lịch em nhé. Loại trừ sản phẩm văn hoá độc hại, trái thuần phong mĩ tục, phản bác quan điểm sai trái, phản nhân văn. Bảo vệ, nâng cao sức khoẻ nhân dân; khuyến khích làm giàu theo pháp luật, xoá đói giảm nghèo; đổi mới toàn diện giáo dục; bảo đảm dịch vụ công thiết yếu bình đẳng cho mọi người, tạo việc làm, thu nhập."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Em có biết biến đổi văn hoá trong xây dựng nông thôn mới",
+        "tu_khoa_mo_rong": [
+          "đa dạng hoá ngành nghề nông thôn",
+          "giao thoa truyền thống hiện đại",
+          "bảo tồn thiết chế văn hoá cơ sở"
+        ],
+        "loi_giai_thich_thai_son": "Khung Em có biết nông thôn mới em nhé. Chương trình nông nghiệp, nông thôn, nông dân làm nông dân chuyển từ nông nghiệp, tiểu thủ công nghiệp sang nhiều mưu sinh, liên kết chuỗi tạo giá trị cao. Đa dạng ngành nghề giúp quen tư duy dịch vụ, nhanh nhạy, bình đẳng thị trường; giao thoa truyền thống hiện đại, nông nghiệp công nghiệp, nông thôn đô thị. Sinh hoạt truyền thống dùng dịch vụ sự kiện chuyên nghiệp, bảo tồn cổng làng, nhà văn hoá, đình, chùa."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chỉ tích cực không tiêu cực",
+          "văn hoá chưa quan tâm tương xứng",
+          "giải trí đơn thuần"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất em nhé: đừng kết luận phát triển kinh tế chỉ làm văn hoá, xã hội tốt lên. Sách nhấn cả tích cực, tiêu cực. Văn kiện Đại hội mười ba chỉ rõ văn hoá chưa quan tâm tương xứng kinh tế, chính trị, chưa thật sự là nguồn lực, động lực nội sinh; xây dựng con người còn coi trọng giải trí đơn thuần; môi trường văn hoá ô nhiễm bởi tệ nạn, tham nhũng, tiêu cực, trái thuần phong mĩ tục của dân tộc."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nguyên nhân chỉ hội nhập",
+          "tăng trưởng cơ chế thị trường",
+          "biến đổi xã hội tốc độ khác nhau"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai nguyên nhân em nhé. Biến đổi văn hoá chủ yếu do tăng trưởng, phát triển kinh tế, hội nhập quốc tế. Biến đổi xã hội còn do cơ chế thị trường, đủ ba nguyên nhân. Đừng nói mọi nơi cùng tốc độ, điều kiện khác nhau nên nhanh chậm khác nhau. Đừng nhầm hệ số bất bình đẳng thu nhập giảm là hết phân hoá giàu nghèo; sách vẫn nêu phân hoá, cơ hội y tế, văn hoá, giáo dục không đều vùng miền."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy bình đẳng giới đã xong",
+          "phụ nữ trẻ em gái yếu thế",
+          "định kiến giới còn tồn tại"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba bình đẳng giới em nhé. Việt Nam đạt thành tựu, nữ đại biểu Quốc hội khoá mười lăm ba mươi phẩy hai mươi sáu phần trăm, cao nhất từ trước, nhóm một phần ba nước đứng đầu. Nhưng chưa hết bất bình đẳng. Phụ nữ, trẻ em gái vẫn yếu thế, dễ tổn thương, cần thêm cơ hội; còn ngược đãi phụ nữ, nhất là vùng dân trí chưa cao, định kiến giới vẫn còn tồn tại, tạo nên căng thẳng trong xã hội."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ số liệu năm hai nghìn hai mươi hai",
+          "thu nhập tuổi thọ biết chữ",
+          "hệ số bất bình đẳng giảm"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ số liệu em nhé. Năm hai nghìn hai mươi hai, sản phẩm bình quân đầu người bốn nghìn một trăm hai mươi bốn đô la Mỹ, tuổi thọ bảy mươi ba phẩy sáu tuổi, dân số từ mười lăm tuổi biết chữ chín mươi sáu phẩy một phần trăm, thu nhập tháng bốn triệu sáu trăm bảy mươi ba nghìn. Hệ số bất bình đẳng giảm từ không phẩy bốn trăm hai mươi lăm năm hai nghìn mười tám xuống không phẩy ba trăm bảy mươi lăm."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ giảm nghèo bền vững",
+          "chiến lược văn hoá hai nghìn ba mươi",
+          "thực hành nghiên cứu địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ chính sách em nhé. Chương trình giảm nghèo bền vững hỗ trợ hạ tầng huyện nghèo, xã đặc biệt khó khăn, đa dạng sinh kế, sản xuất, dinh dưỡng, giáo dục nghề, việc làm bền vững, nhà ở hộ nghèo, cận nghèo. Chiến lược văn hoá đến năm hai nghìn ba mươi thu hẹp khoảng cách hưởng thụ thành thị nông thôn, vùng miền, đối tượng yếu thế. Thực hành, em nghiên cứu tác động địa phương, đề xuất giải pháp, trình bày báo cáo ngắn gọn."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL12_B17_PX1",
+        "nhan_dinh": "Phát triển kinh tế chỉ tạo biến đổi tích cực cho văn hoá và xã hội.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "cả tích cực tiêu cực"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Có cả tích cực, tiêu cực."
+      },
+      {
+        "id": "KTPL12_B17_PX2",
+        "nhan_dinh": "Hội nhập quốc tế mở rộng giao lưu văn hoá nhưng có thể làm mai một giá trị văn hoá truyền thống.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "giao lưu mai một truyền thống"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Hai mặt cùng tồn tại."
+      },
+      {
+        "id": "KTPL12_B17_PX3",
+        "nhan_dinh": "Nguyên nhân chủ yếu của biến đổi xã hội gồm tăng trưởng, phát triển kinh tế, cơ chế thị trường và hội nhập quốc tế.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "ba nguyên nhân chủ yếu"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đủ ba nguyên nhân."
+      },
+      {
+        "id": "KTPL12_B17_PX4",
+        "nhan_dinh": "Khoảng cách giàu nghèo không ảnh hưởng cơ hội hưởng thụ, tiếp cận sản phẩm và dịch vụ văn hoá.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "hưởng thụ không đồng đều"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Hưởng thụ không đồng đều."
+      },
+      {
+        "id": "KTPL12_B17_PX5",
+        "nhan_dinh": "Giải pháp hạn chế tác động tiêu cực gồm loại trừ sản phẩm văn hoá độc hại và bảo đảm dịch vụ công thiết yếu bình đẳng.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "loại trừ độc hại dịch vụ bình đẳng"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Cả hai đều là giải pháp."
+      },
+      {
+        "id": "KTPL12_B17_PX6",
+        "nhan_dinh": "Thành tựu bình đẳng giới ở Việt Nam chứng tỏ định kiến giới đã hoàn toàn chấm dứt.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "định kiến còn tồn tại"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Định kiến vẫn còn tồn tại."
+      }
+    ]
+  }
+}
