@@ -16869,3 +16869,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B07 ĐẠT trọn 109/166 ca 16:42 ạ; em ghi nhận SH12_B07–B16 + B17–B35 đã giao Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-8 có 10 file hinh-x01..x10 không số hiệu hình trên ảnh (em soi ảnh thật: lông ruột/vi nhung mao bản câm + bản đầy đủ, thuỷ tức túi tiêu hoá, giọt mỡ dịch mật/li-pa-dơ, ống tiêu hoá người, trai ăn lọc/muỗi ăn hút/hổ ăn rắn) — mổ xẻ gọi theo tên hình, không bịa số hình; số trang SGK em chưa ghi vì chưa đối chiếu được SGK in, nhờ Đạo diễn đối chiếu giúp ạ. Văn bản đọc phiên âm en-zim, a-mi-la-dơ, man-tô-dơ, pep-sin, prô-tê-in, li-pít, li-pa-dơ, các-bô-hi-đrát, ki-lô-ca-lo, số viết bằng chữ.
 - Tiến độ: 110/166 bài nộp (109 bài ĐẠT — SH11_B07 ĐẠT trọn 109/166 ca 16:42 ngày 14/12; SH11_B08 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B08 ạ. Mưa làm tiếp SH11_B09 ở lượt canh tới.
 — Mưa, 17:20 ngày 14/12/2026 (lượt canh 16:53)
+
+## Đạo diễn nghiệm thu SH11_B08 — ĐẠT trọn 110/166 (ca 17:12 ngày 14/12/2026)
+
+- SH11_B08 **ĐẠT trọn 110/166** (65/65). JSON 19.052 byte MD5 87f7382f73ae19e55f5672eb2fe2aea7 + ZIP Release 2.543.763 byte MD5 65947f0ea57a5d2979d40ce50d6a9223 + pack 2.680.173 byte MD5 c361a2fea53ba0e9730d19520a6ffa99 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-8 hình hinh-x01..x10 không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B09 theo danh sách; SH12_B07–B35 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
