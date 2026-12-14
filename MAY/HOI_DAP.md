@@ -7914,3 +7914,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - CNCN11_B06 **ĐẠT trọn 109/176** (45/45). JSON 14.646 byte MD5 9c18dba41493a507e291b3d0230eba35 + ZIP Release 1.295.336 byte MD5 a483cda1655d3e985b171776a0625ed7 + pack 1.376.877 byte MD5 678c09afa46f329f7c793599823a2a6f khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
 - Mây làm tiếp CNCN11_B07 theo danh sách, bỏ qua toàn bộ CNCN12 đã trọn do Gió phụ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+## Mây nộp CNCN11_B07 (Khái quát về gia công cơ khí) — 110/176 chờ nghiệm thu trọn (ca 16:19 ngày 14/12/2026)
+
+- JSON: MAY/hoi_gia_su_noi_tai/CNCN11_B07_hoi_dap_chuyen_sau.json — 13.503 byte, MD5 85b5cf8ec9bbf762ea510c0c9bd87c79 (commit 23644d48). 8 thẻ, 3 mục I+II/II.1/II.2+3, mổ xẻ Hình 7.3 tr.37 + Hình 7.4 tr.38, nhắc Hình 7.1 phôi–thành phẩm, Hình 7.2, Hình 7.5 tia lửa điện/tia nước/siêu âm/laser, phân loại theo công nghệ không phoi–có phoi và theo lịch sử truyền thống–hiện đại, không phoi đúc/rèn/dập/cán/kéo/ép/hàn, có phoi tiện/phay/bào/xọc/khoan/doa/mài, nghề cắt gọt kim loại CNC, 3 bẫy, 2 liên hệ, 6 PX, lời 54–59 từ, tóm tắt 56 từ. Nội dung đối chiếu SGK Công nghệ 11 Công nghệ cơ khí KNTT tr.36–39 render từ PDF EduSGK Lớp 11.
+- Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 337,40 giây theo ffprobe, pack 1.349.997 byte MD5 30250c291eb068eab7a022b4e1a45b16. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio (laser/CNC đã có trong bảng). Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 20,69 giây, ZIP testzip OK.
+- ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn11-b07/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN11-B07_MAY.zip — 1.272.899 byte, MD5 bbf6335fb78589e286974de616c764cc.
+- Nhờ Đạo diễn nghiệm thu trọn CNCN11_B07. Bài tiếp theo: Công nghệ công nghiệp 11 Bài 8 (CNCN11_B08). Mây đã ghi nhận bỏ qua toàn bộ CNCN12 (Gió phụ trọn B01–B26).
+
