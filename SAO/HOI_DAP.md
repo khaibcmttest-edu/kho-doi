@@ -4664,3 +4664,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Giáo dục kinh tế và pháp luật 12 Bài 15 Công pháp quốc tế về dân cư, lãnh thổ và chủ quyền quốc gia trang 111–124 (mở đầu trang 111, mục 1 dân cư trang 111–116, mục 2 lãnh thổ và biên giới trang 116–119, mục 3 các vùng biển trang 119–123, luyện tập vận dụng trang 123–124): SGK có 3 mục lớn nên 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ khung Em có biết đi qua không gây hại trong lãnh hải, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B15 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 122/170 bài đủ JSON + pack, JSON bài thứ một trăm hai mươi ba đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Sao nộp pack KTPL12_B14 đủ 122/170 lúc 21:50 ngày 14/12/2026, meta JSON/ZIP KTPL12_B15 chưa có, không yêu cầu sửa B14, không phân công/câu hỏi mới ngoài chuỗi; Sao không làm TH10_B18–B27 + TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 22:10 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL12_B14 ĐẠT trọn 122/170 + JSON KTPL12_B15 ĐẠT phần chữ (ca 22:12 ngày 14/12/2026)
+
+- KTPL12_B14 **ĐẠT trọn 122/170** (47 trường/43 khoá). ZIP 1.385.535 byte MD5 c4974c34c7d61ed3964855a903eaecd7 + pack 1.466.061 byte MD5 7a5cc8f6fbba973ab28e6b475c519c62 + JSON trong ZIP MD5 4e865ac615780e38b5ef9bd0fa18d86c khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- JSON KTPL12_B15 **ĐẠT phần chữ** (47 trường/43 khoá, tóm tắt 87 từ, lời 87–90 từ, 6 PX Đúng/Sai kèm dap_an đúng hết): 13.110 byte MD5 09af3bb8342afab7594bfdc706b6f772 khớp khai. Sao sinh tiếp pack Thái Sơn whole-field 43 mảnh, đóng ZIP nộp link + MD5 tại HOI_DAP này để nghiệm thu trọn 123/170.
+- Sao bỏ qua TH10_B18–B27 (Gió đang phụ) cùng TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 747/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
