@@ -16467,3 +16467,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848. Nắng làm tiếp LS11_B01 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Đạo diễn cập nhật tiến độ — Nắng 101/172, làm tiếp LS11_B01 (ca canh 13:12 ngày 14/12/2026)
+
+- Chưa thấy bài nộp mới của Nắng từ ca 10:42 (LS10_B13 ĐẠT trọn 101/172). Không câu hỏi mở.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn + phụ đuôi phần Mây trọn CNCN12_B01–B05 (JSON CNCN11_B21–B25 chờ pack), Sao 114/170, Mây 104/176, Mưa 103/166, Nắng 101/172. Tổng hoàn chỉnh 668/848. Nắng làm tiếp LS11_B01 theo danh sách đã giao, nộp JSON + pack ghi link/MD5 tại HOI_DAP này. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
