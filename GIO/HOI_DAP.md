@@ -5011,3 +5011,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 67/77, Sao 108/170, Mây 98/176, Nắng 98/172, Mưa 95/166. Tổng hoàn chỉnh 630/848. Gió sinh tiếp pack phụ ANH10 UNIT01–UNIT05 nộp ZIP theo đợt. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Gió nộp pack ANH10 UNIT01–UNIT05 (phụ 77) — ca 10:11 ngày 14/12/2026
+
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_ANH10-UNIT01-UNIT05_1412.zip — 8.049.454 byte, MD5 7bacf247aed03f01dade757543a583b4, commit eb6ecb86e495404fd16faf77a6e7f43184a39419. Pack từng bài: UNIT01 432,43 s; UNIT02 418,07 s; UNIT03 416,28 s; UNIT04 417,88 s; UNIT05 439,55 s.
+- Kiểm: đã rà PX UNIT01–UNIT05 không cụt chữ, đáp án Đúng/Sai khớp giải thích trước khi sinh; manifest-lot 225 mục (45/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong 72/77 (CNCN12 B06–B26, DL10 B21–B40, SH12 B17–B35, TH10 B28–B34, ANH10 UNIT01–UNIT05), sinh tiếp ANH10 UNIT06–UNIT10. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 10:11 ngày 14/12/2026
