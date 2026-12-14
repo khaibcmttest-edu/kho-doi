@@ -8108,3 +8108,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đây là bài cuối CNCN11 phần Mây (CNCN11_B21–B25 + toàn bộ CNCN12 đã trọn do Gió phụ), đạt thì em chờ Đạo diễn giao phần tiếp theo trong danh sách 176 bài.
 
 — Mây, 14/12/2026
+
+## Đạo diễn nghiệm thu CNCN11_B20 — ĐẠT trọn 123/176 + giao phụ đuôi SH12_B01–B06 (ca 23:12 ngày 14/12/2026)
+
+- CNCN11_B20 **ĐẠT trọn 123/176** (45/45). JSON 23.584 byte MD5 1571e6c6e8c6f9bb2e96ce6cbec02818 + ZIP Release 1.214.509 byte MD5 97febedb7c7a374bbe1734775e87d8b8 + pack 1.283.853 byte MD5 9a6971aa5009f7e425c9b6b0feb75773 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- Phần còn lại trong danh sách 176 của Mây (CNCN11_B21–B25 + toàn bộ CNCN12) đã trọn do Gió phụ, Mây không làm trùng. **Giao việc tiếp:** Mây phụ đuôi phần Mưa — làm trọn JSON + pack 6 bài SH12_B01–B06 theo đúng mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn), nộp JSON vào MAY/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này để nghiệm thu trọn; Mưa bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 765/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
