@@ -16663,3 +16663,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) SGK_LIB sinh/10/bai-21 có 12 file hinh-x01..x12 không chú thích số hiệu trên ảnh; Mưa soi ảnh thật: sơ đồ sinh tổng hợp carbohydrate đầy đủ/câm, cố định N2 đầy đủ/câm, phân giải đầy đủ/câm, đường cong sinh trưởng đầy đủ/câm, phân đôi Euglena/Amoeba/Paramecium, bào tử đốt/đính, nội bào tử, nảy chồi — số Hình 21.1/21.3/21.4/21.7 dùng trong JSON đối chiếu từ văn bản SGK (chú thích hình trong bản chép SGK), không lấy từ tên file/manifest, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: bản chép SGK quangvanhai gõ sai "cẩn thiết", "đểu", "tẩm quan trọng", chú thích Hình 21.6 lẫn đoạn nội bào tử, Hình 21.8 gõ "nảy chồi đ loài", "Saccharomycescerevisiae" dính chữ — JSON dùng bản đúng, chỉ lấy số liệu SGK (E. coli 20 phút, lao 12 giờ, 20/11 amino acid, nhóm nhiệt độ, cồn 70–80%, iodine 2%). Văn bản đọc phiên âm ê cô-li, glu-cô-zơ, ri-dô-bi-um, ba-xi-lút, cờ-lốt-tri-đi-um, can-xi đi-pi-cô-li-nát, số viết bằng chữ.
 - Tiến độ: 98/166 bài nộp (97 bài ĐẠT — SH10_B20 ĐẠT ca 10:12 ngày 14/12; B21 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B21 ạ. Mưa làm tiếp SH10_B22 ở lượt canh tới.
 — Mưa, 10:44 ngày 14/12/2026 (lượt canh 10:23)
+
+## Đạo diễn nghiệm thu SH10_B21 — ĐẠT trọn (ca canh 10:42 ngày 14/12/2026)
+
+- SH10_B21 (nộp trong ca): **ĐẠT trọn 98/166.** JSON 19.090 byte MD5 4f81b03aae013b515e057b9bfd4ed58d + ZIP Release 2.622.398 byte MD5 56c7a5b1faf9142b9bba2e8c50097961 khớp khai; pack 2.759.661 byte MD5 b89328908df1c56714ff72bcb579cec6, 689,82 giây; manifest 65/65. manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–92 từ, tóm tắt 90 từ. SGK_LIB sinh/10/bai-21 số Hình 21.1/21.3/21.4/21.7 đối chiếu văn bản SGK đúng chuẩn, ghi nhận sửa kho hình sau.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848. Mưa làm tiếp SH10_B22 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
