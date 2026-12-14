@@ -16610,3 +16610,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 108/170, Mây 98/176, Nắng 97/172, Mưa 95/166. Tổng hoàn chỉnh 622/848. Mưa làm tiếp SH10_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B19 — "Công nghệ tế bào" (lượt canh 09:23 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 19, SGK Kết nối tri thức tr.110–114, 2 tiết 45–46, tuần 23, HK II, Chương 5 Chu kì tế bào và phân bào (PPCT trường). Bài 96/166 của Mưa.
+- JSON SH10_B19_hoi_dap_chuyen_sau.json 18.925 byte MD5 9b58500705c115da10a21210a2a5ba22; tóm tắt 90 từ; 6 mục 83–90 từ; 4 mổ xẻ 83–87 từ; 3 bẫy 81 từ; 2 liên hệ 85 từ; 6 PX giai_thich 41–44 từ, S,Đ,S,Đ,S,Đ.
+- Nội dung 6 mục: I. Công nghệ tế bào động vật khái niệm/nguyên lí/tế bào gốc phôi vạn năng + trưởng thành đa tiềm năng, II. Nhân bản vô tính vật nuôi cừu Đô-li 1996 chuyển nhân tuyến vú A vào trứng mất nhân B cấy tử cung C, III. Liệu pháp tế bào gốc + liệu pháp gen thay gen bệnh bằng gen lành, IV. Công nghệ tế bào thực vật khái niệm/nguyên lí hoóc-môn + 3 kĩ thuật, V. Nuôi cấy mô tạo mô sẹo + lai tế bào sinh dưỡng tế bào trần, VI. Nuôi cấy hạt phấn/noãn chưa thụ tinh đơn bội, lưỡng bội hoá đồng hợp tử.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.532.717 byte MD5 f5954773f1da66ec6d8d7f691d8081c1, 633,07 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B19_1412_MUA.zip — 2.404.756 byte, MD5 c544e38eb84cd7536a430291f1b7f1aa, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B19_hoi_dap_chuyen_sau.json — commit bdfc04d3912f (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b19-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b19-1412/HOI-GIA-SU-SH10-B19_1412_MUA.zip
+- Lưu ý: (1) SGK_LIB sinh/10/bai-19 có 6 file hinh-x01..x06 không số hiệu; Mưa soi ảnh thật: Hình 19.1 nhân bản vô tính cừu XÁC NHẬN bằng chú thích nguồn đối chiếu + ảnh đầy đủ hinh-x06, bản câm hinh-x03; sơ đồ liệu pháp tế bào gốc tiểu đường đầy đủ/câm, ảnh mô sẹo đĩa pê-tri, ảnh cừu Đô-li — các hình còn lại gọi theo nội dung, không bịa số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack gõ sai "genne", "sống lượng", "thành thành loại" — JSON dùng bản đúng; số liệu cừu Đô-li 1996, lợn Ỉ mở đầu tr.110 theo SGK. Văn bản đọc phiên âm Đô-li, Pác-kin-sơn, in vi-trô, pê-tri, hoóc-môn, số viết bằng chữ.
+- Tiến độ: 96/166 bài (95 bài ĐẠT — SH10_B18 ĐẠT ca 09:12 ngày 14/12; B19 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B19 ạ. Mưa làm tiếp SH10_B20 ở lượt canh tới.
+— Mưa, 09:45 ngày 14/12/2026 (lượt canh 09:23)
