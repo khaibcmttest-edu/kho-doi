@@ -1,0 +1,225 @@
+{
+ "ma_bai": "LS12_B17",
+ "ten_bai": "Bài 17: Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam",
+ "tom_tat_sgk": "Thầy chốt nhé. UNESCO năm 1987 ghi nhận Hồ Chí Minh cống hiến trọn đời cho giải phóng dân tộc Việt Nam, góp phần đấu tranh vì hoà bình, độc lập, dân chủ, tiến bộ xã hội, kết tinh văn hoá dân tộc, khát vọng khẳng định bản sắc. Tượng, đường phố, di tích mang tên Người có mặt nhiều nước. Ở Việt Nam, Người sống mãi nhờ cống hiến, đạo đức, Lăng, Bảo tàng, tên Thành phố Hồ Chí Minh và phong trào học tập, làm theo Người.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: sự tôn vinh của UNESCO",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: sự tôn vinh của UNESCO trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: tượng đài, đường phố và di tích",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: tượng đài, đường phố và di tích trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: cống hiến và sự tưởng niệm",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: cống hiến và sự tưởng niệm trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ 2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: di sản tư tưởng, đạo đức, phong cách",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ 2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: di sản tư tưởng, đạo đức, phong cách trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 2. Quảng trường và tượng đài Chủ tịch Hồ Chí Minh tại Liên bang Nga",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 2. Quảng trường và tượng đài Chủ tịch Hồ Chí Minh tại Liên bang Nga trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 7. Bảo tàng Hồ Chí Minh (Hà Nội)",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 7. Bảo tàng Hồ Chí Minh (Hà Nội) trong bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: sự tôn vinh của UNESCO",
+    "loi_giai_thich_thai_son": "UNESCO trong khoá họp thứ hai mươi bốn tại Pa-ri năm 1987 thông qua Nghị quyết kỉ niệm ngày sinh Hồ Chí Minh, ghi nhận năm 1990 đánh dấu một trăm năm ngày sinh của Người. UNESCO gọi Người là biểu tượng tự khẳng định dân tộc, cống hiến trọn đời cho giải phóng dân tộc Việt Nam, góp phần đấu tranh vì hoà bình, độc lập, dân chủ, tiến bộ xã hội, đóng góp văn hoá, giáo dục, nghệ thuật kết tinh truyền thống hàng nghìn năm.",
+    "tu_khoa_mo_rong": [
+     "UNESCO 1987 nghị quyết kỉ niệm Hồ Chí Minh",
+     "biểu tượng tự khẳng định dân tộc giải phóng",
+     "hoà bình độc lập dân chủ tiến bộ xã hội"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "1. Chủ tịch Hồ Chí Minh trong lòng nhân dân thế giới: tượng đài, đường phố và di tích",
+    "loi_giai_thich_thai_son": "Hiện nay tượng, tượng đài Hồ Chí Minh có mặt ở Lào, Phi-líp-pin, Thái Lan, Ấn Độ, Pháp, Nga, Cu-ba, Mê-hi-cô và nhiều nước khác. Tên Người được đặt cho quảng trường, trường học, đường phố từ châu Á, châu Âu tới châu Phi, châu Mỹ. Nơi Người từng đến, hoạt động có di tích như Khách sạn Ca-tơn ở Anh, nhà số 9 ở Pa-ri, nhà đường Văn Minh ở Quảng Châu, khu di tích Liễu Châu. Đó là dấu ấn cụ thể trong lòng nhân dân thế giới.",
+    "tu_khoa_mo_rong": [
+     "tượng đài Hồ Chí Minh nhiều quốc gia thế giới",
+     "quảng trường trường học đường phố mang tên Người",
+     "di tích Ca-tơn Pa-ri Quảng Châu Liễu Châu"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: cống hiến và sự tưởng niệm",
+    "loi_giai_thich_thai_son": "Hồ Chí Minh cống hiến trọn đời cho độc lập dân tộc, tự do, hạnh phúc của nhân dân, là nhà cách mạng, nhà văn hoá lớn, tấm gương đạo đức, phong cách độc đáo, nên nhân dân kính trọng, biết ơn. Sau khi Người qua đời, Lăng, Bảo tàng Hồ Chí Minh được xây dựng, hệ thống di tích có mười bốn chi nhánh, nhân dân lập đền thờ nhiều nơi. Năm 1976, Sài Gòn đổi tên thành Thành phố Hồ Chí Minh theo nguyện vọng nhân dân.",
+    "tu_khoa_mo_rong": [
+     "cống hiến trọn đời độc lập tự do hạnh phúc",
+     "Lăng Bảo tàng Hồ Chí Minh mười bốn chi nhánh",
+     "1976 đổi tên Thành phố Hồ Chí Minh"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "2. Hồ Chí Minh “sống mãi” trong lòng nhân dân Việt Nam: di sản tư tưởng, đạo đức, phong cách",
+    "loi_giai_thich_thai_son": "Hồ Chí Minh là hiện thân kế thừa, kết tinh, phát triển giá trị văn hoá dân tộc, nhân loại, nguồn cảm hứng âm nhạc, thơ ca, kịch, nhiếp ảnh, hội hoạ trong nước, thế giới. Tư tưởng, đạo đức, phong cách của Người là tài sản tinh thần vô giá của Đảng, toàn dân tộc, di sản vận dụng vào đường lối, chính sách. Chỉ thị năm 2006 và 2016 đẩy mạnh học tập, làm theo tư tưởng, đạo đức, phong cách Hồ Chí Minh.",
+    "tu_khoa_mo_rong": [
+     "di sản tư tưởng đạo đức phong cách vô giá",
+     "nguồn cảm hứng văn hoá nghệ thuật thế giới",
+     "học tập làm theo Hồ Chí Minh 2006 2016"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 2. Quảng trường và tượng đài Chủ tịch Hồ Chí Minh tại Liên bang Nga",
+    "loi_giai_thich_thai_son": "Hình hai là quảng trường, tượng đài Hồ Chí Minh tại Liên bang Nga, với chân dung Người trên vòng tròn lớn. Hình minh chứng tượng của Người có mặt ở nhiều quốc gia châu Á, châu Âu, châu Mỹ, như Lào, Ấn Độ, Pháp, Nga, Cu-ba. Khi giải thích, em không chỉ tả tượng, mà nêu nguyên nhân: thế giới đánh giá cao cống hiến giải phóng dân tộc, giá trị tư tưởng, văn hoá, biểu tượng tự khẳng định dân tộc UNESCO ghi nhận năm 1987.",
+    "tu_khoa_mo_rong": [
+     "hình 2 quảng trường tượng đài Hồ Chí Minh Nga",
+     "tượng đài nhiều quốc gia châu Á Âu Mỹ",
+     "UNESCO ghi nhận cống hiến tư tưởng văn hoá"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình 7. Bảo tàng Hồ Chí Minh (Hà Nội)",
+    "loi_giai_thich_thai_son": "Hình bảy là Bảo tàng Hồ Chí Minh ở Hà Nội, công trình xây dựng sau khi Người qua đời theo nguyện vọng nhân dân cả nước, cùng Lăng Hồ Chí Minh. Đến nay hệ thống bảo tàng, di tích lưu niệm Hồ Chí Minh có mười bốn chi nhánh trong cả nước, ngoài ra nhân dân lập đền thờ Người nhiều nơi. Hình cho thấy dấu ấn sống mãi không chỉ ở công trình nhà nước quản lí, mà còn ở lòng biết ơn, kính trọng của nhân dân.",
+    "tu_khoa_mo_rong": [
+     "hình 7 Bảo tàng Hồ Chí Minh Hà Nội",
+     "Lăng Bảo tàng mười bốn chi nhánh di tích",
+     "nhân dân lập đền thờ biết ơn kính trọng"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất nói UNESCO tôn vinh Hồ Chí Minh chỉ vì Người là nhà thơ, nhà văn hoá. Nghị quyết năm 1987 ghi nhận cả cống hiến trọn đời cho giải phóng dân tộc Việt Nam, góp phần đấu tranh vì hoà bình, độc lập, dân chủ, tiến bộ xã hội, cùng đóng góp văn hoá, giáo dục, nghệ thuật. Thiếu mặt anh hùng giải phóng dân tộc, đáp án chưa đủ. Nhớ cặp danh hiệu anh hùng giải phóng dân tộc và nhà văn hoá kiệt xuất.",
+    "tu_khoa_mo_rong": [
+     "bẫy UNESCO chỉ tôn vinh nhà văn hoá",
+     "anh hùng giải phóng dân tộc nhà văn hoá kiệt xuất",
+     "hoà bình độc lập dân chủ tiến bộ xã hội"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai lẫn năm nghị quyết UNESCO 1987 với năm kỉ niệm một trăm năm ngày sinh 1990, hoặc nói Người sinh năm 1987. Hồ Chí Minh sinh năm 1890, UNESCO họp khoá hai mươi bốn tại Pa-ri năm 1987, ghi nhận năm 1990 đánh dấu một trăm năm ngày sinh. Đề hỏi mốc tôn vinh, em phân biệt năm ban hành nghị quyết và năm tổ chức kỉ niệm, tránh chọn đáp án đảo hai mốc này cho nhau.",
+    "tu_khoa_mo_rong": [
+     "bẫy lẫn UNESCO 1987 kỉ niệm 1990",
+     "sinh 1890 một trăm năm ngày sinh 1990",
+     "khoá họp 24 Pa-ri nghị quyết tôn vinh"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba cho rằng sống mãi chỉ nhờ Lăng, Bảo tàng, tên thành phố. Sách giáo khoa nhấn mạnh nguyên nhân sâu xa là cống hiến trọn đời cho độc lập, tự do, hạnh phúc, tấm gương đạo đức, di sản tư tưởng, đạo đức, phong cách là tài sản tinh thần vô giá. Công trình tưởng niệm là biểu hiện, không phải nguyên nhân duy nhất. Câu hỏi vì sao phải trả lời bằng cống hiến, giá trị tư tưởng, văn hoá trước, rồi mới nêu dẫn chứng.",
+    "tu_khoa_mo_rong": [
+     "bẫy sống mãi chỉ nhờ Lăng Bảo tàng",
+     "cống hiến trọn đời tấm gương đạo đức",
+     "di sản tư tưởng đạo đức phong cách vô giá"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Học tập, làm theo Hồ Chí Minh trong trường học là việc cụ thể: trung thực trong kiểm tra, tiết kiệm điện nước, giúp bạn, giữ gìn di tích, tham quan bảo tàng trân trọng. Học sinh giới thiệu hình ảnh Việt Nam thân thiện khi giao lưu quốc tế, như hoạ sĩ Mốt-ta-pha cảm phục vẽ chân dung Người. Liên hệ ấy đúng yêu cầu trân trọng cống hiến, giá trị tư tưởng, văn hoá và tham gia phong trào học tập, làm theo Người.",
+    "tu_khoa_mo_rong": [
+     "học tập làm theo Hồ Chí Minh việc cụ thể",
+     "trung thực tiết kiệm giúp bạn giữ di tích",
+     "giới thiệu Việt Nam thân thiện giao lưu quốc tế"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Dấu ấn Hồ Chí Minh ở nhiều nước nhắc em tự hào, đồng thời học cách tôn trọng văn hoá các dân tộc, khẳng định bản sắc Việt Nam trong hội nhập. Khi đọc tin, xem tượng đài, đường phố mang tên Người ở Ấn Độ, Cu-ba, Nga, em kiểm chứng nguồn, kể lại đúng sự kiện cho bạn bè. Đó là cách biến lòng biết ơn thành hiểu biết lịch sử, trách nhiệm công dân, không dừng ở khẩu hiệu chung chung, sáo rỗng.",
+    "tu_khoa_mo_rong": [
+     "tự hào khẳng định bản sắc Việt Nam hội nhập",
+     "tôn trọng văn hoá các dân tộc thế giới",
+     "kiểm chứng nguồn kể đúng sự kiện lịch sử"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "LS12_B17_PX1",
+    "nhan_dinh": "UNESCO thông qua nghị quyết kỉ niệm ngày sinh Hồ Chí Minh năm 1987.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, tại khoá họp lần thứ hai mươi bốn ở Pa-ri."
+   },
+   {
+    "id": "LS12_B17_PX2",
+    "nhan_dinh": "Năm 1990 đánh dấu 100 năm ngày sinh của Hồ Chí Minh.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, Người sinh năm 1890."
+   },
+   {
+    "id": "LS12_B17_PX3",
+    "nhan_dinh": "Tượng Hồ Chí Minh chỉ có ở Việt Nam, không có ở nước ngoài.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, có ở Lào, Ấn Độ, Pháp, Nga, Cu-ba và nhiều nước."
+   },
+   {
+    "id": "LS12_B17_PX4",
+    "nhan_dinh": "Sài Gòn đổi tên thành Thành phố Hồ Chí Minh năm 1976.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, Quốc hội khoá sáu quyết định."
+   },
+   {
+    "id": "LS12_B17_PX5",
+    "nhan_dinh": "Hệ thống bảo tàng, di tích Hồ Chí Minh có 14 chi nhánh trong cả nước.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng nhé, theo sách giáo khoa."
+   },
+   {
+    "id": "LS12_B17_PX6",
+    "nhan_dinh": "Chỉ thị đẩy mạnh học tập, làm theo Hồ Chí Minh ban hành năm 1945.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, Chỉ thị năm 2016, trước đó năm 2006."
+   }
+  ]
+ }
+}
