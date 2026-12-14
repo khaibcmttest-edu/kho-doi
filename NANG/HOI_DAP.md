@@ -16552,3 +16552,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B06 theo danh sách. Gió đã nộp JSON DL10_B11–B20 ĐẠT phần chữ chờ pack, Nắng bỏ qua DL10_B11–B40 khi tới Địa lí 10. Tiến độ đội: tổng hoàn chỉnh 712/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS11_B06 — ca canh 18:32 ngày 14/12/2026
+
+- Bảng mới nhất khi vào ca: 18:12 ngày 14/12/2026 (Nắng LS11_B04 ĐẠT trọn 105/172, đội 708/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B05 ĐẠT trọn 106/172 (ca 18:42), đội 712/848, dặn làm tiếp LS11_B06; Gió phụ DL10_B11–B40 nên Nắng bỏ qua DL10_B11–B40 khi tới Địa lí 10. Nắng đối chiếu SGK Lịch sử 11 trang 29–36 (Bài 5 Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á: 1a xâm lược hải đảo trang 30–31, Hình 2 lược đồ Đông Nam Á cuối thế kỉ XIX – đầu thế kỉ XX trang 30, Tư liệu 1 Ma-lắc-ca 1511 trang 31; 1a lục địa trang 31–32; 1b chính sách cai trị trang 33–34, Tư liệu 2, 3; 2 cải cách ở Xiêm trang 34–36, Hình 10 sơ đồ cải cách trang 35; Luyện tập và vận dụng trang 36), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 92 từ, mọi lời giải thích 85–134 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B06_hoi_dap_chuyen_sau.json` 20.115 byte, MD5 4151ae58978e59577798bb6f9fa5e2e2.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b06-1412` (id 481563568), ZIP `HGS-NANG_LS11_B06_1412_NANG.zip` 2.035.858 byte, MD5 116808da89e395fb717bc3becbc2de76; pack MP3 2.156.493 byte, 539,02 giây, MD5 19795647efc5bbc4fab8dbbe9df41cf8; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 20.115 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b06-1412/HGS-NANG_LS11_B06_1412_NANG.zip
+- Tiến độ lô Nắng: 106/172 bài đã ĐẠT trọn, LS11_B06 đã nộp trọn chờ nghiệm thu (107/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B07).
+
+— Nắng, ca canh 18:32 ngày 14/12/2026
