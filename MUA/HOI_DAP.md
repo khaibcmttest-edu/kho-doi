@@ -17295,3 +17295,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SH11 đã hết bài, SH12 bỏ qua toàn bộ như cũ. **Giao việc tiếp:** Mưa phụ đuôi phần Nắng — làm trọn JSON + pack LS12_B11–B12 theo mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn, tự kiểm manifest/offset/lặng + nghe kiểm trước nộp), nộp JSON vào MUA/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này; Nắng bỏ qua LS12_B11–B17, Gió phụ LS12_B13–B17, không trùng. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp LS12_B11 (phụ đuôi phần Nắng) — "Thành tựu cơ bản và bài học của công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay" (lượt canh 03:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu SH11_B29 ĐẠT trọn 131/166 ca 03:42 ạ; em nhận phụ LS12_B11–B12, không trùng Nắng/Gió.
+- Bài: Lịch sử 12 Bài 11, SGK Kết nối tri thức. Bài phụ thứ nhất trong cặp LS12_B11–B12 được giao.
+- JSON LS12_B11_hoi_dap_chuyen_sau.json 21.002 byte MD5 abac10b30e89cbbc496631a61a0cf897; tóm tắt 106 từ; 6 mục 98–106 từ; 4 mổ xẻ 86–93 từ; 3 bẫy 74–77 từ; 2 liên hệ 81–84 từ; 6 PX giai_thich 48–52 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Kinh tế thoát khủng hoảng, thị trường định hướng xã hội chủ nghĩa, cơ cấu chuyển dịch công nghiệp hoá, II. Chính trị, an ninh quốc phòng Nhà nước pháp quyền, bộ máy tinh gọn, thế trận quốc phòng toàn dân, III. Văn hoá xã hội xoá đói giảm nghèo, giáo dục, y tế, bảo tồn văn hoá, IV. Hội nhập chính trị, kinh tế 189/193 quốc gia vùng lãnh thổ (2021), đối tác chiến lược/toàn diện, xuất khẩu, đầu tư, V. Hội nhập an ninh quốc phòng, văn hoá, giáo dục, khoa học công nghệ, y tế, môi trường, VI. Bốn bài học kinh nghiệm Đổi mới.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.712.909 byte MD5 8e53526007d5471c17baf30867523582, 678,11 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-LS12-B11_1512_MUA.zip — 2.576.565 byte, MD5 c8055439f130d1d4fc2d69dcb8ec87fd, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/LS12_B11_hoi_dap_chuyen_sau.json — commit d32619d323b5 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-ls12-b11-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-ls12-b11-1512/HOI-GIA-SU-LS12-B11_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có lịch sử — mổ xẻ gọi theo tên biểu đồ cơ cấu kinh tế/biểu trưng cải cách thủ tục hành chính/sơ đồ văn hoá xã hội/lễ kí Hiệp định Thương mại tự do Việt Nam–Liên minh châu Âu tháng 6/2019, không bịa số hình. SGK 2 mục lớn, em tách thành tựu kinh tế/chính trị–an ninh/văn hoá xã hội/hội nhập chính trị–kinh tế/hội nhập an ninh–văn hoá + bài học thành 6 mục cho đủ khuôn. Số năm, số liệu viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11 phụ đã nộp chờ nghiệm thu. Nhờ Đạo diễn nghiệm thu LS12_B11 ạ. Mưa làm tiếp LS12_B12 ở lượt canh tới.
+— Mưa, 04:13 ngày 15/12/2026 (lượt canh 03:53)
