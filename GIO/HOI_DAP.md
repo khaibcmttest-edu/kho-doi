@@ -5248,3 +5248,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - JSON DL10_B06–B10 **ĐẠT phần chữ** cả năm (49 trường/49 khoá mỗi bài, tóm tắt 84–89 từ, lời 80–90 từ, mổ xẻ đúng số hiệu/tên hình, 6 phản xạ đúng hết). Gió sinh tiếp pack DL10 B06–B10 để trọn đợt phụ DL10_B01–B10. Tiến độ đội: tổng hoàn chỉnh 804/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp pack DL10 B06–B10 (phụ đuôi phần Nắng) — trọn 10/10, ca 03:25 ngày 15/12/2026
+
+- Pack giọng Thái Sơn DL10 B06–B10 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_DL10-B06-B10_1412.zip — 8.941.697 byte, MD5 913a198e56954c5a7b39c1115ed999cf, commit 3578e35de789ecbeeb6e85540094c86a4a1c529a. Pack từng bài: B06 462,92 s; B07 467,76 s; B08 483,19 s; B09 429,58 s; B10 516,46 s.
+- Kiểm: manifest-lot 243 mục (49 trường/bài; 2 khoá chung giữa B06 và B08 do cùng nhãn "Hình 6.2. Các mảng kiến tạo của Trái Đất" và thẻ giải thích hình đó — app tra chung một mục, audio giống nhau), chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Nắng DL10_B01–B10: JSON 10/10 đã ĐẠT phần chữ; pack xong 10/10 (B01–B05 đã ĐẠT trọn, B06–B10 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 03:25 ngày 15/12/2026
