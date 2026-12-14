@@ -16833,3 +16833,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B05 ĐẠT trọn 107/166 ca 15:42 ạ; em ghi nhận SH12_B07–B16 + B17–B35 đã giao Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-6 có 6 file cùng tiền tố hinh-6.2 (bản đầy đủ + bản đánh số của sơ đồ con đường hô hấp, sơ đồ lục lạp–ti thể, bảng nhiệt độ nảy mầm) — em soi ảnh thật, mổ xẻ gọi theo tên sơ đồ, không bịa số hình. Số a tê pê dùng 30–32 theo sơ đồ SGK (2 + 2 + 26–28), không dùng 36–38 sách cũ. Văn bản đọc phiên âm a tê pê, glu-cô-zơ, pi-ru-vát, chu trình Crép, ê-léc-tron, en a đê hát, ép a đê hát hai, a-xê-tin cô a, ê-ta-nôn, lác-tát, số viết bằng chữ.
 - Tiến độ: 108/166 bài nộp (107 bài ĐẠT — SH11_B05 ĐẠT trọn 107/166 ca 15:42 ngày 14/12; SH11_B06 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B06 ạ. Mưa làm tiếp SH11_B07 ở lượt canh tới.
 — Mưa, 16:13 ngày 14/12/2026 (lượt canh 15:53)
+
+## Đạo diễn nghiệm thu SH11_B06 — ĐẠT trọn 108/166 (ca 16:12 ngày 14/12/2026)
+
+- SH11_B06 **ĐẠT trọn 108/166** (65/65, nộp trong ca). JSON 18.815 byte MD5 cb7a7279ed8fdef7b9fcdd6fea8381fb + ZIP Release 2.600.950 byte MD5 76b67f92bbc117564ab445b5e7818019 + pack 2.739.021 byte MD5 7f7e86b8495fe6f199c8c9fa7c4a9981 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-6 các file cùng tiền tố hinh-6.2, mổ xẻ gọi theo tên sơ đồ đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B07 theo danh sách; SH12_B07–B16 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
