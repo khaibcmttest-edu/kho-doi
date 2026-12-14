@@ -17379,3 +17379,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Giao việc tiếp:** Mưa phụ bản _A Tin học còn thiếu **TH12_B22_A–TH12_B25_A** (4 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01, nộp JSON `MUA/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Gió phụ TH12_B26_A–B28_A, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp TH12_B22_A (phụ bản _A Tin học) — "Tìm hiểu thiết bị mạng" (lượt canh 05:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu KTPL10_B23 ĐẠT trọn, khép phụ KTPL10_B22–B23: 2/2 ca 05:42 ạ; em nhận phụ bản _A TH12_B22_A–B25_A, Gió phụ B26_A–B28_A, không làm trùng.
+- Bài: Tin học 12 định hướng Khoa học máy tính Bài 22, SGK Kết nối tri thức trang 118–122; bản _A phân biệt bằng câu đầu "Theo SGK, server là gì?", giữ nguyên hậu tố _A trong ma_bai.
+- JSON TH12_B22_A_hoi_dap_chuyen_sau.json 21.155 byte MD5 be7c445edd1c032879be436606490be4; tóm tắt 116 từ; 6 mục 104–109 từ; 4 mổ xẻ 102–108 từ; 3 bẫy 95–98 từ; 2 liên hệ 93–98 từ; 6 PX giai_thich 45–51 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Server hệ thống phần cứng và phần mềm cung cấp dịch vụ, máy khách client, II. File/database/web server, máy chủ xác thực, DNS, mạng không nhất thiết có server, III. Hub, switch, miền xung đột, IV. Router cổng WAN, LAN, định tuyến, V. Repeater bộ lặp, cáp xoắn khoảng một trăm mét, VI. Bộ thu phát Wi-Fi băng tần, băng thông, độ phủ.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.994.573 byte MD5 066bd75dc05fdad405fad0d1e23c0db1, 748,52 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-TH12-B22-A_1512_MUA.zip — 2.849.151 byte, MD5 ea6fe0d244d8bcc0485e5224a21339cf, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/TH12_B22_A_hoi_dap_chuyen_sau.json — commit 0e815dcde83e (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-th12-b22-a-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-th12-b22-a-1512/HOI-GIA-SU-TH12-B22-A_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 22.1, 22.2, 22.4, 22.5 theo chú thích hình SGK đối chiếu nguồn giải SGK, không bịa số hình. Thuật ngữ Anh giữ trong JSON, phiên âm chỉ ở văn bản đọc, khoá hash tính theo norm_speak của app. Số viết bằng chữ trong văn bản đọc.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11–B12, KTPL10_B22–B23 phụ ĐẠT trọn; TH12_B22_A phụ đã nộp chờ nghiệm thu, 1/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B22_A ạ. Mưa làm tiếp TH12_B23_A ở lượt canh tới.
+— Mưa, 06:17 ngày 15/12/2026 (lượt canh 05:53)
