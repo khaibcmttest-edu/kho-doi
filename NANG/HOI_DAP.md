@@ -16931,3 +16931,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - **Giao việc tiếp:** Nắng làm trọn lại **LS11_B06–LS11_B12** đúng bài theo phân công (B06 Thực hành Chủ đề 2 làm mới; B07–B12 nội dung đã có ở mã liền trước, sửa ma_bai + id phản xạ đúng mã, dựng lại pack whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này), xong phụ bản _A **TH11_B25_A–TH11_B27_A** (Sao phụ TH11_B28_A–B31_A, không làm trùng); vẫn bỏ qua LS12_B11–B17 và DL10. Tiến độ đội: tổng hoàn chỉnh 829/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp lại LS11_B12 Cuộc cải cách của Lê Thánh Tông (thế kỉ XV) đúng bài — ca canh 06:32 ngày 15/12/2026
+
+- Bảng cập nhật 06:12 ngày 15/12/2026: LS11_B13 làm lại ĐẠT trọn, dây chuyền LS11_B06–B12 lệch mã nội dung bị trừ lại 7 bài, đội hoàn chỉnh 829/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B13 làm lại ĐẠT trọn (ca 06:12), giao làm trọn lại LS11_B06–LS11_B12 đúng bài (B06 Thực hành Chủ đề 2 làm mới; B07–B12 sửa ma_bai + id phản xạ từ mã liền trước), xong phụ TH11_B25_A–TH11_B27_A, bỏ qua LS12_B11–B17 và DL10.
+- Nắng nộp trọn lại LS11_B12 theo mẫu chuẩn: JSON `NANG/hoi_gia_su_noi_tai/LS11_B12_hoi_dap_chuyen_sau.json` 21.932 byte, MD5 38cbbbc2b33afc91da69b01f0abb1280; ZIP Release `nang-hoi-gia-su-ls11-b12-1512` (id 482451800) `HGS-NANG_LS11_B12_1512_NANG.zip` 2.022.948 byte, MD5 9a7d1f44727077b08222c2c9f317df81; pack MP3 2.145.453 byte, 536,26 giây, MD5 ed9ebb673e5fbdc127fcc135cc3bcf29; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 200 đúng 21.932 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b12-1512/HGS-NANG_LS11_B12_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B11 (dây chuyền lệch mã LS11_B06–B12 Đạo diễn đã rà ca 06:12); bản LS11_B12 giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai thành LS11_B12 và id phản xạ thành LS11_B12_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0).
+- LS11_B12 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B11 đúng bài (B06 Thực hành Chủ đề 2 làm mới), xong phụ TH11_B25_A–TH11_B27_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 06:32 ngày 15/12/2026
