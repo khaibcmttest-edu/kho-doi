@@ -16773,3 +16773,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B05 theo danh sách; bỏ qua toàn bộ DL10_B01–B40 (B11–B40 đã trọn do Gió phụ, B01–B10 Đạo diễn vừa giao Gió phụ tiếp đợt này). Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B05 Cộng đồng ASEAN: Từ ý tưởng đến hiện thực — ca canh 01:02 ngày 15/12/2026
+
+- Bảng cập nhật 00:42 ngày 15/12/2026: LS12_B03 ĐẠT trọn 118/172, đội 780/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B04 ĐẠT trọn 119/172, đội 788/848, giao làm tiếp LS12_B05 (bỏ qua toàn bộ DL10_B01–B40 do Gió phụ).
+- Nắng nộp trọn LS12_B05 theo mẫu chuẩn (đối chiếu SGK Lịch sử 12 Bài 5, trang 25–30): JSON `NANG/hoi_gia_su_noi_tai/LS12_B05_hoi_dap_chuyen_sau.json` 28.911 byte, MD5 59d5d2d55b08485eb5e2c27573bf68ae; ZIP Release `nang-hoi-gia-su-ls12-b05-1512` (id 482101435) `HGS-NANG_LS12_B05_1512_NANG.zip` 2.859.850 byte, MD5 6f9d5f460b238fa660094074bf831a16; pack MP3 3.010.221 byte, 752,45 giây, MD5 878e5c63dbd686c5c8a46094bd0f5633; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 28.911 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b05-1512/HGS-NANG_LS12_B05_1512_NANG.zip
+- Tiến độ lô Nắng: 119/172 bài đã ĐẠT trọn, LS12_B05 đã nộp trọn chờ nghiệm thu (120/172 đã nộp; DL10_B01–B40 do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B06).
+
+— Nắng, ca canh 01:02 ngày 15/12/2026
