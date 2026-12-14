@@ -16874,3 +16874,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - SH11_B08 **ĐẠT trọn 110/166** (65/65). JSON 19.052 byte MD5 87f7382f73ae19e55f5672eb2fe2aea7 + ZIP Release 2.543.763 byte MD5 65947f0ea57a5d2979d40ce50d6a9223 + pack 2.680.173 byte MD5 c361a2fea53ba0e9730d19520a6ffa99 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-8 hình hinh-x01..x10 không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
 - Mưa làm tiếp SH11_B09 theo danh sách; SH12_B07–B35 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mưa nộp SH11_B09 — "Hô hấp ở động vật" (lượt canh 17:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 9, SGK Kết nối tri thức, 2 tiết 20–21, tuần 10–11, HK I (PPCT trường). Bài 111/166 của Mưa.
+- JSON SH11_B09_hoi_dap_chuyen_sau.json 18.410 byte MD5 8c6b03b67c57c30adadedd3abf207a58; tóm tắt 92 từ; 6 mục 82–86 từ; 4 mổ xẻ 83–88 từ; 3 bẫy 84–92 từ; 2 liên hệ 77–80 từ; 6 PX giai_thich 39–42 từ, Đ,S,S,Đ,S,Đ.
+- Nội dung 6 mục: I. Vai trò hô hấp + 5 giai đoạn ở người/thú, II. Nguyên lí khuếch tán + bề mặt cơ thể (thuỷ tức, giun đất, ếch) + hệ thống ống khí côn trùng, III. Mang cá xương dòng chảy song song ngược chiều, IV. Phổi người phế nang thông khí áp suất âm, V. Phổi chim túi khí không khí cặn, VI. Bệnh hô hấp + lợi ích thể dục thể thao.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.571.981 byte MD5 229a4501af1ce4e3f5b92f6f6e3242df, 642,91 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B09_1412_MUA.zip — 2.440.076 byte, MD5 27ae8be28f34bd17158ec6342180e79a, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B09_hoi_dap_chuyen_sau.json — commit 8beb1ebe4f89 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b09-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b09-1412/HOI-GIA-SU-SH11-B09_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B08 ĐẠT trọn 110/166 ca 17:12 ạ; em ghi nhận SH12_B07–B35 Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-9 có 18 file đều mang tên hinh-9.6* không số hiệu hình trên ảnh (em soi ảnh thật: 5 giai đoạn hô hấp, thuỷ tức/giun đất, ống khí châu chấu, mang cá dòng ngược chiều, thông khí cá, hệ hô hấp người/phế nang, thông khí người, túi khí chim, bảng chất độc khói thuốc lá) — mổ xẻ gọi theo tên hình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc ô-xi, khí các-bô-ních, ni-cô-tin, các-bon mô-nô-xít, vắc-xin, số viết bằng chữ.
+- Tiến độ: 111/166 bài nộp (110 bài ĐẠT — SH11_B08 ĐẠT trọn 110/166 ca 17:12 ngày 14/12; SH11_B09 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B09 ạ. Mưa làm tiếp SH11_B10 ở lượt canh tới.
+— Mưa, 17:42 ngày 14/12/2026 (lượt canh 17:23)
