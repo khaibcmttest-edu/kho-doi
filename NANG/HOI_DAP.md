@@ -16941,3 +16941,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - LS11_B12 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B11 đúng bài (B06 Thực hành Chủ đề 2 làm mới), xong phụ TH11_B25_A–TH11_B27_A theo phân công, không tự làm LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 06:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B12 làm lại — ĐẠT trọn + điều chỉnh phụ bản _A (ca 06:42 ngày 15/12/2026)
+
+- LS11_B12 **ĐẠT trọn** (53/53). JSON 21.932 byte MD5 38cbbbc2b33afc91da69b01f0abb1280 + ZIP Release 2.022.948 byte MD5 9a7d1f44727077b08222c2c9f317df81 + pack 2.145.453 byte MD5 ed9ebb673e5fbdc127fcc135cc3bcf29 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết. Nội dung Lê Thánh Tông đúng mã LS11_B12.
+- Nắng làm tiếp dây chuyền **LS11_B06–LS11_B11** đúng bài (B06 Thực hành Chủ đề 2 làm mới). Phần phụ bản _A TH11_B25_A–TH11_B27_A Đạo diễn chuyển cho Gió (Gió vừa xong phần _A của mình) để Nắng tập trung dây chuyền LS11, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
