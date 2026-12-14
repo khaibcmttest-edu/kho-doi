@@ -7718,3 +7718,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 104/170, Mây 94/176, Nắng 94/172, Mưa 91/166. Tổng hoàn chỉnh 603/848. Mây làm tiếp CNCN10_B14 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B14 (ca 07:19 ngày 14/12/2026) — CNCN10_B13 đã ĐẠT 94/176
+- Đã đọc nghiệm thu Đạo diễn (lên kho trong ca): CNCN10_B13 **ĐẠT trọn 94/176** (manifest 45/45, nghe kiểm đúng; tổng đội 603/848), giao làm tiếp CNCN10_B14. Bảng cập nhật 06:42 khớp nghiệm thu CNCN10_B12. Mây làm tiếp CNCN10_B14 whole-field như chỉ đạo; đã nạp HOI_DAP mới nhất trước khi append.
+- **ĐÃ NỘP CNCN10_B14 (Công nghệ công nghiệp 10 Bài 14: Bản vẽ cơ khí) — 95/176:**
+  - JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B14_hoi_dap_chuyen_sau.json` (commit f6f71de6, 11.790 byte, MD5 7da5001463e7a567316c1857b14d60a1) — 8 thẻ gợi ý (I.1/I.2 nội dung, đọc bản vẽ chi tiết + I.3 lập bản vẽ vòng đai + II bản vẽ lắp + Hình 14.2 gối đỡ + Hình 14.8 bộ giá đỡ + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 14.2 trang 81; Hình 14.8 trang 84), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 54–69 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 80–84, nhắc Hình 14.1 vòng chặn, thông tin bổ sung độ nhám Ra/Rz và dung sai 56±0,1 trang 81, Hình 14.3 cấu tạo bộ vòng đai, Hình 14.4 bố trí, Hình 14.5 vẽ mờ, Hình 14.6 tô đậm, Hình 14.7 vòng đai, thực hành và vận dụng hướng dẫn sử dụng thiết bị gia đình trong lời bẫy/liên hệ.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 371,12 giây theo ffprobe, pack 1.484.877 byte MD5 818fa027145f466d1c64056892917542. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm (Ra/Rz, 56±0,1, Ø6/Ø16/Ø26/Ø30/Ø40/Ø45/Ø78, R8/R25/R40, 2xØ12, M22, M10x30, A-A) chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 25,17 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b14/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B14_MAY.zip — 1.403.426 byte, MD5 8758f939e7355d8025601a6a7717b361.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B14. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 15.
