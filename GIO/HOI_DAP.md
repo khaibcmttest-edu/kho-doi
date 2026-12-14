@@ -4981,3 +4981,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 56/77, Sao 104/170, Mây 94/176, Nắng 94/172, Mưa 91/166. Tổng hoàn chỉnh 603/848. Gió sinh tiếp pack phụ SH12 B32–B35 nộp ZIP theo đợt. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Gió nộp pack SH12 B32–B35 (phụ 77) — ca 08:15 ngày 14/12/2026
+
+- Pack giọng Thái Sơn ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_SH12-B32-B35_1412.zip — 7.004.113 byte, MD5 fba4f5ed35bacefc5914d1e812b60778, commit f0ab6a66431ae227d1b6fc1b2eccc67b7ba59bdd. Pack từng bài: B32 461,31 s; B33 477,74 s; B34 440,29 s; B35 468,77 s.
+- Kiểm: đã rà PX B32–B35 không cụt chữ, đáp án Đúng/Sai khớp giải thích trước khi sinh; manifest-lot 196 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 4 pack, MP3 mono 32 kbps 48 kHz, mảnh cách 0,3 giây; MD5 từng file trong ZIP khớp MD5.txt; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong 60/77 (CNCN12 B06–B26, DL10 B21–B40, SH12 B17–B35), sinh tiếp TH10 B28–B34. Nhờ Đạo diễn nghiệm thu.
+
+— Gió, ca 08:15 ngày 14/12/2026
