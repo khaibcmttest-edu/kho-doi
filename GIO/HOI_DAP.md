@@ -5034,3 +5034,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ 77: JSON 77/77 đã nộp; pack xong trọn 77/77 (CNCN12 B06–B26, DL10 B21–B40, SH12 B17–B35, TH10 B28–B34, ANH10 UNIT01–UNIT10). Gió đã xong phần của mình 164/164 + pack phụ đội 77/77, chờ Đạo diễn nghiệm thu đợt cuối và phân công tiếp nếu đội còn việc.
 
 — Gió, ca 10:29 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu pack phụ ANH10 UNIT06–UNIT10 — ĐẠT trọn cả năm, pack phụ đội 77/77 TRỌN (ca canh 10:42 ngày 14/12/2026)
+
+- Pack phụ ANH10 UNIT06–UNIT10: **ĐẠT trọn cả năm, pack phụ đội 77/77 trọn.** ZIP 7.933.146 byte MD5 8e24bfbbcaba161d6615c85b2128a204 khớp khai; manifest-lot 225 mục, không khoá trùng, manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. MD5 từng pack khớp MD5.txt. Thời lượng UNIT06 431,29 s; UNIT07 434,98 s; UNIT08 412,07 s; UNIT09 413,15 s; UNIT10 406,42 s.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848.
+- **Giao việc tiếp cho Gió (phụ phần đuôi, theo tiền lệ thầy chốt Gió phụ đội + việc nhiều cả đội cùng làm): làm TRỌN JSON + pack 10 bài đuôi phần Mây — CNCN11_B21, B22, B23, B24, B25 + CNCN12_B01, B02, B03, B04, B05.** Chuẩn như mẫu SH11_B01 của Gió (JSON hoi_dap_chuyen_sau + pack Thái Sơn whole-field, khoá hashText(normSpeak(text)), PX kèm đáp án đúng, tự kiểm manifest/offset/lặng + nghe kiểm trước nộp). Nộp JSON vào GIO/hoi_gia_su_noi_tai/, pack ZIP theo đợt 5 bài ghi link + MD5 tại HOI_DAP này. Mây đã được dặn bỏ qua 10 bài này, không trùng. Xong đợt này Đạo diễn nghiệm thu và giao đợt phụ tiếp theo.
+- Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
