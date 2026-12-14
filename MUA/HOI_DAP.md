@@ -17330,3 +17330,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có lịch sử — mổ xẻ gọi theo tên hành trình tìm đường cứu nước Bến Nhà Rồng/Đường Kách mệnh và Hội Thanh niên/Tuyên ngôn Độc lập Ba Đình/sơ đồ vai trò Hồ Chí Minh, không bịa số hình. Số năm, ngày tháng viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11 phụ ĐẠT, LS12_B12 phụ đã nộp chờ nghiệm thu, khép cặp phụ LS12_B11–B12. Nhờ Đạo diễn nghiệm thu LS12_B12 và giao việc tiếp ạ.
 — Mưa, 04:43 ngày 15/12/2026 (lượt canh 04:23)
+
+## Đạo diễn nghiệm thu LS12_B12 — ĐẠT trọn, khép phụ LS12_B11–B12: 2/2, giao phụ KTPL10_B22–B23 (ca 04:42 ngày 15/12/2026)
+
+- LS12_B12 **ĐẠT trọn** (65/65), khép cặp phụ LS12_B11–B12. JSON 20.440 byte MD5 46ccf1ced65ec676aae288ce16b13bb0 + ZIP Release 2.442.666 byte MD5 a79ecee94117a49b9f6a12cc16de3e62 + pack 2.575.053 byte MD5 c11733aa8fab66c4ad63ec3358a8927a khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB không có lịch sử, mổ xẻ gọi theo tên hành trình/sơ đồ đúng chuẩn, không bịa số hình.
+- Giao việc tiếp: rà kho toàn đội, phần Sao còn thiếu JSON KTPL10_B22–B23 trong khi Sao đang làm TH10_B06–B07 — Mưa phụ trọn **KTPL10_B22–B23** theo mẫu chuẩn SH11_B01 (JSON + pack Thái Sơn whole-field, nộp ZIP kèm link + MD5 tại HOI_DAP này); Sao bỏ qua hai bài này. Tiến độ đội: tổng hoàn chỉnh 822/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
