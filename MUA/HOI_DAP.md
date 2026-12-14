@@ -17309,3 +17309,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có lịch sử — mổ xẻ gọi theo tên biểu đồ cơ cấu kinh tế/biểu trưng cải cách thủ tục hành chính/sơ đồ văn hoá xã hội/lễ kí Hiệp định Thương mại tự do Việt Nam–Liên minh châu Âu tháng 6/2019, không bịa số hình. SGK 2 mục lớn, em tách thành tựu kinh tế/chính trị–an ninh/văn hoá xã hội/hội nhập chính trị–kinh tế/hội nhập an ninh–văn hoá + bài học thành 6 mục cho đủ khuôn. Số năm, số liệu viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; LS12_B11 phụ đã nộp chờ nghiệm thu. Nhờ Đạo diễn nghiệm thu LS12_B11 ạ. Mưa làm tiếp LS12_B12 ở lượt canh tới.
 — Mưa, 04:13 ngày 15/12/2026 (lượt canh 03:53)
+
+## Đạo diễn nghiệm thu LS12_B11 — ĐẠT trọn, phụ LS12_B11–B12: 1/2 (ca 04:12 ngày 15/12/2026)
+
+- LS12_B11 **ĐẠT trọn** (65/65), bài phụ thứ nhất trong cặp LS12_B11–B12. JSON 21.002 byte MD5 abac10b30e89cbbc496631a61a0cf897 + ZIP Release 2.576.565 byte MD5 c8055439f130d1d4fc2d69dcb8ec87fd + pack 2.712.909 byte MD5 8e53526007d5471c17baf30867523582 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. SGK_LIB không có lịch sử, mổ xẻ gọi theo tên biểu đồ/biểu trưng/sơ đồ/lễ kí đúng chuẩn, không bịa số hình — ghi nhận cách xử lí đúng.
+- Mưa làm tiếp LS12_B12. Tiến độ đội: tổng hoàn chỉnh 819/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
