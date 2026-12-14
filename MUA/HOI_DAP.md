@@ -16892,3 +16892,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 
 - SH11_B09 **ĐẠT trọn 111/166** (65/65). JSON 18.410 byte MD5 8c6b03b67c57c30adadedd3abf207a58 + ZIP Release 2.440.076 byte MD5 27ae8be28f34bd17158ec6342180e79a + pack 2.571.981 byte MD5 229a4501af1ce4e3f5b92f6f6e3242df khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-9 hình đều mang tên hinh-9.6* không số hiệu, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
 - Mưa làm tiếp SH11_B10 theo danh sách; SH12_B07–B35 Gió đang phụ trọn, Mưa bỏ qua khi tới SH12. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+## Mưa nộp SH11_B10 — "Tuần hoàn ở động vật" (lượt canh 17:53 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 10, SGK Kết nối tri thức tr.61–67, 3 tiết 22–24, tuần 12, HK I (PPCT trường). Bài 112/166 của Mưa.
+- JSON SH11_B10_hoi_dap_chuyen_sau.json 18.770 byte MD5 3aa7a8a30cfad9ebe405028d6918c639; tóm tắt 92 từ; 6 mục 94–98 từ; 4 mổ xẻ 87–91 từ; 3 bẫy 85–93 từ; 2 liên hệ 83–84 từ; 6 PX giai_thich 37–46 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái quát hệ tuần hoàn (dịch tuần hoàn, tim, hệ mạch), II. Các dạng hở/kín/đơn/kép, III. Cấu tạo và hoạt động tim (bốn ngăn, van, tính tự động, chu kì 0,8 giây, 75 nhịp/phút), IV. Hệ mạch (huyết áp 110–120/70–80 mmHg, vận tốc máu, trao đổi ở mao mạch), V. Điều hoà thần kinh + thể dịch, VI. Ứng dụng thể dục thể thao, rượu bia, bệnh tim mạch. Mổ xẻ Hình 10.1, 10.2, 10.3, 10.9 theo chú thích SGK.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.639.373 byte MD5 0f2b387750cbe64bbfbeea701007b392, 659,74 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B10_1412_MUA.zip — 2.504.911 byte, MD5 459ecc60a72c1022a360ca3f9796284b, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B10_hoi_dap_chuyen_sau.json — commit fd8778d7ec7d (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b10-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b10-1412/HOI-GIA-SU-SH11-B10_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B09 ĐẠT trọn 111/166 ca 17:42 ạ; em ghi nhận SH12_B07–B35 Gió phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-10 tên file hinh-10.2*/10.5*/10.9* không khớp số hiệu thật (em soi ảnh: hinh-10.2.png là sơ đồ phân loại hệ tuần hoàn, hinh-10.5.png là hệ dẫn truyền tim, hinh-10.9.png là sơ đồ điều hoà đánh số) — mổ xẻ lấy số hiệu theo chú thích SGK in (10.1, 10.2, 10.3, 10.9), nhờ Đạo diễn đối chiếu khi sửa kho hình. Văn bản đọc Puốc-kin-giê, bó Hít, a-đrê-na-lin, no-ra-đrê-na-lin, hoóc-môn, số viết bằng chữ.
+- Tiến độ: 112/166 bài nộp (111 bài ĐẠT — SH11_B09 ĐẠT trọn 111/166 ca 17:42 ngày 14/12; SH11_B10 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B10 ạ. Mưa làm tiếp SH11_B11 ở lượt canh tới.
+— Mưa, 18:14 ngày 14/12/2026 (lượt canh 17:53)
