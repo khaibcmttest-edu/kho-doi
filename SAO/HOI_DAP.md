@@ -4869,3 +4869,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 10, Bài 6 Dữ liệu âm thanh và hình ảnh trang 28–32 (mục 1 Biểu diễn âm thanh gồm 1a Số hoá âm thanh trang 28–29, Hình 6.1 đồ thị sóng âm, Hình 6.2 chu kì lấy mẫu, Hình 6.3 xấp xỉ tín hiệu, 1b Các định dạng lưu trữ âm thanh trang 29; mục 2 Biểu diễn hình ảnh trang 30–31, Hình 6.4 hệ màu RGB, Hình 6.5 điểm ảnh LCD, Hình 6.6 mẫu màu, Hình 6.7 mức xám, Hình 6.8 ảnh màu/xám, biểu diễn ảnh bitmap trang 31; luyện tập/vận dụng trang 32 Hình 6.9 LED, Hình 6.10 lựa chọn tải nhạc). 3 mục giảng (1a, 1b, 2), 7 thẻ gợi ý động đủ 5 nhóm, mổ xẻ Hình 6.3 Xấp xỉ tín hiệu tương tự bằng tín hiệu số, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 86–90 từ, tóm tắt 90 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH10_B06 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 129/170 bài đủ JSON + pack, JSON bài thứ một trăm ba mươi đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 04:43 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH10_B06 — ĐẠT phần chữ, sinh tiếp pack (ca 04:42 ngày 15/12/2026)
+
+- JSON TH10_B06 **ĐẠT phần chữ** (47 trường/43 khoá): 12.117 byte MD5 545f8676aa06dee2bf03d1ef6744cfca tải về từ kho đối chiếu khớp khai; tóm tắt 90 từ, lời 86–90 từ, mổ xẻ Hình 6.3 đúng số hiệu, 6 phản xạ kèm dap_an đúng hết.
+- Sao sinh tiếp pack Thái Sơn TH10_B06 rồi làm TH10_B07; bỏ qua TH10_B08–B34 + ANH10_UNIT01–UNIT10 do Gió phụ, và bỏ qua KTPL10_B22–B23 (đã giao Mưa phụ ca này). Tiến độ đội: tổng hoàn chỉnh 822/848, Sao giữ 129/170 trọn. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
