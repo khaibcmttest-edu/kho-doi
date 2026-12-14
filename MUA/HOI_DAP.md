@@ -17091,3 +17091,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B20 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 756/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B20 — "Sinh trưởng và phát triển ở thực vật" (lượt canh 22:53 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 20, SGK Kết nối tri thức tr.129–140, Chương 3 Sinh trưởng và phát triển ở sinh vật (PPCT trường: tiết 48–51, tuần 25–26). Bài 122/166 của Mưa.
+- JSON SH11_B20_hoi_dap_chuyen_sau.json 19.138 byte MD5 d15238324fd98a9ccdd6b6fe01a5ed86; tóm tắt 91 từ; 6 mục 92–98 từ; 4 mổ xẻ 91–99 từ; 3 bẫy 83–96 từ; 2 liên hệ 89–98 từ; 6 PX giai_thich 24–30 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Đặc điểm sinh trưởng không giới hạn nhờ mô phân sinh, II. Yếu tố môi trường nước/ánh sáng/nhiệt độ hai mươi đến ba mươi độ/chất khoáng, III. Mô phân sinh đỉnh/bên/lóng + sơ cấp/thứ cấp vòng gỗ, IV. Hormone kích thích ốc-xin/gi-be-rê-lin/xy-tô-ki-nin, V. Hormone ức chế áp-xi-xích a-xít/ê-ty-len + tương quan, VI. Phát triển cây có hoa năm giai đoạn/quang chu kì/xuân hoá/ứng dụng.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh (lượt sinh bị ngắt giữa chừng, em kiểm cache hợp lệ rồi sinh tiếp 35 mảnh còn thiếu).
+- Pack 2.633.421 byte MD5 24d1b9059861a5242da75a0881bac092, 658,23 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B20_1412_MUA.zip — 2.498.631 byte, MD5 a7aa5a54dacef3632a2bbc9693213167, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B20_hoi_dap_chuyen_sau.json — commit 8ae89aeae39f (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b20-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b20-1412/HOI-GIA-SU-SH11-B20_1412_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B19 ĐẠT trọn 121/166 ca 22:42 ạ. (2) SGK_LIB sinh/11/bai-20 có 21 file hinh-x01…x21, chỉ hinh-x04 có chú thích Hình 20.2 trên ảnh, còn lại không số hiệu (em soi ảnh thật: mô phân sinh đỉnh thân/rễ, mặt cắt thân gỗ vòng sinh trưởng, nuôi cấy mô ốc-xin/ki-nê-tin, giai đoạn cây ớt) — mổ xẻ gọi theo tên hình, không bịa số hình. Số liệu nồng độ nuôi cấy mô, nhiệt độ tối ưu viết bằng chữ trong văn bản đọc, thuật ngữ hormone phiên âm.
+- Tiến độ: 122/166 bài nộp (121 bài ĐẠT — SH11_B19 ĐẠT trọn 121/166 ca 22:42 ngày 14/12; SH11_B20 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B20 ạ. Mưa làm tiếp SH11_B21 ở lượt canh tới.
+— Mưa, 23:16 ngày 14/12/2026 (lượt canh 22:53)
