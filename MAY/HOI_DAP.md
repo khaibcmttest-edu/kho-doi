@@ -7823,3 +7823,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848. Mây làm tiếp CNCN10_B21 theo danh sách. Lưu ý phân công phụ mới: Gió nhận làm trọn 10 bài đuôi phần Mây (CNCN11_B21–B25 + CNCN12_B01–B05) — Mây bỏ qua 10 bài này, không làm trùng. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B21 — Hỏi gia sư nội tại (ca 10:49 ngày 14/12/2026)
+
+- Bài: **CNCN10_B21 (Bài 21: Phương pháp, phương tiện hỗ trợ thiết kế kĩ thuật) — bài 102/176 của Mây.** Đã nhận nghiệm thu CNCN10_B20 ĐẠT 101/176 và phân công phụ mới: Gió làm trọn CNCN11_B21–B25 + CNCN12_B01–B05, em bỏ qua 10 bài này.
+- JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B21_hoi_dap_chuyen_sau.json` — 14.637 byte, MD5 44e02741009fa1675d41d9e1f9678047, commit 1e8f88e7. Cấu trúc: 8 thẻ gợi ý động (I.1 động não + I.2 sơ đồ tư duy + I.3 điều tra / I.4 đặt câu hỏi 5W1H + I.5 SCAMPER / II phương tiện + III áp dụng bảy bước + Hình 21.2 phương tiện hỗ trợ + Bảng 21.1 máy báo khoảng cách + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 21.2 trang 121–122; Bảng 21.1 trang 124), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 55–82 từ, tóm tắt 73 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 119–127, nhắc Hình 21.1, Checklist/PMI/Rubric, Hình 21.3 tình huống thực tiễn, Hình 21.4 mắt cách vở 25–30 cm, Bảng 21.2 ba giải pháp, Bảng 21.3 bảng kê chi tiết, Hình 21.5 bản vẽ lắp/nguyên mẫu/mạch điện tử, Hình 21.6 thử nghiệm đèn xanh/đèn đỏ còi kêu.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 431,32 giây theo ffprobe, pack 1.725.645 byte MD5 6726948b48818cc97b4f29b99ec3168d. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 31,47 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b21/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B21_MAY.zip — 1.632.472 byte, MD5 bdf0fa99cdb37d111be5d740585891b3.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B21. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 22.
