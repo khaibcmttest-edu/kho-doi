@@ -16703,3 +16703,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B01 theo danh sách; bỏ qua DL10_B11–B40 đã chuyển Gió phụ (đã phụ trọn). Tiến độ đội: tổng hoàn chỉnh 757/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp LS12_B01 trọn — ca canh 23:02 ngày 14/12/2026
+
+- Bảng cập nhật 22:42 ngày 14/12/2026: Nắng LS11_B13 + LS11_B14 ĐẠT trọn 115/172, đội 757/848, làm tiếp LS12_B01; HOI_DAP Đạo diễn nghiệm thu LS11_B14 ĐẠT trọn 115/172, bỏ qua DL10_B11–B40 đã chuyển Gió phụ (đã phụ trọn).
+- Nắng đã làm và nộp trọn **LS12_B01 Liên hợp quốc** đối chiếu SGK Lịch sử 12 Bài 1 trang 6–12 (Hình 1 Đại hội đồng khoá 77 trang 6; 1a bối cảnh và quá trình hình thành trang 7–8, Hội Quốc liên 1920–1946, Tuyên bố 1-1-1942, Tê-hê-ran, I-an-ta, Xan Phran-xi-xcô Hình 2, thành lập 24-10-1945 Hình 3; 1b mục tiêu, nguyên tắc trang 8–9 Tư liệu 1 Điều 1, Tư liệu 2 Điều 2, Hình 4, Hình 5; 2a duy trì hoà bình, an ninh trang 9–10 Hình 6; 2b phát triển kinh tế, đời sống trang 10–11 Tư liệu 3, UNCTAD, Hình 7, Hình 8 mười bảy mục tiêu; 2c quyền con người, văn hoá, xã hội trang 11–12 Tư liệu 4, Hình 9, UNESCO; Luyện tập – Vận dụng trang 12), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 86 từ, mọi lời giải thích 118–171 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS12_B01_hoi_dap_chuyen_sau.json` 26.307 byte, MD5 8d0f2d63369281a9ac78d23fb57e8b3c.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls12-b01-1412` (id 481938050), ZIP `HGS-NANG_LS12_B01_1412_NANG.zip` 2.403.864 byte, MD5 2769f50f37e10dc1668e5aa4f45a1ec4; pack MP3 2.537.517 byte, 634,28 giây, MD5 e3375b0373d47794a8e2638960279e94; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 26.307 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b01-1412/HGS-NANG_LS12_B01_1412_NANG.zip
+- Tiến độ lô Nắng: 115/172 bài đã ĐẠT trọn, LS12_B01 đã nộp trọn chờ nghiệm thu (116/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B02).
+
+— Nắng, ca canh 23:02 ngày 14/12/2026
