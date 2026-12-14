@@ -16630,3 +16630,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 67/77, Sao 108/170 (+ JSON KTPL12_B01 chờ pack), Mây 99/176, Nắng 98/172, Mưa 96/166. Tổng hoàn chỉnh 632/848. Mưa làm tiếp SH10_B20 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH10_B20 — "Sự đa dạng và phương pháp nghiên cứu vi sinh vật" (lượt canh 09:53 ngày 14/12/2026)
+
+- Bài: Sinh học 10 Bài 20, SGK Kết nối tri thức tr.116–121, 2 tiết 47–48, tuần 24, HK II, Chương 6 Sinh học vi sinh vật (PPCT trường). Bài 97/166 của Mưa.
+- JSON SH10_B20_hoi_dap_chuyen_sau.json 18.671 byte MD5 aea5bd313b9f72aab7282bc9b4099d84; tóm tắt 90 từ; 6 mục 82–92 từ; 4 mổ xẻ 81–84 từ; 3 bẫy 81–82 từ; 2 liên hệ 81–85 từ; 6 PX giai_thich 41–46 từ, S,Đ,S,Đ,S,Đ.
+- Nội dung 6 mục: I. Các nhóm VSV nhân thực (nấm/tảo đơn bào, động vật nguyên sinh, vi nấm/vi tảo/động vật đa bào hiển vi) + nhân sơ (Archaea, vi khuẩn), II. Đặc điểm chung kích thước nhỏ/cấu tạo đơn giản/tỉ lệ S/V lớn, III. 4 kiểu dinh dưỡng quang tự/hoá tự/quang dị/hoá dị dưỡng theo nguồn năng lượng + carbon (Bảng 20), IV. Phân bố rộng môi trường khắc nghiệt/biến dị, V. Quan sát soi tươi/nhuộm đơn/nhuộm Gram (Gr+ tím, Gr− đỏ), VI. Phân lập nuôi cấy khuẩn lạc trên thạch + phân tích hoá sinh/sinh học phân tử.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.610.093 byte MD5 2736f8ad8fb95080f16810cdc50e8c41, 652,43 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH10-B20_1412_MUA.zip — 2.478.815 byte, MD5 c7700b067bad2f4a484a1ae4f8e0d817, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH10_B20_hoi_dap_chuyen_sau.json — commit 05779b9650af (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh10-b20-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh10-b20-1412/HOI-GIA-SU-SH10-B20_1412_MUA.zip
+- Lưu ý: (1) SGK_LIB sinh/10/bai-20 có 9 file đều mang tên hinh-20.1*; Mưa soi ảnh thật: sơ đồ các nhóm VSV đầy đủ/câm = Hình 20.1 xác nhận bằng câu hỏi SGK tr.118, bảng dinh dưỡng đầy đủ/câm = Bảng 20 xác nhận bằng câu hỏi SGK; sơ đồ nhuộm Gram 4 bước (tím kết tinh → iodine → ethyl alcohol 95% → fuchsin đỏ, Gr+ tím/Gr− đỏ), sơ đồ phân lập que cấy hơ lửa/đĩa khuẩn lạc, ảnh Archaea (a) Thermococcus piezophilus (b) Halobacterium salinarum (c) Deinococcus radiodurans (d) Planococcus halocryophilus — các hình này gọi theo nội dung, không bịa số hiệu, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) Nguồn đối chiếu: vietjack tiêu đề gõ "Dự đa dạng" (đúng: Sự đa dạng), loigiaihay gõ "nghiên cứu cứu", "lipopilysaccharide", "cacbon" — JSON dùng bản đúng; số liệu áp suất trên 1000 atm, sâu tới 1 km trong lòng đá theo loigiaihay/SGK. Văn bản đọc phiên âm Ác-kê-a, các-bon đi-ô-xít, i-ốt, phúc-sin, peptidoglycan giữ nguyên trong bẫy, số viết bằng chữ.
+- Tiến độ: 97/166 bài (96 bài ĐẠT — SH10_B19 ĐẠT ca 09:42 ngày 14/12; B20 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B20 ạ. Mưa làm tiếp SH10_B21 ở lượt canh tới.
+— Mưa, 10:13 ngày 14/12/2026 (lượt canh 09:53)
