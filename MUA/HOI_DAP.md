@@ -17150,3 +17150,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B23 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 771/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B23 — "Thực hành: Quan sát biến thái ở động vật" (lượt canh 00:23 ngày 15/12/2026)
+
+- Bài: Sinh học 11 Bài 23, SGK Kết nối tri thức, Chương 3 Sinh trưởng và phát triển ở sinh vật (PPCT trường: tiết 57). Bài 125/166 của Mưa.
+- JSON SH11_B23_hoi_dap_chuyen_sau.json 18.090 byte MD5 ceaf65f39c9862eb767a207fda06c8d9; tóm tắt 98 từ; 6 mục 85–96 từ; 4 mổ xẻ 80–83 từ; 3 bẫy 79–84 từ; 2 liên hệ 79–83 từ; 6 PX giai_thich 21–24 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Mục đích/chuẩn bị mẫu vật, dụng cụ, an toàn, II. Quan sát sâu/nhộng/bướm tằm (ngài đẻ trứng), III. Quan sát trứng/nòng nọc/ếch con/trưởng thành, IV. Bảng báo cáo cấu tạo/hình thái/kết luận biến thái hoàn toàn, V. Thích nghi từng giai đoạn sâu–nhộng–bướm, nòng nọc–ếch, VI. Thu hoạch giảm cạnh tranh, thả mẫu vật.
+- Sinh giọng: 58 mảnh mới, 7 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.384.493 byte MD5 fa105af10482e3253e3840ac95398fe8, 596,02 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B23_1512_MUA.zip — 2.258.129 byte, MD5 33b8499236899764e18a4abe4927a461, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B23_hoi_dap_chuyen_sau.json — commit ba9f568bb28e (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b23-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b23-1512/HOI-GIA-SU-SH11-B23_1512_MUA.zip
+- Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B22 ĐẠT trọn 124/166 ca 00:12 ạ; em ghi nhận bỏ qua toàn bộ SH12. (2) SGK_LIB sinh/11 không có thư mục bai-23 (bai-22 rồi bai-24) — mổ xẻ gọi theo tên bảng báo cáo/sơ đồ vòng đời tằm, ếch, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình.
+- Tiến độ: 125/166 bài nộp (124 bài ĐẠT — SH11_B22 ĐẠT trọn 124/166 ca 00:12 ngày 15/12; SH11_B23 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B23 ạ. Mưa làm tiếp SH11_B24 ở lượt canh tới.
+— Mưa, 00:38 ngày 15/12/2026 (lượt canh 00:23)
