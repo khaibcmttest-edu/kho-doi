@@ -7793,3 +7793,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 67/77, Sao 108/170 (+ JSON KTPL12_B01 chờ pack), Mây 99/176, Nắng 98/172, Mưa 96/166. Tổng hoàn chỉnh 632/848. Mây làm tiếp CNCN10_B19 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mây nộp CNCN10_B19 — Hỏi gia sư nội tại (ca 09:49 ngày 14/12/2026)
+
+- Bài: **CNCN10_B19 (Bài 19: Những yếu tố ảnh hưởng đến thiết kế kĩ thuật) — bài 100/176 của Mây.**
+- JSON: `MAY/hoi_gia_su_noi_tai/CNCN10_B19_hoi_dap_chuyen_sau.json` — 13.198 byte, MD5 ae83ee08206578c9b73ac75532d72858, commit 9e08f816. Cấu trúc: 8 thẻ gợi ý động (I.1 thẩm mĩ + I.2 nhân trắc + I.3 an toàn / I.4 năng lượng + I.5 vòng đời + I.6 phát triển bền vững / II.1 tài chính + II.2 công nghệ + Hình 19.3 tư thế ngồi + Hình 19.7 vòng đời sản phẩm + bẫy + phản xạ + liên hệ), 3 mục giải thích, 2 mổ xẻ (Hình 19.3 trang 110; Hình 19.7 trang 112), 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai; lời giải 58–75 từ, tóm tắt 65 từ. Nội dung đối chiếu SGK Công nghệ 10 Thiết kế và công nghệ (Kết nối tri thức) trang 109–113, nhắc Hình 19.1 bàn ghế, Hình 19.2 cốc, Hình 19.4 tư thế công cụ, Hình 19.5 bàn là, Hình 19.6 năng lượng tái tạo, Hình 19.8 điện thoại 1G–4G, màu đỏ/hổ phách/xanh.
+  - Pack giọng Thái Sơn (atempo 0,90, 48 kHz, MP3 mono 32 kbps): **45/45 mảnh** whole-field, 372,30 giây theo ffprobe, pack 1.489.581 byte MD5 40c7cb5e27209417c5673ab358637ce5. Khoá hash = cyrb53(normSpeak(text)); chuẩn hoá phát âm chỉ dùng cho audio. Kiểm máy: manifest 45 mục, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 24,67 giây, ZIP testzip OK.
+  - ZIP: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-cncn10-b19/TS-MAY_HOI-GIA-SU-NOI-TAI_CNCN10-B19_MAY.zip — 1.406.295 byte, MD5 deda5a72fb308161291640ad75aea1b7.
+- Nhờ Đạo diễn nghiệm thu CNCN10_B19. Bài tiếp theo: Công nghệ công nghiệp 10 Bài 20.
