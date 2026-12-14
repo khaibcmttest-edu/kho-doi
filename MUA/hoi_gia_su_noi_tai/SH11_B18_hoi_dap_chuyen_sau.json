@@ -1,0 +1,293 @@
+{
+ "ma_bai": "SH11_B18",
+ "ten_bai": "Bài 18: Tập tính ở động vật",
+ "tom_tat_sgk": "Bài mười tám tập tính ở động vật giúp em hiểu hành động trả lời kích thích trong và ngoài cơ thể để tồn tại, phát triển. Em phân biệt tập tính bẩm sinh di truyền đặc trưng loài với tập tính học được qua kinh nghiệm; nắm các dạng kiếm ăn, bảo vệ lãnh thổ, sinh sản, di cư, xã hội; hiểu phe-rô-môn là tín hiệu hoá học cùng loài, các hình thức học tập và ứng dụng trong đời sống nhé em.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Kích thích trong, ngoài",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần khái niệm và vai trò tập tính giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Di truyền loài, kinh nghiệm cá thể",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần tập tính bẩm sinh và học được giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Kiếm ăn, lãnh thổ, di cư, xã hội",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần các dạng tập tính phổ biến giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Tín hiệu hoá học đặc trưng cùng loài",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần phe-rô-môn tín hiệu hoá học giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Quen nhờn, in vết, học liên kết",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần các hình thức học tập giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ phần Củng cố, quan sát tập tính",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ phần học tập ở người và ứng dụng giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình bướm tằm phe-rô-môn: Cái tiết cuối bụng, đực nhận trên râu",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình bướm tằm phe-rô-môn giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình in vết ở vịt: Vịt con bám theo mẹ ngay sau khi nở",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình in vết ở vịt giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình chim di cư bay thành đàn: Định hướng theo mùa tìm thức ăn",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình chim di cư giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình tập tính xã hội: Sói hợp tác săn mồi, hồng hạc sống bầy đàn",
+    "cau_hoi_kich_hoat": "Thầy giải thích hình tập tính xã hội giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "cau_hoi_kich_hoat": "Thầy chỉ em các bẫy hay sai khi làm bài thi ở bài này."
+   },
+   {
+    "nhom": 4,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn ở địa phương",
+    "cau_hoi_kich_hoat": "Thầy liên hệ bài này với thực tiễn ở địa phương giúp em."
+   },
+   {
+    "nhom": 5,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ đúng sai",
+    "cau_hoi_kich_hoat": "Thầy cho em luyện phản xạ đúng sai ở bài này."
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Giảng kỹ phần Khái niệm và vai trò tập tính: Kích thích trong, ngoài",
+    "loi_giai_thich_thai_son": "Tập tính là những hành động động vật trả lời kích thích môi trường trong và ngoài, đảm bảo tồn tại, phát triển. Kích thích trong như đói báo cần bổ sung năng lượng, gây tìm kiếm thức ăn; kích thích ngoài như tiếng động, mùi kẻ săn mồi làm con mồi cảnh giác lẩn trốn. Vai trò: tăng khả năng sinh tồn, đảm bảo thành công sinh sản như hươu đực giao đấu, duy trì cân bằng nội môi như thằn lằn phơi nắng nhé em.",
+    "tu_khoa_mo_rong": [
+     "khái niệm vai trò tập tính",
+     "kích thích trong ngoài sinh tồn",
+     "Bài 18"
+    ]
+   },
+   {
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Giảng kỹ phần Bẩm sinh và học được: Di truyền loài, kinh nghiệm cá thể",
+    "loi_giai_thich_thai_son": "Tập tính bẩm sinh sinh ra đã có, gen quy định, di truyền bền vững, đặc trưng loài, số lượng giới hạn, trung ương tuỷ sống, thân não; ví dụ nhện đan lưới, gà trống gáy sớm. Tập tính học được hình thành trong đời sống qua học tập, rút kinh nghiệm, không di truyền, dễ mất nếu không củng cố, số lượng không giới hạn, có vỏ não tham gia. Nhiều tập tính phối hợp cả bẩm sinh và học được nhé em.",
+    "tu_khoa_mo_rong": [
+     "tập tính bẩm sinh học được",
+     "di truyền kinh nghiệm vỏ não",
+     "Bài 18"
+    ]
+   },
+   {
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Giảng kỹ phần Dạng tập tính phổ biến: Kiếm ăn, lãnh thổ, di cư, xã hội",
+    "loi_giai_thich_thai_son": "Năm dạng phổ biến: kiếm ăn quan trọng hàng đầu, được dinh dưỡng nhưng tốn năng lượng, nguy cơ bị ăn thịt; bảo vệ lãnh thổ kiểm soát khu sống, nguồn thức ăn, nơi ở, sinh sản, đánh dấu bằng mùi, nước tiểu; sinh sản tìm bạn tình, làm tổ, ấp trứng, chăm sóc con non; di cư theo mùa do khan hiếm thức ăn, thời tiết khắc nghiệt, định hướng mặt trời, từ trường; xã hội sống bầy đàn thứ bậc, hợp tác, vị tha nhé em.",
+    "tu_khoa_mo_rong": [
+     "dạng tập tính phổ biến",
+     "kiếm ăn lãnh thổ di cư xã hội",
+     "Bài 18"
+    ]
+   },
+   {
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Giảng kỹ phần Phe-rô-môn: Tín hiệu hoá học đặc trưng cùng loài",
+    "loi_giai_thich_thai_son": "Phe-rô-môn là chất hoá học động vật sản sinh, giải phóng vào môi trường, gây đáp ứng ở cá thể cùng loài; cấu tạo phân tử khác nhau giữa các loài, chỉ cùng loài có thụ thể tương ứng nên là tín hiệu hoá học giao tiếp đặc trưng loài. Liên quan sinh sản: bướm tằm cái tiết ở cuối bụng thu hút đực từ vài ki-lô-mét xuôi gió. Không liên quan sinh sản: cá trê cảnh báo nguy hiểm, kiến đánh dấu đường đi nhé em.",
+    "tu_khoa_mo_rong": [
+     "pheromone tín hiệu hoá học",
+     "bướm tằm kiến dẫn đường",
+     "Bài 18"
+    ]
+   },
+   {
+    "ma_muc": "MUC_V",
+    "tieu_de_muc": "Giảng kỹ phần Hình thức học tập: Quen nhờn, in vết, học liên kết",
+    "loi_giai_thich_thai_son": "Quen nhờn đơn giản nhất: phớt lờ kích thích lặp lại không nguy hiểm, như rùa không rụt đầu khi đá rơi nhiều lần. In vết nhanh trong giai đoạn then chốt sau nở, chim non bám theo vật chuyển động đầu tiên, thường là mẹ. Học nhận biết không gian tạo bản đồ nhận thức; học liên kết gồm điều kiện hoá đáp ứng Pa-vlốp, điều kiện hoá hành động thưởng phạt, thử sai; học xã hội bắt chước; nhận thức giải quyết vấn đề phức tạp nhất nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình thức học tập động vật",
+     "quen nhờn in vết học liên kết",
+     "Bài 18"
+    ]
+   },
+   {
+    "ma_muc": "MUC_VI",
+    "tieu_de_muc": "Giảng kỹ phần Học tập ở người, ứng dụng: Củng cố, quan sát tập tính",
+    "loi_giai_thich_thai_son": "Học tập ở người qua tiếp nhận, xử lí thông tin rồi tăng cường, củng cố, sắp xếp ghi nhớ; cơ sở thần kinh là tăng liên kết thần kinh vỏ não, thay đổi xi-náp, hoạt hoá gen, tổng hợp prô-tê-in. Ứng dụng: dạy thú xiếc nhân đạo, chó nghiệp vụ an ninh, trâu bò nghe kẻng về chuồng, bù nhìn đuổi chim, thiên địch diệt sâu, đực bất thụ, phe-rô-môn nhân tạo dẫn dụ côn trùng. Quan sát ít nhất hai loài, ghi chép cẩn thận nhé em.",
+    "tu_khoa_mo_rong": [
+     "cơ chế học tập người ứng dụng",
+     "quan sát mô tả tập tính",
+     "Bài 18"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình bướm tằm phe-rô-môn: Cái tiết cuối bụng, đực nhận trên râu",
+    "loi_giai_thich_thai_son": "Hình a bướm tằm cái có tuyến tiết phe-rô-môn ở cuối bụng, giải phóng chất vào không khí. Hình b bướm tằm đực có râu là ăng-ten chứa thụ thể tiếp nhận phe-rô-môn, nhận biết từ khoảng cách rất xa, tới vài ki-lô-mét xuôi chiều gió, bay đến giao phối. Đây là phe-rô-môn sinh sản đặc trưng loài, chỉ đực cùng loài đáp ứng mạnh, loài khác không có thụ thể tương ứng Tín hiệu này giúp gặp bạn tình hiệu quả. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình bướm tằm pheromone",
+     "tuyến tiết anten thụ thể",
+     "Bài 18"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình in vết ở vịt: Vịt con bám theo mẹ ngay sau khi nở",
+    "loi_giai_thich_thai_son": "Hình đàn vịt con nối hàng đi theo vịt mẹ, minh hoạ in vết: ngay sau nở, con non bám và đi theo vật chuyển động đầu tiên nhìn thấy, thường là mẹ. Hiệu quả nhất giai đoạn then chốt từ mới sinh đến hai ngày, in vào não hình dạng bố mẹ, hành vi cơ bản của loài. Nhờ đó chim non được chăm sóc, bảo vệ; qua giai đoạn then chốt, in vết khó xảy ra Đây là ví dụ kinh điển sách giáo khoa thường hỏi. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình in vết vịt con",
+     "giai đoạn then chốt hai ngày",
+     "Bài 18"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình chim di cư bay thành đàn: Định hướng theo mùa tìm thức ăn",
+    "loi_giai_thich_thai_son": "Hình đàn chim bay trên trời thành đội hình, minh hoạ tập tính di cư: di chuyển một phần hoặc toàn bộ quần thể đến vùng xác định, thường hai chiều theo chu kì mùa do khan hiếm thức ăn, thời tiết lạnh giá. Động vật trên cạn định hướng nhờ mặt trời, trăng, sao, địa hình; chim bồ câu nhờ từ trường trái đất; cá nhờ thành phần hoá học nước, dòng chảy Di cư giúp tránh mùa khắc nghiệt, tìm nơi sống tốt. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình chim di cư",
+     "định hướng mặt trời từ trường",
+     "Bài 18"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Hình tập tính xã hội: Sói hợp tác săn mồi, hồng hạc sống bầy đàn",
+    "loi_giai_thich_thai_son": "Hình a đàn sói sống bầy, hợp tác rượt đuổi con mồi, sói đầu đàn chặn mồi cho cả đàn vồ; hình b hồng hạc tụ tập đông bên nước. Tập tính xã hội gồm thứ bậc, hợp tác, vị tha, tăng hiệu quả kiếm ăn, bảo vệ lãnh thổ, con non, chống điều kiện bất lợi, sinh sản. Mặt trái là dịch bệnh lan truyền, cạnh tranh thức ăn, bạn tình gay gắt trong đàn Sống đàn là chiến lược sinh tồn quan trọng. nhé em.",
+    "tu_khoa_mo_rong": [
+     "hình tập tính xã hội sói",
+     "hợp tác thứ bậc bầy đàn",
+     "Bài 18"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm tập tính bẩm sinh di truyền được còn học được cũng di truyền: học được không di truyền, dễ mất nếu không củng cố. Bẫy nhầm bẩm sinh số lượng không giới hạn: bẩm sinh giới hạn, học được không giới hạn. Bẫy nhầm trung ương bẩm sinh là vỏ não: bẩm sinh ở tuỷ sống, thân não, học được có vỏ não Nhớ bảng so sánh hai loại tập tính là trục chính của mục hai, học thuộc từng hàng đối lập. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy bẩm sinh học được di truyền",
+     "số lượng giới hạn vỏ não",
+     "Bài 18"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm phe-rô-môn thu hút mọi loài: đặc trưng loài, chỉ cùng loài có thụ thể tương ứng. Bẫy nhầm bướm đực tiết phe-rô-môn: bướm cái tiết cuối bụng, đực nhận trên râu. Bẫy nhầm phe-rô-môn chỉ liên quan sinh sản: còn cảnh báo nguy hiểm ở cá trê, đánh dấu đường đi ở kiến Nhớ phe-rô-môn luôn gắn với cùng loài và thụ thể đặc hiệu, đó là dấu hiệu nhận diện quan trọng nhất trong đề thi trắc nghiệm. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy pheromone đặc trưng loài",
+     "bướm cái tiết đực nhận",
+     "Bài 18"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy nhầm quen nhờn là phản ứng mạnh dần: quen nhờn phớt lờ kích thích lặp lại vô hại. Bẫy nhầm in vết xảy ra mọi tuổi: chỉ hiệu quả giai đoạn then chốt sau nở. Bẫy nhầm điều kiện hoá hành động là Pa-vlốp chuông thức ăn: đó là đáp ứng, hành động là thưởng phạt, thử sai Nhớ phân biệt sáu hình thức học tập theo ví dụ điển hình của từng hình thức, tránh nhầm lẫn khi đề đổi ví dụ mới. nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy quen nhờn in vết",
+     "điều kiện hoá đáp ứng hành động",
+     "Bài 18"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Ở Mang Thít, vịt con mới nở bám theo vịt mẹ quanh ao, gà con theo gà mẹ kiếm ăn là in vết; bù nhìn ruộng lúa để lâu chim quen nhờn không sợ nữa nên phải thay đổi vị trí, kết hợp tiếng động. Kiến đi thành vệt mùi quanh bếp là phe-rô-môn dẫn đường, lau sạch vệt giúp cắt đường kiến Quan sát thật quanh nhà giúp em nhớ bài lâu, trả lời ví dụ rất thuyết phục, vận dụng tốt. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "Mang Thít",
+     "in vết vịt bù nhìn quen nhờn"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ ứng dụng địa phương: huấn luyện trâu bò nghe kẻng về chuồng, chó giữ nhà bằng thưởng phạt đều đặn; dùng phe-rô-môn nhân tạo bẫy côn trùng hại cây ăn quả, thả thiên địch diệt sâu giảm thuốc hoá học; quan sát tập tính gà, vịt, chó mèo quanh nhà ghi chép ngày giờ, nguyên nhân, lợi ích Ứng dụng đúng tập tính giúp nông nghiệp hiệu quả, thân thiện môi trường, giảm hoá chất độc hại đáng kể. nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ",
+     "kẻng trâu bò",
+     "pheromone bẫy côn trùng thiên địch"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "SH11_B18_PX1",
+    "nhan_dinh": "Tập tính bẩm sinh di truyền được, đặc trưng cho loài.",
+    "giai_thich_chuan": "Nhận định này đúng. Bẩm sinh do gen quy định, sinh ra đã có, bền vững theo loài Ví dụ nhện đan lưới điển hình. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 18"
+    ]
+   },
+   {
+    "id": "SH11_B18_PX2",
+    "nhan_dinh": "Tập tính học được di truyền cho thế hệ sau qua gen.",
+    "giai_thich_chuan": "Nhận định này sai. Học được hình thành qua kinh nghiệm cá thể, không di truyền được Không củng cố sẽ mất dần. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 18"
+    ]
+   },
+   {
+    "id": "SH11_B18_PX3",
+    "nhan_dinh": "Phe-rô-môn là tín hiệu hoá học giao tiếp của cá thể cùng loài.",
+    "giai_thich_chuan": "Nhận định này đúng. Chỉ cùng loài có thụ thể tương ứng tiếp nhận phe-rô-môn Bướm tằm là ví dụ kinh điển. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 18"
+    ]
+   },
+   {
+    "id": "SH11_B18_PX4",
+    "nhan_dinh": "In vết ở chim hiệu quả nhất khi chim đã trưởng thành.",
+    "giai_thich_chuan": "Nhận định này sai. In vết hiệu quả giai đoạn then chốt, mới sinh đến hai ngày Sau then chốt khó in vết. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 18"
+    ]
+   },
+   {
+    "id": "SH11_B18_PX5",
+    "nhan_dinh": "Quen nhờn là hình thức học tập đơn giản nhất ở động vật.",
+    "giai_thich_chuan": "Nhận định này đúng. Động vật phớt lờ kích thích lặp lại không kèm nguy hiểm Rùa rụt đầu là ví dụ sách. nhé em.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "chính xác",
+     "Bài 18"
+    ]
+   },
+   {
+    "id": "SH11_B18_PX6",
+    "nhan_dinh": "Điều kiện hoá hành động là chó tiết nước bọt khi nghe chuông.",
+    "giai_thich_chuan": "Nhận định này sai. Đó là điều kiện hoá đáp ứng Pa-vlốp, hành động gắn thưởng phạt Thử sai thuộc hành động đấy. nhé em.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "không đúng",
+     "Bài 18"
+    ]
+   }
+  ]
+ }
+}
