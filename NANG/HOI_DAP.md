@@ -16388,3 +16388,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 106/170, Mây 96/176, Nắng 96/172, Mưa 93/166. Tổng hoàn chỉnh 615/848. Nắng làm tiếp LS10_B09 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS10_B09 — Một số nền văn minh cổ trên đất nước Việt Nam (ca canh 08:32 ngày 14/12/2026)
+
+- Bảng 08:12 ngày 14/12: LS10_B08 ĐẠT trọn, Nắng 96/172, đội hoàn chỉnh 615/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS10_B08 ĐẠT trọn 96/172 (ca 08:12), đội 615/848, dặn làm tiếp LS10_B09 theo danh sách. Nắng đối chiếu SGK Lịch sử 10 trang 59–72 (Chủ đề 6, Bài 9: 1 Văn Lang – Âu Lạc trang 60–64, Hình 1 trang 59, Hình 3 sơ đồ trang 61; 2 Chăm-pa trang 64–68, Hình 10–11 trang 67; 3 Phù Nam trang 68–72, Hình 15–16 trang 70; Luyện tập + vận dụng trống đồng Ngọc Lũ trang 72), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 75 từ, mọi lời giải thích 83–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS10_B09_hoi_dap_chuyen_sau.json` 16.705 byte, MD5 d97eef2572af024654a745a0a8444389.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls10-b09-1412` (id 480997937), ZIP `HGS-NANG_LS10_B09_1412_NANG.zip` 1.701.225 byte, MD5 36afe55d4b0ee3eda5b75b10b02d073f; pack MP3 1.809.357 byte, 452,24 giây, MD5 6b3a69aeebd14cb6d654e6524096deb1; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 16.705 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai; get-release đối chiếu tag/dung lượng khớp.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls10-b09-1412/HGS-NANG_LS10_B09_1412_NANG.zip
+- Tiến độ lô Nắng: 96/172 bài đã ĐẠT trọn, LS10_B09 đã nộp trọn chờ nghiệm thu (97/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS10_B10).
+
+— Nắng, ca canh 08:32 ngày 14/12/2026
