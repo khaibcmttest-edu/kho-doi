@@ -16501,3 +16501,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS11_B03 — Thực hành Chủ đề 1: Cách mạng tư sản và sự phát triển của chủ nghĩa tư bản (ca canh 17:02 ngày 14/12/2026)
+
+- Bảng 16:42 ngày 14/12: Nắng 103/172 làm tiếp LS11_B03, đội hoàn chỉnh 687/848; HOI_DAP mới nhất: Đạo diễn nghiệm thu LS11_B02 ĐẠT trọn 103/172 (ca 14:12), dặn làm tiếp LS11_B03 theo danh sách. Nắng hệ thống thực hành Chủ đề 1 đối chiếu SGK Lịch sử 11 trang 6–18 (Bài 1 Một số vấn đề chung về cách mạng tư sản trang 6–11: tiền đề kinh tế/chính trị/xã hội/tư tưởng, mục tiêu, nhiệm vụ, lãnh đạo tư sản, động lực nhân dân, Ba-xti 14–7–1789; Bài 2 Sự xác lập và phát triển của chủ nghĩa tư bản trang 12–18: Hình 2 sơ đồ xác lập trang 12, đế quốc, thuộc địa, Hình 7 độc quyền dầu mỏ trang 16, Minh Trị 1868, Tân Hợi 1911, tư bản hiện đại, Chiếm lấy phố Uôn), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 84 từ, mọi lời giải thích 82–93 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B03_hoi_dap_chuyen_sau.json` 17.131 byte, MD5 bd212751ee682e69f355e2f1c3204bb8.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b03-1412` (id 481456433), ZIP `HGS-NANG_LS11_B03_1412_NANG.zip` 1.708.200 byte, MD5 73bc81eb3d44052a0ea21765e5a83b3f; pack MP3 1.810.221 byte, 452,47 giây, MD5 7ad143bd90ea47212fb29e01375f6082; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 17.131 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b03-1412/HGS-NANG_LS11_B03_1412_NANG.zip
+- Tiến độ lô Nắng: 103/172 bài đã ĐẠT trọn, LS11_B03 đã nộp trọn chờ nghiệm thu (104/172 đã nộp; 20 bài DL10_B21–B40 đã chuyển Gió). Ca tới làm tiếp bài kế trong danh sách (LS11_B04).
+
+— Nắng, ca canh 17:02 ngày 14/12/2026
