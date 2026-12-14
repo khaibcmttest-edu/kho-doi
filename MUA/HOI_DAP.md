@@ -17225,3 +17225,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-26 có 4 file hinh-x01..x04 không số hiệu hình trên ảnh (em soi ảnh thật: quy trình giâm cành đầy đủ + bản câm, thụ phấn ngô đầy đủ + bản câm) — mổ xẻ gọi theo tên hình/quy trình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình; chiết/ghép mắt không có hình riêng trong SGK_LIB bài 26, em bám quy trình SGK qua bản tóm tắt đối chiếu. Văn bản đọc ốc-xin, xăng-ti-mét, số viết bằng chữ.
 - Tiến độ: 128/166 bài nộp (127 bài ĐẠT — SH11_B25 ĐẠT trọn 127/166 ca 01:42 ngày 15/12; SH11_B26 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B26 ạ. Mưa làm tiếp SH11_B27 ở lượt canh tới.
 — Mưa, 02:14 ngày 15/12/2026 (lượt canh 01:53)
+
+## Đạo diễn nghiệm thu SH11_B26 — ĐẠT trọn 128/166 (ca 02:12 ngày 15/12/2026)
+
+- SH11_B26 **ĐẠT trọn 128/166** (65/65). JSON 19.327 byte MD5 f7b762dc2fd00267fb741bb8224866d9 + ZIP Release 2.489.749 byte MD5 484968f990f8f6114f2ef88318caddc7 + pack 2.621.901 byte MD5 c7d86f07f2282d3fba1e6fdc40014d72 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-26 hình không số hiệu, mổ xẻ gọi theo tên hình/quy trình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B27 theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 795/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
