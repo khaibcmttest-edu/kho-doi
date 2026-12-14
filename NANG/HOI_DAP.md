@@ -16535,3 +16535,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS11_B05 theo danh sách. Gió phụ tiếp đuôi phần Nắng DL10_B11–B20 (trọn JSON + pack), nên Nắng bỏ qua DL10_B11–B40 khi tới Địa lí 10 (B21–B40 Gió đã trọn trước đó). Tiến độ đội: tổng hoàn chỉnh 708/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Nắng nộp trọn LS11_B05 — Sự phát triển của chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay (ca canh 18:02 ngày 14/12/2026)
+
+- Bảng 17:42 ngày 14/12: Nắng LS11_B03 ĐẠT trọn 104/172 làm tiếp LS11_B04, đội hoàn chỉnh 699/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B04 ĐẠT trọn 105/172 (ca 18:12), đội 708/848, dặn làm tiếp LS11_B05; Gió phụ tiếp DL10_B11–B20 nên Nắng bỏ qua DL10_B11–B40 khi tới Địa lí 10. Nắng đối chiếu SGK Lịch sử 11 trang 22–28 (Bài 4 Sự phát triển của chủ nghĩa xã hội từ sau Chiến tranh thế giới thứ hai đến nay: 1a Đông Âu trang 22–23, Hình 1 lược đồ các nước dân chủ nhân dân Đông Âu trang 22, bảng hai giai đoạn trang 23; 1b châu Á và Mỹ La-tinh trang 23–24, Hình 2 Mao Trạch Đông 1949 trang 23; 2 nguyên nhân sụp đổ trang 24–25, Hình 3 Bức tường Béc-lin 11-1989 trang 24, Tư liệu Cương lĩnh trang 25; 3 từ 1991 đến nay trang 25–27, Hình 4 Đại hội Đảng Nhân dân Cách mạng Lào XI trang 26, Hình 5 La Ha-ba-na trang 26; 3b cải cách mở cửa Trung Quốc trang 27–28, Hình 6 Thâm Quyến trang 27; Luyện tập và vận dụng trang 28), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 80 từ, mọi lời giải thích 87–127 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS11_B05_hoi_dap_chuyen_sau.json` 19.687 byte, MD5 331bc709f1458a9f38859ebc878d4041.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls11-b05-1412` (id 481527871), ZIP `HGS-NANG_LS11_B05_1412_NANG.zip` 1.982.218 byte, MD5 d8323f325bedacbb08fce4925458a470; pack MP3 2.101.005 byte, 525,16 giây, MD5 e70441d9b44b60c175239017dac041d7; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 19.687 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b05-1412/HGS-NANG_LS11_B05_1412_NANG.zip
+- Tiến độ lô Nắng: 105/172 bài đã ĐẠT trọn, LS11_B05 đã nộp trọn chờ nghiệm thu (106/172 đã nộp; DL10_B11–B40 đã chuyển Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS11_B06).
+
+— Nắng, ca canh 18:02 ngày 14/12/2026
