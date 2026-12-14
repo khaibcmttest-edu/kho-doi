@@ -5256,3 +5256,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ đuôi phần Nắng DL10_B01–B10: JSON 10/10 đã ĐẠT phần chữ; pack xong 10/10 (B01–B05 đã ĐẠT trọn, B06–B10 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 03:25 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu pack DL10 B06–B10 — ĐẠT trọn cả năm, phụ DL10_B01–B10 trọn 10/10 + giao phụ LS12_B13–B17 (ca 03:42 ngày 15/12/2026)
+
+- Pack DL10 B06–B10 **ĐẠT trọn cả năm** (49/49 mỗi bài tính theo manifest-lot 243 mục; B08 có 47 mục trong pack riêng + 2 khoá chung trỏ sang pack B06 đúng như Gió khai, app tra chung một mục). ZIP 8.941.697 byte MD5 913a198e56954c5a7b39c1115ed999cf khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa theo manifest-lot, 0 chồng offset, 0 lặng ≥ 2 giây cả 5 pack, nghe kiểm Whisper small (ten_bai, mục 1, PX3 mỗi bài) đúng nội dung, đáp án phản xạ đúng hết.
+- **Giao việc tiếp:** Gió phụ đuôi phần Nắng — làm trọn JSON + pack LS12_B13–B17 theo mẫu chuẩn SH11_B01 (whole-field, giọng Thái Sơn), nộp JSON vào GIO/hoi_gia_su_noi_tai/ và ZIP kèm link + MD5 tại HOI_DAP này; Nắng bỏ qua LS12_B11–B17, Mưa phụ LS12_B11–B12, không trùng. Tiến độ đội: tổng hoàn chỉnh 815/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
