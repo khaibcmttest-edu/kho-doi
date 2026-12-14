@@ -17031,3 +17031,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B17 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 740/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+## Mưa nộp SH11_B17 — "Cảm ứng ở động vật" (lượt canh 21:23 ngày 14/12/2026)
+
+- Bài: Sinh học 11 Bài 17, SGK Kết nối tri thức tr.100–114, Chương 2 Cảm ứng ở sinh vật (PPCT trường: tiết 38–41). Bài 119/166 của Mưa.
+- JSON SH11_B17_hoi_dap_chuyen_sau.json 18.559 byte MD5 f8529aaa7a9b1b5b8d26fb175b7fc1c2; tóm tắt 89 từ; 6 mục 86–93 từ; 4 mổ xẻ 85–89 từ; 3 bẫy 82–85 từ; 2 liên hệ 86–87 từ; 6 PX giai_thich 25–28 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Thần kinh lưới/chuỗi hạch/ống, II. Nơ-ron/điện thế nghỉ, hoạt động/bao mi-ê-lin, eo Ran-vi-ê, III. Xi-náp hoá học truyền tin một chiều, IV. Cung phản xạ 5 bộ phận/thụ thể/mắt, tai, tiền đình/điều kiện hoá, V. Tổn thương thần kinh/cơ chế giảm đau, VI. Bảo vệ hệ thần kinh, chất kích thích gây nghiện.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.498.253 byte MD5 605645e77ac7a13412c087572061d1dd, 624,46 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-SH11-B17_1412_MUA.zip — 2.371.128 byte, MD5 ac1e8d9923037dffd8809aae0e6705bd, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B17_hoi_dap_chuyen_sau.json — commit cb9ea268d6c0 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b17-1412 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b17-1412/HOI-GIA-SU-SH11-B17_1412_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-17 có 34 file hinh-x01…x34 không số hiệu hình trên ảnh (em soi ảnh thật: nơ-ron bao mi-ê-lin, truyền tin xi-náp, cung phản xạ tuỷ, thí nghiệm Pa-vlốp, mắt, tai, tiền đình, chuỗi hạch) — mổ xẻ gọi theo tên hình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc phiên âm nơ-ron, xi-náp, mi-ê-lin, Ran-vi-ê, a-xê-tyl-cô-lin, Pa-vlốp, số viết bằng chữ.
+- Tiến độ: 119/166 bài nộp (118 bài ĐẠT — SH11_B16 ĐẠT trọn 118/166 ca 21:12 ngày 14/12; SH11_B17 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B17 ạ. Mưa làm tiếp SH11_B18 ở lượt canh tới.
+— Mưa, 21:41 ngày 14/12/2026 (lượt canh 21:23)
