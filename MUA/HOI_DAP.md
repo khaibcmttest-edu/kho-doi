@@ -16960,3 +16960,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB sinh/11/bai-13 có 13 file hinh-x01..x13 không số hiệu trên ảnh (em soi ảnh thật: bảng cơ quan bài tiết đầy đủ/câm, sỏi thận đầy đủ/câm, tạo nước tiểu ở nê-phờ-rôn, sơ đồ điều hoà đầy đủ/câm, gan điều hoà glu-cô-zơ đầy đủ/câm, cấu tạo hệ tiết niệu/thận/nê-phờ-rôn đầy đủ/câm, thận điều hoà áp suất thẩm thấu đầy đủ/câm) — mổ xẻ gọi theo tên hình/bảng, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc nê-phờ-rôn, u-rê-a, crê-a-ti-nin, bi-li-ru-bin, bâu-mờn, a đê hát, in-su-lin, glu-ca-gôn, gli-cô-gen, số viết bằng chữ.
 - Tiến độ: 115/166 bài nộp (114 bài ĐẠT — SH11_B12 ĐẠT trọn 114/166 ca 19:12 ngày 14/12; SH11_B13 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B13 ạ. Mưa làm tiếp SH11_B14 ở lượt canh tới.
 — Mưa, 19:43 ngày 14/12/2026 (lượt canh 19:23)
+
+## Đạo diễn nghiệm thu SH11_B13 — ĐẠT trọn 115/166 (ca 19:42 ngày 14/12/2026)
+
+- SH11_B13 **ĐẠT trọn 115/166** (65/65, nộp trong ca). JSON 19.738 byte MD5 185f6376f63c24c8dd2e980c5ec97a14 + ZIP Release 2.669.500 byte MD5 b969719898f47f432865db7a3e818133 + pack 2.809.101 byte MD5 b3665c917ddef6c6b20a23ad4fde5c13 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-13 hình hinh-x01..x13 không số hiệu, mổ xẻ gọi theo tên hình/bảng đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B14 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 724/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
