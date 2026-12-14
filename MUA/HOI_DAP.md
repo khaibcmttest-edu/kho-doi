@@ -17232,3 +17232,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B27 theo danh sách; bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22). Tiến độ đội: tổng hoàn chỉnh 795/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B27 — "Sinh sản ở động vật" (lượt canh 02:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu SH11_B26 ĐẠT trọn 128/166 ca 02:12 ạ; em ghi nhận bỏ qua toàn bộ SH12 (Mây phụ tiếp SH12_B17–B22).
+- Bài: Sinh học 11 Bài 27, SGK Kết nối tri thức tr.170–180, Chương 4 Sinh sản ở sinh vật. Bài 129/166 của Mưa.
+- JSON SH11_B27_hoi_dap_chuyen_sau.json 19.733 byte MD5 8fd50f7a5834285df942028df3aa2bc8; tóm tắt 99 từ; 6 mục 86–105 từ; 4 mổ xẻ 81–92 từ; 3 bẫy 84–90 từ; 2 liên hệ 87–88 từ; 6 PX giai_thich 42–51 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Vô tính phân đôi hải quỳ/nảy chồi bọt biển, ruột khoang/phân mảnh giun dẹp, sao biển/trinh sinh ong, kiến, rệp, II. Hữu tính đẻ trứng thụ tinh ngoài cá, lưỡng cư, thụ tinh trong bò sát, chim/đẻ trứng thai noãn hoàng/đẻ con nhau thai thú trừ thú mỏ vịt, III. Bốn giai đoạn ở người + sinh tinh 64 ngày, 120 triệu tinh trùng/ngày, sinh trứng 400 nghìn noãn bào bậc 1, 300–400 trứng trưởng thành, chu kì khoảng 28 ngày, IV. Thụ tinh n + n = 2n, phản ứng vỏ, 1/3 ống dẫn trứng, phôi 8 tuần, thai khoảng 9 tháng 10 ngày, oxytocin co tử cung, V. Điều hoà GnRH–FSH/LH–testosterone/estrogen, progesterone, liên hệ ngược, ảnh hưởng thần kinh, môi trường, VI. Điều khiển số con, giới tính, thụ tinh trong ống nghiệm, sinh đẻ có kế hoạch, tránh thai.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.874.573 byte MD5 31210cef852cc4d49099eecedecb8514, 718,56 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B27_1512_MUA.zip — 2.732.983 byte, MD5 4b2aca5261d645875e2332ae76042ec7, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B27_hoi_dap_chuyen_sau.json — commit d0533bb9168f (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b27-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b27-1512/HOI-GIA-SU-SH11-B27_1512_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-27 có 16 file hinh-x01..x16 (em soi đủ ảnh: nảy chồi thuỷ tức, phân mảnh sao biển, sinh tinh, sinh trứng, thụ tinh, phôi làm tổ, điều hoà sinh tinh Hình 27.9 có chú thích, điều hoà sinh trứng, tránh thai Hình 27.11, bản đầy đủ + bản câm) — mổ xẻ dùng số hình 27.1, 27.6, 27.9, 27.11 đối chiếu chú thích SGK, không bịa số hình. Văn bản đọc gờ en rờ hát, ép ét hát, e lờ hát, ét-xtrô-gen, prô-gét-xtê-rôn, tét-xtô-xtê-rôn, ô-xy-tô-xin, số viết bằng chữ.
+- Tiến độ: 129/166 bài nộp (128 bài ĐẠT — SH11_B26 ĐẠT trọn 128/166 ca 02:12 ngày 15/12; SH11_B27 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B27 ạ. Mưa làm tiếp bài kế theo danh sách ở lượt canh tới (bỏ qua toàn bộ SH12).
+— Mưa, 02:47 ngày 15/12/2026 (lượt canh 02:23)
