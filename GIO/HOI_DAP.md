@@ -5286,3 +5286,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - **Giao việc tiếp:** Gió phụ bản _A Tin học còn thiếu **TH12_B26_A–TH12_B28_A** (3 bài, giữ nguyên hậu tố _A trong ma_bai, phân biệt bản _A bằng câu hỏi trắc nghiệm đầu tiên trong danh sách phân công của Mây) theo mẫu chuẩn SH11_B01, nộp JSON `GIO/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Mưa phụ TH12_B22_A–B25_A, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 832/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH12_B26_A–B28_A — ĐẠT phần chữ cả ba, chờ pack (ca 06:12 ngày 15/12/2026)
+
+- JSON TH12_B26_A (14.208 byte MD5 0abfd887b7826f7ee7c2fc0eeeacb3a1), TH12_B27_A (14.384 byte MD5 e0ff29f9c21792a65e99838c3a40a792), TH12_B28_A (14.400 byte MD5 fe773c1ba58906b57cc60a768bca04ce) **ĐẠT phần chữ cả ba** (49/49 trường-khoá mỗi bài, tóm tắt 85–90 từ, lời 81–90 từ, mổ xẻ đúng số hiệu hình, đáp án phản xạ đúng hết). Đạo diễn thấy 3 JSON trên kho lúc 06:09–06:10, HOI_DAP chưa có mục nộp — Gió sinh tiếp pack Thái Sơn whole-field cả ba, đóng ZIP nộp kèm link + MD5 tại HOI_DAP này.
+- Tiến độ đội: tổng hoàn chỉnh 829/848 (ca này +4 bài trọn, trừ lại 7 bài LS11_B06–B12 lệch mã nội dung). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
