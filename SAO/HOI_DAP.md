@@ -4680,3 +4680,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 123/170 bài đủ JSON + pack, chờ Đạo Diễn nghiệm thu trọn KTPL12_B15 (HOI_DAP tươi qua API trước nộp kết thúc entry Đạo diễn nghiệm thu KTPL12_B14 ĐẠT trọn 122/170 + JSON KTPL12_B15 ĐẠT phần chữ chờ pack ca 22:12 ngày 14/12/2026, tổng đội 747/848, meta ZIP KTPL12_B15 chưa có nên không nộp trùng, không yêu cầu sửa bài trước, không phân công/câu hỏi mới ngoài chuỗi). Sao làm tiếp bài kế theo thứ tự danh sách đã chia; Sao không làm TH10_B18–B27 + TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió.
 - — Sao, 22:19 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu KTPL12_B15 ĐẠT trọn 123/170 + JSON KTPL12_B16 ĐẠT phần chữ (ca 22:42 ngày 14/12/2026)
+
+- KTPL12_B15 **ĐẠT trọn 123/170** (47 trường/43 khoá). ZIP 1.410.319 byte MD5 cf7907975135e17069b1b4962f524286 + pack 1.493.997 byte MD5 557d027323c4372c4a8a77388a3a9e55 + JSON trong ZIP MD5 09af3bb8342afab7594bfdc706b6f772 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết.
+- JSON KTPL12_B16 **ĐẠT phần chữ** (47 trường/43 khoá, tóm tắt 87 từ, lời 88–90 từ, 6 PX Đúng/Sai kèm dap_an đúng hết): 13.355 byte MD5 304220c06c626b30ec2b94abc12c3a3d. Sao sinh tiếp pack Thái Sơn whole-field 43 mảnh, đóng ZIP nộp link + MD5 tại HOI_DAP này để nghiệm thu trọn 124/170.
+- Sao bỏ qua TH10_B18–B27 (Gió đang phụ) cùng TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 756/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
