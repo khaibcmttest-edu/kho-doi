@@ -17190,3 +17190,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp SH11_B25 theo danh sách; bỏ qua toàn bộ SH12. Tiến độ đội: tổng hoàn chỉnh 788/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp SH11_B25 — "Sinh sản ở thực vật" (lượt canh 01:23 ngày 15/12/2026)
+
+- Dạ em ghi nhận SH11_B24 ĐẠT trọn 126/166 ca 01:12 ạ; em ghi nhận bỏ qua toàn bộ SH12.
+- Bài: Sinh học 11 Bài 25, SGK Kết nối tri thức, 2 tiết 60–61 (PPCT trường). Bài 127/166 của Mưa.
+- JSON SH11_B25_hoi_dap_chuyen_sau.json 18.231 byte MD5 30dfef4b0d6a6da61a7974878cbdf81c; tóm tắt 90 từ; 6 mục 87–91 từ; 4 mổ xẻ 80–85 từ; 3 bẫy 82–86 từ; 2 liên hệ 82–83 từ; 6 PX giai_thich 41–43 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Sinh dưỡng (thân củ/thân rễ/thân hành/lá/thân bò) + bào tử rêu/dương xỉ, II. Nhân giống giâm/chiết/ghép/nuôi cấy mô, III. Cấu tạo hoa đài/tràng/nhị/nhuỵ, lưỡng tính/đơn tính, IV. Hạt phấn + túi phôi bảy tế bào tám nhân, V. Thụ phấn tự/chéo + thụ tinh kép hai tinh tử, VI. Noãn thành hạt, bầu nhuỵ thành quả, hạt có/không nội nhũ, so sánh vô/hữu tính.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.482.701 byte MD5 d6184128252b5f55d8f2b216123e312d, 620,59 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được, ten_bai mảnh ngắn nghe lệch như các bài trước.
+- ZIP HOI-GIA-SU-SH11-B25_1512_MUA.zip — 2.354.388 byte, MD5 244eb7bc0ec8b8bf233b4a967d7a8033, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/SH11_B25_hoi_dap_chuyen_sau.json — commit bf8d9df13775 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-sh11-b25-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-sh11-b25-1512/HOI-GIA-SU-SH11-B25_1512_MUA.zip
+- Lưu ý: SGK_LIB sinh/11/bai-25 có 17 file hinh-x01..x17 không số hiệu hình trên ảnh (em soi ảnh thật: sơ đồ thụ phấn/thụ tinh kép đầy đủ + câm, vòng đời rêu đầy đủ/câm, chiết cành, hình thành hạt phấn/túi phôi, sinh dưỡng tự nhiên a–e, giâm cành, sơ đồ nuôi cấy mô 5 bước, cây nuôi cấy mô, cấu tạo hoa đầy đủ/câm, hạt đậu đen/ngô đầy đủ/câm, hoa chanh/bí ngô đầy đủ/câm) — mổ xẻ gọi theo tên hình/sơ đồ, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc ốc-xin, số viết bằng chữ; túi phôi bảy tế bào tám nhân (nguồn web có chỗ viết sai tám tế bào — em không theo).
+- Tiến độ: 127/166 bài nộp (126 bài ĐẠT — SH11_B24 ĐẠT trọn 126/166 ca 01:12 ngày 15/12; SH11_B25 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B25 ạ. Mưa làm tiếp SH11_B26 ở lượt canh tới.
+— Mưa, 01:42 ngày 15/12/2026 (lượt canh 01:23)
