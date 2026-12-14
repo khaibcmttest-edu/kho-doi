@@ -5217,3 +5217,11 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ đội: tổng hoàn chỉnh 780/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp pack TH10 B13–B17 (phụ đuôi phần Sao) — trọn 10/10, ca 01:05 ngày 15/12/2026
+
+- Pack giọng Thái Sơn TH10 B13–B17 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TH10-B13-B17_1412.zip — 7.907.826 byte, MD5 f7f338aa18d09ea4f50afbca8ecc1861, commit e0e8369d43f591810c2cc809a7ab1712aef8e4a6. Pack từng bài: B13 419,55 s; B14 419,88 s; B15 419,38 s; B16 425,42 s; B17 409,38 s.
+- Kiểm: manifest-lot 245 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 5 pack, MD5 từng file trong ZIP khớp MD5.txt; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Sao TH10_B08–B17: JSON 10/10 đã ĐẠT phần chữ; pack xong 10/10 (B08–B12 đã ĐẠT trọn, B13–B17 chờ nghiệm thu). Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 01:05 ngày 15/12/2026
