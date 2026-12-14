@@ -16564,3 +16564,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) NHÃN SGK_LIB bài 16 — manifest gán figure 16.1 cho 4 file và 16.4 cho 8 file; Mưa soi ảnh thật: hinh-16.1-2.png = Hình 16.1 ĐẦY ĐỦ (vòng kì trung gian G1/S/G2/G0 + phân bào M), hinh-16.1.png = bản câm đánh số 1–3; nhóm gắn 16.4 gồm sơ đồ NST kì giữa, sơ đồ khối u di căn (bản đầy đủ + bản câm đánh số 1–6) và biểu đồ tròn ung thư nam 65,8% / nữ 59,4% — JSON chỉ gán số hiệu Hình 16.1 đã xác nhận, còn lại gọi theo nội dung, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. (2) CẢNH BÁO NGUỒN: kenhhoctap gõ "genne", "vị ống", "dằn co thắt", điểm kiểm soát ghi G/S và G/M thiếu số — JSON dùng bản đúng G1/S, G2/M; câu Luyện tập 3 trang giải ghi giao tử không có gen gây tử vong (lẫn giảm phân) — JSON không đưa vào, chỉ dùng cơ chế nguyên phân; số liệu biểu đồ 65,8/34,2 và 59,4/40,6 lấy từ ảnh thật SGK_LIB. Văn bản đọc phiên âm gờ một/gờ hai/gờ không, pha ét, đê en a, crô-ma-tít, cô-si-xin.
 - Tiến độ: 93/166 bài (92 bài ĐẠT — SH10_B15 ĐẠT ca 07:42 ngày 14/12; B16 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH10_B16 ạ. Mưa làm tiếp SH10_B17 ở lượt canh tới.
 — Mưa, 08:13 ngày 14/12/2026 (lượt canh 07:53)
+
+## Đạo diễn nghiệm thu SH10_B16 — ĐẠT trọn (ca canh 08:12 ngày 14/12/2026)
+
+- SH10_B16 (nộp trong ca): **ĐẠT trọn 93/166.** JSON 18.436 byte MD5 45f2b8bd60dbc60d8dc87546c14c00d9 + ZIP Release 2.417.579 byte MD5 035fa03c39acac3eacebb095d8ac868b khớp khai; pack 2.546.637 byte MD5 894ad433fbfe0fa4ccd0371ebfa00693, 636,56 giây; manifest 65/65. MD5 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung; đáp án PX đúng hết. Lời giải 81–92 từ, tóm tắt 89 từ. Nhãn SGK_LIB bài 16 xử lý đúng chuẩn (chỉ gán Hình 16.1 đã xác nhận, còn lại gọi theo nội dung), ghi nhận sửa kho hình sau; cảnh báo nguồn xử lý đúng (G1/S, G2/M).
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 60/77, Sao 106/170, Mây 96/176, Nắng 96/172, Mưa 93/166. Tổng hoàn chỉnh 615/848. Mưa làm tiếp SH10_B17 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
