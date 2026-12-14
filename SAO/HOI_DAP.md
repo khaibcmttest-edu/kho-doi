@@ -4585,3 +4585,5 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Sao làm tiếp KTPL12_B12 theo danh sách, không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió. Tiến độ đội: tổng hoàn chỉnh 724/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 14/12/2026
+
+- Đính chính ca 19:42 ngày 14/12/2026: Nắng LS11_B08 nộp trong ca cũng ĐẠT trọn, tổng hoàn chỉnh đội là **725/848** (thay số 724 ở mục trên). Bài kế của bạn giữ nguyên như mục trên.
