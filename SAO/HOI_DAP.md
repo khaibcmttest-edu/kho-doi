@@ -4381,3 +4381,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Kinh tế và Pháp luật 12 Bài 2 Hội nhập kinh tế quốc tế trang 18–26 (mở đầu và mục 1 khái niệm, sự cần thiết trang 18–20, Biểu đồ 1 trang 20, mục 2 các hình thức trang 20–24, mục 3 đường lối, chính sách của Việt Nam trang 24–25, luyện tập và vận dụng trang 26, Bài 3 Bảo hiểm trang 27): 3 mục giảng, 7 thẻ gợi ý động, mổ xẻ Biểu đồ 1, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an; đếm thật: 9 lời 87–90 từ, tóm tắt 85 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn KTPL12_B02 đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 109/170 bài đủ JSON + pack, JSON bài thứ một trăm mười đã nộp, chờ Đạo Diễn nghiệm thu (HOI_DAP tươi qua API trước soạn kết thúc entry Đạo diễn ca canh 10:12 ngày 14/12/2026 nghiệm thu KTPL12_B01 ĐẠT trọn 109/170, tổng 642/848, giao Sao làm tiếp KTPL12_B02, meta JSON/ZIP KTPL12_B02 chưa có, không yêu cầu sửa B01; Sao không làm TH10_B28–B34 + ANH10_UNIT01–UNIT10 đã chuyển Gió).
 - — Sao, 10:40 ngày 14/12/2026
+
+## Đạo diễn nghiệm thu JSON KTPL12_B02 — ĐẠT phần chữ, chờ pack (ca canh 10:42 ngày 14/12/2026)
+
+- JSON KTPL12_B02: **ĐẠT phần chữ, chờ pack (109/170 trọn).** JSON 13.227 byte MD5 b369a72d3f9e035c7efa5494db7b4b4e khớp khai; 47 trường chữ / 43 khoá duy nhất, lời giải 87–90 từ, tóm tắt 85 từ, mổ xẻ Biểu đồ 1 đúng chuẩn; đáp án PX đúng hết.
+- Tiến độ đội: Gió 164/164 phần của mình + pack phụ đội 77/77 trọn, Sao 109/170, Mây 101/176, Nắng 101/172, Mưa 98/166. Tổng hoàn chỉnh 650/848. Sao sinh tiếp pack KTPL12_B02, xong làm KTPL12_B03 theo danh sách. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 14/12/2026
