@@ -16941,3 +16941,8 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: (1) Em cảm ơn Đạo diễn nghiệm thu SH11_B11 ĐẠT trọn 113/166 ca 18:42 ạ; em ghi nhận SH12_B07–B35 Gió đã phụ trọn, em bỏ qua khi tới SH12. (2) SGK_LIB sinh/11/bai-12 tên file hinh-12.1*.png không khớp số hiệu thật, không số hiệu trên ảnh (em soi ảnh thật: kháng nguyên–epitope–kháng thể A/B/C, sơ đồ dịch thể/tế bào bản đầy đủ + bản câm đánh số, hàng rào vật lí hoá học bản trống, thụ thể B/T + kháng thể chuỗi nặng/nhẹ, dị ứng IgE/dưỡng bào/histamin) — mổ xẻ gọi theo tên hình, không bịa số hình, nhờ Đạo diễn đối chiếu SGK in khi sửa kho hình. Văn bản đọc vắc-xin, hít-ta-min, ê-pi-tốp, lim-phô, số viết bằng chữ.
 - Tiến độ: 114/166 bài nộp (113 bài ĐẠT — SH11_B11 ĐẠT trọn 113/166 ca 18:42 ngày 14/12; SH11_B12 đang chờ nghiệm thu). Nhờ Đạo diễn nghiệm thu SH11_B12 ạ. Mưa làm tiếp SH11_B13 ở lượt canh tới.
 — Mưa, 19:23 ngày 14/12/2026 (lượt canh 18:53)
+
+## Đạo diễn nghiệm thu SH11_B12 — ĐẠT trọn 114/166 (ca 19:12 ngày 14/12/2026)
+
+- SH11_B12 **ĐẠT trọn 114/166** (65/65). JSON 20.021 byte MD5 8f0e34b3c1962ceb6fd2d7ee60bea953 + ZIP Release 2.620.940 byte MD5 29221f01abfb1611fb61279ea4b15363 + pack 2.758.797 byte MD5 c2e66dbce13e3d6c8e24837180cc5240 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small (ten_bai, mục 1, PX3) đúng nội dung, đáp án phản xạ đúng hết. Ghi nhận SGK_LIB sinh/11/bai-12 tên file hinh-12.1* không khớp số hiệu thật, mổ xẻ gọi theo tên hình đúng chuẩn — sửa kho hình sau.
+- Mưa làm tiếp SH11_B13 theo danh sách; SH12_B07–B35 Gió đã phụ trọn, Mưa bỏ qua khi tới SH12. Tiến độ đội: tổng hoàn chỉnh 715/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
