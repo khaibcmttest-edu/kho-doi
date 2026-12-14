@@ -1,0 +1,225 @@
+{
+ "ma_bai": "CNCN11_B25",
+ "ten_bai": "Bài 25: Hệ thống phanh và an toàn khi tham gia giao thông",
+ "tom_tat_sgk": "Thầy chốt nhé. Ô tô có hệ thống phanh chính dùng khi chuyển động và phanh đỗ giữ xe đứng yên lâu dài. Phanh thuỷ lực thường dùng trên ô tô con, phanh khí nén và thuỷ lực khí nén kết hợp thường dùng trên ô tô tải lớn. Cơ cấu phanh tạo mô men phanh nhờ ma sát giữa má phanh với đĩa hoặc trống phanh. Cần bảo dưỡng phanh định kì, tuân thủ pháp luật giao thông, thắt dây an toàn khi ngồi trên ô tô.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 1: Hệ thống phanh thuỷ lực: cấu tạo, nguyên lí",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 1 về hệ thống phanh thuỷ lực: cấu tạo, nguyên lí trong bài hệ thống phanh và an toàn khi tham gia giao thông giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 2: Hệ thống phanh khí nén",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 2 về hệ thống phanh khí nén trong bài hệ thống phanh và an toàn khi tham gia giao thông giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 3: Sử dụng và bảo dưỡng hệ thống phanh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 3 về sử dụng và bảo dưỡng hệ thống phanh trong bài hệ thống phanh và an toàn khi tham gia giao thông giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục 4: An toàn khi tham gia giao thông",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục 4 về an toàn khi tham gia giao thông trong bài hệ thống phanh và an toàn khi tham gia giao thông giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 25.3: Sơ đồ nguyên lí phanh thuỷ lực cơ cấu phanh đĩa trong bài hệ thống phanh và an toàn khi tham gia giao thông",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 25.3: Sơ đồ nguyên lí phanh thuỷ lực cơ cấu phanh đĩa của bài hệ thống phanh và an toàn khi tham gia giao thông giúp em hiểu rõ từng thành phần."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Hình 25.5: Đèn cảnh báo tình trạng bất thường trên bảng thông tin tín hiệu trong bài hệ thống phanh và an toàn khi tham gia giao thông",
+    "cau_hoi_kich_hoat": "Thầy giải thích Hình 25.5: Đèn cảnh báo tình trạng bất thường trên bảng thông tin tín hiệu của bài hệ thống phanh và an toàn khi tham gia giao thông giúp em hiểu rõ từng thành phần."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài hệ thống phanh và an toàn khi tham gia giao thông",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài hệ thống phanh và an toàn khi tham gia giao thông là gì vậy thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về hệ thống phanh và an toàn khi tham gia giao thông",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài hệ thống phanh và an toàn khi tham gia giao thông."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng hệ thống phanh và an toàn khi tham gia giao thông vào thực tế đời sống",
+    "cau_hoi_kich_hoat": "Kiến thức bài hệ thống phanh và an toàn khi tham gia giao thông được ứng dụng vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Hệ thống phanh thuỷ lực: cấu tạo, nguyên lí",
+    "tu_khoa_mo_rong": [
+     "phanh chính phanh đỗ phân biệt",
+     "cơ cấu phanh dẫn động điều khiển",
+     "má phanh ép đĩa ma sát mô men"
+    ],
+    "loi_giai_thich_thai_son": "Phanh chính dùng khi chuyển động, phanh đỗ giữ xe đứng yên lâu dài. Phanh thuỷ lực gồm các cơ cấu phanh và bộ phận dẫn động điều khiển gồm xi lanh chính, đường ống thuỷ lực. Đạp bàn đạp phanh, dầu bị đẩy theo ống đến xi lanh công tác, pít tông đẩy má phanh ép chặt vào đĩa phanh. Ma sát giữa đĩa và má phanh tạo mô men phanh bánh xe. Đó là nguyên lí cốt lõi em cần nắm."
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Hệ thống phanh khí nén",
+    "tu_khoa_mo_rong": [
+     "máy nén khí bình chứa van phân phối",
+     "cam ép guốc phanh trống phanh",
+     "phanh khí nén ô tô tải lớn"
+    ],
+    "loi_giai_thich_thai_son": "Phanh khí nén cũng gồm các cơ cấu phanh và hệ thống dẫn động điều khiển. Dẫn động gồm máy nén khí, đường ống dẫn khí nén, bình chứa khí nén, van phân phối và bàn đạp phanh. Đạp phanh, van phân phối mở, khí nén từ bình chứa đến bầu phanh tạo áp lực quay cam ép, hai guốc phanh quay quanh chốt ép chặt vào trống phanh. Ma sát má phanh với trống phanh tạo mô men phanh. Loại này thường dùng trên ô tô tải lớn."
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Sử dụng và bảo dưỡng hệ thống phanh",
+    "tu_khoa_mo_rong": [
+     "kiểm tra đèn cảnh báo trước khởi hành",
+     "bàn đạp nhẹ hiệu lực kém dừng xe",
+     "kiểm tra dầu phanh định kì hằng tháng"
+    ],
+    "loi_giai_thich_thai_son": "Trước khi khởi động, kiểm tra đèn cảnh báo phanh và vận hành thử phanh. Đang lái mà đèn cảnh báo phanh chính bật sáng, đạp phanh kiểm tra lực bàn đạp và hiệu lực phanh; nếu bàn đạp nhẹ bất thường hoặc hiệu lực kém, dừng xe sửa chữa ngay. Định kì hằng tháng hoặc trước chuyến đi xa, kiểm tra lượng dầu phanh, đèn báo phanh. Bảo dưỡng đầy đủ giúp phanh luôn hiệu quả, tin cậy, an toàn giao thông."
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "An toàn khi tham gia giao thông",
+    "tu_khoa_mo_rong": [
+     "yếu tố khách quan chủ quan nguy cơ",
+     "không lái xe hơi thở nồng độ cồn",
+     "thắt dây an toàn khoảng cách an toàn"
+    ],
+    "loi_giai_thich_thai_son": "Nguy cơ gồm yếu tố khách quan như đường quanh co, trơn trượt, thời tiết xấu, và chủ quan như vận hành sai, không bảo dưỡng đúng khuyến cáo. Phải tuân thủ pháp luật: không lái xe khi có nồng độ cồn, thắt dây an toàn, đi đúng làn, giữ khoảng cách an toàn. Xuống đèo dốc dài dùng số truyền thấp, không tắt động cơ khi xe đang chạy. An toàn giao thông bắt đầu từ ý thức của mỗi người tham gia."
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Hình 25.3: Sơ đồ nguyên lí phanh thuỷ lực cơ cấu phanh đĩa",
+    "tu_khoa_mo_rong": [
+     "bàn đạp xi lanh chính hai pít tông",
+     "hai khoang dầu hai dòng dẫn động",
+     "xi lanh công tác má đĩa phanh"
+    ],
+    "loi_giai_thich_thai_son": "Hình sơ đồ: trên cùng là bàn đạp phanh nối xi lanh chính có hai pít tông sơ cấp, thứ cấp tạo hai khoang dầu riêng, mỗi khoang nối một số cơ cấu phanh thành một dòng dẫn động, tăng độ tin cậy, an toàn. Đường ống thuỷ lực dẫn dầu xuống bốn xi lanh công tác ở bốn bánh. Pít tông xi lanh công tác đẩy má phanh ép vào đĩa phanh quay cùng bánh xe. Hai màu đường ống trên hình phân biệt hai dòng dầu độc lập."
+   },
+   {
+    "so_hieu_hinh": "Hình 25.5: Đèn cảnh báo tình trạng bất thường trên bảng thông tin tín hiệu",
+    "tu_khoa_mo_rong": [
+     "bảng đèn cảnh báo phanh chính",
+     "đèn phanh đỗ đèn điều khiển tự động",
+     "kiểm tra đèn trước khởi hành"
+    ],
+    "loi_giai_thich_thai_son": "Bảng trong hình gồm ba hàng đèn cảnh báo trên bảng thông tin tín hiệu của xe. Hàng thứ nhất báo tình trạng bất thường của hệ thống phanh chính, hàng thứ hai báo hệ thống phanh đỗ, hàng thứ ba báo hệ thống điều khiển tự động chống trượt lết bánh xe khi phanh. Trước khi khởi hành, người lái kiểm tra các đèn này, thấy bất thường phải kiểm tra, khắc phục trước khi đi. Nhận biết đúng đèn giúp xử lí kịp thời, tránh nguy hiểm."
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy nhầm phanh chính phanh đỗ",
+     "phanh chính dùng khi chuyển động",
+     "phanh đỗ giữ xe đứng yên lâu"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là nhầm chức năng phanh chính với phanh đỗ. Phanh chính sử dụng trong quá trình chuyển động để giảm tốc, dừng xe, còn phanh đỗ giữ xe đứng yên trong thời gian dài, nhất là khi người lái rời khỏi xe. Trước khi rời ghế, kéo hoặc đạp cần phanh đỗ hết mức và tắt động cơ. Dùng phanh đỗ thay phanh chính khi đang chạy là hiểu sai hoàn toàn nhiệm vụ hai hệ thống này đấy em."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy chống trượt lết đảm bảo tuyệt đối",
+     "đường trơn trượt vẫn nguy hiểm",
+     "lực phanh giới hạn khả năng bám"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là tin rằng có hệ thống chống trượt lết bánh xe khi phanh thì xe không bao giờ mất an toàn trên đường trơn trượt. Sách lưu ý hệ thống này không đảm bảo chắc chắn an toàn trên đường trơn trượt, vì lực phanh giới hạn bởi khả năng bám của bánh xe. Đường ướt, mưa mù vẫn phải đi chậm, tránh phanh gấp. Công nghệ hỗ trợ, ý thức người lái mới quyết định an toàn."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "bẫy xuống đèo tắt máy rà phanh liên tục",
+     "số truyền thấp hạn chế tốc độ đèo",
+     "không tắt động cơ xe đang chạy"
+    ],
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là xuống đèo dốc dài thì tắt động cơ, rà phanh chính liên tục cho đỡ tốn nhiên liệu. Sách khuyến cáo ngược lại: không tắt động cơ khi xe đang chạy, dùng số truyền thấp thích hợp để hạn chế tốc độ, tránh sử dụng phanh chính liên tục gây nóng, giảm hiệu lực phanh. Đây là tình huống thực tiễn rất hay được hỏi. Nhớ nguyên tắc xuống đèo về số thấp, giữ động cơ hoạt động nhé em."
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "tu_khoa_mo_rong": [
+     "đèn cảnh báo phanh bật sáng khi lái",
+     "kiểm tra lực bàn đạp hiệu lực phanh",
+     "dừng xe sửa chữa ngay khi kém"
+    ],
+    "loi_giai_thich_thai_son": "Đang lái xe mà đèn cảnh báo phanh chính bật sáng, người lái đạp phanh kiểm tra lực bàn đạp và hiệu lực phanh. Nếu bàn đạp nhẹ bất thường hoặc phanh kém, phải dừng xe sửa chữa ngay; nếu vẫn bình thường, đưa xe đến cơ sở dịch vụ kĩ thuật kiểm tra sớm nhất có thể. Xử lí đúng quy trình sách hướng dẫn giúp tránh tai nạn do mất phanh. Đừng bao giờ bỏ qua đèn cảnh báo trên bảng đồng hồ."
+   },
+   {
+    "tu_khoa_mo_rong": [
+     "thắt dây an toàn ngồi ô tô",
+     "túi khí kết hợp đai an toàn",
+     "quan sát trước mở cửa xe"
+    ],
+    "loi_giai_thich_thai_son": "Ngồi trên ô tô, mọi người thắt dây an toàn đúng cách, điều chỉnh ghế, ngồi thẳng giữa ghế; túi khí kết hợp đai an toàn tăng khả năng bảo vệ khi tai nạn xảy ra. Trước khi mở cửa, quan sát phương tiện phía trước, phía sau, chỉ bước xuống khi bảo đảm điều kiện an toàn. Những thói quen nhỏ này là khuyến cáo của nhà sản xuất sách đã nêu. Em nhắc cả nhà thực hiện mỗi chuyến đi nhé."
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "CNCN11_B25_PX1",
+    "nhan_dinh": "Phanh đỗ dùng để giữ xe đứng yên trong thời gian dài.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đáp án đúng cho câu phản xạ 1"
+    ],
+    "giai_thich_chuan": "Đúng nhé, nhất là khi người lái rời khỏi xe."
+   },
+   {
+    "id": "CNCN11_B25_PX2",
+    "nhan_dinh": "Phanh thuỷ lực thường dùng trên ô tô tải lớn.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "đáp án sai cho câu phản xạ 2"
+    ],
+    "giai_thich_chuan": "Sai nhé, phanh thuỷ lực thường dùng trên ô tô con."
+   },
+   {
+    "id": "CNCN11_B25_PX3",
+    "nhan_dinh": "Ma sát giữa má phanh và đĩa phanh tạo ra mô men phanh bánh xe.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đáp án đúng cho câu phản xạ 3"
+    ],
+    "giai_thich_chuan": "Đúng nhé, đó là nguyên lí của cơ cấu phanh đĩa."
+   },
+   {
+    "id": "CNCN11_B25_PX4",
+    "nhan_dinh": "Có hệ thống chống trượt lết thì xe chắc chắn an toàn trên đường trơn trượt.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "đáp án sai cho câu phản xạ 4"
+    ],
+    "giai_thich_chuan": "Sai nhé, sách lưu ý không đảm bảo chắc chắn như vậy."
+   },
+   {
+    "id": "CNCN11_B25_PX5",
+    "nhan_dinh": "Xuống đèo dốc dài nên dùng số truyền thấp thích hợp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đáp án đúng cho câu phản xạ 5"
+    ],
+    "giai_thich_chuan": "Đúng nhé, để hạn chế tốc độ, tránh rà phanh liên tục."
+   },
+   {
+    "id": "CNCN11_B25_PX6",
+    "nhan_dinh": "Được lái xe khi hơi thở có nồng độ cồn nếu đường vắng.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "đáp án sai cho câu phản xạ 6"
+    ],
+    "giai_thich_chuan": "Sai nhé, pháp luật cấm lái xe khi có nồng độ cồn."
+   }
+  ]
+ }
+}
