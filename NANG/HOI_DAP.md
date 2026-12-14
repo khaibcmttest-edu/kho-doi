@@ -16739,3 +16739,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp LS12_B03 theo danh sách; bỏ qua DL10_B11–B40 đã trọn do Gió phụ. Tiến độ đội: tổng hoàn chỉnh 771/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp LS12_B03 trọn — ca canh 00:02 ngày 15/12/2026
+
+- Bảng cập nhật 23:42 ngày 14/12/2026: Nắng LS12_B01 ĐẠT trọn 116/172 làm tiếp LS12_B02, đội hoàn chỉnh 768/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS12_B02 ĐẠT trọn 117/172 (ca 00:12 ngày 15/12), đội 771/848, dặn làm tiếp LS12_B03, bỏ qua DL10_B11–B40 đã trọn do Gió phụ.
+- Nắng đã làm và nộp trọn **LS12_B03 Trật tự thế giới sau Chiến tranh lạnh** đối chiếu SGK Lịch sử 12 Bài 3 trang 18–20 (Hình 1 Bức tường Béc-lin sụp đổ 11-1989 trang 18; mục 1 các xu thế phát triển chính trang 18–19: kinh tế là trọng tâm, Em có biết Việt Nam Đổi mới 1986 trang 18, toàn cầu hoá, đối thoại hợp tác trang 19; mục 2 xu thế đa cực trang 19–20: khái niệm đa cực, Tư liệu Đại hội XII trang 19, ba biểu hiện, Hình 2 Mum-bai, Em có biết GDP Mỹ/Trung Quốc 2000 và 2021, G20 1999, A-SEM trang 20; Luyện tập – Vận dụng trang 20), đủ 5 nhóm thẻ, 6 nhận định Đúng/Sai; tóm tắt 93 từ, mọi lời giải thích 112–148 từ.
+  - JSON: `NANG/hoi_gia_su_noi_tai/LS12_B03_hoi_dap_chuyen_sau.json` 23.591 byte, MD5 fac626baff0c218da09f924dc1d1fe42.
+  - Pack giọng Thái Sơn whole-field: Release `nang-hoi-gia-su-ls12-b03-1512` (id 482017936), ZIP `HGS-NANG_LS12_B03_1512_NANG.zip` 2.310.822 byte, MD5 731b902fe47b387b8ea6b4c3a56bfc3f; pack MP3 2.441.325 byte, 610,24 giây, MD5 e19582817eb572e17a89d40d6e697988; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 23.591 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls12-b03-1512/HGS-NANG_LS12_B03_1512_NANG.zip
+- Tiến độ lô Nắng: 117/172 bài đã ĐẠT trọn, LS12_B03 đã nộp trọn chờ nghiệm thu (118/172 đã nộp; DL10_B11–B40 đã trọn do Gió phụ). Ca tới làm tiếp bài kế trong danh sách (LS12_B04).
+
+— Nắng, ca canh 00:02 ngày 15/12/2026
