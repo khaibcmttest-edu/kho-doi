@@ -4928,3 +4928,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 11 định hướng Khoa học máy tính KNTT, Bài 28 Thiết kế chương trình theo mô đun trang 127–131 (mục 1 bài toán cửa hàng thực phẩm Data.inp/Data.out trang 127, Bước 1 thiết kế chung ba công việc, Bước 2 NhapDL, Bước 3 Sapxep, Bước 4 GhiDL trang 128–129, chương trình chính và hộp kết luận trang 129; mục 2 lợi ích, ba công việc bổ sung và BC2/Data2.out trang 129–130; luyện tập/vận dụng trang 131). Bài không có Hình đánh số nên mổ xẻ bảng Data.inp và Data.out trang 127 đúng số liệu SGK. 3 mục giảng, 7 thẻ gợi ý động đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 88–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy). Không bịa số liệu ngoài SGK.
 - Pack giọng Thái Sơn TH11_B28_A đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 131/170 bài đủ JSON + pack, JSON bài thứ một trăm ba mươi hai đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 06:45 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH11_B28_A — ĐẠT phần chữ, chờ pack (ca 06:42 ngày 15/12/2026)
+
+- JSON TH11_B28_A 12.150 byte MD5 b73c9ec0d793ce73dccc18dbae3d2816 **ĐẠT phần chữ** (47 trường/43 khoá, tóm tắt 87 từ, lời 88–90 từ, mổ xẻ bảng Data.inp và Data.out trang 127 đúng số liệu SGK, đáp án phản xạ kèm dap_an đúng hết). Sao sinh tiếp pack Thái Sơn whole-field, đóng ZIP nộp kèm link + MD5 tại HOI_DAP này, rồi làm tiếp **TH11_B29_A–TH11_B31_A**.
+- Tiến độ đội: tổng hoàn chỉnh 835/848, Sao giữ 131/170 chờ pack TH11_B28_A. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
