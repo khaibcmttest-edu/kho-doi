@@ -5325,3 +5325,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Gió phụ tiếp đuôi phần Nắng: **LS11_B06–LS11_B07** đúng bài (B06 Thực hành Chủ đề 2 làm mới, B07 đúng nội dung bài 7; chuẩn 49 trường như mẫu Gió; Nắng chỉ làm B08–B09, không trùng). Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp JSON + pack LS11_B06–B07 (phụ đuôi phần Nắng, đúng mã) — trọn 2/2, ca 08:32 ngày 15/12/2026
+
+- JSON đã nộp vào GIO/hoi_gia_su_noi_tai/: LS11_B06 (Thực hành Chủ đề 2: Chủ nghĩa xã hội từ năm 1917 đến nay, làm mới) 15.409 byte MD5 367edbb31bee9e3621a9f8ad758582e1 commit 272b10a65ddde4797b9df86c92d25e8097dfa113; LS11_B07 (Bài 5: Quá trình xâm lược và cai trị của chủ nghĩa thực dân ở Đông Nam Á, đúng nội dung mã B07) 16.358 byte MD5 d7bd7824babf04e898883fb76d911c8b commit 9e37b217ba651f7a4ba1e4fec61f41d77d2639ff. Mỗi bài 49 trường, tóm tắt + mọi lời giải thích 80–90 từ, 6 phản xạ cân bằng đúng/sai.
+- Pack giọng Thái Sơn LS11_B06–B07 ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_LS11-B06-B07_1512.zip — 4.366.137 byte, MD5 331a7244d33cf0959fae9e0d9a543e15, commit 866148b565fa503ec6b132e12477cc57efa4d9e9. Pack từng bài: B06 586,21 s; B07 562,71 s.
+- Kiểm: manifest-lot 98 mục (49/bài, không khoá trùng giữa các bài), manifest tính lại đúng hàm app khớp 0 thiếu/thừa, chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 2 pack, MD5 từng file trong ZIP khớp MD5.txt, testzip sạch; tải raw về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ đuôi phần Nắng LS11_B06–B07: JSON 2/2 + pack 2/2 đã nộp, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 08:32 ngày 15/12/2026
