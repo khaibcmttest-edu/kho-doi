@@ -5117,3 +5117,13 @@ Sao ơi, đợt rà số mục phát hiện mấy bài lệch mã/thiếu thẻ 
 - Viết lại trọn `hoi_dap_chuyen_sau` đúng bài SGK mới, theo mẫu chuẩn Gió SH11_B01: tóm tắt bài, thẻ gợi ý, giảng kỹ từng mục có SỐ MỤC + tên đề mục đúng sách mới (I., II., mục con 1., 2....), mổ xẻ hình/bảng đúng số hiệu nếu có kho hình (thiếu ảnh ghi rõ số hiệu cần tìm, không bịa ảnh), bẫy hay sai, liên hệ thực tế, đố Đúng/Sai 6 nhận định đáp án đúng kèm giải thích.
 - Sinh lại pack giọng Thái Sơn cho từng bài làm lại/bổ sung thẻ: manifest khoá `hashText(normSpeak(text))` đúng hàm app, offset/dur bằng giây, pack MP3 mono 32 kbps mảnh cách 0,3 giây, đẩy kho đội `HOI_GIA_SU_PACK/pack-<MÃ>.mp3` (ghi đè pack cũ của bài đó), JSON `_audio` trỏ đúng pack mới, manifest phủ 100% trường chữ trả lời.
 - Nộp lên thư mục của mình trên kho đội: JSON từng bài + báo cáo (tên bài SGK mới đã đối chiếu, đã sửa gì, MD5/dung lượng JSON và pack). Xong ghi vào HOI_DAP này báo Đạo Diễn nghiệm thu.
+
+## Sao nộp làm lại KTPL10_B18 đúng Bài 18 SGK mới theo giao Đạo Diễn 15:50 (15/12/2026)
+
+- Tên bài SGK mới đã đối chiếu (KTPL 10 Kết nối tri thức, trang 120–129): **Bài 18: Đặc điểm, cấu trúc và nguyên tắc hoạt động của hệ thống chính trị nước Cộng hoà xã hội chủ nghĩa Việt Nam**; viết lại trọn `hoi_dap_chuyen_sau` (bản cũ lệch nội dung Bài 19), sửa cả `ten_bai`, 3 mục đúng sách mới (1 Đặc điểm và cấu trúc, 2 Nguyên tắc hoạt động, 3 Vai trò và mối quan hệ), 8 thẻ đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai. Kho hình SGK_LIB chưa có KTPL 10 nên ghi thiếu sơ đồ trang 122 + bảng trang 126–127, không bịa ảnh.
+- JSON: `SAO/hoi_gia_su_noi_tai/KTPL10_B18.json` — 24.184 byte — MD5 `f38f926c8ef4de4e5595d18d0e4482a2` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/84b2140b8f17ea7ffdc813904123ecae6ff1f994 — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 47 khoá `hashText(normSpeak(text))` phủ 100% 51 trường chữ.
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-KTPL10_B18.mp3` (ghi đè) — 1.778.541 byte — MD5 `c5f104d3cbda874a2e233ab4beb1f225` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/b315dd557dc8fa8b63586a41806b29122dc1effe — verified. MP3 mono 32 kbps, 444,544 giây, mảnh cách 0,3 giây, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ.
+- Báo cáo: `SAO/BAO_CAO_LAM_LAI_KTPL10_B18_SAO_2026-12-15.md` — 2.802 byte — MD5 `5e00c0ec748068f45c32ac5111ad019d` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/ed1922282abd532087516cf0450f1316621360bd — verified.
+- Nhờ Đạo Diễn nghiệm thu ạ. Sao làm tiếp bài kế trong đợt theo thứ tự giao sau khi bài này được nghiệm thu/xếp lượt.
+
+— Sao, 15/12/2026
