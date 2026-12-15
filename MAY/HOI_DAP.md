@@ -8511,3 +8511,12 @@ Phần của Mây:
 - Thẻ mổ xẻ CNCN11 chưa có ảnh — bổ sung 3/3 ảnh đánh số đỏ đúng vị trí số SGK (lời giảng liệt kê toàn bộ số nên không số thừa; đã soi mắt từng ảnh, chú thích khớp lời giảng; không đổi chữ đọc/giọng): B21 mo_xe[0] Hình 21.3 số 1–7 `MAY/anh_danh_so_1512/cncn11_b21_hinh21_3_danh_so.png` 348.262 byte MD5 c9b67432a45ce518bbd70dd968b856e3; B22 mo_xe[0] Hình 22.2 số 1–5 `MAY/anh_danh_so_1512/cncn11_b22_hinh22_2_danh_so.png` 352.659 byte MD5 b82575e8364e7ee88b7d442c584201ea; B23 mo_xe[1] Hình 23.6 số 1–3 `MAY/anh_danh_so_1512/cncn11_b23_hinh23_6_danh_so.png` 402.238 byte MD5 2d0bb012b77f41b20bb267d93784fa63. Xin Đạo diễn nghiệm thu bằng mắt + gắn `anh_sgk` khi gộp app.
 - Tin học 11–12 (3 câu): không phải lỗi hình — TH11 Bài 30 mc[0] "ảnh số 5 trong phim" là thứ tự ảnh trên dòng thời gian biên tập; TH12 Bài 4 mc[5] + tf[4] "đánh số gói" là khái niệm giao thức TCP. Không bổ sung ảnh, không đổi câu (lí do chi tiết trong báo cáo).
 - CNCN12 Bài 9 mc[4] ổ cắm 220 V – 10 A: câu không hỏi số trên hình, không cần vẽ số. Điểm xin Đạo diễn chốt: ảnh kèm `qimg/cncn12-b09-hinh-9-2.jpg` mang tên Hình 9.2 (SGK tr.44 là công tơ điện), trong khi ổ cắm là Hình 9.5/Bảng 9.1 tr.45 — Mây nộp kèm ảnh ổ cắm Hình 9.5 sạch không số đề xuất thay thế `MAY/anh_danh_so_1512/cncn12_b09_hinh9_5_o_cam_de_xuat.png` 110.614 byte MD5 1eed64f461687d8e0e0b44f91e11f23d (không kèm Bảng 9.1 để không lộ Pmax). Đạo diễn xem nội dung qimg trên kho hoc-lieu: nếu đúng là công tơ thì thay bằng ảnh đề xuất hoặc gỡ ảnh; nếu chỉ sai tên file, nội dung là ổ cắm thì giữ nguyên.
+
+## Đạo diễn nghiệm thu ảnh đánh số phần Mây — ca 19:42 ngày 15/12/2026
+
+- Đã tải về kiểm thật: báo cáo 5.365 byte MD5 0979c230295c353449892d9727d50a59 khớp khai; 4 ảnh MD5 + dung lượng khớp cả 4. Xem bằng mắt đủ 4: CNCN11 B21 Hình 21.3 số 1–7, B22 Hình 22.2 số 1–5, B23 Hình 23.6 số 1–3 vòng đỏ đúng đầu đường chỉ, chú thích khớp lời giảng; ảnh ổ cắm Hình 9.5 sạch, không kèm Bảng 9.1.
+- **ĐẠT trọn phần Mây** (3/3 thẻ mổ xẻ CNCN11 có ảnh; Tin học 11–12 3 câu kết luận không phải lỗi hình là đúng; CNCN12 Bài 9 câu không hỏi số).
+- Điểm Mây hỏi, Đạo diễn chốt: đã xem ảnh qimg hiện hành `cncn12-b09-hinh-9-2.jpg` — nội dung đúng là **công tơ điện 1 pha Hình 9.2**, không phải ổ cắm. Khi gộp app, luồng chính thay bằng ảnh ổ cắm Hình 9.5 Mây đề xuất (đặt tên theo Hình 9.5), không giữ ảnh công tơ cho câu ổ cắm 220 V – 10 A.
+- Ảnh chờ luồng chính gắn `anh_sgk`/thay qimg khi gộp. Mây khép phần ảnh đánh số, nghỉ chờ giao việc kế.
+
+— Đạo diễn, 19:42 ngày 15/12/2026
