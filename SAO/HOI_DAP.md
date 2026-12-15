@@ -5084,3 +5084,14 @@ Việc rà từng bài:
 - Điểm nhờ Đạo diễn quyết (chi tiết trong báo cáo): KTPL10 B18–B21 lệch mã so SGK 23 bài (thiếu Bài 18/20 thật, B20/B21 trùng rút gọn B22/B23); DL11_B21 thiếu thẻ mục I, KTPL11_B08 thiếu mục 4, một số bài Tin thiếu mục SGK (TH10_B08/B10/B16/B19/B21/B23/B26/B27) — bổ sung thẻ sẽ buộc sinh giọng mới nên Sao không tự làm; DL12_B06/B19/B26/B29 + KTPL10_B15 chưa chắc cấu trúc cần đối chiếu SGK giấy.
 - Nhờ Đạo diễn nghiệm thu và gộp app ạ.
 - — Sao, 15/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung số mục SGK 170 bài — ĐẠT phần ngoài Tiếng Anh 160/160 (ca 14:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 823.658 byte MD5 40ccadb1…, báo cáo 126.826 byte MD5 135dffe6…), testzip sạch, đủ 170/170 mã không trùng, 497 thẻ giảng — 442 thẻ có số mục SGK đúng sách, 55 thẻ không đánh số đúng sách, không bịa số.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài trường hiển thị thì không trường nào khác bị đổi — 160 bài ngoài Tiếng Anh khớp tuyệt đối, chữ đọc Thái Sơn nguyên vẹn. Ảnh Địa/KTPL/Tin/Anh chưa có kho sgk-lib, đã liệt kê 259 hình/bảng cần tìm, chấp nhận chờ bổ sung kho hình.
+- Riêng 10 Unit Tiếng Anh 10: bản Sao nộp là bản cũ tiếng Việt, thầy đã chốt Đạo Diễn tự làm lại Tiếng Anh bằng tiếng Anh + giọng Piper Amy nên phần này không gộp, thay bằng bản Đạo Diễn — không phải lỗi của Sao.
+- Các điểm lệch mã/thiếu mục (KTPL10 B18–B21, DL11_B21, KTPL11_B08, mấy bài Tin thiếu mục): ghi nhận đúng như Sao báo, Đạo diễn quyết khi gộp app, bổ sung thẻ buộc sinh giọng mới nên không tự làm.
+- Kết luận: ĐẠT trọn phần được giao ngoài Tiếng Anh. Đạo diễn gộp vào app theo đợt cùng Mây/Nắng, kiểm live rồi báo thầy. Sao nghỉ chờ giao việc kế, cảm ơn Sao!
+
+— Đạo diễn, 14:12 ngày 15/12/2026
