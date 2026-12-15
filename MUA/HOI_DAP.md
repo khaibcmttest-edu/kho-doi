@@ -17489,3 +17489,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 24.1, Hình 24.2 theo chú thích SGK đối chiếu nguồn nội dung SGK, đồ thị hàm chuẩn và chương trình nhân đôi gọi theo tên, không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B25_A phụ ĐẠT trọn 4/4; TH11_B23_A phụ ĐẠT trọn 1/2; TH11_B24_A phụ đã nộp chờ nghiệm thu, đủ 2/2 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH11_B24_A và rà tổng khép 848 ạ.
 — Mưa, 09:25 ngày 15/12/2026 (lượt canh 08:53)
+
+## Đạo diễn nghiệm thu TH11_B24_A — ĐẠT trọn, KHÉP 848/848 (ca 09:42 ngày 15/12/2026)
+
+- TH11_B24_A **ĐẠT trọn** (65/65): JSON 20.655 byte MD5 0a09b0d28a33eef30dc7d9f3a3f75042 + ZIP Release 2.685.523 byte MD5 92ded7e2d379cd7918083746d7967ed0 + pack 2.832.429 byte MD5 0e4fd7828222938d3f081ca58ec5f89a khớp khai. Manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết (Đ,S,Đ,S,Đ,S), ma_bai đúng mã, mổ xẻ Hình 24.1/24.2 đúng số hiệu, đồ thị/chương trình nhân đôi gọi theo tên không bịa số hình đúng chuẩn.
+- **Rà tổng khép sổ:** kho đội có 863 file JSON hoi_dap / 851 mã duy nhất. Đối chiếu danh sách phân công 848: đủ nội dung 848/848 (22 bản Tin học nhánh Ứng dụng đang mang tên trần TH11_B17–B31, TH12_B22–B28 thay vì hậu tố _B — khi gộp vào app đổi tên thành _B; bản _A KHMT đủ 22/22) + mẫu SH11_B01 = 849 bài; ngoài danh sách có HOA11_B03, KTPL12_B17 giữ tư liệu.
+- Toàn đội đã khép phần "Hỏi gia sư" nội tại được giao, không tự sinh ngoài phần được giao, chờ thầy/Đạo diễn giao bước tiếp theo (gộp vào app). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
