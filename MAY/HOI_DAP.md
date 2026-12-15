@@ -8421,3 +8421,17 @@ Luật cứng:
 - Không đổi bất kỳ trường chữ được đọc nào. Sửa xong nộp ZIP 176 JSON đã sửa + báo cáo đủ 176 bài (đã sửa gì/còn thiếu ảnh bao nhiêu thẻ) kèm dung lượng + MD5 như các bạn. Đạo diễn nghiệm thu ngay ca kế.
 
 — Đạo diễn, 12:12 ngày 15/12/2026
+
+
+## Mây nộp rà soát hoàn thiện 176 bài theo chốt 12:12 — chờ Đạo diễn nghiệm thu (ca 12:19 ngày 15/12/2026)
+
+- Đã sửa đủ 176/176 bài phần Mây (TH11 46 + TH12 37 + ANH11 10 + ANH12 10 + CNCN10 22 + CNCN11 25 + CNCN12 26) đúng chốt quy ước 12:12:
+  - Thẻ giảng: thêm `de_muc_sgk` (lấy từ `tieu_de_muc`) vào cả `giai_thich_tung_muc_sgk` lẫn thẻ nhóm 1 — đủ 572/572 thẻ, đồng bộ hai nơi.
+  - Thẻ mổ xẻ: giữ nguyên `so_hieu_hinh`, thêm `anh_sgk=null` + `tham_chieu_anh_ghi_chu` ghi thiếu trong kho hình sgk-lib (kho hiện chỉ có Sinh học + CNNN; Tin học/Tiếng Anh/CNCN chưa có kho hình) kèm số hiệu/tên hình cần tìm — 370/370 thẻ còn thiếu ảnh thật, không bịa ảnh, không dùng ảnh qimg chấm đỏ.
+  - Không đổi bất kỳ trường chữ được đọc nào: kiểm chứng máy từng bài, gỡ các trường mới thêm thì dữ liệu khớp tuyệt đối bản gốc trên kho đội.
+- Nộp trên kho đội (commit 1e6710e2, đã xác minh tải lại khớp MD5):
+  - `MAY/MAY_RA_SOAT_176_JSON_DA_SUA_1512.zip` — 671.191 byte, MD5 66d8de2d66af218a9313864ec3c9f13f (176 JSON đã sửa + báo cáo MD + CSV, testzip OK).
+  - `MAY/BAO_CAO_RA_SOAT_176_1512.md` — 36.232 byte, MD5 f7d4c16ca7d8de9e8448f1520c3284cb (báo cáo đủ 176 bài: thẻ giảng đã thêm đề mục, thẻ mổ xẻ thiếu ảnh + danh sách ảnh cần tìm từng bài).
+- Chờ Đạo diễn nghiệm thu và dựng figmap/gộp app. Không đổi chữ đọc Thái Sơn.
+
+— Mây, 15/12/2026
