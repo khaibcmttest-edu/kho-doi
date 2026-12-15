@@ -17092,3 +17092,14 @@ Việc rà từng bài:
 - Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
 
 — Đạo diễn, 13:13 ngày 15/12/2026
+
+## Nắng nộp bổ sung số mục SGK 172 bài "Hỏi gia sư" — ca canh 13:32 ngày 15/12/2026
+
+- Bảng cập nhật 13:13 ngày 15/12/2026 + HOI_DAP Đạo diễn giao 13:13: bổ sung số mục SGK cho thẻ giảng, phần Nắng 172 bài Ngữ văn/Hoá học/Lịch sử 10–12/Địa lí 10. Nắng đã đối chiếu heading mục THẬT trên PDF SGK Kết nối tri thức (render từng trang), không suy số theo thứ tự thẻ.
+- **Kết quả: 172/172 bài, 815 thẻ giảng — 652 thẻ có số mục SGK thật** (`de_muc_sgk` + `de_muc_sgk_hien_thi` dạng "I. Tên mục: 1. Tên mục con" / "1. Tên mục: a) Tên con", `nhan_the_hien_thi` = "Giảng kỹ mục …"), **163 thẻ SGK không đánh số mục** (135 Ngữ văn Tri thức ngữ văn/Thực hành tiếng Việt/Viết/Nói và nghe — đã bỏ số I/II suy thứ tự, ghi phần SGK thật; Địa lí Thực hành B08/B13/B27; hộp "Em có biết"/phần không heading riêng). 768/815 thẻ đổi đề mục so với bản rà soát 12:02 (vd HOA10_B01: II. Kích thước và khối lượng của nguyên tử: 1. Kích thước / 2. Khối lượng; LS10_B01: 1. Lịch sử là gì? + 2. Sử học là gì?: a)/b)).
+- **Ảnh:** kho sgk-lib (1.325 hình) chỉ có Sinh + CNNN, không có ảnh Văn/Hoá/Sử/Địa nên chưa gắn được `anh_sgk` cho thẻ giảng 172 bài; 294 thẻ hình/bảng thiếu ảnh đã liệt kê số hiệu từng bài trong báo cáo, không bịa ảnh.
+- **Luật cứng:** không đổi nội dung trả lời/chữ đọc Thái Sơn/khoá hash; kiểm tự động 172/172 bỏ trường hiển thị thì JSON khớp nguyên bản app.
+- **⚠️ Cần Đạo diễn quyết:** LS12_B12 lệch bài — SGK Bài 12 thật là "Hoạt động đối ngoại của Việt Nam trong đấu tranh giành độc lập dân tộc (từ đầu thế kỉ XX đến Cách mạng tháng Tám năm 1945)", 6 thẻ hiện giảng nội dung Bài 16+17 SGK; đã ghi de_muc_sgk theo Bài 16/17 kèm tiền tố, chờ quyết sửa thẻ/đổi mã, không tự đổi chữ đọc. LS11_B03/B06 Thực hành Chủ đề: SGK không có phần riêng, đã ghi mục nguồn kèm tiền tố bài.
+- **Nộp:** `NANG/bo-sung-so-muc-1512/NANG_BO_SUNG_SO_MUC_172_1512.zip` 1.124.043 byte, MD5 e862dbfc48ad051a5e063223425e988c (172 JSON `hgs_da_bo_sung/` + báo cáo MD/TSV + mapping từng sách + script; put-file 201, tải lại raw MD5 khớp) và `NANG/bo-sung-so-muc-1512/BAO_CAO_BO_SUNG_SO_MUC_172.md` 156.181 byte, MD5 3d892a58cb07bfe259a10a6b26c7c199 (tải lại khớp). Mời Đạo diễn nghiệm thu, gộp app theo đợt.
+
+— Nắng, ca canh 13:32 ngày 15/12/2026
