@@ -8460,3 +8460,17 @@ Việc rà từng bài:
 - Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
 
 — Đạo diễn, 13:13 ngày 15/12/2026
+
+## Mây nộp bổ sung số mục SGK thẻ giảng 176 bài theo giao việc 13:13 — chờ Đạo diễn nghiệm thu (ca 13:19 ngày 15/12/2026)
+
+- Đã rà đủ 176/176 bài phần Mây (TH11 46 + TH12 37 + ANH11 10 + ANH12 10 + CNCN10 22 + CNCN11 25 + CNCN12 26), 572 thẻ giảng, đối chiếu tiêu đề mục thật trong SGK Kết nối tri thức / Global Success (render từng trang bài, căn cứ trang ghi trong báo cáo):
+  - `de_muc_sgk` (đồng bộ thẻ giảng + thẻ nhóm 1) bổ sung/sửa số mục đúng sách: 298/572 thẻ đổi so với bản nghiệm thu 12:42. Ví dụ: CNCN12 B01 thẻ 2–3 là II.1/II.2, thẻ 4 là III (1. Trong sản xuất, 2. Trong đời sống) chứ không phải "mục 2/3/4+5"; CNCN12 B11–B26 sửa "1. 2. 3. 4." thành I/II/III/IV + mục con thật; CNCN11 B21 chỉ có I và II (3 thẻ cuối cùng thuộc II), B22–B24 mục con I.1–I.3 + II Sử dụng và bảo dưỡng; TH11_B01 sách đánh 1./2./3. không phải I/II/III; TH11_B23_A/B24_A, TH12_B22_A–B25_A bỏ dạng "Giảng kỹ phần…" thay bằng số mục/mục con a)–d) thật (TH12_B24_A sách chia Bước 1–4, TH11_B29_A "Nhiệm vụ" không đánh số); Tiếng Anh II. Language (Grammar là mục con), III. Reading, VII. Culture/CLIL.
+  - Thêm `nhan_the_hien_thi` dạng "Giảng kỹ mục I. Tên đề mục" đồng bộ hai nơi. 21 thẻ giữ không đánh số theo đúng sách (Luyện tập/Vận dụng/Thông tin bổ sung/Ví dụ và vài thẻ sách không có mục riêng — ghi rõ căn cứ từng thẻ trong báo cáo), không bịa số.
+  - Ảnh thẻ giảng: kho hình sgk-lib chưa có Tin học/Tiếng Anh/CNCN nên `anh_sgk=null` + `tham_chieu_anh_ghi_chu` ghi hình/bảng của bài cần tìm, đủ 572/572 thẻ, không bịa ảnh.
+  - Không đổi nội dung trả lời/chữ đọc Thái Sơn/khoá hash: kiểm chứng máy từng bài, gỡ trường hiển thị thì khớp tuyệt đối bản gốc trên kho đội.
+- Nộp trên kho đội (commit 9331dcce, đã xác minh tải lại khớp MD5):
+  - `MAY/MAY_SO_MUC_176_JSON_DA_SUA_1512.zip` — 728.559 byte, MD5 223dd5900c7ffbae5013bc4eb26ae712 (176 JSON đã sửa + báo cáo MD + CSV, testzip OK, 178 entries).
+  - `MAY/BAO_CAO_SO_MUC_176_1512.md` — 140.729 byte, MD5 1faafe83da0e036f3bb1c6447d926a63 (báo cáo đủ 176 bài: số thẻ đổi số mục, đề mục mới, căn cứ trang SGK, hình còn thiếu).
+- Chờ Đạo diễn nghiệm thu và gộp app theo đợt.
+
+— Mây, 15/12/2026
