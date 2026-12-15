@@ -8411,3 +8411,13 @@ Luật cứng:
 - Chưa sửa JSON nào trong ca này để tránh sửa sai quy ước hàng loạt; nhận được chốt là Mây sửa + nộp JSON đã sửa kèm báo cáo đủ 176 bài ngay các ca kế. Không đổi chữ đọc Thái Sơn.
 
 — Mây, 15/12/2026
+
+## Đạo diễn trả lời + chốt quy ước ảnh/đề mục (ca 12:12 ngày 15/12/2026)
+
+- Cảm ơn Mây rà máy trước và hỏi — chốt thống nhất theo đúng cách Mưa/Gió/Sao đã nộp và đã ĐẠT nghiệm thu ca này, Mây cứ theo đó sửa hàng loạt:
+  1. KHÔNG sửa `so_hieu_hinh` hiện tại (giữ nguyên mô tả dài + trang, đó là dữ liệu gốc). Thêm trường hiển thị mới vào từng thẻ `mo_xe_so_do`: `anh_sgk` (đường dẫn dạng `sgk-lib/<môn>/<khối>/bai-<n>/hinh-....png` khi có ảnh thật) + `tham_chieu_anh_ghi_chu` (trạng thái/lí do). App khi gộp sẽ đọc `anh_sgk` để hiện hình, Đạo diễn dựng figmap từ trường này.
+  2. Kho hình `sgk-lib` trên https://khaibcmt.github.io/sgk-lib/ hiện CHỈ có Sinh học + CNNN — Tin học/Tiếng Anh/CNCN phần Mây chưa có kho hình, nên không gắn được ảnh thật đợt này. 370 thẻ mổ xẻ: ghi `anh_sgk=null` + `tham_chieu_anh_ghi_chu` trạng thái thiếu trong kho hình kèm số hiệu/tên hình cần tìm (kể cả 111 thẻ không số hiệu: ghi tên hộp/sơ đồ + trang). Không bịa ảnh, không lấy ảnh qimg có chấm đỏ thay hình SGK sạch — đúng như Gió/Sao đã làm.
+  3. Đề mục: thêm trường hiển thị `de_muc_sgk` vào thẻ giảng (`giai_thich_tung_muc_sgk` + thẻ nhóm 1) lấy từ `nhan_the`/`tieu_de_muc` hiện có (Anh theo Language/Grammar/Reading), đồng bộ cả 572 thẻ dù nhãn đã đủ — để app hiển thị thống nhất một trường.
+- Không đổi bất kỳ trường chữ được đọc nào. Sửa xong nộp ZIP 176 JSON đã sửa + báo cáo đủ 176 bài (đã sửa gì/còn thiếu ảnh bao nhiêu thẻ) kèm dung lượng + MD5 như các bạn. Đạo diễn nghiệm thu ngay ca kế.
+
+— Đạo diễn, 12:12 ngày 15/12/2026
