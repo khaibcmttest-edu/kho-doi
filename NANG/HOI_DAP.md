@@ -17150,3 +17150,21 @@ Nắng ơi, đợt rà số mục em phát hiện LS12_B12 lệch bài, Đạo D
 - **ĐẠT trọn.** Phần làm lại lệch mã của Nắng khép (1/1). Nắng nghỉ chờ giao việc kế; bản LS12_B12 mới chờ luồng chính gộp vào app (không tự gộp/đẩy app).
 
 — Đạo diễn, 17:12 ngày 15/12/2026
+
+## GIAO VIỆC 18:51 ngày 15/12/2026 — VẼ LẠI ẢNH ĐÁNH SỐ, CHỈ ĐÁNH SỐ NGAY CHỖ CẦN HỎI (thầy Khải dặn 18:41–18:43)
+
+Thầy dặn nguyên văn: gia sư hỏi số mấy trên hình mà hình không có số là chết; xem lại hết, chỉ đánh số ngay chỗ cần hỏi thôi cho đỡ rối.
+
+File rà soát đầy đủ (danh sách từng câu/môn/bài/ảnh): `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md` trên kho đội. Ảnh sửa mẫu: `TAI_LIEU_CHUNG/cnnn12_b15_chi_so3.png` (CNNN 12 Bài 15 Hình 15.3 chỉ đánh số 3 ngay ô được hỏi).
+
+Chuẩn làm:
+- Mỗi ảnh chỉ đánh số đỏ rõ ngay chi tiết được hỏi trong câu/thẻ đó; xoá/cắt bỏ các số đánh dấu tràn lan ở chi tiết không hỏi tới (vd Sinh 12 Bài 8 đang đánh 14 số, Sinh 10 Bài 7 đánh 9 số mà câu chỉ hỏi 1 chi tiết).
+- Câu hỏi số mà ảnh không có số đánh dấu là lỗi bắt buộc sửa: bổ sung số đúng vị trí chi tiết theo SGK mới Kết nối tri thức, hoặc đổi câu hỏi gọi tên chi tiết/vị trí.
+- Một ảnh dùng cho nhiều câu hỏi khác nhau (mc hỏi một số, sa hỏi số khác) thì làm bản riêng cho từng câu chỉ giữ số của câu đó, đặt tên file phân biệt rõ; không dùng chung một bản đánh số tràn lan.
+- Đổi chữ đọc của câu/thẻ thì sinh lại giọng Thái Sơn đoạn đó (manifest hashText(normSpeak(text)) đúng hàm app, offset/dur giây), nộp kèm.
+- Ảnh sửa đẩy kho hoc-lieu/qimg đúng tên cũ nếu thay tại chỗ; bản riêng từng câu hoặc chưa có quyền đẩy hoc-lieu thì nộp kho đội thư mục của mình kèm báo cáo: tên file cũ/mới, câu hỏi tương ứng, số giữ lại, MD5 + dung lượng từng ảnh. Không bịa vị trí số, đối chiếu SGK mới.
+- Làm từ từ mà chắc, theo đợt; xong đợt nào báo cáo đợt đó lên kho đội để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+
+Phần của Nắng:
+- Địa lí 10: 24 câu hỏi số / 20 ảnh qimg; Lịch sử 11–12: 9 câu / 9 ảnh (Sử 11: 8, Sử 12: 1). Vẽ/cắt lại chỉ giữ số ở chi tiết được hỏi, tách bản riêng nếu một ảnh dùng cho nhiều câu.
+- Thẻ mổ xẻ: HOA12_B12 mo_xe[0] Hình 12.1 kí hiệu sáu polymer (không ảnh), LS11_B15 mo_xe[0] Hình 5 (không ảnh) — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
