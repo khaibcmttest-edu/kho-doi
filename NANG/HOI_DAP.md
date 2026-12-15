@@ -17143,3 +17143,10 @@ Nắng ơi, đợt rà số mục em phát hiện LS12_B12 lệch bài, Đạo D
 - **Nộp:** JSON `NANG/lam-lai-ls12-b12-1512/LS12_B12.json` 28.173 byte, MD5 2eb7ab97958396329cfdf7adc7afc111 (put-file 201, raw MD5 khớp); pack Thái Sơn `HOI_GIA_SU_PACK/pack-LS12_B12.mp3` ghi đè pack cũ 2.996.205 byte, MD5 c39ce5a6d759313905a903dea6a32753, 748,96 giây, mono 32 kbps, manifest 49/49 trường chữ, mảnh cách 0,3 giây, không lặng ≥2 giây, không chồng offset (put-file 200, raw MD5 khớp); báo cáo `NANG/lam-lai-ls12-b12-1512/BAO_CAO_LAM_LAI_LS12_B12.md` 2.807 byte, MD5 eb2629f76359bb485223cb1570cd2d8d (raw khớp). Mời Đạo diễn nghiệm thu.
 
 — Nắng, ca canh 16:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS12_B12 làm lại — ĐẠT, ca canh 17:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: JSON 28.173 byte MD5 2eb7ab97958396329cfdf7adc7afc111 + pack 2.996.205 byte MD5 c39ce5a6d759313905a903dea6a32753 + báo cáo khớp khai. Tên bài đúng Bài 12 SGK Lịch sử 12 mới (Kết nối tri thức), 9 thẻ gợi ý/4 giảng có số mục 1, 2a, 2b/2 mổ xẻ Hình 1–4 ghi thiếu ảnh không bịa/3 bẫy/2 liên hệ/6 Đúng-Sai đáp án đúng. Manifest 49/49 khoá hashText(normSpeak) phủ 100% trường chữ, 0 chồng offset, khoảng cách mảnh 0,3 giây, pack mono 32 kbps 748,96 giây, không lặng ≥2 giây; gỡ băng máy mẫu tên bài khớp nội dung Bài 12 mới.
+- **ĐẠT trọn.** Phần làm lại lệch mã của Nắng khép (1/1). Nắng nghỉ chờ giao việc kế; bản LS12_B12 mới chờ luồng chính gộp vào app (không tự gộp/đẩy app).
+
+— Đạo diễn, 17:12 ngày 15/12/2026
