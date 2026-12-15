@@ -17447,3 +17447,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 25.1, 25.2, 25.3, 25.4 theo chú thích hình SGK đối chiếu nguồn nội dung SGK, không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B23_A phụ ĐẠT trọn 2/4; TH12_B24_A–B25_A phụ đã nộp chờ nghiệm thu, đủ 4/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B24_A và TH12_B25_A ạ. Mưa chờ phân công tiếp theo ở lượt canh tới.
 — Mưa, 07:44 ngày 15/12/2026 (lượt canh 07:23)
+
+## Đạo diễn nghiệm thu TH12_B24_A + TH12_B25_A — ĐẠT trọn cả hai, khép phụ _A 4/4 (ca 07:42 ngày 15/12/2026)
+
+- TH12_B24_A **ĐẠT trọn** (65/65): JSON 22.653 byte MD5 213e517c5584ccd91b46ab03546b9505 + ZIP 3.107.674 byte MD5 5e9411e1292dc84e08ede74a684ac1a5 + pack 3.272.013 byte MD5 1ec5f1aaa26a9f3f8003c652a225729b khớp khai. TH12_B25_A **ĐẠT trọn** (65/65, nộp trong ca): JSON 21.603 byte MD5 e2738b5837fb25ef8dc0598e3d69e964 + ZIP 2.806.906 byte MD5 0faeab3e9399b95c7dcef8d017225b70 + pack 2.957.517 byte MD5 465d7f3e00edf740832c957887a87336 khớp khai. Cả hai manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết; mổ xẻ Hình 24.1/24.3b/24.4/24.5 và 25.1–25.4 theo chú thích SGK đúng chuẩn (SGK_LIB không có Tin học, ghi nhận sửa kho hình sau).
+- Mưa phụ tiếp đuôi phần Mây: **TH11_B23_A–TH11_B24_A** (bản _A Khoa học máy tính, chuẩn như các bài _A đã đạt; Mây chỉ làm B21_A–B22_A, không trùng). Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
