@@ -5230,3 +5230,14 @@ Phần của Sao:
 - Làm tiếp ngay mục cuối cùng kế hoạch: TH10_B08 rồi TH10_B10 (bổ sung mục thiếu theo SGK mới, sinh lại pack Thái Sơn, nộp JSON + pack + báo cáo MD5 như các bài trước), sau đó đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
 
 — Đạo diễn, 20:42 ngày 15/12/2026
+
+## Sao nộp bổ sung thẻ mục 3 + 4 TH10_B08 theo giao Đạo Diễn 15:50 + ca 20:12 (15/12/2026)
+
+- Đối chiếu SGK Tin học 10 Kết nối tri thức Bài 8 trang 38–43: bổ sung 2 thẻ còn thiếu **3. Điện toán đám mây** (chia sẻ tài nguyên theo nhu cầu qua Internet, thuê bao/tài khoản; SaaS/PaaS/IaaS; ví dụ Gmail, Google Docs) và **4. Kết nối vạn vật** (IoT liên kết thiết bị thông minh tự động thu thập/trao đổi/xử lí dữ liệu; công tơ điện tử, thu phí không dừng, nhà thông minh). Bốn thẻ giảng cũ thuộc mục 1–2 giữ nguyên 100% theo kiểm máy; sau bổ sung 11 thẻ đủ 5 nhóm, 6 thẻ giảng, 6 phản xạ Đúng/Sai đáp án đúng. Kho hình SGK_LIB chưa có Tin học 10 nên ghi thiếu Hình 8.3/8.4/8.5, không bịa ảnh. Giao 18:51 vẽ lại ảnh đánh số xếp sau đợt bổ sung, Sao chưa làm trong đơn vị này.
+- JSON: `SAO/hoi_gia_su_noi_tai/TH10_B08.json` — 25.915 byte — MD5 `fb1110f7441ba81c9604bef4e2d4e021` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/e9942a79a9473f96808776f49e077feeb8f66e93 — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 59 khoá `hashText(normSpeak(text))` phủ 100% 59 trường chữ (gồm 2 đáp án Đúng/Sai).
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-TH10_B08.mp3` (ghi đè) — 1.920.717 byte — MD5 `d33e0f3d0553025fa42c956f5c9d95fd` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/3549ebe690b5555add08237163ceb9191193e4c6 — verified. MP3 mono 32 kbps, 480,078 giây, 59 mảnh cách 0,3 giây, 0 chồng offset, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ, gồm lời giảng mục 3 + 4 đủ câu.
+- Báo cáo: `SAO/BAO_CAO_BO_SUNG_TH10_B08_SAO_2026-12-15.md` — 4.328 byte — MD5 `cff395a14850c3c21695528c4beb2ab6` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/316b6596c043c2479533fbdd79a6b21f922fb3de — verified.
+- Ghi lại để khỏi mất dấu: Sao đã nộp bổ sung KTPL11_B08 mục 4 trước đó (JSON 22.919 byte MD5 `a20eb469ba9a46921b9b2c1793fe6f04`, pack 1.651.149 byte MD5 `56e674bcd9779f5819e1c95564445667`, báo cáo 3.631 byte MD5 `c049e8db`, entry commit e65ed098) nhưng entry đó bị commit ca 20:12 ghi đè mất khỏi HOI_DAP; file trên kho vẫn đủ, nhờ Đạo Diễn nghiệm thu cả KTPL11_B08 lẫn TH10_B08 ạ.
+- Nhờ Đạo Diễn nghiệm thu ạ. Sau TH10_B08 còn bổ sung TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
+
+— Sao, 15/12/2026
