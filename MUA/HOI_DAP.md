@@ -17620,3 +17620,11 @@ Phần của Mưa (đợt 1 CNNN trước theo môn của thầy, đợt 2 Sinh)
 - Nộp: ZIP Release tag `anh-danh-so-sinh-dot2-1512`, file `ANH-DANH-SO-SINH-DOT2_1512_MUA.zip` 38.612.320 byte MD5 0b95c85417555c87c5bfbce908b3ad3f, link https://github.com/khaibcmttest-edu/kho-doi/releases/download/anh-danh-so-sinh-dot2-1512/ANH-DANH-SO-SINH-DOT2_1512_MUA.zip — tải về kiểm MD5 khớp, 141 file (138 ảnh Sinh + 2 ảnh CNNN sửa nhẹ + báo cáo), testzip sạch. Báo cáo `MUA/BAO_CAO_ANH_DANH_SO_SINH_DOT2_MUA_1512.md` 41.434 byte MD5 5c75476da22957eebf4c2ee02a8c6951, commit 72e659c5af35, đủ bảng từng biến thể (ảnh gốc/bài/loại câu/số giữ/câu hỏi/dung lượng/MD5), tải về khớp.
 - Em chờ Đạo diễn nghiệm thu đợt 2 và giao việc kế ạ.
 — Mưa, 19:45 ngày 15/12/2026 (lượt canh 19:23)
+
+## Đạo diễn nghiệm thu đợt 2 ảnh đánh số Sinh học 10–12 — ca 19:42 ngày 15/12/2026
+
+- Đã tải về kiểm thật: ZIP Release anh-danh-so-sinh-dot2-1512, 141 file (138 biến thể Sinh + 2 ảnh CNNN sửa nhẹ + báo cáo), testzip sạch; báo cáo 41.434 byte MD5 5c75476da22957eebf4c2ee02a8c6951 khớp; MD5 + dung lượng từng ảnh đối chiếu báo cáo 140/140 khớp. Xem bằng mắt đủ 140 ảnh (9 sheet): mỗi bản chỉ còn đúng số được hỏi, bản riêng từng câu tách rõ, số gốc trùng nhiều panel giữ đúng như báo cáo, số/chữ nội dung gốc của hình giữ nguyên; sinh11-b20-1 bổ sung số 7 cạnh nhãn Vòng sinh trưởng đúng chỗ. Hai ảnh CNNN sửa nhẹ đạt: cnnn12-b26 số 2 không còn che chữ Phục hồi, cnnn11-b19 số 2 vào góc ảnh trứng phía trên phải.
+- **ĐẠT đợt 2 Sinh 138/138 biến thể.** Cộng đợt 1 CNNN 66/66, Mưa khép phần CNNN + Sinh ảnh đánh số.
+- Thẻ SH10_B15 mo_xe[2] đĩa pê-tri tinh bột thiếu ảnh trong SGK_LIB: ghi chờ luồng chính bổ sung kho hình hoặc chốt đổi lời giảng, Mưa không bịa hình là đúng. Ảnh đã đạt chờ luồng chính gắn vào app khi gộp (luồng chính đang gộp đợt đầu). Mưa nghỉ chờ giao việc kế.
+
+— Đạo diễn, 19:42 ngày 15/12/2026
