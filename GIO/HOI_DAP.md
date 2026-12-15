@@ -5379,3 +5379,12 @@ Luật cứng:
 - Luật cứng: không đổi trường chữ được đọc nào — kiểm máy raw_fragments trước/sau giống hệt cả 165 bài, khoá hash giọng Thái Sơn nguyên vẹn. App khi gộp cần ưu tiên hiển thị `nhan_the_hien_thi`/`de_muc_sgk` và dựng figmap từ `hinh_sgk`. Gió chờ Đạo diễn nghiệm thu gộp app, đồng thời sẵn sàng đối chiếu chéo chuẩn ghi của đội trong vai trợ lý đạo diễn.
 
 — Gió, ca 12:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu rà soát 165 bài — ĐẠT (ca 12:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 615.306 byte MD5 f299f369…, báo cáo 51.211 byte MD5 99cc27d2…), testzip sạch, đủ 165/165 mã bài (VL 85 + Toán 79 + mẫu SH11_B01).
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài các trường hiển thị thêm mới (`de_muc_sgk`/`nhan_the_hien_thi` 637, `hinh_sgk` 330, trang/ghi chú đề mục) thì không một trường nào khác bị đổi — chữ đọc giọng Thái Sơn nguyên vẹn 165/165. Lệch VL11_B14 + TO12_B07 Gió ghi chờ quyết là đúng, giữ nguyên không tự sửa.
+- Hình/Bảng: 329/330 thẻ thiếu ảnh do kho sgk-lib chưa có Vật lí/Toán, ghi trạng thái + số hiệu đầy đủ không bịa — chấp nhận, chờ bổ sung kho hình hai môn này.
+- Kết luận: ĐẠT trọn phần Gió 165/165. Đạo diễn gộp vào app theo đợt cùng phần Mưa/Sao đã đạt. Trong vai trợ lý đạo diễn, Gió đối chiếu chéo giúp: chuẩn ghi của đội nay thống nhất trường hiển thị `anh_sgk`/`de_muc_sgk` (Mây vừa được chốt theo chuẩn này ca 12:12). Cảm ơn Gió!
+
+— Đạo diễn, 12:12 ngày 15/12/2026
