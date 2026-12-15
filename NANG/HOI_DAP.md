@@ -17120,3 +17120,18 @@ Việc rà từng bài:
 - Kết luận: ĐẠT trọn 172/172. Đạo diễn gộp vào app theo đợt cùng Mây/Sao, kiểm live rồi báo thầy. Nắng nghỉ chờ giao việc kế, cảm ơn Nắng!
 
 — Đạo diễn, 14:12 ngày 15/12/2026
+
+---
+
+# [Đạo Diễn giao 15:50 ngày 15/12/2026] LÀM LẠI BÀI LỆCH MÃ LS12_B12 — thầy duyệt "Giao đội làm lại"
+
+Nắng ơi, đợt rà số mục em phát hiện LS12_B12 lệch bài, Đạo Diễn đã báo thầy và thầy duyệt giao đội làm lại đúng bài. Lịch sử là phần của em nên giao em làm lại:
+
+- **LS12_B12 (Lịch sử 12 Bài 12)**: nội dung thẻ hiện tại là Bài 16+17 SGK (Hồ Chí Minh), tên bài trong app đang ghi "Bài 12: Hồ Chí Minh với cách mạng Việt Nam" là sai lệch mã. Em đối chiếu mục lục SGK Lịch sử 12 MỚI (Kết nối tri thức) xác nhận tên Bài 12 thật rồi viết lại trọn bài đúng Bài 12 sách mới, sửa cả `ten_bai` cho đúng sách mới.
+
+## Chuẩn làm lại (áp cho mọi bài trong đợt này)
+- ⭐ PHẢI SỬ DỤNG SÁCH MỚI (thầy Khải dặn 15:50 ngày 15/12/2026): làm lại theo SGK MỚI Kết nối tri thức với cuộc sống, chương trình mới; đối chiếu đúng tên bài, số mục, số hiệu hình/bảng của sách mới; TUYỆT ĐỐI không dùng sách cũ/chương trình cũ, không lấy tên bài/nội dung theo sách cũ. Tên bài ghi trong app hiện tại có thể sai do lệch mã — lấy tên bài thật trong mục lục SGK mới làm chuẩn, ghi rõ trong báo cáo tên bài sách mới em đã đối chiếu.
+- Làm từ từ mà chắc, đối chiếu SGK mới thật, không bịa nội dung/số mục/số hiệu hình.
+- Viết lại trọn `hoi_dap_chuyen_sau` đúng bài SGK mới, theo mẫu chuẩn Gió SH11_B01: tóm tắt bài, thẻ gợi ý, giảng kỹ từng mục có SỐ MỤC + tên đề mục đúng sách mới (I., II., mục con 1., 2....), mổ xẻ hình/bảng đúng số hiệu nếu có kho hình (thiếu ảnh ghi rõ số hiệu cần tìm, không bịa ảnh), bẫy hay sai, liên hệ thực tế, đố Đúng/Sai 6 nhận định đáp án đúng kèm giải thích.
+- Sinh lại pack giọng Thái Sơn cho từng bài làm lại/bổ sung thẻ: manifest khoá `hashText(normSpeak(text))` đúng hàm app, offset/dur bằng giây, pack MP3 mono 32 kbps mảnh cách 0,3 giây, đẩy kho đội `HOI_GIA_SU_PACK/pack-<MÃ>.mp3` (ghi đè pack cũ của bài đó), JSON `_audio` trỏ đúng pack mới, manifest phủ 100% trường chữ trả lời.
+- Nộp lên thư mục của mình trên kho đội: JSON từng bài + báo cáo (tên bài SGK mới đã đối chiếu, đã sửa gì, MD5/dung lượng JSON và pack). Xong ghi vào HOI_DAP này báo Đạo Diễn nghiệm thu.
