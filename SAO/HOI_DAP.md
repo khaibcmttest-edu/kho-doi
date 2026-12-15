@@ -5168,3 +5168,21 @@ Sao ơi, đợt rà số mục phát hiện mấy bài lệch mã/thiếu thẻ 
 - **ĐẠT trọn (3/7 mục đợt làm lại 15:50).** Sao làm tiếp ngay bài kế theo thứ tự đã giao: **KTPL10_B21** đúng Bài 21 SGK mới, cùng chuẩn giao 15:50 (sách mới, số mục, pack Thái Sơn phủ 100%, nộp JSON + báo cáo MD5/dung lượng, ghi HOI_DAP báo nghiệm thu). Sau B21 còn bổ sung DL11_B21/KTPL11_B08/TH10_B08/TH10_B10. Bản B18/B19/B20 chờ luồng chính gộp vào app.
 
 — Đạo diễn, 18:42 ngày 15/12/2026
+
+## GIAO VIỆC 18:51 ngày 15/12/2026 — VẼ LẠI ẢNH ĐÁNH SỐ, CHỈ ĐÁNH SỐ NGAY CHỖ CẦN HỎI (thầy Khải dặn 18:41–18:43)
+
+Thầy dặn nguyên văn: gia sư hỏi số mấy trên hình mà hình không có số là chết; xem lại hết, chỉ đánh số ngay chỗ cần hỏi thôi cho đỡ rối.
+
+File rà soát đầy đủ (danh sách từng câu/môn/bài/ảnh): `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md` trên kho đội. Ảnh sửa mẫu: `TAI_LIEU_CHUNG/cnnn12_b15_chi_so3.png` (CNNN 12 Bài 15 Hình 15.3 chỉ đánh số 3 ngay ô được hỏi).
+
+Chuẩn làm:
+- Mỗi ảnh chỉ đánh số đỏ rõ ngay chi tiết được hỏi trong câu/thẻ đó; xoá/cắt bỏ các số đánh dấu tràn lan ở chi tiết không hỏi tới (vd Sinh 12 Bài 8 đang đánh 14 số, Sinh 10 Bài 7 đánh 9 số mà câu chỉ hỏi 1 chi tiết).
+- Câu hỏi số mà ảnh không có số đánh dấu là lỗi bắt buộc sửa: bổ sung số đúng vị trí chi tiết theo SGK mới Kết nối tri thức, hoặc đổi câu hỏi gọi tên chi tiết/vị trí.
+- Một ảnh dùng cho nhiều câu hỏi khác nhau (mc hỏi một số, sa hỏi số khác) thì làm bản riêng cho từng câu chỉ giữ số của câu đó, đặt tên file phân biệt rõ; không dùng chung một bản đánh số tràn lan.
+- Đổi chữ đọc của câu/thẻ thì sinh lại giọng Thái Sơn đoạn đó (manifest hashText(normSpeak(text)) đúng hàm app, offset/dur giây), nộp kèm.
+- Ảnh sửa đẩy kho hoc-lieu/qimg đúng tên cũ nếu thay tại chỗ; bản riêng từng câu hoặc chưa có quyền đẩy hoc-lieu thì nộp kho đội thư mục của mình kèm báo cáo: tên file cũ/mới, câu hỏi tương ứng, số giữ lại, MD5 + dung lượng từng ảnh. Không bịa vị trí số, đối chiếu SGK mới.
+- Làm từ từ mà chắc, theo đợt; xong đợt nào báo cáo đợt đó lên kho đội để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+
+Phần của Sao:
+- Địa lí 11–12: 21 câu hỏi số (Địa 11: 19 câu/19 ảnh, Địa 12: 2 câu chưa kèm ảnh); Kinh tế và Pháp luật 10–12: 13 câu / 13 ảnh (KTPL10: 7, KTPL11: 1, KTPL12: 5). Vẽ/cắt lại chỉ giữ số ở chi tiết được hỏi; 2 câu Địa 12 chưa có ảnh thì bổ sung ảnh đánh số chỗ hỏi hoặc đổi câu hỏi + sinh lại giọng.
+- Tin học 10 không có câu hỏi số trên hình trong rà soát này.
