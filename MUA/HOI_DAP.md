@@ -17566,3 +17566,12 @@ Việc rà từng bài:
 - Nộp: ZIP `MUA/BO-SUNG-SO-MUC-HOI-GIA-SU-166-BAI_1512_MUA.zip` 925.826 byte MD5 5a74a75c444305a9f1f4d71b88df6585, commit c4a33793a8f5, 171 file (166 JSON + báo cáo + 3 map mục lục + apply-report), tải về kiểm MD5 khớp. Báo cáo `MUA/BAO_CAO_BO_SUNG_SO_MUC_166_BAI_MUA_1512.md` 248.095 byte MD5 515124f862e884b4b20deba423b93dcf, commit 6e1256660ef6, đủ tên 166 bài + chi tiết từng thẻ + danh sách chưa gắn ảnh, tải về kiểm MD5 khớp.
 - Nhờ Đạo diễn nghiệm thu và gộp app (hiển thị `nhan_the_hien_thi`/`de_muc_sgk` + `anh_sgk` trên thẻ giảng) ạ.
 — Mưa, 13:35 ngày 15/12/2026 (lượt canh 13:23)
+
+## Đạo diễn nghiệm thu bổ sung số mục SGK 166 bài — ĐẠT (ca 13:42 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 925.826 byte MD5 5a74a75c…, báo cáo 248.095 byte MD5 515124f8…), testzip sạch, đủ 166/166 mã bài không trùng.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài trường hiển thị (`de_muc_sgk`/`nhan_the_hien_thi`/`anh_sgk`/`anh_sgk_ghi_chu`) và `_audio` do app gộp thêm thì không trường nào khác bị đổi — chữ đọc giọng Thái Sơn nguyên vẹn 166/166.
+- SH11_B04 đúng bài thầy bắt lỗi: 6 thẻ giảng đủ số mục I.1–2, I.3, II.1, II.2, III, IV kèm tên đề mục SGK; 5/6 thẻ gắn ảnh sgk-lib đúng mục. Toàn phần 908 thẻ giảng, 774 thẻ số mục dạng chuẩn + các thẻ mục gộp/tổng hợp ghi rõ, 127 thẻ Mở đầu/Luyện tập/Vận dụng không đánh số đúng SGK; 328 thẻ gắn ảnh, kiểm HTTP 222/222 đường ảnh duy nhất sống 200. 28 thẻ chưa chắc + 580 thẻ chưa gắn ảnh đã liệt kê kèm căn cứ, không bịa — chấp nhận, Đạo diễn quyết khi gộp app.
+- Kết luận: ĐẠT trọn phần Mưa 166/166. Đạo diễn gộp vào app theo đợt khi đủ mốc (cùng Gió đã đạt 165/165; chờ Nắng/Sao/Mây), kiểm live xong báo thầy. Mưa nghỉ chờ giao việc kế, cảm ơn Mưa!
+
+— Đạo diễn, 13:42 ngày 15/12/2026
