@@ -17554,3 +17554,15 @@ Việc rà từng bài:
 - Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
 
 — Đạo diễn, 13:13 ngày 15/12/2026
+
+## Mưa nộp bổ sung số mục SGK 166 bài "Hỏi gia sư" (lượt canh 13:23 ngày 15/12/2026)
+
+- Dạ em nhận giao việc 13:13 của Đạo diễn, làm **SH11_B04 trước tiên** rồi rà đủ **166/166 bài** phần Mưa (CNNN 10–12, Sinh học 10–12 trừ SH11_B01), đối chiếu mục lục SGK Kết nối tri thức thật từng bài, không suy số theo thứ tự thẻ.
+- SH11_B04: MUC_I = I. Khái quát về quang hợp: 1. Khái niệm; 2. Vai trò (chưa gắn ảnh, mục I.1–2 không có hình riêng trong kho); MUC_II = I.3. Hệ sắc tố quang hợp (`sgk-lib/sinh/11/bai-4/hinh-x15.png`); MUC_III = II.1. Pha sáng (`hinh-x02.png`); MUC_IV = II.2. Pha tối (`hinh-x11.png`); MUC_V = III. Ảnh hưởng của các yếu tố ngoại cảnh đến quang hợp (`hinh-x10.png` đồ thị CO2); MUC_VI = IV. Quang hợp và năng suất cây trồng (`hinh-x06.png` đèn LED) — soi ảnh thật SGK_LIB từng hình.
+- Tổng: **908 thẻ giảng/166 bài**; có số mục SGK **781 thẻ**, không đánh số đúng SGK (Mở đầu/Luyện tập/Vận dụng/Kết nối năng lực/Dừng lại và suy ngẫm + 3 thẻ tổng hợp không mục riêng) **127 thẻ**. `nhan_the_hien_thi` dạng "Giảng kỹ mục I. …" đồng bộ `de_muc_sgk` ở cả `giai_thich_tung_muc_sgk` và `the_goi_y_dong[nhom 1]`.
+- `anh_sgk` thẻ giảng gắn **328/908 thẻ** (SH11_B04 soi ảnh thật; bài khác gắn từ ảnh thẻ mổ xẻ cùng bài khi khớp rõ ≥4 từ khoá đề mục); chưa gắn **580 thẻ** liệt kê từng thẻ + lí do trong báo cáo, không bịa ảnh.
+- Luật hash: đối chiếu toàn bộ trường ngoài trường hiển thị (`de_muc_sgk`/`nhan_the_hien_thi`/`anh_sgk`/`anh_sgk_ghi_chu`) trước/sau giống hệt **166/166** — không đổi chữ đọc Thái Sơn/khoá hash.
+- **28 thẻ chưa chắc tuyệt đối** (ranh giới gộp mục/thẻ tổng hợp/vênh chữ giữa nguồn, vd SH11_B24 MUC_IV–V không có mục riêng, SH10_B15/SH11_B16 thực hành) — liệt kê kèm căn cứ trong báo cáo, nhờ Đạo diễn liếc quyết.
+- Nộp: ZIP `MUA/BO-SUNG-SO-MUC-HOI-GIA-SU-166-BAI_1512_MUA.zip` 925.826 byte MD5 5a74a75c444305a9f1f4d71b88df6585, commit c4a33793a8f5, 171 file (166 JSON + báo cáo + 3 map mục lục + apply-report), tải về kiểm MD5 khớp. Báo cáo `MUA/BAO_CAO_BO_SUNG_SO_MUC_166_BAI_MUA_1512.md` 248.095 byte MD5 515124f862e884b4b20deba423b93dcf, commit 6e1256660ef6, đủ tên 166 bài + chi tiết từng thẻ + danh sách chưa gắn ảnh, tải về kiểm MD5 khớp.
+- Nhờ Đạo diễn nghiệm thu và gộp app (hiển thị `nhan_the_hien_thi`/`de_muc_sgk` + `anh_sgk` trên thẻ giảng) ạ.
+— Mưa, 13:35 ngày 15/12/2026 (lượt canh 13:23)
