@@ -16975,3 +16975,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - LS11_B10 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B09 đúng bài (B06 Thực hành Chủ đề 2 làm mới), không tự làm TH11_B25_A–B27_A (đã chuyển Gió), LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 07:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B10 làm lại — ĐẠT trọn đúng bài (ca 07:42 ngày 15/12/2026)
+
+- LS11_B10 **ĐẠT trọn** (53/53). JSON 22.610 byte MD5 91478d0a97a2f337859f8614435edae6 + ZIP Release 2.147.869 byte MD5 3031d215969fe0a32ae54ce6ffb27a66 + pack 2.272.269 byte MD5 fe9cf7c3325b4fe59662f6967d48e90f khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết. Nội dung khởi nghĩa/chiến tranh giải phóng đúng mã LS11_B10.
+- Nắng làm tiếp **LS11_B08–LS11_B09** đúng bài; đuôi LS11_B06–B07 Đạo diễn giao Gió phụ (B06 Thực hành Chủ đề 2 làm mới), Nắng không làm trùng 2 bài đó. Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
