@@ -1,0 +1,444 @@
+{
+  "ma_bai": "LS12_B12",
+  "ten_bai": "Bài 12: Hoạt động đối ngoại của Việt Nam trong đấu tranh giành độc lập dân tộc (từ đầu thế kỉ XX đến Cách mạng tháng Tám năm 1945)",
+  "tom_tat_sgk": "Thầy tóm tắt nhé. Đầu thế kỉ XX, Phan Bội Châu sang Nhật Bản, Trung Quốc tìm giúp đỡ chống Pháp, Phan Châu Trinh ở Pháp vận động cải cách. Nguyễn Ái Quốc từ năm 1911 đến 1930 gắn cách mạng Việt Nam với Quốc tế Cộng sản và cách mạng thế giới. Từ năm 1930 đến 1945, Đảng Cộng sản Đông Dương đối ngoại chống thực dân, phát xít, tranh thủ ủng hộ quốc tế tới Cách mạng tháng Tám.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ 1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu ở Nhật Bản, Trung Quốc",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hoạt động đối ngoại của Phan Bội Châu ở Nhật Bản và Trung Quốc giúp em.",
+        "de_muc_sgk_hien_thi": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu",
+        "nhan_the_hien_thi": "Giảng kỹ mục 1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu",
+        "de_muc_sgk": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu"
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ 1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh ở Pháp",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hoạt động đối ngoại của Phan Châu Trinh ở Pháp giúp em.",
+        "de_muc_sgk_hien_thi": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh",
+        "nhan_the_hien_thi": "Giảng kỹ mục 1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh",
+        "de_muc_sgk": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh"
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ 2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hoạt động đối ngoại của Nguyễn Ái Quốc từ năm 1911 đến 1930 giúp em.",
+        "de_muc_sgk_hien_thi": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)",
+        "nhan_the_hien_thi": "Giảng kỹ mục 2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)",
+        "de_muc_sgk": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)"
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ 2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ hoạt động đối ngoại của Đảng Cộng sản Đông Dương từ năm 1930 đến 1945 giúp em.",
+        "de_muc_sgk_hien_thi": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)",
+        "nhan_the_hien_thi": "Giảng kỹ mục 2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)",
+        "de_muc_sgk": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)"
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 1, Hình 2 và Hình 3",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 1, Hình 2 và Hình 3 giúp em."
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ Hình 4",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình 4 giúp em."
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Đố em một nhận định Đúng Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn và luyện tập vận dụng",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1A",
+        "tieu_de_muc": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu",
+        "loi_giai_thich_thai_son": "Thầy giảng phần Phan Bội Châu, trang 74 nhé. Hoạt động đối ngoại của ông diễn ra chủ yếu ở Nhật Bản, Trung Quốc, nhằm tìm kiếm sự giúp đỡ từ bên ngoài để chống thực dân Pháp, giành độc lập dân tộc. Đầu năm 1905, ông sang Nhật Bản nhờ giúp đỡ về khí giới, đào tạo nhân lực, đưa 200 thanh niên Việt Nam sang học tập ở các trường tư thục. Năm 1908, ông tham gia thành lập Điển – Quế – Việt liên minh và Đông Á đồng minh để hợp sức chống đế quốc. Năm 1911, ông về hoạt động ở Trung Quốc; đầu năm 1912 thành lập Việt Nam Quang phục hội, tham gia Chấn Hoa Hưng Á, cử người liên lạc với Công sứ Đức, Đại sứ quán Nga tìm giúp đỡ.",
+        "tu_khoa_mo_rong": [
+          "Phan Bội Châu Nhật Bản Trung Quốc đầu năm 1905 nhờ khí giới đào tạo nhân lực 200 thanh niên Đông du",
+          "Điển Quế Việt liên minh Đông Á đồng minh 1908 Việt Nam Quang phục hội Chấn Hoa Hưng Á 1912 Công sứ Đức Đại sứ quán Nga"
+        ],
+        "de_muc_sgk_hien_thi": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu",
+        "de_muc_sgk": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Bội Châu"
+      },
+      {
+        "ma_muc": "MUC_1B",
+        "tieu_de_muc": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh",
+        "loi_giai_thich_thai_son": "Thầy giảng phần Phan Châu Trinh, trang 74 nhé. Khác với Phan Bội Châu, hoạt động đối ngoại của Phan Châu Trinh diễn ra chủ yếu ở Pháp, với mục đích vận động cải cách cho Việt Nam. Năm 1911, ông sang Pháp, tiếp xúc với một số nhóm Việt kiều, tổ chức, đảng phái tiến bộ, nhiều lần gửi kiến nghị đến các thành viên của Chính phủ Pháp, phê phán chính quyền thực dân, thức tỉnh dư luận Pháp về tình hình Việt Nam. Ông còn đóng vai trò quan trọng trong việc thành lập và hoạt động của một số tổ chức yêu nước Việt Nam tại Pháp. Em nhớ cặp đối sánh: Phan Bội Châu tìm giúp đỡ bên ngoài để chống Pháp giành độc lập, Phan Châu Trinh ở ngay nước Pháp vận động cải cách.",
+        "tu_khoa_mo_rong": [
+          "Phan Châu Trinh Pháp 1911 vận động cải cách Việt kiều tổ chức đảng phái tiến bộ kiến nghị Chính phủ Pháp",
+          "phê phán chính quyền thực dân thức tỉnh dư luận Pháp tổ chức yêu nước Việt Nam tại Pháp"
+        ],
+        "de_muc_sgk_hien_thi": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh",
+        "de_muc_sgk": "1. Hoạt động đối ngoại của Phan Bội Châu và Phan Châu Trinh: Phan Châu Trinh"
+      },
+      {
+        "ma_muc": "MUC_2A",
+        "tieu_de_muc": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)",
+        "loi_giai_thich_thai_son": "Thầy giảng mục 2a, trang 74, 75 nhé. Giai đoạn 1911 đến 1922, Nguyễn Ái Quốc đi qua nhiều quốc gia, hoạt động nổi bật tại Pháp: gặp gỡ nhà hoạt động chính trị, văn hoá Pháp và châu Âu, năm 1920 tham gia sáng lập Đảng Cộng sản Pháp, năm 1921 tham gia thành lập Hội Liên hiệp thuộc địa, trên cương vị Trưởng ban Nghiên cứu về Đông Dương xây dựng mối quan hệ giữa người cộng sản với nhân dân lao động Pháp và các nước thuộc địa. Giai đoạn 1923 đến 1930 chủ yếu ở Liên Xô, Trung Quốc: tháng 6 năm 1923 đến Liên Xô, dự hội nghị, đại hội Quốc tế Cộng sản, chính thức xác lập mối quan hệ cách mạng Việt Nam với Quốc tế Cộng sản và cách mạng thế giới; từ cuối 1924 ở Quảng Châu mở lớp huấn luyện chính trị, nhấn mạnh đoàn kết, tập hợp lực lượng quốc tế.",
+        "tu_khoa_mo_rong": [
+          "Nguyễn Ái Quốc 1911 1922 Pháp sáng lập Đảng Cộng sản Pháp 1920 Hội Liên hiệp thuộc địa 1921 Trưởng ban Nghiên cứu Đông Dương",
+          "tháng 6 1923 Liên Xô Quốc tế Cộng sản Quảng Châu cuối 1924 lớp huấn luyện chính trị Hội Liên hiệp các dân tộc bị áp bức tháng 7 1925"
+        ],
+        "de_muc_sgk_hien_thi": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)",
+        "de_muc_sgk": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: a) Hoạt động đối ngoại của Nguyễn Ái Quốc (1911 – 1930)"
+      },
+      {
+        "ma_muc": "MUC_2B",
+        "tieu_de_muc": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)",
+        "loi_giai_thich_thai_son": "Thầy giảng mục 2b, trang 75, 76 nhé. Từ 1930 đến 1945, đối ngoại của Đảng Cộng sản Đông Dương chủ yếu phục vụ đấu tranh chống thực dân, phát xít, bảo vệ hoà bình, tiến tới giành độc lập, tự do. Là phân bộ của Quốc tế Cộng sản, Đảng lãnh đạo nhiều hoạt động ủng hộ Liên Xô, phối hợp tổ chức người Pháp, người Hoa quyên góp giúp nạn nhân chiến tranh ở Trung Quốc, củng cố quan hệ với Đảng Cộng sản Trung Quốc, lập Tiểu ban vận động Hoa Kiều, liên lạc phong trào chống quân phiệt Nhật ở Đông Nam Á. Qua Mặt trận Việt Minh, Đảng đứng về phía Đồng minh chống quân phiệt Nhật, tranh thủ ủng hộ quốc tế: tiếp xúc đại diện Trung Hoa Dân quốc, cử đại biểu tham gia Việt Nam Cách mạng Đồng minh hội, chủ động liên lạc phái bộ Mỹ; cuối tháng 4 năm 1945, hợp tác Việt Minh với Cơ quan Tình báo chiến lược Mỹ OSS được xác lập.",
+        "tu_khoa_mo_rong": [
+          "Đảng Cộng sản Đông Dương 1930 1945 phân bộ Quốc tế Cộng sản ủng hộ Liên Xô quyên góp nạn nhân chiến tranh Trung Quốc Tiểu ban vận động Hoa Kiều hội cứu quốc",
+          "Mặt trận Việt Minh Đồng minh chống quân phiệt Nhật Trung Hoa Dân quốc Việt Nam Cách mạng Đồng minh hội phái bộ Mỹ OSS cuối tháng 4 1945"
+        ],
+        "de_muc_sgk_hien_thi": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)",
+        "de_muc_sgk": "2. Hoạt động đối ngoại của Nguyễn Ái Quốc và Đảng Cộng sản Đông Dương: b) Hoạt động đối ngoại của Đảng Cộng sản Đông Dương (1930 – 1945)"
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Hình 1. Một số du học sinh Việt Nam trong phong trào Đông du đầu thế kỉ XX; Hình 2. Phan Bội Châu (1867 – 1940); Hình 3. Phan Châu Trinh (1872 – 1926)",
+        "loi_giai_thich_thai_son": "Thầy mổ xẻ Hình 1, 2, 3 nhé. Hình 1, trang 73: một số du học sinh Việt Nam trong phong trào Đông du đầu thế kỉ XX, ảnh đen trắng nhóm thanh niên chụp chung. Sách giải thích đây là phong trào yêu nước tiêu biểu đưa thanh niên sang Nhật Bản học tập, chuẩn bị lực lượng, chờ thời cơ giành lại độc lập, một hoạt động đối ngoại tiêu biểu của nhân sĩ yêu nước. Hình 2, trang 74: Phan Bội Châu, 1867 đến 1940, người đưa 200 thanh niên sang Nhật. Hình 3: Phan Châu Trinh, 1872 đến 1926, người hoạt động chủ yếu ở Pháp vận động cải cách. Nhìn ba hình, em nhớ hai hướng đối ngoại đầu thế kỉ XX: sang Nhật, Trung Quốc tìm giúp đỡ chống Pháp và sang Pháp vận động cải cách, thức tỉnh dư luận.",
+        "tu_khoa_mo_rong": [
+          "Hình 1 du học sinh Đông du Nhật Bản học tập chuẩn bị lực lượng chờ thời cơ giành độc lập trang 73",
+          "Hình 2 Phan Bội Châu 1867 1940 Hình 3 Phan Châu Trinh 1872 1926 trang 74"
+        ],
+        "anh_tham_chieu": [],
+        "trang_thai_anh": "thieu_trong_kho_hinh_sgk_lib"
+      },
+      {
+        "so_hieu_hinh": "Hình 4. Lãnh tụ Hồ Chí Minh và đồng chí Võ Nguyên Giáp cùng “Biệt đội con Nai” của OSS tại Tân Trào (Tuyên Quang, 1945)",
+        "loi_giai_thich_thai_son": "Thầy mổ xẻ Hình 4, trang 76 nhé. Chú thích sách ghi: Lãnh tụ Hồ Chí Minh và đồng chí Võ Nguyên Giáp cùng Biệt đội con Nai của OSS tại Tân Trào, Tuyên Quang, năm 1945. Ảnh đen trắng chụp nhóm người trong rừng, có sĩ quan Mỹ mặc quân phục đứng cùng lãnh đạo Việt Minh. Hình minh hoạ đoạn sách: với phái bộ Mỹ ở phía nam Trung Quốc, đại diện Mặt trận Việt Minh chủ động bắt liên lạc thiết lập quan hệ, hợp tác chống quân phiệt Nhật Bản; cuối tháng 4 năm 1945, sự hợp tác giữa Việt Minh và Cơ quan Tình báo chiến lược Mỹ OSS tại châu Á được xác lập. Đây là bằng chứng chủ trương đứng về phía Đồng minh, tranh thủ ủng hộ quốc tế ngay trước Cách mạng tháng Tám.",
+        "tu_khoa_mo_rong": [
+          "Hình 4 Hồ Chí Minh Võ Nguyên Giáp Biệt đội con Nai OSS Tân Trào Tuyên Quang 1945 trang 76",
+          "hợp tác Việt Minh Cơ quan Tình báo chiến lược Mỹ OSS cuối tháng 4 1945 chống quân phiệt Nhật"
+        ],
+        "anh_tham_chieu": [],
+        "trang_thai_anh": "thieu_trong_kho_hinh_sgk_lib"
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "loi_giai_thich_thai_son": "Thầy chỉ bẫy một: đảo hai cụ Phan. Phan Bội Châu hoạt động chủ yếu ở Nhật Bản, Trung Quốc, tìm giúp đỡ bên ngoài về khí giới, đào tạo nhân lực để chống thực dân Pháp, giành độc lập; mốc đầu 1905 sang Nhật, 200 thanh niên Đông du, 1912 Việt Nam Quang phục hội ở Trung Quốc. Phan Châu Trinh hoạt động chủ yếu ở Pháp từ 1911, vận động cải cách, gửi kiến nghị Chính phủ Pháp, thức tỉnh dư luận Pháp. Đề hỏi địa bàn hay mục đích mà em gán ngược hai người là sai ngay, nhớ: Bội Châu hướng Nhật, Châu Trinh hướng Pháp.",
+        "tu_khoa_mo_rong": [
+          "bẫy Phan Bội Châu Nhật Bản Trung Quốc chống Pháp giành độc lập Phan Châu Trinh Pháp vận động cải cách 1911"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Thầy chỉ bẫy hai: trộn mốc Nguyễn Ái Quốc. Năm 1920 tham gia sáng lập Đảng Cộng sản Pháp; năm 1921 tham gia thành lập Hội Liên hiệp thuộc địa ở Pháp. Tháng 6 năm 1923 từ Pháp đến Liên Xô dự hội nghị Quốc tế Cộng sản; cuối 1924 đến Quảng Châu mở lớp huấn luyện. Hộp Em có biết trang 75 ghi tháng 7 năm 1925 tham gia thành lập Hội Liên hiệp các dân tộc bị áp bức, khác Hội Liên hiệp thuộc địa năm 1921, đừng gộp hai hội thành một. Chuỗi nhớ: Pháp 1920, 1921, Liên Xô 1923, Quảng Châu 1924.",
+        "tu_khoa_mo_rong": [
+          "bẫy Nguyễn Ái Quốc Đảng Cộng sản Pháp 1920 Hội Liên hiệp thuộc địa 1921 Liên Xô tháng 6 1923 Quảng Châu cuối 1924 Hội Liên hiệp các dân tộc bị áp bức tháng 7 1925"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Thầy chỉ bẫy ba: gọi đối ngoại 1930 đến 1945 là đối ngoại nhà nước. Khi ấy chưa có Nhà nước Việt Nam Dân chủ Cộng hoà, chủ thể là Đảng Cộng sản Đông Dương, phân bộ Quốc tế Cộng sản, và Mặt trận Việt Minh. Nội dung là ủng hộ Liên Xô, giúp nạn nhân chiến tranh Trung Quốc, vận động Hoa Kiều, liên lạc phong trào chống Nhật Đông Nam Á, đứng về phía Đồng minh, hợp tác OSS cuối tháng 4 năm 1945. Đối ngoại nhà nước hoà hoãn Trung Hoa Dân quốc, Hiệp định Sơ bộ 1946 thuộc Bài 13, không đưa sang bài này.",
+        "tu_khoa_mo_rong": [
+          "bẫy Đảng Cộng sản Đông Dương 1930 1945 ủng hộ Liên Xô Việt Minh Đồng minh chống quân phiệt Nhật OSS cuối tháng 4 1945 chưa có nhà nước đối ngoại chính thức"
+        ]
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "loi_giai_thich_thai_son": "Thầy hướng dẫn luyện tập trang 76 nhé. Sách yêu cầu hoàn thành bảng hệ thống bốn hàng: Phan Bội Châu, Phan Châu Trinh, Nguyễn Ái Quốc, Đảng Cộng sản Đông Dương, cột hoạt động chủ yếu. Em điền ngắn theo địa bàn, mục đích, mốc: Phan Bội Châu Nhật, Trung Quốc, tìm giúp đỡ chống Pháp, 1905 Đông du, 1912 Quang phục hội; Phan Châu Trinh Pháp, vận động cải cách, kiến nghị, thức tỉnh dư luận; Nguyễn Ái Quốc Pháp, Liên Xô, Trung Quốc, gắn cách mạng Việt Nam với Quốc tế Cộng sản; Đảng Cộng sản Đông Dương ủng hộ Liên Xô, qua Việt Minh đứng về Đồng minh chống Nhật, hợp tác OSS 1945. Bảng này là khung trả lời mọi câu nêu hoạt động chủ yếu của bài.",
+        "tu_khoa_mo_rong": [
+          "luyện tập bảng hệ thống Phan Bội Châu Phan Châu Trinh Nguyễn Ái Quốc Đảng Cộng sản Đông Dương hoạt động chủ yếu trang 76"
+        ]
+      },
+      {
+        "loi_giai_thich_thai_son": "Thầy gợi ý vận dụng trang 76 nhé. Sách yêu cầu sưu tầm tư liệu sách, báo, internet, viết bài giới thiệu một số hoạt động đối ngoại chủ yếu Nguyễn Ái Quốc thực hiện từ 1911 đến 1945 và ý nghĩa. Em bám mạch bài: ở Pháp sáng lập Đảng Cộng sản Pháp 1920, Hội Liên hiệp thuộc địa 1921; ở Liên Xô từ 1923 xác lập quan hệ cách mạng Việt Nam với Quốc tế Cộng sản; ở Quảng Châu từ cuối 1924 huấn luyện thanh niên, nhấn mạnh đoàn kết quốc tế; qua Việt Minh tranh thủ Đồng minh, hợp tác OSS 1945. Ý nghĩa chốt: đưa cách mạng Việt Nam thành bộ phận cách mạng thế giới, tranh thủ ủng hộ quốc tế cho độc lập dân tộc. Liên hệ nay: kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+        "tu_khoa_mo_rong": [
+          "vận dụng viết bài giới thiệu hoạt động đối ngoại Nguyễn Ái Quốc 1911 1945 ý nghĩa trang 76 sưu tầm tư liệu"
+        ]
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "LS12_B12_PX1",
+        "nhan_dinh": "Đầu năm 1905, Phan Bội Châu sang Nhật Bản nhờ giúp đỡ về khí giới, đào tạo nhân lực và đưa 200 thanh niên Việt Nam sang học tập.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Phan Bội Châu Nhật Bản 1905 hai trăm thanh niên"
+        ],
+        "giai_thich_chuan": "Đúng nhé, trang 74 sách giáo khoa."
+      },
+      {
+        "id": "LS12_B12_PX2",
+        "nhan_dinh": "Hoạt động đối ngoại của Phan Châu Trinh diễn ra chủ yếu ở Nhật Bản nhằm tìm khí giới chống Pháp.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "Phan Châu Trinh Pháp vận động cải cách"
+        ],
+        "giai_thich_chuan": "Sai nhé, cụ ở Pháp vận động cải cách."
+      },
+      {
+        "id": "LS12_B12_PX3",
+        "nhan_dinh": "Năm 1920, Nguyễn Ái Quốc tham gia sáng lập Đảng Cộng sản Pháp, năm 1921 tham gia thành lập Hội Liên hiệp thuộc địa.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Đảng Cộng sản Pháp một nghìn chín trăm hai mươi Hội Liên hiệp thuộc địa"
+        ],
+        "giai_thich_chuan": "Đúng nhé, hai mốc ở Pháp rất quan trọng."
+      },
+      {
+        "id": "LS12_B12_PX4",
+        "nhan_dinh": "Tháng 6 năm 1923, Nguyễn Ái Quốc từ Pháp đến Liên Xô và tham gia các hội nghị, đại hội của Quốc tế Cộng sản.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Liên Xô tháng sáu một nghìn chín trăm hai mươi ba Quốc tế Cộng sản"
+        ],
+        "giai_thich_chuan": "Đúng nhé, trang 75 sách giáo khoa."
+      },
+      {
+        "id": "LS12_B12_PX5",
+        "nhan_dinh": "Từ năm 1930 đến 1945, đối ngoại của Đảng Cộng sản Đông Dương chủ yếu là kí hiệp định với Pháp để hoà hoãn.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "chống thực dân phát xít ủng hộ Liên Xô Đồng minh"
+        ],
+        "giai_thich_chuan": "Sai nhé, chống thực dân, phát xít là chính."
+      },
+      {
+        "id": "LS12_B12_PX6",
+        "nhan_dinh": "Cuối tháng 4 năm 1945, sự hợp tác giữa Việt Minh và Cơ quan Tình báo chiến lược Mỹ OSS tại châu Á được xác lập.",
+        "tu_khoa_dap_an": [
+          "đúng",
+          "chính xác",
+          "Việt Minh OSS cuối tháng tư một nghìn chín trăm bốn mươi lăm"
+        ],
+        "giai_thich_chuan": "Đúng nhé, trang 76 sách giáo khoa."
+      }
+    ]
+  },
+  "lam_lai_1512": {
+    "nguon": "Đối chiếu SGK Lịch sử 12 Kết nối tri thức với cuộc sống (sách mới), Bài 12 trang 73–76, PDF local 12-sgk-lich-su-12.pdf; Đạo diễn giao 15:50 ngày 15/12/2026",
+    "ghi_chu": "Làm lại trọn bài đúng Bài 12 SGK mới, thay nội dung cũ lệch mã Bài 16+17 Hồ Chí Minh; sửa ten_bai đúng sách mới. Kho hình sgk-lib chưa có ảnh Lịch sử nên Hình 1, 2, 3, 4 ghi thieu_trong_kho_hinh_sgk_lib, không bịa ảnh."
+  },
+  "_audio": {
+    "pack": "https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/HOI_GIA_SU_PACK/pack-LS12_B12.mp3",
+    "manifest": {
+      "c10fe695cf9c36bb": [
+        0.0,
+        9.04
+      ],
+      "5f3a30e0d1123e27": [
+        9.34,
+        28.19
+      ],
+      "d449bf7f12e4cce2": [
+        37.83,
+        7.12
+      ],
+      "4b978c2c1103c43a": [
+        45.25,
+        4.56
+      ],
+      "57a77fa2432f77b5": [
+        50.11,
+        5.68
+      ],
+      "434969cacc9822f6": [
+        56.09,
+        4.0
+      ],
+      "6b7345ffd93c85c7": [
+        60.39,
+        10.48
+      ],
+      "546eed04764656db": [
+        71.17,
+        7.04
+      ],
+      "873aa462cb9d7cf9": [
+        78.51,
+        11.44
+      ],
+      "63e1959381e6e280": [
+        90.25,
+        7.68
+      ],
+      "f25a2e866a3fd4f3": [
+        98.23,
+        2.48
+      ],
+      "5751c2153bed41df": [
+        101.01,
+        3.04
+      ],
+      "855cd7b68c40278a": [
+        104.35,
+        1.04
+      ],
+      "69c63970126cb9d1": [
+        105.69,
+        1.68
+      ],
+      "718b94d72075946c": [
+        107.67,
+        2.4
+      ],
+      "b553d05a132f0fdc": [
+        110.37,
+        3.36
+      ],
+      "5b041760ea0308bb": [
+        114.03,
+        2.0
+      ],
+      "5093b358e1530421": [
+        116.33,
+        3.28
+      ],
+      "6ebe70e9c4211bfb": [
+        119.91,
+        2.4
+      ],
+      "c3298e725fdc7cdb": [
+        122.61,
+        3.12
+      ],
+      "4431e59a452cae0f": [
+        126.03,
+        4.72
+      ],
+      "45390f21b3fff2d3": [
+        131.05,
+        43.31
+      ],
+      "caf10f18f41a44ca": [
+        174.66,
+        4.96
+      ],
+      "11065c85d24f205d": [
+        179.92,
+        39.59
+      ],
+      "dc257de2586988f5": [
+        219.81,
+        9.92
+      ],
+      "3cd232d33c1e8c6b": [
+        230.03,
+        56.5
+      ],
+      "8d93a0ef63d203c6": [
+        286.83,
+        10.48
+      ],
+      "022199bd980086d9": [
+        297.61,
+        53.47
+      ],
+      "517017e6d686f9f5": [
+        351.38,
+        15.83
+      ],
+      "386c6a228d1bf581": [
+        367.51,
+        50.48
+      ],
+      "28dea53a1813afb3": [
+        418.29,
+        9.04
+      ],
+      "322070f643d064d1": [
+        427.63,
+        42.81
+      ],
+      "319e10ff90bba61a": [
+        470.74,
+        35.82
+      ],
+      "53b9d89eb8985012": [
+        506.86,
+        44.09
+      ],
+      "66b72eab5fbd1a41": [
+        551.25,
+        35.64
+      ],
+      "9d229a0582ed2e4c": [
+        587.19,
+        44.1
+      ],
+      "85b9c13a3e37c28e": [
+        631.59,
+        48.89
+      ],
+      "bd5644775596aad2": [
+        680.78,
+        8.88
+      ],
+      "5fafb30a7a1e9e6c": [
+        689.96,
+        2.64
+      ],
+      "7ec733d573db7620": [
+        692.9,
+        5.36
+      ],
+      "c633db5f37e50eea": [
+        698.56,
+        2.64
+      ],
+      "7bbefdfcdbe8b8bb": [
+        701.5,
+        8.72
+      ],
+      "525e03b7507f9ef7": [
+        710.52,
+        2.32
+      ],
+      "81a747c4968d8f7d": [
+        713.14,
+        8.32
+      ],
+      "cf99333aaab27819": [
+        721.76,
+        2.64
+      ],
+      "d31840c172fc9990": [
+        724.7,
+        8.96
+      ],
+      "50386ab9a006aa5e": [
+        733.96,
+        3.04
+      ],
+      "a0d48120eb5cab79": [
+        737.3,
+        8.96
+      ],
+      "7233a10e51347ff2": [
+        746.56,
+        2.4
+      ]
+    }
+  }
+}
