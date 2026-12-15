@@ -1,50 +1,50 @@
 {
   "ma_bai": "LS11_B09",
-  "ten_bai": "Một số cuộc khởi nghĩa và chiến tranh giải phóng trong lịch sử Việt Nam (từ thế kỉ III trước Công nguyên đến cuối thế kỉ XIX)",
-  "tom_tat_sgk": "Thầy tóm tắt em: Hơn một nghìn năm Bắc thuộc, Hai Bà Trưng, Bà Triệu, Lý Bí, Phùng Hưng nối tiếp khởi nghĩa, cuối cùng Ngô Quyền thắng Bạch Đằng chín trăm ba mươi tám chấm dứt đô hộ. Khởi nghĩa Lam Sơn một nghìn bốn trăm mười tám đến hai mươi bảy đánh đuổi quân Minh, khôi phục độc lập. Phong trào Tây Sơn lật đổ Nguyễn, Trịnh, đánh tan Xiêm, Thanh. Bài học: xây dựng lực lượng, đại đoàn kết toàn dân, nghệ thuật quân sự mưu trí, em nhé.",
+  "ten_bai": "Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam",
+  "tom_tat_sgk": "Thầy tóm tắt em: Việt Nam có vị trí địa chiến lược quan trọng ở Đông Nam Á nên luôn phải chống ngoại xâm. Trước Cách mạng tháng Tám một nghìn chín trăm bốn mươi lăm, nhiều kháng chiến thắng lợi tiêu biểu như Bạch Đằng, Như Nguyệt, chống Nguyên, Rạch Gầm, Ngọc Hồi. Thắng lợi nhờ chính nghĩa, đoàn kết toàn dân, kế sách đúng, tướng tài. Một số kháng chiến không thành công do không đoàn kết, sai lầm lãnh đạo, lực lượng chênh lệch, em nhé.",
   "hoi_dap_chuyen_sau": {
     "the_goi_y_dong": [
       {
         "nhom": 1,
         "loai": "chot_y_tung_muc_sgk",
-        "nhan_the": "Giảng kỹ mục Khởi nghĩa tiêu biểu thời Bắc thuộc",
-        "cau_hoi_kich_hoat": "Thầy giảng kỹ các cuộc khởi nghĩa tiêu biểu thời Bắc thuộc giúp em."
+        "nhan_the": "Giảng kỹ mục Vị trí địa chiến lược của Việt Nam",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ vị trí địa chiến lược của Việt Nam giúp em."
       },
       {
         "nhom": 1,
         "loai": "chot_y_tung_muc_sgk",
-        "nhan_the": "Giảng kỹ mục Khởi nghĩa Lam Sơn bối cảnh diễn biến",
-        "cau_hoi_kich_hoat": "Thầy giảng kỹ bối cảnh, diễn biến khởi nghĩa Lam Sơn giúp em."
+        "nhan_the": "Giảng kỹ mục Vai trò ý nghĩa chiến tranh bảo vệ Tổ quốc",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ vai trò, ý nghĩa của chiến tranh bảo vệ Tổ quốc giúp em."
       },
       {
         "nhom": 1,
         "loai": "chot_y_tung_muc_sgk",
-        "nhan_the": "Giảng kỹ mục Ý nghĩa khởi nghĩa Lam Sơn",
-        "cau_hoi_kich_hoat": "Thầy giảng kỹ ý nghĩa lịch sử khởi nghĩa Lam Sơn giúp em."
+        "nhan_the": "Giảng kỹ mục Kháng chiến thắng lợi tiêu biểu",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ các cuộc kháng chiến thắng lợi tiêu biểu giúp em."
       },
       {
         "nhom": 1,
         "loai": "chot_y_tung_muc_sgk",
-        "nhan_the": "Giảng kỹ mục Phong trào Tây Sơn bối cảnh diễn biến",
-        "cau_hoi_kich_hoat": "Thầy giảng kỹ bối cảnh, diễn biến phong trào Tây Sơn giúp em."
+        "nhan_the": "Giảng kỹ mục Nguyên nhân thắng lợi",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ nguyên nhân thắng lợi của các cuộc kháng chiến giúp em."
       },
       {
         "nhom": 1,
         "loai": "chot_y_tung_muc_sgk",
-        "nhan_the": "Giảng kỹ mục Bài học lịch sử chính",
-        "cau_hoi_kich_hoat": "Thầy giảng kỹ những bài học lịch sử chính giúp em."
+        "nhan_the": "Giảng kỹ mục Kháng chiến không thành công",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ các cuộc kháng chiến không thành công giúp em."
       },
       {
         "nhom": 2,
         "loai": "mo_xe_so_do",
-        "nhan_the": "Mổ xẻ Hình ba lược đồ khởi nghĩa Lam Sơn",
-        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình ba lược đồ khởi nghĩa Lam Sơn giúp em."
+        "nhan_the": "Mổ xẻ Hình hai lược đồ Đông Nam Á",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình hai lược đồ Đông Nam Á giúp em."
       },
       {
         "nhom": 2,
         "loai": "mo_xe_so_do",
-        "nhan_the": "Mổ xẻ Hình sáu lược đồ phong trào Tây Sơn",
-        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình sáu lược đồ phong trào Tây Sơn giúp em."
+        "nhan_the": "Mổ xẻ Hình ba Bạch Đằng dậy sóng",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ Hình ba Bạch Đằng dậy sóng giúp em."
       },
       {
         "nhom": 3,
@@ -68,191 +68,191 @@
     "giai_thich_tung_muc_sgk": [
       {
         "ma_muc": "MUC_I",
-        "tieu_de_muc": "Khởi nghĩa tiêu biểu trong thời kì Bắc thuộc",
+        "tieu_de_muc": "Vị trí địa chiến lược của Việt Nam",
         "tu_khoa_mo_rong": [
-          "bảng một hai bà trưng năm bốn mươi hán bà triệu hai trăm bốn mươi tám ngô",
-          "lý bí năm trăm bốn mươi hai lương vạn xuân năm trăm bốn mươi bốn triệu quang phục sáu trăm lẻ hai tuỳ",
-          "phùng hưng cuối thế kỉ tám đường tống bình khúc thừa dụ ngô quyền chín trăm ba mươi tám bạch đằng",
-          "hơn một nghìn năm bắc thuộc yêu nước quật cường giành độc lập dân tộc"
+          "việt nam đông nam á trục giao thông châu á châu đại dương ấn độ dương thái bình dương",
+          "cầu nối trung quốc đông nam á lục địa hải đảo",
+          "tài nguyên phong phú dân cư đông đúc địa chiến lược quan trọng",
+          "luôn đối phó ngoại xâm nhiều chiến tranh bảo vệ tổ quốc"
         ],
-        "loi_giai_thich_thai_son": "Bảng một tóm tắt bốn cuộc tiêu biểu, em nhé. Hai Bà Trưng năm bốn mươi khởi nghĩa ở Hát Môn, chiếm Mê Linh, Cổ Loa, Luy Lâu, Thái thú Tô Định bỏ chạy, Trưng Trắc lên làm vua, năm bốn mươi ba bị đàn áp. Bà Triệu năm hai trăm bốn mươi tám chống nhà Ngô. Lý Bí năm năm trăm bốn mươi hai chống nhà Lương, năm năm trăm bốn mươi bốn lập nước Vạn Xuân, Triệu Quang Phục tiếp tục, năm sáu trăm lẻ hai nhà Tuỳ đàn áp. Phùng Hưng cuối thế kỉ tám chiếm phủ thành Tống Bình. Đầu thế kỉ mười, Khúc Thừa Dụ và Bạch Đằng chín trăm ba mươi tám kết thúc hơn một nghìn năm đô hộ, em nhé."
+        "loi_giai_thich_thai_son": "Việt Nam thuộc Đông Nam Á, khu vực nằm trên trục đường giao thông quan trọng kết nối châu Á với châu Đại Dương, Ấn Độ Dương với Thái Bình Dương, em nhé. Việt Nam còn là cầu nối giữa Trung Quốc với Đông Nam Á, giữa Đông Nam Á lục địa và hải đảo. Cùng nguồn tài nguyên phong phú, dân cư đông đúc, Việt Nam trở thành một trong những quốc gia có vị trí địa chiến lược quan trọng. Vì vậy suốt tiến trình lịch sử, Việt Nam luôn phải đối phó nhiều thế lực ngoại xâm và tiến hành nhiều cuộc chiến tranh bảo vệ Tổ quốc, em nhé."
       },
       {
         "ma_muc": "MUC_II",
-        "tieu_de_muc": "Khởi nghĩa Lam Sơn: bối cảnh và diễn biến chính",
+        "tieu_de_muc": "Vai trò, ý nghĩa của chiến tranh bảo vệ Tổ quốc",
         "tu_khoa_mo_rong": [
-          "một nghìn bốn trăm lẻ bảy nhà hồ thất bại minh đô hộ giao chỉ thuế nặng đục bia đốt sách",
-          "trần ngỗi trần quý khoáng bị đàn áp lê lợi lam sơn thanh hoá dốc tài sản",
-          "lũng nhai một nghìn bốn trăm mười sáu bình định vương một nghìn bốn trăm mười tám chí linh ba lần rút",
-          "nguyễn chích nghệ an một nghìn bốn trăm hai mươi bốn tốt động chúc động chi lăng xương giang đông quan một nghìn bốn trăm hai mươi bảy"
+          "sinh tồn phát triển dân tộc bảo vệ độc lập bản sắc văn hoá xây dựng đất nước",
+          "trần nhân tông một nghìn hai trăm tám mươi bảy tám mươi tám xã tắc hai phen chồn ngựa đá",
+          "tư liệu một phan huy lê bản lĩnh kiên cường sức sống bền bỉ",
+          "lòng yêu nước ý chí độc lập tự chủ đoàn kết quật cường trí thông minh"
         ],
-        "loi_giai_thich_thai_son": "Năm một nghìn bốn trăm lẻ bảy nhà Hồ thất bại, nhà Minh đô hộ đến một nghìn bốn trăm hai mươi bảy, em nhé. Nhà Minh đổi nước thành Giao Chỉ, thuế nặng, bắt người tài, đục bia, đốt sách. Trần Ngỗi, Trần Quý Khoáng đều bị đàn áp. Lê Lợi dốc tài sản triệu tập nghĩa sĩ. Hội thề Lũng Nhai một nghìn bốn trăm mười sáu, đầu một nghìn bốn trăm mười tám xưng Bình Định Vương. Ba lần rút lên Chí Linh, tạm hoà hoãn, theo kế Nguyễn Chích vào Nghệ An, cuối một nghìn bốn trăm hai mươi bốn giải phóng Thanh Hoá đến Hải Vân, thắng Tốt Động, Chi Lăng, Hội thề Đông Quan tháng mười hai một nghìn bốn trăm hai mươi bảy, em nhé."
+        "loi_giai_thich_thai_son": "Chiến tranh bảo vệ Tổ quốc có vai trò quan trọng với sự sinh tồn, phát triển của dân tộc, em nhé. Thắng lợi kháng chiến góp phần bảo vệ vững chắc nền độc lập, giữ gìn bản sắc văn hoá, tạo điều kiện thuận lợi xây dựng đất nước. Sau thắng Nguyên một nghìn hai trăm tám mươi bảy đến tám mươi tám, Trần Nhân Tông viết: Xã tắc hai phen chồn ngựa đá, non sông nghìn thuở vững âu vàng. Chiến tranh còn hình thành lòng tự hào, ý thức tự cường, tô đậm truyền thống tốt đẹp, để lại bài học kinh nghiệm sâu sắc. Tư liệu một nhấn mạnh bản lĩnh kiên cường, sức sống bền bỉ, em nhé."
       },
       {
         "ma_muc": "MUC_III",
-        "tieu_de_muc": "Ý nghĩa lịch sử của khởi nghĩa Lam Sơn",
+        "tieu_de_muc": "Một số cuộc kháng chiến thắng lợi tiêu biểu",
         "tu_khoa_mo_rong": [
-          "chiến tranh giải phóng dân tộc tính chất nhân dân rộng rãi chấm dứt đô hộ nhà minh",
-          "khôi phục độc lập dân tộc đập tan âm mưu thủ tiêu văn hoá đại việt",
-          "tư liệu hai bình ngô đại cáo xã tắc vững bền non sông đổi mới thái bình muôn thuở",
-          "hình năm khu di tích lam kinh thanh hoá hội thề đông quan mở nền thái bình"
+          "bảng một trước cách mạng tháng tám một nghìn chín trăm bốn mươi lăm tám cuộc",
+          "chín trăm ba mươi tám ngô quyền bạch đằng chín trăm tám mươi mốt lê hoàn",
+          "một nghìn không trăm bảy mươi lăm bảy mươi bảy lý thường kiệt như nguyệt một nghìn hai trăm năm mươi tám mông cổ",
+          "một nghìn hai trăm tám mươi lăm tám mươi bảy tám mươi tám nguyên một nghìn bảy trăm tám mươi lăm xiêm tám mươi chín thanh"
         ],
-        "loi_giai_thich_thai_son": "Khởi nghĩa Lam Sơn phát triển thành cuộc chiến tranh giải phóng dân tộc, có tính chất nhân dân rộng rãi, em nhé. Thắng lợi chấm dứt thời kì đô hộ của nhà Minh, khôi phục nền độc lập dân tộc, đập tan âm mưu thủ tiêu nền văn hoá Đại Việt, mở ra thời kì phát triển mới của đất nước. Tư liệu hai trích Bình Ngô đại cáo: Xã tắc do đó vững bền, non sông từ đây đổi mới; để mở nền thái bình muôn thuở, để rửa mối sỉ nhục ngàn thu. Hội thề Đông Quan thể hiện khát vọng mở nền thái bình muôn thuở, tắt muôn đời chiến tranh, em nhé."
+        "loi_giai_thich_thai_son": "Bảng một tóm tắt tám cuộc kháng chiến thắng lợi tiêu biểu trước Cách mạng tháng Tám một nghìn chín trăm bốn mươi lăm, em nhé. Chín trăm ba mươi tám Ngô Quyền thắng Nam Hán ở Bạch Đằng; chín trăm tám mươi mốt Lê Hoàn thắng Tống cũng Bạch Đằng; một nghìn không trăm bảy mươi lăm đến bảy mươi bảy Lý Thường Kiệt thắng Tống ở phòng tuyến Như Nguyệt; một nghìn hai trăm năm mươi tám Trần Thái Tông, Trần Thủ Độ thắng Mông Cổ. Tiếp theo chống Nguyên một nghìn hai trăm tám mươi lăm và tám mươi bảy đến tám mươi tám, chống Xiêm một nghìn bảy trăm tám mươi lăm, chống Thanh một nghìn bảy trăm tám mươi chín ở Ngọc Hồi, Đống Đa, em nhé."
       },
       {
         "ma_muc": "MUC_IV",
-        "tieu_de_muc": "Phong trào Tây Sơn: bối cảnh, diễn biến và ý nghĩa",
+        "tieu_de_muc": "Nguyên nhân thắng lợi",
         "tu_khoa_mo_rong": [
-          "giữa thế kỉ mười tám đàng trong khủng hoảng nguyễn phúc thuần trương phúc loan thuế binh dịch",
-          "mùa xuân một nghìn bảy trăm bảy mươi mốt nguyễn nhạc nguyễn huệ nguyễn lữ tây sơn thượng đạo an khê",
-          "bảng hai quy nhơn một nghìn bảy trăm bảy mươi ba lật đổ chúa nguyễn rạch gầm xoài mút năm vạn xiêm",
-          "phú xuân họ trịnh một nghìn bảy trăm tám mươi sáu quang trung ngọc hồi đống đa hai mươi chín vạn thanh ý nghĩa"
+          "chính nghĩa bảo vệ độc lập dân tộc yêu nước đoàn kết toàn dân",
+          "bình than một nghìn hai trăm tám mươi hai hịch tướng sĩ diên hồng một nghìn hai trăm tám mươi lăm đánh",
+          "tư liệu hai vua tôi đồng tâm anh em hoà mục cả nước góp sức",
+          "kế sách tiên phát chế nhân đánh nhanh thắng nhanh tướng tài giặc phi nghĩa đường xa thiếu lương"
         ],
-        "loi_giai_thich_thai_son": "Giữa thế kỉ mười tám, Đàng Trong khủng hoảng, em nhé. Chúa Nguyễn Phúc Thuần lên ngôi lúc mười hai tuổi, quyền vào tay Trương Phúc Loan, tham nhũng, thuế, binh dịch nặng nề. Mùa xuân một nghìn bảy trăm bảy mươi mốt, ba anh em Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ dựng cờ ở Tây Sơn thượng đạo chống chúa Nguyễn. Bảng hai: chiếm Quy Nhơn một nghìn bảy trăm bảy mươi ba, lật đổ chúa Nguyễn một nghìn bảy trăm bảy mươi bảy, Rạch Gầm một nghìn bảy trăm tám mươi lăm đánh tan năm vạn Xiêm, lật đổ họ Trịnh một nghìn bảy trăm tám mươi sáu, Ngọc Hồi một nghìn bảy trăm tám mươi chín đánh tan hai mươi chín vạn Thanh. Ý nghĩa: lật đổ Nguyễn, Trịnh, xoá chia cắt, bảo vệ độc lập, chủ quyền, em nhé."
+        "loi_giai_thich_thai_son": "Bốn nguyên nhân chính, em nhé. Trước hết kháng chiến là chiến tranh chính nghĩa bảo vệ độc lập dân tộc. Thứ hai nhân dân yêu nước nồng nàn, mọi tầng lớp, dân tộc tham gia, tạo khối đoàn kết toàn dân; Bình Than một nghìn hai trăm tám mươi hai, Hịch tướng sĩ, Diên Hồng một nghìn hai trăm tám mươi lăm đồng thanh hô Đánh. Tư liệu hai: vua tôi đồng tâm, anh em hoà mục, cả nước góp sức. Thứ ba kế sách đúng đắn, linh hoạt như tiên phát chế nhân, đánh nhanh thắng nhanh. Thứ tư tướng lĩnh tài năng, mưu lược; ngoài ra giặc phi nghĩa, đường xa, thiếu lương thực, không quen địa hình, em nhé."
       },
       {
         "ma_muc": "MUC_V",
-        "tieu_de_muc": "Những bài học lịch sử chính",
+        "tieu_de_muc": "Một số cuộc kháng chiến không thành công và nguyên nhân",
         "tu_khoa_mo_rong": [
-          "thứ nhất xây dựng lực lượng lũng nhai hạt nhân bộ tham mưu quang trung duyệt binh nghệ an thanh hoá",
-          "thứ hai đại đoàn kết toàn dân đem đại nghĩa thắng hung tàn chí nhân thay cường bạo lê lợi nguyễn trãi",
-          "tư liệu ba dựng gậy làm cờ tụ hội bốn phương manh lệ dưới trên một dạ cha con",
-          "thứ ba nghệ thuật quân sự dũng cảm mưu trí trần quốc tuấn đoàn binh chế trường trận tư liệu bốn"
+          "an dương vương một trăm bảy mươi chín trước công nguyên triệu đà cổ loa",
+          "nhà hồ một nghìn bốn trăm lẻ sáu lẻ bảy minh đa bang đông đô tây đô",
+          "nhà nguyễn một nghìn tám trăm năm mươi tám tám mươi bốn hiệp ước pa-tơ-nốt đầu hàng",
+          "không đoàn kết toàn dân sai lầm lãnh đạo tư liệu ba lòng dân không theo lực lượng chênh lệch"
         ],
-        "loi_giai_thich_thai_son": "Ba bài học chính, em nhé. Thứ nhất xây dựng lực lượng: Hội thề Lũng Nhai tập hợp hào kiệt, hạt nhân bộ tham mưu Lam Sơn; Quang Trung duyệt binh Nghệ An, tuyển mộ Thanh Hoá. Thứ hai đại đoàn kết toàn dân: đem đại nghĩa thắng hung tàn, lấy chí nhân thay cường bạo; bộ chỉ huy gồm Lê Lợi, Nguyễn Trãi, Trần Nguyên Hãn, Nguyễn Chích, Lê Lai. Tư liệu ba: dựng gậy làm cờ, dưới trên một dạ cha con. Thứ ba nghệ thuật quân sự dũng cảm, mưu trí, phong phú, độc đáo, như Tư liệu bốn của Trần Quốc Tuấn dùng đoàn binh chế trường trận, em nhé."
+        "loi_giai_thich_thai_son": "Ba cuộc không thành công tiêu biểu, em nhé. An Dương Vương chống Triệu một trăm bảy mươi chín trước công nguyên: Triệu Đà giảng hoà tìm bí mật thành Cổ Loa rồi đánh úp. Nhà Hồ chống Minh một nghìn bốn trăm lẻ sáu đến lẻ bảy: Đa Bang, Đông Đô thất thủ, rút về Tây Đô, tháng sáu một nghìn bốn trăm lẻ bảy thất bại. Nhà Nguyễn chống Pháp một nghìn tám trăm năm mươi tám đến tám mươi bốn, kí lần lượt Nhâm Tuất, Giáp Tuất, Hác-măng, Pa-tơ-nốt đầu hàng hoàn toàn. Nguyên nhân: không tập hợp đoàn kết toàn dân, lãnh đạo sai lầm nghiêm trọng, tương quan lực lượng chênh lệch bất lợi, em nhé."
       }
     ],
     "mo_xe_so_do": [
       {
-        "so_hieu_hinh": "Hình 3 trang 53",
+        "so_hieu_hinh": "Hình 2 trang 44",
         "tu_khoa_mo_rong": [
-          "hình ba lược đồ khởi nghĩa lam sơn một nghìn bốn trăm mười tám hai mươi bảy lam sơn chí linh",
-          "nghệ an trà lân diễn châu tân bình thuận hoá hướng tiến nghĩa quân",
-          "tốt động chúc động đông quan chi lăng xương giang viện binh minh tháng một một nghìn bốn trăm hai mươi bảy",
-          "khu vực hoạt động một nghìn bốn trăm mười tám hai mươi ba giải phóng hai mươi bốn hai mươi lăm hai mươi sáu hai mươi bảy"
+          "hình hai lược đồ đông nam á ngày nay việt nam biển đông hoàng sa trường sa",
+          "cầu nối trung quốc đông nam á lục địa hải đảo",
+          "trục giao thông châu á châu đại dương ấn độ dương thái bình dương",
+          "địa chiến lược quan trọng luôn chống ngoại xâm"
         ],
-        "loi_giai_thich_thai_son": "Hình ba trang năm mươi ba là lược đồ khởi nghĩa Lam Sơn một nghìn bốn trăm mười tám đến hai mươi bảy, em nhé. Màu cam là khu vực hoạt động một nghìn bốn trăm mười tám đến hai mươi ba quanh Lam Sơn; xanh lá nhạt là vùng giải phóng một nghìn bốn trăm hai mươi bốn đến hai mươi lăm đến Thuận Hoá; xanh nhạt là vùng giải phóng một nghìn bốn trăm hai mươi sáu đến hai mươi bảy phía Bắc. Mũi tên đỏ chỉ hướng tiến ra Bắc tháng chín một nghìn bốn trăm hai mươi sáu tới Tốt Động, Chúc Động, Đông Quan; mũi tên xanh chỉ viện binh Minh vào tháng một một nghìn bốn trăm hai mươi bảy bị chặn ở Chi Lăng, Xương Giang, em nhé."
+        "loi_giai_thich_thai_son": "Hình hai trang bốn mươi bốn là lược đồ khu vực Đông Nam Á ngày nay, em nhé. Việt Nam chạy dọc bờ Biển Đông, có quần đảo Hoàng Sa, Trường Sa, phía bắc giáp Trung Quốc, phía tây giáp Lào, Cam-pu-chia. Nhìn lược đồ thấy Việt Nam là cầu nối Trung Quốc với Đông Nam Á, giữa lục địa và hải đảo, nằm trên trục giao thông nối châu Á, châu Đại Dương, Ấn Độ Dương, Thái Bình Dương. Vị trí ấy cùng tài nguyên phong phú, dân cư đông đúc khiến Việt Nam có địa chiến lược quan trọng và luôn phải chống ngoại xâm, em nhé."
       },
       {
-        "so_hieu_hinh": "Hình 6 trang 57",
+        "so_hieu_hinh": "Hình 3 trang 46",
         "tu_khoa_mo_rong": [
-          "hình sáu lược đồ diễn biến phong trào tây sơn an khê quy nhơn nơi nổ ra khởi nghĩa",
-          "quân tây sơn tiến công nguyễn trịnh phú xuân thăng long ngọc hồi đống đa",
-          "rạch gầm xoài mút gia định hướng xâm lược xiêm thanh",
-          "lật đổ nguyễn trịnh xoá chia cắt bảo vệ độc lập chủ quyền lãnh thổ"
+          "hình ba bạch đằng dậy sóng mô hình bảo tàng lịch sử quốc gia",
+          "ba lần đánh bại xâm lược phương bắc trên sông bạch đằng",
+          "chín trăm ba mươi tám ngô quyền chín trăm tám mươi mốt lê hoàn một nghìn hai trăm tám mươi bảy tám mươi tám trần quốc tuấn",
+          "em có biết giang văn minh một nghìn sáu trăm ba mươi bảy đằng giang tự cổ huyết do hồng"
         ],
-        "loi_giai_thich_thai_son": "Hình sáu trang năm mươi bảy là lược đồ diễn biến phong trào Tây Sơn, em nhé. Cờ ở Tây Sơn thượng đạo, An Khê, Quy Nhơn là nơi nổ ra khởi nghĩa; mũi tên hồng chỉ quân Tây Sơn tiến công chúa Nguyễn xuống Gia Định, ra Phú Xuân, rồi tiến công họ Trịnh. Sao đỏ ở Rạch Gầm, Xoài Mút phía Nam đánh tan quân Xiêm; sao đỏ ở Ngọc Hồi, Đống Đa phía Bắc đánh tan quân Thanh, mũi tên xanh chỉ hướng xâm lược của Xiêm và Thanh. Lược đồ cho thấy phong trào từ địa phương thành phong trào dân tộc rộng lớn, lật đổ Nguyễn, Trịnh, xoá chia cắt, bảo vệ độc lập, em nhé."
+        "loi_giai_thich_thai_son": "Hình ba trang bốn mươi sáu là Bạch Đằng dậy sóng, mô hình trưng bày tại Bảo tàng Lịch sử quốc gia, em nhé. Hình gợi ba lần đánh bại quân xâm lược phương Bắc trên sông Bạch Đằng: chín trăm ba mươi tám Ngô Quyền thắng Nam Hán, chín trăm tám mươi mốt Lê Hoàn thắng Tống, một nghìn hai trăm tám mươi bảy đến tám mươi tám Trần Nhân Tông, Trần Quốc Tuấn thắng Nguyên. Mục Em có biết kể Giang Văn Minh một nghìn sáu trăm ba mươi bảy đối lại: Đằng Giang tự cổ huyết do hồng, nghĩa sông Bạch Đằng xưa máu vẫn còn loang đỏ, em nhé."
       }
     ],
     "bay_sai_thi_cu": [
       {
         "tu_khoa_mo_rong": [
-          "bẫy bảng một bắc thuộc lẫn năm",
-          "hai bà trưng bốn mươi bốn mươi ba bà triệu hai trăm bốn mươi tám lý bí năm trăm bốn mươi hai vạn xuân năm trăm bốn mươi bốn",
-          "phùng hưng cuối thế kỉ tám ngô quyền chín trăm ba mươi tám bạch đằng kết thúc đô hộ",
-          "hán ngô lương tuỳ đường chính quyền cai trị"
+          "bẫy bạch đằng ba lần",
+          "chín trăm ba mươi tám nam hán chín trăm tám mươi mốt tống một nghìn hai trăm tám mươi bảy tám mươi tám nguyên",
+          "ngô quyền lê hoàn trần nhân tông trần quốc tuấn",
+          "như nguyệt lý thường kiệt một nghìn không trăm bảy mươi lăm bảy mươi bảy không phải bạch đằng"
         ],
-        "loi_giai_thich_thai_son": "Bẫy thứ nhất là lẫn năm, người lãnh đạo, chính quyền cai trị ở Bảng một, em nhé. Hai Bà Trưng năm bốn mươi chống nhà Hán, thất bại năm bốn mươi ba; Bà Triệu năm hai trăm bốn mươi tám chống nhà Ngô; Lý Bí năm năm trăm bốn mươi hai chống nhà Lương, lập Vạn Xuân năm năm trăm bốn mươi bốn, đến năm sáu trăm lẻ hai nhà Tuỳ đàn áp; Phùng Hưng cuối thế kỉ tám chống nhà Đường. Bạch Đằng chín trăm ba mươi tám của Ngô Quyền mới kết thúc hoàn toàn hơn một nghìn năm đô hộ, không phải các cuộc trước, em nhé."
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất là lẫn các trận Bạch Đằng, em nhé. Bạch Đằng có ba lần: chín trăm ba mươi tám Ngô Quyền thắng Nam Hán, chín trăm tám mươi mốt Lê Hoàn thắng Tống, một nghìn hai trăm tám mươi bảy đến tám mươi tám Trần Nhân Tông, Trần Quốc Tuấn thắng Nguyên. Còn Lý Thường Kiệt chống Tống một nghìn không trăm bảy mươi lăm đến bảy mươi bảy quyết chiến ở phòng tuyến Như Nguyệt, tỉnh Bắc Ninh, không phải Bạch Đằng. Ghi đúng năm, người chỉ huy, trận quyết chiến theo Bảng một, em nhé."
       },
       {
         "tu_khoa_mo_rong": [
-          "bẫy lam sơn mốc thời gian",
-          "lũng nhai một nghìn bốn trăm mười sáu khởi nghĩa một nghìn bốn trăm mười tám đông quan tháng mười hai một nghìn bốn trăm hai mươi bảy",
-          "chí linh ba lần rút tạm hoà hoãn một nghìn bốn trăm hai mươi ba hai mươi bốn nguyễn chích nghệ an",
-          "tốt động chúc động tháng mười một một nghìn bốn trăm hai mươi sáu chi lăng xương giang tháng mười một nghìn bốn trăm hai mươi bảy"
+          "bẫy nguyên nhân thắng lợi thiếu ý",
+          "chính nghĩa đoàn kết toàn dân kế sách tướng tài",
+          "giặc phi nghĩa đường xa thiếu lương không quen địa hình",
+          "bình than diên hồng hịch tướng sĩ tư liệu hai đồng tâm"
         ],
-        "loi_giai_thich_thai_son": "Bẫy thứ hai là lẫn mốc Lam Sơn, em nhé. Hội thề Lũng Nhai một nghìn bốn trăm mười sáu, khởi nghĩa đầu một nghìn bốn trăm mười tám, không gộp hai mốc. Những năm đầu ba lần rút lên Chí Linh, giai đoạn một nghìn bốn trăm hai mươi ba đến hai mươi bốn tạm hoà hoãn, rồi Nguyễn Chích hiến kế vào Nghệ An. Tháng mười một một nghìn bốn trăm hai mươi sáu thắng Tốt Động, Chúc Động; tháng mười một nghìn bốn trăm hai mươi bảy thắng Chi Lăng, Cân Trạm, Phố Cát, Xương Giang; tháng mười hai một nghìn bốn trăm hai mươi bảy Hội thề Đông Quan, quân Minh rút hết, em nhé."
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là nêu thiếu nguyên nhân thắng lợi, em nhé. Phải đủ bốn ý chính: chiến tranh chính nghĩa; yêu nước, đoàn kết toàn dân, dẫn Bình Than, Diên Hồng, Tư liệu hai vua tôi đồng tâm; kế sách đúng đắn, linh hoạt, nghệ thuật quân sự độc đáo như tiên phát chế nhân, đánh nhanh thắng nhanh; tướng lĩnh tài năng, mưu lược. Thêm ý giặc xâm lược phi nghĩa, đường hành quân xa, thiếu lương thực, không quen địa hình, điều kiện tự nhiên Đại Việt. Thiếu một ý là mất điểm, em nhé."
       },
       {
         "tu_khoa_mo_rong": [
-          "bẫy tây sơn bảng hai",
-          "một nghìn bảy trăm bảy mươi mốt dựng cờ quy nhơn bảy mươi ba lật chúa nguyễn bảy mươi bảy nguyễn nhạc hoàng đế bảy mươi tám",
-          "rạch gầm xoài mút tám mươi lăm năm vạn xiêm phú xuân họ trịnh tám mươi sáu",
-          "quang trung tám mươi tám ngọc hồi đống đa tám mươi chín hai mươi chín vạn thanh"
+          "bẫy kháng chiến không thành công",
+          "triệu một trăm bảy mươi chín trước công nguyên minh một nghìn bốn trăm lẻ sáu lẻ bảy pháp một nghìn tám trăm năm mươi tám tám mươi bốn",
+          "không đoàn kết sai lầm lãnh đạo lực lượng chênh lệch",
+          "hồ nguyên trừng thần không sợ đánh chỉ sợ lòng dân không theo"
         ],
-        "loi_giai_thich_thai_son": "Bẫy thứ ba là lẫn Bảng hai Tây Sơn, em nhé. Dựng cờ mùa xuân một nghìn bảy trăm bảy mươi mốt, chiếm Quy Nhơn một nghìn bảy trăm bảy mươi ba, lật đổ chúa Nguyễn một nghìn bảy trăm bảy mươi bảy, Nguyễn Nhạc lên ngôi hoàng đế một nghìn bảy trăm bảy mươi tám đóng đô Đồ Bàn. Rạch Gầm, Xoài Mút một nghìn bảy trăm tám mươi lăm đánh tan năm vạn quân Xiêm, không phải quân Thanh. Một nghìn bảy trăm tám mươi sáu hạ Phú Xuân, lật đổ họ Trịnh; một nghìn bảy trăm tám mươi tám Nguyễn Huệ lên ngôi Quang Trung; một nghìn bảy trăm tám mươi chín Ngọc Hồi, Đống Đa đánh tan hai mươi chín vạn quân Thanh, em nhé."
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là lẫn thắng lợi với không thành công, em nhé. Không thành công gồm chống Triệu một trăm bảy mươi chín trước công nguyên, chống Minh một nghìn bốn trăm lẻ sáu đến lẻ bảy, chống Pháp một nghìn tám trăm năm mươi tám đến tám mươi bốn. Nguyên nhân ba ý: không tập hợp đoàn kết toàn dân, lãnh đạo, chỉ huy sai lầm nghiêm trọng, tương quan lực lượng chênh lệch bất lợi. Tư liệu ba Hồ Nguyên Trừng nói thần không sợ đánh, chỉ sợ lòng dân không theo, là bài học đoàn kết, em nhé."
       }
     ],
     "lien_he_thuc_tien": [
       {
         "tu_khoa_mo_rong": [
-          "luyện tập bảng thống kê trục thời gian tây sơn",
-          "tên khởi nghĩa thời gian địa điểm bùng nổ người lãnh đạo kết quả thế kỉ ba trước công nguyên thế kỉ mười chín",
-          "trục thời gian sự kiện chính phong trào tây sơn bảng hai hình sáu",
-          "bình ngô đại cáo sự kiện tiêu biểu lam sơn một nghìn bốn trăm mười tám hai mươi bảy"
+          "luyện tập sơ đồ tư duy kháng chiến thắng lợi",
+          "thời gian đối tượng xâm lược chiến thắng tiêu biểu kết quả",
+          "tướng tài ngô quyền lý thường kiệt trần quốc tuấn quang trung ấn tượng",
+          "trước cách mạng tháng tám một nghìn chín trăm bốn mươi lăm bảng một"
         ],
-        "loi_giai_thich_thai_son": "Luyện tập một hoàn thành bảng thống kê nội dung chính các cuộc khởi nghĩa, chiến tranh giải phóng từ thế kỉ ba trước Công nguyên đến cuối thế kỉ mười chín, gồm tên, thời gian, địa điểm bùng nổ, người lãnh đạo, kết quả, lấy đúng Bảng một, Bảng hai, em nhé. Luyện tập hai xây dựng trục thời gian sự kiện chính phong trào Tây Sơn. Vận dụng một khai thác Bình Ngô đại cáo của Nguyễn Trãi, chỉ ra sự kiện tiêu biểu của Lam Sơn một nghìn bốn trăm mười tám đến hai mươi bảy, đối chiếu Tư liệu hai, ba, em nhé."
+        "loi_giai_thich_thai_son": "Luyện tập một lập sơ đồ tư duy một số kháng chiến thắng lợi trước Cách mạng tháng Tám một nghìn chín trăm bốn mươi lăm, gồm thời gian, đối tượng xâm lược, chiến thắng tiêu biểu, kết quả, lấy đúng Bảng một, em nhé. Luyện tập hai kể tên tướng tài giỏi như Ngô Quyền, Lê Hoàn, Lý Thường Kiệt, Trần Quốc Tuấn, Nguyễn Huệ, chọn một vị ấn tượng nhất và giải thích bằng chiến công, kế sách cụ thể trong sách. Đừng thêm chiến công ngoài bài khi chưa sưu tầm tư liệu, em nhé."
       },
       {
         "tu_khoa_mo_rong": [
           "vận dụng bài học lịch sử xây dựng bảo vệ tổ quốc hiện nay",
-          "xây dựng lực lượng đại đoàn kết toàn dân nghệ thuật quân sự mưu trí",
-          "tự hào truyền thống đấu tranh bất khuất sẵn sàng đóng góp xây dựng bảo vệ tổ quốc",
-          "lấy ví dụ chứng minh đoàn kết địa phương học tập rèn luyện"
+          "đoàn kết toàn dân chính nghĩa kế sách linh hoạt lãnh đạo tài năng",
+          "trân trọng tự hào truyền thống đền ơn đáp nghĩa sẵn sàng đóng góp",
+          "tư liệu ba lòng dân không theo bài học không đoàn kết"
         ],
-        "loi_giai_thich_thai_son": "Vận dụng hai hỏi bài học lịch sử có ý nghĩa thế nào với xây dựng, bảo vệ Tổ quốc hiện nay, lấy ví dụ chứng minh, em nhé. Ba bài học vẫn nguyên giá trị: xây dựng lực lượng, xây dựng khối đại đoàn kết toàn dân, nghệ thuật quân sự dũng cảm, mưu trí. Hôm nay em tự hào truyền thống đấu tranh bất khuất, đoàn kết trong lớp, địa phương, học tập, rèn luyện, tham gia hoạt động đền ơn đáp nghĩa, sẵn sàng đóng góp xây dựng, bảo vệ Tổ quốc. Ví dụ phải gắn đúng bài học, không nói chung chung, em nhé."
+        "loi_giai_thich_thai_son": "Vận dụng yêu cầu sưu tầm thêm tư liệu, chỉ ra bài học từ lịch sử chống ngoại xâm và giá trị với xây dựng, bảo vệ Tổ quốc hiện nay, em nhé. Bài học cốt lõi: giữ chính nghĩa, xây khối đoàn kết toàn dân, kế sách linh hoạt, lãnh đạo tài năng, tránh sai lầm không nghe dân, chủ hoà, cố thủ như các cuộc không thành công. Hôm nay em trân trọng, tự hào truyền thống, tham gia đền ơn đáp nghĩa địa phương, sẵn sàng đóng góp xây dựng, bảo vệ Tổ quốc, em nhé."
       }
     ],
     "luyen_phan_xa_dung_sai": [
       {
         "id": "LS11_B09_PX1",
-        "nhan_dinh": "Hai Bà Trưng khởi nghĩa năm 40, Trưng Trắc lên làm vua sau thắng lợi bước đầu.",
+        "nhan_dinh": "Ngô Quyền đánh bại quân Nam Hán trên sông Bạch Đằng năm 938.",
         "tu_khoa_dap_an": [
           "đúng",
           "chính xác",
-          "năm bốn mươi hai bà trưng trưng trắc làm vua"
+          "chín trăm ba mươi tám ngô quyền bạch đằng"
         ],
-        "giai_thich_chuan": "Đúng em nhé. Bảng một trang năm mươi mốt."
+        "giai_thich_chuan": "Đúng em nhé. Mở đầu Bảng một."
       },
       {
         "id": "LS11_B09_PX2",
-        "nhan_dinh": "Lý Bí thành lập nước Vạn Xuân năm 542 ngay khi khởi nghĩa bùng nổ.",
+        "nhan_dinh": "Lý Thường Kiệt thắng quân Tống ở trận Bạch Đằng năm 981.",
         "tu_khoa_dap_an": [
           "sai",
           "không đúng",
-          "khởi nghĩa năm trăm bốn mươi hai vạn xuân năm trăm bốn mươi bốn"
+          "chín trăm tám mươi mốt lê hoàn lý thường kiệt như nguyệt"
         ],
-        "giai_thich_chuan": "Sai em nhé. Vạn Xuân năm sau đó."
+        "giai_thich_chuan": "Sai em nhé. Năm ấy Lê Hoàn chỉ huy."
       },
       {
         "id": "LS11_B09_PX3",
-        "nhan_dinh": "Hội thề Lũng Nhai diễn ra năm 1416, trước khi Lê Lợi xưng Bình Định Vương năm 1418.",
+        "nhan_dinh": "Hội nghị Diên Hồng năm 1285 các bô lão đồng thanh hô Đánh.",
         "tu_khoa_dap_an": [
           "đúng",
           "chính xác",
-          "lũng nhai một nghìn bốn trăm mười sáu bình định vương mười tám"
+          "diên hồng một nghìn hai trăm tám mươi lăm đánh"
         ],
-        "giai_thich_chuan": "Đúng em nhé. Hai mốc riêng biệt."
+        "giai_thich_chuan": "Đúng em nhé. Đoàn kết toàn dân."
       },
       {
         "id": "LS11_B09_PX4",
-        "nhan_dinh": "Nguyễn Chích hiến kế chuyển hướng hoạt động vào Nghệ An cho nghĩa quân Lam Sơn.",
-        "tu_khoa_dap_an": [
-          "đúng",
-          "chính xác",
-          "nguyễn chích nghệ an mở rộng địa bàn"
-        ],
-        "giai_thich_chuan": "Đúng em nhé. Hình bốn giai đoạn hai."
-      },
-      {
-        "id": "LS11_B09_PX5",
-        "nhan_dinh": "Chiến thắng Rạch Gầm – Xoài Mút năm 1785 đánh tan 29 vạn quân Thanh.",
+        "nhan_dinh": "Kháng chiến chống quân Minh của nhà Hồ giành thắng lợi năm 1407.",
         "tu_khoa_dap_an": [
           "sai",
           "không đúng",
-          "rạch gầm năm vạn xiêm ngọc hồi hai mươi chín vạn thanh"
+          "tháng sáu một nghìn bốn trăm lẻ bảy thất bại"
         ],
-        "giai_thich_chuan": "Sai em nhé. Đó là quân Xiêm."
+        "giai_thich_chuan": "Sai em nhé. Nhà Hồ thất bại."
       },
       {
-        "id": "LS11_B09_PX6",
-        "nhan_dinh": "Phong trào Tây Sơn lật đổ chính quyền Nguyễn – Trịnh, xoá bỏ tình trạng chia cắt đất nước.",
+        "id": "LS11_B09_PX5",
+        "nhan_dinh": "Quang Trung thắng quân Thanh ở Ngọc Hồi – Đống Đa năm 1789.",
         "tu_khoa_dap_an": [
           "đúng",
           "chính xác",
-          "lật đổ nguyễn trịnh xoá chia cắt"
+          "một nghìn bảy trăm tám mươi chín ngọc hồi đống đa"
         ],
-        "giai_thich_chuan": "Đúng em nhé. Ý nghĩa lịch sử Tây Sơn."
+        "giai_thich_chuan": "Đúng em nhé. Đánh nhanh thắng nhanh."
+      },
+      {
+        "id": "LS11_B09_PX6",
+        "nhan_dinh": "Hiệp ước Pa-tơ-nốt năm 1884 đánh dấu thắng lợi của triều Nguyễn trước Pháp.",
+        "tu_khoa_dap_an": [
+          "sai",
+          "không đúng",
+          "pa-tơ-nốt đầu hàng hoàn toàn một nghìn tám trăm tám mươi bốn"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Đầu hàng hoàn toàn."
       }
     ]
   }
