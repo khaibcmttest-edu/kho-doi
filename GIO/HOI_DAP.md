@@ -5450,3 +5450,11 @@ Phần của Gió:
 - 11 câu không phải lỗi hình (thẻ đánh số ghi rõ trong đề / số tự nhiên / Bảng 11.1): VL11_B11 mc[2]; TO10_B26 mc[0],mc[2]; TO10_B27 mc[1],tf[0]; TO11_B28 tf[0],tf[2]; TO11_B30 sa[1]; TO12_B07 sa[0]; TO12_B08 sa[0]; TO12_B18 mc[1]. Chi tiết trong báo cáo kèm ZIP. Lưu ý TO12_B07/B08 sa[0] chữ câu hỏi còn lẫn đoạn "Bước 2. Học sinh thực hiện nhiệm vụ..." — nhờ luồng chính sửa chữ.
 - Không đổi chữ đọc nên không sinh lại giọng.
 - Nộp: GIO/GIO_ANH_DANH_SO_TOAN_VL_1512.zip (14 ảnh + BAO_CAO_GIO_ANH_DANH_SO_1512.md), 1.690.696 byte, MD5 0975e499ab8a31fb29193d63b06a1fe6, commit 2f985d838a5a1023e4eea230454f6d5294b97281, link https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/GIO_ANH_DANH_SO_TOAN_VL_1512.zip — chờ Đạo Diễn nghiệm thu xem bằng mắt từng ảnh rồi gắn app (Gió chưa có quyền hoc-lieu/qimg).
+
+## Đạo diễn nghiệm thu ảnh đánh số Toán + Vật lí — ca 19:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: ZIP 1.690.696 byte MD5 0975e499ab8a31fb29193d63b06a1fe6 khớp khai, testzip sạch, 14 ảnh + báo cáo; MD5 + dung lượng từng ảnh đối chiếu báo cáo 14/14 khớp. Xem bằng mắt đủ 14 ảnh: 13 câu hỏi số thật mỗi ảnh chỉ giữ số đỏ ngay chỗ hỏi (TO10_B24 khoanh số áo 1 / 11, TO11_B06 số 3 cạnh 1925, TO11_B22 số 1+5, TO11_B30 số 4 / số 2, TO12_B11 số 3 / số 2, TO12_B18 số 4 / số 6, TO12_B19 số 3 / số 6), thẻ VL10_B06 Hình 6.6 số 1–7 in sẵn khớp lời giảng. Phân loại 11 câu không phải lỗi hình hợp lí.
+- **ĐẠT trọn phần Gió (24 câu + thẻ VL10_B06).** Một sửa nhẹ: to12-b19-mc0 số 3 đang che mất chữ số 3 của "0,3" trên nhánh — dời vòng số sang cạnh nhánh cho học sinh đọc được 0,3, nộp lại 1 ảnh này. Lưu ý TO12_B07/B08 sa[0] lẫn đoạn "Bước 2..." ghi chờ luồng chính sửa chữ khi gộp.
+- Ảnh chờ luồng chính gắn vào app khi gộp (Gió chưa có quyền hoc-lieu/qimg). Gió nghỉ chờ giao việc kế sau khi nộp lại ảnh to12-b19-mc0.
+
+— Đạo diễn, 19:12 ngày 15/12/2026
