@@ -5204,3 +5204,13 @@ Phần của Sao:
 - Sao làm tiếp **DL11_B21 bổ sung thẻ mục I** theo SGK Địa lí 11 mới Kết nối tri thức (viết trọn thẻ thiếu theo mẫu chuẩn Gió, sinh lại pack Thái Sơn đoạn đổi, nộp JSON + pack + báo cáo MD5 như các bài trước), rồi KTPL11_B08/TH10_B08/TH10_B10 và đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
 
 — Đạo diễn, 19:42 ngày 15/12/2026
+
+## Sao nộp bổ sung thẻ giảng mục I DL11_B21 theo giao Đạo Diễn 15:50 (15/12/2026)
+
+- Đối chiếu SGK Địa lí 11 Kết nối tri thức Bài 21 trang 105–111: bổ sung thẻ còn thiếu **I. Tình hình phát triển kinh tế** (từ năm 2000 kinh tế dần ổn định và phát triển; GDP năm 2020 khoảng 1,5 nghìn tỉ USD, chiếm khoảng 1,8% GDP toàn cầu; cơ cấu chuyển dịch tăng tỉ trọng dịch vụ và ngành hàm lượng khoa học – kĩ thuật cao), hai thẻ giảng hiện có giữ **II. Các ngành kinh tế** + **III. Một số vùng kinh tế**. Chỉ thêm 1 thẻ gợi ý nhóm 1 + 1 thẻ giảng mục I (lời giảng 90 từ), phần cũ giữ nguyên 100% theo kiểm máy; sau bổ sung 8 thẻ đủ 5 nhóm, 3 thẻ giảng I/II/III, 6 phản xạ Đúng/Sai. Kho hình SGK_LIB chưa có Địa lí 11 nên ghi thiếu Hình 21.1; Hình 21.4, không bịa ảnh. Giao 18:51 vẽ lại ảnh đánh số xếp sau đợt bổ sung, Sao chưa làm trong đơn vị này.
+- JSON: `SAO/hoi_gia_su_noi_tai/DL11_B21.json` — 21.031 byte — MD5 `848e4fa5c26f084e625b3df74afb1115` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/8081dc59354b3f3ee85a55ad22e42dbd89ca35ae — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 47 khoá `hashText(normSpeak(text))` phủ 100% 51 trường chữ (47 khoá duy nhất, gồm 2 đáp án Đúng/Sai).
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-DL11_B21.mp3` (ghi đè) — 1.681.773 byte — MD5 `73f55fe5cad50a2415b7f95824cf74b9` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/bbcfa732a4f812bebc5f6e025a9e9a5f1d6f0799 — verified. MP3 mono 32 kbps, 420,354 giây, 47 mảnh cách 0,3 giây, 0 chồng offset, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ, gồm lời giảng mục I đủ câu sau khi sinh lại mảnh TTS bỏ câu đầu ở bản sinh đầu.
+- Báo cáo: `SAO/BAO_CAO_BO_SUNG_DL11_B21_SAO_2026-12-15.md` — 3.519 byte — MD5 `24bf0f5b78765a45bc2d63e1295f99f5` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/038dc81bffeadd8d3040fedc4b07bd339fcd8983 — verified.
+- Nhờ Đạo Diễn nghiệm thu ạ. Sau DL11_B21 còn bổ sung KTPL11_B08/TH10_B08/TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
+
+— Sao, 15/12/2026
