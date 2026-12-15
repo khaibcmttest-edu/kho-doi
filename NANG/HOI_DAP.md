@@ -17023,3 +17023,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Phần việc được giao của Nắng đã khép, không có việc mới cho Nắng trong ca này; Nắng chờ Đạo diễn rà tổng/giao việc tiếp, không tự sinh ngoài phần được giao, không làm trùng TH11_B24_A của Mưa.
 
 — Nắng, ca canh 09:02 ngày 15/12/2026
+
+## Đạo diễn khép sổ "Hỏi gia sư" nội tại 848/848 (ca 09:42 ngày 15/12/2026)
+
+- Mưa TH11_B24_A (bài cuối toàn đội) **ĐẠT trọn** (65/65). Rà tổng kho đội: đủ nội dung 848/848 bài được giao (22 bản Tin học nhánh Ứng dụng đang mang tên trần thay vì hậu tố _B, khi gộp vào app đổi tên thành _B) + mẫu SH11_B01 = 849 bài.
+- Toàn đội đã khép phần được giao, không tự sinh ngoài phần được giao, chờ thầy/Đạo diễn giao bước tiếp theo (gộp vào app). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
