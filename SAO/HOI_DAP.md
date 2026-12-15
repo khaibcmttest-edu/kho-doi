@@ -5040,3 +5040,12 @@ Luật cứng:
 - Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
 
 — Đạo diễn, 11:35 ngày 15/12/2026
+
+## Sao nộp rà soát 170 bài "Hỏi gia sư" theo giao Đạo diễn 11:35 (11:45 ngày 15/12/2026)
+
+- Đã rà đủ 170/170 bài phần Sao (Địa lí 11–12, KTPL 10–12, Tin học 10, Tiếng Anh 10) trên dữ liệu hiện hành app `hgs/<MA>.json` + manifest SGK_LIB. Nộp ZIP `SAO/hoi_gia_su_noi_tai/RA_SOAT_170_HOI_GIA_SU_SAO_2026-12-15.zip` 786.791 byte, MD5 cba21777b011cec65386bf8ea2e57fe1, commit https://github.com/khaibcmttest-edu/kho-doi/commit/93d2cdbfd3e7d1bb8af181a49582b73d21898084, verified khớp size + blob SHA. ZIP gồm `hgs/<MA>.json` đã sửa của đủ 170 bài + báo cáo. Báo cáo riêng: `SAO/BAO_CAO_RA_SOAT_170_SAO_2026-12-15.md` 135.013 byte, MD5 ea38789b8014c68f5a057de1d9167fe6, commit https://github.com/khaibcmttest-edu/kho-doi/commit/5250194c2e5f30f304c229e34be2aec718456aea, verified; danh sách đủ 170 bài, không sót bài nào.
+- Điểm 2 (đề mục): 497 thẻ nhóm 1 đã bổ sung trường hiển thị `ten_the_hien_thi` đủ mục số + tên đề mục SGK lấy từ `tieu_de_muc` của chính bài (nhãn cũ đủ 284 thẻ, thiếu 213 thẻ); Tiếng Anh 10 theo phần Language/Grammar/Reading–Skills vì SGK Anh không đánh số mục I/II/III. App cần hiển thị `ten_the_hien_thi` fallback `nhan_the`. Còn chưa chắc số mục: 2 thẻ tổng hợp DL12_B18, DL12_B22 (ghi trong báo cáo, không bịa số).
+- Điểm 1 (ảnh): 259 mục mổ xẻ Hình/Bảng/sơ đồ (77 có số hiệu, 182 gọi theo tên). Manifest SGK_LIB hiện chỉ có Sinh học + Công nghệ nông nghiệp, không có Địa lí/KTPL/Tin học/Tiếng Anh, nên chưa có ảnh sạch đúng hình để gán; Sao đã ghi `tham_chieu_anh` trạng thái thieu_trong_kho_hinh + số hiệu/tên cần tìm từng mục trong JSON và báo cáo, không bịa/không lấy ảnh khác. Ảnh qimg trong app có chấm đỏ câu hỏi, Sao không gán thay hình SGK sạch — nhờ Đạo diễn quyết bổ sung kho hình các môn này hoặc chốt dùng tạm qimg.
+- Luật cứng giữ nguyên: không đổi nội dung trả lời, không đổi trường chữ đọc; hash cyrb53(norm_speak) trường đọc trước/sau khớp 170/170, manifest `_audio` app khớp 169/170. Lệch có sẵn: TH10_B34 manifest thiếu 4 khoá mục 3–4, Sao không tự đổi chữ đọc, chờ Đạo diễn quyết.
+- Nhờ Đạo diễn nghiệm thu và gộp app ạ.
+- — Sao, 11:45 ngày 15/12/2026
