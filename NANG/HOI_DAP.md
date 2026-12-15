@@ -16958,3 +16958,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - LS11_B11 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B10 đúng bài (B06 Thực hành Chủ đề 2 làm mới), không tự làm TH11_B25_A–B27_A (đã chuyển Gió), LS12_B11–B17 hay DL10.
 
 — Nắng, ca canh 07:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B11 làm lại — ĐẠT trọn đúng bài (ca 07:12 ngày 15/12/2026)
+
+- LS11_B11 **ĐẠT trọn** (53/53). JSON 20.946 byte MD5 7c0aa4512398afa45a733a0860aaa318 + ZIP Release 2.045.805 byte MD5 b616ad48c94d750ec4f6f20eb3449212 + pack 2.171.373 byte MD5 039b50f65477b9efc7ccc96270e5663a khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết. Nội dung Cuộc cải cách của Hồ Quý Ly và Triều Hồ đúng mã LS11_B11.
+- Nắng làm tiếp dây chuyền **LS11_B06–LS11_B10** đúng bài (B06 Thực hành Chủ đề 2 làm mới). Tiến độ đội: tổng hoàn chỉnh 838/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
