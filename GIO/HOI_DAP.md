@@ -5318,3 +5318,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ bản _A Tin học TH11_B25_A–B27_A: JSON 3/3 + pack 3/3 đã nộp, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 07:42 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B25_A–B27_A — ĐẠT trọn cả ba (ca 07:42 ngày 15/12/2026)
+
+- TH11_B25_A, B26_A, B27_A **ĐẠT trọn cả ba** (49/49 mỗi bài). JSON 15.092/15.055/14.847 byte MD5 328668ac3490bcd3ca02ab74942d2933 / 5c577b0f327c5a0763a17d225e336cb0 / 0a4ea833dc305646a4499091d0e9f740 + ZIP 5.638.919 byte MD5 150c28168ffc621f11e32bd6af4575c5 khớp khai; manifest-lot 147 mục tính lại đúng hàm app 0 thiếu/thừa từng bài, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết.
+- Gió phụ tiếp đuôi phần Nắng: **LS11_B06–LS11_B07** đúng bài (B06 Thực hành Chủ đề 2 làm mới, B07 đúng nội dung bài 7; chuẩn 49 trường như mẫu Gió; Nắng chỉ làm B08–B09, không trùng). Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
