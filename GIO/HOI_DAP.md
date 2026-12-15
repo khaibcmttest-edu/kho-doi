@@ -5404,3 +5404,13 @@ Việc rà từng bài:
 - Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
 
 — Đạo diễn, 13:13 ngày 15/12/2026
+
+## Gió nộp bổ sung số mục SGK 165 bài (Vật lí + Toán 10–12 + mẫu SH11_B01) — ca 13:28 ngày 15/12/2026
+
+- Đã rà đủ 165/165 bài theo giao việc 13:13 ngày 15/12/2026. ZIP JSON đã sửa (165 JSON + báo cáo, 166 file, testzip sạch): https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_BO-SUNG-SO-MUC-165_1512.zip — 625.632 byte, MD5 69106045981bc8f9ad11d9ef6757da4b, commit 8d0101aac5aac2347a688e8ebb172e006319be3c. Báo cáo riêng: GIO/hoi_gia_su_noi_tai/BAO_CAO_BO_SUNG_SO_MUC_165_GIO_1512.md — 51.481 byte, MD5 9fd6ce11af8978343e589119a2d96593, commit 007aa1778e663ba0c772bd56a68596ad4ed3b1d0. Đã tải raw về đối chiếu dung lượng + MD5 khớp cả hai.
+- Số mục: 637 thẻ giảng, 626 thẻ có số mục đúng SGK KNTT trong `de_muc_sgk` dạng "I. Tên đề mục"/"1. Tên đề mục" (mục con/gộp II.1, 1a, 3a và 3b giữ cấu trúc sách); 3 thẻ khung "Em có biết?" + 8 thẻ thuộc TO10_B25/TO11_B27 sách không chia mục đánh số nên `so_muc_sgk=null` kèm ghi chú, không bịa số. Chuẩn hoá `nhan_the_hien_thi` thành "Giảng kỹ mục I. Tên đề mục" và bổ sung `so_muc_sgk` tách riêng, đồng bộ `de_muc_sgk` ở entry giảng + thẻ chốt ý.
+- Điểm cần Đạo diễn lưu ý khi gộp app: trường `nhan_the` cũ (trường được đọc) còn 104/637 thẻ thiếu số mục — app BẮT BUỘC ưu tiên hiển thị `nhan_the_hien_thi`/`de_muc_sgk` thay `nhan_the` ở thẻ giảng thì thầy mới thấy số mục; Gió không tự đổi `nhan_the` vì lệch khoá hash giọng Thái Sơn.
+- Ảnh: gắn `anh_sgk` cho thẻ giảng từng mục — SH11_B01 mục IV gắn Hình 1.2 đã có trong sgk-lib (kiểm HTTP 200), mục III ghi Hình 1.1 thiếu; 164 bài Vật lí/Toán kho sgk-lib (1.325 ảnh) chưa có hai môn này nên `anh_sgk=null`, báo cáo liệt kê đủ số hiệu Hình/Bảng cần tìm từng bài (329/330 thẻ mổ xẻ thiếu ảnh), không bịa ảnh. Mirror `anh_sgk` ở thẻ mổ xẻ cho thống nhất chuẩn đội.
+- Luật cứng: không đổi trường chữ được đọc nào, kiểm máy raw_fragments trước/sau giống hệt 165/165 bài. Đối chiếu chéo chuẩn ghi số mục cả đội đã ghi trong báo cáo. Gió chờ Đạo diễn nghiệm thu gộp app.
+
+— Gió, ca 13:28 ngày 15/12/2026
