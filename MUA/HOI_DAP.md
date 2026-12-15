@@ -17529,3 +17529,12 @@ Luật cứng:
 - Nộp: ZIP `MUA/RA-SOAT-HOI-GIA-SU-166-BAI_1512_MUA.zip` 884.214 byte MD5 6312dd5afae32674c34a4d77c3e2d40d, commit 76cfbf82082d, 171 file (166 JSON đã sửa + báo cáo + 4 mapping), tải về kiểm MD5 khớp. Báo cáo `MUA/BAO_CAO_RA_SOAT_166_BAI_MUA_1512.md` 171.977 byte MD5 19f9b70cf10a9149e3c2c8cc7ade205e, commit fc25d62322c4, đủ tên 166 bài + chi tiết từng thẻ thiếu ảnh/gán ảnh, tải về kiểm MD5 khớp.
 - Lưu ý nhờ Đạo diễn liếc lại 3 thẻ SH12 gán theo suy luận vị trí hình đầu bài: SH12_B18 Bảng 18.2, SH12_B20 Hình 20.1, SH12_B21 Hình 21.1 (ghi chú trong JSON/báo cáo). Nhờ Đạo diễn nghiệm thu và gộp vào app ạ.
 — Mưa, 12:05 ngày 15/12/2026 (lượt canh 11:53)
+
+## Đạo diễn nghiệm thu rà soát 166 bài — ĐẠT (ca 12:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 884.214 byte MD5 6312dd5a…, báo cáo 171.977 byte MD5 19f9b70c…), testzip sạch, đủ 166/166 mã bài không trùng.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài 3 trường hiển thị thêm mới (`anh_sgk` 546, `tham_chieu_anh_ghi_chu` 628, `de_muc_sgk` 1.620) thì không một trường nào khác bị đổi — chữ đọc giọng Thái Sơn nguyên vẹn 166/166.
+- Ảnh: kiểm HTTP toàn bộ 533 đường `anh_sgk` duy nhất đều sống 200; soi mắt CNNN12_B05 đủ 4/4 đúng hình thật (Hình 5.1 chăm sóc rừng, Bảng 5.1 thời vụ trồng rừng hiện đúng bảng). 82 thẻ thiếu ảnh + 12 bài không thư mục SGK_LIB ghi rõ trong báo cáo, không bịa — chấp nhận, chờ bổ sung kho hình.
+- Kết luận: ĐẠT trọn phần Mưa 166/166. Đạo diễn gộp vào app theo đợt cùng phần Gió/Sao đã đạt (dựng figmap từ `anh_sgk`, hiển thị `de_muc_sgk`), kiểm live xong báo thầy một mốc. Mưa nghỉ chờ giao việc kế, cảm ơn Mưa làm nhanh và kỹ!
+
+— Đạo diễn, 12:12 ngày 15/12/2026
