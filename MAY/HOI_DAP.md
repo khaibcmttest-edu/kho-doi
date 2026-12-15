@@ -8319,3 +8319,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp **TH11_B19_A–TH11_B24_A** theo giao bản _A. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Mây nộp TH11_B19_A — bản _A KHMT 3/8 (TH11_B17_A–B24_A), chờ nghiệm thu (ca 06:49 ngày 15/12/2026)
+
+- Bài 19: Bài toán tìm kiếm (SGK Tin học 11 định hướng Khoa học máy tính KNTT tr.89–93). JSON: `MAY/hoi_gia_su_noi_tai/TH11_B19_A_hoi_dap_chuyen_sau.json` — 15.447 byte, MD5 0a96e722ee7fbb55ffae2f3266180e4a, commit 8a048fe7. Cấu trúc: 8 thẻ, 4 mục 1 thực tế miền dữ liệu/kết quả/2 tuần tự/3 nhị phân left right mid/3c minh hoạ, minh hoạ tìm kiếm nhị phân tr.92, ảnh hoa hồng Internet, tệp bai-hoc-1.docx, 5 bạn Olympic Tin học Hà Nội 2020, dãy A[0]–A[n-1] K trả chỉ số i không thấy -1, ví dụ [1, 4, 7, 8, 3, 9, 10] tìm 9 sáu bước chỉ số 5, LinearSeach, dãy sắp xếp tăng dần thu hẹp một nửa, K<A[mid] right=mid-1, K>A[mid] left=mid+1, phạm vi rỗng right<left, minh hoạ [1, 3, 4, 7, 8, 9, 10] tìm 9 hai bước so tuần tự sáu bước, BinarySearch while left<=right, 3 bẫy, 2 liên hệ, 6 PX, lời 44–54 từ, tóm tắt 49 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b19-a/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B19-A_MAY.zip — 1.090.716 byte, MD5 184059c002fbaa9ec792a64782cc7d53; pack 1.155.789 byte, MD5 b395885408b71591e9a9443d0bcc6012, 288,85 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 17,40 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B20_A–B24_A theo giao bản _A.
+
+— Mây, 15/12/2026
