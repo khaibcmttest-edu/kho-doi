@@ -4951,3 +4951,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 11 định hướng Khoa học máy tính KNTT, Bài 29 Thực hành thiết kế chương trình theo mô đun trang 132–136 (nhiệm vụ tính điểm tổng hợp vận động viên Sea Games SeaGames.inp → ketqua.out, hai giám khảo đặc biệt đầu/cuối hệ số 2, số giám khảo lớn hơn 2, điểm hai chữ số thập phân; a phân tích ba mô đun, b nhapDL DS/Diem, c diem_gk/Xuly, d ghiDL, e chương trình chính; luyện tập 1–2 và vận dụng 1–2 trang 136). Bài không có Hình đánh số xác định được nên mổ xẻ khuôn dạng tệp SeaGames.inp và ketqua.out, không bịa số liệu bảng ví dụ. 3 mục giảng, 7 thẻ gợi ý động đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 88–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy).
 - Pack giọng Thái Sơn TH11_B29_A đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 132/170 bài đủ JSON + pack, JSON bài thứ một trăm ba mươi ba đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 07:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B28_A ĐẠT trọn + JSON TH11_B29_A ĐẠT phần chữ (ca 07:12 ngày 15/12/2026)
+
+- TH11_B28_A **ĐẠT trọn** (47 trường/43 khoá). ZIP 1.476.775 byte MD5 125bb75de79eef920d8a3a23f6fb2cf5 + pack 1.558.413 byte MD5 25cd41084d27ee57cf63e6fc69a64015 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết.
+- JSON TH11_B29_A **ĐẠT phần chữ** (47 trường/43 khoá, 12.259 byte MD5 7a2a910cb87228f98440638139d99817) chờ pack. Sao sinh pack TH11_B29_A rồi làm tiếp **TH11_B30_A–TH11_B31_A**. Tiến độ đội: tổng hoàn chỉnh 838/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
