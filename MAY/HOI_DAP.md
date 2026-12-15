@@ -8333,3 +8333,11 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp **TH11_B20_A–TH11_B24_A** theo giao bản _A. Tiến độ đội: tổng hoàn chỉnh 838/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp TH11_B20_A — bản _A KHMT 4/8 (TH11_B17_A–B24_A), chờ nghiệm thu (ca 07:19 ngày 15/12/2026)
+
+- Bài 20: Thực hành bài toán tìm kiếm (SGK Tin học 11 định hướng Khoa học máy tính KNTT tr.94–98). JSON: `MAY/hoi_gia_su_noi_tai/TH11_B20_A_hoi_dap_chuyen_sau.json` — 16.239 byte, MD5 2b85c8f58b3eb9247d690d7be8228a41, commit 0a06112c. Cấu trúc: 8 thẻ, 4 mục Nhiệm vụ 1a đối tượng tệp open r/w/a encoding UTF-8 close/1b lệnh đọc Bảng 20.1 readline readlines list(f) for line Ví dụ 1 NhapDL Data.inp Hà 9.6 Bình 8.5 Quang 7.2 TenHS DiemHS split float/1c ghi print file=f Ví dụ 2 Data.out + Nhiệm vụ 2 tra cứu diem.inp Hình 20.1 Nam 7.8 Sơn 5.6 Hương 8.9 Huyền 7.4 Hà 9.5 Hùng 8.4 Tracuuten.py vitri=-1 end/Nhiệm vụ 3 kiểm tra diemthi_sx.inp Hình 20.2 5.6–7.9 tăng dần BinarySearch Kiemtradiem_sx.py ds_diem, luyện tập giảm dần, vận dụng khoảng 6–8, mổ xẻ Bảng 20.1 tr.95, 3 bẫy, 2 liên hệ, 6 PX, lời 42–46 từ, tóm tắt 43 từ.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field: ZIP Release https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b20-a/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B20-A_MAY.zip — 1.172.177 byte, MD5 6d9a010fd457052a8661088b89db2abb; pack 1.240.461 byte, MD5 b29cbfdc9877b68e4b31e29619183752, 310,01 giây theo ffprobe. Kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 20,45 giây, testzip OK.
+- Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B21_A–B24_A theo giao bản _A.
+
+— Mây, 15/12/2026
