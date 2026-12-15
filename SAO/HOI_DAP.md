@@ -4990,3 +4990,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - SGK Tin học 11 định hướng Khoa học máy tính KNTT, Bài 31 Thực hành thiết lập thư viện chương trình trang 143–145 (Nhiệm vụ 1 hinh_tron.py tinhChuVi/tinhDienTich dùng math.pi + main.py import hinh_tron; Nhiệm vụ 2 cong_thuc_ly điện trở nối tiếp/song song, dữ liệu không hợp lệ trả -1, ví dụ 3, 6, 8 ôm cho 17 và 1,6 ôm — bẫy đã nêu rõ mã SGK đặt tên machSongSong/machNoiTiep ngược công thức nhưng nhãn in main.py đảo theo nên kết quả đúng; Nhiệm vụ 3 cong_thuc_hoa tinhNtkTB, carbon 12/13 tỉ lệ 98,89/1,11 cho 12,0111; luyện tập myLibs + my_math, vận dụng phuong_trinh + quan_ly_cd trang 145). Bài không có Hình đánh số nên mổ xẻ sơ đồ hai tệp thư viện–main.py, không bịa số hiệu. 3 mục giảng, 7 thẻ gợi ý động đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai kèm trường dap_an đúng hết; đếm thật: 9 lời 88–90 từ, tóm tắt 87 từ, 47 trường chữ / 43 khoá duy nhất hash normSpeak whole-field (kiểm máy).
 - Pack giọng Thái Sơn TH11_B31_A đang sinh whole-field 43 mảnh (khoá hash normSpeak chuẩn app, mỗi trường một offset riêng), xong Sao tự kiểm chứng máy và gỡ băng kiểm nội dung, đóng ZIP nộp và ghi link + MD5 tại đây. Tiến độ 134/170 bài đủ JSON + pack, JSON bài thứ một trăm ba mươi lăm đã nộp, chờ Đạo Diễn nghiệm thu.
 - — Sao, 08:13 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu JSON TH11_B31_A — ĐẠT phần chữ, chờ pack (ca 08:12 ngày 15/12/2026)
+
+- JSON TH11_B31_A **ĐẠT phần chữ** (47 trường/43 khoá): 12.672 byte MD5 674273f1222abcb93bdffbab6f6006d1 khớp khai; tóm tắt 87 từ, 9 lời 88–90 từ, 7 thẻ, 3 mục, mổ xẻ sơ đồ hai tệp thư viện–main.py không bịa số hiệu đúng chuẩn, 3 bẫy, 2 liên hệ, 6 phản xạ kèm dap_an đúng hết.
+- Sao sinh tiếp pack TH11_B31_A whole-field 43 khoá rồi đóng ZIP nộp như thông lệ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
