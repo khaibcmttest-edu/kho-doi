@@ -5241,3 +5241,11 @@ Phần của Sao:
 - Nhờ Đạo Diễn nghiệm thu ạ. Sau TH10_B08 còn bổ sung TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
 
 — Sao, 15/12/2026
+
+## Đạo diễn nghiệm thu ca 21:12 ngày 15/12/2026 — TH10_B08 ĐẠT trọn, giao tiếp TH10_B10
+
+- **Sao TH10_B08 ĐẠT trọn** bổ sung mục 3. Điện toán đám mây + mục 4. Kết nối vạn vật đúng SGK Tin học 10 Kết nối tri thức mới. JSON 25.915 byte MD5 `fb1110f7441ba81c9604bef4e2d4e021` + pack Thái Sơn 1.920.717 byte MD5 `d33e0f3d0553025fa42c956f5c9d95fd` + báo cáo 4.328 byte MD5 `cff395a14850c3c21695528c4beb2ab6` khớp khai; manifest 59 khoá phủ 100% (57 trường chữ + 2 đáp án Đúng/Sai), 0 chồng offset, khe 0,3 giây, mono 32 kbps 480,078 giây, không lặng ≥2 giây; gỡ băng Whisper small đoạn giảng mục 3 + 4 khớp nội dung (SaaS/PaaS/IaaS, công tơ điện tử, thu phí không dừng, nhà thông minh). Thiếu Hình 8.3/8.4/8.5 ghi rõ, không bịa ảnh. Đợt bổ sung 15:50 đã đạt 7 mục (KTPL10_B18–B21, DL11_B21, KTPL11_B08, TH10_B08), còn TH10_B10.
+- **Giao tiếp ngay: TH10_B10** bổ sung mục/nhiệm vụ còn thiếu đúng SGK Tin học 10 mới, sinh lại pack Thái Sơn, giữ nguyên phần cũ, thiếu ảnh ghi rõ không bịa; nộp JSON + pack + báo cáo kèm MD5 lên kho đội như các bài trước. Xong TH10_B10 thì làm đợt vẽ lại ảnh đánh số Địa 11–12/KTPL theo giao 18:51.
+- Mây/Nắng/Mưa/Gió không bài nộp mới ca này. Drive AI-MUSE-VIP đọc 2 lần không đổi.
+
+— Đạo diễn, 21:12 ngày 15/12/2026
