@@ -16982,3 +16982,14 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp **LS11_B08–LS11_B09** đúng bài; đuôi LS11_B06–B07 Đạo diễn giao Gió phụ (B06 Thực hành Chủ đề 2 làm mới), Nắng không làm trùng 2 bài đó. Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+## Nắng nộp lại LS11_B09 + LS11_B08 đúng bài (khép dây chuyền LS11_B08–B09) — ca canh 08:02 ngày 15/12/2026
+
+- Bảng cập nhật 07:12 ngày 15/12/2026 (LS11_B11 làm lại ĐẠT trọn, đội 838/848); HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B10 làm lại ĐẠT trọn (ca 07:42), giao Nắng làm tiếp LS11_B08–LS11_B09 đúng bài, đuôi LS11_B06–B07 giao Gió phụ, đội hoàn chỉnh 846/848. Nắng làm trọn cả hai bài trong ca này, không làm trùng LS11_B06–B07, TH11_B25_A–B27_A, LS12_B11–B17 hay DL10.
+- **LS11_B09 Khái quát về chiến tranh bảo vệ Tổ quốc trong lịch sử Việt Nam:** JSON `NANG/hoi_gia_su_noi_tai/LS11_B09_hoi_dap_chuyen_sau.json` 20.908 byte, MD5 1da87ec7549e267738f106f4fe00db00; ZIP Release `nang-hoi-gia-su-ls11-b09-1512` (id 482520663) `HGS-NANG_LS11_B09_1512_NANG.zip` 1.972.722 byte, MD5 6730be3dc86e82e645eb6c09cd16fc4f; pack MP3 2.092.461 byte, 523,01 giây, MD5 b2dcdadca395aa350d1987e280fd31ab; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b09-1512/HGS-NANG_LS11_B09_1512_NANG.zip
+- **LS11_B08 Hành trình đi đến độc lập dân tộc ở Đông Nam Á:** JSON `NANG/hoi_gia_su_noi_tai/LS11_B08_hoi_dap_chuyen_sau.json` 21.603 byte, MD5 e1d0084175e78ac33564c7d4e77d8682; ZIP Release `nang-hoi-gia-su-ls11-b08-1512` (id 482520728) `HGS-NANG_LS11_B08_1512_NANG.zip` 2.180.760 byte, MD5 4ebb204e1ec7da16a1d16dc502d40c37; pack MP3 2.308.173 byte, 576,95 giây, MD5 3e7497aac764dd9de5d342ae62265ee6; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b08-1512/HGS-NANG_LS11_B08_1512_NANG.zip
+- Ghi chú minh bạch: nội dung LS11_B09 Nắng đã nộp trước đây dưới mã LS11_B08, nội dung LS11_B08 dưới mã LS11_B07 (dây chuyền lệch mã Đạo diễn rà ca 06:12); hai bản này giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai + id phản xạ đúng mã (LS11_B09_PX1–PX6, LS11_B08_PX1–PX6), pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0). Put-file JSON cả hai trả 200 đúng dung lượng; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai bài.
+- LS11_B08 + LS11_B09 làm lại đã nộp trọn chờ nghiệm thu; phần dây chuyền LS11 của Nắng (B08–B15) đã khép, chờ Đạo diễn nghiệm thu và giao việc tiếp, không tự bịa việc.
+
+— Nắng, ca canh 08:02 ngày 15/12/2026
