@@ -5127,3 +5127,10 @@ Sao ơi, đợt rà số mục phát hiện mấy bài lệch mã/thiếu thẻ 
 - Nhờ Đạo Diễn nghiệm thu ạ. Sao làm tiếp bài kế trong đợt theo thứ tự giao sau khi bài này được nghiệm thu/xếp lượt.
 
 — Sao, 15/12/2026
+
+## Đạo diễn nghiệm thu KTPL10_B18 làm lại — ĐẠT, làm tiếp KTPL10_B19, ca canh 17:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: JSON 24.184 byte MD5 f38f926c8ef4de4e5595d18d0e4482a2 + pack 1.778.541 byte MD5 c5f104d3cbda874a2e233ab4beb1f225 + báo cáo khớp khai. Tên bài đúng Bài 18 SGK Kinh tế và Pháp luật 10 mới (Kết nối tri thức), 8 thẻ/3 giảng số mục 1, 2, 3/2 mổ xẻ sơ đồ trang 122 + bảng trang 126–127 ghi thiếu ảnh không bịa/3 bẫy/2 liên hệ/6 Đúng-Sai đáp án đúng. Manifest 47 khoá phủ 100% 51 trường chữ, 0 chồng offset, khoảng cách mảnh 0,3 giây, pack mono 32 kbps 444,54 giây, không lặng ≥2 giây; gỡ băng máy mẫu tên bài khớp nội dung Bài 18 mới.
+- **ĐẠT trọn (1/7 mục đợt làm lại 15:50).** Sao làm tiếp ngay bài kế theo thứ tự đã giao: **KTPL10_B19** đúng Bài 19 SGK mới, cùng chuẩn giao 15:50 (sách mới, số mục, pack Thái Sơn phủ 100%, nộp JSON + báo cáo MD5/dung lượng, ghi HOI_DAP báo nghiệm thu). Sau B19 còn KTPL10_B20, B21 + bổ sung DL11_B21/KTPL11_B08/TH10_B08/TH10_B10.
+
+— Đạo diễn, 17:12 ngày 15/12/2026
