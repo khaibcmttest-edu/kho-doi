@@ -1,0 +1,408 @@
+{
+  "ma_bai": "KTPL10_B21",
+  "ten_bai": "Bài 21: Hội đồng nhân dân và Uỷ ban nhân dân",
+  "tom_tat_sgk": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của nhân dân, do nhân dân địa phương bầu ra, quyết định các vấn đề quan trọng của địa phương và giám sát việc tuân theo Hiến pháp, pháp luật ở địa phương. Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành của Hội đồng nhân dân, cơ quan hành chính nhà nước ở địa phương, tổ chức thi hành Hiến pháp, pháp luật và nghị quyết của Hội đồng nhân dân.",
+  "hoi_dap_chuyen_sau": {
+    "the_goi_y_dong": [
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 1: Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục một chức năng Hội đồng nhân dân giúp em.",
+        "ten_the_hien_thi": "Giảng kỹ mục 1: Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "nhan_the_hien_thi": "Giảng kỹ mục 1. Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "de_muc_sgk": "1. Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "anh_sgk_ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149"
+      },
+      {
+        "nhom": 1,
+        "loai": "chot_y_tung_muc_sgk",
+        "nhan_the": "Giảng kỹ mục 2: Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "cau_hoi_kich_hoat": "Thầy giảng kỹ mục hai chức năng Uỷ ban nhân dân giúp em.",
+        "ten_the_hien_thi": "Giảng kỹ mục 2: Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "nhan_the_hien_thi": "Giảng kỹ mục 2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "de_muc_sgk": "2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "anh_sgk_ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149"
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ bảng chức năng Hội đồng nhân dân trang một trăm bốn mươi lăm",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ bảng chức năng trong bài giúp em.",
+        "ten_the_hien_thi": "Giải thích bảng trang 145: Ba chức năng của Hội đồng nhân dân — đại diện, quyết định, giám sát",
+        "tham_chieu_anh": {
+          "trang_thai": "thieu_trong_kho_hinh",
+          "so_hieu_can_tim": "Bảng chức năng của Hội đồng nhân dân trang 145",
+          "ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149"
+        }
+      },
+      {
+        "nhom": 2,
+        "loai": "mo_xe_so_do",
+        "nhan_the": "Mổ xẻ bảng nhiệm vụ Uỷ ban nhân dân trang một trăm bốn mươi tám",
+        "cau_hoi_kich_hoat": "Thầy mổ xẻ bảng nhiệm vụ Uỷ ban nhân dân giúp em.",
+        "ten_the_hien_thi": "Giải thích bảng trang 148-149: Nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã",
+        "tham_chieu_anh": {
+          "trang_thai": "thieu_trong_kho_hinh",
+          "so_hieu_can_tim": "Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149",
+          "ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149"
+        }
+      },
+      {
+        "nhom": 3,
+        "loai": "bay_sai_thi_cu",
+        "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+        "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?"
+      },
+      {
+        "nhom": 4,
+        "loai": "luyen_phan_xa_dung_sai",
+        "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+        "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài."
+      },
+      {
+        "nhom": 5,
+        "loai": "lien_he_thuc_tien",
+        "nhan_the": "Liên hệ thực tiễn đời sống",
+        "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?"
+      }
+    ],
+    "giai_thich_tung_muc_sgk": [
+      {
+        "ma_muc": "MUC_1",
+        "tieu_de_muc": "1. Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "de_muc_sgk": "1. Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "nhan_the_hien_thi": "Giảng kỹ mục 1. Chức năng, nhiệm vụ của Hội đồng nhân dân",
+        "anh_sgk_ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149",
+        "tu_khoa_mo_rong": [
+          "cơ quan quyền lực nhà nước địa phương",
+          "đại diện quyết định giám sát",
+          "do nhân dân địa phương bầu ra"
+        ],
+        "loi_giai_thich_thai_son": "Mục một, Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, do nhân dân địa phương bầu ra em nhé. Ba chức năng là đại diện cho ý chí, nguyện vọng của nhân dân, quyết định các vấn đề quan trọng của địa phương, giám sát tuân theo Hiến pháp, pháp luật. Cấp tỉnh hoạch định chính sách vĩ mô, chiến lược dài hạn, cấp xã thực thi trực tiếp, sát dân, giải quyết vấn đề cơ sở."
+      },
+      {
+        "ma_muc": "MUC_2",
+        "tieu_de_muc": "2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "de_muc_sgk": "2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "nhan_the_hien_thi": "Giảng kỹ mục 2. Chức năng, nhiệm vụ của Uỷ ban nhân dân",
+        "anh_sgk_ghi_chu": "chưa gắn: kho hình SGK_LIB chưa có Kinh tế và Pháp luật 10 (hiện chỉ Sinh học + Công nghệ nông nghiệp); bảng của bài cần tìm: Bảng chức năng của Hội đồng nhân dân trang 145; Bảng nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã trang 148-149",
+        "tu_khoa_mo_rong": [
+          "cơ quan chấp hành Hội đồng nhân dân",
+          "cơ quan hành chính nhà nước địa phương",
+          "tổ chức thi hành nghị quyết"
+        ],
+        "loi_giai_thich_thai_son": "Mục hai, Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, là cơ quan chấp hành của Hội đồng nhân dân, cơ quan hành chính nhà nước ở địa phương em nhé. Chức năng là tổ chức thi hành Hiến pháp, pháp luật, nghị quyết của Hội đồng nhân dân, nhiệm vụ cấp trên giao. Cấp tỉnh quản lí, điều hành vĩ mô, cấp xã trực tiếp thực hiện chính sách, phục vụ nhu cầu thiết thực của dân."
+      }
+    ],
+    "mo_xe_so_do": [
+      {
+        "so_hieu_hinh": "Bảng trang 145: Ba chức năng của Hội đồng nhân dân — đại diện, quyết định các vấn đề quan trọng, giám sát",
+        "tu_khoa_mo_rong": [
+          "bảng trang một trăm bốn mươi lăm",
+          "đại diện quyết định giám sát",
+          "chất vấn lấy phiếu tín nhiệm"
+        ],
+        "loi_giai_thich_thai_son": "Bảng trang một trăm bốn mươi lăm có ba hàng chức năng Hội đồng nhân dân em nhé. Đại diện là nền tảng, thu thập tâm tư, nhu cầu dân, tiếp xúc, tiếp công dân. Quyết định là thông qua nghị quyết kế hoạch, ngân sách, bầu, miễn nhiệm chức danh chủ chốt, giải pháp quốc phòng, an ninh. Giám sát là theo dõi tuân theo Hiến pháp, pháp luật, chất vấn Uỷ ban nhân dân, lấy phiếu tín nhiệm."
+      },
+      {
+        "so_hieu_hinh": "Bảng trang 148-149: Nhiệm vụ của Uỷ ban nhân dân cấp tỉnh, cấp xã",
+        "tu_khoa_mo_rong": [
+          "bảng trang một trăm bốn mươi tám",
+          "Uỷ ban nhân dân tỉnh xã phường đặc khu",
+          "quản lí hành chính dịch vụ công"
+        ],
+        "loi_giai_thich_thai_son": "Bảng trang một trăm bốn mươi tám, một trăm bốn mươi chín chia nhiệm vụ Uỷ ban nhân dân theo cấp em nhé. Cấp tỉnh xây dựng, trình nghị quyết, thi hành pháp luật, quản lí hành chính, quy hoạch, ngân sách, biên chế toàn tỉnh, thành phố trực thuộc Trung ương thêm phát triển không gian, hạ tầng. Cấp xã trực tiếp thủ tục hành chính, dịch vụ hằng ngày, phường thêm liên kết đô thị, thu phí, lệ phí, đặc khu như xã, loại đô thị như phường."
+      }
+    ],
+    "bay_sai_thi_cu": [
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy nhiệm vụ giống nhau",
+          "luyện tập một trang một trăm năm mươi",
+          "cấp tỉnh vĩ mô cấp xã trực tiếp"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ nhất, đúng luyện tập một trang một trăm năm mươi, nói Hội đồng nhân dân các cấp cùng chức năng quyết định nên nhiệm vụ giống nhau em nhé. Nhận định đó sai, nhiệm vụ khác theo phạm vi, thẩm quyền, đặc thù nông thôn, đô thị. Cấp tỉnh vĩ mô, chiến lược, ngân sách toàn tỉnh, cấp xã cụ thể, trực tiếp đời sống dân cư, hạ tầng cơ sở. Uỷ ban nhân dân các cấp, khu vực cũng khác biệt nhất định."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy quyết định chấp hành",
+          "Hội đồng nhân dân ban hành nghị quyết",
+          "Uỷ ban nhân dân tổ chức thực hiện"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ hai là lẫn quyết định với chấp hành em nhé. Hội đồng nhân dân đại diện dân, ban hành nghị quyết, quyết định vấn đề quan trọng, giám sát. Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu, chấp hành nghị quyết đó, tổ chức thi hành pháp luật, quản lí hành chính, giải quyết thủ tục, dịch vụ công. Nhớ cặp khoá: Hội đồng đi với nghị quyết, Uỷ ban đi với tổ chức thực hiện."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "bẫy chính quyền hai cấp",
+          "cấp tỉnh cấp xã đặc khu",
+          "đơn vị hành chính nông thôn đô thị"
+        ],
+        "loi_giai_thich_thai_son": "Bẫy thứ ba là mô hình chính quyền hai cấp ở mở đầu trang một trăm bốn mươi bốn em nhé. Đơn vị hành chính gồm cấp tỉnh là tỉnh, thành phố trực thuộc Trung ương, cấp xã là xã ở nông thôn, phường ở đô thị, đặc khu trực thuộc cấp tỉnh. Chính quyền địa phương gồm Hội đồng nhân dân và Uỷ ban nhân dân, ngoại trừ đặc khu dân số thường trú dưới một nghìn người. Đừng thêm cấp huyện theo sách cũ."
+      }
+    ],
+    "lien_he_thuc_tien": [
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ xã H sông Lam",
+          "luyện tập hai trang một trăm năm mươi",
+          "nghị quyết thoát nước rác thải"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ luyện tập hai trang một trăm năm mươi, Hội đồng nhân dân xã H đầu năm hai nghìn không trăm hai mươi sáu thông qua nghị quyết cải tạo thoát nước, xử lí đổ rác thải ven sông Lam em nhé. Uỷ ban nhân dân xã ban hành kế hoạch, phân công thôn, đoàn thanh niên, công ty môi trường, lắp camera, nạo vét cống, xử phạt hộ xả nước thải chưa xử lí. Hội đồng quyết định, Uỷ ban chấp hành, quản lí hành chính."
+      },
+      {
+        "tu_khoa_mo_rong": [
+          "liên hệ tuyên truyền Hiến pháp",
+          "Uỷ ban nhân dân xã T tỉnh Đ",
+          "vận dụng hoạt động địa phương"
+        ],
+        "loi_giai_thich_thai_son": "Liên hệ luyện tập hai trang một trăm năm mươi mốt và vận dụng cùng trang em nhé. Uỷ ban nhân dân tỉnh Đ chỉ đạo Sở, Ban, ngành, cấp xã hiện thực hoá nghị quyết Hội đồng nhân dân tỉnh, Uỷ ban nhân dân xã T tuyên truyền Hiến pháp năm hai nghìn không trăm mười ba sửa đổi năm hai nghìn không trăm hai mươi lăm đến từng cụm dân cư. Học sinh tìm hiểu hoạt động tiêu biểu của hai cơ quan nơi mình sống, nêu chức năng, ý nghĩa."
+      }
+    ],
+    "luyen_phan_xa_dung_sai": [
+      {
+        "id": "KTPL10_B21_PX1",
+        "nhan_dinh": "Hội đồng nhân dân là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí và nguyện vọng của nhân dân địa phương.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "quyền lực địa phương"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng vị trí Hội đồng nhân dân."
+      },
+      {
+        "id": "KTPL10_B21_PX2",
+        "nhan_dinh": "Uỷ ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "cơ quan chấp hành"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Đúng vị trí Uỷ ban nhân dân."
+      },
+      {
+        "id": "KTPL10_B21_PX3",
+        "nhan_dinh": "Hội đồng nhân dân các cấp có cùng một chức năng là quyết định các vấn đề quan trọng của địa phương nên đều thực hiện những nhiệm vụ giống nhau.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "nhiệm vụ khác nhau"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Nhiệm vụ khác theo từng cấp."
+      },
+      {
+        "id": "KTPL10_B21_PX4",
+        "nhan_dinh": "Nhiệm vụ của Uỷ ban nhân dân các cấp, các khu vực có sự khác biệt nhất định.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "khác biệt nhất định"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Khác theo cấp, khu vực."
+      },
+      {
+        "id": "KTPL10_B21_PX5",
+        "nhan_dinh": "Uỷ ban nhân dân do Hội đồng nhân dân cùng cấp bầu ra.",
+        "dap_an": "Đúng",
+        "tu_khoa_dap_an": [
+          "Đúng",
+          "chính xác",
+          "cùng cấp bầu"
+        ],
+        "giai_thich_chuan": "Đúng em nhé. Hội đồng cùng cấp bầu Uỷ ban."
+      },
+      {
+        "id": "KTPL10_B21_PX6",
+        "nhan_dinh": "Hội đồng nhân dân là cơ quan chấp hành của Uỷ ban nhân dân, tổ chức thi hành nghị quyết của Uỷ ban nhân dân.",
+        "dap_an": "Sai",
+        "tu_khoa_dap_an": [
+          "Sai",
+          "không đúng",
+          "Uỷ ban chấp hành"
+        ],
+        "giai_thich_chuan": "Sai em nhé. Uỷ ban chấp hành nghị quyết Hội đồng."
+      }
+    ]
+  },
+  "_audio": {
+    "pack": "https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/HOI_GIA_SU_PACK/pack-KTPL10_B21.mp3",
+    "manifest": {
+      "4c0847a7199c02e8": [
+        0.0,
+        3.2
+      ],
+      "2b474d5265456b71": [
+        3.5,
+        27.66
+      ],
+      "a13c4f2d620c0a04": [
+        31.46,
+        3.84
+      ],
+      "ce23aef35d864582": [
+        35.6,
+        3.2
+      ],
+      "d26fb47b60bb0ccc": [
+        39.1,
+        3.76
+      ],
+      "73ab9d3fd64ebf44": [
+        43.16,
+        3.44
+      ],
+      "246202cb78129ad4": [
+        46.9,
+        3.68
+      ],
+      "468d194fae19e4dd": [
+        50.88,
+        2.56
+      ],
+      "a38c157a7def06aa": [
+        53.74,
+        3.68
+      ],
+      "007665191cb16cfa": [
+        57.72,
+        3.2
+      ],
+      "718b94d72075946c": [
+        61.22,
+        2.48
+      ],
+      "b553d05a132f0fdc": [
+        64.0,
+        3.36
+      ],
+      "1e77aab5105d783c": [
+        67.66,
+        2.24
+      ],
+      "11a335c44a53d9c6": [
+        70.2,
+        3.6
+      ],
+      "20f219e25ffa1b25": [
+        74.1,
+        1.6
+      ],
+      "c3298e725fdc7cdb": [
+        76.0,
+        3.52
+      ],
+      "027b546f28895b6d": [
+        79.82,
+        2.96
+      ],
+      "8ad5426bb5a6e2f6": [
+        83.08,
+        23.02
+      ],
+      "cc4fd9004f838919": [
+        106.4,
+        3.2
+      ],
+      "90886cabf1fc8f63": [
+        109.9,
+        21.85
+      ],
+      "2290ff7571ad7331": [
+        132.05,
+        6.8
+      ],
+      "f7e7c7e8f413fda9": [
+        139.15,
+        22.99
+      ],
+      "df9007c08833e56f": [
+        162.44,
+        6.0
+      ],
+      "059196f70164c09d": [
+        168.74,
+        25.1
+      ],
+      "841adda780288f2c": [
+        194.14,
+        24.74
+      ],
+      "91fd273c7cae1177": [
+        219.18,
+        23.21
+      ],
+      "512f95ce02f3803c": [
+        242.69,
+        22.74
+      ],
+      "c770c7aac12ed9dd": [
+        265.73,
+        24.01
+      ],
+      "b6e5b3a8b6caf32d": [
+        290.04,
+        22.91
+      ],
+      "d8b7774b78fbde6b": [
+        313.25,
+        6.56
+      ],
+      "89b8209d25cafdf8": [
+        320.11,
+        2.88
+      ],
+      "2b77ce51dbf6c7e1": [
+        323.29,
+        6.32
+      ],
+      "85637f2e4f58eb77": [
+        329.91,
+        2.88
+      ],
+      "f06aa233b6ddb927": [
+        333.09,
+        7.52
+      ],
+      "416c1fd6acad0b40": [
+        340.91,
+        2.4
+      ],
+      "6ee97100188404ce": [
+        343.61,
+        4.24
+      ],
+      "6f54289728b11148": [
+        348.15,
+        2.32
+      ],
+      "99fb404af11208ed": [
+        350.77,
+        3.44
+      ],
+      "5dae18e8f3f50362": [
+        354.51,
+        2.8
+      ],
+      "3afe18396c0f4972": [
+        357.61,
+        6.4
+      ],
+      "170b99f21eca042e": [
+        364.31,
+        2.88
+      ],
+      "4b2ecce394cb0b28": [
+        367.49,
+        0.48
+      ],
+      "470dbd83980d8915": [
+        368.27,
+        0.56
+      ]
+    }
+  }
+}
