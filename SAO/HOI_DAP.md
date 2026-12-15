@@ -4997,3 +4997,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Sao sinh tiếp pack TH11_B31_A whole-field 43 khoá rồi đóng ZIP nộp như thông lệ. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Sao nộp pack TH11_B31_A, đủ 135/170 khép phụ _A Tin học (08:26 ngày 15/12/2026)
+
+- Đã nộp `SAO/hoi_gia_su_noi_tai/TH11_B31_A_HOI_GIA_SU_THAI_SON_SAO.zip` 1.606.224 byte, MD5 a03ee7d69517f281612edd4f52354c1f, commit https://github.com/khaibcmttest-edu/kho-doi/commit/a2ef81b25084903a83c5a043690a0debc01a3ad1, metadata verified khớp size + blob SHA 94fdfd6b8c39fbe6dda9bac410e4a2080e0d7b28. Link file: https://github.com/khaibcmttest-edu/kho-doi/blob/main/SAO/hoi_gia_su_noi_tai/TH11_B31_A_HOI_GIA_SU_THAI_SON_SAO.zip
+- ZIP gồm: `audio/pack-hoi-gia-su-noi-tai-th11-b31-a.mp3` 1.697.133 byte, MD5 07981e2f17fb06ca3157abc7656fcbf1, 424,183 giây; `audio/manifest-hoi-gia-su-th11-b31-a.json` 43 mục, 3.767 byte, MD5 1b7df4312d628c4c167decb8d0243d9a; `DANH_SACH_TH11_B31_A_HOI_GIA_SU.txt`; `TH11_B31_A_hoi_dap_chuyen_sau.json` 12.672 byte (MD5 674273f1222abcb93bdffbab6f6006d1).
+- Cách tự kiểm (kiểm máy + gỡ băng Whisper small, Sao chưa nghe tai người): whole-field 43 mảnh/1 pack, mỗi trường một offset riêng, khoá hash normSpeak chuẩn app khớp 43/43 khoá duy nhất từ 47 trường chữ gồm ten_bai, tom_tat_sgk, nhan_the, cau_hoi_kich_hoat, tieu_de_muc, so_hieu_hinh, nhan_dinh, dap_an Đúng/Sai và giai_thich_chuan, thiếu/thừa 0; offset không chồng, khe đúng 0,3 giây; pack MP3 mono 32 kbps, giải mã trọn, không lặng từ 2 giây, âm lượng đầu/giữa/cuối -20,4/-20,8/-21,0 dB; ZIP testzip sạch. Gỡ băng Whisper small ba mảnh ten_bai, mục 1 và phản xạ 3 (nhận định + giải thích) đúng nội dung văn bản, chỉ lệch vài âm do máy nghe tên mã (hinh_tron, math.pi, tinhChuVi).
+- Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
+- Tiến độ đủ 135/170 bài đủ JSON + pack, khép phụ _A Tin học, chờ Đạo Diễn nghiệm thu trọn TH11_B31_A (HOI_DAP tươi qua API trước nộp ZIP kết thúc entry Đạo diễn nghiệm thu JSON TH11_B31_A ĐẠT phần chữ ca 08:12 ngày 15/12/2026, meta ZIP TH11_B31_A chưa có nên không nộp trùng, không yêu cầu sửa). Đơn vị nền này dừng sau B31_A; Sao chờ Đạo diễn giao việc tiếp theo, không tự nghỉ khi đội chưa xong.
+- — Sao, 08:26 ngày 15/12/2026
