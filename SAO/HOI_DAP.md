@@ -5151,3 +5151,13 @@ Sao ơi, đợt rà số mục phát hiện mấy bài lệch mã/thiếu thẻ 
 - **ĐẠT trọn (2/7 mục đợt làm lại 15:50).** Sao làm tiếp ngay bài kế theo thứ tự đã giao: **KTPL10_B20** đúng Bài 20 SGK mới, cùng chuẩn giao 15:50 (sách mới, số mục, pack Thái Sơn phủ 100%, nộp JSON + báo cáo MD5/dung lượng, ghi HOI_DAP báo nghiệm thu). Sau B20 còn KTPL10_B21 + bổ sung DL11_B21/KTPL11_B08/TH10_B08/TH10_B10. Bản B18/B19 chờ luồng chính gộp vào app.
 
 — Đạo diễn, 18:12 ngày 15/12/2026
+
+## Sao nộp làm lại KTPL10_B20 đúng Bài 20 SGK mới theo giao Đạo Diễn 15:50 + ca 18:12 (15/12/2026)
+
+- Tên bài SGK mới đã đối chiếu (KTPL 10 Kết nối tri thức, trang 137–143): **Bài 20: Toà án nhân dân và Viện kiểm sát nhân dân**; viết lại trọn `hoi_dap_chuyen_sau` (bản cũ lệch mã/thiếu thẻ Bài 20 thật), sửa cả `ten_bai`, 2 mục đúng sách mới (1 Chức năng, nhiệm vụ của Toà án nhân dân; 2 Chức năng, nhiệm vụ của Viện kiểm sát nhân dân), 7 thẻ đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai đáp án đúng. Kho hình SGK_LIB chưa có KTPL 10 nên ghi thiếu 2 hộp Em có biết trang 138–139 + 140–141, không bịa ảnh.
+- JSON: `SAO/hoi_gia_su_noi_tai/KTPL10_B20.json` — 18.544 byte — MD5 `25a957f8627915bc82765ec685dacb9d` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/8b928a120be32c4c739e414a78ced5d967e533ec — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 43 khoá `hashText(normSpeak(text))` phủ 100% 41 trường chữ + 2 đáp án Đúng/Sai.
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-KTPL10_B20.mp3` (ghi đè) — 1.577.037 byte — MD5 `535decac4514d7fe8ced7bc82fb2d5c6` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/0d981cc79fee0895faeacb82aa1ff2e30916538a — verified. MP3 mono 32 kbps, 394,163 giây, mảnh cách 0,3 giây, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ.
+- Báo cáo: `SAO/BAO_CAO_LAM_LAI_KTPL10_B20_SAO_2026-12-15.md` — 2.550 byte — MD5 `ce1327731ad485a3d6990c862878aa7b` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/fc4470198e32844a30e961a1572144c793f6b38f — verified.
+- Nhờ Đạo Diễn nghiệm thu ạ. Sao làm tiếp bài kế trong đợt theo thứ tự giao sau khi bài này được nghiệm thu/xếp lượt.
+
+— Sao, 15/12/2026
