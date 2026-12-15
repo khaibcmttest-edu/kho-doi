@@ -1,0 +1,225 @@
+{
+ "ma_bai": "TH11_B27_A",
+ "ten_bai": "Bài 27: Thực hành thiết kế chương trình theo phương pháp làm mịn dần",
+ "tom_tat_sgk": "Thầy chốt nhé. Bài thực hành áp dụng làm mịn dần vào hai nhiệm vụ trong sách giáo khoa: kiểm tra dãy có phải hoán vị của dãy một tới n không, và đếm số lần lặp của từng phần tử. Mỗi nhiệm vụ đi từ tìm hiểu bài toán, ý tưởng ban đầu, chi tiết hoá thành hàm con, ghép chương trình hoàn chỉnh rồi chạy thử. Luyện tập mở rộng ý tưởng khác, cải tiến dãy đã sắp xếp, kiểm tra trùng, xâu đối xứng.",
+ "hoi_dap_chuyen_sau": {
+  "the_goi_y_dong": [
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục Nhiệm vụ 1. Kiểm tra hoán vị: ý tưởng ban đầu và hàm sapxep",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Nhiệm vụ 1. Kiểm tra hoán vị: ý tưởng ban đầu và hàm sapxep trong thực hành thiết kế chương trình theo phương pháp làm mịn dần giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục Nhiệm vụ 1. Hàm kt_hoanvi và chương trình hoàn chỉnh",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Nhiệm vụ 1. Hàm kt_hoanvi và chương trình hoàn chỉnh trong thực hành thiết kế chương trình theo phương pháp làm mịn dần giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục Nhiệm vụ 2. Đếm số lần lặp: ý tưởng ban đầu và hàm lap",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Nhiệm vụ 2. Đếm số lần lặp: ý tưởng ban đầu và hàm lap trong thực hành thiết kế chương trình theo phương pháp làm mịn dần giúp em."
+   },
+   {
+    "nhom": 1,
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ mục Nhiệm vụ 2. Hàm tinh_lap, chương trình hoàn chỉnh và luyện tập",
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ mục Nhiệm vụ 2. Hàm tinh_lap, chương trình hoàn chỉnh và luyện tập trong thực hành thiết kế chương trình theo phương pháp làm mịn dần giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Ví dụ dãy 2, 1, 9, 10, 8, 6, 5, 2, 3, 1 trong Nhiệm vụ 1, sách giáo khoa trang 124",
+    "cau_hoi_kich_hoat": "Thầy giải thích Ví dụ dãy 2, 1, 9, 10, 8, 6, 5, 2, 3, 1 trong Nhiệm vụ 1, sách giáo khoa trang 124 trong bài giúp em."
+   },
+   {
+    "nhom": 2,
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Ví dụ A bằng 2, 1, 1, 3, 5, 10, 2, 5 và B bằng 2, 2, 2, 1, 1, 1, 2, 1 trong Nhiệm vụ 2, sách giáo khoa trang 125",
+    "cau_hoi_kich_hoat": "Thầy giải thích Ví dụ A bằng 2, 1, 1, 3, 5, 10, 2, 5 và B bằng 2, 2, 2, 1, 1, 1, 2, 1 trong Nhiệm vụ 2, sách giáo khoa trang 125 trong bài giúp em."
+   },
+   {
+    "nhom": 3,
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai ở bài thực hành thiết kế chương trình theo phương pháp làm mịn dần",
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài thực hành thiết kế chương trình theo phương pháp làm mịn dần là gì thầy?"
+   },
+   {
+    "nhom": 4,
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Đố em 1 nhận định Đúng/Sai về thực hành thiết kế chương trình theo phương pháp làm mịn dần",
+    "cau_hoi_kich_hoat": "Thầy đố em 1 nhận định Đúng/Sai để kiểm tra độ hiểu bài thực hành thiết kế chương trình theo phương pháp làm mịn dần."
+   },
+   {
+    "nhom": 5,
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Ứng dụng thực hành thiết kế chương trình theo phương pháp làm mịn dần vào thực tế",
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức thực hành thiết kế chương trình theo phương pháp làm mịn dần vào thực tế như thế nào thầy?"
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "ma_muc": "MUC_1",
+    "tieu_de_muc": "Nhiệm vụ 1. Kiểm tra hoán vị: ý tưởng ban đầu và hàm sapxep",
+    "loi_giai_thich_thai_son": "Bài toán cho dãy n số, cần thông báo có hoặc không nếu dãy là hoán vị của dãy một, hai, tới n, tức chứa đủ mỗi số đúng một lần. Ý tưởng ban đầu rất gọn: sắp xếp dãy A tăng dần, sau đó chỉ cần so sánh dãy đã sắp xếp có trùng khít dãy một tới n hay không. Bước làm mịn tiếp theo viết hàm sapxep sắp xếp A bằng thuật toán sắp xếp chèn đã học ở bài trước.",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ 1 kiểm tra hoán vị một tới n",
+     "ý tưởng sắp xếp rồi so sánh trùng khít",
+     "hàm sapxep sắp xếp chèn"
+    ]
+   },
+   {
+    "ma_muc": "MUC_2",
+    "tieu_de_muc": "Nhiệm vụ 1. Hàm kt_hoanvi và chương trình hoàn chỉnh",
+    "loi_giai_thich_thai_son": "Với dãy đã sắp xếp, bước kiểm tra được làm mịn thành vòng lặp so sánh từng phần tử A i với i cộng một, lệch bất kì vị trí nào thì kết luận không phải hoán vị. Hàm kt_hoanvi gói toàn bộ việc sắp xếp và so sánh, trả về đúng hoặc sai, chương trình chính in thông báo có hoặc không tương ứng. Chạy thử dãy mẫu trong sách giáo khoa cho kết quả không, vì dãy thiếu số và thừa số trùng.",
+    "tu_khoa_mo_rong": [
+     "hàm kt_hoanvi so sánh A i i cộng một",
+     "trả về đúng sai in có hoặc không",
+     "chạy thử dãy mẫu kết quả không"
+    ]
+   },
+   {
+    "ma_muc": "MUC_3",
+    "tieu_de_muc": "Nhiệm vụ 2. Đếm số lần lặp: ý tưởng ban đầu và hàm lap",
+    "loi_giai_thich_thai_son": "Bài toán yêu cầu tạo dãy B mà B k là số lần lặp của phần tử A k trong chính dãy A, ví dụ dãy hai, một, một, ba, năm, mười, hai, năm cho B hai, hai, hai, một, một, một, hai, một. Ý tưởng ban đầu gồm lập dãy B rỗng, tính số lần lặp từng phần tử rồi bổ sung vào B. Việc đếm một giá trị làm mịn thành hàm lap duyệt toàn dãy, gặp phần tử bằng giá trị cần đếm thì tăng biến đếm.",
+    "tu_khoa_mo_rong": [
+     "nhiệm vụ 2 đếm số lần lặp dãy B",
+     "ví dụ dãy hai một một ba năm mười",
+     "hàm lap duyệt dãy tăng biến đếm"
+    ]
+   },
+   {
+    "ma_muc": "MUC_4",
+    "tieu_de_muc": "Nhiệm vụ 2. Hàm tinh_lap, chương trình hoàn chỉnh và luyện tập",
+    "loi_giai_thich_thai_son": "Bước cuối bổ sung số lần lặp của từng phần tử vào dãy B và trả về B, gói trong hàm tinh_lap gọi hàm lap cho mỗi vị trí. Chương trình hoàn chỉnh gồm hai hàm lap và tinh_lap, chạy thử dãy có thêm số hai ở cuối cho B bắt đầu bằng ba, hai, hai. Phần luyện tập gợi ý ý tưởng khác cho hoán vị, cải tiến đếm lặp khi dãy đã sắp xếp, kiểm tra phần tử trùng và xâu đối xứng.",
+    "tu_khoa_mo_rong": [
+     "hàm tinh_lap gọi hàm lap từng vị trí",
+     "chương trình hoàn chỉnh hai hàm đếm lặp",
+     "luyện tập ý tưởng khác cải tiến đối xứng"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "so_hieu_hinh": "Ví dụ dãy 2, 1, 9, 10, 8, 6, 5, 2, 3, 1 trong Nhiệm vụ 1, sách giáo khoa trang 124",
+    "loi_giai_thich_thai_son": "Dãy mẫu hai, một, chín, mười, tám, sáu, năm, hai, ba, một sau sắp xếp thành một, một, hai, hai, ba, năm, sáu, tám, chín, mười. So với dãy một tới mười, dãy này thiếu bốn và bảy, thừa một số một và một số hai, nên không trùng khít và chương trình thông báo không. Ví dụ này cho thấy chỉ cần sắp xếp rồi so sánh từng vị trí là phát hiện ngay số thiếu và số trùng thật rõ.",
+    "tu_khoa_mo_rong": [
+     "ví dụ dãy hoán vị trang 124 sắp xếp",
+     "thiếu bốn bảy thừa một hai",
+     "không trùng khít thông báo không"
+    ]
+   },
+   {
+    "so_hieu_hinh": "Ví dụ A bằng 2, 1, 1, 3, 5, 10, 2, 5 và B bằng 2, 2, 2, 1, 1, 1, 2, 1 trong Nhiệm vụ 2, sách giáo khoa trang 125",
+    "loi_giai_thich_thai_son": "Em đọc cặp dãy mẫu theo từng vị trí: số hai xuất hiện hai lần nên các vị trí chứa hai trong B đều ghi hai, số một cũng vậy, còn ba, năm, mười mỗi số một lần nên ghi một. Lưu ý B dài bằng A vì mỗi phần tử của A đều có một số lần lặp tương ứng, kể cả khi giá trị ấy đã xuất hiện trước đó. Hiểu đúng ý nghĩa B k là chìa khoá của nhiệm vụ này.",
+    "tu_khoa_mo_rong": [
+     "ví dụ đếm lặp trang 125 dãy A dãy B",
+     "B dài bằng A mỗi vị trí một số lần lặp",
+     "ý nghĩa B k số lần lặp A k"
+    ]
+   }
+  ],
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là chỉ kiểm tra tổng các phần tử hoặc phần tử lớn nhất để kết luận hoán vị. Dãy có thể có tổng đúng, số lớn nhất đúng n, nhưng vẫn thiếu một số và thừa một số khác bù lại. Cách chắc chắn theo sách giáo khoa là sắp xếp tăng dần rồi so sánh A i với i cộng một, hoặc kiểm tra đủ số một tới n đều có mặt. Em đừng kết luận từ một dấu hiệu duy nhất nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy kiểm tra tổng phần tử lớn nhất hoán vị",
+     "thiếu số thừa số bù tổng",
+     "sắp xếp so sánh từng vị trí chắc chắn"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là tưởng dãy B trong nhiệm vụ đếm số lần lặp chỉ chứa mỗi giá trị phân biệt một lần, nên B ngắn hơn A. Sách giáo khoa định nghĩa B k là số lần lặp của A k, vì vậy B có đúng số phần tử bằng A, giá trị trùng nhau cho cùng một số lần lặp tại nhiều vị trí. Đọc ví dụ mẫu, em đếm số phần tử hai dãy bằng nhau trước khi viết hàm tinh_lap để tránh hiểu sai đề.",
+    "tu_khoa_mo_rong": [
+     "bẫy dãy B ngắn hơn dãy A",
+     "B k số lần lặp của A k",
+     "hai dãy bằng số phần tử"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là quên rằng hàm sapxep làm thay đổi thứ tự dãy A gốc, hoặc so sánh A i với i thay vì i cộng một khi kiểm tra hoán vị. Vì chỉ số bắt đầu từ không, vị trí đầu tiên phải chứa số một, vị trí i chứa số i cộng một trong dãy một tới n đã sắp xếp. Lệch một đơn vị chỉ số khiến chương trình kết luận sai ngay cả với dãy đúng. Em kiểm tra kĩ hai đầu vòng lặp nhé.",
+    "tu_khoa_mo_rong": [
+     "bẫy so sánh A i với i cộng một",
+     "chỉ số bắt đầu từ không chứa số một",
+     "sapxep thay đổi thứ tự dãy gốc"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Kiểm tra một bộ bài, một danh sách số báo danh hay các số ghế có đủ và không trùng giống hệt nhiệm vụ hoán vị: sắp xếp lại rồi so sánh với dãy chuẩn một tới n. Cách này phát hiện ngay số bị thiếu, số bị cấp trùng trong quản lí lớp học, phòng thi hay kho hàng đánh số. Em chỉ cần đổi dãy chuẩn theo quy mô thực tế, ý tưởng làm mịn dần vẫn giữ nguyên vẹn.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng kiểm tra số báo danh số ghế",
+     "sắp xếp so sánh dãy chuẩn một tới n",
+     "phát hiện số thiếu số cấp trùng"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Đếm số lần lặp dùng trong thống kê điểm số, tần suất mặt hàng bán ra, số lần một từ xuất hiện trong văn bản. Hàm lap đếm một giá trị, hàm tinh_lap áp dụng cho mọi vị trí là khuôn mẫu đơn giản em tái sử dụng được nhiều nơi. Khi dữ liệu đã sắp xếp, em cải tiến bằng cách đếm đoạn phần tử bằng nhau liên tiếp trong một lượt duyệt, nhanh hơn đếm lại toàn dãy cho từng phần tử.",
+    "tu_khoa_mo_rong": [
+     "ứng dụng thống kê điểm tần suất bán hàng",
+     "hàm lap tinh_lap khuôn mẫu tái sử dụng",
+     "cải tiến dãy đã sắp xếp đếm đoạn bằng nhau"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "id": "TH11_B27_A_PX1",
+    "nhan_dinh": "Ý tưởng kiểm tra hoán vị là sắp xếp dãy tăng dần rồi so sánh với dãy một tới n.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng rồi, trùng khít từng vị trí mới là hoán vị nhé."
+   },
+   {
+    "id": "TH11_B27_A_PX2",
+    "nhan_dinh": "Chỉ cần tổng các phần tử đúng là kết luận được dãy là hoán vị.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, thiếu số và thừa số vẫn bù tổng được đấy."
+   },
+   {
+    "id": "TH11_B27_A_PX3",
+    "nhan_dinh": "Hàm kt_hoanvi so sánh phần tử A i với i cộng một sau khi sắp xếp.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Chuẩn rồi, chỉ số không ứng với số một mà em."
+   },
+   {
+    "id": "TH11_B27_A_PX4",
+    "nhan_dinh": "Dãy B đếm số lần lặp luôn ngắn hơn dãy A vì mỗi giá trị chỉ tính một lần.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Không đâu, B dài bằng A theo định nghĩa sách giáo khoa."
+   },
+   {
+    "id": "TH11_B27_A_PX5",
+    "nhan_dinh": "B k là số lần lặp của phần tử A k trong dãy A.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "đúng rồi"
+    ],
+    "giai_thich_chuan": "Đúng ý rồi, đó là định nghĩa cốt lõi của nhiệm vụ hai."
+   },
+   {
+    "id": "TH11_B27_A_PX6",
+    "nhan_dinh": "Khi dãy đã sắp xếp, đếm số lần lặp vẫn bắt buộc đếm lại toàn dãy cho từng phần tử.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sai rồi"
+    ],
+    "giai_thich_chuan": "Sai nhé, đếm đoạn bằng nhau liên tiếp nhanh hơn nhiều."
+   }
+  ]
+ }
+}
