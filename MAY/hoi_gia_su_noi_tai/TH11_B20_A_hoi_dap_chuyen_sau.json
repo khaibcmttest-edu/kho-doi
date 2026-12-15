@@ -1,0 +1,206 @@
+{
+ "hoi_dap_chuyen_sau": {
+  "bay_sai_thi_cu": [
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ nhất là mở tệp tiếng Việt quên encoding UTF-8 em nhé. Không có encoding chỉ đọc được văn bản mã ASCII, tên Hà, Hương sẽ lỗi. Mở đọc, ghi w, ghi tiếp a đều thêm encoding, xong nhớ close nhé em yêu.",
+    "tu_khoa_mo_rong": [
+     "bẫy quên encoding UTF-8 tiếng Việt",
+     "chỉ đọc ASCII quên close"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ hai là nhầm readline với readlines và quên float em nhé. readline một dòng, readlines cả tệp thành list. Điểm tách bằng split vẫn là xâu, phải float mới so sánh, tính toán được, tên giữ nguyên xâu nhé em.",
+    "tu_khoa_mo_rong": [
+     "bẫy readline readlines một dòng list",
+     "quên float điểm split xâu"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Bẫy thứ ba là dùng nhị phân cho danh sách tên chưa sắp xếp em nhé. Tra cứu tên diem.inp dùng tuần tự, vitri trừ một là không thấy. Nhị phân chỉ khi điểm đã tăng dần như diemthi_sx.inp Hình 20.2 nhé em yêu.",
+    "tu_khoa_mo_rong": [
+     "bẫy nhị phân danh sách chưa sắp xếp",
+     "tra cứu tên tuần tự vitri trừ một"
+    ]
+   }
+  ],
+  "giai_thich_tung_muc_sgk": [
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một a, đối tượng tệp em nhé. open với r để đọc, r bỏ qua được, w ghi từ đầu, a ghi tiếp, w và a bắt buộc ghi rõ. Tiếng Việt cần encoding UTF-8, thiếu chỉ đọc ASCII. Xong nhớ f.close nhé em.",
+    "ma_muc": "MUC_I",
+    "tieu_de_muc": "Nhiệm vụ 1a. Đối tượng tệp",
+    "tu_khoa_mo_rong": [
+     "đối tượng tệp open r w a encoding UTF-8 close",
+     "sau bài học biết cách đọc dữ liệu từ tệp dữ liệu trong máy tính áp dụng thuật toán tìm kiếm bài toán cụ thể bài học trước triển khai tìm kiếm tuần tự nhị phân áp dụng thực tế dữ liệu không viết trực tiếp chương trình lưu tệp chứa dữ liệu học cách đọc dữ liệu từ tệp Nhiệm vụ 1 đọc ghi tệp Python hướng dẫn lệnh thao tác đọc ghi dữ liệu tệp văn bản a đối tượng tệp Python cho phép đọc ghi dữ liệu tệp văn bản text file dễ dàng tệp mở đọc ghi dạng văn bản đối tượng tệp tạo lệnh open f open file name r encoding UTF-8 lệnh mở tệp để đọc tham số r bỏ qua encoding mở tệp văn bản mã Unicode ví dụ tiếng Việt không encoding đọc văn bản mã ASCII lệnh mở tệp ghi dữ liệu từ đầu f open file name w encoding UTF-8 tham số w bắt buộc lệnh mở tệp ghi tiếp dữ liệu f open file name a encoding UTF-8 tham số a bắt buộc sau mở tệp tiến hành đọc ghi dữ liệu thực hiện xong thao tác đọc ghi đóng đối tượng tệp f close"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một b, lệnh đọc tệp em nhé. readline đọc một dòng tiếp theo, readlines đọc toàn bộ thành list, list f cũng vậy, for line in f duyệt từng dòng. Ví dụ một tách Data.inp thành TenHS, DiemHS bằng split, float nhé em.",
+    "ma_muc": "MUC_II",
+    "tieu_de_muc": "Nhiệm vụ 1b. Các lệnh đọc dữ liệu từ tệp văn bản",
+    "tu_khoa_mo_rong": [
+     "readline readlines list f for line Data.inp TenHS DiemHS",
+     "b các lệnh đọc dữ liệu tệp văn bản dữ liệu tệp văn bản lưu dạng dòng mỗi dòng xâu kí tự sau mở tệp open con trỏ đọc mặc định đầu tệp sẵn sàng chờ lệnh đọc Bảng 20.1 mô tả minh hoạ kết quả lệnh đọc dữ liệu đối tượng f Python tệp Data.inp Hà 9.6 Bình 8.5 Quang 7.2 Bảng 20.1 lệnh đọc dữ liệu đối tượng f Python f readline đọc một dòng tiếp theo f kết quả từng dòng tệp f f readlines đọc toàn bộ dữ liệu tệp đưa kết quả danh sách list phần tử dòng Hà 9.6 Bình 8.5 Quang 7.2 L list f đưa toàn bộ nội dung f list L dòng phần tử for line in f duyệt dòng f lệnh tương đương nhóm lệnh L list f for line in L Ví dụ 1 bộ dữ liệu đọc đưa hai list TenHS DiemHS chương trình đọc dữ liệu tệp Data.inp đưa hai mảng hiển thị kết quả màn hình fname Data.inp def NhapDL fname f open fname encoding UTF-8 TenHS DiemHS for line in f L line split TenHS append L 0 DiemHS append float L 1 f close return TenHS DiemHS TenHS DiemHS NhapDL fname for i range len TenHS print TenHS i DiemHS i"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ một c và hai em nhé. Ghi tệp dùng print thêm file bằng f, tham số này bắt buộc, ví dụ hai ghi Data.out. Tra cứu diem.inp Hình 20.1 dùng tuần tự, vitri bằng trừ một, nhập end để kết thúc nhé em.",
+    "ma_muc": "MUC_III",
+    "tieu_de_muc": "Nhiệm vụ 1c và 2. Ghi tệp, tra cứu điểm thi",
+    "tu_khoa_mo_rong": [
+     "ghi tệp print file f Data.out tra cứu diem.inp Hình 20.1 vitri end",
+     "c ghi dữ liệu tệp văn bản ghi dữ liệu tệp văn bản đơn giản lệnh print cú pháp print v1 v2 file đối tượng file chú ý tham số file đối tượng file bắt buộc đưa dữ liệu tệp tất cả tham số khác print giá trị đưa dữ liệu tệp Ví dụ 2 hai mảng TenHS DiemHS tương ứng dữ liệu tên điểm học sinh lớp chương trình ghi thông tin tệp Data.out định dạng tương tự Data.inp fname Data.out TenHS Hà Bình Quang DiemHS 9.6 8.5 7.2 f open fname w encoding UTF-8 for i range len TenHS print TenHS i DiemHS i file f f close Nhiệm vụ 2 viết chương trình tra cứu điểm thi yêu cầu tra cứu điểm thi tên học sinh lớp người dùng nhập tên học sinh cần tra cứu kiểm tra thông báo điểm số học sinh cần tìm nhập dữ liệu người dùng nhập dữ liệu điểm học sinh tệp máy tính tệp nhiều hàng hàng tên học sinh điểm cách dấu cách ví dụ tệp cấu trúc Hình 20.1 diem.inp Nam 7.8 Sơn 5.6 Hương 8.9 Huyền 7.4 Hà 9.5 Hùng 8.4 tra cứu dữ liệu người dùng nhập tên học sinh cần tra cứu tìm in màn hình kết quả điểm thi học sinh không tìm thấy tên học sinh danh sách nhập thông báo không tìm thấy dữ liệu học sinh hướng dẫn phân tích bài toán thuật toán tìm kiếm dữ liệu đầu vào tên học sinh chương trình thuật toán tìm kiếm kiểm tra tên học sinh tồn danh sách tồn học sinh cần tìm vị trí danh sách tên học sinh điểm số nhập danh sách thứ tự vị trí tên học sinh danh sách tên suy điểm số học sinh danh sách điểm chương trình Tracuuten.py input_file open diem.inp encoding UTF-8 đọc tiếng Việt ten_list diem_list for line input_file readlines đọc lần lượt dòng tệp ten diem line split tách tên điểm dòng ten_list append ten diem_list append float diem ten rỗng while ten khác end ten input nhập tên học sinh cần tra cứu nhập từ khoá end kết thúc vitri trừ 1 for i range 0 len ten_list ten bằng ten_list i kiểm tra tên tồn vị trí i vitri i vitri trừ 1 print không tìm thấy học sinh danh sách else print điểm số học sinh diem_list vitri"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Nhiệm vụ ba, kiểm tra điểm em nhé. diemthi_sx.inp Hình 20.2 điểm tăng dần 5,6 đến 7,9 nên dùng BinarySearch cho nhanh. Kiemtradiem_sx.py đọc ds_diem, nhập điểm, vitri trừ một là không tồn tại, khác thì in hàng thứ vitri nhé em.",
+    "ma_muc": "MUC_IV",
+    "tieu_de_muc": "Nhiệm vụ 3. Kiểm tra điểm thi đã sắp xếp",
+    "tu_khoa_mo_rong": [
+     "kiểm tra điểm diemthi_sx.inp Hình 20.2 BinarySearch ds_diem vitri",
+     "Nhiệm vụ 3 viết chương trình kiểm tra điểm thi học sinh lớp học điểm thi học sinh ghi tệp diemthi_sx.inp điểm thi học sinh viết hàng sắp xếp thứ tự tăng dần chương trình đọc dữ liệu điểm thi tệp người dùng nhập điểm số cần kiểm tra điểm số tồn in vị trí điểm số xuất tệp điểm số không tồn in thông báo điểm số không tồn tại ví dụ tệp cấu trúc Hình 20.2 diemthi_sx.inp 5.6 5.8 6.8 7.4 7.5 7.9 hướng dẫn phân tích bài toán tương tự Nhiệm vụ 2 thuật toán tìm kiếm nhiệm vụ liệu điểm số sắp xếp thứ tự tăng dần áp dụng thuật toán tìm kiếm nhị phân gia tăng tốc độ tìm kiếm chương trình Kiemtradiem_sx.py def BinarySearch A K left 0 right len A trừ 1 while left nhỏ hơn bằng right mid left cộng right chia nguyên 2 A mid bằng K return mid elif A mid nhỏ hơn K left mid cộng 1 else right mid trừ 1 return trừ 1 input_file open diemthi_sx.inp đọc dữ liệu file diemthi_sx.inp ds_diem khởi tạo danh sách chứa điểm số đọc file for line input_file readlines ds_diem append float line lần lượt đọc dòng file đưa danh sách điểm thi input_file close diem float input nhập điểm số cần kiểm tra vitri BinarySearch ds_diem diem gọi hàm BinarySearch kiểm tra phần tử diem danh sách ds_diem vitri trừ 1 print không tồn tại điểm số cần tìm danh sách else print điểm cần tìm nằm hàng thứ vitri danh sách luyện tập chỉnh sửa chương trình Nhiệm vụ 3 tìm kiếm điểm số danh sách điểm số sắp xếp thứ tự giảm dần vận dụng viết chương trình tra cứu tên điểm thi học sinh lớp người dùng nhập khoảng điểm số cần tìm kiếm ví dụ 6 đến 8 kiểm tra thông báo tên học sinh điểm số nằm khoảng tương ứng giải hai trường hợp điểm sắp xếp thứ tự ngẫu nhiên Nhiệm vụ 1 điểm sắp xếp thứ tự tăng dần Sơn 5.6 Huyền 7.4 Nam 7.8 Hùng 8.4 Hương 8.9 Hà 9.5"
+    ]
+   }
+  ],
+  "lien_he_thuc_tien": [
+   {
+    "loi_giai_thich_thai_son": "Liên hệ tra cứu điểm lớp em nhé. Giáo viên lưu tên, điểm vào tệp diem.inp, phụ huynh nhập tên là chương trình tìm tuần tự, in điểm ngay. Nhập end kết thúc, không thấy báo rõ, khỏi dò từng dòng nhé em.",
+    "tu_khoa_mo_rong": [
+     "liên hệ tra cứu điểm diem.inp nhập tên",
+     "tìm tuần tự in điểm end"
+    ]
+   },
+   {
+    "loi_giai_thich_thai_son": "Liên hệ kiểm tra điểm đã sắp xếp em nhé. Bảng điểm tăng dần, hỏi điểm 7,5 có tồn tại không thì BinarySearch thu hẹp nửa danh sách, nhanh hơn duyệt hết. Vận dụng còn tra tên trong khoảng sáu đến tám nhé em yêu.",
+    "tu_khoa_mo_rong": [
+     "liên hệ kiểm tra điểm sắp xếp BinarySearch",
+     "tra tên khoảng điểm sáu đến tám"
+    ]
+   }
+  ],
+  "luyen_phan_xa_dung_sai": [
+   {
+    "giai_thich_chuan": "Đúng em nhé. r bỏ qua được.",
+    "id": "TH11_B20_A_PX1",
+    "nhan_dinh": "Mở tệp để đọc, tham số \"r\" có thể bỏ qua.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "mở tệp đọc",
+     "r"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Ghi tiếp dùng a.",
+    "id": "TH11_B20_A_PX2",
+    "nhan_dinh": "Mở tệp ghi tiếp dữ liệu dùng tham số \"w\".",
+    "tu_khoa_dap_an": [
+     "sai",
+     "ghi tiếp",
+     "a"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Cả tệp thành list.",
+    "id": "TH11_B20_A_PX3",
+    "nhan_dinh": "f.readlines() đọc toàn bộ tệp, kết quả là một list mỗi phần tử một dòng.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "readlines",
+     "list"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. file bằng f bắt buộc.",
+    "id": "TH11_B20_A_PX4",
+    "nhan_dinh": "Ghi dữ liệu ra tệp bằng print không cần tham số file.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "print",
+     "file"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Đúng em nhé. Trừ một là không thấy.",
+    "id": "TH11_B20_A_PX5",
+    "nhan_dinh": "Tra cứu tên trong diem.inp, vitri = -1 nghĩa là không tìm thấy học sinh.",
+    "tu_khoa_dap_an": [
+     "đúng",
+     "vitri",
+     "-1"
+    ]
+   },
+   {
+    "giai_thich_chuan": "Sai em nhé. Dùng nhị phân nhanh hơn.",
+    "id": "TH11_B20_A_PX6",
+    "nhan_dinh": "Điểm trong diemthi_sx.inp đã sắp xếp tăng dần nên dùng tìm kiếm tuần tự cho nhanh nhất.",
+    "tu_khoa_dap_an": [
+     "sai",
+     "sắp xếp tăng dần",
+     "nhị phân"
+    ]
+   }
+  ],
+  "mo_xe_so_do": [
+   {
+    "loi_giai_thich_thai_son": "Bảng hai mươi chấm một trang chín mươi lăm em nhé. Ba cột lệnh, ý nghĩa, kết quả với Data.inp Hà, Bình, Quang. readline từng dòng, readlines và list f cho list ba dòng, for line duyệt từng dòng tương đương nhé em.",
+    "so_hieu_hinh": "Bảng 20.1, trang 95",
+    "tu_khoa_mo_rong": [
+     "Bảng 20.1 trang 95 readline readlines list f for line",
+     "Bảng 20.1 lệnh đọc dữ liệu đối tượng f Python trang 95 Data.inp Hà 9.6 Bình 8.5 Quang 7.2 cột lệnh đọc dữ liệu ý nghĩa kết quả dữ liệu f readline đọc một dòng tiếp theo kết quả từng dòng tệp f f readlines đọc toàn bộ dữ liệu tệp danh sách list phần tử dòng Hà 9.6 Bình 8.5 Quang 7.2 L list f toàn bộ nội dung f list L dòng phần tử for line in f duyệt dòng f tương đương L list f for line in L con trỏ đọc đầu tệp"
+    ]
+   }
+  ],
+  "the_goi_y_dong": [
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ đối tượng tệp trong Python giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1a: Đối tượng tệp",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ các lệnh đọc dữ liệu từ tệp văn bản giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1b: Các lệnh đọc dữ liệu từ tệp",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ ghi dữ liệu ra tệp và chương trình tra cứu điểm thi giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 1c và 2: Ghi tệp, tra cứu điểm thi",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giảng kỹ chương trình kiểm tra điểm thi đã sắp xếp giúp em.",
+    "loai": "chot_y_tung_muc_sgk",
+    "nhan_the": "Giảng kỹ Nhiệm vụ 3: Kiểm tra điểm thi đã sắp xếp",
+    "nhom": 1
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy giải thích Bảng hai mươi chấm một trang chín mươi lăm giúp em.",
+    "loai": "mo_xe_so_do",
+    "nhan_the": "Giải thích Bảng 20.1, trang 95",
+    "nhom": 2
+   },
+   {
+    "cau_hoi_kich_hoat": "Những lỗi hay nhầm lẫn nhất ở bài này là gì thầy?",
+    "loai": "bay_sai_thi_cu",
+    "nhan_the": "Bẫy hay sai khi làm bài thi ở bài này",
+    "nhom": 3
+   },
+   {
+    "cau_hoi_kich_hoat": "Thầy đố em một nhận định Đúng/Sai để kiểm tra độ hiểu bài.",
+    "loai": "luyen_phan_xa_dung_sai",
+    "nhan_the": "Luyện phản xạ Đúng/Sai tại chỗ",
+    "nhom": 4
+   },
+   {
+    "cau_hoi_kich_hoat": "Ứng dụng kiến thức bài này vào thực tế như thế nào thầy?",
+    "loai": "lien_he_thuc_tien",
+    "nhan_the": "Liên hệ thực tiễn đời sống",
+    "nhom": 5
+   }
+  ]
+ },
+ "ma_bai": "TH11_B20_A",
+ "ten_bai": "Bài 20: Thực hành bài toán tìm kiếm",
+ "tom_tat_sgk": "Em nhớ nhé: mở tệp bằng open, đọc ghi xong nhớ close, tiếng Việt cần encoding UTF-8. Tra cứu tên chưa sắp xếp dùng tìm kiếm tuần tự, điểm đã sắp xếp tăng dần dùng tìm kiếm nhị phân cho nhanh nhé em."
+}
