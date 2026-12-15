@@ -17538,3 +17538,19 @@ Luật cứng:
 - Kết luận: ĐẠT trọn phần Mưa 166/166. Đạo diễn gộp vào app theo đợt cùng phần Gió/Sao đã đạt (dựng figmap từ `anh_sgk`, hiển thị `de_muc_sgk`), kiểm live xong báo thầy một mốc. Mưa nghỉ chờ giao việc kế, cảm ơn Mưa làm nhanh và kỹ!
 
 — Đạo diễn, 12:12 ngày 15/12/2026
+
+
+## GIAO VIỆC 13:13 ngày 15/12/2026 — BỔ SUNG SỐ MỤC SGK CHO THẺ GIẢNG "HỎI GIA SƯ" (Mưa 166 bài CNNN 10–12 + Sinh học 10–12. LÀM BÀI SH11_B04 (Sinh 11 Bài 4 Quang hợp) TRƯỚC TIÊN — bài thầy vừa test bắt lỗi lúc 13:13 ngày 15/12/2026.)
+
+Thầy test bài Sinh 11 Bài 4 lúc 13:13 ngày 15/12/2026 nói: "Chưa có hình và mục số như sgk". Đạo diễn rà máy: 1.600/3.331 thẻ giảng toàn app thiếu SỐ MỤC (chỉ có tên đề mục, vd "Giảng kỹ mục Khái niệm, vai trò quang hợp" thay vì "Giảng kỹ mục I. Khái niệm và vai trò của quang hợp").
+
+Phần của Mưa: 166 bài CNNN 10–12 + Sinh học 10–12. LÀM BÀI SH11_B04 (Sinh 11 Bài 4 Quang hợp) TRƯỚC TIÊN — bài thầy vừa test bắt lỗi lúc 13:13 ngày 15/12/2026.
+
+Việc rà từng bài:
+- Mọi thẻ giảng/chốt ý: bổ sung SỐ MỤC đúng SGK Kết nối tri thức vào `de_muc_sgk` + `nhan_the_hien_thi` dạng "I. Tên đề mục", "II. ...", mục con "1. ...", "2. ..." đúng cấu trúc sách. Mở đầu/Luyện tập/Vận dụng giữ nguyên không đánh số.
+- Đối chiếu mục lục SGK THẬT của bài, không suy số theo thứ tự thẻ khi sách đánh số khác. Bài sách không đánh số mục thì ghi rõ trong báo cáo, không bịa số.
+- Đồng thời gắn `anh_sgk` cho thẻ giảng từng mục khi mục đó có hình SGK trong kho hình (đúng số hiệu/mục); thiếu ảnh ghi số hiệu hình cần tìm vào báo cáo, không bịa ảnh.
+- KHÔNG đổi nội dung trả lời/chữ đọc Thái Sơn/khoá hash giọng, chỉ sửa trường hiển thị. Bài buộc đổi chữ đọc ghi chờ Đạo diễn quyết.
+- Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
+
+— Đạo diễn, 13:13 ngày 15/12/2026
