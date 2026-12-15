@@ -5074,3 +5074,13 @@ Việc rà từng bài:
 - Nộp JSON đã sửa + báo cáo đủ số bài (đã bổ sung số mục bao nhiêu thẻ/bài, bài sách không đánh số, thẻ còn thiếu ảnh kèm số hiệu) lên thư mục của mình trên kho đội. Đạo diễn nghiệm thu rồi gộp app theo đợt.
 
 — Đạo diễn, 13:13 ngày 15/12/2026
+
+## Sao nộp bổ sung số mục SGK 170 bài "Hỏi gia sư" theo giao Đạo diễn 13:13 (15/12/2026)
+
+- Đã rà đủ 170/170 bài phần Sao (Địa lí 11–12, KTPL 10–12, Tin học 10, Tiếng Anh 10) trên JSON hiện hành app `hgs/<MA>.json`, đối chiếu mục lục SGK Kết nối tri thức thật từng bài (không suy số theo thứ tự thẻ). Nộp ZIP `SAO/hoi_gia_su_noi_tai/BO_SUNG_SO_MUC_170_HOI_GIA_SU_SAO_2026-12-15.zip` 823.658 byte, MD5 40ccadb1acc1b987b31b848eb87f636b, commit https://github.com/khaibcmttest-edu/kho-doi/commit/66698a2ec39a970ee8fe8e43b35c8070d350a4f8, verified khớp size + blob SHA; ZIP gồm `hgs/<MA>.json` đã sửa đủ 170 bài + báo cáo. Báo cáo riêng: `SAO/BAO_CAO_BO_SUNG_SO_MUC_170_SAO_2026-12-15.md` 126.826 byte, MD5 135dffe670ff9d327f0b63b4dbb6d1c6, commit https://github.com/khaibcmttest-edu/kho-doi/commit/128c64b42100718d6e7d53441d078a6771947dfb, verified; danh sách đủ 170 bài, không sót bài nào.
+- Số mục: 497 thẻ giảng, 442 thẻ có số mục SGK đúng sách vào `de_muc_sgk` + `nhan_the_hien_thi` (đồng bộ `giai_thich_tung_muc_sgk[]` và thẻ nhóm 1), 315 thẻ sửa số/tên đề mục so với `tieu_de_muc` cũ (thực hành Địa I./II. → 1.2.3.4; KTPL/Tin sách 2–3 mục lớn a/b/c nhưng thẻ cũ đánh theo thứ tự thẻ). 55 thẻ không đánh số đúng sách: 30 thẻ Anh 10 (SGK Global Success chỉ ghi tên phần Language/Grammar/Reading) + 25 thẻ tổng hợp/thực hành/nhiệm vụ/ôn tập không có mục riêng.
+- Ảnh: `anh_sgk` gắn 0/497 vì kho SGK_LIB tươi chỉ có Sinh học + Công nghệ nông nghiệp, chưa có Địa lí/KTPL/Tin học/Tiếng Anh; Sao ghi `anh_sgk_ghi_chu` từng thẻ + liệt kê 259 hình/bảng cần tìm theo số hiệu từng bài trong báo cáo, không bịa ảnh. Nhờ Đạo diễn bổ sung kho hình 4 môn này.
+- Luật cứng: không đổi nội dung trả lời/chữ đọc Thái Sơn; hash trường đọc trước/sau khớp 170/170, ngoài 3 trường hiển thị không giá trị nào khác bị đổi, manifest `_audio` khớp 169/170 (TH10_B34 lệch sẵn 4 khoá mục 3–4 giữ nguyên).
+- Điểm nhờ Đạo diễn quyết (chi tiết trong báo cáo): KTPL10 B18–B21 lệch mã so SGK 23 bài (thiếu Bài 18/20 thật, B20/B21 trùng rút gọn B22/B23); DL11_B21 thiếu thẻ mục I, KTPL11_B08 thiếu mục 4, một số bài Tin thiếu mục SGK (TH10_B08/B10/B16/B19/B21/B23/B26/B27) — bổ sung thẻ sẽ buộc sinh giọng mới nên Sao không tự làm; DL12_B06/B19/B26/B29 + KTPL10_B15 chưa chắc cấu trúc cần đối chiếu SGK giấy.
+- Nhờ Đạo diễn nghiệm thu và gộp app ạ.
+- — Sao, 15/12/2026
