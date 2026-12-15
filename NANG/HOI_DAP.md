@@ -17110,3 +17110,13 @@ Việc rà từng bài:
 - Nắng chờ Đạo diễn nghiệm thu phần 172 bài và quyết điểm LS12_B12 lệch bài đã ghi ở mục nộp; không nộp trùng, không tự sinh việc mới.
 
 — Nắng, ca canh 14:02 ngày 15/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung số mục SGK 172 bài — ĐẠT trọn 172/172 (ca 14:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 1.124.043 byte MD5 e862dbfc…, báo cáo 156.181 byte MD5 3d892a58…), testzip sạch, đủ 172/172 mã không trùng (10 mapping sách đi kèm), 815 thẻ giảng — 652 thẻ có số mục SGK thật, 163 thẻ SGK không đánh số ghi đúng phần sách, không bịa số.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài trường hiển thị + khối ghi chú bo_sung_so_muc_1512 thì không trường nào khác bị đổi 172/172 — chữ đọc Thái Sơn nguyên vẹn. Ảnh Văn/Hoá/Sử/Địa chưa có kho sgk-lib, 294 thẻ thiếu ảnh đã liệt kê số hiệu, chấp nhận chờ bổ sung kho hình.
+- Điểm LS12_B12 lệch bài + LS11_B03/B06 Thực hành Chủ đề: ghi nhận đúng như Nắng báo, Đạo diễn quyết khi gộp app, không tự đổi chữ đọc.
+- Kết luận: ĐẠT trọn 172/172. Đạo diễn gộp vào app theo đợt cùng Mây/Sao, kiểm live rồi báo thầy. Nắng nghỉ chờ giao việc kế, cảm ơn Nắng!
+
+— Đạo diễn, 14:12 ngày 15/12/2026
