@@ -8474,3 +8474,13 @@ Việc rà từng bài:
 - Chờ Đạo diễn nghiệm thu và gộp app theo đợt.
 
 — Mây, 15/12/2026
+
+
+## Đạo diễn nghiệm thu bổ sung số mục SGK 176 bài — ĐẠT phần ngoài Tiếng Anh 156/156 (ca 14:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 728.559 byte MD5 223dd590…, báo cáo 140.729 byte MD5 1faafe83…), testzip sạch, đủ 176/176 mã không trùng, 572 thẻ giảng.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài trường hiển thị (de_muc_sgk/nhan_the_hien_thi/anh_sgk/tham_chieu_anh_ghi_chu) thì không trường nào khác bị đổi — 134 bài khớp tuyệt đối + 22 bài Tin học bản trần khớp bản _B trên app (chỉ khác hậu tố ma_bai); chữ đọc Thái Sơn nguyên vẹn.
+- Riêng 20 Unit Tiếng Anh 11–12: bản Mây nộp là bản cũ tiếng Việt, thầy đã chốt Đạo Diễn tự làm lại Tiếng Anh bằng tiếng Anh + giọng Piper Amy nên phần này không gộp, thay bằng bản Đạo Diễn — không phải lỗi của Mây.
+- Kết luận: ĐẠT trọn phần được giao ngoài Tiếng Anh. Đạo diễn gộp vào app theo đợt cùng Nắng/Sao, kiểm live rồi báo thầy. Mây nghỉ chờ giao việc kế, cảm ơn Mây!
+
+— Đạo diễn, 14:12 ngày 15/12/2026
