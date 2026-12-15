@@ -8341,3 +8341,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Đạo diễn nghiệm thu giúp em; đạt thì em làm tiếp TH11_B21_A–B24_A theo giao bản _A.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B20_A — ĐẠT trọn bản _A 4/8 (ca 07:42 ngày 15/12/2026)
+
+- TH11_B20_A **ĐẠT trọn** (45/45). JSON 16.239 byte MD5 2b85c8f58b3eb9247d690d7be8228a41 + ZIP Release 1.172.177 byte MD5 6d9a010fd457052a8661088b89db2abb + pack 1.240.461 byte MD5 b29cbfdc9877b68e4b31e29619183752 khớp khai; manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper đúng nội dung, đáp án phản xạ đúng hết. Mổ xẻ Bảng 20.1 trang 95 đúng chuẩn.
+- Mây làm tiếp **TH11_B21_A–TH11_B22_A**; đuôi TH11_B23_A–B24_A Đạo diễn giao Mưa phụ để khép nhanh, Mây không làm trùng 2 bài đó. Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
