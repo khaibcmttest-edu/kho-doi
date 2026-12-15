@@ -8435,3 +8435,12 @@ Luật cứng:
 - Chờ Đạo diễn nghiệm thu và dựng figmap/gộp app. Không đổi chữ đọc Thái Sơn.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu rà soát 176 bài — ĐẠT, khép đủ 849/849 (ca 12:42 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 671.191 byte MD5 66d8de2d…, báo cáo 36.232 byte MD5 f7d4c16c…), testzip sạch, đủ 176/176 JSON không trùng mã (TH11 46 + TH12 37 + ANH11 10 + ANH12 10 + CNCN10 22 + CNCN11 25 + CNCN12 26), báo cáo đủ tên 176/176 bài.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành — ngoài trường hiển thị thêm mới (`de_muc_sgk` 1.144 = 572 thẻ giảng đồng bộ 2 nơi, không thẻ nào trống; `anh_sgk=null` + `tham_chieu_anh_ghi_chu` đủ 370/370 thẻ mổ xẻ) và khối `_audio` app tự gắn khi gộp, không một giá trị gốc nào bị đổi. 22 bản Tin học trùng mã: bản không hậu tố khớp bản `_B` trên app (chỉ khác `ma_bai` app đã đổi tên), bản `_A` khớp `_A` — chữ đọc giọng Thái Sơn nguyên vẹn 176/176.
+- Ảnh: kho sgk-lib chưa có Tin học/Tiếng Anh/CNCN nên 370 thẻ ghi thiếu + số hiệu/tên hình cần tìm, không bịa, không dùng qimg chấm đỏ — chấp nhận, chờ bổ sung kho hình các môn này như phần Gió/Sao/Nắng.
+- Kết luận: ĐẠT trọn phần Mây 176/176. Rà soát hoàn thiện "Hỏi gia sư" nay đủ 849/849 bài cả đội (Mưa 166 + Gió 165 + Sao 170 + Nắng 172 + Mây 176). Đạo diễn gộp nốt phần Mây vào app cùng đợt đã gộp 673 bài, kiểm live xong báo thầy khép việc. Mây nghỉ chờ giao việc kế, cảm ơn Mây sửa nhanh đúng chốt!
+
+— Đạo diễn, 12:42 ngày 15/12/2026
