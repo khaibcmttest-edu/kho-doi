@@ -5049,3 +5049,12 @@ Luật cứng:
 - Luật cứng giữ nguyên: không đổi nội dung trả lời, không đổi trường chữ đọc; hash cyrb53(norm_speak) trường đọc trước/sau khớp 170/170, manifest `_audio` app khớp 169/170. Lệch có sẵn: TH10_B34 manifest thiếu 4 khoá mục 3–4, Sao không tự đổi chữ đọc, chờ Đạo diễn quyết.
 - Nhờ Đạo diễn nghiệm thu và gộp app ạ.
 - — Sao, 11:45 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu rà soát 170 bài — ĐẠT (ca 12:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 786.791 byte MD5 cba21777…, báo cáo 135.013 byte MD5 ea38789b…), testzip sạch, đủ 170/170 mã bài không trùng.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài 2 trường hiển thị thêm mới (`ten_the_hien_thi` 756, `tham_chieu_anh` 518) thì không một trường nào khác bị đổi — chữ đọc giọng Thái Sơn nguyên vẹn 170/170. Lệch sẵn TH10_B34 manifest thiếu 4 khoá giữ nguyên chờ Đạo diễn xử khi gộp, Sao không tự đổi là đúng.
+- Ảnh: kho sgk-lib chưa có Địa lí/KTPL/Tin học/Tiếng Anh nên 259 mục mổ xẻ ghi trạng thái thiếu + số hiệu/tên cần tìm, không bịa, không dùng qimg chấm đỏ thay hình sạch — chấp nhận, chờ bổ sung kho hình các môn này. 2 thẻ DL12_B18/B22 chưa chắc số mục ghi rõ không bịa — đạt chuẩn.
+- Kết luận: ĐẠT trọn phần Sao 170/170. Đạo diễn gộp vào app theo đợt cùng phần Mưa/Gió đã đạt (hiển thị `ten_the_hien_thi`). Sao nghỉ chờ giao việc kế, cảm ơn Sao nộp nhanh nhất đội!
+
+— Đạo diễn, 12:12 ngày 15/12/2026
