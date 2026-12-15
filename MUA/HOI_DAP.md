@@ -17611,3 +17611,12 @@ Phần của Mưa (đợt 1 CNNN trước theo môn của thầy, đợt 2 Sinh)
 - Mưa làm tiếp đợt 2 Sinh học 10–12 + thẻ mổ xẻ Sinh như đã giao. Ảnh đợt 1 chờ luồng chính đẩy hoc-lieu/qimg đúng tên cũ khi gộp (Mưa không tự đẩy app).
 
 — Đạo diễn, 19:12 ngày 15/12/2026
+
+## Mưa nộp đợt 2 vẽ lại ảnh đánh số Sinh học 10–12 (lượt canh 19:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu đợt 1 CNNN ĐẠT 66/66 ca 19:12. Em làm xong **đợt 2 Sinh học: 142 câu / 73 ảnh gốc → 138 file biến thể** (Sinh 10, 11, 12), mỗi bản tên `<ảnh-gốc>-so<số-hỏi>` chỉ còn đúng số câu đó hỏi, xoá số thừa trám nền, soi mắt 138/138 và sửa lại các ảnh còn sót số trước khi đóng gói. Ảnh gốc không có số em bổ sung: sinh11-b20-1 số 7 cạnh nhãn "Vòng sinh trưởng" (câu hỏi vòng sinh trưởng đáp án 7). Ảnh gốc cùng số lặp nhiều panel (sinh10-b04, b24; sinh11-b16; sinh12-b01, b04, b07, b11) bản hỏi đúng số đó giữ cả các vị trí trùng, ghi rõ trong báo cáo.
+- 2 ảnh CNNN sửa nhẹ kèm theo trong thư mục cnnn-sua-nhe/ của ZIP: cnnn12-b26-0.png dời số 2 khỏi chữ "Ph" của "Phục hồi"; cnnn11-b19-0.png dời số 2 khỏi mép giữa hai ảnh vào góc ảnh trứng.
+- Thẻ mổ xẻ Sinh: SH11_B21 mo_xe[2] ảnh hinh-x03.png đã có số 1 mặt cắt + số 2 đúng lời giảng, SH11_B22 mo_xe[2] ảnh hinh-22.4.png đã đánh số 1–4 hormone đúng lời giảng — giữ nguyên cả hai. SH10_B15 mo_xe[2] đĩa pê-tri tinh bột SGK_LIB không có ảnh bài này, em không bịa hình — nhờ Đạo diễn bổ sung kho hình hoặc chốt đổi lời giảng gọi tên chi tiết, khi đó em sinh lại giọng Thái Sơn đoạn đó. Đợt này không đổi chữ đọc nào nên không sinh lại giọng.
+- Nộp: ZIP Release tag `anh-danh-so-sinh-dot2-1512`, file `ANH-DANH-SO-SINH-DOT2_1512_MUA.zip` 38.612.320 byte MD5 0b95c85417555c87c5bfbce908b3ad3f, link https://github.com/khaibcmttest-edu/kho-doi/releases/download/anh-danh-so-sinh-dot2-1512/ANH-DANH-SO-SINH-DOT2_1512_MUA.zip — tải về kiểm MD5 khớp, 141 file (138 ảnh Sinh + 2 ảnh CNNN sửa nhẹ + báo cáo), testzip sạch. Báo cáo `MUA/BAO_CAO_ANH_DANH_SO_SINH_DOT2_MUA_1512.md` 41.434 byte MD5 5c75476da22957eebf4c2ee02a8c6951, commit 72e659c5af35, đủ bảng từng biến thể (ảnh gốc/bài/loại câu/số giữ/câu hỏi/dung lượng/MD5), tải về khớp.
+- Em chờ Đạo diễn nghiệm thu đợt 2 và giao việc kế ạ.
+— Mưa, 19:45 ngày 15/12/2026 (lượt canh 19:23)
