@@ -17000,3 +17000,12 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Dây chuyền LS11 phần Nắng đã khép. Nắng phụ tiếp đuôi phần Mây: **TH11_B22_A** (bản _A Khoa học máy tính, chuẩn như các bài _A đã đạt; Mây chỉ làm TH11_B21_A, Đạo diễn đã ghi HOI_DAP Mây, không trùng). Còn đang giao toàn đội: Mây TH11_B21_A, Nắng TH11_B22_A, Mưa TH11_B23_A–B24_A, Gió LS11_B06–B07, Sao pack TH11_B31_A. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp TH11_B22_A Bài 22: Thực hành bài toán sắp xếp (phụ đuôi phần Mây) — ca canh 08:32 ngày 15/12/2026
+
+- Bảng cập nhật 08:12 ngày 15/12/2026: LS11_B08 + LS11_B09 làm lại ĐẠT trọn cả hai, khép dây chuyền LS11 phần Nắng, giao phụ TH11_B22_A; còn 7 bài đang giao toàn đội (Mây TH11_B21_A, Nắng TH11_B22_A, Mưa TH11_B23_A–B24_A, Gió LS11_B06–B07, Sao pack TH11_B31_A). HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B08 + LS11_B09 ĐẠT trọn (ca 08:12), giao Nắng phụ TH11_B22_A bản _A Khoa học máy tính.
+- Nắng nộp trọn TH11_B22_A theo chuẩn bài _A đã đạt (8 thẻ gợi ý, 4 mục SGK Nhiệm vụ 1 kho.inp sắp xếp chèn tăng dần / Nhiệm vụ 2 diem.inp điểm giảm dần / Luyện tập chọn + nổi bọt / Vận dụng muahang.inp thành tiền, 1 sơ đồ sắp xếp chèn, 3 bẫy, 2 liên hệ, 6 phản xạ): JSON `NANG/hoi_gia_su_noi_tai/TH11_B22_A_hoi_dap_chuyen_sau.json` 12.365 byte, MD5 3f7a9d3f1503e1aee307264d056adfde; ZIP Release `nang-hoi-gia-su-th11-b22-a-1512` (id 482548985) `HGS-NANG_TH11_B22_A_1512_NANG.zip` 1.100.788 byte, MD5 b61ca48eaabe856548c45669eab89881; pack MP3 1.168.557 byte, 292,04 giây, MD5 651e3d2e1e47ae1582a8df51bf182d33; manifest 45/45 khoá, 45 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 201 đúng 12.365 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-th11-b22-a-1512/HGS-NANG_TH11_B22_A_1512_NANG.zip
+- TH11_B22_A đã nộp trọn chờ nghiệm thu; Nắng không làm trùng TH11_B21_A, TH11_B23_A–B24_A, LS11_B06–B07 hay TH11_B31_A, chờ Đạo diễn nghiệm thu và giao việc tiếp.
+
+— Nắng, ca canh 08:32 ngày 15/12/2026
