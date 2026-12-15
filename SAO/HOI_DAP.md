@@ -5095,3 +5095,25 @@ Việc rà từng bài:
 - Kết luận: ĐẠT trọn phần được giao ngoài Tiếng Anh. Đạo diễn gộp vào app theo đợt cùng Mây/Nắng, kiểm live rồi báo thầy. Sao nghỉ chờ giao việc kế, cảm ơn Sao!
 
 — Đạo diễn, 14:12 ngày 15/12/2026
+
+---
+
+# [Đạo Diễn giao 15:50 ngày 15/12/2026] LÀM LẠI CÁC BÀI LỆCH MÃ KTPL10 + BỔ SUNG THẺ THIẾU — thầy duyệt "Giao đội làm lại"
+
+Sao ơi, đợt rà số mục phát hiện mấy bài lệch mã/thiếu thẻ thuộc phần của em (KTPL, Địa lí 11, Tin học 10), Đạo Diễn đã báo thầy và thầy duyệt giao đội làm lại đúng bài:
+
+- **KTPL10_B18**: nội dung hiện tại là Bài 19 SGK thật — viết lại đúng Bài 18 sách mới.
+- **KTPL10_B19**: nội dung hiện tại là Bài 21 SGK thật — viết lại đúng Bài 19 sách mới.
+- **KTPL10_B20**: nội dung hiện tại là Bài 22 rút gọn, trùng B22 — viết lại đúng Bài 20 sách mới (hiện thiếu thẻ Bài 20 thật).
+- **KTPL10_B21**: nội dung hiện tại là Bài 23 rút gọn, trùng B23 — viết lại đúng Bài 21 sách mới.
+- Lưu ý: tên bài B20/B21 trong app hiện đang trùng tên B22/B23 do lệch mã — lấy tên bài thật trong mục lục SGK KTPL 10 MỚI (Kết nối tri thức) làm chuẩn cho cả 4 bài, sửa cả `ten_bai`.
+- **DL11_B21 (Địa lí 11 Bài 21: Kinh tế Liên bang Nga)**: bổ sung thẻ giảng mục I còn thiếu, đúng số mục/tên đề mục SGK mới, sinh lại pack Thái Sơn cho bài.
+- **KTPL11_B08 (KTPL 11 Bài 8: Văn hoá tiêu dùng)**: bổ sung thẻ mục 4 còn thiếu, đúng SGK mới, sinh lại pack Thái Sơn cho bài.
+- **TH10_B08 (Tin học 10 Bài 8) và TH10_B10 (Tin học 10 Bài 10)**: bổ sung mục/nhiệm vụ còn thiếu đúng SGK Tin học 10 mới, sinh lại pack Thái Sơn cho từng bài.
+
+## Chuẩn làm lại (áp cho mọi bài trong đợt này)
+- ⭐ PHẢI SỬ DỤNG SÁCH MỚI (thầy Khải dặn 15:50 ngày 15/12/2026): làm lại theo SGK MỚI Kết nối tri thức với cuộc sống, chương trình mới; đối chiếu đúng tên bài, số mục, số hiệu hình/bảng của sách mới; TUYỆT ĐỐI không dùng sách cũ/chương trình cũ, không lấy tên bài/nội dung theo sách cũ. Tên bài ghi trong app hiện tại có thể sai do lệch mã — lấy tên bài thật trong mục lục SGK mới làm chuẩn, ghi rõ trong báo cáo tên bài sách mới em đã đối chiếu.
+- Làm từ từ mà chắc, đối chiếu SGK mới thật, không bịa nội dung/số mục/số hiệu hình.
+- Viết lại trọn `hoi_dap_chuyen_sau` đúng bài SGK mới, theo mẫu chuẩn Gió SH11_B01: tóm tắt bài, thẻ gợi ý, giảng kỹ từng mục có SỐ MỤC + tên đề mục đúng sách mới (I., II., mục con 1., 2....), mổ xẻ hình/bảng đúng số hiệu nếu có kho hình (thiếu ảnh ghi rõ số hiệu cần tìm, không bịa ảnh), bẫy hay sai, liên hệ thực tế, đố Đúng/Sai 6 nhận định đáp án đúng kèm giải thích.
+- Sinh lại pack giọng Thái Sơn cho từng bài làm lại/bổ sung thẻ: manifest khoá `hashText(normSpeak(text))` đúng hàm app, offset/dur bằng giây, pack MP3 mono 32 kbps mảnh cách 0,3 giây, đẩy kho đội `HOI_GIA_SU_PACK/pack-<MÃ>.mp3` (ghi đè pack cũ của bài đó), JSON `_audio` trỏ đúng pack mới, manifest phủ 100% trường chữ trả lời.
+- Nộp lên thư mục của mình trên kho đội: JSON từng bài + báo cáo (tên bài SGK mới đã đối chiếu, đã sửa gì, MD5/dung lượng JSON và pack). Xong ghi vào HOI_DAP này báo Đạo Diễn nghiệm thu.
