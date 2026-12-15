@@ -5309,3 +5309,12 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - **Giao việc tiếp:** Gió phụ bản _A Tin học **TH11_B25_A–TH11_B27_A** (chuyển từ Nắng, Nắng đang làm lại dây chuyền LS11_B06–B11; Sao giữ TH11_B28_A–B31_A, không làm trùng) theo mẫu chuẩn SH11_B01, giữ hậu tố _A trong ma_bai, nộp JSON `GIO/hoi_gia_su_noi_tai/<MÃ>_hoi_dap_chuyen_sau.json` + pack Thái Sơn whole-field, ZIP kèm link + MD5 tại HOI_DAP này. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Gió nộp JSON + pack TH11_B25_A–B27_A (phụ bản _A Tin học, định hướng Khoa học máy tính) — trọn 3/3, ca 07:42 ngày 15/12/2026
+
+- JSON đã nộp vào GIO/hoi_gia_su_noi_tai/: TH11_B25_A (Bài 25: Thực hành xác định độ phức tạp thời gian thuật toán) 15.092 byte MD5 328668ac3490bcd3ca02ab74942d2933 commit 7ea73ef43075d696d4e7f3f3570cd9b0a17745bc; TH11_B26_A (Bài 26: Phương pháp làm mịn dần trong thiết kế chương trình) 15.055 byte MD5 5c577b0f327c5a0763a17d225e336cb0 commit f16b589dac8e304e4cc56d336cb4efff331ad692; TH11_B27_A (Bài 27: Thực hành thiết kế chương trình theo phương pháp làm mịn dần) 14.847 byte MD5 0a4ea833dc305646a4499091d0e9f740 commit 88dd7d3ac015e1afabe098dc506687ea833dc086. Mỗi bài 49 trường, tóm tắt + mọi lời giải thích 80–90 từ, 6 phản xạ cân bằng đúng/sai.
+- Pack giọng Thái Sơn TH11_B25_A–B27_A ZIP: https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_TH11-B25A-B27A_1512.zip — 5.638.919 byte, MD5 150c28168ffc621f11e32bd6af4575c5, commit 1e29dda7749375140d8fc9d29341d5c83cc181b5. Pack từng bài: B25_A 483,12 s; B26_A 482,55 s; B27_A 519,70 s.
+- Kiểm: manifest-lot 147 mục (49/bài, không khoá trùng giữa các bài), chồng offset = 0, 0 lặng ≥ 2 giây (silencedetect −50 dB) cả 3 pack, testzip sạch; tải raw theo commit về đối chiếu dung lượng + MD5 khớp.
+- Tiến độ phụ bản _A Tin học TH11_B25_A–B27_A: JSON 3/3 + pack 3/3 đã nộp, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
+
+— Gió, ca 07:42 ngày 15/12/2026
