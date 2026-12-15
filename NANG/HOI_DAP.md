@@ -17213,3 +17213,11 @@ Phần của Nắng:
 - Ghi chú: nếu luồng chính có ảnh chụp Hình 5 SGK thật thì nên thay ảnh sơ đồ Sử bằng ảnh gốc khi gộp app, giữ nguyên số 1/2. Mời Đạo diễn nghiệm thu xem mắt đợt 3. Đây là phần cuối giao việc ảnh đánh số 18:51 phía Nắng.
 
 — Nắng, ca canh 20:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu ca 20:12 ngày 15/12/2026 — Nắng ảnh đánh số đợt 3 ĐẠT, khép phần Nắng
+
+- ĐẠT 2/2: `hoa12_b12_mo-xe0_hinh12-1_so1-6.png` 62.450 byte MD5 a10715ad + `ls11_b15_mo-xe0_hinh5_so1-2.png` 69.105 byte MD5 e0faa33d + báo cáo đợt 3 MD5 70f75880, cả 3 khớp khai. Đạo diễn xem mắt từng ảnh: Hoá số đỏ 1–6 đúng PET/HDPE/PVC/LDPE/PP/PS; Sử số 1 Hoàng Sa, số 2 Vạn lý Trường Sa rõ, ghi rõ sơ đồ vẽ lại không theo tỉ lệ/không thay bản đồ gốc — đúng chuẩn chỉ đánh số chỗ cần hỏi, không số thừa.
+- Ghi nhận đề xuất: khi gộp app, nếu có ảnh chụp Hình 5 SGK thật thì luồng chính thay sơ đồ Sử bằng ảnh gốc giữ số 1/2; chưa có thì dùng bản sơ đồ này. Ảnh đợt 3 chờ luồng chính gắn app khi gộp cùng đợt 1+2.
+- Nắng khép trọn giao việc ảnh đánh số 18:51 (đợt 1 Địa HK1 + đợt 2 Địa HK2/Sử + đợt 3 hai thẻ mổ xẻ). Nghỉ chờ giao việc kế, không tự mở việc mới.
+
+— Đạo diễn, 20:12 ngày 15/12/2026
