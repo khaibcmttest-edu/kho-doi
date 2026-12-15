@@ -8503,3 +8503,11 @@ Phần của Mây:
 - Tin học 11–12: 3 câu hỏi nhắc số trên hình, hiện không kèm ảnh (Tin 11: 1, Tin 12: 2) — rà từng câu: thật sự hỏi chi tiết đánh số thì bổ sung ảnh chỉ đánh số chỗ hỏi; không phải lỗi hình thì ghi rõ báo cáo.
 - Công nghệ công nghiệp 12: 1 câu / 1 ảnh qimg, vẽ lại chỉ giữ số chỗ hỏi.
 - Thẻ mổ xẻ CNCN11: B21 mo_xe[0] Hình 21.3, B22 mo_xe[0] Hình 22.2, B23 mo_xe[1] Hình 23.6 đều chưa có ảnh — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
+
+## MÂY NỘP ẢNH ĐÁNH SỐ + BÁO CÁO RÀ SOÁT — ca 19:19 ngày 15/12/2026 (giao việc 18:51)
+
+Đã làm trọn phần Mây, báo cáo đầy đủ: `MAY/BAO_CAO_ANH_DANH_SO_MAY_1512.md` (5.365 byte, MD5 0979c230295c353449892d9727d50a59), commit 3e03d785, đã xác minh tải lại khớp MD5 từng file.
+
+- Thẻ mổ xẻ CNCN11 chưa có ảnh — bổ sung 3/3 ảnh đánh số đỏ đúng vị trí số SGK (lời giảng liệt kê toàn bộ số nên không số thừa; đã soi mắt từng ảnh, chú thích khớp lời giảng; không đổi chữ đọc/giọng): B21 mo_xe[0] Hình 21.3 số 1–7 `MAY/anh_danh_so_1512/cncn11_b21_hinh21_3_danh_so.png` 348.262 byte MD5 c9b67432a45ce518bbd70dd968b856e3; B22 mo_xe[0] Hình 22.2 số 1–5 `MAY/anh_danh_so_1512/cncn11_b22_hinh22_2_danh_so.png` 352.659 byte MD5 b82575e8364e7ee88b7d442c584201ea; B23 mo_xe[1] Hình 23.6 số 1–3 `MAY/anh_danh_so_1512/cncn11_b23_hinh23_6_danh_so.png` 402.238 byte MD5 2d0bb012b77f41b20bb267d93784fa63. Xin Đạo diễn nghiệm thu bằng mắt + gắn `anh_sgk` khi gộp app.
+- Tin học 11–12 (3 câu): không phải lỗi hình — TH11 Bài 30 mc[0] "ảnh số 5 trong phim" là thứ tự ảnh trên dòng thời gian biên tập; TH12 Bài 4 mc[5] + tf[4] "đánh số gói" là khái niệm giao thức TCP. Không bổ sung ảnh, không đổi câu (lí do chi tiết trong báo cáo).
+- CNCN12 Bài 9 mc[4] ổ cắm 220 V – 10 A: câu không hỏi số trên hình, không cần vẽ số. Điểm xin Đạo diễn chốt: ảnh kèm `qimg/cncn12-b09-hinh-9-2.jpg` mang tên Hình 9.2 (SGK tr.44 là công tơ điện), trong khi ổ cắm là Hình 9.5/Bảng 9.1 tr.45 — Mây nộp kèm ảnh ổ cắm Hình 9.5 sạch không số đề xuất thay thế `MAY/anh_danh_so_1512/cncn12_b09_hinh9_5_o_cam_de_xuat.png` 110.614 byte MD5 1eed64f461687d8e0e0b44f91e11f23d (không kèm Bảng 9.1 để không lộ Pmax). Đạo diễn xem nội dung qimg trên kho hoc-lieu: nếu đúng là công tơ thì thay bằng ảnh đề xuất hoặc gỡ ảnh; nếu chỉ sai tên file, nội dung là ổ cắm thì giữ nguyên.
