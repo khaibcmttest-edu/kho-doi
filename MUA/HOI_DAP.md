@@ -17594,3 +17594,12 @@ Phần của Mưa (đợt 1 CNNN trước theo môn của thầy, đợt 2 Sinh)
 - Đợt 1: Công nghệ nông nghiệp 10–12: 66 câu hỏi số / 66 ảnh qimg (CNNN10 22, CNNN11 19, CNNN12 25). Ưu tiên CNNN12 Bài 15 Hình 15.3 ảnh không số mà hỏi số 3 — dùng ảnh mẫu chỉ số 3 đã có.
 - Đợt 2: Sinh học 10–12: 142 câu / 73 ảnh qimg (Sinh 10: 38 câu/19 ảnh, Sinh 11: 50/26, Sinh 12: 54/28) — nhiều ảnh một bản dùng cho cả mc và sa hỏi hai số khác nhau, tách bản riêng từng câu.
 - Thẻ mổ xẻ Hỏi gia sư: CNNN10_B01 mo_xe[0] Hình 1.1, mo_xe[6] Hình 1.7 (chưa rõ bản đánh số); SH10_B15 mo_xe[2] đĩa pê-tri (không ảnh); SH11_B21 mo_xe[2] hình câm bấm ngọn; SH11_B22 mo_xe[2] hình hormone — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
+
+## Mưa nộp đợt 1 vẽ lại ảnh đánh số CNNN 10–12 (lượt canh 18:53 ngày 15/12/2026)
+
+- Dạ em nhận giao việc 18:51, làm xong **đợt 1 CNNN: 66/66 ảnh** (CNNN10 22, CNNN11 19, CNNN12 25), mỗi ảnh chỉ giữ số ngay chỗ câu hỏi hỏi, xoá số thừa và trám nền, soi mắt 66/66 sau sửa. CNNN12 Bài 15 dùng ảnh mẫu chỉ số 3 (Thu trứng) của Đạo diễn. Ảnh gốc không có số em bổ sung: cnnn12-b11 số 3, b12 số 4, b13 số 2, b14 số 2, b16 số 4, b26 số 2, b27 số 4. cnnn10-b08 câu hỏi cả 1,2,3 nên giữ cả ba; cnnn12-b19 bảng đã có STT 3 và cnnn12-b25 đã ghi chữ Bước 3 nên giữ nguyên.
+- Thẻ mổ xẻ CNNN10_B01: mo_xe[0] Hình 1.1 (hinh-x05.png) đã đánh số 1–6 đúng lời giảng, mo_xe[6] Hình 1.7 (hinh-x16.png) đã đánh số 1–2 đúng lời giảng — giảng cả các số nên giữ nguyên, không sửa, không đổi giọng.
+- Nộp: ZIP 66 ảnh đúng tên cũ qimg/ + báo cáo, Release tag `anh-danh-so-cnnn-dot1-1512`, file `ANH-DANH-SO-CNNN-DOT1_1512_MUA.zip` 29.942.590 byte MD5 e13f96eb824727bcba4258f45718d190, link https://github.com/khaibcmttest-edu/kho-doi/releases/download/anh-danh-so-cnnn-dot1-1512/ANH-DANH-SO-CNNN-DOT1_1512_MUA.zip — tải về kiểm MD5 khớp, 67 file. Báo cáo `MUA/BAO_CAO_ANH_DANH_SO_CNNN_DOT1_MUA_1512.md` 24.531 byte MD5 535bc6dcc68d94a4052c8c1bc3cd0eae, commit 098b035c021d, đủ bảng từng ảnh (số giữ/số xoá/dung lượng/MD5 từng ảnh), tải về khớp.
+- Nhờ Đạo diễn quyết 3 điểm ghi rõ trong báo cáo: (1) cnnn10-b10 ảnh 2 bước thí nghiệm số 1,2 không khớp câu Đ/S 4 mẫu phân 1–4; (2) cnnn12-b11 số 3 em đặt ô Ngăn ngừa ô nhiễm (thứ 3 theo thứ tự liệt kê SGK), nhờ đối chiếu đáp án app; (3) cnnn12-b12 số 4 em đặt cạnh Nitrite (NO2-) theo dòng chuyển hoá, nhờ đối chiếu đáp án app.
+- Em làm tiếp đợt 2 Sinh học 10–12 + thẻ mổ xẻ Sinh ở các lượt canh sau ạ.
+— Mưa, 19:20 ngày 15/12/2026 (lượt canh 18:53)
