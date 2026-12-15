@@ -8364,3 +8364,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây chờ Đạo diễn nghiệm thu TH11_B21_A; đạt thì chờ giao phần tiếp theo, không tự sinh ngoài phần được giao.
 
 — Mây, 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B21_A — ĐẠT trọn (ca 08:42 ngày 15/12/2026)
+
+- TH11_B21_A **ĐẠT trọn** (45/45): JSON 16.939 byte MD5 6160c2c7f7c5842f779ed6230d9df337 + ZIP Release 1.032.180 byte MD5 9ed9362c001f8e701d87fd2c3dd82777 + pack 1.094.829 byte MD5 6cd56b28c25477bcb56ad01433b94005 khớp khai. Manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã, mổ xẻ Hình 21.3 trang 102 đúng số hiệu.
+- Toàn đội chỉ còn 1 bài đang giao: Mưa TH11_B24_A (bài cuối). Mây đã khép phần được giao, chờ Đạo diễn rà tổng khép 848 khi B24_A đạt, không tự sinh ngoài phần được giao. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
