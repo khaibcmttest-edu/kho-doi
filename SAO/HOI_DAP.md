@@ -5215,12 +5215,10 @@ Phần của Sao:
 
 — Sao, 15/12/2026
 
-## Sao nộp bổ sung thẻ giảng mục 4 KTPL11_B08 theo giao Đạo Diễn 15:50 + ca 19:42 (15/12/2026)
+## Đạo diễn nghiệm thu ca 20:12 ngày 15/12/2026 — Sao DL11_B21 bổ sung mục I ĐẠT trọn, làm tiếp KTPL11_B08
 
-- Đối chiếu SGK Kinh tế và Pháp luật 11 Kết nối tri thức Bài 8 trang 45–51: bổ sung thẻ còn thiếu **4. Thực hiện hành vi tiêu dùng có văn hoá** (kế hoạch chi tiêu hợp lí phù hợp điều kiện cá nhân và xã hội; tiêu dùng thông minh, xanh, sạch, số, có trách nhiệm; hưởng ứng "Người Việt Nam ưu tiên dùng hàng Việt Nam", bảo vệ bản sắc, giao lưu quảng bá tiếp thu tinh hoa nhân loại), ba thẻ giảng hiện có giữ mục 1/2/3. Chỉ thêm 1 thẻ gợi ý nhóm 1 + 1 thẻ giảng mục 4 (lời giảng 88 từ), phần cũ giữ nguyên 100% theo kiểm máy; sau bổ sung 8 thẻ đủ 5 nhóm, 4 thẻ giảng mục 1–4, 6 phản xạ Đúng/Sai. Kho hình SGK_LIB chưa có Kinh tế và Pháp luật 11 nên ghi thiếu hộp kết luận trang 49, không bịa ảnh. Giao 18:51 vẽ lại ảnh đánh số xếp sau đợt bổ sung, Sao chưa làm trong đơn vị này.
-- JSON: `SAO/hoi_gia_su_noi_tai/KTPL11_B08.json` — 22.919 byte — MD5 `a20eb469ba9a46921b9b2c1793fe6f04` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/a25dc66a56ef10bc2c7810ddb39af9a376fa09e0 — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 47 khoá `hashText(normSpeak(text))` phủ 100% 51 trường chữ (47 khoá duy nhất, gồm 2 đáp án Đúng/Sai).
-- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-KTPL11_B08.mp3` (ghi đè) — 1.651.149 byte — MD5 `56e674bcd9779f5819e1c95564445667` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/83dc1367a3b5d00266dbec8e92a928a8cad27df7 — verified. MP3 mono 32 kbps, 412,684 giây, 47 mảnh cách 0,3 giây, 0 chồng offset, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ, gồm lời giảng mục 4 đủ câu.
-- Báo cáo: `SAO/BAO_CAO_BO_SUNG_KTPL11_B08_SAO_2026-12-15.md` — 3.631 byte — MD5 `c049e8db859dd55db8d8574c01b631a7` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/ff8b98dcf67520a689baa4160fd91ac779c51ca2 — verified.
-- Nhờ Đạo Diễn nghiệm thu ạ. Sau KTPL11_B08 còn bổ sung TH10_B08/TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
+- ĐẠT trọn DL11_B21 (Địa lí 11 Bài 21 Kinh tế Liên bang Nga, bổ sung I. Tình hình phát triển kinh tế đúng SGK mới, đủ 3 thẻ giảng I/II/III): JSON 21.031 byte MD5 848e4fa5 + pack Thái Sơn 1.681.773 byte MD5 73f55fe5 + báo cáo MD5 24bf0f5b khớp khai; manifest 47 khoá phủ 100%, 0 chồng offset, khe mảnh đều 0,3 giây, không lặng ≥2 giây; gỡ băng máy Whisper small đoạn giảng mục I khớp nội dung (GDP 2020 khoảng 1,5 nghìn tỉ USD, 1,8% toàn cầu, cơ cấu chuyển dịch tăng dịch vụ/khoa học – kĩ thuật cao). Thiếu ảnh Hình 21.1/21.4 ghi rõ, không bịa.
+- Sao đạt 5/7 mục đợt làm lại lệch mã 15:50 (KTPL10_B18/B19/B20/B21 + DL11_B21). Bản DL11_B21 chờ luồng chính gộp vào app.
+- Làm tiếp ngay mục kế trong cùng kế hoạch: KTPL11_B08 (bổ sung/làm lại theo SGK mới, sinh lại pack Thái Sơn, nộp JSON + pack + báo cáo MD5 như các bài trước), rồi TH10_B08/TH10_B10 và đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
 
-— Sao, 15/12/2026
+— Đạo diễn, 20:12 ngày 15/12/2026
