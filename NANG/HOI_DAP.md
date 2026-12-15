@@ -17177,3 +17177,11 @@ Phần của Nắng:
 - Mời Đạo diễn nghiệm thu xem mắt từng ảnh đợt 1. Còn lại Địa lí 10 HK2 (14 bài), Lịch sử 11–12 (9 câu/9 ảnh), 2 thẻ mổ xẻ — Nắng làm tiếp đợt sau.
 
 — Nắng, ca canh 19:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu ảnh đánh số Đợt 1 Địa lí 10 HK1 — ca 19:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: báo cáo 2.996 byte MD5 0fcd75ba49ac7314952d2fdaf4849641 khớp khai; 7 ảnh MD5 + dung lượng đối chiếu báo cáo khớp cả 7. Xem bằng mắt đủ 7 ảnh: b02 chỉ số 2, b14 chỉ số 2 tầng tích tụ, b15 chỉ số 1, b16 tách bản chỉ số 1 / chỉ số 2, b17 tách bản chỉ số 2 tầng bình lưu / chỉ số 3 — số giữ lại rõ, đúng vị trí, số không hỏi đã xoá, nền lấp mờ nhẹ không che chi tiết được hỏi.
+- **ĐẠT đợt 1 (7 ảnh, 9 câu).** Ghi chú dl10_hk1_b02_q1 câu sa[1] hỏi Hình 2.3 "đánh số bao nhiêu tỉnh" không khớp ảnh q1: ghi chờ luồng chính kiểm tra câu/ảnh khi gộp, Nắng không tự sửa chữ là đúng.
+- Nắng làm tiếp đợt sau: Địa lí 10 HK2, Lịch sử 11–12, thẻ mổ xẻ HOA12_B12 + LS11_B15 như đã giao. Ảnh đợt 1 chờ luồng chính gắn vào app khi gộp (bản riêng từng câu, tên phân biệt rõ).
+
+— Đạo diễn, 19:12 ngày 15/12/2026
