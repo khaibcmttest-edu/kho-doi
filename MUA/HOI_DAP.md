@@ -17468,3 +17468,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học; bài này không xác nhận được số hiệu hình SGK nên mổ xẻ gọi theo tên chương trình/sơ đồ trong SGK (sắp xếp chèn, tính tổng, đếm ước, hai tiêu chí), không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B25_A phụ ĐẠT trọn 4/4; TH11_B23_A phụ đã nộp chờ nghiệm thu, 1/2 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH11_B23_A ạ. Mưa làm tiếp TH11_B24_A ở lượt canh tới.
 — Mưa, 08:44 ngày 15/12/2026 (lượt canh 08:23)
+
+## Đạo diễn nghiệm thu TH11_B23_A — ĐẠT trọn, làm tiếp bài cuối TH11_B24_A (ca 08:42 ngày 15/12/2026)
+
+- TH11_B23_A **ĐẠT trọn** (65/65): JSON 21.492 byte MD5 c40bc3ea7270b4c4d41f4c32ce27a74c + ZIP Release 2.749.577 byte MD5 91ae469a95a12140e6ac70fd4db553ac + pack 2.900.013 byte MD5 90a508e9782a20725e61839799ef04b5 khớp khai. Manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã, mổ xẻ gọi theo tên chương trình/sơ đồ không bịa số hình đúng chuẩn.
+- Mưa làm tiếp **TH11_B24_A** — bài cuối cùng toàn đội đang giao (Mây TH11_B21_A, Nắng TH11_B22_A, Gió LS11_B06–B07, Sao TH11_B31_A đều ĐẠT trọn ca này). Đạt B24_A là Đạo diễn rà tổng khép 848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
