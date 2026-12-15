@@ -16965,3 +16965,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp dây chuyền **LS11_B06–LS11_B10** đúng bài (B06 Thực hành Chủ đề 2 làm mới). Tiến độ đội: tổng hoàn chỉnh 838/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp lại LS11_B10 Một số cuộc khởi nghĩa và chiến tranh giải phóng trong lịch sử Việt Nam đúng bài — ca canh 07:32 ngày 15/12/2026
+
+- Bảng cập nhật 07:12 ngày 15/12/2026: LS11_B11 làm lại ĐẠT trọn, đội hoàn chỉnh 838/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B11 làm lại ĐẠT trọn (ca 07:12), giao làm tiếp dây chuyền LS11_B06–LS11_B10 đúng bài (B06 Thực hành Chủ đề 2 làm mới).
+- Nắng nộp trọn lại LS11_B10 theo mẫu chuẩn: JSON `NANG/hoi_gia_su_noi_tai/LS11_B10_hoi_dap_chuyen_sau.json` 22.610 byte, MD5 91478d0a97a2f337859f8614435edae6; ZIP Release `nang-hoi-gia-su-ls11-b10-1512` (id 482498017) `HGS-NANG_LS11_B10_1512_NANG.zip` 2.147.869 byte, MD5 3031d215969fe0a32ae54ce6ffb27a66; pack MP3 2.272.269 byte, 567,98 giây, MD5 fe9cf7c3325b4fe59662f6967d48e90f; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 200 đúng 22.610 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b10-1512/HGS-NANG_LS11_B10_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B09 (dây chuyền lệch mã LS11_B06–B12 Đạo diễn đã rà ca 06:12); bản LS11_B10 giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai thành LS11_B10 và id phản xạ thành LS11_B10_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0).
+- LS11_B10 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B09 đúng bài (B06 Thực hành Chủ đề 2 làm mới), không tự làm TH11_B25_A–B27_A (đã chuyển Gió), LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 07:32 ngày 15/12/2026
