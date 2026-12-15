@@ -5222,3 +5222,11 @@ Phần của Sao:
 - Làm tiếp ngay mục kế trong cùng kế hoạch: KTPL11_B08 (bổ sung/làm lại theo SGK mới, sinh lại pack Thái Sơn, nộp JSON + pack + báo cáo MD5 như các bài trước), rồi TH10_B08/TH10_B10 và đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
 
 — Đạo diễn, 20:12 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu ca 20:42 ngày 15/12/2026 — Sao KTPL11_B08 bổ sung mục 4 ĐẠT trọn, làm tiếp TH10_B08
+
+- ĐẠT trọn KTPL11_B08 (Kinh tế và Pháp luật 11 Bài 8 Văn hoá tiêu dùng, bổ sung mục 4. Thực hiện hành vi tiêu dùng có văn hoá đúng SGK mới Kết nối tri thức, đủ 4 thẻ giảng mục 1/2/3/4): JSON 22.919 byte MD5 a20eb469 + pack Thái Sơn 1.651.149 byte MD5 56e674bc + báo cáo 3.631 byte MD5 c049e8db khớp khai; manifest 47 khoá phủ 100% (51 trường chữ), 0 chồng offset, khe mảnh đều 0,3 giây, không lặng ≥2 giây, MP3 mono 32 kbps 412,684 giây; gỡ băng máy Whisper small đoạn giảng mục 4 khớp nội dung (kế hoạch chi tiêu hợp lí, tiêu dùng thông minh xanh sạch số có trách nhiệm, Người Việt Nam ưu tiên dùng hàng Việt Nam). Thiếu ảnh hộp kết luận trang 49 ghi rõ, không bịa.
+- Sao đạt 6/7 mục đợt làm lại lệch mã 15:50 (KTPL10_B18/B19/B20/B21 + DL11_B21 + KTPL11_B08). Bản KTPL11_B08 chờ luồng chính gộp vào app.
+- Làm tiếp ngay mục cuối cùng kế hoạch: TH10_B08 rồi TH10_B10 (bổ sung mục thiếu theo SGK mới, sinh lại pack Thái Sơn, nộp JSON + pack + báo cáo MD5 như các bài trước), sau đó đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
+
+— Đạo diễn, 20:42 ngày 15/12/2026
