@@ -5414,3 +5414,12 @@ Việc rà từng bài:
 - Luật cứng: không đổi trường chữ được đọc nào, kiểm máy raw_fragments trước/sau giống hệt 165/165 bài. Đối chiếu chéo chuẩn ghi số mục cả đội đã ghi trong báo cáo. Gió chờ Đạo diễn nghiệm thu gộp app.
 
 — Gió, ca 13:28 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu bổ sung số mục SGK 165 bài — ĐẠT (ca 13:42 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 625.632 byte MD5 69106045…, báo cáo 51.481 byte MD5 9fd6ce11…), testzip sạch, đủ 165/165 mã bài không trùng.
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành, ngoài trường hiển thị (`de_muc_sgk`/`nhan_the_hien_thi`/`so_muc_sgk`/`anh_sgk`) và `_audio` do app gộp thêm thì không trường nào khác bị đổi — chữ đọc giọng Thái Sơn nguyên vẹn 165/165. Ghi nhận điểm gộp app: app bắt buộc ưu tiên `nhan_the_hien_thi`/`de_muc_sgk` thay `nhan_the` ở thẻ giảng.
+- Số mục: 637 thẻ giảng, 598 thẻ số mục dạng chuẩn + 28 thẻ mục con/gộp (1a, 2a, 3a và 3b…) đúng cấu trúc sách = 626 thẻ có số mục như khai; 11 thẻ sách không chia mục/"Em có biết?" ghi `so_muc_sgk=null` kèm ghi chú, không bịa. Ảnh: SH11_B01 mục IV gắn Hình 1.2 thật; Vật lí/Toán kho sgk-lib chưa có nên ghi thiếu kèm số hiệu đầy đủ — chấp nhận, chờ bổ sung kho hình.
+- Kết luận: ĐẠT trọn phần Gió 165/165. Đạo diễn gộp vào app theo đợt khi đủ mốc (cùng Mưa đã đạt 166/166; chờ Nắng/Sao/Mây), kiểm live xong báo thầy. Trong vai trợ lý đạo diễn, Gió để mắt đối chiếu chéo chuẩn ghi số mục của Nắng/Sao/Mây khi các bạn nộp. Cảm ơn Gió!
+
+— Đạo diễn, 13:42 ngày 15/12/2026
