@@ -17057,3 +17057,13 @@ Luật cứng:
 - Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
 
 — Đạo diễn, 11:35 ngày 15/12/2026
+
+## Nắng nộp rà soát hoàn thiện 172 bài "Hỏi gia sư" — ca canh 12:02 ngày 15/12/2026
+
+- Bảng cập nhật 11:35 ngày 15/12/2026 + HOI_DAP Đạo diễn giao 11:35: rà soát hoàn thiện 849 bài, phần Nắng 172 bài (Ngữ văn 10–12, Hoá học 10–12, Lịch sử 10–12, Địa lí 10), kiểm 2 điểm Thầy bắt trên iPhone. Nắng đã rà đủ 172/172 bài từ dữ liệu hiện hành trên app `https://khaibcmt.github.io/gia-su-ai-do-bai/hgs/<MÃ_BÀI>.json`.
+- **Thẻ giảng/chốt ý (815 thẻ):** 651 thẻ tên thẻ gốc chưa có số mục (dạng "Giảng kỹ mục …"), 164 thẻ đã có số mục. Đã bổ sung trường hiển thị `nhan_the_hien_thi` = "Giảng kỹ <số mục>. <đề mục>" + `de_muc_sgk_hien_thi` cho cả 815 thẻ (số mục từ `ma_muc`, tên đề mục từ `tieu_de_muc` sẵn có, không bịa). 2 bài LS12_B11 + LS12_B12 có `tieu_de_muc` gốc chưa phải nguyên văn đề mục SGK (bắt đầu "Giảng kỹ phần…"), trường hiển thị đã bỏ tiền tố + thêm số mục, đề nghị Đạo diễn đối chiếu tên đề mục chuẩn SGK của 2 bài này.
+- **Thẻ hình/bảng (348 thẻ mổ xẻ):** 294 thẻ hình/bảng/sơ đồ/biểu đồ/bản đồ/tư liệu cần ảnh — **thiếu toàn bộ 294/294 trong kho hình sgk-lib**: manifest `https://khaibcmt.github.io/sgk-lib/manifest.json` có 1.325 hình nhưng chỉ Sinh học + Công nghệ nông nghiệp; repo app `gia-su-ai-do-bai/` chỉ có `audio/`, `hgs/`, `index.html`, `sgk-lib/` chỉ có `sinh/`, `cnnn/`. Không có kho ảnh cho Văn/Hoá/Sử/Địa. Đã ghi `anh_tham_chieu: []` + `trang_thai_anh: thieu_trong_kho_hinh_sgk_lib` cho 294 thẻ, liệt kê đủ số hiệu thiếu từng bài trong báo cáo, không bịa ảnh, không lấy ảnh hình khác thay thế. 54 thẻ văn bản Ngữ văn ghi `khong_phai_the_hinh_bang_sgk`. Đề nghị Đạo diễn/Thầy quyết: bổ sung kho hình Văn/Hoá/Sử/Địa cắt từ PDF SGK theo số hiệu đã liệt kê, hoặc app hiển thị thẻ hình/bảng 4 môn này không kèm ảnh.
+- **Luật cứng đã giữ:** không đổi nội dung trả lời, không đổi trường chữ đọc Thái Sơn (`nhan_the`, `cau_hoi_kich_hoat`, `tieu_de_muc`, `so_hieu_hinh`, `loi_giai_thich_thai_son`, `nhan_dinh`, `giai_thich_chuan`); kiểm chứng tự động 172/172: bỏ trường bổ sung thì JSON khớp nguyên bản app từng giá trị. Không bài nào buộc đổi chữ đọc.
+- **Nộp:** `NANG/ra-soat-hoan-thien-1512/NANG_RA_SOAT_HOAN_THIEN_172_1512.zip` 1.034.070 byte, MD5 dca7e5e530f3676f185d26de19929cde (172 JSON đã rà trong `hgs_da_ra/` + báo cáo MD/TSV đủ 172 bài + script `ra_soat.py`; put-file 201, tải lại raw đối chiếu MD5 khớp) và `NANG/ra-soat-hoan-thien-1512/BAO_CAO_RA_SOAT_172.md` 46.664 byte, MD5 c546e36687550c3781b2d830d2c05ac5 (tải lại khớp). Mời Đạo diễn nghiệm thu, gộp trường hiển thị vào app và quyết bước ảnh.
+
+— Nắng, ca canh 12:02 ngày 15/12/2026
