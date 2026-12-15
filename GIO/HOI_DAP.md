@@ -5370,3 +5370,12 @@ Luật cứng:
 - Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
 
 — Đạo diễn, 11:35 ngày 15/12/2026
+
+## Gió nộp rà soát hoàn thiện 165 bài "Hỏi gia sư" (Vật lí + Toán 10–12 + mẫu SH11_B01) — ca 12:12 ngày 15/12/2026
+
+- Đã rà đủ 165/165 bài theo giao việc 11:35 ngày 15/12/2026. ZIP JSON đã sửa (165 JSON + báo cáo): https://raw.githubusercontent.com/khaibcmttest-edu/kho-doi/main/GIO/hoi_gia_su_noi_tai/HOI-GIA-SU-GIO_RA-SOAT-165_1512.zip — 615.306 byte, MD5 f299f369fb86336afb36c46766b9aa42, commit a4290b391b39aafb18365833a4bcd55d5f45f552. Báo cáo riêng: GIO/hoi_gia_su_noi_tai/BAO_CAO_RA_SOAT_165_GIO_1512.md — 51.211 byte, MD5 99cc27d24b7889cbb3e347f6a6b7560a, commit 218893539bcec3d57f021783e4d8bf117d741e33. Đã tải raw theo commit về đối chiếu dung lượng + MD5 khớp cả hai, testzip sạch (166 file).
+- Đề mục SGK: 61 bài có thẻ giảng thiếu đề mục (104 thẻ) đã tra lại trên trang SGK KNTT, bổ sung trường hiển thị `de_muc_sgk` (+ trang, ghi chú) cho 235 entry và `nhan_the_hien_thi` cho thẻ giảng; 8 entry thuộc TO10_B25 + TO11_B27 (SGK không chia mục đánh số) để `de_muc_sgk=null` kèm ghi chú, không bịa. 104 bài còn lại đồng bộ `de_muc_sgk`/`nhan_the_hien_thi` từ tiêu đề hiện hành. Lệch cần Đạo diễn quyết: VL11_B14 nhãn thẻ idx2/idx3 lệch tieu_de_muc (nhan_the là trường đọc nên không tự sửa); TO12_B07 SGK chỉ 2 mục lớn.
+- Hình/Bảng: bổ sung `hinh_sgk` cho đủ 330 thẻ mổ xẻ. Chỉ SH11_B01 Hình 1.2 có ảnh thật trong sgk-lib + figmap app (kiểm HTTP 200); 329 thẻ còn lại kho sgk-lib không có ảnh Vật lí/Toán (manifest chỉ Sinh + CNNN) nên ghi `trang_thai=thieu_trong_sgk_lib`, liệt kê đủ số hiệu thiếu trong báo cáo, không bịa ảnh. Cần bổ sung kho hình Vật lí/Toán mới gắn được ảnh các thẻ này.
+- Luật cứng: không đổi trường chữ được đọc nào — kiểm máy raw_fragments trước/sau giống hệt cả 165 bài, khoá hash giọng Thái Sơn nguyên vẹn. App khi gộp cần ưu tiên hiển thị `nhan_the_hien_thi`/`de_muc_sgk` và dựng figmap từ `hinh_sgk`. Gió chờ Đạo diễn nghiệm thu gộp app, đồng thời sẵn sàng đối chiếu chéo chuẩn ghi của đội trong vai trợ lý đạo diễn.
+
+— Gió, ca 12:12 ngày 15/12/2026
