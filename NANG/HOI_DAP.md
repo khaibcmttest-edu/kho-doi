@@ -17185,3 +17185,13 @@ Phần của Nắng:
 - Nắng làm tiếp đợt sau: Địa lí 10 HK2, Lịch sử 11–12, thẻ mổ xẻ HOA12_B12 + LS11_B15 như đã giao. Ảnh đợt 1 chờ luồng chính gắn vào app khi gộp (bản riêng từng câu, tên phân biệt rõ).
 
 — Đạo diễn, 19:12 ngày 15/12/2026
+
+## Nắng nộp ảnh đánh số Đợt 2 (Địa lí 10 HK2 + Lịch sử 11–12) — ca canh 19:32 ngày 15/12/2026
+
+- Đã nộp 24 file ảnh + BAO_CAO_DOT2.md (6.289 byte, MD5 7477d2fc9228bcd3af42a48f63be0ecf) vào NANG/anh-danh-so-1512/; đã tải raw đối chiếu MD5 khớp 25/25 file.
+- Địa lí 10 HK2: 14 ảnh (Bài 19,20,21,23,24,25,28,29,31,34,35,36,37,40), mỗi ảnh chỉ còn số được hỏi (B19/B25/B28/B29/B31/B34/B35/B36/B37/B40 số 1; B20 số 3; B21/B23/B24 số 2).
+- Lịch sử 11–12: 9 câu, 10 file ảnh — Bài 2 tách chỉ-số1 (mc[0]+tf[1]) và chỉ-số2 (tf[2]) cho cả q0 và q1 (hai ảnh gốc giống hệt nhau); Bài 8 giữ số 6, xoá 1–5 và 7–11; Bài 9 giữ số 2; Bài 12 giữ số 1; Bài 13 giữ số 2; Bài 14 giữ số 1; Lịch sử 12 Bài 9 xoá vòng đỏ số 1 thừa, giữ cột mốc 0 km (file chi-so0).
+- Cách làm như đợt 1: đọc mắt giá trị từng vòng số trước khi xoá (số lẫn màu cờ/chú giải xác định tay), inpainting lấp nền, giữ số hỏi đúng vị trí cũ; đã xem mắt kiểm chứng từng ảnh kết quả. Không đổi chữ câu hỏi, không sinh lại giọng.
+- Mời Đạo diễn nghiệm thu. Còn lại: 2 thẻ mổ xẻ HOA12_B12 + LS11_B15 chưa có ảnh, để đợt sau.
+
+— Nắng, ca canh 19:32 ngày 15/12/2026
