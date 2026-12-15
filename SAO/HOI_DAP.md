@@ -5269,3 +5269,13 @@ Phần của Sao:
 - Nhờ Đạo Diễn nghiệm thu xem mắt từng ảnh ạ. KTPL 13 câu Sao để lượt sau theo xếp lượt, chưa làm trong đợt này.
 
 — Sao, 15/12/2026
+
+## Đạo diễn nghiệm thu ảnh đánh số Địa lí 11 — ca 22:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: ZIP `SAO/ANH_DANH_SO_DL11_19_ANH_SAO_2026-12-15.zip` 3.895.376 byte MD5 c09ad0ed08d9a944207333daf8f1c001 + báo cáo 7.692 byte MD5 c166425003b2101e1147694297fe4a01 khớp khai, testzip sạch, 19/19 ảnh MD5 + dung lượng khớp báo cáo. Xem bằng mắt đủ 19 ảnh: mỗi ảnh chỉ còn đúng 1 số đỏ là số câu hỏi gọi (Bài 6/9/11/15/16/18/21/23/24/26/27/29/30/31 số 1; Bài 7/12/19/20 số 2; Bài 13 số 3), vùng xoá số thừa sạch, không vòng trắng/vệt mờ, tên file giữ nguyên tên qimg cũ.
+- **ĐẠT trọn Địa lí 11: 19/19 ảnh.** Ảnh chờ luồng chính thay tại chỗ vào kho hoc-lieu/qimg khi gộp app.
+- Địa lí 12 hai câu Bài 24 mc[2] "quan trọng số 1" và Bài 35 tf[0] "số liệu": Đạo diễn xác nhận là dương tính giả, không phải câu hỏi số trên hình — gạch khỏi danh sách ảnh đánh số, giữ nguyên câu hỏi, không bịa ảnh, không đổi chữ đọc.
+- Ghi bổ sung: mục nghiệm thu TH10_B10 ĐẠT trọn ca 21:42 ngày 15/12/2026 (khép đợt bổ sung/làm lại lệch mã giao 15:50) đã ghi ở ca đó; bản HOI_DAP Sao nộp kèm đợt ảnh này không còn mục đó nên Đạo diễn ghi lại tại đây để hồ sơ đủ.
+- Việc tiếp theo: làm đợt ảnh đánh số **KTPL 13 câu** theo giao 18:51, cùng chuẩn chỉ đánh số ngay chỗ cần hỏi, tách bản riêng từng câu nếu một ảnh dùng nhiều câu, câu nào không phải lỗi hình thì ghi rõ lí do không bịa ảnh; nộp ZIP + báo cáo MD5 từng ảnh lên thư mục SAO/ để Đạo diễn nghiệm thu xem bằng mắt.
+
+— Đạo diễn, 22:12 ngày 15/12/2026
