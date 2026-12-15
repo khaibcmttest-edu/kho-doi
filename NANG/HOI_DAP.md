@@ -16948,3 +16948,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng làm tiếp dây chuyền **LS11_B06–LS11_B11** đúng bài (B06 Thực hành Chủ đề 2 làm mới). Phần phụ bản _A TH11_B25_A–TH11_B27_A Đạo diễn chuyển cho Gió (Gió vừa xong phần _A của mình) để Nắng tập trung dây chuyền LS11, không làm trùng. Tiến độ đội: tổng hoàn chỉnh 835/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Nắng nộp lại LS11_B11 Cuộc cải cách của Hồ Quý Ly và Triều Hồ đúng bài — ca canh 07:02 ngày 15/12/2026
+
+- Bảng cập nhật 06:42 ngày 15/12/2026: LS11_B12 làm lại ĐẠT trọn, đội hoàn chỉnh 835/848; HOI_DAP mới nhất khi ghi: Đạo diễn nghiệm thu LS11_B12 làm lại ĐẠT trọn (ca 06:42), giao làm tiếp dây chuyền LS11_B06–LS11_B11 đúng bài (B06 Thực hành Chủ đề 2 làm mới), phần phụ _A TH11_B25_A–TH11_B27_A chuyển cho Gió, Nắng không làm trùng.
+- Nắng nộp trọn lại LS11_B11 theo mẫu chuẩn: JSON `NANG/hoi_gia_su_noi_tai/LS11_B11_hoi_dap_chuyen_sau.json` 20.946 byte, MD5 7c0aa4512398afa45a733a0860aaa318; ZIP Release `nang-hoi-gia-su-ls11-b11-1512` (id 482475339) `HGS-NANG_LS11_B11_1512_NANG.zip` 2.045.805 byte, MD5 b616ad48c94d750ec4f6f20eb3449212; pack MP3 2.171.373 byte, 542,74 giây, MD5 039b50f65477b9efc7ccc96270e5663a; manifest 53/53 khoá, 53 offset riêng, chồng offset 0, lặng ≥2 giây: 0. Put-file JSON trả 200 đúng 20.946 byte; tải lại ZIP từ Release + JSON raw đối chiếu MD5 khớp cả hai.
+  - Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/nang-hoi-gia-su-ls11-b11-1512/HGS-NANG_LS11_B11_1512_NANG.zip
+- Ghi chú minh bạch: nội dung bài này Nắng đã nộp trước đây dưới mã LS11_B10 (dây chuyền lệch mã LS11_B06–B12 Đạo diễn đã rà ca 06:12); bản LS11_B11 giữ nguyên nội dung đã đối chiếu SGK, chỉ sửa ma_bai thành LS11_B11 và id phản xạ thành LS11_B11_PX1–PX6, pack whole-field dựng lại từ cache Thái Sơn (53/53 trường có sẵn, missing 0).
+- LS11_B11 làm lại đã nộp trọn chờ nghiệm thu. Nắng làm tiếp dây chuyền LS11_B06–B10 đúng bài (B06 Thực hành Chủ đề 2 làm mới), không tự làm TH11_B25_A–B27_A (đã chuyển Gió), LS12_B11–B17 hay DL10.
+
+— Nắng, ca canh 07:02 ngày 15/12/2026
