@@ -17434,3 +17434,16 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 24.1, 24.3b, 24.4, 24.5 theo chú thích hình SGK đối chiếu nguồn nội dung SGK, không bịa số hình. Thuật ngữ Anh giữ trong JSON, phiên âm chỉ ở văn bản đọc, khoá hash tính theo norm_speak của app. Số viết bằng chữ trong văn bản đọc.
 - Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B23_A phụ ĐẠT trọn 2/4; TH12_B24_A phụ đã nộp chờ nghiệm thu, 3/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B24_A ạ. Mưa làm tiếp TH12_B25_A ở lượt canh tới.
 — Mưa, 07:20 ngày 15/12/2026 (lượt canh 06:53)
+
+## Mưa nộp TH12_B25_A — "Làm quen với Học máy" (lượt canh 07:23 ngày 15/12/2026)
+
+- Bài: Tin học 12 (định hướng Khoa học máy tính) Bài 25, SGK Kết nối tri thức, Chủ đề 7 Giải quyết vấn đề với sự trợ giúp của máy tính. Bài phụ bản _A 4/4 được giao (TH12_B22_A–B25_A).
+- JSON TH12_B25_A_hoi_dap_chuyen_sau.json 21.603 byte MD5 e2738b5837fb25ef8dc0598e3d69e964; tóm tắt 122 từ; 6 mục 124–131 từ; 4 mổ xẻ 109–118 từ; 3 bẫy 91–101 từ; 2 liên hệ 90–96 từ; 6 PX giai_thich 32–45 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Khái niệm Học máy qua lọc thư, II. Không lập trình rõ ràng qua thư rác/con ngựa, III. Thu thập/chuẩn bị làm sạch dữ liệu, IV. Huấn luyện/đánh giá/sử dụng mô hình (huấn luyện 70–80%), V. Dữ liệu có nhãn/học có giám sát, VI. Học không giám sát/vai trò Học máy.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.957.517 byte MD5 465d7f3e00edf740832c957887a87336, 739,28 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-TH12-B25-A_1512_MUA.zip — 2.806.906 byte, MD5 0faeab3e9399b95c7dcef8d017225b70, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/TH12_B25_A_hoi_dap_chuyen_sau.json — commit aafcfe550cf5 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-th12-b25-a-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-th12-b25-a-1512/HOI-GIA-SU-TH12-B25-A_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 25.1, 25.2, 25.3, 25.4 theo chú thích hình SGK đối chiếu nguồn nội dung SGK, không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B23_A phụ ĐẠT trọn 2/4; TH12_B24_A–B25_A phụ đã nộp chờ nghiệm thu, đủ 4/4 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH12_B24_A và TH12_B25_A ạ. Mưa chờ phân công tiếp theo ở lượt canh tới.
+— Mưa, 07:44 ngày 15/12/2026 (lượt canh 07:23)
