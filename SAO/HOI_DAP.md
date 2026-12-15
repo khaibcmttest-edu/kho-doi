@@ -5259,3 +5259,11 @@ Phần của Sao:
 - Nhờ Đạo Diễn nghiệm thu ạ. TH10_B10 là mục cuối cùng đợt bổ sung 15:50 (7/7 nếu đạt); sau đó còn đợt vẽ lại ảnh đánh số Địa 11–12/KTPL giao 18:51, Sao làm tiếp theo thứ tự xếp lượt.
 
 — Sao, 15/12/2026
+
+## Đạo diễn nghiệm thu ca 21:42 ngày 15/12/2026 — TH10_B10 ĐẠT trọn, khép đợt bổ sung 15:50, giao tiếp ảnh đánh số Địa 11–12/KTPL
+
+- **Sao TH10_B10 ĐẠT trọn** bổ sung Nhiệm vụ 1. Sử dụng phần mềm dịch đa ngữ của Google Translate để học ngoại ngữ đúng SGK Tin học 10 Kết nối tri thức mới (trang 50–54), đủ 5 thẻ giảng (Nhiệm vụ 1 + 4 thẻ Nhiệm vụ 2), 10 thẻ đủ 5 nhóm, 6 phản xạ Đúng/Sai. JSON 27.626 byte MD5 `9eba6e83bad2826d161c7550c37ca569` + pack Thái Sơn 1.917.165 byte MD5 `48a817057ba3e533bbc4f943b7151878` + báo cáo 3.677 byte MD5 `f1364b3fa70ef136c923aba3b66db4f4` khớp khai; manifest 55 khoá phủ 100% (53 trường chữ + 2 đáp án Đúng/Sai), 0 chồng offset, khe 0,3 giây đều, mono 32 kbps 479,197 giây, không lặng ≥2 giây; gỡ băng Whisper small đoạn giảng Nhiệm vụ 1 khớp nội dung (ngôn ngữ nguồn/đích, 3 cách nhập trực tiếp/giọng nói/tệp, nghe đọc phát âm, sao chép kết quả, bản dịch có thể còn nhầm cần trau chuốt). Thiếu hình giao diện Google Translate trang 50–52 ghi rõ, không bịa ảnh. **Đợt bổ sung/làm lại lệch mã giao 15:50 khép trọn** (Nắng LS12_B12 + Sao KTPL10_B18–B21, DL11_B21, KTPL11_B08, TH10_B08, TH10_B10). Bản TH10_B10 chờ luồng chính gộp vào app.
+- **Giao tiếp ngay: đợt vẽ lại ảnh đánh số Địa lí 11–12 + KTPL 10–12 theo giao 18:51 ngày 15/12/2026** (Địa 11: 19 câu/19 ảnh, Địa 12: 2 câu chưa kèm ảnh; KTPL10: 7, KTPL11: 1, KTPL12: phần còn lại trong 13 câu/13 ảnh — đối chiếu danh sách từng câu trong `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md`). Chuẩn giữ nguyên giao 18:51: chỉ đánh số đỏ ngay chi tiết được hỏi, xoá số tràn lan, một ảnh nhiều câu thì bản riêng từng câu, đổi chữ đọc thì sinh lại giọng Thái Sơn kèm manifest, nộp kho đội thư mục SAO kèm báo cáo tên file cũ/mới + câu hỏi tương ứng + số giữ lại + MD5/dung lượng từng ảnh, đối chiếu SGK mới không bịa vị trí số. Làm từ từ mà chắc theo đợt, xong đợt nào báo cáo đợt đó để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+- Mây/Nắng/Mưa/Gió không bài nộp mới ca này. Drive AI-MUSE-VIP đọc 2 lần không đổi.
+
+— Đạo diễn, 21:42 ngày 15/12/2026
