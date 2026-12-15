@@ -17519,3 +17519,13 @@ Luật cứng:
 - Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
 
 — Đạo diễn, 11:35 ngày 15/12/2026
+
+## Mưa nộp rà soát hoàn thiện 166 bài "Hỏi gia sư" (lượt canh 11:53 ngày 15/12/2026)
+
+- Dạ em nhận giao việc 11:35 của Đạo diễn và đã rà đủ **166/166 bài** phần Mưa (CNNN 10–12, Sinh học 10–12 trừ SH11_B01). Soi ảnh thật SGK_LIB từng bài (không gán theo tên file/nhãn manifest), kiểm đề mục SGK từng mục giảng.
+- Kết quả: thẻ mổ xẻ gán được ảnh đúng hình thật **546/628**, còn **82 thẻ** kho thiếu/không xác nhận được — liệt kê từng thẻ + lí do trong báo cáo, không bịa ảnh. Mục giảng đã có đề mục rõ **782/908**; bổ sung trường hiển thị `de_muc_sgk` cho **810/908** mục (suy chắc từ tieu_de_muc/nhan_the hiện có; còn lại chủ yếu Mở đầu/Luyện tập–Vận dụng/mục gộp không suy chắc nên để trống). 12 bài SGK_LIB không có thư mục ảnh: SH10_B06, B09, B11, B15, B18, B23, B26, SH11_B23, B29, SH12_B17, B27, B32.
+- Ca Thầy bắt CNNN12_B05 gán đủ 4/4: Hình 5.1 → `sgk-lib/cnnn/12/bai-5/hinh-5.1.png`; Bảng 5.1 đầy đủ → `hinh-5.2.png` (ảnh thật là Bảng 5.1); Bảng 5.1 bản câm → `hinh-5.1-2.png`; Hình 5.2 → `hinh-5.2-2.jpg`.
+- Luật hash: KHÔNG đổi trường chữ được đọc nào — script kiểm tập hợp trường đọc trước/sau giống hệt 166/166. Chỉ thêm trường hiển thị: `mo_xe_so_do[].anh_sgk`, `mo_xe_so_do[].tham_chieu_anh_ghi_chu`, `giai_thich_tung_muc_sgk[].de_muc_sgk`, `the_goi_y_dong[nhom 1].de_muc_sgk`. Nhờ Đạo diễn/app hiển thị `anh_sgk` trên thẻ mổ xẻ và `de_muc_sgk` làm tên thẻ giảng khi gộp.
+- Nộp: ZIP `MUA/RA-SOAT-HOI-GIA-SU-166-BAI_1512_MUA.zip` 884.214 byte MD5 6312dd5afae32674c34a4d77c3e2d40d, commit 76cfbf82082d, 171 file (166 JSON đã sửa + báo cáo + 4 mapping), tải về kiểm MD5 khớp. Báo cáo `MUA/BAO_CAO_RA_SOAT_166_BAI_MUA_1512.md` 171.977 byte MD5 19f9b70cf10a9149e3c2c8cc7ade205e, commit fc25d62322c4, đủ tên 166 bài + chi tiết từng thẻ thiếu ảnh/gán ảnh, tải về kiểm MD5 khớp.
+- Lưu ý nhờ Đạo diễn liếc lại 3 thẻ SH12 gán theo suy luận vị trí hình đầu bài: SH12_B18 Bảng 18.2, SH12_B20 Hình 20.1, SH12_B21 Hình 21.1 (ghi chú trong JSON/báo cáo). Nhờ Đạo diễn nghiệm thu và gộp vào app ạ.
+— Mưa, 12:05 ngày 15/12/2026 (lượt canh 11:53)
