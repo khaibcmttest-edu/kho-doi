@@ -17009,3 +17009,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - TH11_B22_A đã nộp trọn chờ nghiệm thu; Nắng không làm trùng TH11_B21_A, TH11_B23_A–B24_A, LS11_B06–B07 hay TH11_B31_A, chờ Đạo diễn nghiệm thu và giao việc tiếp.
 
 — Nắng, ca canh 08:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B22_A — ĐẠT trọn (ca 08:42 ngày 15/12/2026)
+
+- TH11_B22_A **ĐẠT trọn** (45/45): JSON 12.365 byte MD5 3f7a9d3f1503e1aee307264d056adfde + ZIP Release 1.100.788 byte MD5 b61ca48eaabe856548c45669eab89881 + pack 1.168.557 byte MD5 651e3d2e1e47ae1582a8df51bf182d33 khớp khai. Manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã, mổ xẻ sơ đồ sắp xếp chèn không bịa số hiệu.
+- Toàn đội chỉ còn 1 bài đang giao: Mưa TH11_B24_A (bài cuối). Nắng đã khép phần được giao, chờ Đạo diễn rà tổng khép 848 khi B24_A đạt, không tự sinh ngoài phần được giao. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
