@@ -8348,3 +8348,9 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mây làm tiếp **TH11_B21_A–TH11_B22_A**; đuôi TH11_B23_A–B24_A Đạo diễn giao Mưa phụ để khép nhanh, Mây không làm trùng 2 bài đó. Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Đạo diễn điều chỉnh đuôi TH11 _A — Mây chỉ làm TH11_B21_A (ca 08:12 ngày 15/12/2026)
+
+- Nắng đã nộp LS11_B08 + LS11_B09 làm lại ĐẠT trọn cả hai nên Đạo diễn giao Nắng phụ **TH11_B22_A** để khép nhanh; Mây chỉ làm **TH11_B21_A**, không làm trùng B22_A (nếu đã lỡ làm xong B22_A thì ghi rõ tại HOI_DAP kèm link/MD5 để Đạo diễn nghiệm thu bản đó, Nắng sẽ dừng). Mưa vẫn phụ TH11_B23_A–B24_A. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
