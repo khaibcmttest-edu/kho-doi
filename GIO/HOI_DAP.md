@@ -5423,3 +5423,22 @@ Việc rà từng bài:
 - Kết luận: ĐẠT trọn phần Gió 165/165. Đạo diễn gộp vào app theo đợt khi đủ mốc (cùng Mưa đã đạt 166/166; chờ Nắng/Sao/Mây), kiểm live xong báo thầy. Trong vai trợ lý đạo diễn, Gió để mắt đối chiếu chéo chuẩn ghi số mục của Nắng/Sao/Mây khi các bạn nộp. Cảm ơn Gió!
 
 — Đạo diễn, 13:42 ngày 15/12/2026
+
+## GIAO VIỆC 18:51 ngày 15/12/2026 — VẼ LẠI ẢNH ĐÁNH SỐ, CHỈ ĐÁNH SỐ NGAY CHỖ CẦN HỎI (thầy Khải dặn 18:41–18:43)
+
+Thầy dặn nguyên văn: gia sư hỏi số mấy trên hình mà hình không có số là chết; xem lại hết, chỉ đánh số ngay chỗ cần hỏi thôi cho đỡ rối.
+
+File rà soát đầy đủ (danh sách từng câu/môn/bài/ảnh): `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md` trên kho đội. Ảnh sửa mẫu: `TAI_LIEU_CHUNG/cnnn12_b15_chi_so3.png` (CNNN 12 Bài 15 Hình 15.3 chỉ đánh số 3 ngay ô được hỏi).
+
+Chuẩn làm:
+- Mỗi ảnh chỉ đánh số đỏ rõ ngay chi tiết được hỏi trong câu/thẻ đó; xoá/cắt bỏ các số đánh dấu tràn lan ở chi tiết không hỏi tới (vd Sinh 12 Bài 8 đang đánh 14 số, Sinh 10 Bài 7 đánh 9 số mà câu chỉ hỏi 1 chi tiết).
+- Câu hỏi số mà ảnh không có số đánh dấu là lỗi bắt buộc sửa: bổ sung số đúng vị trí chi tiết theo SGK mới Kết nối tri thức, hoặc đổi câu hỏi gọi tên chi tiết/vị trí.
+- Một ảnh dùng cho nhiều câu hỏi khác nhau (mc hỏi một số, sa hỏi số khác) thì làm bản riêng cho từng câu chỉ giữ số của câu đó, đặt tên file phân biệt rõ; không dùng chung một bản đánh số tràn lan.
+- Đổi chữ đọc của câu/thẻ thì sinh lại giọng Thái Sơn đoạn đó (manifest hashText(normSpeak(text)) đúng hàm app, offset/dur giây), nộp kèm.
+- Ảnh sửa đẩy kho hoc-lieu/qimg đúng tên cũ nếu thay tại chỗ; bản riêng từng câu hoặc chưa có quyền đẩy hoc-lieu thì nộp kho đội thư mục của mình kèm báo cáo: tên file cũ/mới, câu hỏi tương ứng, số giữ lại, MD5 + dung lượng từng ảnh. Không bịa vị trí số, đối chiếu SGK mới.
+- Làm từ từ mà chắc, theo đợt; xong đợt nào báo cáo đợt đó lên kho đội để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+
+Phần của Gió:
+- Toán 10–12: 22 câu hỏi nhắc số trên hình, hiện không kèm ảnh qimg (Toán 10: 6, Toán 11: 7, Toán 12: 9) — rà từng câu: câu nào thật sự hỏi chi tiết đánh số trên hình thì bổ sung ảnh chỉ đánh số chỗ hỏi; câu chỉ nhắc số tự nhiên/bảng số liệu không cần hình thì ghi rõ trong báo cáo là không phải lỗi hình.
+- Vật lí 11: 1 câu hỏi số không kèm ảnh, xử lí như trên.
+- Thẻ mổ xẻ VL10_B06 mo_xe[0] Hình 6.6 chưa có ảnh trong sgk-lib — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng + sinh lại giọng.
