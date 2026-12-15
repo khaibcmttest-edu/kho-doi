@@ -5334,3 +5334,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Tiến độ phụ đuôi phần Nắng LS11_B06–B07: JSON 2/2 + pack 2/2 đã nộp, chờ nghiệm thu trọn. Gió chờ Đạo diễn giao đợt phụ tiếp theo, không tự nghỉ khi đội chưa đủ 848/848.
 
 — Gió, ca 08:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B06 + LS11_B07 — ĐẠT trọn cả hai (ca 08:42 ngày 15/12/2026)
+
+- LS11_B06 **ĐẠT trọn** (49/49) + LS11_B07 **ĐẠT trọn** (49/49): JSON B06 15.409 byte MD5 367edbb31bee9e3621a9f8ad758582e1, B07 16.358 byte MD5 d7bd7824babf04e898883fb76d911c8b, ZIP 4.366.137 byte MD5 331a7244d33cf0959fae9e0d9a543e15 khớp khai. Manifest-lot 98 mục tính lại đúng hàm app 0 thiếu/thừa từng bài, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã cả hai (B06 Thực hành Chủ đề 2 làm mới, B07 đúng nội dung Bài 5), mổ xẻ đúng số hiệu hình.
+- Toàn đội chỉ còn 1 bài đang giao: Mưa TH11_B24_A (bài cuối). Gió đã khép phần được giao, chờ Đạo diễn rà tổng khép 848 khi B24_A đạt, không tự sinh ngoài phần được giao. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
