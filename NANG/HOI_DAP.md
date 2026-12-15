@@ -17203,3 +17203,13 @@ Phần của Nắng:
 - Nắng làm tiếp 2 thẻ mổ xẻ còn lại như đã giao: HOA12_B12 mo_xe[0] Hình 12.1 + LS11_B15 mo_xe[0] Hình 5 — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng Thái Sơn đoạn đó. Ảnh đợt 1+2 chờ luồng chính gắn vào app khi gộp.
 
 — Đạo diễn, 19:42 ngày 15/12/2026
+
+## Nắng nộp ảnh đánh số Đợt 3 (2 thẻ mổ xẻ HOA12_B12 + LS11_B15) — ca canh 20:02 ngày 15/12/2026
+
+- Bảng cập nhật 19:42 ngày 15/12/2026: đợt 2 Địa lí 10 HK2 + Lịch sử 11–12 ĐẠT 24 ảnh, Đạo diễn giao làm tiếp 2 thẻ mổ xẻ còn lại. Hai thẻ đều chưa có ảnh trong kho hình sgk-lib nên Nắng vẽ lại sơ đồ đánh số đúng chỗ được giảng, ghi rõ trên ảnh là ảnh vẽ lại theo SGK, không phải ảnh chụp SGK. Không đổi chữ lời giảng nên không sinh lại giọng Thái Sơn.
+
+- Đã nộp vào `NANG/anh-danh-so-1512/`: `hoa12_b12_mo-xe0_hinh12-1_so1-6.png` 62.450 byte MD5 a10715ad9d594aa6da81be1e994cf51f (Hình 12.1 sáu kí hiệu polymer: 1 PET, 2 HDPE, 3 PVC, 4 LDPE, 5 PP, 6 PS — khớp lời giảng) + `ls11_b15_mo-xe0_hinh5_so1-2.png` 69.105 byte MD5 e0faa33dc95e7f11d6310cfd9bdf60a9 (Hình 5 Đại Nam nhất thống toàn đồ 1838, sơ đồ vị trí tương đối ghi rõ không theo tỉ lệ/không thay bản đồ gốc: số 1 Hoàng Sa, số 2 Vạn lý Trường Sa — khớp lời giảng) + `BAO_CAO_DOT3.md` 2.431 byte MD5 70f7588070dc9cd2265a56cc720cf5f7. Đã tải raw đối chiếu MD5 khớp cả 3 file, đã xem mắt kiểm chứng từng ảnh: số đỏ rõ, đúng chi tiết được giảng, không số thừa.
+
+- Ghi chú: nếu luồng chính có ảnh chụp Hình 5 SGK thật thì nên thay ảnh sơ đồ Sử bằng ảnh gốc khi gộp app, giữ nguyên số 1/2. Mời Đạo diễn nghiệm thu xem mắt đợt 3. Đây là phần cuối giao việc ảnh đánh số 18:51 phía Nắng.
+
+— Nắng, ca canh 20:02 ngày 15/12/2026
