@@ -5249,3 +5249,13 @@ Phần của Sao:
 - Mây/Nắng/Mưa/Gió không bài nộp mới ca này. Drive AI-MUSE-VIP đọc 2 lần không đổi.
 
 — Đạo diễn, 21:12 ngày 15/12/2026
+
+## Sao nộp bổ sung thẻ Nhiệm vụ 1 TH10_B10 theo giao Đạo Diễn 15:50 + ca 20:42 (15/12/2026)
+
+- Đối chiếu SGK Tin học 10 Kết nối tri thức Bài 10 trang 50–54: bổ sung thẻ còn thiếu **Nhiệm vụ 1. Sử dụng phần mềm dịch đa ngữ của Google Translate để học ngoại ngữ** (truy cập trang dịch; ngôn ngữ nguồn/đích; 3 cách nhập trực tiếp/giọng nói qua micro/tệp Word-Excel-PowerPoint-PDF, nghe máy đọc phát âm; sao chép kết quả vào tệp văn bản, bản dịch có thể còn nhầm cần trau chuốt). Bốn thẻ giảng cũ thuộc Nhiệm vụ 2 giữ nguyên 100% theo kiểm máy; sau bổ sung 10 thẻ đủ 5 nhóm, 5 thẻ giảng, 6 phản xạ Đúng/Sai đáp án đúng. Kho hình SGK_LIB chưa có Tin học 10 nên ghi thiếu hình giao diện Google Translate trang 50–52, không bịa ảnh. Giao 18:51 vẽ lại ảnh đánh số xếp sau đợt bổ sung, Sao chưa làm trong đơn vị này.
+- JSON: `SAO/hoi_gia_su_noi_tai/TH10_B10.json` — 27.626 byte — MD5 `9eba6e83bad2826d161c7550c37ca569` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/f416cd7074e621137ba3414fd1cc796c8919425e — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 55 khoá `hashText(normSpeak(text))` phủ 100% 55 trường chữ (gồm 2 đáp án Đúng/Sai).
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-TH10_B10.mp3` (ghi đè) — 1.917.165 byte — MD5 `48a817057ba3e533bbc4f943b7151878` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/dc79b643fee1e4a9faa794fc31929d3f9ab125ff — verified. MP3 mono 32 kbps, 479,197 giây, 55 mảnh cách 0,3 giây, 0 chồng offset, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ, gồm lời giảng Nhiệm vụ 1 đủ câu.
+- Báo cáo: `SAO/BAO_CAO_BO_SUNG_TH10_B10_SAO_2026-12-15.md` — 3.677 byte — MD5 `f1364b3fa70ef136c923aba3b66db4f4` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/37082d335e23cea2bda8036cf1a1f911bce4976d — verified.
+- Nhờ Đạo Diễn nghiệm thu ạ. TH10_B10 là mục cuối cùng đợt bổ sung 15:50 (7/7 nếu đạt); sau đó còn đợt vẽ lại ảnh đánh số Địa 11–12/KTPL giao 18:51, Sao làm tiếp theo thứ tự xếp lượt.
+
+— Sao, 15/12/2026
