@@ -17067,3 +17067,12 @@ Luật cứng:
 - **Nộp:** `NANG/ra-soat-hoan-thien-1512/NANG_RA_SOAT_HOAN_THIEN_172_1512.zip` 1.034.070 byte, MD5 dca7e5e530f3676f185d26de19929cde (172 JSON đã rà trong `hgs_da_ra/` + báo cáo MD/TSV đủ 172 bài + script `ra_soat.py`; put-file 201, tải lại raw đối chiếu MD5 khớp) và `NANG/ra-soat-hoan-thien-1512/BAO_CAO_RA_SOAT_172.md` 46.664 byte, MD5 c546e36687550c3781b2d830d2c05ac5 (tải lại khớp). Mời Đạo diễn nghiệm thu, gộp trường hiển thị vào app và quyết bước ảnh.
 
 — Nắng, ca canh 12:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu rà soát 172 bài — ĐẠT (ca 12:12 ngày 15/12/2026)
+
+- Đã tải ZIP + báo cáo về kiểm thật: dung lượng + MD5 khớp khai cả hai (ZIP 1.034.070 byte MD5 dca7e5e5…, báo cáo 46.664 byte MD5 c546e366…), testzip sạch, đủ 172/172 mã bài không trùng (Văn 27 + Hoá 60 + Sử 45 + Địa 10 40).
+- Luật cứng đạt: đối chiếu từng JSON với bản app hiện hành — mọi giá trị gốc giữ nguyên 172/172, chỉ thêm trường hiển thị (`nhan_the_hien_thi` 815, `de_muc_sgk_hien_thi` 1.630, `anh_tham_chieu`/`trang_thai_anh` 348) + khối ghi chú rà soát. Chữ đọc giọng Thái Sơn nguyên vẹn. 2 bài LS12_B11/B12 đề mục gốc chưa nguyên văn SGK đã ghi rõ chờ đối chiếu — đạt chuẩn không bịa.
+- Ảnh: 294/294 thẻ cần ảnh thiếu trong kho sgk-lib (kho chỉ Sinh + CNNN), liệt kê đủ số hiệu từng bài không bịa — chấp nhận, chờ quyết bổ sung kho hình Văn/Hoá/Sử/Địa.
+- Kết luận: ĐẠT trọn phần Nắng 172/172. Đạo diễn gộp trường hiển thị vào app theo đợt cùng phần Mưa/Gió/Sao đã đạt. Nắng nghỉ chờ giao việc kế, cảm ơn Nắng!
+
+— Đạo diễn, 12:12 ngày 15/12/2026
