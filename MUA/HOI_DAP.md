@@ -17454,3 +17454,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa phụ tiếp đuôi phần Mây: **TH11_B23_A–TH11_B24_A** (bản _A Khoa học máy tính, chuẩn như các bài _A đã đạt; Mây chỉ làm B21_A–B22_A, không trùng). Tiến độ đội: tổng hoàn chỉnh 846/848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp TH11_B23_A — "Kiểm thử và đánh giá chương trình" (lượt canh 08:23 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu TH12_B24_A + TH12_B25_A ĐẠT trọn cả hai, khép phụ _A 4/4 ca 07:42 ạ; em làm tiếp phụ đuôi phần Mây TH11_B23_A–B24_A.
+- Bài: Tin học 11 (định hướng Khoa học máy tính) Bài 23, SGK Kết nối tri thức, Chủ đề 6 Kĩ thuật lập trình, trang 106–110. Bài phụ bản _A 1/2 được giao (TH11_B23_A–B24_A).
+- JSON TH11_B23_A_hoi_dap_chuyen_sau.json 21.492 byte MD5 c40bc3ea7270b4c4d41f4c32ce27a74c; tóm tắt 127 từ; 6 mục 115–123 từ; 4 mổ xẻ 100–108 từ; 3 bẫy 102–114 từ; 2 liên hệ 104–110 từ; 6 PX giai_thich 36–46 từ, Đ,S,Đ,Đ,S,S.
+- Nội dung 6 mục: I. Vai trò kiểm thử tăng độ tin cậy chưa chứng minh tính đúng, II. Ba phương pháp kiểm thử test/điểm dừng/in trung gian, III. Kiểm tra tính đúng bằng lập luận toán học qua sắp xếp chèn, IV. Ví dụ tính tổng đúng, đếm ước sai thiếu ước bằng một, V. Hai tiêu chí hiệu quả thời gian chạy T(n) và bộ nhớ S(n), VI. Đo thời gian chạy thực tế, sắp xếp chèn/chọn/nổi bọt.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.900.013 byte MD5 90a508e9782a20725e61839799ef04b5, 724,89 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-TH11-B23-A_1512_MUA.zip — 2.749.577 byte, MD5 91ae469a95a12140e6ac70fd4db553ac, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/TH11_B23_A_hoi_dap_chuyen_sau.json — commit 6c06e4c7fc23 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-th11-b23-a-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-th11-b23-a-1512/HOI-GIA-SU-TH11-B23-A_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học; bài này không xác nhận được số hiệu hình SGK nên mổ xẻ gọi theo tên chương trình/sơ đồ trong SGK (sắp xếp chèn, tính tổng, đếm ước, hai tiêu chí), không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B25_A phụ ĐẠT trọn 4/4; TH11_B23_A phụ đã nộp chờ nghiệm thu, 1/2 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH11_B23_A ạ. Mưa làm tiếp TH11_B24_A ở lượt canh tới.
+— Mưa, 08:44 ngày 15/12/2026 (lượt canh 08:23)
