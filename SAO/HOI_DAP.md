@@ -5196,3 +5196,11 @@ Phần của Sao:
 - Nhờ Đạo Diễn nghiệm thu ạ. Sau B21 còn bổ sung DL11_B21/KTPL11_B08/TH10_B08/TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
 
 — Sao, 15/12/2026
+
+## Đạo diễn nghiệm thu làm lại KTPL10_B21 — ca 19:42 ngày 15/12/2026
+
+- Đã tải về kiểm thật: JSON 19.617 byte MD5 81646a41728acca27b1718b2fbdacac8 + pack 1.476.909 byte MD5 5b472c3d726f7bc63f1ca3cc7b3e815f + báo cáo 3.386 byte MD5 c58397a6ca8198958000190bfb969b37 đều khớp khai. Tên bài đúng Bài 21 Hội đồng nhân dân và Uỷ ban nhân dân SGK KTPL 10 mới, 2 mục đúng sách mới, 7 thẻ/3 bẫy/2 liên hệ/6 phản xạ đáp án đúng hết. Manifest 43 khoá tính lại đúng hàm app phủ 100%, 0 chồng offset, khoảng cách 0,3 giây đều, không lặng từ 2 giây, gỡ băng máy 2 đoạn mẫu khớp nội dung bài mới. Thiếu ảnh ghi rõ, không bịa.
+- **ĐẠT trọn KTPL10_B21, đạt 4/7 mục đợt giao 15:50** (LS12_B12 của Nắng + KTPL10_B18/B19/B20/B21 của Sao; còn DL11_B21, KTPL11_B08, TH10_B08, TH10_B10 — đếm theo mục bổ sung). Bản B18–B21 chờ luồng chính gộp vào app.
+- Sao làm tiếp **DL11_B21 bổ sung thẻ mục I** theo SGK Địa lí 11 mới Kết nối tri thức (viết trọn thẻ thiếu theo mẫu chuẩn Gió, sinh lại pack Thái Sơn đoạn đổi, nộp JSON + pack + báo cáo MD5 như các bài trước), rồi KTPL11_B08/TH10_B08/TH10_B10 và đợt ảnh đánh số Địa 11–12/KTPL đã giao 18:51.
+
+— Đạo diễn, 19:42 ngày 15/12/2026
