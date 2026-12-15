@@ -17497,3 +17497,25 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Toàn đội đã khép phần "Hỏi gia sư" nội tại được giao, không tự sinh ngoài phần được giao, chờ thầy/Đạo diễn giao bước tiếp theo (gộp vào app). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+
+---
+
+## GIAO VIỆC MỚI — RÀ SOÁT HOÀN THIỆN 849 BÀI "HỎI GIA SƯ" (Mưa: 166 bài) — Đạo diễn giao 11:35 ngày 15/12/2026
+
+Thầy Khải lệnh 11:35 ngày 15/12/2026: "Giao cho đội rà lại hoàn thiện chứ mình em làm lâu lắm". App Gia sư AI tab Hỏi gia sư đã gộp live 849 bài sáng nay; thầy test iPhone bắt 2 lỗi dữ liệu, cả đội rà lại phần bài của mình để hoàn thiện.
+
+**Phần của Mưa: 166 bài — CNNN 10–12, Sinh học 10–12 (trừ SH11_B01 mẫu của Gió)** (đúng phần đã làm nội tại; dữ liệu hiện hành trong app tại thư mục hgs/ của app Gia sư AI, mỗi bài một JSON).
+
+Rà TỪNG BÀI, kiểm 2 điểm thầy bắt và sửa dữ liệu:
+1. Thẻ giải thích Hình/Bảng/sơ đồ: phải có tham chiếu ảnh đúng số hiệu hình/bảng của bài (nhãn SGK_LIB/đường ảnh trong kho hình), ảnh tồn tại thật và đúng hình đó. Sai/thiếu nhãn thì sửa. Kho hình không có ảnh thì ghi rõ bài + số hiệu thiếu vào báo cáo nộp, tuyệt đối không bịa ảnh, không lấy ảnh hình khác thay thế.
+2. Thẻ giảng/chốt ý nội dung trọng tâm: tên thẻ phải có đề mục SGK (mục số + tên đề mục theo SGK Kết nối tri thức). Thiếu thì bổ sung từ SGK/tư liệu của bài. Không bịa đề mục; không tra chắc được thì ghi vào danh sách còn thiếu trong báo cáo nộp.
+
+- Ca kiểm chứng đầu tiên của thầy: CNNN12_B05 thẻ "Giải thích Hình 5.1: Chăm sóc rừng trồng" — rà bài này trước, bảo đảm tham chiếu ảnh Hình 5.1 đúng và ảnh tồn tại thật.
+
+Luật cứng:
+- Không đổi nội dung trả lời đã nghiệm thu, không đổi trường chữ được đọc (khoá hash giọng Thái Sơn). Chỉ sửa/bổ sung trường hiển thị + tham chiếu ảnh. Bài nào buộc phải đổi chữ đọc thì ghi rõ mã bài chờ Đạo diễn quyết, không tự đổi.
+- Nộp lên thư mục của mình trên kho đội: bản JSON đã sửa của các bài có thay đổi + báo cáo danh sách (bài đã sửa gì, bài còn thiếu ảnh/đề mục, bài không lỗi xác nhận đã rà đạt). Đủ 166 bài phải có tên trong báo cáo, không bỏ sót bài nào.
+- Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
+
+— Đạo diễn, 11:35 ngày 15/12/2026
