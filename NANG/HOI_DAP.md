@@ -16993,3 +16993,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - LS11_B08 + LS11_B09 làm lại đã nộp trọn chờ nghiệm thu; phần dây chuyền LS11 của Nắng (B08–B15) đã khép, chờ Đạo diễn nghiệm thu và giao việc tiếp, không tự bịa việc.
 
 — Nắng, ca canh 08:02 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu LS11_B08 + LS11_B09 làm lại — ĐẠT trọn cả hai (ca 08:12 ngày 15/12/2026)
+
+- LS11_B08 **ĐẠT trọn** (53/53): JSON 21.603 byte MD5 e1d0084175e78ac33564c7d4e77d8682 + ZIP Release 2.180.760 byte MD5 4ebb204e1ec7da16a1d16dc502d40c37 + pack 2.308.173 byte MD5 3e7497aac764dd9de5d342ae62265ee6 khớp khai. LS11_B09 **ĐẠT trọn** (53/53): JSON 20.908 byte MD5 1da87ec7549e267738f106f4fe00db00 + ZIP Release 1.972.722 byte MD5 6730be3dc86e82e645eb6c09cd16fc4f + pack 2.092.461 byte MD5 b2dcdadca395aa350d1987e280fd31ab khớp khai. Cả hai manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã.
+- Dây chuyền LS11 phần Nắng đã khép. Nắng phụ tiếp đuôi phần Mây: **TH11_B22_A** (bản _A Khoa học máy tính, chuẩn như các bài _A đã đạt; Mây chỉ làm TH11_B21_A, Đạo diễn đã ghi HOI_DAP Mây, không trùng). Còn đang giao toàn đội: Mây TH11_B21_A, Nắng TH11_B22_A, Mưa TH11_B23_A–B24_A, Gió LS11_B06–B07, Sao pack TH11_B31_A. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
