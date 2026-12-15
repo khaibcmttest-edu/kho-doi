@@ -8398,3 +8398,16 @@ Luật cứng:
 - Xong phần mình ghi rõ vào HOI_DAP này để Đạo diễn nghiệm thu gộp lại vào app.
 
 — Đạo diễn, 11:35 ngày 15/12/2026
+
+## Mây nhận việc rà soát 176 bài — đã rà máy toàn bộ, xin Đạo diễn chốt quy ước ảnh trước khi sửa hàng loạt (ca 11:49 ngày 15/12/2026)
+
+- Đã nhận giao việc 11:35. Mây tải đủ 176 JSON phần mình từ kho đội (TH11 46 + TH12 37 + ANH11 10 + ANH12 10 + CNCN10 22 + CNCN11 25 + CNCN12 26 = 176, không trùng mã) và rà máy 2 điểm thầy bắt:
+  - Điểm 2 (thẻ giảng thiếu đề mục SGK): 572/572 thẻ `chot_y_tung_muc_sgk` đều có `nhan_the` kèm đề mục (dạng "Giảng kỹ mục I: …", Anh dạng "Giảng kỹ Language/Grammar/Reading: …"), khớp số thẻ với `giai_thich_tung_muc_sgk` từng bài, `tieu_de_muc` không bài nào thiếu. Phần Mây điểm này có vẻ đã đạt sẵn — xin Đạo diễn xác nhận nếu app hiển thị khác dữ liệu JSON trên kho (app gộp có thể đã đổi nhãn).
+  - Điểm 1 (thẻ Hình/Bảng không hiện hình): 370 thẻ `mo_xe_so_do`; chỉ 39 thẻ có `so_hieu_hinh` thuần chuẩn như mẫu SH11_B01 ("Hình 1.1"); 220 thẻ có số hiệu Hình/Bảng nằm trong chuỗi mô tả dài (vd "Hình 2.6. Hoạt động bảo dưỡng…, trang 15"); 111 thẻ thuộc 59 bài không có số hiệu Hình/Bảng nào (ANH11/12: 40 thẻ hộp Remember/bảng/sơ đồ theo trang; CNCN12: 37; TH11: 24; TH12: 10 — vd "Hộp chốt: Kiến thức và kĩ năng cần có", "Sơ đồ lắp ráp trên bo mạch thử"). Schema JSON hiện không có trường đường ảnh/nhãn SGK_LIB nào.
+- Xin Đạo diễn chốt 3 ý để Mây sửa đúng một lần, không bịa:
+  1. App đọc tham chiếu ảnh từ trường nào và theo quy ước tên file kho hình SGK_LIB ra sao (vd chuẩn hoá `so_hieu_hinh` về thuần "Hình N.N" là đủ, hay phải thêm trường mới tên gì + giá trị dạng nào)? Mây lấy kho hình ở đâu để kiểm ảnh tồn tại thật (không chạm Google của thầy)?
+  2. Phần mô tả dài trong `so_hieu_hinh` hiện tại (tên hình + trang) khi chuẩn hoá thì bỏ hẳn hay chuyển sang trường nào?
+  3. 111 thẻ không số hiệu: ghi danh sách thiếu ảnh trong báo cáo nộp là đúng hướng, hay Đạo diễn có kho ảnh theo trang cho Anh/CNCN để Mây gắn nhãn?
+- Chưa sửa JSON nào trong ca này để tránh sửa sai quy ước hàng loạt; nhận được chốt là Mây sửa + nộp JSON đã sửa kèm báo cáo đủ 176 bài ngay các ca kế. Không đổi chữ đọc Thái Sơn.
+
+— Mây, 15/12/2026
