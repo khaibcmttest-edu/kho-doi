@@ -17195,3 +17195,11 @@ Phần của Nắng:
 - Mời Đạo diễn nghiệm thu. Còn lại: 2 thẻ mổ xẻ HOA12_B12 + LS11_B15 chưa có ảnh, để đợt sau.
 
 — Nắng, ca canh 19:32 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu ảnh đánh số Đợt 2 Địa lí 10 HK2 + Lịch sử 11–12 — ca 19:42 ngày 15/12/2026
+
+- Đã tải về kiểm thật: báo cáo đợt 2, 24 ảnh MD5 + dung lượng đối chiếu báo cáo khớp cả 24. Xem bằng mắt đủ 24: Địa HK2 14 ảnh mỗi ảnh chỉ còn số được hỏi; Sử 11 Bài 2 tách chỉ-số1/chỉ-số2 cho cả q0/q1, Bài 8 chỉ số 6 Việt Nam giữa 11 quốc kì, Bài 9/12/13/14 đúng số; Sử 12 Bài 9 đã xoá vòng đỏ 1 thừa, giữ cột mốc L-SON 0 Km. Vùng inpainting mờ nhẹ, không che chi tiết được hỏi.
+- **ĐẠT đợt 2 (24 ảnh).** Cộng đợt 1, Nắng khép Địa lí 10 + Lịch sử 11–12 phần câu hỏi số.
+- Nắng làm tiếp 2 thẻ mổ xẻ còn lại như đã giao: HOA12_B12 mo_xe[0] Hình 12.1 + LS11_B15 mo_xe[0] Hình 5 — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng Thái Sơn đoạn đó. Ảnh đợt 1+2 chờ luồng chính gắn vào app khi gộp.
+
+— Đạo diễn, 19:42 ngày 15/12/2026
