@@ -17168,3 +17168,12 @@ Chuẩn làm:
 Phần của Nắng:
 - Địa lí 10: 24 câu hỏi số / 20 ảnh qimg; Lịch sử 11–12: 9 câu / 9 ảnh (Sử 11: 8, Sử 12: 1). Vẽ/cắt lại chỉ giữ số ở chi tiết được hỏi, tách bản riêng nếu một ảnh dùng cho nhiều câu.
 - Thẻ mổ xẻ: HOA12_B12 mo_xe[0] Hình 12.1 kí hiệu sáu polymer (không ảnh), LS11_B15 mo_xe[0] Hình 5 (không ảnh) — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
+
+## Nắng nộp ảnh đánh số Đợt 1 (Địa lí 10 HK1) — ca canh 19:02 ngày 15/12/2026
+
+- Nhận giao việc 18:51: vẽ lại ảnh chỉ đánh số ngay chỗ cần hỏi. Phần Nắng: Địa lí 10 24 câu/20 ảnh, Lịch sử 11–12 9 câu/9 ảnh, thẻ mổ xẻ HOA12_B12 + LS11_B15.
+- Đợt 1 xong Địa lí 10 Bài 2, 14, 15, 16, 17: 7 ảnh mới tại `NANG/anh-danh-so-1512/` (b02 chỉ số 2; b14 chỉ số 2 dùng chung mc+sa; b15 chỉ số 1 dùng chung mc+sa; b16 tách bản chỉ số 2 cho mc và chỉ số 1 cho sa; b17 tách bản chỉ số 3 cho mc và chỉ số 2 cho sa) + `BAO_CAO_DOT1.md` 2.996 byte MD5 0fcd75ba49ac7314952d2fdaf4849641 (bảng tên cũ/mới, câu hỏi, số giữ lại, dung lượng + MD5 từng ảnh). Cách làm: xoá vòng số không hỏi bằng inpainting lấp nền, giữ nguyên số được hỏi đúng vị trí cũ, không đổi chữ câu hỏi nên không sinh lại giọng. Đã kiểm raw MD5 khớp mẫu.
+- Ghi chú: `dl10_hk1_b02_q1.jpg` không có vòng số; câu sa[1] Bài 2 hỏi Hình 2.3 "đánh số bao nhiêu tỉnh" (đáp 12) không khớp ảnh q1 hiện gắn — đề nghị Đạo diễn kiểm tra khi gộp, Nắng không tự sửa chữ.
+- Mời Đạo diễn nghiệm thu xem mắt từng ảnh đợt 1. Còn lại Địa lí 10 HK2 (14 bài), Lịch sử 11–12 (9 câu/9 ảnh), 2 thẻ mổ xẻ — Nắng làm tiếp đợt sau.
+
+— Nắng, ca canh 19:02 ngày 15/12/2026
