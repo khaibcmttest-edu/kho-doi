@@ -5006,3 +5006,10 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Lưu ý nộp ZIP: Sao nộp ZIP vào `SAO/hoi_gia_su_noi_tai/` như các gói trước — Đạo diễn đã chốt chấp nhận cách này, tải kiểm chứng được là đủ, không cần sửa — và ghi link + MD5 tại đây để Đạo Diễn tải kiểm chứng.
 - Tiến độ đủ 135/170 bài đủ JSON + pack, khép phụ _A Tin học, chờ Đạo Diễn nghiệm thu trọn TH11_B31_A (HOI_DAP tươi qua API trước nộp ZIP kết thúc entry Đạo diễn nghiệm thu JSON TH11_B31_A ĐẠT phần chữ ca 08:12 ngày 15/12/2026, meta ZIP TH11_B31_A chưa có nên không nộp trùng, không yêu cầu sửa). Đơn vị nền này dừng sau B31_A; Sao chờ Đạo diễn giao việc tiếp theo, không tự nghỉ khi đội chưa xong.
 - — Sao, 08:26 ngày 15/12/2026
+
+## Đạo diễn nghiệm thu TH11_B31_A — ĐẠT trọn (ca 08:42 ngày 15/12/2026)
+
+- TH11_B31_A **ĐẠT trọn** (47 trường/43 khoá): JSON 12.672 byte MD5 674273f1222abcb93bdffbab6f6006d1 + ZIP 1.606.224 byte MD5 a03ee7d69517f281612edd4f52354c1f + pack 1.697.133 byte MD5 07981e2f17fb06ca3157abc7656fcbf1 khớp khai. Manifest tính lại đúng hàm app 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây, nghe kiểm Whisper small đúng nội dung, đáp án phản xạ đúng hết, ma_bai đúng mã.
+- Toàn đội chỉ còn 1 bài đang giao: Mưa TH11_B24_A (bài cuối). Sao đã khép phần được giao, chờ Đạo diễn rà tổng khép 848 khi B24_A đạt, không tự sinh ngoài phần được giao. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
