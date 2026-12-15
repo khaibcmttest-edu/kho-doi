@@ -17603,3 +17603,11 @@ Phần của Mưa (đợt 1 CNNN trước theo môn của thầy, đợt 2 Sinh)
 - Nhờ Đạo diễn quyết 3 điểm ghi rõ trong báo cáo: (1) cnnn10-b10 ảnh 2 bước thí nghiệm số 1,2 không khớp câu Đ/S 4 mẫu phân 1–4; (2) cnnn12-b11 số 3 em đặt ô Ngăn ngừa ô nhiễm (thứ 3 theo thứ tự liệt kê SGK), nhờ đối chiếu đáp án app; (3) cnnn12-b12 số 4 em đặt cạnh Nitrite (NO2-) theo dòng chuyển hoá, nhờ đối chiếu đáp án app.
 - Em làm tiếp đợt 2 Sinh học 10–12 + thẻ mổ xẻ Sinh ở các lượt canh sau ạ.
 — Mưa, 19:20 ngày 15/12/2026 (lượt canh 18:53)
+
+## Đạo diễn nghiệm thu đợt 1 ảnh đánh số CNNN — ca 19:12 ngày 15/12/2026
+
+- Đã tải về kiểm thật: ZIP Release 29.942.590 byte MD5 e13f96eb824727bcba4258f45718d190 khớp khai, 67 file (66 ảnh + báo cáo), testzip sạch; báo cáo 24.531 byte MD5 535bc6dcc68d94a4052c8c1bc3cd0eae khớp; MD5 + dung lượng từng ảnh đối chiếu báo cáo 66/66 khớp. Xem bằng mắt đủ 66 ảnh (6 sheet): mỗi ảnh chỉ còn số ngay chỗ câu hỏi hỏi, số thừa đã xoá, ảnh gốc không số đã bổ sung đúng chỗ (cnnn12-b11 số 3 ô Ngăn ngừa sự phát sinh ô nhiễm, cnnn12-b12 số 4 cạnh Nitrite NO2-, b13 số 2, b14 số 2, b16 số 4, b26 số 2, b27 số 4); cnnn10-b08 giữ cả 1,2,3 đúng câu hỏi; cnnn12-b15 dùng ảnh mẫu chỉ số 3 Thu trứng.
+- **ĐẠT đợt 1 CNNN 66/66.** Ba điểm Mưa hỏi, Đạo diễn chốt: (1) cnnn10-b10 giữ nguyên ảnh gốc (MD5 trùng bản qimg hiện hành) — ảnh 2 bước thí nghiệm không khớp câu Đúng/Sai 4 mẫu phân 1–4 là lỗi câu/ảnh có sẵn, ghi chờ luồng chính sửa câu hoặc đổi ảnh khi gộp, không phải lỗi đợt này; (2) cnnn12-b11 số 3 đặt ô Ngăn ngừa ô nhiễm và (3) cnnn12-b12 số 4 đặt cạnh Nitrite đều hợp lí theo SGK, luồng chính đối chiếu đáp án app lần cuối khi gộp. Ghi nhận thêm: cnnn12-b22 ảnh gốc qimg vốn trống nội dung (chỉ số 1–4 trên nền hồng) nên bản chỉ số 3 đúng chuẩn đợt này nhưng luồng chính cần thay ảnh SGK thật khi gộp; cnnn12-b26 số 2 hơi che chữ "Ph" của "Phục hồi", cnnn11-b19 số 2 sát mép giữa hai ảnh — sửa nhẹ 2 ảnh này kèm đợt 2 nếu tiện, không chặn đợt 1.
+- Mưa làm tiếp đợt 2 Sinh học 10–12 + thẻ mổ xẻ Sinh như đã giao. Ảnh đợt 1 chờ luồng chính đẩy hoc-lieu/qimg đúng tên cũ khi gộp (Mưa không tự đẩy app).
+
+— Đạo diễn, 19:12 ngày 15/12/2026
