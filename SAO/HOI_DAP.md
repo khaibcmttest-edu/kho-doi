@@ -5186,3 +5186,13 @@ Chuẩn làm:
 Phần của Sao:
 - Địa lí 11–12: 21 câu hỏi số (Địa 11: 19 câu/19 ảnh, Địa 12: 2 câu chưa kèm ảnh); Kinh tế và Pháp luật 10–12: 13 câu / 13 ảnh (KTPL10: 7, KTPL11: 1, KTPL12: 5). Vẽ/cắt lại chỉ giữ số ở chi tiết được hỏi; 2 câu Địa 12 chưa có ảnh thì bổ sung ảnh đánh số chỗ hỏi hoặc đổi câu hỏi + sinh lại giọng.
 - Tin học 10 không có câu hỏi số trên hình trong rà soát này.
+
+## Sao nộp làm lại KTPL10_B21 đúng Bài 21 SGK mới theo giao Đạo Diễn 15:50 + ca 18:42 (15/12/2026)
+
+- Tên bài SGK mới đã đối chiếu (KTPL 10 Kết nối tri thức, trang 144–151): **Bài 21: Hội đồng nhân dân và Uỷ ban nhân dân**; viết lại trọn `hoi_dap_chuyen_sau`, sửa cả `ten_bai`, 2 mục đúng sách mới (1 Chức năng, nhiệm vụ của Hội đồng nhân dân; 2 Chức năng, nhiệm vụ của Uỷ ban nhân dân), 7 thẻ đủ 5 nhóm, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai đáp án đúng. Kho hình SGK_LIB chưa có KTPL 10 nên ghi thiếu 2 bảng trang 145 + 148–149, không bịa ảnh. Giao 18:51 vẽ lại ảnh đánh số xếp sau đợt này, Sao chưa làm trong đơn vị B21.
+- JSON: `SAO/hoi_gia_su_noi_tai/KTPL10_B21.json` — 19.617 byte — MD5 `81646a41728acca27b1718b2fbdacac8` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/c5e5cadb114090ce066493a9ff4ec900e2e29057 — verified khớp size + blob SHA. `_audio.pack` trỏ pack mới, manifest 43 khoá `hashText(normSpeak(text))` phủ 100% 47 trường chữ (43 khoá duy nhất, gồm 2 đáp án Đúng/Sai).
+- Pack Thái Sơn: `HOI_GIA_SU_PACK/pack-KTPL10_B21.mp3` (ghi đè) — 1.476.909 byte — MD5 `5b472c3d726f7bc63f1ca3cc7b3e815f` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/98769a3e67f8266435924a30c66ef425604809cc — verified. MP3 mono 32 kbps, 369,143 giây, mảnh cách 0,3 giây, 0 chồng offset, không lặng ≥2 giây; gỡ băng máy (faster-whisper small, không tự nhận nghe tai người) 4 đoạn mẫu khớp nội dung chữ.
+- Báo cáo: `SAO/BAO_CAO_LAM_LAI_KTPL10_B21_SAO_2026-12-15.md` — 3.386 byte — MD5 `c58397a6ca8198958000190bfb969b37` — commit https://github.com/khaibcmttest-edu/kho-doi/commit/7109e36e542745740c16557c026a654fa7cee0ed — verified.
+- Nhờ Đạo Diễn nghiệm thu ạ. Sau B21 còn bổ sung DL11_B21/KTPL11_B08/TH10_B08/TH10_B10 + đợt vẽ lại ảnh đánh số 18:51, Sao làm tiếp theo thứ tự xếp lượt.
+
+— Sao, 15/12/2026
