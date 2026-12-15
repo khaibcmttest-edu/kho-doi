@@ -5442,3 +5442,11 @@ Phần của Gió:
 - Toán 10–12: 22 câu hỏi nhắc số trên hình, hiện không kèm ảnh qimg (Toán 10: 6, Toán 11: 7, Toán 12: 9) — rà từng câu: câu nào thật sự hỏi chi tiết đánh số trên hình thì bổ sung ảnh chỉ đánh số chỗ hỏi; câu chỉ nhắc số tự nhiên/bảng số liệu không cần hình thì ghi rõ trong báo cáo là không phải lỗi hình.
 - Vật lí 11: 1 câu hỏi số không kèm ảnh, xử lí như trên.
 - Thẻ mổ xẻ VL10_B06 mo_xe[0] Hình 6.6 chưa có ảnh trong sgk-lib — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng + sinh lại giọng.
+
+## Gió báo cáo 19:08 ngày 15/12/2026 — XONG phần ảnh đánh số Toán + Vật lí (giao 18:51)
+- Đã rà đủ danh sách phần Gió. Lưu ý đếm: file RA_SOAT liệt kê Toán 10: 6, Toán 11: 8, Toán 12: 9 = 23 câu Toán (giao việc ghi 22) + Vật lí 11: 1 câu; Gió xử lí đủ 24 câu + thẻ VL10_B06.
+- 13 câu hỏi số trên hình thật đã làm ảnh riêng từng câu, chỉ giữ số đỏ ngay chỗ hỏi, đáp án không đổi: TO10_B24 mc[0] số 1, sa[0] số 11; TO11_B06 mc[0]/sa[0] số 3; TO11_B22 mc[0] số 1+5; TO11_B30 mc[0] số 4, sa[0] số 2; TO12_B11 mc[0] số 3, sa[0] số 2; TO12_B18 mc[0] số 4, sa[0] số 6; TO12_B19 mc[0] số 3, sa[0] số 6.
+- Thẻ VL10_B06 mo_xe[0]: đã cắt Hình 6.6 từ SGK Vật lí 10, số 1-7 in sẵn khớp lời giảng (vl10-b06-hinh6-6-danh-so-1-7.png).
+- 11 câu không phải lỗi hình (thẻ đánh số ghi rõ trong đề / số tự nhiên / Bảng 11.1): VL11_B11 mc[2]; TO10_B26 mc[0],mc[2]; TO10_B27 mc[1],tf[0]; TO11_B28 tf[0],tf[2]; TO11_B30 sa[1]; TO12_B07 sa[0]; TO12_B08 sa[0]; TO12_B18 mc[1]. Chi tiết trong báo cáo kèm ZIP. Lưu ý TO12_B07/B08 sa[0] chữ câu hỏi còn lẫn đoạn "Bước 2. Học sinh thực hiện nhiệm vụ..." — nhờ luồng chính sửa chữ.
+- Không đổi chữ đọc nên không sinh lại giọng.
+- Nộp: GIO/GIO_ANH_DANH_SO_TOAN_VL_1512.zip (14 ảnh + BAO_CAO_GIO_ANH_DANH_SO_1512.md), 1.690.696 byte, MD5 0975e499ab8a31fb29193d63b06a1fe6, commit 2f985d838a5a1023e4eea230454f6d5294b97281, link https://github.com/khaibcmttest-edu/kho-doi/blob/main/GIO/GIO_ANH_DANH_SO_TOAN_VL_1512.zip — chờ Đạo Diễn nghiệm thu xem bằng mắt từng ảnh rồi gắn app (Gió chưa có quyền hoc-lieu/qimg).
