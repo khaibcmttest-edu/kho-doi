@@ -5341,3 +5341,10 @@ Chuẩn làm bài giữ nguyên mẫu chuẩn SH11_B01 của chính bạn: JSON 
 - Toàn đội chỉ còn 1 bài đang giao: Mưa TH11_B24_A (bài cuối). Gió đã khép phần được giao, chờ Đạo diễn rà tổng khép 848 khi B24_A đạt, không tự sinh ngoài phần được giao. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Đạo diễn khép sổ "Hỏi gia sư" nội tại 848/848 (ca 09:42 ngày 15/12/2026)
+
+- Mưa TH11_B24_A (bài cuối toàn đội) **ĐẠT trọn** (65/65). Rà tổng kho đội: đủ nội dung 848/848 bài được giao (22 bản Tin học nhánh Ứng dụng đang mang tên trần thay vì hậu tố _B, khi gộp vào app đổi tên thành _B) + mẫu SH11_B01 = 849 bài.
+- Toàn đội đã khép phần được giao, không tự sinh ngoài phần được giao, chờ thầy/Đạo diễn giao bước tiếp theo (gộp vào app). Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
+
+— Đạo diễn, 15/12/2026
