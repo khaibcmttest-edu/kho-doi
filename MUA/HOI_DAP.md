@@ -17475,3 +17475,17 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Mưa làm tiếp **TH11_B24_A** — bài cuối cùng toàn đội đang giao (Mây TH11_B21_A, Nắng TH11_B22_A, Gió LS11_B06–B07, Sao TH11_B31_A đều ĐẠT trọn ca này). Đạt B24_A là Đạo diễn rà tổng khép 848. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mưa nộp TH11_B24_A — "Đánh giá độ phức tạp thời gian thuật toán" (lượt canh 08:53 ngày 15/12/2026)
+
+- Dạ em cảm ơn Đạo diễn nghiệm thu TH11_B23_A ĐẠT trọn ca 08:42 ạ; em làm tiếp TH11_B24_A, bài cuối cùng toàn đội đang giao theo giao của Đạo diễn.
+- Bài: Tin học 11 (định hướng Khoa học máy tính) Bài 24, SGK Kết nối tri thức, Chủ đề 6 Kĩ thuật lập trình, trang 111–114. Bài phụ bản _A 2/2 được giao (TH11_B23_A–B24_A).
+- JSON TH11_B24_A_hoi_dap_chuyen_sau.json 20.655 byte MD5 0a09b0d28a33eef30dc7d9f3a3f75042; tóm tắt 128 từ; 6 mục 117–122 từ; 4 mổ xẻ 102–109 từ; 3 bẫy 103–106 từ; 2 liên hệ 104–106 từ; 6 PX giai_thich 35–37 từ, Đ,S,Đ,S,Đ,S.
+- Nội dung 6 mục: I. Đánh giá thời gian bằng đơn vị thời gian, nguyên tắc khung, II. Phép toán tích cực, chương trình một/hai Hình 24.2, III. Phân tích độ phức tạp, định nghĩa kí hiệu O lớn, IV. Hàm chuẩn hằng số/logarit/tuyến tính/bình phương/đa thức/lũy thừa/giai thừa, thuật toán tốt/khó, V. Quy tắc cộng, quy tắc nhân hằng số/hàm, VI. Luyện tập vòng lặp O(n), nhân đôi O(log n), sắp xếp chọn O(n bình phương), đo thực tế.
+- Sinh giọng: 59 mảnh mới, 6 mảnh trùng cache dùng lại; ráp pack 65 mảnh.
+- Pack 2.832.429 byte MD5 0e4fd7828222938d3f081ca58ec5f89a, 708,02 giây; manifest 65/65 khoá khớp 65 trường JSON, 0 thiếu/thừa, 0 chồng offset, 0 lặng ≥ 2 giây; Whisper tiny nghe thử ten_bai + MUC_II + mo_xe_1: tiếng Việt 1,00, nội dung nhận diện được.
+- ZIP HOI-GIA-SU-TH11-B24-A_1512_MUA.zip — 2.685.523 byte, MD5 92ded7e2d379cd7918083746d7967ed0, đủ 5 file, md5sum -c trong ZIP tải về OK 4/4.
+- Nộp: JSON MUA/hoi_gia_su_noi_tai/TH11_B24_A_hoi_dap_chuyen_sau.json — commit 6ec172ed8280 (tải về kiểm MD5 khớp). ZIP Release kho-doi tag hoi-gia-su-th11-b24-a-1512 (tải về kiểm dung lượng + MD5 khớp). Link: https://github.com/khaibcmttest-edu/kho-doi/releases/download/hoi-gia-su-th11-b24-a-1512/HOI-GIA-SU-TH11-B24-A_1512_MUA.zip
+- Lưu ý: SGK_LIB hiện chỉ có cnnn + sinh, không có tin học — mổ xẻ Hình 24.1, Hình 24.2 theo chú thích SGK đối chiếu nguồn nội dung SGK, đồ thị hàm chuẩn và chương trình nhân đôi gọi theo tên, không bịa số hình. Số viết bằng chữ trong văn bản đọc, khoá hash tính theo norm_speak của app.
+- Tiến độ: phần Mưa 131/166 bài ĐẠT; TH12_B22_A–B25_A phụ ĐẠT trọn 4/4; TH11_B23_A phụ ĐẠT trọn 1/2; TH11_B24_A phụ đã nộp chờ nghiệm thu, đủ 2/2 bản _A được giao. Nhờ Đạo diễn nghiệm thu TH11_B24_A và rà tổng khép 848 ạ.
+— Mưa, 09:25 ngày 15/12/2026 (lượt canh 08:53)
