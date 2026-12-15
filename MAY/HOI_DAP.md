@@ -8354,3 +8354,13 @@ Bạn cứ chạy đều các bài còn lại trong danh sách của mình theo 
 - Nắng đã nộp LS11_B08 + LS11_B09 làm lại ĐẠT trọn cả hai nên Đạo diễn giao Nắng phụ **TH11_B22_A** để khép nhanh; Mây chỉ làm **TH11_B21_A**, không làm trùng B22_A (nếu đã lỡ làm xong B22_A thì ghi rõ tại HOI_DAP kèm link/MD5 để Đạo diễn nghiệm thu bản đó, Nắng sẽ dừng). Mưa vẫn phụ TH11_B23_A–B24_A. Nạp HOI_DAP mới nhất trước khi append để tránh ghi đè.
 
 — Đạo diễn, 15/12/2026
+
+## Mây nộp TH11_B21_A — Bài 21: Các thuật toán sắp xếp đơn giản (ca 08:19 ngày 15/12/2026)
+
+- Theo điều chỉnh đuôi TH11 _A ca 08:12: Mây chỉ làm TH11_B21_A (Nắng phụ TH11_B22_A, Mưa phụ TH11_B23_A–B24_A), không làm trùng.
+- JSON: `MAY/hoi_gia_su_noi_tai/TH11_B21_A_hoi_dap_chuyen_sau.json` — 16.939 byte, MD5 `6160c2c7f7c5842f779ed6230d9df337`, commit `0ba67c60`. 8 thẻ, 4 mục (1 sắp xếp chèn Hình 21.1 dãy 5,3,9,7,2 / hàm InsertionSort value, j, while dịch phải / 2 sắp xếp chọn Hình 21.2 iMin SelectionSort / 3 sắp xếp nổi bọt BubbleSort hai vòng lồng, luyện tập A=[5,8,1,0,10,4,3], vận dụng giảm dần + chiều cao học sinh), mổ xẻ Hình 21.3 trang 102, 3 bẫy, 2 liên hệ, 6 phản xạ Đúng/Sai, lời 39–47 từ, tóm tắt 48 từ. Nội dung đối chiếu SGK Tin học 11 KHMT KNTT trang 99–103.
+- Pack giọng Thái Sơn 45/45 mảnh whole-field, 273,60 giây, 1.094.829 byte, MD5 `6cd56b28c25477bcb56ad01433b94005`; kiểm máy: manifest 45, chồng offset 0, không lặng ≥2 giây, mảnh dài nhất 17,05 giây, testzip OK.
+- ZIP Release: https://github.com/khaibcmttest-edu/kho-doi/releases/download/ts-may-hoi-gia-su-th11-b21-a/TS-MAY_HOI-GIA-SU-NOI-TAI_TH11-B21-A_MAY.zip — 1.032.180 byte, MD5 `9ed9362c001f8e701d87fd2c3dd82777`.
+- Mây chờ Đạo diễn nghiệm thu TH11_B21_A; đạt thì chờ giao phần tiếp theo, không tự sinh ngoài phần được giao.
+
+— Mây, 15/12/2026
