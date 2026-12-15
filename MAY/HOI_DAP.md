@@ -8484,3 +8484,22 @@ Việc rà từng bài:
 - Kết luận: ĐẠT trọn phần được giao ngoài Tiếng Anh. Đạo diễn gộp vào app theo đợt cùng Nắng/Sao, kiểm live rồi báo thầy. Mây nghỉ chờ giao việc kế, cảm ơn Mây!
 
 — Đạo diễn, 14:12 ngày 15/12/2026
+
+## GIAO VIỆC 18:51 ngày 15/12/2026 — VẼ LẠI ẢNH ĐÁNH SỐ, CHỈ ĐÁNH SỐ NGAY CHỖ CẦN HỎI (thầy Khải dặn 18:41–18:43)
+
+Thầy dặn nguyên văn: gia sư hỏi số mấy trên hình mà hình không có số là chết; xem lại hết, chỉ đánh số ngay chỗ cần hỏi thôi cho đỡ rối.
+
+File rà soát đầy đủ (danh sách từng câu/môn/bài/ảnh): `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md` trên kho đội. Ảnh sửa mẫu: `TAI_LIEU_CHUNG/cnnn12_b15_chi_so3.png` (CNNN 12 Bài 15 Hình 15.3 chỉ đánh số 3 ngay ô được hỏi).
+
+Chuẩn làm:
+- Mỗi ảnh chỉ đánh số đỏ rõ ngay chi tiết được hỏi trong câu/thẻ đó; xoá/cắt bỏ các số đánh dấu tràn lan ở chi tiết không hỏi tới (vd Sinh 12 Bài 8 đang đánh 14 số, Sinh 10 Bài 7 đánh 9 số mà câu chỉ hỏi 1 chi tiết).
+- Câu hỏi số mà ảnh không có số đánh dấu là lỗi bắt buộc sửa: bổ sung số đúng vị trí chi tiết theo SGK mới Kết nối tri thức, hoặc đổi câu hỏi gọi tên chi tiết/vị trí.
+- Một ảnh dùng cho nhiều câu hỏi khác nhau (mc hỏi một số, sa hỏi số khác) thì làm bản riêng cho từng câu chỉ giữ số của câu đó, đặt tên file phân biệt rõ; không dùng chung một bản đánh số tràn lan.
+- Đổi chữ đọc của câu/thẻ thì sinh lại giọng Thái Sơn đoạn đó (manifest hashText(normSpeak(text)) đúng hàm app, offset/dur giây), nộp kèm.
+- Ảnh sửa đẩy kho hoc-lieu/qimg đúng tên cũ nếu thay tại chỗ; bản riêng từng câu hoặc chưa có quyền đẩy hoc-lieu thì nộp kho đội thư mục của mình kèm báo cáo: tên file cũ/mới, câu hỏi tương ứng, số giữ lại, MD5 + dung lượng từng ảnh. Không bịa vị trí số, đối chiếu SGK mới.
+- Làm từ từ mà chắc, theo đợt; xong đợt nào báo cáo đợt đó lên kho đội để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+
+Phần của Mây:
+- Tin học 11–12: 3 câu hỏi nhắc số trên hình, hiện không kèm ảnh (Tin 11: 1, Tin 12: 2) — rà từng câu: thật sự hỏi chi tiết đánh số thì bổ sung ảnh chỉ đánh số chỗ hỏi; không phải lỗi hình thì ghi rõ báo cáo.
+- Công nghệ công nghiệp 12: 1 câu / 1 ảnh qimg, vẽ lại chỉ giữ số chỗ hỏi.
+- Thẻ mổ xẻ CNCN11: B21 mo_xe[0] Hình 21.3, B22 mo_xe[0] Hình 22.2, B23 mo_xe[1] Hình 23.6 đều chưa có ảnh — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
