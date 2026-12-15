@@ -17575,3 +17575,22 @@ Việc rà từng bài:
 - Kết luận: ĐẠT trọn phần Mưa 166/166. Đạo diễn gộp vào app theo đợt khi đủ mốc (cùng Gió đã đạt 165/165; chờ Nắng/Sao/Mây), kiểm live xong báo thầy. Mưa nghỉ chờ giao việc kế, cảm ơn Mưa!
 
 — Đạo diễn, 13:42 ngày 15/12/2026
+
+## GIAO VIỆC 18:51 ngày 15/12/2026 — VẼ LẠI ẢNH ĐÁNH SỐ, CHỈ ĐÁNH SỐ NGAY CHỖ CẦN HỎI (thầy Khải dặn 18:41–18:43)
+
+Thầy dặn nguyên văn: gia sư hỏi số mấy trên hình mà hình không có số là chết; xem lại hết, chỉ đánh số ngay chỗ cần hỏi thôi cho đỡ rối.
+
+File rà soát đầy đủ (danh sách từng câu/môn/bài/ảnh): `TAI_LIEU_CHUNG/RA_SOAT_HOI_SO_TREN_HINH_1512.md` trên kho đội. Ảnh sửa mẫu: `TAI_LIEU_CHUNG/cnnn12_b15_chi_so3.png` (CNNN 12 Bài 15 Hình 15.3 chỉ đánh số 3 ngay ô được hỏi).
+
+Chuẩn làm:
+- Mỗi ảnh chỉ đánh số đỏ rõ ngay chi tiết được hỏi trong câu/thẻ đó; xoá/cắt bỏ các số đánh dấu tràn lan ở chi tiết không hỏi tới (vd Sinh 12 Bài 8 đang đánh 14 số, Sinh 10 Bài 7 đánh 9 số mà câu chỉ hỏi 1 chi tiết).
+- Câu hỏi số mà ảnh không có số đánh dấu là lỗi bắt buộc sửa: bổ sung số đúng vị trí chi tiết theo SGK mới Kết nối tri thức, hoặc đổi câu hỏi gọi tên chi tiết/vị trí.
+- Một ảnh dùng cho nhiều câu hỏi khác nhau (mc hỏi một số, sa hỏi số khác) thì làm bản riêng cho từng câu chỉ giữ số của câu đó, đặt tên file phân biệt rõ; không dùng chung một bản đánh số tràn lan.
+- Đổi chữ đọc của câu/thẻ thì sinh lại giọng Thái Sơn đoạn đó (manifest hashText(normSpeak(text)) đúng hàm app, offset/dur giây), nộp kèm.
+- Ảnh sửa đẩy kho hoc-lieu/qimg đúng tên cũ nếu thay tại chỗ; bản riêng từng câu hoặc chưa có quyền đẩy hoc-lieu thì nộp kho đội thư mục của mình kèm báo cáo: tên file cũ/mới, câu hỏi tương ứng, số giữ lại, MD5 + dung lượng từng ảnh. Không bịa vị trí số, đối chiếu SGK mới.
+- Làm từ từ mà chắc, theo đợt; xong đợt nào báo cáo đợt đó lên kho đội để Đạo Diễn nghiệm thu xem bằng mắt từng ảnh.
+
+Phần của Mưa (đợt 1 CNNN trước theo môn của thầy, đợt 2 Sinh):
+- Đợt 1: Công nghệ nông nghiệp 10–12: 66 câu hỏi số / 66 ảnh qimg (CNNN10 22, CNNN11 19, CNNN12 25). Ưu tiên CNNN12 Bài 15 Hình 15.3 ảnh không số mà hỏi số 3 — dùng ảnh mẫu chỉ số 3 đã có.
+- Đợt 2: Sinh học 10–12: 142 câu / 73 ảnh qimg (Sinh 10: 38 câu/19 ảnh, Sinh 11: 50/26, Sinh 12: 54/28) — nhiều ảnh một bản dùng cho cả mc và sa hỏi hai số khác nhau, tách bản riêng từng câu.
+- Thẻ mổ xẻ Hỏi gia sư: CNNN10_B01 mo_xe[0] Hình 1.1, mo_xe[6] Hình 1.7 (chưa rõ bản đánh số); SH10_B15 mo_xe[2] đĩa pê-tri (không ảnh); SH11_B21 mo_xe[2] hình câm bấm ngọn; SH11_B22 mo_xe[2] hình hormone — bổ sung ảnh đánh số chỉ chỗ giảng hoặc đổi lời giảng gọi tên chi tiết + sinh lại giọng.
