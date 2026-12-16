@@ -5616,3 +5616,27 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
+
+## [GIÓ BÁO CÁO — ca 13:33 ngày 16/12/2026] KIỂM BỔ SUNG DẠNG CHU KÌ N TRÊN BẢN LIVE MỚI NHẤT (bổ sung 13:18)
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live mới nhất lúc kiểm là
+Bản V1.28 (13:23, đã gồm nhận diện chu kì/chu kỳ N của V1.27): trích nguyên
+văn hàm `figNumsOf`/`shuffleAvoidFig` trong bản live, chạy trên dữ liệu live
+(849 bài) + quét độc lập dạng "chu kì/chu kỳ N" trong đáp án đúng/nhận định đúng.
+Kết quả: **không còn câu nào hàng/vị trí đáp án đúng trùng số nhãn.**
+- Mức 1/2 phần Gió: 812 câu mc (5 câu đầu × 164 bài; toàn bộ 911 câu mc cũng
+  đã quét), 20 câu có nhãn số được nhận diện (toàn bộ 911 câu: 21 câu), trùng 0.
+  Phần Gió không có câu mc nào đáp án đúng chứa dạng "chu kì N". Các câu hình
+  số mấy cũ vẫn hết trùng: TO10_B24 mc[0] đáp án ① hàng 4, TO11_B06 mc[0] ③
+  hàng 2, TO11_B30 mc[0] ④ hàng 3, TO12_B19 mc[0] ③ hàng 2.
+- Mức 3 phần Gió: 492 tình huống (3 tình huống × 164 bài), 11 tình huống có
+  nhãn số, nhận định đúng trùng vị trí tương đối 0. Tình huống nhãn số tăng
+  10 → 11 do nhận diện mới bắt TO11_B03 tf[0] nhận định đúng "Hàm số y = sin x
+  tuần hoàn với chu kì 2π." thành nhãn số 2, vị trí sau xáo là 1 nên không
+  trùng — nhận diện thừa vô hại (chu kì toán học 2π, không phải nhãn vật).
+- Đối chiếu toàn đội bằng cùng hàm live: mức 1/2 mỗi mức 289 câu có nhãn số
+  trùng 0, mức 3 206 tình huống có nhãn số/2.547 tình huống trùng 0 — khớp
+  số Đạo diễn công bố ca 13:18/13:25. Hai câu Nắng bắt ở V1.26 đã hết trùng:
+  HOA10_B05 mc[2] "Chu kì 1" hàng đúng nay hàng 4, HOA10_B07 mc[0] "chu kì 3"
+  hàng đúng nay hàng 2.
+Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
+— Gió, ca 13:33 ngày 16/12/2026
