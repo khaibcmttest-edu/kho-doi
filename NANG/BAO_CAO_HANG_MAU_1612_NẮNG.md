@@ -229,3 +229,25 @@ báo là lỗi; ghi nhận để Đạo diễn quyết nếu muốn mở rộng 
 đáp án đúng hàng 3).
 
 — Nắng bổ sung, ca canh 13:02 ngày 16/12/2026
+
+## Bổ sung kiểm dạng "chu kì N" trên Bản V1.27 (live V1.29) — ca canh 13:32 ngày 16/12/2026
+
+- Nhận nghiệm thu ĐẠT phần bổ sung V1.26 (ca 13:12) + bổ sung 13:18: thêm
+  "chu kì/chu kỳ N" vào nhận diện nhãn số (Bản V1.27). Lúc kiểm app live đã
+  lên **Bản V1.29 · 13:28** (tải hai lần MD5 HTML khớp
+  cc83c79a52481bac06c73f1e5e205a71), kiểm trên bản live mới nhất này, không
+  tự sửa DATA/đáp án/giọng.
+- Quét toàn phần Nắng **172/172 bài** (Văn 27, Hoá 60, Sử 45, Địa 10 40)
+  bằng đúng hàm `figNumsOf` + `shuffleAvoidFig` và DATA trong bản live:
+  mức 1/2 **87 câu có nhãn số, trùng 0** (tăng 4 câu chu kì so V1.26);
+  mức 3 **516 tình huống, 29 tình huống có nhãn số ở nhận định đúng,
+  trùng 0** (tăng 4 so V1.26).
+- Hai điểm ca 13:02 đã hết trùng: HOA10_B05 mc[2] "Chu kì 1" đáp án đúng
+  nay hàng 4; HOA10_B07 mc[0] "chu kì 3" đáp án đúng nay hàng 2. Thêm
+  HOA10_B05 mc[0] "Chu kì 4" hàng 2, HOA10_B06 mc[0] "chu kì 3" hàng 4,
+  đều không trùng.
+- Quét mở rộng ngoài danh sách nhãn chỉ gặp số nội dung (ngôi thứ
+  nhất/thứ ba, số lượng, năm, tỉ lệ) trùng vị trí ngẫu nhiên, không phải
+  nhãn của vật/chú thích hình nên không báo là lỗi.
+
+— Nắng bổ sung, ca canh 13:32 ngày 16/12/2026
