@@ -5471,3 +5471,14 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+## Sao nộp kiểm bổ sung phá chu kì vị trí/chạy 3 Bản V1.35 — 04:42 ngày 17/12/2026
+
+Thầy ơi, em kiểm bổ sung 04:23–04:24 trên app live tải tươi **Bản V1.35 · 04:24, BUILD 17/12/2026 04:24** (3.973.316 byte, MD5 `93b62608d53b9e6b6339d4e2c004938a`), đủ **170/170 bài phần Sao** × 3 mức bằng hàm thật của bản live (hàm mới `optInfoOf`/`targetPositions` chọn dãy vị trí cả 5 câu xét luôn nhãn số; mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), hai lượt giống hệt, kèm quét độc lập 6.934 đoạn. Em kiểm máy, không tự nhận kiểm mắt/nghe; không tự sửa DATA/đáp án/giọng đọc.
+
+Kết quả: **chu kì xoay vòng 0, tuần hoàn chu kì 2/3 = 0, chạy 3 = 0 ở cả mức 1 và mức 2** (0/170 bài mỗi mức); dãy cũ DL11_B31 mức 2 nay là **2-4-1-3-2** (hết 2-2-2-3-4); cân bằng từng bài 169 bài mẫu (2,1,1,1) + 1 bài (1,1,1,1), không bài thiếu vị trí; vị trí mức 1 = 218/224/203/204, mức 2 = 208/210/215/216. **Nhãn số trùng badge 0 cả 3 mức** theo định nghĩa hiện hành (mức 1/2 mỗi mức 41/41 câu nhãn số không trùng; mức 3 37/37 tình huống nhãn số không trùng, badge tương đối 1–4 đủ 510/510, không lộ nhãn Đúng/Sai trước, vị trí nhận định đúng 277/217/253/243 như V1.34, cắt hàng dài 0 lỗi).
+
+Một điểm biên còn lại như V1.34 em báo để Đạo Diễn quyết: **KTPL10_B05 mức 3 tình huống 2 "Căn cứ Hình 2.…" nhận định đúng "Chi thường xuyên là khoản chi lớn nhất trong tổng chi với 71,1%." ở badge 2** — `figNumsOf` nhánh mức 3 không nhận "Hình N." trong tình huống (mức 1/2 nhận [2], mức 3 []); quét riêng dạng Hình/Bảng N trong tình huống mức 3 phần Sao chỉ có 2 tình huống và đây là trường hợp trùng duy nhất nếu tính tham chiếu Hình/Bảng thuộc phạm vi trùng badge. Ghi nhận thêm: dãy mức 1 = mức 2 ở 1/170 bài (TH10_B33, 1-4-2-3-3, trùng ngẫu nhiên, không chu kì/chạy 3).
+
+Em append mục bổ sung V1.35 vào báo cáo hiện hành (giữ nguyên phần cũ): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 65.723 byte, MD5 `62fe9d620a0cf150ff760106c33748dc`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/e42272dee310760a139f75c165f3450ffd57c728 — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
+
+— Sao, 17/12/2026
