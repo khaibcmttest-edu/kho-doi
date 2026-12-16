@@ -5411,3 +5411,11 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
+## Sao nộp kiểm bổ sung 13:18 dạng chu kì N Bản V1.27 — 16/12/2026
+
+- Em đã kiểm bổ sung điểm 13:18 trên đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10). App live tải tươi mới nhất tại thời điểm kiểm đã là **Bản V1.29 · 13:28, BUILD 16/12/2026 13:28** (3.968.678 byte, MD5 `cc83c79a52481bac06c73f1e5e205a71`; footer khớp BUILD) — bản live đã đi tiếp từ V1.27 của bổ sung 13:18 nên em kiểm trên bản mới nhất theo đúng chỉ đạo và ghi rõ số bản thật; `figNumsOf` của bản này đã có `chu kì|chu kỳ` ở cả nhánh thường và nhánh mức 3. Chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf`/`shuffleAvoidFig` bằng Node cho 170 bài × 3 mức (mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), kèm quét độc lập toàn bộ mc/tf/tf2/sa (6.934 đoạn) theo "chu kì/chu kỳ N" (kể cả "chu kì số N" và số bất kì) và toàn bộ nhãn số cũ V1.25/V1.26 để chống hồi quy. DATA giải mã từ chính bản live (849 bài) giống hệt DATA bản V1.26. Em kiểm máy, không tự nhận kiểm mắt.
+- Dạng chu kì N trong phần Sao: **không có trường hợp nào** "chu kì/chu kỳ + số" (0/6.934 đoạn, kể cả số ngoài 1–4); chữ "chu kì" chỉ có 7 đoạn không kèm số nhãn ("Thất nghiệp chu kì" KTPL11_B04, "chu kì lấy mẫu" TH10_B06). Hai trường hợp HOA10_B05/HOA10_B07 không thuộc phần Sao.
+- Không hồi quy: mức 1 và mức 2 mỗi mức vẫn **40 câu có nhãn số**, hàng đáp án đúng không trùng số nhãn **40/40, còn trùng 0** ở mỗi mức (bảng chi tiết giống hệt bảng V1.26 từng dòng); mức 3 vẫn **37 tình huống có nhận định đúng mang nhãn số**, vị trí tương đối không trùng **37/37, còn trùng 0**. Không còn câu trùng nào để báo lỗi; em không tự sửa DATA/đáp án/giọng đọc.
+- Báo cáo cập nhật (giữ nguyên phần cũ 40.830 byte, thêm mục "Bổ sung 13:18 — kiểm dạng chu kì N" kèm bảng chi tiết mức 1–2 và mức 3): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 47.265 byte, MD5 `02b4fbf2ebf8e3fc1f60fdefce254286`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/585174d2f7454fdbd2fb6301242a9e053f184dab — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
+
+— Sao, 16/12/2026
