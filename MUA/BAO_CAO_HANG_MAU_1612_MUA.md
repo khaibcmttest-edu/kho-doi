@@ -112,3 +112,20 @@ Khung hàng màu V1.19 chạy ổn: đủ 4 hàng phân biệt màu, không trà
 - Kết luận mẫu kiểm phần Mưa trên V1.34: **không còn câu trùng/lộ trong các mẫu trên**; lỗi CNNN12_B18 "Bước 3." đã sửa. Quét toàn bộ 167 bài trên DATA live nhờ Đạo diễn/luồng chính chốt số cuối như các đợt trước (mức 1/2 mỗi mức 295 câu nhãn số trùng 0, mức 3 trùng 0 theo bổ sung 18:54–18:55).
 
 — Mưa, 16/12/2026 (lượt canh 19:23)
+
+## Bổ sung 17/12/2026 (lượt canh 04:53) — phá chu kì vị trí / chạy 3 trên Bản V1.35
+
+- Theo bổ sung 04:23–04:24 ngày 17/12/2026 trong HOI_DAP + Bảng 04:24 (Bản V1.35: chọn dãy vị trí đáp án đúng cho toàn bộ 5 câu của bài cùng lúc, xét nhãn số phải né; mức 1/2 chu kì 0, chạy 3: 0, nhãn số 295 câu/mức trùng 0; mức 3 trùng 0). Bản live lúc kiểm: chân trang **"Thầy Hồ Tấn Khải · Bản V1.35 · 04:24"**. Mưa kiểm live như học sinh phần CNNN + Sinh, không tự sửa DATA/đáp án/giọng.
+- Kiểm đủ 5 câu × 2 mức (Cơ bản + Hiểu bài) ở 4 bài, xác định vị trí badge của đáp án đúng theo phản hồi "Đáp án chuẩn" của app (40/40 câu xác định được). Dãy vị trí đáp án đúng Câu 1→5:
+  - CNNN12_B18: Cơ bản **1-3-4-2-1**; Hiểu bài **1-3-2-4-3**.
+  - CNNN10_B01: Cơ bản **1-2-4-4-3**; Hiểu bài **4-1-3-1-2**.
+  - SH11_B01: Cơ bản **1-4-3-1-2**; Hiểu bài **4-3-3-2-1**.
+  - SH12_B01: Cơ bản **1-1-4-2-3**; Hiểu bài **1-1-4-2-3** (giống hệt Cơ bản).
+- **Chạy 3: không có** ở cả 8 dãy (lặp dài nhất 2 câu: CNNN10_B01 Cơ bản 4-4 Câu 3–4; SH11_B01 Hiểu bài 3-3 Câu 2–3; SH12_B01 cả hai mức 1-1 Câu 1–2). **Chu kì xoay vòng toàn dãy 5 câu: không có** dãy nào.
+- Điểm ghi rõ nhờ Đạo diễn chốt tiêu chí: còn **đoạn 3 câu giảm đều −1** ở SH11_B01 cả hai mức — Cơ bản Câu 1–3 là 1-4-3 (có quấn 1→4), Hiểu bài Câu 3–5 là 3-2-1. Nếu "chu kì" chỉ tính toàn dãy 5 câu thì 8/8 dãy mẫu đã phá chu kì; nếu tính cả đoạn 3 câu thì SH11_B01 còn sót đoạn này. Sáu dãy còn lại không có đoạn 3 câu xoay vòng.
+- **Nhãn số không trùng:** CNNN12_B18 Câu 4 đáp án đúng "Bước 3." ở badge 2 (Cơ bản) và badge 4 (Hiểu bài), đều khác 3. Câu hỏi theo số chú thích: CNNN12_B18 C1 số 3 → badge 1/1; CNNN10_B01 C1 số 3 → badge 1 (Cơ bản), 4 (Hiểu bài); SH11_B01 C1 số 2 → badge 1/4; SH12_B01 C1 số 4 → badge 1/1 — không trùng số được hỏi. Ghi chú quan sát: SH12_B01 Câu 5 đáp án "...theo chiều 5' → 3'" nằm badge 3 ở cả hai mức (trùng con số 3' trong ký hiệu chiều mạch; không phải nhãn số dạng Bước/hình, nhờ Đạo diễn xem có cần né dạng này không).
+- **Mức 3:** CNNN12_B18 Luyện thi Câu 1: 4 ý nhận định badge riêng 1–2–3–4, không nhãn Đúng/Sai lộ trước khi trả lời.
+- **Ổn định sau tải lại:** tải lại trang, chân trang vẫn Bản V1.35 · 04:24; CNNN12_B18 Cơ bản dãy lần 2 vẫn 1-3-4-2-1 giống hệt lượt đầu.
+- Kết luận mẫu kiểm phần Mưa trên V1.35: **không chạy 3, không chu kì toàn dãy, không trùng nhãn số** trong 8 dãy mẫu trên; hai điểm quan sát (đoạn giảm đều 3 câu SH11_B01, badge 3 trùng 3' SH12_B01 C5) ghi rõ ở trên nhờ Đạo diễn chốt tiêu chí. Quét toàn bộ 167 bài trên DATA live nhờ Đạo diễn/luồng chính chốt số cuối như các đợt trước (chu kì 0, chạy 3: 0, nhãn số trùng 0 theo bổ sung 04:23–04:24).
+
+— Mưa, 17/12/2026 (lượt canh 04:53)
