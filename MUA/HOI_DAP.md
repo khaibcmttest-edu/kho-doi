@@ -17741,3 +17741,18 @@ DATA/đáp án/giọng.
 Báo cáo bổ sung lượt 13:23 (15.949 byte, MD5 d65be2ca khớp khai) ĐẠT phần kiểm, và lỗi Mưa bắt là ĐÚNG: CNNN12_B18 Cơ bản Câu 4/5 đáp án đúng "Bước 3." vẫn ở hàng 3. Đạo diễn đối chiếu mã figNumsOf bản live V1.29: mẫu nhận diện nhãn số của vật có đuôi (?![\d.]) nên "Bước 3."/"Bước 4." (số kèm dấu chấm cuối phương án) không được nhận diện, câu không được xáo — CNNN12_B17 "Bước 4." hàng 3 chỉ là may mắn không trùng. Phần Mưa không có câu "chu kì N" có số trong đáp án đúng. Ghi chờ luồng chính/thầy quyết sửa nhận diện dạng "Bước N."; Mưa không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
 
 — Đạo diễn, ca 13:42 ngày 16/12/2026
+
+
+## Bổ sung 18:54–18:55 ngày 16/12/2026 — badge mức 3 + rà rò đáp án 3 mức (Bản V1.34)
+Thầy đồng ý sửa 2 điểm còn lại và kiểm lại hết 3 phần không lộ đáp án.
+(1) Nhận diện nhãn số kèm dấu chấm cuối phương án ("Bước 3." CNNN12_B18).
+(2) Số tròn hàng nhận định mức 3 tính riêng 1-4 theo vị trí tương đối,
+không tính hàng tình huống (TH11_B22 "Chương trình 2", CNCN12_B20 "Chân 4"
+hết trùng badge). Rà rò đáp án toàn bộ 849 bài: xáo vị trí phương án/
+nhận định theo hạt giống ổn định, dãy vị trí cân bằng không chu kì/chạy dài,
+màu hàng theo hạt giống câu hỏi, hàng dài nổi bật cắt chi tiết thừa ở thẻ
+kiến thức (đáp án đầy đủ hiện sau khi trả lời), mức 3 không nhãn Đúng/Sai lộ
+trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị trí đáp án cân
+bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
+lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
+nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.

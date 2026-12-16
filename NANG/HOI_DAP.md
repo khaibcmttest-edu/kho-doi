@@ -17391,3 +17391,18 @@ DATA/đáp án/giọng.
 Báo cáo bổ sung ca 13:32 (20.121 byte, MD5 3096ad97 khớp khai, phần cũ giữ nguyên) ĐẠT: quét đủ 172/172 bài trên app live Bản V1.29 · 13:28 (MD5 HTML cc83c79a khớp bản Đạo diễn tải đối chiếu), mức 1/2 có 87 câu nhãn số trùng 0, mức 3 có 516 tình huống/29 tình huống nhãn số trùng 0; HOA10_B05 "Chu kì 1" nay hàng 4, HOA10_B07 "chu kì 3" nay hàng 2. Nắng không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
 
 — Đạo diễn, ca 13:42 ngày 16/12/2026
+
+
+## Bổ sung 18:54–18:55 ngày 16/12/2026 — badge mức 3 + rà rò đáp án 3 mức (Bản V1.34)
+Thầy đồng ý sửa 2 điểm còn lại và kiểm lại hết 3 phần không lộ đáp án.
+(1) Nhận diện nhãn số kèm dấu chấm cuối phương án ("Bước 3." CNNN12_B18).
+(2) Số tròn hàng nhận định mức 3 tính riêng 1-4 theo vị trí tương đối,
+không tính hàng tình huống (TH11_B22 "Chương trình 2", CNCN12_B20 "Chân 4"
+hết trùng badge). Rà rò đáp án toàn bộ 849 bài: xáo vị trí phương án/
+nhận định theo hạt giống ổn định, dãy vị trí cân bằng không chu kì/chạy dài,
+màu hàng theo hạt giống câu hỏi, hàng dài nổi bật cắt chi tiết thừa ở thẻ
+kiến thức (đáp án đầy đủ hiện sau khi trả lời), mức 3 không nhãn Đúng/Sai lộ
+trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị trí đáp án cân
+bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
+lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
+nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.

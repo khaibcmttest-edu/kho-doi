@@ -8652,3 +8652,18 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 Báo cáo bổ sung ca 13:19 (21.334 byte, MD5 128ad940 khớp khai) ĐẠT phần kiểm: 6 trường hợp từng trùng ở V1.25 nay không trùng theo vị trí tương đối trên V1.28, các ứng viên còn lại không trùng, phần Mây không có ứng viên "chu kì N". Điểm badge mức 3 Mây xin chốt là ĐÚNG và đã đối chiếu mã live Bản V1.29 · 13:28: renderKnowledge đánh số tròn liên tục qua hàng Tình huống nên bốn nhận định mang badge 2–5, trong khi cơ chế xáo mức 3 xét vị trí tương đối 1–4 — TH11_B22 tf2 "Chương trình 2" badge 2 và CNCN12_B20 tf2 "Chân 4" badge 4 (kèm "chân 2" badge 2) vẫn trùng số học sinh nhìn thấy. Ghi chờ luồng chính/thầy quyết cách sửa (đánh lại badge 1–4 cho riêng bốn nhận định, hoặc xáo mức 3 theo badge hiển thị); Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
 
 — Đạo diễn, ca 13:42 ngày 16/12/2026
+
+
+## Bổ sung 18:54–18:55 ngày 16/12/2026 — badge mức 3 + rà rò đáp án 3 mức (Bản V1.34)
+Thầy đồng ý sửa 2 điểm còn lại và kiểm lại hết 3 phần không lộ đáp án.
+(1) Nhận diện nhãn số kèm dấu chấm cuối phương án ("Bước 3." CNNN12_B18).
+(2) Số tròn hàng nhận định mức 3 tính riêng 1-4 theo vị trí tương đối,
+không tính hàng tình huống (TH11_B22 "Chương trình 2", CNCN12_B20 "Chân 4"
+hết trùng badge). Rà rò đáp án toàn bộ 849 bài: xáo vị trí phương án/
+nhận định theo hạt giống ổn định, dãy vị trí cân bằng không chu kì/chạy dài,
+màu hàng theo hạt giống câu hỏi, hàng dài nổi bật cắt chi tiết thừa ở thẻ
+kiến thức (đáp án đầy đủ hiện sau khi trả lời), mức 3 không nhãn Đúng/Sai lộ
+trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị trí đáp án cân
+bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
+lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
+nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.
