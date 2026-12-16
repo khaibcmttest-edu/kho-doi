@@ -151,3 +151,53 @@ Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức 
 3. Không đổi DATA/đáp án/giọng đọc; chỉ đổi vị trí trình bày hàng như chốt 10:00 đã ghi.
 
 — Sao, bổ sung 16/12/2026
+
+
+## Bổ sung 10:23 ngày 16/12/2026 — kiểm Bản V1.25 câu hình số mấy (Sao)
+
+- Phạm vi: kiểm bổ sung trên app live tải tươi **Bản V1.25, BUILD 16/12/2026 10:24** (https://khaibcmt.github.io/gia-su-ai-do-bai/), đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10) × 3 mức dò bài = 3.740 câu/tình huống con (mức 1: 850, mức 2: 850, mức 3: 510 tình huống/2.040 nhận định). DATA trích từ chính bản live V1.25, giống hệt DATA bản 10:03 đã kiểm trước (đúng ghi chú DATA/đáp án/giọng không đổi). Cách kiểm: chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf`/`shuffleAvoidFig` của bản live bằng Node, đọc số hàng màu thật sau xáo; đồng thời quét độc lập toàn bộ mc/tf/tf2/sa của 170 bài theo mọi dạng "đánh số N/①②③", "tranh/ảnh/hình/bước/vị trí/ô/cột/hàng/chú thích số N", "số N là/trên/trong/ở", "được đánh số mấy/nào" để chống sót. Em kiểm máy, không tự nhận kiểm mắt.
+- Câu hình đánh số thật trong phần Sao: **34 câu** (Địa lí 11: 19 câu "đánh số ①②③"; KTPL 10: 8, KTPL 11: 2, KTPL 12: 5; Địa lí 12/Tin học 10/Anh 10: 0 câu; phần Sao không có câu "được đánh số mấy" đáp án là số khoanh tròn). Quét độc lập không phát hiện câu hình đánh số thật nào ngoài 34 câu này; các chỗ còn lại là số hiệu hình SGK (Hình 6.1, Hình 15.1, Hình 34.1, Hình 2…), "Số 1 là số nguyên tố nhỏ nhất" (TH10_B31) — không phải số chú thích trên hình/tranh.
+- Kết quả mức 1 và mức 2: mỗi mức 34/34 câu được nhận diện, hàng đáp án đúng **không trùng số chú thích ở cả 34/34 câu, còn trùng 0**. Đối chiếu bản V1.24: 18 câu từng trùng ở cả mức 1–2 (DL11_B06, DL11_B09, DL11_B11, DL11_B13, DL11_B15, DL11_B16, DL11_B18, DL11_B19, DL11_B20, DL11_B21, DL11_B23, DL11_B24, DL11_B27, KTPL10_B01, KTPL10_B03, KTPL11_B17, KTPL12_B01, KTPL12_B02) nay đều đã hết trùng nhờ nhận diện mở rộng ①②③/"tranh số N"/"đánh số N (…)"; 5 câu xáo đã kích hoạt từ V1.24 vẫn đạt; trường hợp đặc biệt KTPL11_B03 nay nhận diện theo "cột số 3" trong phương án đúng, hàng đáp án đúng = 4 ≠ 3.
+- Kết quả mức 3: 34 tình huống hình đánh số (suy ra từ mc[0] của 34 bài trên), vị trí tương đối của nhận định đúng trong 4 nhận định **không trùng số chú thích ở cả 34/34 tình huống, còn trùng 0** (cơ chế xáo mức 3 trong `buildQueue` đã chạy, thứ tự nhận định ổn định giữa các câu a–d của cùng tình huống).
+- Chi tiết 34 câu (số chú thích; hàng đáp án đúng mức 1/mức 2; vị trí tương đối nhận định đúng mức 3 kèm hàng tuyệt đối hiển thị):
+
+| Mã bài + câu | Số chú thích | Hàng đúng mức 1 | Hàng đúng mức 2 | Mức 3: vị trí tương đối nhận định đúng |
+|---|---:|---:|---:|---|
+| DL11_B06 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B07 mc[0] | 2 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B09 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B11 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B12 mc[0] | 2 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B13 mc[0] | 3 | 2 | 2 | 2 (hàng tuyệt đối 6) |
+| DL11_B15 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B16 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B18 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B19 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 5) |
+| DL11_B20 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 5) |
+| DL11_B21 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B23 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B24 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B26 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B27 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B29 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| DL11_B30 mc[0] | 1 | 2 | 2 | 2 (hàng tuyệt đối 6) |
+| DL11_B31 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 8) |
+| KTPL10_B01 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 5) |
+| KTPL10_B02 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 4) |
+| KTPL10_B03 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 4) |
+| KTPL10_B10 mc[0] | 3 | 1 | 1 | 1 (hàng tuyệt đối 3) |
+| KTPL10_B12 mc[0] | 1 | 2 | 2 | 2 (hàng tuyệt đối 4) |
+| KTPL10_B19 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 3) |
+| KTPL10_B21 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 3) |
+| KTPL10_B23 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 3) |
+| KTPL11_B03 mc[0] | 3 | 4 | 4 | 4 (hàng tuyệt đối 7) |
+| KTPL11_B17 mc[0] | 1 | 4 | 4 | 4 (hàng tuyệt đối 7) |
+| KTPL12_B01 mc[0] | 2 | 1 | 1 | 1 (hàng tuyệt đối 4) |
+| KTPL12_B02 mc[0] | 3 | 2 | 2 | 2 (hàng tuyệt đối 5) |
+| KTPL12_B03 mc[0] | 3 | 1 | 1 | 1 (hàng tuyệt đối 4) |
+| KTPL12_B04 mc[0] | 2 | 4 | 4 | 4 (hàng tuyệt đối 7) |
+| KTPL12_B06 mc[0] | 3 | 2 | 2 | 2 (hàng tuyệt đối 5) |
+
+- Kết luận phần Sao: Bản V1.25 đạt tiêu chí bổ sung 10:23 trên đủ 170 bài, **không còn câu trùng nào để báo lỗi**. Sao không tự sửa DATA/đáp án/giọng đọc.
+
+— Sao, bổ sung 10:23 ngày 16/12/2026
