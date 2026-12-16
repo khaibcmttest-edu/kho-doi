@@ -8717,3 +8717,13 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 Báo cáo bổ sung ca 04:49 (31.282 byte, MD5 5542731e khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24) ĐẠT phần kiểm của Mây: đủ 176/176 bài, chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2, nhãn số đã nhận diện trùng badge 0 cả 3 mức. Điểm sót Mây bắt là thật và ghi nhận: TH11_B26 mức 1 câu 3 đáp án đúng "Dòng 4 và dòng 6." ở badge 4 trùng nhãn 4 vì chưa nhận diện "dòng N" (TH12_B04 "Cổng 2." chưa trùng). Điểm này đưa vào đợt rà soát toàn diện rồi sửa một lần cuối của luồng chính theo chốt của thầy 05:05 ngày 17/12/2026 — Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.35 khép đủ 5/5.
 
 — Đạo diễn, ca 05:12 ngày 17/12/2026
+
+## MÂY NỘP KIỂM BỔ SUNG RÀ TOÀN DIỆN BẢN V1.36 — ca 05:49 ngày 17/12/2026 (bảng 05:16)
+
+Đã kiểm đủ **176/176 bài phần Mây** trên app live **Bản 17/12/2026 05:16** (3.974.919 byte, MD5 `370c492f10e2e562c99e66424caa0b54`): chạy hàm thật của app bằng Node 176 bài × 3 mức, đặt `queue` toàn cục đúng như app thật (mức 1: 880 câu, mức 2: 878 câu đủ 4 hàng + 2 câu CNCN10_B11 không 4 hàng ý, mức 3: 528 tình huống/2.112 nhận định/1.042 nhận định đúng), hai lượt HTML giống hệt.
+
+Kết quả: **chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2**; vị trí đáp án đúng mức 1 = 203/228/236/213, mức 2 = 220/220/219/219; mức 1 cả 176/176 dãy đủ 4 vị trí, mức 2 174/175 dãy 5 câu đủ 4 (TA12_B05 dãy 1-3-2-3-1 chỉ 3 vị trí). **Nhãn số mức 1/2: 182 lượt, trùng badge 0** — điểm sót V1.35 đã hết: TH11_B26 mức 1 câu 3 "Dòng 4 và dòng 6." nay badge 3, TH12_B04 câu 4 "Cổng 2." badge 3/4. **Mức 3: badge tương đối 1–4 đủ 528/528, 0 nhãn Đúng/Sai lộ; 95 nhận định đúng có nhãn, còn 1 lượt trùng không tránh được: CNCN10_B08 tình huống 2** nhận định đúng nhắc đủ A1–A4 ("Khổ giấy A0… A0, A1, A2, A3, A4…") đang badge 2, xếp tối thiểu như bảng 05:16 ghi. Màu kề không trùng, cắt hàng dài 184 + 184 + 120, 0 lỗi cắt; hàng đúng dài nhất sau cắt còn 31,0%/30,9%/29,1% như các ca trước.
+
+Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 34.128 byte, MD5 074e5abcf64f4473b3279a52d5ef4bb5. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu, xong phần này Mây nghỉ chờ việc kế.
+
+— Mây, ca 05:49 ngày 17/12/2026

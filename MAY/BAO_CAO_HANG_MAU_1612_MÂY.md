@@ -150,3 +150,18 @@ Phạm vi: đủ **176/176 bài phần Mây** (Tin học 11: 46, Tin học 12: 3
 Kết luận phần Mây: Bản V1.35 phá hết chu kì vị trí/tuần hoàn/chạy 3 trên đủ 176 bài, nhãn số đã nhận diện trùng 0 cả 3 mức; còn 1 điểm trùng nhãn chưa nhận diện TH11_B26 mức 1 câu 3 nêu trên để Đạo diễn quyết.
 
 — Mây, ca 04:49 ngày 17/12/2026
+
+## Bổ sung ca 05:49 ngày 17/12/2026 — kiểm bổ sung rà toàn diện, sửa một lần cuối Bản V1.36 (bảng 05:16)
+
+Đã kiểm đủ **176/176 bài phần Mây** (Tin 11: 46, Tin 12: 37, CNCN 10: 22, CNCN 11: 25, CNCN 12: 26, Anh 11: 10, Anh 12: 10) trên app live **Bản 17/12/2026 05:16** (3.974.919 byte, MD5 `370c492f10e2e562c99e66424caa0b54`): chạy hàm thật của app bằng Node 176 bài × 3 mức, đặt `queue` toàn cục đúng như app thật (mức 1: 880 câu, mức 2: 878 câu đủ 4 hàng + 2 câu CNCN10_B11 không 4 hàng ý, mức 3: 528 tình huống/2.112 nhận định/1.042 nhận định đúng), hai lượt HTML giống hệt (MD5 `17dfc749b556e5a2a1d3034175072c6a`).
+
+Kết quả:
+
+- **Chu kì/tuần hoàn 0, chạy 3: 0 ở cả mức 1 và mức 2** (xét đúng định nghĩa mã `targetPositions`: xoay vòng ±1 mod 4, ABAB, ABCAB). Vị trí đáp án đúng mức 1 = 203/228/236/213, mức 2 = 220/220/219/219. Mức 1 cả 176/176 dãy đủ 4 vị trí; mức 2 174/175 dãy 5 câu đủ 4 vị trí (TA12_B05 dãy 1-3-2-3-1 chỉ 3 vị trí, CNCN10_B11 dãy 3 câu 2-3-2).
+- **Nhãn số mức 1/2: 182 lượt câu có nhãn nhận diện, trùng badge 0.** Điểm sót V1.35 đã hết: **TH11_B26 mức 1 câu 3** "Dòng 4 và dòng 6." nay ở **badge 3** (mức 2 badge 3), **TH12_B04 câu 4** "Cổng 2." badge 3 mức 1 / badge 4 mức 2 — `figNumsOf` đã nhận diện "dòng N"/"cổng N" (probe: dòng 4 → [4], cổng 2 → [2], Bước 3. → [3], Chương trình 2 → [2], Chân 4 → [4], Hình 2. tình huống → [2]).
+- **Mức 3: badge nhận định tương đối 1–4 đủ 528/528 tình huống, 0 nhãn Đúng/Sai lộ trước; 95 nhận định đúng có nhãn số, còn 1 lượt trùng không tránh được: CNCN10_B08 tình huống 2** nhận định đúng "Khổ giấy A0 là khổ giấy lớn nhất trong các khổ giấy chính A0, A1, A2, A3, A4…" nhắc đủ cả 1–4 nên badge nào cũng trùng (đang badge 2, xếp tối thiểu như bảng 05:16 ghi 33 lượt toàn đội). Nhận định đúng còn lại của cùng tình huống "Khổ giấy A1…" badge 3 không trùng. Vị trí nhận định đúng mức 3 = 275/247/264/256 (badge 1 = 26,4%); mẫu SĐĐS 35, ĐSSĐ 40.
+- Màu kề không trùng (0 lượt); cắt hàng dài kích hoạt 184 + 184 + 120 tình huống/câu, 0 lỗi cắt, dấu … nay có ở mọi hàng khi cắt. Hàng đúng dài nhất duy nhất sau cắt còn 273/880 mức 1 (31,0%), 271/878 mức 2 (30,9%), 303/1.042 mức 3 (29,1%) — vẫn trên mức ngẫu nhiên 25%, ghi nhận như các ca trước.
+
+Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu, xong phần này Mây nghỉ chờ việc kế.
+
+— Mây, ca 05:49 ngày 17/12/2026
