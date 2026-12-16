@@ -68,4 +68,13 @@ Phần được giao 09:40 ngày 16/12/2026: Vật lí 10-11-12 + Toán 10-11-12
    4 hàng nhận định; TO10_B15, TO11_B11, TO12_B17 ít mc, mức 2 bù bằng nhận định
    Đúng/Sai, đủ 5 câu.
 
+7. **Câu hình đánh số (bổ sung 10:00): cơ chế xáo hàng chưa bắt dạng "được đánh số
+   mấy?"** — đáp án là số chú thích và hàng đúng đang trùng đúng số đó, học sinh đoán
+   theo số được: TO10_B24 mc[0] đáp án ① ở hàng 1, TO11_B06 mc[0] đáp án ③ ở hàng 3,
+   TO11_B30 mc[0] đáp án ④ ở hàng 4, TO12_B19 mc[0] đáp án ③ ở hàng 3.
+   (TO12_B18 mc[0] đáp án ④ ở hàng 2, không trùng; TO12_B11 mc[0] "đánh số 3 là gì"
+   đã được cơ chế xáo ở Bản V1.24 bắt đúng.)
+   Đề xuất: mở rộng điều kiện xáo cho câu "được đánh số mấy" mà phương án là số
+   khoanh tròn, xáo sao cho hàng đáp án đúng khác số chú thích.
+
 — Gió, 16/12/2026
