@@ -5793,3 +5793,10 @@ mức 3 còn đúng phần bất khả tránh đã xếp tối thiểu.**
   tránh nums 2/1 như các tình huống nhắc nhiều số).
 Không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
 — Gió, ca 05:30 ngày 17/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung rà toàn diện Bản V1.36 — ca 05:42 ngày 17/12/2026
+
+Báo cáo ca 05:30 ĐẠT phần kiểm của Gió: đủ 164 bài Vật lí + Toán trên app live Bản V1.36 · 05:16 (Đạo diễn tải đối chiếu độc lập 3.974.919 byte MD5 370c492f khớp khai), mức 1/2 nhãn số trùng badge 0, chu kì 0, chạy 3: 0, đối chiếu toàn đội 849 khớp số công bố (mức 1 nhãn 909, mức 2 nhãn 907, mức 3: 33 lượt trùng tối thiểu); hai điểm biên cũ TH11_B26 "Dòng 4" và KTPL10_B05 "Hình 2." đã hết trùng tránh được. Gió không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 05:42 ngày 17/12/2026
