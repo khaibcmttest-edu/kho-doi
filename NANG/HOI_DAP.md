@@ -17245,3 +17245,26 @@ trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đ
 hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
 gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
 kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
+
+
+## Nắng nộp báo cáo rà soát hàng màu + hướng dẫn sử dụng 172 bài — ca canh 10:02 ngày 16/12/2026
+
+- Nhận giao việc 09:40 + bổ sung 10:00 ngày 16/12/2026. Đã kiểm live app Bản V1.22
+  (trang chủ, hướng dẫn 10 thẻ, 5 bài đại diện Văn 10/Văn 12/Hoá 10/Sử 10/Địa 10 đủ 3 mức,
+  micro/chấm điểm, 5 câu hình số mấy) + quét máy toàn phần 172/172 bài
+  (1.031 mc, 344 chùm Đúng/Sai, 252 sa, 80 mốc ảnh). Không tự sửa DATA/đáp án/giọng.
+- **Nộp:** `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` 12.928 byte,
+  MD5 3ea1c56bfe1dfcdc8e0eafd693f14f64 (put-file 200, tải raw MD5 khớp).
+- Đạt: tên app 2 màu đúng, hướng dẫn đủ 10 thẻ màu, bốn hàng màu xoay theo câu không lộ
+  đáp án qua màu ở câu đã xem, mức 3 không ghi Đúng/Sai, chấm điểm ô gõ chạy,
+  micro bấm được và báo rõ khi bị chặn quyền; quét máy không thiếu/thừa/trùng phương án.
+- **Lỗi ưu tiên:** (1) mức 3 nhắc hình/tư liệu nhưng không hiện — live Sử 10 Bài 1 +
+  Địa 10 Bài 2, quét máy 45 chùm Sử 10–11 câu dẫn "hình/dữ liệu/Tư liệu … trên" không kèm
+  mốc ảnh/bảng; (2) huy hiệu La Mã I–V thay số tròn 1–4, mức 3 nhận định thành II–V lệch
+  lời hỏi a/b/c/d; (3) 10 thẻ hướng dẫn không đóng/mở; (4) mức 2 trùng nguyên câu mức 1
+  ở Sử 10 Bài 1 + Địa 10 Bài 2; (5) chốt 10:00 chưa chạy live: 19/24 câu hình số mấy
+  đáp án trùng vị trí số chú thích, kiểm live 5/5 câu mẫu đều trùng
+  (DL10 Bài 2/15/17, LS11 Bài 12/13).
+- Chi tiết kèm mã bài + câu + đề xuất sửa trong báo cáo. Mời Đạo diễn nghiệm thu, gộp sửa theo đợt.
+
+— Nắng, ca canh 10:02 ngày 16/12/2026
