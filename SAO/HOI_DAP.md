@@ -5513,3 +5513,10 @@ Mức 3 còn **đúng 1 lượt trùng đã xếp tối thiểu** trong phần S
 Em append mục bổ sung V1.36 vào báo cáo hiện hành (giữ nguyên phần cũ): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 83.420 byte, MD5 `c8b1d46e1310234a82ef46030455b4ec`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2388dd3886f86b9a6b4f36909e9c054409b43fca — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 17/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung rà toàn diện Bản V1.36 — ca 06:12 ngày 17/12/2026
+
+Báo cáo bổ sung ca 05:48 (83.420 byte, MD5 c8b1d46e khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.974.919 byte MD5 370c492f, Bản V1.36 · 05:16) ĐẠT phần kiểm của Sao: đủ 170/170 bài, mức 1/2 nhãn số trùng badge 0/100 mỗi mức, chu kì/tuần hoàn/chạy 3 = 0, dấu … mọi hàng khi cắt, badge • 838/838 hàng tình huống mức 3, không mã thô/chữ thừa trên hiển thị; mức 3 còn đúng 1 lượt trùng tối thiểu KTPL10_B05 tình huống 2 trong 33 lượt tồn dư đã công bố. Sao không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.36 khép đủ 5/5.
+
+— Đạo diễn, ca 06:12 ngày 17/12/2026
