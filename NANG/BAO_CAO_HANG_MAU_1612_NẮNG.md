@@ -192,3 +192,40 @@ xáo theo bổ sung 10:23; ghi kèm mã bài LS11_B02 tf để Đạo diễn đ�
 gốc và quyết. Ngoài điểm này không thấy câu nào còn trùng trong phần đã kiểm.
 
 — Nắng bổ sung, ca canh 10:32 ngày 16/12/2026
+
+## Kiểm bổ sung ca 13:02 ngày 16/12/2026 — nhãn số của vật + Ô số N mức 3 trên Bản V1.26
+
+Nhận bổ sung 12:48 (Bảng 12:55): app live **Bản V1.26 · 12:49** mở rộng nhận
+diện nhãn số của vật trong đáp án đúng (Tủ lạnh 1, Bước 3, <h1>, Nhiệm vụ 1,
+Chương trình 1/2, Chân 4, Ống/Bình/Khổ/Đèn/Ô...) và "Ô số N:" ở mức 3, xét
+nhãn riêng từng nhận định đúng; đội kiểm bổ sung trên bản live mới nhất, báo
+lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+**Cách kiểm phần Nắng (172/172 bài: Văn 27, Hoá 60, Sử 45, Địa 10 40):** tải
+app live hai lần cách nhau, MD5 HTML khớp nhau (5ac2593b…), trích đúng hàm
+`figNumsOf` + `shuffleAvoidFig` và DATA trong chính bản live V1.26 để quét
+toàn phần — mức 1/2 theo 5 câu mc đầu mỗi bài như hàng hiển thị, mức 3 theo
+3 tình huống đầu mỗi bài (tf, tf2, mc bù) như `buildQueue`.
+
+**Kết quả: không còn câu nào trùng trong phần Nắng.**
+- Mức 1/2: 83 câu có nhãn số (hình số mấy + nhãn vật trong câu hỏi/đáp án
+  đúng), hàng đáp án đúng trùng số nhãn: **0/83**.
+- Mức 3: 516 tình huống, 25 tình huống có nhãn số ở nhận định đúng, nhận
+  định đúng ở vị trí tương đối trùng số nhãn của chính nó: **0/25**.
+- Điểm còn lại ca 10:32 đã hết: **LS11_B02 tf** (chùm đầu, Hình 2) nay thứ tự
+  nhận định là 1. "Ô số 2: cuối thế kỉ XVIII..." (đúng, vị trí 1/4, khác 2),
+  2. "Theo sơ đồ, quá trình xác lập..." (đúng), 3. "Theo sơ đồ, chủ nghĩa tư
+  bản được xác lập ở Đức và I-ta-li-a ngay từ..." (sai), 4. "Ô số 1: nửa sau
+  thế kỉ XVII..." (đúng, vị trí 4/4, khác 1) — cả hai nhận định "Ô số N:"
+  đều không còn trùng vị trí. LS11_B02 mc[0] (Ô số 1/Hình 2) đáp án đúng
+  "Nửa sau thế kỉ XVII" ở hàng 4, không trùng.
+
+Quét mở rộng ngoài danh sách nhãn của app (số 1–4 sau từ khác trong câu
+hỏi/đáp án đúng/nhận định đúng, kể cả "thứ nhất/thứ hai/thứ ba/thứ tư"):
+chỉ gặp số nội dung (ngôi thứ nhất/thứ ba, chu kì 1/3, số lượng, năm, tỉ lệ)
+trùng vị trí ngẫu nhiên, không phải nhãn của vật/chú thích hình nên không
+báo là lỗi; ghi nhận để Đạo diễn quyết nếu muốn mở rộng thêm dạng "chu kì N"
+(HOA10_B05 mc[2] "Chu kì 1" đáp án đúng hàng 1; HOA10_B07 mc[0] "chu kì 3"
+đáp án đúng hàng 3).
+
+— Nắng bổ sung, ca canh 13:02 ngày 16/12/2026
