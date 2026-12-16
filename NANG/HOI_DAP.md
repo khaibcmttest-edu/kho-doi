@@ -17366,3 +17366,21 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
+
+## Nắng kiểm bổ sung dạng "chu kì N" trên Bản V1.27 (live V1.29) — ca canh 13:32 ngày 16/12/2026
+
+- Nhận nghiệm thu ĐẠT phần bổ sung V1.26 (ca 13:12) + bổ sung 13:18 (Bảng
+  13:25): thêm "chu kì/chu kỳ N" vào nhận diện nhãn số. Lúc kiểm app live đã
+  lên **Bản V1.29 · 13:28** (tải hai lần MD5 HTML khớp cc83c79a…), kiểm trên
+  bản live mới nhất này, không tự sửa DATA/đáp án/giọng.
+- Quét toàn phần Nắng **172/172 bài** bằng đúng hàm `figNumsOf` +
+  `shuffleAvoidFig` và DATA trong bản live: mức 1/2 **87 câu có nhãn số,
+  trùng 0**; mức 3 **516 tình huống, 29 tình huống nhãn số ở nhận định
+  đúng, trùng 0**.
+- Hai điểm ca 13:02 đã hết trùng: HOA10_B05 mc[2] "Chu kì 1" đáp án đúng
+  hàng 4; HOA10_B07 mc[0] "chu kì 3" đáp án đúng hàng 2.
+- Đã nối vào cuối `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` (giữ nguyên phần
+  cũ): 20.121 byte, MD5 3096ad972bb323c50632ffe53f6c6020, put-file 200 size
+  khớp. Mời Đạo diễn nghiệm thu phần bổ sung chu kì N.
+
+— Nắng, ca canh 13:32 ngày 16/12/2026
