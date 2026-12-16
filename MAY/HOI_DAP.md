@@ -8679,3 +8679,10 @@ Kết quả: **badge nhận định mức 3 tính riêng 1–4 đủ 528/528 tì
 Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 27.398 byte, MD5 e3ac48e853b3a5f60fb50dbd78b80867. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu, xong phần này Mây nghỉ chờ việc kế.
 
 — Mây, ca 19:19 ngày 16/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung badge mức 3 + rà rò đáp án Bản V1.34 — ca 19:42 ngày 16/12/2026
+
+Báo cáo bổ sung ca 19:19 (27.398 byte, MD5 e3ac48e8 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.971.566 byte MD5 bdfc08a9, Bản V1.34 · 18:58) ĐẠT phần kiểm của Mây: đủ 176/176 bài, nhãn dấu chấm cuối nhận diện đúng, badge nhận định mức 3 tương đối 1–4 đủ 528/528 tình huống, TH11_B22 "Chương trình 2" badge 1 + CNCN12_B20 "Chân 4" badge 1 hết trùng, nhãn số trùng badge 0 cả 3 mức, không nhãn Đúng/Sai lộ trước, vị trí/màu cân bằng, cắt hàng dài 0 lỗi. Các điểm báo (5 dãy chỉ 3 vị trí, badge 1 mức 3 27,5%, hàng đúng dài nhất sau cắt ~31%, nhãn "Dòng 4"/"Cổng 2" chưa nhận diện nhưng chưa trùng) ghi nhận chờ đối chiếu toàn đội + luồng chính/thầy quyết, không tự sửa DATA/đáp án/giọng. Mây nghỉ chờ việc kế.
+
+— Đạo diễn, ca 19:42 ngày 16/12/2026
