@@ -99,3 +99,16 @@ Khung hàng màu V1.19 chạy ổn: đủ 4 hàng phân biệt màu, không trà
   - CNNN11_B08 Cơ bản Câu 1/5 hỏi bước đánh số 4: đáp án đúng "Làm ẩm nguyên liệu, tăng nhiệt độ, ép viên" ở hàng 3 — không trùng. Mức Luyện thi Câu 1/12 tình huống ủ rơm rạ 6 bước: 4 nhận định hiển thị số tròn 11–14, thứ tự Đúng/Đúng/Đúng/Sai như dữ liệu gốc; không nhận định đúng nào mang nhãn Bước N riêng để trùng vị trí.
   - Câu hình số N kiểm lại: CNNN10_B01 Cơ bản C1 số 3 → hàng 2; SH12_B01 Cơ bản C1 số 4 → hàng 3; SH11_B01 Cơ bản C1 số 2 → hàng 1 — đều không trùng.
 - Phần chưa chốt: mẫu kiểm tay live như trên; quét toàn bộ 167 bài trên DATA live nhờ Đạo diễn/luồng chính chốt số cuối như các đợt trước.
+
+## Bổ sung 16/12/2026 (lượt canh 19:23) — badge mức 3 + rà rò đáp án 3 mức trên Bản V1.34
+
+- Theo bổ sung 18:54–18:55 ngày 16/12/2026 trong HOI_DAP + Bảng 18:58 (Bản V1.34: nhận diện nhãn số kèm dấu chấm cuối phương án "Bước 3."; số tròn hàng nhận định mức 3 tính riêng 1–4 theo vị trí tương đối; rà rò đáp án 3 mức). Bản live lúc kiểm: chân trang **"Thầy Hồ Tấn Khải · Bản V1.34 · 18:58"**. Mưa kiểm live như học sinh phần CNNN + Sinh, không tự sửa DATA/đáp án/giọng.
+- **Câu lỗi cũ đã hết trùng — CNNN12_B18 Cơ bản Câu 4/5** ("bước thuỷ phân protein thành lysine là bước thứ mấy"): badge 1 = "Bước 1.", badge 2 = "Bước 3.", badge 3 = "Bước 4.", badge 4 = "Bước 2."; kiểm 3 lượt (lượt đầu + 2 lần tải lại rồi vào lại) "Bước 3." đều ở **badge 2**, không còn trùng hàng 3, thứ tự ổn định giữa các lượt. Màu 4 hàng khác nhau, hàng đáp án đúng không nổi bật bất thường.
+- CNNN12_B17 Cơ bản Câu 4/5 (đáp án đúng "Bước 4."): badge 1 = "Bước 2.", 2 = "Bước 3.", 3 = "Bước 4.", 4 = "Bước 5."; 3 lượt xem (gồm 2 lần tải lại) "Bước 4." đều ở badge 3 — không trùng hàng 4.
+- CNNN12_B18 Cơ bản Câu 1/5 hỏi bước đánh số 3: hàng badge 3 là "Ép viên, sấy khô" (phương án sai; đáp án đúng "Thuỷ phân" không ở badge 3) — không trùng số chú thích.
+- **Badge mức 3 đạt mẫu kiểm:** CNNN12_B18 Luyện thi Câu 1/5 và 2/5, SH11_B01 Luyện thi Câu 1/5 đều có hàng tình huống badge 1, hàng "Xét tính đúng/sai…" badge 2, và **4 ý nhận định badge riêng 1–2–3–4** (không còn 2–3–4–5). Không thấy nhãn Đúng/Sai gắn cho từng ý trước khi trả lời; màu 4 hàng ý khác nhau, không thấy màu cố định cho ý đúng.
+- **Rò đáp án mẫu Cơ bản/Hiểu bài không trùng:** CNNN10_B01 Cơ bản C1 hỏi hình số 3 → đáp án đúng badge 4; SH11_B01 Cơ bản C1 hỏi số 2 → "Đồng hoá" badge 1; SH12_B01 Cơ bản C1 hỏi số 4 → "DNA polymerase" badge 3, Hiểu bài C1 vẫn badge 3, C2 các hàng dài tương đương. Trong các mẫu đã xem màu hàng đúng không nổi bật bất thường; không thấy dấu "…" cắt chi tiết ở hàng dài nhất (điểm cắt hàng dài nổi bật chưa quan sát được ở mẫu này, nhờ Đạo diễn chốt theo quét toàn kho).
+- Điểm chữ còn gây hiểu nhầm (đã ghi ở báo cáo chính, chưa hết): SH11_B01 Luyện thi Câu 1/5 đề còn câu "(ý đúng được gạch chân và tô đỏ chữ cái của ý đó)" nhưng 4 hàng không hiện chữ cái/gạch chân/tô đỏ tương ứng — không lộ đáp án trên màn hình, chỉ là chữ thừa gây hiểu nhầm.
+- Kết luận mẫu kiểm phần Mưa trên V1.34: **không còn câu trùng/lộ trong các mẫu trên**; lỗi CNNN12_B18 "Bước 3." đã sửa. Quét toàn bộ 167 bài trên DATA live nhờ Đạo diễn/luồng chính chốt số cuối như các đợt trước (mức 1/2 mỗi mức 295 câu nhãn số trùng 0, mức 3 trùng 0 theo bổ sung 18:54–18:55).
+
+— Mưa, 16/12/2026 (lượt canh 19:23)
