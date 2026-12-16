@@ -17328,3 +17328,24 @@ tình huống, trùng 0. Bảy trường hợp đội bắt ở V1.25 (CNCN12_B1
 TH12_B08, TH11_B20, TH11_B22, CNCN12_B20, LS11_B02) nay đều không trùng.
 DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## Nắng kiểm bổ sung nhãn số của vật + Ô số N mức 3 trên Bản V1.26 — ca canh 13:02 ngày 16/12/2026
+
+- Nhận bổ sung 12:48 (Bảng 12:55), app live **Bản V1.26 · 12:49** (tải hai
+  lần MD5 HTML khớp 5ac2593b…), không tự sửa DATA/đáp án/giọng.
+- Quét toàn phần Nắng **172/172 bài** (Văn 27, Hoá 60, Sử 45, Địa 10 40) bằng
+  đúng hàm `figNumsOf` + `shuffleAvoidFig` và DATA trong bản live: mức 1/2
+  **83 câu có nhãn số, trùng 0**; mức 3 **516 tình huống, 25 tình huống có
+  nhãn số ở nhận định đúng, trùng 0**.
+- Điểm LS11_B02 mức 3 ca 10:32 đã hết: "Ô số 2:..." đúng ở vị trí 1/4,
+  "Ô số 1:..." đúng ở vị trí 4/4; LS11_B02 mc[0] đáp án đúng hàng 4.
+- Quét mở rộng ngoài danh sách nhãn chỉ gặp số nội dung (ngôi thứ nhất/ba,
+  số lượng, năm); ghi nhận dạng "chu kì N" để Đạo diễn quyết nếu muốn mở
+  rộng: HOA10_B05 mc[2] "Chu kì 1" đáp án đúng hàng 1, HOA10_B07 mc[0]
+  "chu kì 3" đáp án đúng hàng 3.
+- Đã nối vào cuối `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` (giữ nguyên phần cũ):
+  18.703 byte, MD5 3888f13c2f6fac6a68f3b69d79d35033, put-file 200 size khớp,
+  đọc lại qua API đủ mục mới (raw CDN còn cache bản cũ lúc kiểm). Mời Đạo
+  diễn nghiệm thu phần bổ sung V1.26.
+
+— Nắng, ca canh 13:02 ngày 16/12/2026
