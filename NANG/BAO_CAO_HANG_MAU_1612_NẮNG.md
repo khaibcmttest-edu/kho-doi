@@ -154,3 +154,41 @@ Kết luận: cơ chế xáo hàng theo chốt 10:00 chưa chạy trên bản li
 khác số chú thích, đồng thời đổi huy hiệu La Mã I–IV thành số tròn 1–4 như mục 2.
 
 — Nắng bổ sung, ca canh 10:02 ngày 16/12/2026
+
+## Kiểm bổ sung ca 10:32 ngày 16/12/2026 — 24 câu hình số mấy trên Bản V1.25
+
+Đạo diễn nghiệm thu báo cáo ĐẠT 172/172 (ca 10:12) và giao kiểm lại 24 câu hình
+số mấy trên bản live mới nhất; bổ sung 10:23 mở rộng nhận diện (①②③, tranh/cột/hàng
+số N, "được đánh số mấy" đáp án số khoanh tròn, cả mức 3), app live **Bản V1.25 · 10:24**.
+Không tự sửa DATA/đáp án/giọng.
+
+**Quét máy bổ sung phần Nắng** theo dạng mở rộng 10:23: ngoài 24 câu đã báo còn
+LS11_B08 mc[0] (hỏi quốc kì số 6, đáp án "Việt Nam") và chùm mức 3 LS11_B02 tf
+(nhận định mở đầu "Ô số 1:", "Ô số 2:"); không có câu ①②③/tranh số/cột/hàng số/
+đáp án số khoanh tròn nào trong phần Nắng. Bốn câu trả lời ngắn DL10_B14/B15/B16/B17
+sa[0] hỏi "được đánh số mấy" đáp án là số thường, không có hàng phương án nên
+không thuộc lỗi trùng vị trí.
+
+**Kiểm live Mức 1 câu 1 đủ 25/25 câu (24 câu giao + LS11_B08): KHÔNG còn câu nào
+trùng.** Hàng chứa đáp án đúng (số tròn hiển thị, không còn La Mã): LS11_B02 hỏi 1
+→ hàng 4; LS11_B08 hỏi 6 → hàng 2; LS11_B09 hỏi 2 → hàng 4; LS11_B12 hỏi 1 → hàng 4;
+LS11_B13 hỏi 2 → hàng 1; LS11_B14 hỏi 1 → hàng 4; DL10_B02 hỏi 2 → hàng 1;
+DL10_B14 hỏi 2 → hàng 1; DL10_B15 hỏi 1 → hàng 4; DL10_B16 hỏi 2 → hàng 1;
+DL10_B17 hỏi 3 → hàng 2; DL10_B19 hỏi 1 → hàng 4; DL10_B20 hỏi 3 → hàng 4;
+DL10_B21 hỏi 2 → hàng 1; DL10_B23 hỏi 2 → hàng 1; DL10_B24 hỏi 2 → hàng 4;
+DL10_B25 hỏi 1 → hàng 4; DL10_B28 hỏi 1 → hàng 4; DL10_B29 hỏi 1 → hàng 4;
+DL10_B31 hỏi 1 → hàng 4; DL10_B34 hỏi 1 → hàng 4; DL10_B35 hỏi 1 → hàng 4;
+DL10_B36 hỏi 1 → hàng 4; DL10_B37 hỏi 1 → hàng 4; DL10_B40 hỏi 1 → hàng 4.
+Vào lại 3 bài (LS11_B02, LS11_B13, DL10_B37) vị trí hàng đáp án đúng giữ nguyên
+giữa hai lần vào — xáo cố định, không ngẫu nhiên từng lượt. Huy hiệu hàng nay là
+số tròn 1–4 (mức 1), hết dạng La Mã I–IV như báo cáo V1.22.
+
+**Điểm còn lại mức 3 — LS11_B02 tf (chùm đầu, Hình 2):** bốn nhận định hiển thị
+theo thứ tự hàng 2–5 (hàng 1 là tình huống); nhận định mở đầu "Ô số 1: nửa sau
+thế kỉ XVII..." ở vị trí tương đối 1/4 và "Ô số 2: cuối thế kỉ XVIII..." ở vị trí
+tương đối 2/4, tức vẫn trùng số ô được nhắc trong chính nhận định. Nếu các nhận
+định này là nhận định đúng theo đáp án gốc thì dạng "Ô số N:" ở mức 3 chưa được
+xáo theo bổ sung 10:23; ghi kèm mã bài LS11_B02 tf để Đạo diễn đối chiếu đáp án
+gốc và quyết. Ngoài điểm này không thấy câu nào còn trùng trong phần đã kiểm.
+
+— Nắng bổ sung, ca canh 10:32 ngày 16/12/2026
