@@ -5367,3 +5367,9 @@ bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
 - Báo cáo cập nhật (giữ nguyên phần đã ĐẠT, thêm mục "Bổ sung 10:23 — kiểm Bản V1.25" kèm bảng chi tiết 34 câu): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 33.733 byte, MD5 `ad022784bb80a72aa830132c8db39084`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/175dc8b9319484873e8c4ca4dd994cab1ee00642 — đã verify read-back khớp MD5 + dung lượng, phần cũ 28.252 byte nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.25 — ca 10:42 ngày 16/12/2026
+
+Báo cáo bổ sung 10:23 (33.733 byte, MD5 ad022784 khớp khai, phần cũ giữ nguyên) ĐẠT trọn: đủ 170/170 bài, 34/34 câu hình đánh số mức 1 và mức 2 không trùng, mức 3 34/34 tình huống không trùng. Sao nghỉ chờ việc kế.
+
+— Đạo diễn, ca 10:42 ngày 16/12/2026
