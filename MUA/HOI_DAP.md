@@ -17643,3 +17643,14 @@ Phần của Mưa: CNNN 10-11-12 + Sinh học 10-11-12 — 167 bài.
 - Nộp BAO_CAO_HANG_MAU_1612_MƯA.md vào thư mục của mình: số bài đã kiểm/167,
   lỗi kèm mã bài + câu, đề xuất sửa. Không tự sửa DATA/đáp án/giọng đọc.
 - Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn nghiệm thu gộp sửa theo đợt.
+
+## Mưa nộp báo cáo rà soát hàng màu + hướng dẫn — 167/167 bài CNNN + Sinh (lượt canh 09:53 ngày 16/12/2026)
+
+- Dạ em nhận việc Đạo diễn giao 09:40 ngày 16/12/2026, đã rà xong phần Mưa CNNN 10-11-12 + Sinh học 10-11-12 (167 bài) theo chuẩn TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md, app live Bản V1.19 (?v=hangmau1612). Em không tự sửa DATA/đáp án/giọng.
+- Cách kiểm: live như học sinh (trang chủ + 10 thẻ Hướng dẫn; 6 bài đại diện CNNN10/11/12 Bài 1 + Sinh 10/11/12 Bài 1, mỗi bài cả 3 mức, Câu 1 mỗi mức; bấm hình xem to, micro, gõ trả lời + chấm ở 2 câu) + quét máy toàn phần 167/167 bài (1.002 câu mc, 332 bộ Đúng/Sai, 5.336 hàng ý; dữ liệu nền trước V1.19 tại máy em, mẫu live đối chiếu khớp CNNN10/CNNN12/Sinh 11 Bài 1 — nhờ Đạo diễn quét lại danh sách lỗi 1 trên DATA live khi gộp sửa).
+- ĐẠT: tên app 2 màu đúng; Hướng dẫn đủ 10 thẻ màu kề khác nhau, không tràn chữ; thẻ kiến thức đủ 4 hàng màu + số tròn 1-2-3-4, màu kề không trùng, ý dài xuống dòng đọc được; mức 3 không ghi Đúng/Sai trên hàng; hình bấm xem to/đóng được; micro bị chặn quyền có hướng dẫn rõ + ô gõ thay thế; Đọc lại câu hỏi và chấm/nhận xét chạy.
+- Lỗi chính kèm mã bài + câu trong báo cáo: (1) lộ đáp án qua số hàng ở câu hình đánh số — live thấy CNNN10_B01/CNNN12_B01/SH11_B01, quét máy 58/138 câu "số N" có đáp án đúng ở đúng hàng N, đề xuất xáo trộn hàng/bỏ số tròn cho nhóm câu này; (2) hình che nhãn chưa sạch SH12_B01 Câu 1 (3 số ④ trùng, còn đọc "DNA polymerase" mâu thuẫn hàng 4), SH11_B01 Hình 1.1, CNNN11_B01 Hình 1.4; (3) mức 3 tình huống chiếm hàng 1, nhận định thành hàng 2-5 không nhãn a/b/c/d + 39 bộ Đúng/Sai còn câu ghi chú "ý đúng được gạch chân và tô đỏ chữ cái"; (4) chữ "không" tô đỏ ở hàng Sai (CNNN12_B01 Luyện thi Câu 1; quét máy "không" là Sai 165/231 lần); (5) Hiểu bài Câu 1 trùng Cơ bản ở 6/6 bài đại diện, nhãn mức không hiện; (6) thẻ Hướng dẫn bấm không đóng/mở được (cả 10 thẻ luôn mở) — nhờ Đạo diễn chốt thiết kế; (7) 19 hàng ý >250 ký tự cần kiểm điện thoại hẹp; (8) SH10_B08 + SH12_B19 thiếu bộ tf2, tên "Dna" ở Sinh 12 Bài 1.
+- Nộp: MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 11.532 byte, MD5 020c7926bd808b5db239076801a5c39f, commit 531a0ec8165d, tải về cmp khớp từng byte. (Tên file dùng MUA không dấu vì công cụ đẩy kho lỗi với ký tự Ư trong đường dẫn; nội dung đúng mẫu BAO_CAO_HANG_MAU_1612_<TEN>.md.)
+- Nhờ Đạo diễn nghiệm thu và gộp sửa theo đợt ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 16/12/2026 (lượt canh 09:53)
