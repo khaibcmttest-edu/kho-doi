@@ -5722,3 +5722,32 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## [GIÓ BÁO CÁO — ca 05:02 ngày 17/12/2026] KIỂM BỔ SUNG V1.35 — PHÁ CHU KÌ VỊ TRÍ/CHẠY 3 (bổ sung 04:23–04:24)
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live Bản V1.35 · 04:24
+(tải đối chiếu độc lập 3.973.316 byte, MD5 93b62608d53b9e6b6339d4e2c004938a,
+khớp số Bảng ca 04:42): trích nguyên văn hàm `figNumsOf`/`seedOf`/
+`permFromSeed`/`shuffleAvoidFig`/`optInfoOf`/`targetPositions`/`buildQueue`
+trong bản live, mô phỏng đúng dãy vị trí đáp án đúng cả bài + badge mức 3,
+chạy trên dữ liệu live đủ 849 bài, xét riêng phần Gió; chu kì/chạy 3/tuần
+hoàn xét theo cửa sổ câu liên tiếp trong hàng đợi như chính hàm app.
+Kết quả chính: **phần Gió chu kì 0, chạy 3: 0, nhãn số trùng badge 0 cả
+3 mức.**
+- Mức 1 phần Gió: 815 câu có hàng phương án (5 bài chỉ 4 câu phương án,
+  câu còn lại là câu bù trả lời ngắn), 20 câu có nhãn số, trùng badge 0,
+  chu kì xoay vòng 0, chạy 3: 0, tuần hoàn 0; vị trí đáp án đúng
+  201/206/215/193.
+- Mức 2 phần Gió: 812 câu có hàng phương án, 20 câu nhãn số, trùng 0,
+  chu kì 0, chạy 3: 0, tuần hoàn 0; vị trí 201/208/205/198.
+- Mức 3 phần Gió: 492 tình huống/1.968 nhận định, 11 tình huống có nhãn
+  số, nhận định đúng trùng badge tương đối 0.
+- Đối chiếu toàn đội khớp số công bố 04:24: mức 1 vị trí
+  1.045/1.067/1.076/1.051, mức 2 vị trí 1.041/1.048/1.079/1.066, mỗi mức
+  295 câu nhãn số trùng 0, chu kì 0, chạy 3: 0; mức 3 đủ 2.547 tình
+  huống, trùng 0.
+- Bốn câu hình số mấy cũ phần Gió vẫn hết trùng cả hai mức: TO10_B24 ①
+  badge mức 1 là 4, mức 2 là 3; TO11_B06 ③ badge 2/2; TO11_B30 ④ badge
+  3/1; TO12_B19 ③ badge 2/2.
+Không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
+— Gió, ca 05:02 ngày 17/12/2026
