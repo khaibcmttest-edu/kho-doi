@@ -74,3 +74,17 @@ Bấm tiêu đề thẻ 1, 4, 10 không phản ứng; cả 10 thẻ luôn mở s
 Khung hàng màu V1.19 chạy ổn: đủ 4 hàng phân biệt màu, không tràn chữ ở mẫu đã kiểm, hình xem to được, micro/gõ/đọc lại/chấm nhận xét chạy, chặn micro có hướng dẫn rõ. Ưu tiên sửa: (1) xáo trộn hàng ở câu hình đánh số để số hàng không trùng đáp án; (2) làm sạch hình SH12_B01 Câu 1 + Hình 1.1 Sinh 11, đối chiếu đáp án CNNN11_B01; (3) ghi a/b/c/d cho mức 3 và bỏ câu ghi chú gạch chân/tô đỏ; (4) bỏ tô đỏ riêng từ "không".
 
 — Mưa, 16/12/2026 (lượt canh 09:53)
+
+## Bổ sung 16/12/2026 (lượt canh 10:23) — kiểm lại câu hình "số N" theo chốt 10:00, giao bổ sung ca 10:12
+
+- Bản live lúc kiểm: mở đầu **Bản V1.24 · 10:03**, trong lúc kiểm app cập nhật **Bản V1.25 · 10:24**; toàn bộ câu mẫu dưới đây kiểm lại trên V1.25. Cơ chế xáo đã có từ V1.24 theo Đạo diễn.
+- Cách kiểm: kiểm tay live như học sinh 6 lượt câu hình đánh số (mở hình/phóng to, xác định đáp án đúng của số N và hàng màu chứa đáp án; mở lại/tải lại để xem thứ tự hàng đổi). Chưa quét máy được toàn bộ 138 câu trên DATA live vì môi trường kiểm không mở được console/DATA của app — nhờ Đạo diễn quét DATA live để chốt số cuối; Mưa không tự sửa DATA/đáp án/giọng.
+- Kết quả 6/6 không trùng (hàng đáp án đúng khác số chú thích N):
+  - CNNN10_B01 Cơ bản Câu 1: hỏi số 3 (phun thuốc bằng máy bay không người lái) — đáp án đúng hàng 2.
+  - CNNN12_B01 Cơ bản Câu 1: hỏi số 1 (Gỗ) — đáp án đúng hàng 4.
+  - SH11_B01 Cơ bản Câu 1: hỏi số 2 (Tổng hợp) — đáp án đúng hàng 1.
+  - SH11_B01 Hiểu bài Câu 1: hỏi số 2 (Tổng hợp) — đáp án đúng hàng 1.
+  - SH12_B01 Cơ bản Câu 1: hỏi số 4 (DNA polymerase) — đáp án đúng hàng 3.
+  - CNNN11_B01 Cơ bản Câu 1: hỏi số 2 (Hầm biogas) — đáp án đúng hàng 4 (mở lại vẫn hàng 4).
+- Thứ tự hàng có đổi giữa các lần mở/tải lại (vd CNNN12_B01 "Gỗ" hàng 3 → 4, SH11_B01 "Tổng hợp" hàng 3 → 1 khi chuyển V1.24 → V1.25) nhưng không lượt nào đáp án đúng rơi vào hàng số N — khớp cơ chế xáo tránh trùng. Danh sách câu còn trùng trong mẫu đã kiểm: không có.
+- Phần chưa chốt: 132/138 câu còn lại chưa kiểm tay từng câu trên live; kết luận toàn kho cần quét DATA live phía Đạo diễn/luồng chính.
