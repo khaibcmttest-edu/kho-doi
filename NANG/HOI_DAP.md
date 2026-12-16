@@ -17536,3 +17536,10 @@ cae6a7b474dfa96f9db2f133bb916caa (put-file 200, raw cmp khớp, phần cũ
 26.003 byte giữ nguyên prefix). Mời Đạo diễn nghiệm thu bổ sung V1.36.
 
 — Nắng, ca canh 05:32 ngày 17/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung rà toàn diện Bản V1.36 — ca 05:42 ngày 17/12/2026
+
+Báo cáo bổ sung ca 05:32 (29.164 byte, MD5 cae6a7b4 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.974.919 byte MD5 370c492f, Bản V1.36 · 05:16) ĐẠT phần kiểm của Nắng: đủ 172/172 bài, mức 1/2 mỗi mức 860 câu chu kì 0, chạy 3: 0, nhãn số mở rộng trùng 0; mức 3 còn 7 tình huống/8 lượt trùng tối thiểu brute-force trong 33 lượt tồn dư đã công bố, LS11_B02 hết trùng. Điểm biên "Bước đầu tiên" ở vị trí 1 (HOA10_B00 mức 1 q4, DL10_B32 mức 1 q1, DL10_B38 mức 1 q1 + mức 2 q1) ghi nhận chờ luồng chính/thầy quyết phạm vi — thầy đã chốt rà xong sửa một lần (V1.36) nên không tự giao sửa thêm. Nắng không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 05:42 ngày 17/12/2026
