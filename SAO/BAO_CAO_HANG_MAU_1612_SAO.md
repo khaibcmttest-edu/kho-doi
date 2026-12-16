@@ -498,3 +498,104 @@ Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức 
 - Kết luận phần Sao: Bản V1.34 đạt hai điểm sửa 18:54–18:55 trên đủ 170 bài (nhãn dấu chấm cuối nhận diện đúng, badge mức 3 tương đối 1–4, trùng 0 cả 3 mức, không nhãn Đúng/Sai lộ, hàng dài cắt đúng), kèm 3 điểm báo ở trên (DL11_B31 mức 2 chạy 3; KTPL10_B05 mức 3 tình huống 2 "Hình 2." badge 2; lệch hoán vị `permFromSeed`) để Đạo Diễn quyết. Sao không tự sửa DATA/đáp án/giọng đọc.
 
 — Sao, bổ sung 18:54–18:55 ngày 16/12/2026
+
+---
+
+## Bổ sung 04:23–04:24 ngày 17/12/2026 — phá chu kì vị trí/chạy 3 còn sót (Bản V1.35)
+
+- Phạm vi: đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10). App live tải tươi **Bản V1.35 · 04:24, BUILD 17/12/2026 04:24** (3.973.316 byte, MD5 `93b62608d53b9e6b6339d4e2c004938a`, https://khaibcmt.github.io/gia-su-ai-do-bai/); DATA giải mã từ chính bản live (849 bài) giống hệt DATA bản V1.34, đúng ghi chú DATA/đáp án/giọng/logo không đổi. Hàm mới trong bản live: `optInfoOf` + `targetPositions` chọn dãy vị trí đáp án đúng cho cả 5 câu cùng lúc, xét luôn nhãn số phải né từng câu (thay `targetPosAt` của V1.34; `targetPosOf`/`renderKnowledge` sửa theo, `figNumsOf`/`buildQueue`/`shuffleAvoidFig`/`permFromSeed` giống hệt V1.34). Em chạy hàm thật của bản live bằng Node (gán `queue` như app khi vào bài) cho 170 bài × 3 mức (mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), hai lượt cho kết quả giống hệt từng hàng (hạt giống ổn định), kèm quét độc lập toàn bộ mc/tf/tf2/sa (6.934 đoạn). Em kiểm máy, không tự nhận kiểm mắt/nghe; không tự sửa DATA/đáp án/giọng đọc.
+- Chu kì/chạy 3/cân bằng mức 1–2 (849/850 câu mỗi mức có hàng phương án; câu còn lại DL11_B28 câu 5 không có hàng phương án): **chu kì xoay vòng 0, tuần hoàn chu kì 2 và chu kì 3 đều 0, chạy 3 liên tiếp 0 ở cả hai mức** (0/170 bài mỗi mức). Dãy cũ còn sót đã hết: **DL11_B31 mức 2 dãy badge đáp án đúng nay là 2-4-1-3-2** (V1.34 là 2-2-2-3-4), mức 1 là 4-2-1-2-3. Cân bằng từng bài: 169/170 bài mẫu đếm vị trí (2,1,1,1), 1 bài (DL11_B28, 4 câu có hàng phương án) mẫu (1,1,1,1); không bài nào thiếu vị trí (V1.34 mỗi mức có 4 bài thiếu một vị trí). Badge đáp án đúng thực tế khớp dãy `targetPositions` chọn ở 849/849 câu mỗi mức, không câu nào phải né dự phòng trong `renderKnowledge`. Phân bố toàn phần Sao: mức 1 vị trí 1/2/3/4 = 218/224/203/204, mức 2 = 208/210/215/216. Dãy mức 1 và mức 2 của cùng bài chỉ giống nhau ở 1/170 bài (TH10_B33, dãy 1-4-2-3-3 — trùng ngẫu nhiên theo hạt giống, không chu kì/chạy 3), em ghi nhận để Đạo Diễn biết.
+- Trùng nhãn số/badge: mức 1 và mức 2 mỗi mức **41 câu có nhãn số, hàng đáp án đúng không trùng badge 41/41, còn trùng 0** (gồm DL11_B05 câu 1 "mục 4." nay badge 2 ở cả hai mức). Mức 3: **37 tình huống có nhận định đúng mang nhãn số, vị trí tương đối không trùng 37/37, còn trùng 0**; badge hàng nhận định tương đối **1–2–3–4 đủ 510/510 tình huống**, thứ tự chữ các nhận định giữ nguyên giữa 4 câu a–d của cùng tình huống (màu hàng vẫn đổi giữa a–d ở 510/510 như V1.34). Quét độc lập 6.934 đoạn: "Bước N."/"Chương trình N"/"Chân N"/"chu kì N"/"Ô số N:"/nhãn tiếng Anh + số đều 0 trong phần Sao, không hồi quy nhãn cũ. Thăm dò hàm thật: `figNumsOf("…","Bước 3.")=[3]`, `Chương trình 2→[2]`, `Chân 4→[4]`, `chu kì 1→[1]`, `Ô số 2:→[2]`, `đánh số ②→[2]`.
+- Mức 3 không hồi quy: **không hàng nào lộ nhãn "Đúng."/"Sai." trước** (0/510 tình huống, HTML thẻ kiến thức không mang thuộc tính Đúng/Sai); vị trí tương đối của 990 nhận định đúng = 277/217/253/243, giống hệt V1.34 (cơ chế mức 3 không đổi ở bản này); 15/16 mẫu Đúng/Sai theo vị trí đều xuất hiện (chỉ thiếu mẫu Sai cả 4). Hàng dài: cơ chế cắt chi tiết thừa kích hoạt 125 câu mức 1, 125 câu mức 2, 78 tình huống mức 3, **cắt đúng 0 lỗi**; đáp án đúng là hàng dài nhất duy nhất ở 222/849 câu (26,1%) mỗi mức 1–2 và nhận định đúng dài nhất ở 247/990 (25,0%) mức 3 — quanh mức ngẫu nhiên 25%. Màu hàng đáp án đúng mức 1 theo c0–c7 = 97/118/107/116/92/105/127/87, mức 2 = 107/111/113/102/117/119/106/74 (c7 thấp hơn các màu khác ở cả hai mức, như ghi nhận ở V1.34); mức 3 màu nhận định đúng và sai phân bố tương tự nhau, không màu nào chỉ dành cho Đúng.
+- Một điểm biên còn lại như V1.34, em báo mã bài + câu để Đạo Diễn quyết, không tự sửa: **KTPL10_B05 mức 3 tình huống 2 "Căn cứ Hình 2. Thu, chi ngân sách nhà nước quý I/2026…" có nhận định đúng "Chi thường xuyên là khoản chi lớn nhất trong tổng chi với 71,1%." ở badge 2**. `figNumsOf` nhánh mức 3 (`skipQLabel`) hiện không nhận "Hình N."/"Bảng N." trong tình huống (thăm dò hàm thật: mức 3 `figNumsOf("Căn cứ Hình 2.…","Nhận định đúng",true)=[]`, trong khi nhánh mức 1/2 nhận `[2]`). Quét độc lập riêng dạng "Hình/Bảng N" đứng độc lập trong tình huống mức 3 của phần Sao: chỉ 2 tình huống có dạng này (DL11_B02 tình huống 2 "Hình 2" nhận định đúng badge 1, không trùng; KTPL10_B05 tình huống 2 trên là trường hợp trùng duy nhất). Nếu Đạo Diễn tính tham chiếu Hình/Bảng trong tình huống mức 3 thuộc phạm vi trùng badge thì đây là lỗi còn sót duy nhất của phần Sao ở V1.35; theo định nghĩa nhãn số hiện hành của app thì trùng vẫn là 0 cả 3 mức. Điểm lệch hoán vị `permFromSeed` em đã báo ở V1.34 không đổi ở bản này (hàm giống hệt V1.34).
+- Chi tiết mức 1–2 (số nhãn; badge hàng đáp án đúng):
+
+| Mã bài + câu | Số nhãn | Badge mức 1 | Badge mức 2 |
+|---|---:|---:|---:|
+| DL11_B02 câu 1 | 2 | 1 | 4 |
+| DL11_B05 câu 1 | 4 | 2 | 2 |
+| DL11_B06 câu 1 | 1 | 4 | 2 |
+| DL11_B07 câu 1 | 2 | 3 | 1 |
+| DL11_B09 câu 1 | 1 | 4 | 3 |
+| DL11_B11 câu 1 | 1 | 3 | 3 |
+| DL11_B12 câu 1 | 2 | 3 | 3 |
+| DL11_B13 câu 1 | 3 | 1 | 1 |
+| DL11_B15 câu 1 | 1 | 4 | 2 |
+| DL11_B16 câu 1 | 1 | 3 | 3 |
+| DL11_B18 câu 1 | 1 | 2 | 3 |
+| DL11_B19 câu 1 | 2 | 4 | 4 |
+| DL11_B20 câu 1 | 2 | 4 | 4 |
+| DL11_B21 câu 1 | 1 | 2 | 4 |
+| DL11_B23 câu 1 | 1 | 2 | 4 |
+| DL11_B24 câu 1 | 1 | 3 | 2 |
+| DL11_B25 câu 5 | 2 | 3 | 1 |
+| DL11_B26 câu 1 | 1 | 4 | 2 |
+| DL11_B27 câu 1 | 1 | 4 | 2 |
+| DL11_B29 câu 1 | 1 | 2 | 2 |
+| DL11_B30 câu 1 | 1 | 2 | 3 |
+| DL11_B31 câu 1 | 1 | 4 | 2 |
+| DL12_B19 câu 5 | 3 | 2 | 1 |
+| KTPL10_B01 câu 1 | 2,3 | 1 | 4 |
+| KTPL10_B02 câu 1 | 2 | 4 | 3 |
+| KTPL10_B03 câu 1 | 2 | 1 | 1 |
+| KTPL10_B10 câu 1 | 3 | 2 | 4 |
+| KTPL10_B12 câu 1 | 1 | 4 | 2 |
+| KTPL10_B19 câu 1 | 2 | 4 | 1 |
+| KTPL10_B21 câu 1 | 2 | 1 | 3 |
+| KTPL10_B23 câu 1 | 2 | 3 | 1 |
+| KTPL11_B03 câu 1 | 3 | 1 | 1 |
+| KTPL11_B17 câu 1 | 1 | 4 | 3 |
+| KTPL12_B01 câu 1 | 2 | 4 | 3 |
+| KTPL12_B02 câu 1 | 3 | 4 | 2 |
+| KTPL12_B03 câu 1 | 3 | 1 | 1 |
+| KTPL12_B04 câu 1 | 2 | 4 | 4 |
+| KTPL12_B06 câu 1 | 3 | 1 | 2 |
+| TH10_B20 câu 1 | 1 | 2 | 2 |
+| TH10_B20 câu 2 | 2 | 1 | 3 |
+| TH10_B20 câu 5 | 1 | 4 | 2 |
+
+- Chi tiết mức 3 (số nhãn của nhận định đúng; badge tương đối 1–4 của nhận định đúng):
+
+| Mã bài + tình huống | Số nhãn | Badge tương đối |
+|---|---:|---:|
+| DL11_B06 tình huống 2 | 1 | 2 |
+| DL11_B07 tình huống 2 | 2 | 1 |
+| DL11_B09 tình huống 2 | 1 | 4 |
+| DL11_B11 tình huống 2 | 1 | 4 |
+| DL11_B12 tình huống 2 | 2 | 3 |
+| DL11_B13 tình huống 3 | 3 | 1 |
+| DL11_B15 tình huống 2 | 1 | 4 |
+| DL11_B16 tình huống 2 | 1 | 2 |
+| DL11_B18 tình huống 2 | 1 | 2 |
+| DL11_B19 tình huống 2 | 2 | 4 |
+| DL11_B20 tình huống 2 | 2 | 3 |
+| DL11_B21 tình huống 2 | 1 | 3 |
+| DL11_B23 tình huống 2 | 1 | 4 |
+| DL11_B24 tình huống 2 | 1 | 2 |
+| DL11_B26 tình huống 2 | 1 | 3 |
+| DL11_B27 tình huống 2 | 1 | 4 |
+| DL11_B29 tình huống 1 | 2 | 3 |
+| DL11_B29 tình huống 2 | 1 | 3 |
+| DL11_B30 tình huống 2 | 1 | 4 |
+| DL11_B31 tình huống 2 | 1 | 2 |
+| KTPL10_B01 tình huống 3 | 2 | 1 |
+| KTPL10_B02 tình huống 3 | 2 | 3 |
+| KTPL10_B03 tình huống 3 | 2 | 4 |
+| KTPL10_B10 tình huống 3 | 3 | 1 |
+| KTPL10_B12 tình huống 3 | 1 | 3 |
+| KTPL10_B19 tình huống 3 | 2 | 4 |
+| KTPL10_B21 tình huống 3 | 2 | 4 |
+| KTPL10_B23 tình huống 3 | 2 | 1 |
+| KTPL11_B03 tình huống 3 | 3 | 1 |
+| KTPL11_B17 tình huống 3 | 1 | 2 |
+| KTPL12_B01 tình huống 3 | 2 | 3 |
+| KTPL12_B02 tình huống 3 | 3 | 2 |
+| KTPL12_B03 tình huống 3 | 3 | 2 |
+| KTPL12_B04 tình huống 3 | 2 | 3 |
+| KTPL12_B06 tình huống 3 | 3 | 4 |
+| TH10_B20 tình huống 1 | 2 | 3 |
+| TH10_B20 tình huống 2 | 1 | 4 |
+
+- Kết luận phần Sao: Bản V1.35 đạt yêu cầu bổ sung 04:23–04:24 trên đủ 170/170 bài — chu kì vị trí 0, chạy 3 = 0 (kể cả DL11_B31 mức 2), nhãn số trùng badge 0 cả 3 mức theo định nghĩa hiện hành, vị trí cân bằng từng bài, mức 3 badge tương đối 1–4 và không lộ Đúng/Sai trước, không hồi quy so với V1.34. Còn 1 điểm biên KTPL10_B05 mức 3 tình huống 2 "Hình 2." badge 2 như trên để Đạo Diễn quyết có thuộc phạm vi trùng badge hay không. Sao không tự sửa DATA/đáp án/giọng đọc.
+
+— Sao, bổ sung 04:23–04:24 ngày 17/12/2026
