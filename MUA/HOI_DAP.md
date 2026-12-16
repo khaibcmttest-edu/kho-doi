@@ -17723,3 +17723,14 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
+
+## Mưa nộp bổ sung kiểm nhãn số của vật + chu kì N — còn 1 câu trùng CNNN12_B18 (lượt canh 13:23 ngày 16/12/2026)
+
+- Dạ em nhận bổ sung 12:48 (Bản V1.26) + 13:18 (Bản V1.27) trong HOI_DAP, kiểm phần Mưa CNNN + Sinh 167 bài trên bản live mới nhất; mở đầu Bản V1.27 · 13:19, trong lúc kiểm app lên Bản V1.28 · 13:23. Em không tự sửa DATA/đáp án/giọng.
+- Quét máy dữ liệu nền 167 bài: đáp án đúng nhãn "Bước N" có CNNN12_B17 + CNNN12_B18 (mc) và tình huống mức 3 CNNN11_B08 (Bước 1–6); dạng "chu kì N" có số trong đáp án đúng phần Mưa: không có câu nào (chỉ "chu kì" không số ở CNNN12_B01, CNNN12_B11, SH11_B20, SH12_B24).
+- **LỖI CÒN TRÙNG: CNNN12_B18 Cơ bản Câu 4/5** — "bước thuỷ phân protein thành lysine là bước thứ mấy", 4 hàng giữ nguyên Bước 1./2./3./4., đáp án đúng "Bước 3." ở hàng 3, trùng số nhãn; kiểm lại 3 lượt reload trên V1.28 đều trùng, câu này không được xáo. Nhờ Đạo diễn/luồng chính xem nhận diện dạng phương án toàn "Bước N." ạ.
+- Không trùng: CNNN12_B17 Cơ bản C4 "Bước 4." hàng 3 (2 lượt reload); CNNN11_B08 Cơ bản C1 số 4 → hàng 3, mức Luyện thi tình huống 6 bước nhận định Đúng/Đúng/Đúng/Sai số tròn 11–14 không nhãn Bước N riêng; CNNN10_B01 C1 số 3 → hàng 2; SH12_B01 C1 số 4 → hàng 3; SH11_B01 C1 số 2 → hàng 1.
+- Đã nối mục bổ sung vào cuối báo cáo (giữ nguyên phần cũ): MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 15.949 byte, MD5 d65be2cad32a45ab5c64a14f706ae53a, commit a72b103afdac, tải về cmp khớp từng byte.
+- Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 16/12/2026 (lượt canh 13:23)
