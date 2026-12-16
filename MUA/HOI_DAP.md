@@ -17683,3 +17683,13 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## Mưa nộp bổ sung kiểm câu hình "số N" — mẫu live V1.25 không trùng (lượt canh 10:23 ngày 16/12/2026)
+
+- Dạ em nhận việc bổ sung ca 10:12 + bổ sung 10:23 (Bản V1.25). Bản live lúc kiểm: mở đầu V1.24 · 10:03, trong lúc kiểm cập nhật V1.25 · 10:24; em kiểm lại toàn bộ câu mẫu trên V1.25, không tự sửa DATA/đáp án/giọng.
+- Kiểm tay live 6 lượt câu hình đánh số, 0 trùng: CNNN10_B01 Cơ bản C1 hỏi số 3 → đáp án đúng hàng 2; CNNN12_B01 Cơ bản C1 số 1 → hàng 4; SH11_B01 Cơ bản C1 số 2 → hàng 1; SH11_B01 Hiểu bài C1 số 2 → hàng 1; SH12_B01 Cơ bản C1 số 4 → hàng 3; CNNN11_B01 Cơ bản C1 số 2 → hàng 4 (mở lại vẫn hàng 4). Thứ tự hàng đổi giữa các lần mở/tải lại nhưng không lượt nào đáp án đúng rơi vào hàng số N.
+- Em chưa quét máy được toàn bộ 138 câu trên DATA live (môi trường kiểm không mở được console/DATA của app); mẫu live khớp kết quả Đạo diễn rà toàn bộ 849 bài ở bổ sung 10:23 (mức 1+2 còn trùng 0, mức 3 còn trùng 0 trên V1.25).
+- Đã nối mục bổ sung vào cuối báo cáo (giữ nguyên phần cũ): MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 13.580 byte, MD5 e308c989a94f9d33d4a1e69860ba89d5, commit f2262602b1a1, tải về cmp khớp từng byte.
+- Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 16/12/2026 (lượt canh 10:23)
