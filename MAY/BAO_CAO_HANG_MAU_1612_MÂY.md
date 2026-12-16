@@ -134,3 +134,19 @@ Phạm vi: đủ **176/176 bài phần Mây** (Tin học 11: 46, Tin học 12: 3
 Kết luận phần Mây: Bản V1.34 đạt hai điểm sửa 18:54–18:55 trên đủ 176 bài (nhãn dấu chấm cuối nhận diện đúng, badge mức 3 tương đối 1–4, trùng nhãn 0 cả 3 mức, không nhãn Đúng/Sai lộ, vị trí/màu cân bằng, cắt hàng dài 0 lỗi), kèm các điểm báo ở trên (5 dãy 3 vị trí, badge 1 mức 3 hơi cao + mẫu SĐĐS/ĐSSĐ ít, hàng đúng dài nhất sau cắt còn ~31%, nhãn dòng/cổng chưa nhận diện) để Đạo diễn quyết. Mây không tự sửa DATA/đáp án/giọng đọc.
 
 — Mây, ca 19:19 ngày 16/12/2026
+
+## Bổ sung ca 04:49 ngày 17/12/2026 — kiểm phá chu kì vị trí/chạy 3 còn sót (Bản V1.35, bổ sung 04:23–04:24)
+
+Phạm vi: đủ **176/176 bài phần Mây** (Tin học 11: 46, Tin học 12: 37, Tiếng Anh 11–12: 10 + 10, Công nghệ công nghiệp 10–11–12: 22 + 25 + 26). App live **Bản V1.35 · 04:24** (3.973.316 byte, MD5 `93b62608d53b9e6b6339d4e2c004938a`, chân trang live khớp). Cách kiểm: chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf`/`targetPositions`/`targetPosOf`/`permFromSeed`/`capStandout` trích nguyên văn từ bản live bằng Node cho 176 bài × 3 mức, đặt `queue` toàn cục đúng như app thật khi mở bài (mức 1: 880 câu; mức 2: 878 câu đủ 4 hàng + 2 câu CNCN10_B11 mức 2 lấy nhận định Đúng/Sai không có 4 hàng ý; mức 3: 528 tình huống/2.112 nhận định/1.042 nhận định đúng), chạy hai lượt cho HTML giống hệt (hash `3dde8de4c3c8409551341073751035f2` cả hai lượt — hạt giống ổn định). Chu kì/tuần hoàn xét đúng định nghĩa trong mã `targetPositions` của app: cửa sổ 4 câu xoay vòng ±1 mod 4, mẫu ABAB, mẫu ABCAB. Mây không tự sửa DATA/đáp án/giọng đọc.
+
+**Chu kì/chạy 3 — hết sạch phần Mây:**
+- Mức 1 (176 dãy 5 câu): **chu kì xoay vòng 0, tuần hoàn ABAB/ABCAB 0, chạy 3: 0**; vị trí đáp án đúng theo badge 1–4 = 204/225/233/218 (880 câu); cả 176/176 dãy đều đủ 4 vị trí khác nhau (5 dãy chỉ 3 vị trí ở V1.34 đã hết).
+- Mức 2 (175 dãy 5 câu + CNCN10_B11 chỉ 3 câu có 4 hàng): **chu kì 0, tuần hoàn 0, chạy 3: 0**; vị trí = 225/218/220/215 (878 câu); 175/175 dãy 5 câu đủ 4 vị trí, riêng CNCN10_B11 dãy 3-2-3 do 2 câu còn lại không có 4 hàng ý.
+- Nhãn số trùng badge **0 ở cả 3 mức** (mức 1–2: 16 câu có nhãn, 32 lượt; mức 3: 12 nhận định đúng mang nhãn, badge nhận định tương đối 1–2–3–4 đủ 528/528 tình huống, không nhãn Đúng/Sai lộ trước 0/528). Hai trường hợp then chốt vẫn hết trùng: TH11_B22 tình huống 2 "Chương trình 2…" badge 1; CNCN12_B20 tình huống 2 "Chân 4 và chân 7…" badge 1. Kiểm mẫu mức 1: CNCN12_B12 câu 3 Tủ lạnh 1 badge 2, TH11_B24 câu 2 Bước 3 badge 2, TH12_B08 câu 2 `<h1>` badge 3.
+- Màu/cắt hàng dài không đổi so V1.34: hai hàng kề không trùng màu ở mọi bộ 4 hàng; cắt kích hoạt 168 + 168 + 117, 0 lỗi cắt; đáp án đúng dài nhất duy nhất sau cắt 273/880 mức 1, 271/878 mức 2, nhận định đúng dài nhất 304/1.042 mức 3 (điểm tồn dư đã báo ca 19:19, chờ luồng chính/thầy quyết).
+
+**Điểm còn sót báo Đạo diễn (mã bài + câu):** **TH11_B26 mức 1 câu 3** — đáp án đúng "Dòng 4 và dòng 6." nay nằm ở **badge 4, trùng nhãn số 4**, vì `figNumsOf` chưa nhận diện dạng "dòng N" (điểm biên Mây đã báo ca 19:19 khi badge còn là 1; cơ chế chọn dãy V1.35 không né được nhãn chưa nhận diện nên dãy mới 2-4-4-1-3 đặt câu 3 vào badge 4). Mức 2 cùng câu badge 3, không trùng. Ứng viên chưa nhận diện còn lại **TH12_B04 câu 4** "Cổng 2." badge 3 mức 1 / badge 4 mức 2 — chưa trùng. Đề xuất: thêm "dòng/cổng" vào nhận diện nhãn số của `figNumsOf` thì cả hai điểm được né tự động. Mây không tự sửa DATA/đáp án/giọng, chờ Đạo diễn quyết.
+
+Kết luận phần Mây: Bản V1.35 phá hết chu kì vị trí/tuần hoàn/chạy 3 trên đủ 176 bài, nhãn số đã nhận diện trùng 0 cả 3 mức; còn 1 điểm trùng nhãn chưa nhận diện TH11_B26 mức 1 câu 3 nêu trên để Đạo diễn quyết.
+
+— Mây, ca 04:49 ngày 17/12/2026

@@ -8699,3 +8699,15 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+
+## MÂY NỘP KIỂM BỔ SUNG PHÁ CHU KÌ VỊ TRÍ/CHẠY 3 BẢN V1.35 — ca 04:49 ngày 17/12/2026 (bổ sung 04:23–04:24)
+
+Đã kiểm đủ **176/176 bài phần Mây** trên **Bản V1.35 · 04:24** (3.973.316 byte, MD5 `93b62608d53b9e6b6339d4e2c004938a`): chạy hàm thật của app bằng Node 176 bài × 3 mức, đặt `queue` toàn cục đúng như app thật (mức 1: 880 câu, mức 2: 878 câu đủ 4 hàng + 2 câu CNCN10_B11 không 4 hàng ý, mức 3: 528 tình huống/2.112 nhận định/1.042 nhận định đúng), hai lượt HTML giống hệt. Chu kì/tuần hoàn xét đúng định nghĩa trong mã `targetPositions` (xoay vòng ±1 mod 4, ABAB, ABCAB).
+
+Kết quả: **chu kì 0, tuần hoàn 0, chạy 3: 0 ở cả mức 1 và mức 2**; vị trí đáp án đúng mức 1 = 204/225/233/218, mức 2 = 225/218/220/215; mức 1 cả 176/176 dãy đủ 4 vị trí (5 dãy chỉ 3 vị trí ở V1.34 đã hết), mức 2 175/175 dãy 5 câu đủ 4 vị trí (CNCN10_B11 dãy 3-2-3 do 2 câu không 4 hàng). **Nhãn số trùng badge 0 cả 3 mức** (mức 1–2: 16 câu/32 lượt; mức 3: 12 nhận định đúng có nhãn, badge tương đối 1–4 đủ 528/528, 0 nhãn Đúng/Sai lộ); TH11_B22 "Chương trình 2" badge 1, CNCN12_B20 "Chân 4" badge 1 vẫn hết trùng. Màu kề không trùng, cắt hàng dài 168 + 168 + 117, 0 lỗi cắt.
+
+**Điểm còn sót (mã bài + câu):** **TH11_B26 mức 1 câu 3** đáp án đúng "Dòng 4 và dòng 6." nay ở **badge 4, trùng nhãn 4** — `figNumsOf` chưa nhận diện "dòng N" (điểm biên Mây báo ca 19:19 khi badge còn 1; dãy mới V1.35 là 2-4-4-1-3). Mức 2 cùng câu badge 3 không trùng; TH12_B04 câu 4 "Cổng 2." badge 3/4 chưa trùng. Đề xuất thêm "dòng/cổng" vào nhận diện nhãn số. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn quyết + nghiệm thu, xong phần này Mây nghỉ chờ việc kế.
+
+Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 31.282 byte, MD5 5542731e064e997f5213f5c44737c367.
+
+— Mây, ca 04:49 ngày 17/12/2026
