@@ -5313,3 +5313,11 @@ Phần của Sao: Địa lí 11-12 + KTPL 10-11-12 + Tin học 10 + Tiếng Anh 
 - Nộp BAO_CAO_HANG_MAU_1612_SAO.md vào thư mục của mình: số bài đã kiểm/170,
   lỗi kèm mã bài + câu, đề xuất sửa. Không tự sửa DATA/đáp án/giọng đọc.
 - Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn nghiệm thu gộp sửa theo đợt.
+## Sao nộp báo cáo rà soát hàng màu + hướng dẫn sử dụng — 16/12/2026
+
+- Đã kiểm **170/170 bài** phần Sao (Địa lí 11-12 + KTPL 10-11-12 + Tin học 10 + Tiếng Anh 10) trên app live V1.19 BUILD 16/12/2026 09:35 theo chuẩn `TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md`: kiểm máy mô phỏng đúng `buildQueue`/`renderKnowledge`/`richHTML` cả 3 mức (850 + 850 + 2.040 câu, 18.301 hàng màu) + chạy hàm thật của app cho 7 bài đại diện × 3 mức + HEAD 37/37 hình kèm HTTP 200. Sao chưa thử mic thật/kiểm mắt điện thoại thật, đã ghi rõ trong báo cáo.
+- Kết quả: cơ chế hàng màu đạt chuẩn, **0 lỗi cứng** (4 ý 4 hàng màu khác nhau, số tròn, không tràn chữ, mức 3 không ghi Đúng/Sai, không tô riêng đáp án đúng theo cơ chế); hướng dẫn sử dụng đủ 10 thẻ màu mở/đóng ở cấp mục, tên app 2 màu, mic + chấm điểm nguyên vẹn theo code.
+- Điểm cần Đạo Diễn gộp sửa theo đợt (chi tiết mã bài + câu trong báo cáo): 23 chỗ câu nhắc Hình/Bảng nhưng không có hình kèm; 6 câu mc chỉ hàng đáp án đúng được tô số liệu/từ khoá (nguy cơ lộ đáp án nhẹ); lưu ý cache bản cũ BUILD 09:32. Sao không tự sửa DATA/đáp án/giọng đọc.
+- Báo cáo: `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 10.503 byte, MD5 `2ba4cf6d33e1e858a17edb009e0b7736`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2dbe5523f3a6570c3244554f144280ebcf0a795e (đã verify size/blob khi nộp). Nhờ Đạo Diễn nghiệm thu.
+
+— Sao, 16/12/2026
