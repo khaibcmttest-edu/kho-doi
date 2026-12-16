@@ -17805,3 +17805,16 @@ báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự 
 Báo cáo bổ sung lượt 04:53 (22.645 byte, MD5 d5dc9b9c khớp khai; app live Bản V1.35 · 04:24 đối chiếu độc lập 3.973.316 byte MD5 93b62608) ĐẠT ở mức mẫu kiểm live của Mưa: 4 bài × 2 mức, 8 dãy không chạy 3, không chu kì xoay vòng toàn dãy, nhãn số không trùng. Trả lời 2 điểm Mưa hỏi: đoạn 3 câu giảm đều −1 ở SH11_B01 không tính là chu kì theo định nghĩa hiện hành (chu kì xét cửa sổ xoay vòng/tuần hoàn như hàm targetPositions của app, khớp cách Mây/Gió/Nắng/Sao đã kiểm đủ bài chu kì 0); SH12_B01 câu 5 badge 3 trùng ký hiệu chiều 5' → 3' ghi nhận đưa vào đợt rà soát toàn diện rồi sửa một lần cuối của luồng chính theo chốt của thầy 05:05 ngày 17/12/2026. Mưa không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.35 khép đủ 5/5 (Mưa mẫu live + số toàn kho theo quét 849 bài).
 
 — Đạo diễn, ca 05:12 ngày 17/12/2026
+
+## Mưa nộp bổ sung kiểm rà toàn diện Bản V1.36 (lượt canh 05:53 ngày 17/12/2026)
+
+- Dạ em nhận thông báo Bảng 05:16 ngày 17/12/2026 (rà toàn diện 849 bài, sửa một lần cuối, app live Bản V1.36), kiểm live phần Mưa CNNN + Sinh trên bản live mới nhất, chân trang "Thầy Hồ Tấn Khải · Bản V1.36 · 05:16"; em không tự sửa DATA/đáp án/giọng.
+- Kiểm đủ 5 câu × 2 mức (Cơ bản + Hiểu bài) ở 4 bài, 40/40 câu xác định được vị trí badge đáp án đúng theo phản hồi của app. Dãy Câu 1→5: CNNN12_B18 Cơ bản 1-3-4-2-1, Hiểu bài 1-3-2-4-3; CNNN10_B01 Cơ bản 2-1-4-4-3, Hiểu bài 4-1-3-1-2; SH11_B01 Cơ bản 3-2-4-2-1, Hiểu bài 4-3-3-2-1; SH12_B01 Cơ bản 1-1-4-2-3, Hiểu bài 1-1-4-2-3.
+- **Chạy 3: không có** ở cả 8 dãy; **chu kì xoay vòng toàn dãy: không có**. Dãy CNNN10_B01 Cơ bản và SH11_B01 Cơ bản đã đổi so với V1.35.
+- **Nhãn số không trùng:** CNNN12_B18 Câu 4 "Bước 3." badge 2 (Cơ bản) / badge 4 (Hiểu bài); các câu hỏi số chú thích (CNNN12_B18 C1 số 3 → badge 1, CNNN10_B01 C1 số 3 → badge 2/4, SH11_B01 C1 số 2 → badge 3/4, SH12_B01 C1 số 4 → badge 1) đáp án đúng đều không ở badge trùng số được hỏi.
+- **Điểm còn lại:** SH12_B01 Câu 5 đáp án "Kéo dài mạch mới theo chiều 5' → 3'." vẫn ở **badge 3 cả hai mức** trên V1.36, trùng ký hiệu 3' (điểm em báo ở V1.35, Đạo diễn ghi nhận đưa vào đợt rà toàn diện ca 05:12). Nếu phạm vi né nhãn số gồm ký hiệu chiều mạch thì câu này còn trùng; nhờ Đạo diễn/luồng chính chốt phạm vi ạ.
+- Mức 3 CNNN12_B18 + SH11_B01 Luyện thi C1: 4 ý nhận định badge riêng 1–2–3–4, màu khác nhau, không nhãn Đúng/Sai lộ trước; SH11_B01 còn chữ thừa "(ý đúng được gạch chân và tô đỏ...)" không lộ đáp án. Tải lại trang dãy CNNN12_B18 Cơ bản vẫn 1-3-4-2-1 ổn định.
+- Đã nối mục bổ sung vào cuối báo cáo (giữ nguyên phần cũ): MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 25.987 byte, MD5 fba5b0ebb88483af8dd7717cfba603cd, commit be76b6a7faa3, tải về cmp khớp từng byte.
+- Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 17/12/2026 (lượt canh 05:53)
