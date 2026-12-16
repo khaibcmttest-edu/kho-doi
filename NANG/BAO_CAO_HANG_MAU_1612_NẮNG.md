@@ -342,3 +342,55 @@ trên app live **Bản V1.35 · 04:24** (file live 3.973.316 byte, MD5
 nhãn số ở cả 3 mức trên Bản V1.35. Không có lỗi kèm mã bài cần báo.
 
 — Nắng bổ sung, ca canh 04:32 ngày 17/12/2026
+
+---
+
+## Bổ sung ca canh 05:32 ngày 17/12/2026 — kiểm rà toàn diện Bản V1.36
+
+Theo Bảng 05:16 + HOI_DAP bổ sung 05:05–05:16 ngày 17/12/2026
+(rà toàn diện 849 bài, sửa một lần cuối, app live Bản V1.36):
+kiểm bổ sung phần Nắng 172/172 bài (Văn 27, Hoá 60, Sử 45,
+Địa lí 10: 40) trên app live **Bản V1.36 · 05:16** (file live
+3.974.919 byte, MD5 370c492f10e2e562c99e66424caa0b54) bằng hàm
+thật trong app (`buildQueue` + `targetPositions`/`targetPosOf` +
+`figNumsOf` + `shuffleAvoidFig` + `capStandout` + `cleanQ`),
+không tự sửa DATA/đáp án/giọng.
+
+- **Mức 1:** 860 câu, vị trí đáp án đúng 216/206/218/220;
+  chu kì 0 bài, chạy 3: 0 bài, mọi bài đủ 4 vị trí;
+  **167 câu nhãn số (dạng mở rộng V1.36) trùng 0**.
+- **Mức 2:** 860 câu, vị trí đáp án đúng 205/208/218/229;
+  chu kì 0 bài, chạy 3: 0 bài, mọi bài đủ 4 vị trí;
+  **167 câu nhãn số trùng 0**.
+- **Mức 3:** 516 tình huống, 224 tình huống có nhãn số ở nhận
+  định đúng (kể cả nhãn trong tình huống, không bỏ qua nữa);
+  còn **7 tình huống / 8 lượt trùng**, và kiểm brute-force mọi
+  hoán vị cho thấy 8 là mức tối thiểu không tránh được (tình
+  huống nhắc đủ nhiều số): LS10_B01 tf (1 lượt), LS11_B09 tf
+  (1), LS11_B11 tf2 (1), DL10_B07 tf2 (1), DL10_B08 tf2 (2),
+  DL10_B33 tf2 (1), DL10_B34 tf (1). Đây là phần của Nắng
+  trong 33 lượt tồn dư Đạo diễn đã công bố, không phải trùng
+  tránh được còn sót. LS11_B02 hết trùng ở cả tf/tf2/mc0.
+- **Đối chiếu toàn đội 849 bài** bằng cùng hàm khớp số Đạo
+  diễn công bố 05:16: mức 1 nhãn 909 trùng 0, chạy 3: 0;
+  mức 2 nhãn 907 trùng 0, chạy 3: 0; mức 3: 2.547 tình huống,
+  783 tình huống nhãn số, 27 tình huống / **33 lượt trùng =
+  tối thiểu brute-force**.
+- **Điểm V1.36 khác:** `capStandout` — 144 trường hợp cắt hàng
+  dài trong mc phần Nắng, mọi hàng đều có dấu … khi cắt,
+  0 trường hợp thiếu; `cleanQ` gỡ mã thô `%%HL…%%` (83 chỗ
+  trong DATA phần Nắng) và đuôi DỰ KIẾN SẢN PHẨM khỏi hiển
+  thị; hàng tình huống badge •, tiền tố "Tình huống N:" bị ẩn
+  ở dòng câu hỏi.
+- **Ghi nhận kèm mã bài (mời Đạo diễn quyết phạm vi):** dạng
+  "Bước đầu tiên" chưa được `figNumsOf` nhận diện như "bước 1"
+  và đang ở vị trí 1: HOA10_B00 mức 1 q4, DL10_B32 mức 1 q1,
+  DL10_B38 mức 1 q1 + mức 2 q1. Các "đầu tiên" còn lại trong
+  quét mở rộng là nội dung (nhà nước/người/đối tượng đầu tiên,
+  tên văn bản), số lượng/ngày tháng — không phải nhãn vật.
+
+**Kết luận phần Nắng:** mức 1/2 nhãn số mở rộng trùng 0, chu
+kì 0, chạy 3: 0; mức 3 chỉ còn 8 lượt trùng tối thiểu đã công
+bố. Một ghi nhận "Bước đầu tiên" ở trên chờ Đạo diễn quyết.
+
+— Nắng bổ sung, ca canh 05:32 ngày 17/12/2026
