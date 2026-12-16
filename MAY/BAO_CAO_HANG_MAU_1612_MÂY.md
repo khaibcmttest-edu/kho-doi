@@ -1,0 +1,55 @@
+# BÁO CÁO RÀ SOÁT KIẾN THỨC TỪNG HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG — PHẦN MÂY (16/12/2026)
+
+Giao việc: Đạo diễn 09:40 ngày 16/12/2026, chuẩn `TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md`.
+Phần Mây: Tin học 11–12 (46 + 37) + Tiếng Anh 11–12 (10 + 10) + Công nghệ công nghiệp 10–11–12 (22 + 25 + 26) = **176 bài**.
+Không tự sửa DATA/đáp án/giọng đọc; mọi lỗi dưới đây ghi chờ Đạo diễn nghiệm thu, gộp sửa theo đợt.
+
+## Cách kiểm
+
+1. **Quét máy toàn phần 176/176 bài** trên đúng dữ liệu app live Bản V1.19 (09:35 ngày 16/12/2026, kiểm bằng `?v=hangmau1612`): mô phỏng đúng logic `buildQueue` + `renderKnowledge` của app cho cả 3 mức — 1.052 câu trắc nghiệm (4.208 hàng ý), 352 tình huống Đúng/Sai (tf + tf2, 1.408 nhận định), kiểm số hàng/số tròn/màu kề, độ dài ý, trùng/rỗng, lộ đáp án qua màu/số/tô từ khoá/độ dài, hình kèm và đường ảnh.
+2. **Kiểm live như học sinh thật**: vào câu 1 của đủ 3 mức ở 7 bài đại diện (Tin 11 Bài 1, Tin 12 Bài 25, Anh 11 Unit 1, Anh 12 Unit 1, CNCN 10 Bài 9, CNCN 11 Bài 21, CNCN 12 Bài 9) + câu 2 ở CNCN 10 Bài 9 Cơ bản và CNCN 12 Bài 9 Luyện thi; xem trang chủ, Hướng dẫn sử dụng, bấm micro, gõ trả lời thử 2 câu. Màn hình kiểm là desktop; chưa kiểm điện thoại thật và chưa cấp quyền micro thật.
+
+## Kết luận đạt
+
+- **Bốn ý thành bốn hàng thẻ màu khác nhau**: 1.052/1.052 câu trắc nghiệm đủ đúng 4 ý, không ý rỗng, không ý trùng trong cùng câu, đáp án nằm trong 4 ý. Màu xoay theo chỉ số câu trong bảng 8 màu nên **hai hàng kề nhau không bao giờ trùng màu**; màu của hàng đáp án đúng thay đổi theo câu, không cố định một màu — không lộ đáp án qua màu/số tròn. Live 21 lượt câu 1 (7 bài × 3 mức) khớp kết luận máy: số tròn rõ, chữ không tràn/cắt, ý dài tự xuống dòng đọc được (kể cả ý dài nhất phần Mây 232 ký tự, CNCN11 Bài 17 mc[3]; CSS có `overflow-wrap:anywhere`).
+- **Mức 3 Đúng/Sai**: 352/352 tình huống đủ 4 nhận định, không nhận định nào ghi sẵn chữ Đúng/Sai lộ đáp án (chữ "Đúng hay Sai" chỉ ở câu hỏi/tình huống chung). Tình huống dài >150 ký tự (54/352) được tách thành 2–3 hàng, tối đa 3 hàng, rồi đến 4 hàng nhận định.
+- **Tô từ khoá/Hình/Bảng/số liệu** (`richHTML`) áp dụng như nhau cho mọi hàng, không tô riêng hàng đúng: chỉ 14/1.052 câu có đúng một hàng được tô nổi (số liệu/trích dẫn) và chỉ 2 câu hàng đó trùng đáp án đúng — không thành quy luật lộ đáp án. Ví dụ live: Tin 11 Bài 1 Luyện thi, số "95" trong "Windows 95…" được tô đỏ-cam là điểm nổi duy nhất trong 4 ý; đây là tô số liệu theo quy tắc chung, ghi để Đạo diễn biết, không phải lỗi lộ đáp án.
+- **Hình kèm**: phần Mây có 18 ảnh qimg ở 16 bài CNCN, kiểm HTTP sống 18/18 (200), gắn đúng câu qua dấu `%%HLIMG%%` ở 18 câu mc + 2 tình huống tf/tf2 (CNCN12 Bài 1, Bài 15). CNCN12 Bài 9 mc[1] ảnh công tơ Hình 9.2 gắn đúng câu công tơ; câu ổ cắm mc[4] hiện chưa có ảnh — đúng điểm đã chốt ca 19:42 ngày 15/12, chờ luồng chính gắn ảnh ổ cắm Hình 9.5 khi gộp.
+- **Tên app 2 màu**: trang chủ hiện "Gia sư dò bài" xanh dương (#0b5cad) – "Học cùng gia sư" xanh lá (#0e8a5f) đúng chuẩn 09:35.
+- **Hướng dẫn sử dụng**: đủ 10 thẻ màu đánh số tròn 1–10 (Bắt đầu học; Hai cách học tại nhà; Gia sư dò bài — 3 mức độ; Đọc kiến thức từng hàng màu; Trả lời bằng giọng nói; Chấm điểm và sửa chỗ hổng; Học cùng gia sư từng mục; Hỏi gia sư chỗ chưa hiểu; Tiến trình tự học mỗi tối; Tính năng và lưu ý), chữ không tràn/cắt. Mục mở bằng nút "Hướng dẫn sử dụng", đóng bằng nút "Trở về trang chủ"; 10 thẻ bên trong là thẻ tĩnh luôn mở, bấm tiêu đề thẻ không đóng/mở từng thẻ (không có accordion) — nếu chủ đích là mở/đóng từng thẻ thì phần này chưa có, xin Đạo diễn chốt.
+- **Micro + chấm điểm**: nút micro tròn đỏ hiện và bấm được; khi bị chặn quyền, app hiện hướng dẫn cấp quyền rõ ràng (chưa kiểm nhận diện giọng nói thật vì không cấp quyền trong ca kiểm). Gõ trả lời thử chạy đúng: Tin 11 Bài 1 "Soạn thảo văn bản" → "Đúng rồi!" kèm nhận xét; Anh 11 Unit 1 "balanced" → "Đúng rồi!" kèm nhận xét.
+
+## Lỗi / điểm cần Đạo diễn quyết (kèm mã bài + câu)
+
+### 1. Số tròn mức 3 không đánh lại 1–4 cho bốn nhận định (toàn bộ 176 bài)
+Số tròn chạy liên tục từ phần tình huống sang bốn nhận định: tình huống 1 hàng thì nhận định là 2-3-4-5, tình huống 2 hàng là 3-4-5-6 (vd Tin 11 Bài 1), tình huống 3 hàng là 4-5-6-7 (vd Anh 11 Unit 1). Chuẩn ghi "tình huống từng hàng + bốn nhận định bốn hàng màu, số tròn 1-2-3-4" — nếu số 1-2-3-4 là của riêng bốn ý thì cần đánh lại số khi sang nhóm nhận định (hoặc dùng a/b/c/d khớp "Nhận định a/b/c/d" trong câu hỏi). Đề xuất: đánh lại 1–4 cho bốn nhận định, tình huống giữ số riêng hoặc không đánh số.
+
+### 2. Câu hỏi nhắc Hình/Bảng SGK nhưng không có hình kèm (29 câu mc + 4 tình huống)
+Thẻ hàng màu hiện đủ 4 ý nhưng học sinh không có hình để đối chiếu, trái ý "hình kèm đúng" và dặn dò số trên hình. Toàn bộ ở Tin học (kho hình Tin chưa có — cùng điểm thiếu ảnh đã ghi các đợt trước), gồm:
+TH11: B03 mc[2] Bảng 3.2; B08 mc[4] Hình 8.2; B09 mc[3] Hình 9.1; B10 mc[3] Hình 10.1, mc[4] Bảng 10.3; B11 mc[1], mc[4] Hình 11.1; B13 mc[3], mc[4] Hình 13.1; B14 mc[2] Bảng 14.4, mc[4] bảng bannhac; B20 mc[0] bảng bannhac; B22 mc[0], mc[1] Hình 24.2 + tf2 Hình 24.2; B23 mc[2] Hình 23.1; B28 mc[2] Hình 28.3; B29 mc[3] Hình 29.9.
+TH12: B04 mc[3] Bảng 4.1; B17 mc[1] Bảng 17.3, mc[3] Bảng 17.5; B23 mc[2], mc[4] Bảng 23.1; B28 mc[1] bảng màu Google Sites, mc[2] Hình 28.8, mc[3] Hình 28.9; B29 mc[3] Hình 29.3; B30 mc[5] Hình 30.8.
+CNCN: CNCN12 B10 mc[4] sơ đồ nguyên lí mạch điện điều khiển; CNCN12 B12 mc[1] Bảng 12.1.
+Tình huống: TH11 B22 tf2 Hình 24.2; CNCN12 B07 tf2 sơ đồ mạng điện; CNCN12 B08 tf + tf2 sơ đồ hệ thống điện gia đình.
+Đề xuất: bổ sung kho hình Tin học/CNCN rồi gắn ảnh đúng số hiệu như đợt ảnh đánh số 15/12; câu nào số liệu đã nằm trọn trong 4 ý thì ghi rõ "không cần hình" để khỏi rà lại.
+
+### 3. Tiếng Anh: thẻ hàng màu còn chữ tiếng Việt (20/20 Unit Anh 11–12)
+Nhãn nhóm đã dịch "Knowledge points — compare each row" / "Situation — read each row", nhưng đầu thẻ vẫn hiện "Bài 1. A Long and Healthy Life" và cuối thẻ luôn thêm ghi chú tiếng Việt "Thuật ngữ hoặc tên riêng viết theo tên gọi trong sách; em hiểu theo ý tiếng Việt của câu hỏi và tư liệu." (ghi chú tự thêm khi có từ tiếng Anh ≥4 chữ cái nên Unit nào cũng dính). Trái chốt "môn Tiếng Anh học hoàn toàn bằng tiếng Anh". Đề xuất: với môn Tiếng Anh, đầu thẻ ghi "Unit 1. …" và bỏ/ dịch ghi chú thuật ngữ sang tiếng Anh.
+
+### 4. Đầu thẻ Tin học lặp "Bài N. Bài N", không có tên bài (83/83 bài Tin 11–12)
+Trường tên bài của Tin 11–12 đang là "Bài 1", "Bài 2"… nên thẻ hiện "📖 Bài 1. Bài 1", học sinh không thấy tên bài thật (CNCN và Tiếng Anh có tên đầy đủ). Kèm theo: Tin 11 Bài 17–31 và Tin 12 Bài 22–28 có hai dãy trùng số (hai định hướng) mà tên hiển thị giống hệt nhau, học sinh dễ chọn nhầm bài. Đề xuất: bổ sung tên bài thật + ghi định hướng (Ứng dụng/Khoa học máy tính) vào tên hiển thị.
+
+### 5. Ý đúng dài nhất quá thường xuyên — lộ đáp án qua độ dài (không phải lỗi màu)
+452/1.052 câu (43,0%) đáp án đúng là ý dài nhất duy nhất, trong khi ý đúng ngắn nhất duy nhất chỉ 104 câu; vị trí đáp án phân bố A 247 / B 306 / C 278 / D 221. Hàng màu làm độ dài chênh nhau càng dễ nhìn. 30 câu chênh lệch rõ (ý dài nhất >60 ký tự và gấp >4 lần ý ngắn nhất), vd CNCN10 B05 mc[0] (208 so với 39/57/48), CNCN10 B07 mc[3] (162 so với 17/23/23), CNCN11 B17 mc[3] (232 so với 58/51/60), TH11 B25 mc[3], TH12 B02 mc[5]. Đề xuất: khi gộp sửa theo đợt, cân độ dài 4 ý ở các câu chênh rõ; Mây không tự sửa DATA theo giao việc.
+
+### 6. CNCN10 Bài 11 chỉ có 3 câu mc
+Mức Cơ bản app phải lặp lại câu ("Nhắc lại kiến thức trọng tâm: …") để đủ 5 câu, mức Hiểu bài lấy thêm nhận định Đúng/Sai. Hàng màu vẫn đủ 4 ý, nhưng nên bổ sung mc cho đủ 5–6 câu như các bài khác.
+
+### 7. Điểm nhỏ khác
+- Mức Hiểu bài dùng lại nguyên 4 hàng của Cơ bản (chỉ đổi câu hỏi thành "Giải thích cơ chế…") ở cả 7 bài đại diện — đúng cơ chế hiện hành, ghi để Đạo diễn biết khi cân nhắc nâng chất mức 2.
+- Ý chứa thẻ HTML/SQL (TH11 B14, TH12 B07–B13, B18…) hiển thị đúng dạng chữ nhờ escape, không vỡ thẻ — đã kiểm máy + live không tràn.
+
+## Tổng kết phần Mây
+
+Đã kiểm **176/176 bài** (quét máy toàn phần 3 mức + live đại diện 7 bài × 3 mức). Cơ chế hàng màu đạt chuẩn: bốn ý bốn màu khác nhau, không trùng màu kề, không tô riêng đáp án đúng, chữ không tràn, hình kèm sống 18/18, hướng dẫn đủ 10 thẻ, tên app đúng 2 màu, micro/chấm điểm chạy. Việc chờ Đạo diễn gộp sửa theo đợt: đánh lại số tròn mức 3 (mục 1), bổ sung hình Tin/CNCN cho 33 câu/tình huống nhắc hình (mục 2), gỡ chữ tiếng Việt khỏi thẻ Tiếng Anh (mục 3), tên bài Tin học (mục 4), cân độ dài ý (mục 5), bổ sung mc CNCN10 Bài 11 (mục 6).
+
+— Mây, 16/12/2026
