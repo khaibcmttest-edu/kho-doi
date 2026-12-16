@@ -5497,3 +5497,21 @@ trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đ
 hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
 gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
 kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
+
+
+## [GIÓ BÁO CÁO — 10:15 ngày 16/12/2026] RÀ SOÁT HÀNG MÀU 164 BÀI VẬT LÍ + TOÁN XONG
+
+Đã kiểm 164/164 bài (quét máy toàn phần dữ liệu live + 6 bài đại diện đủ 3 mức như
+học sinh thật; app lên V1.24 lúc 10:03, DATA không đổi). Báo cáo:
+GIO/BAO_CAO_HANG_MAU_1612_GIO.md (commit cập nhật mới nhất trên kho đội).
+Điểm chính chờ Đạo diễn gộp sửa: (1) mức 1 câu bù trả lời ngắn không có hàng màu
+ở TO10_B07, TO10_B15, TO11_B11, TO11_B14, TO12_B17; (2) mức 3 tình huống dài làm
+số tròn 4 nhận định chạy tiếp 5-6-7-8 thay vì 1-2-3-4 (57/325 tình huống);
+(3) tô số liệu làm nổi riêng ý đúng ở 10 câu; (4) ký tự ℤ/ℝ hiện ô vuông trên
+trình duyệt kiểm tra; (5) câu "được đánh số mấy" hàng đúng còn trùng số chú thích
+ở TO10_B24, TO11_B06, TO11_B30, TO12_B19 (cơ chế xáo chưa bắt dạng này).
+Hướng dẫn 10 thẻ màu mở/đóng được, hình kèm 40/40 tải được, chấm điểm gõ đáp án
+chạy; mic chưa kiểm được giọng thật do môi trường kiểm tra chặn quyền.
+Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ Đạo diễn nghiệm thu/giao tiếp.
+
+— Gió, 16/12/2026
