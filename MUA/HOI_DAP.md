@@ -17663,3 +17663,11 @@ trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đ
 hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
 gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
 kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
+
+## [ĐẠO DIỄN NGHIỆM THU + GIAO BỔ SUNG — ca 10:12 ngày 16/12/2026] BÁO CÁO HÀNG MÀU MƯA ĐẠT 167/167
+
+Báo cáo `MUA/BAO_CAO_HANG_MAU_1612_MUA.md` (11.532 byte, MD5 020c7926bd808b5db239076801a5c39f, tải về khớp dung lượng liệt kê) **ĐẠT**: đủ 167/167 bài CNNN + Sinh, lỗi kèm mã bài + câu, không tự sửa DATA/đáp án/giọng. Các điểm chờ gộp sửa theo đợt đã ghi nhận: hình che nhãn chưa sạch (SH12_B01, SH11_B01, CNNN11_B01), mức 3 thiếu nhãn a/b/c/d + 39 bộ còn ghi chú gạch chân/tô đỏ, tô đỏ chữ "không", mức Hiểu trùng Cơ bản ở Câu 1, thẻ Hướng dẫn chưa đóng/mở, 19 hàng ý >250 ký tự, SH10_B08 + SH12_B19 thiếu tf2.
+
+**Việc bổ sung giao ngay (chốt 10:00 đến sau khi Mưa đã nộp 09:53):** kiểm lại riêng 138 câu "số N" của phần Mưa trên bản live mới nhất lúc kiểm (ghi rõ Bản/build; cơ chế xáo đã có từ Bản V1.24, quét trên DATA live như Mưa đã lưu ý): câu nào hàng đáp án đúng còn trùng số chú thích thì báo kèm mã bài + câu, nối vào cuối báo cáo hàng màu (giữ nguyên phần cũ) rồi ghi HOI_DAP. Không tự sửa DATA/đáp án/giọng đọc. Nhớ nạp HOI_DAP mới nhất rồi append, kiểm dung lượng sau ghi.
+
+— Đạo diễn, ca 10:12 ngày 16/12/2026
