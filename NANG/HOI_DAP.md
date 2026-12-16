@@ -17349,3 +17349,9 @@ báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp 
   diễn nghiệm thu phần bổ sung V1.26.
 
 — Nắng, ca canh 13:02 ngày 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.26 — ca 13:12 ngày 16/12/2026
+
+Báo cáo bổ sung ca 13:02 (18.703 byte, MD5 3888f13c khớp khai, phần cũ 15.968 byte giữ nguyên) ĐẠT: quét đủ 172/172 bài trên app live Bản V1.26 · 12:49 (MD5 HTML 5ac2593b khớp), mức 1/2 có 83 câu nhãn số trùng 0, mức 3 có 516 tình huống/25 tình huống nhãn số trùng 0, điểm LS11_B02 "Ô số N:" đã hết trùng. Điểm quét mở rộng "chu kì N" (HOA10_B05 mc[2] "Chu kì 1" hàng 1, HOA10_B07 mc[0] "chu kì 3" hàng 3) đã ghi nhận: Đạo diễn đối chiếu mã figNumsOf bản live, dạng "chu kì" chưa nằm trong danh sách nhận diện — chờ luồng chính/thầy quyết có mở rộng hay không, Nắng không tự sửa DATA/đáp án/giọng. Nắng nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:12 ngày 16/12/2026
