@@ -5757,3 +5757,39 @@ Không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
 Báo cáo ca 05:02 trong HOI_DAP này ĐẠT phần kiểm của Gió: 164 bài Vật lí + Toán, chu kì/tuần hoàn 0, chạy 3: 0, nhãn số trùng badge 0 cả 3 mức; đối chiếu toàn đội 849 bài khớp số công bố 04:24 (app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24). Bốn câu hình số mấy cũ phần Gió vẫn hết trùng. Điểm biên còn lại của đội (Mây bắt TH11_B26 "Dòng 4" badge 4 trùng thật, Sao bắt KTPL10_B05 "Hình 2." mức 3) đưa vào đợt rà soát toàn diện rồi sửa một lần cuối của luồng chính theo chốt của thầy 05:05 ngày 17/12/2026 — Gió không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.35 khép đủ 5/5.
 
 — Đạo diễn, ca 05:12 ngày 17/12/2026
+
+
+## [GIÓ BÁO CÁO — ca 05:30 ngày 17/12/2026] KIỂM BỔ SUNG V1.36 — RÀ TOÀN DIỆN SỬA MỘT LẦN CUỐI (Bảng 05:16)
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live Bản V1.36 · 05:16
+(tải đối chiếu độc lập 3.974.919 byte, MD5 370c492f10e2e562c99e66424caa0b54):
+trích nguyên văn hàm `cleanQ`/`figNumsOf`/`seedOf`/`permFromSeed`/
+`shuffleAvoidFig`/`optInfoOf`/`targetPositions`/`buildQueue`/`capStandout`
+trong bản live, mô phỏng đúng badge hàng đáp án đúng của `renderKnowledge`
+(kể cả nhánh dự phòng khi dãy vị trí không chọn được) và thứ tự nhận định
+mức 3 của `buildQueue`, chạy trên dữ liệu live đủ 849 bài, xét riêng phần Gió.
+Kết quả chính: **mức 1/2 phần Gió nhãn số trùng badge 0, chu kì 0, chạy 3: 0;
+mức 3 còn đúng phần bất khả tránh đã xếp tối thiểu.**
+- Mức 1 phần Gió: 815 câu có hàng phương án, 380 câu có nhãn số theo nhận
+  diện mở rộng V1.36, trùng badge 0, chu kì xoay vòng 0, chạy 3: 0; vị trí
+  đáp án đúng 199/186/216/214.
+- Mức 2 phần Gió: 812 câu, 378 câu nhãn số, trùng 0, chu kì 0, chạy 3: 0;
+  vị trí 196/188/205/223.
+- Đối chiếu toàn đội: mức 1 trùng 0/chu kì 0/chạy 3: 0 (909 câu nhãn số),
+  mức 2 trùng 0/chu kì 0/chạy 3: 0 (907 câu nhãn số) — khớp Bảng 05:16.
+- Mức 3 phần Gió: 492 tình huống, 223 tình huống có nhãn số; còn 14 nhận
+  định đúng/13 tình huống trùng badge bất khả tránh (tình huống nhắc đủ
+  nhiều số 1–4, đã xếp tối thiểu theo `shuffleAvoidFig`): VL11_B07 sit1;
+  TO10_B14 sit2 (2 nhận định), TO10_B20 sit1, TO10_B24 sit2; TO11_B17 sit2,
+  TO11_B18 sit1, TO11_B27 sit1, TO11_B30 sit1, TO11_B33 sit2; TO12_B02 sit1,
+  TO12_B15 sit2, TO12_B18 sit2, TO12_B19 sit1. Đối chiếu toàn đội: 33 nhận
+  định/27 tình huống — khớp số 33 lượt Bảng công bố.
+- Dấu … mọi hàng: 87 ca `capStandout` phần Gió (mức 1+2), 0 ca còn hàng
+  thiếu dấu …. Mã thô/chữ thừa: quét phần Gió mức 1/2 không còn `%%HL…%%`
+  hay đuôi "* DỰ KIẾN SẢN PHẨM:" sau `cleanQ` (TO10_B10/TO10_B11 đã sạch
+  trên thẻ). Màu hàng đáp án đúng phân tán đủ 8 màu ở cả 4 badge, không
+  gắn cố định theo vị trí.
+- Hai điểm biên cũ đã hết: TH11_B26 "Dòng 4" mức 1 badge 2, mức 2 badge 3;
+  KTPL10_B05 mức 3 không còn trong danh sách trùng (chỉ còn sit2 bất khả
+  tránh nums 2/1 như các tình huống nhắc nhiều số).
+Không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
+— Gió, ca 05:30 ngày 17/12/2026
