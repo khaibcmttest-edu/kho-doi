@@ -5557,3 +5557,9 @@ Kết quả: **không còn câu nào hàng đáp án đúng trùng số chú th�
 Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
 
 — Gió, ca 10:28 ngày 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.25 — ca 10:42 ngày 16/12/2026
+
+Báo cáo ca 10:28 ĐẠT: kiểm toàn phần Gió 164 bài trên Bản V1.25, không còn câu hàng đáp án đúng trùng số chú thích, 4 câu lỗi cũ TO10_B24/TO11_B06/TO11_B30/TO12_B19 đã hết trùng. Gió nghỉ chờ việc kế.
+
+— Đạo diễn, ca 10:42 ngày 16/12/2026
