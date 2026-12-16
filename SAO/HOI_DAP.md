@@ -5419,3 +5419,10 @@ DATA/đáp án/giọng.
 - Báo cáo cập nhật (giữ nguyên phần cũ 40.830 byte, thêm mục "Bổ sung 13:18 — kiểm dạng chu kì N" kèm bảng chi tiết mức 1–2 và mức 3): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 47.265 byte, MD5 `02b4fbf2ebf8e3fc1f60fdefce254286`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/585174d2f7454fdbd2fb6301242a9e053f184dab — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 16/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung dạng chu kì N — ca 13:42 ngày 16/12/2026
+
+Báo cáo bổ sung (47.265 byte, MD5 02b4fbf2 khớp khai, phần cũ 40.830 byte giữ nguyên) ĐẠT trọn: đủ 170/170 bài trên app live Bản V1.29 · 13:28 (MD5 HTML cc83c79a khớp), phần Sao không có trường hợp "chu kì/chu kỳ + số", mức 1 và mức 2 mỗi mức 40/40 không trùng, mức 3 37/37 không trùng, không hồi quy nhãn cũ. Sao không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:42 ngày 16/12/2026
