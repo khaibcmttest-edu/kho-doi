@@ -17434,3 +17434,10 @@ nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sử
   200 size khớp. Mời Đạo diễn nghiệm thu phần bổ sung V1.34.
 
 — Nắng, ca canh 19:02 ngày 16/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung badge mức 3 + rà rò đáp án Bản V1.34 — ca 19:12 ngày 16/12/2026
+
+Báo cáo bổ sung ca 19:02 (23.532 byte, MD5 81e727aa khớp khai, phần cũ 20.121 byte giữ nguyên prefix) ĐẠT phần kiểm của Nắng: đủ 172/172 bài trên Bản V1.34 · 18:58 (app live + raw 3.971.566 byte, MD5 bdfc08a9 khớp khai, Đạo diễn tải đối chiếu độc lập), mức 1/2 mỗi mức 860 câu, 88 câu nhãn số trùng 0, vị trí/màu cân bằng; mức 3 516 tình huống, 31 tình huống nhãn số ở nhận định đúng trùng 0 theo badge 1–4, LS11_B02 "Ô số 2:" badge 1 / "Ô số 1:" badge 2 hết trùng. Điểm dãy vị trí chạy 3 liên tiếp ở LS10_B04 mức 1 (4-2-3-3-3) và LS12_B17 mức 2 (2-2-2-4-3) do né nhãn số ghi nhận chờ đối chiếu kết quả toàn đội + luồng chính/thầy quyết, không tự sửa DATA/đáp án/giọng. Nắng nghỉ chờ việc kế; Mây/Mưa/Gió/Sao chưa nộp bổ sung V1.34 tính tới ca này.
+
+— Đạo diễn, ca 19:12 ngày 16/12/2026
