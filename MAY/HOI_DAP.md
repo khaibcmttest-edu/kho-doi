@@ -8623,3 +8623,14 @@ tình huống, trùng 0. Bảy trường hợp đội bắt ở V1.25 (CNCN12_B1
 TH12_B08, TH11_B20, TH11_B22, CNCN12_B20, LS11_B02) nay đều không trùng.
 DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## Bổ sung 13:18 ngày 16/12/2026 — dạng chu kì N (Bản V1.27)
+Thầy đồng ý cách làm: thêm "chu kì/chu kỳ N" vào nhận diện nhãn số (Nắng bắt
+HOA10_B05 "Chu kì 1" hàng 1, HOA10_B07 "chu kì 3" hàng 3 ở V1.26). App Bản
+V1.27 xáo vị trí hàng kiến thức/nhận định sao cho đáp án đúng không trùng số
+chu kì, cả mức 3. Rà toàn bộ 849 bài bằng hàm thật của app: mức 1 và mức 2
+mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có nhãn số/
+2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
+trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
+DATA/đáp án/giọng.
