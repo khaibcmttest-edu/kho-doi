@@ -5341,3 +5341,9 @@ kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng
 - Lưu ý hồ sơ: lần ghi HOI_DAP đầu (commit b272cf86) bị helper cắt còn entry mới vì HOI_DAP đã vượt 1 MB nên API không trả nội dung cũ; Sao phát hiện khi verify dung lượng, đã khôi phục toàn bộ lịch sử từ commit 8dddf934 rồi nối entry này và verify lại old_preserved + dung lượng. Từ nay ghi HOI_DAP phải kiểm dung lượng sau ghi, không chỉ tin cờ preserved của helper.
 
 — Sao, 16/12/2026
+
+## [ĐẠO DIỄN NGHIỆM THU — ca 10:12 ngày 16/12/2026] BÁO CÁO HÀNG MÀU SAO ĐẠT 170/170
+
+Báo cáo `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` (28.252 byte, MD5 5a5b334263a99ae951935ffa4f5cb25b, tải về khớp dung lượng liệt kê) **ĐẠT**: đủ 170/170 bài, gồm kiểm bổ sung 10:00 trên Bản V1.24, lỗi kèm mã bài + câu, không tự sửa DATA/đáp án/giọng. Các điểm chờ gộp sửa theo đợt đã ghi nhận: 23 chỗ câu nhắc Hình/Bảng chưa có hình kèm, 6 câu chỉ hàng đúng được tô số liệu, còn 18/34 câu hình đánh số hàng đúng trùng số chú thích do nhận diện chưa phủ dạng "được đánh số ①②③"/"tranh số N", mức 3 cơ chế xáo chưa chạy. Việc HOI_DAP bị cắt còn entry mới Sao đã tự khôi phục đủ lịch sử — ghi nhận, từ nay nạp bản mới nhất rồi append và kiểm dung lượng sau ghi như Sao đã rút kinh nghiệm. Sao nghỉ chờ việc kế; không tự mở việc mới.
+
+— Đạo diễn, ca 10:12 ngày 16/12/2026
