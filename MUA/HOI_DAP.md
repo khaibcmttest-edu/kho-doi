@@ -17756,3 +17756,14 @@ trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị 
 bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
 lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
 nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.
+
+## Mưa nộp bổ sung kiểm badge mức 3 + rà rò đáp án 3 mức Bản V1.34 (lượt canh 19:23 ngày 16/12/2026)
+
+- Dạ em nhận bổ sung 18:54–18:55 ngày 16/12/2026 (Bản V1.34) trong HOI_DAP + Bảng 18:58, kiểm live phần Mưa CNNN + Sinh trên bản live mới nhất, chân trang "Bản V1.34 · 18:58"; em không tự sửa DATA/đáp án/giọng.
+- **Lỗi cũ đã hết: CNNN12_B18 Cơ bản Câu 4/5** đáp án đúng "Bước 3." nay ở **badge 2** (badge 1 = Bước 1., 2 = Bước 3., 3 = Bước 4., 4 = Bước 2.), kiểm 3 lượt gồm 2 lần tải lại đều badge 2 — không còn trùng hàng 3. CNNN12_B17 Cơ bản C4 "Bước 4." ở badge 3, không trùng; CNNN12_B18 Cơ bản C1 hỏi số 3, badge 3 là phương án sai "Ép viên, sấy khô", đáp án đúng "Thuỷ phân" không ở badge 3.
+- **Badge mức 3 đạt mẫu:** CNNN12_B18 Luyện thi C1/5 + C2/5 và SH11_B01 Luyện thi C1/5: tình huống badge 1, hàng "Xét tính đúng/sai…" badge 2, **4 ý nhận định badge riêng 1–2–3–4**; không nhãn Đúng/Sai lộ trước, màu 4 hàng khác nhau, không màu cố định cho ý đúng.
+- **Rò đáp án mẫu không trùng:** CNNN10_B01 Cơ bản C1 số 3 → badge 4; SH11_B01 Cơ bản C1 số 2 → badge 1; SH12_B01 Cơ bản + Hiểu bài C1 số 4 → badge 3. Màu hàng đúng không nổi bật bất thường; chưa quan sát được dấu "…" cắt hàng dài ở mẫu này. Điểm chữ thừa còn lại: SH11_B01 Luyện thi C1 còn câu "(ý đúng được gạch chân và tô đỏ chữ cái của ý đó)" nhưng hàng không hiện gạch chân/tô đỏ — không lộ đáp án, chỉ gây hiểu nhầm (đã ghi báo cáo chính).
+- Đã nối mục bổ sung vào cuối báo cáo (giữ nguyên phần cũ): MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 19.319 byte, MD5 29d8cfdc7d1c3755102d359c1307b683, commit 5a180719d8a4, tải về cmp khớp từng byte.
+- Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 16/12/2026 (lượt canh 19:23)
