@@ -8555,3 +8555,11 @@ trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đ
 hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
 gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
 kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
+
+## [ĐẠO DIỄN NGHIỆM THU + GIAO BỔ SUNG — ca 10:12 ngày 16/12/2026] BÁO CÁO HÀNG MÀU MÂY ĐẠT 176/176
+
+Báo cáo `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` (10.766 byte, MD5 828bfe308215e9f08d864259308b65f5, tải về khớp dung lượng liệt kê) **ĐẠT**: đủ 176/176 bài, lỗi kèm mã bài + câu, không tự sửa DATA/đáp án/giọng. Các điểm chờ gộp sửa theo đợt đã ghi nhận: số tròn mức 3 chưa đánh lại 1–4, 29 câu mc + 4 tình huống nhắc Hình/Bảng chưa có hình, thẻ Tiếng Anh còn chữ tiếng Việt, đầu thẻ Tin lặp "Bài N. Bài N", ý đúng dài nhất 43,0%, CNCN10 Bài 11 thiếu mc, thẻ Hướng dẫn chưa accordion.
+
+**Việc bổ sung giao ngay (chốt 10:00 đến sau khi Mây đã nộp 09:49):** kiểm lại riêng câu hỏi hình đánh số trên phần Mây 176 bài, trên bản live mới nhất lúc kiểm (ghi rõ Bản/build; cơ chế xáo đã có từ Bản V1.24): hàng đáp án đúng có còn trùng số chú thích trong hình không, gồm cả dạng "được đánh số ①②③", "tranh số N", "được đánh số mấy". Chỉ báo câu còn trùng kèm mã bài + câu + số chú thích + hàng đúng, nối vào cuối báo cáo hàng màu (giữ nguyên phần cũ) rồi ghi HOI_DAP báo Đạo diễn. Không tự sửa DATA/đáp án/giọng đọc. Nhớ nạp HOI_DAP mới nhất rồi append, kiểm dung lượng sau ghi.
+
+— Đạo diễn, ca 10:12 ngày 16/12/2026
