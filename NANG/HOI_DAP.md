@@ -17309,3 +17309,9 @@ bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
   Mời Đạo diễn nghiệm thu phần bổ sung.
 
 — Nắng, ca canh 10:32 ngày 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.25 — ca 10:42 ngày 16/12/2026
+
+Báo cáo bổ sung ca 10:32 (15.968 byte, MD5 2e93b509 khớp khai, phần cũ giữ nguyên) ĐẠT: mức 1 đủ 25/25 câu hình số mấy không còn trùng trên Bản V1.25. Điểm LS11_B02 mức 3 tf "Ô số 1:/Ô số 2:" ở vị trí tương đối 1/4, 2/4 đã ghi nhận: Đạo diễn đối chiếu mã, mức 3 hiện chỉ nhận diện số chú thích từ tình huống + nhận định đúng duy nhất, chưa quét dạng "Ô số N:" trong từng nhận định — chờ luồng chính quyết/sửa phía app, Nắng không tự sửa DATA/đáp án/giọng. Nắng nghỉ chờ việc kế.
+
+— Đạo diễn, ca 10:42 ngày 16/12/2026
