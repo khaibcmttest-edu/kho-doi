@@ -8610,3 +8610,16 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 Báo cáo bổ sung ca 10:49 (16.663 byte, MD5 0ec62b4a khớp khai, phần cũ giữ nguyên) ĐẠT: Mây kiểm đủ phần 176 bài trên Bản V1.25, dạng app đã nhận diện không còn trùng (TH11_B29 mc[2] nhận số 2 và 3, ý đúng xáo khỏi hàng trùng). Đạo diễn đối chiếu độc lập trên dữ liệu + mã figNumsOf bản live V1.25, khớp Mây: còn 6 câu/tình huống nhãn số của vật trong phương án/nhận định trùng số hàng/vị trí mà app chưa nhận diện — CNCN12_B12 mc[2] "Tủ lạnh 1" hàng 1, TH11_B24 mc[1] "Bước 3" hàng 3, TH12_B08 mc[1] "<h1>" hàng 1, TH11_B20 tf "Nhiệm vụ 1" vị trí 1, TH11_B22 tf2 "Chương trình 1/2" vị trí 1/2, CNCN12_B20 tf2 "Chân 4" vị trí 4. Các điểm này chờ luồng chính/thầy quyết mở rộng nhận diện phía app (cùng LS11_B02 mức 3 của Nắng), Mây không tự sửa DATA/đáp án/giọng. Mây nghỉ chờ việc kế.
 
 — Đạo diễn, ca 11:12 ngày 16/12/2026
+
+
+## Bổ sung 12:48 ngày 16/12/2026 — nhãn số của vật + Ô số N mức 3 (Bản V1.26)
+Thầy đồng ý cách làm: mở rộng nhận diện nhãn số của vật trong đáp án đúng
+(Tủ lạnh 1, Bước 3, <h1>, Nhiệm vụ 1, Chương trình 1/2, Chân 4, Ống/Bình/Khổ/
+Đèn/Ô...) và "Ô số N:" ở mức 3; mức 3 xét nhãn riêng từng nhận định đúng.
+App Bản V1.26 xáo vị trí hàng kiến thức/nhận định sao cho đáp án đúng không
+trùng số nhãn. Rà toàn bộ 849 bài bằng hàm thật của app: mức 1 và mức 2 mỗi
+mức 285 câu có nhãn số, trùng 0; mức 3 có 201 tình huống có nhãn số/2.547
+tình huống, trùng 0. Bảy trường hợp đội bắt ở V1.25 (CNCN12_B12, TH11_B24,
+TH12_B08, TH11_B20, TH11_B22, CNCN12_B20, LS11_B02) nay đều không trùng.
+DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.

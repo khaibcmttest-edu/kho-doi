@@ -49,3 +49,16 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## Bổ sung 12:48 ngày 16/12/2026 — nhãn số của vật + Ô số N mức 3 (Bản V1.26)
+Thầy đồng ý cách làm: mở rộng nhận diện nhãn số của vật trong đáp án đúng
+(Tủ lạnh 1, Bước 3, <h1>, Nhiệm vụ 1, Chương trình 1/2, Chân 4, Ống/Bình/Khổ/
+Đèn/Ô...) và "Ô số N:" ở mức 3; mức 3 xét nhãn riêng từng nhận định đúng.
+App Bản V1.26 xáo vị trí hàng kiến thức/nhận định sao cho đáp án đúng không
+trùng số nhãn. Rà toàn bộ 849 bài bằng hàm thật của app: mức 1 và mức 2 mỗi
+mức 285 câu có nhãn số, trùng 0; mức 3 có 201 tình huống có nhãn số/2.547
+tình huống, trùng 0. Bảy trường hợp đội bắt ở V1.25 (CNCN12_B12, TH11_B24,
+TH12_B08, TH11_B20, TH11_B22, CNCN12_B20, LS11_B02) nay đều không trùng.
+DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
