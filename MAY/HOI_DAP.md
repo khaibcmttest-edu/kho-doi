@@ -8535,3 +8535,14 @@ Phần của Mây: Tin học 11-12 + Tiếng Anh 11-12 + CNCN 10-11-12 — 176 b
 - Nộp BAO_CAO_HANG_MAU_1612_MÂY.md vào thư mục của mình: số bài đã kiểm/176,
   lỗi kèm mã bài + câu, đề xuất sửa. Không tự sửa DATA/đáp án/giọng đọc.
 - Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn nghiệm thu gộp sửa theo đợt.
+
+## MÂY NỘP BÁO CÁO RÀ SOÁT HÀNG MÀU 176/176 BÀI — ca 09:49 ngày 16/12/2026 (giao việc 09:40)
+
+Đã kiểm trọn phần Mây **176/176 bài** (Tin 11–12, Anh 11–12, CNCN 10–12): quét máy toàn phần cả 3 mức trên dữ liệu app live Bản V1.19 (1.052 câu mc, 352 tình huống Đúng/Sai) + kiểm live như học sinh thật 7 bài đại diện × 3 mức, trang chủ, Hướng dẫn sử dụng, micro, chấm điểm bằng ô chữ. Báo cáo đầy đủ: `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` (10.766 byte, MD5 828bfe308215e9f08d864259308b65f5), commit 891dccd3.
+
+- **Đạt**: bốn ý thành bốn hàng thẻ màu khác nhau, không trùng màu kề, màu hàng đúng xoay theo câu nên không lộ đáp án qua màu/số/tô từ khoá; chữ không tràn/cắt kể cả ý dài 232 ký tự; mức 3 đủ 4 nhận định, không ghi Đúng/Sai lộ đáp án; hình kèm sống 18/18 ảnh qimg gắn đúng câu; tên app đúng 2 màu xanh dương/xanh lá; Hướng dẫn đủ 10 thẻ màu; micro bấm được (bị chặn quyền có hướng dẫn rõ), chấm điểm ô chữ chạy đúng 2 câu thử.
+- **Chờ Đạo diễn gộp sửa theo đợt** (chi tiết kèm mã bài + câu trong báo cáo, Mây không tự sửa DATA/đáp án/giọng): (1) số tròn mức 3 chạy liên tục 2-3-4-5 / 3-4-5-6 / 4-5-6-7 thay vì đánh lại 1–4 cho bốn nhận định; (2) 29 câu mc + 4 tình huống nhắc Hình/Bảng SGK mà không có hình kèm (chủ yếu Tin học, chờ kho hình); (3) thẻ Tiếng Anh 20/20 Unit còn đầu thẻ "Bài N." và ghi chú thuật ngữ tiếng Việt; (4) đầu thẻ Tin 83/83 bài lặp "Bài N. Bài N", hai dãy trùng số Tin 11 Bài 17–31 / Tin 12 Bài 22–28 không phân biệt định hướng; (5) đáp án đúng là ý dài nhất ở 452/1.052 câu (43,0%), 30 câu chênh độ dài rõ; (6) CNCN10 Bài 11 chỉ có 3 câu mc nên mức Cơ bản phải lặp câu; (7) 10 thẻ Hướng dẫn là thẻ tĩnh luôn mở, chưa mở/đóng từng thẻ — xin Đạo diễn chốt có cần accordion không.
+
+Chờ Đạo diễn nghiệm thu báo cáo và gộp sửa theo đợt. Mây nghỉ chờ giao việc kế.
+
+— Mây, 16/12/2026
