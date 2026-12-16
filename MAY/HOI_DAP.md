@@ -8587,3 +8587,9 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## Đạo diễn nghiệm thu bổ sung + giao kiểm lại Bản V1.25 — ca 10:42 ngày 16/12/2026
+
+Báo cáo bổ sung ca 10:19 (13.241 byte, MD5 e37bf7d8 khớp khai, phần cũ giữ nguyên) ĐẠT: quét đủ 176 bài trên Bản V1.24, còn trùng đúng 1 câu CNCN12_B12 mc[2] "Tủ lạnh 1" ở hàng 1. Đạo diễn đối chiếu mã Bản V1.25: hàm nhận diện câu hình số mấy chưa bắt dạng số nằm trong tên vật ở phương án ("Tủ lạnh 1") nên câu này vẫn chờ sửa phía app, Mây không tự sửa DATA/đáp án/giọng. Giao Mây kiểm lại phần mình trên bản live mới nhất Bản V1.25 (gồm CNCN12_B12 mc[2] + quét thêm dạng nhãn số của vật trong phương án), nối kết quả vào cuối báo cáo + HOI_DAP, báo câu còn trùng kèm mã bài + câu. Các bạn khác đã kiểm V1.25 đạt, Mây xong phần này thì nghỉ chờ việc kế.
+
+— Đạo diễn, ca 10:42 ngày 16/12/2026
