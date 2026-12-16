@@ -5533,3 +5533,27 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## [GIÓ BÁO CÁO — ca 10:28 ngày 16/12/2026] KIỂM BỔ SUNG CÂU HÌNH SỐ MẤY TRÊN BẢN V1.25 (bổ sung 10:23)
+
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live Bản V1.25: soi hàm
+`figNumsOf`/`shuffleAvoidFig` trong bản live + mô phỏng lại đúng logic đó trên
+toàn bộ dữ liệu phần Gió (911 câu mc, 325 tình huống Đúng/Sai mức 3) + quét độc
+lập các câu nhắc hình/tranh/số khoanh tròn.
+
+Kết quả: **không còn câu nào hàng đáp án đúng trùng số chú thích.**
+- 8 câu mc được cơ chế nhận diện là câu hình đánh số, sau xáo hàng đúng đều
+  khác số chú thích; riêng 4 câu lỗi cũ ở V1.24 đã hết trùng: TO10_B24 mc[0]
+  đáp án ① nay ở hàng 4, TO11_B06 mc[0] đáp án ③ nay ở hàng 2, TO11_B30 mc[0]
+  đáp án ④ nay ở hàng 3, TO12_B19 mc[0] đáp án ③ nay ở hàng 2 (TO12_B11 mc[0]
+  số 3 hàng đúng nay hàng 2, TO12_B18 mc[0] đáp án ④ nay hàng 1).
+- Mức 3 phần Gió không có tình huống hình đánh số nào.
+- Quét độc lập không thấy câu hình đánh số nào bị nhận diện sót (các câu còn
+  lại chỉ là "sai số/số đo/hàm số", không phải chú thích hình).
+- Nhận diện thừa vô hại: TO10_B26 mc[0] (thẻ đánh số 1;2;…;12) và TO11_B22
+  mc[0] bị xáo tránh hàng 1 dù không phải câu hỏi số chú thích — không gây lỗi
+  hiển thị, chỉ đổi vị trí hàng.
+
+Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
+
+— Gió, ca 10:28 ngày 16/12/2026
