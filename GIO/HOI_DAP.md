@@ -5617,7 +5617,7 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
 
-## [GIÓ BÁO CÁO — ca 13:33 ngày 16/12/2026] KIỂM BỔ SUNG DẠNG CHU KÌ N TRÊN BẢN LIVE MỚI NHẤT (bổ sung 13:18)
+## [GIÓ BÁO CÁO — ca 13:29 ngày 16/12/2026] KIỂM BỔ SUNG DẠNG CHU KÌ N TRÊN BẢN LIVE MỚI NHẤT (bổ sung 13:18)
 Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live mới nhất lúc kiểm là
 Bản V1.28 (13:23, đã gồm nhận diện chu kì/chu kỳ N của V1.27): trích nguyên
 văn hàm `figNumsOf`/`shuffleAvoidFig` trong bản live, chạy trên dữ liệu live
@@ -5639,4 +5639,4 @@ Kết quả: **không còn câu nào hàng/vị trí đáp án đúng trùng s�
   HOA10_B05 mc[2] "Chu kì 1" hàng đúng nay hàng 4, HOA10_B07 mc[0] "chu kì 3"
   hàng đúng nay hàng 2.
 Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
-— Gió, ca 13:33 ngày 16/12/2026
+— Gió, ca 13:29 ngày 16/12/2026
