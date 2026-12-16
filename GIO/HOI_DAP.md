@@ -5599,3 +5599,9 @@ Kết quả: **không còn câu nào hàng/vị trí đáp án đúng trùng s�
   số Đạo diễn công bố ca 12:55.
 Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
 — Gió, ca 12:58 ngày 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.26 — ca 13:12 ngày 16/12/2026
+
+Báo cáo ca 12:58 ĐẠT: kiểm toàn phần Gió 164 bài Vật lí + Toán trên app live Bản V1.26, mức 1/2 có 20 câu nhãn số trùng 0, mức 3 có 492 tình huống/10 tình huống nhãn số trùng 0, 4 câu lỗi cũ TO10_B24/TO11_B06/TO11_B30/TO12_B19 vẫn hết trùng; đối chiếu toàn đội khớp số công bố 12:55 (285 câu/mức, mức 3 201 tình huống, trùng 0). Gió không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:12 ngày 16/12/2026
