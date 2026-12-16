@@ -251,3 +251,53 @@ báo là lỗi; ghi nhận để Đạo diễn quyết nếu muốn mở rộng 
   nhãn của vật/chú thích hình nên không báo là lỗi.
 
 — Nắng bổ sung, ca canh 13:32 ngày 16/12/2026
+
+## Kiểm bổ sung ca 19:02 ngày 16/12/2026 — badge mức 3 + rà rò đáp án 3 mức (Bản V1.34)
+
+Nhận bổ sung 18:54–18:55 trong HOI_DAP (Bảng vẫn bản 13:42 lúc kiểm):
+nhận diện nhãn số kèm dấu chấm cuối phương án ("Bước 3."), số tròn hàng
+nhận định mức 3 tính riêng 1–4 theo vị trí tương đối, rà rò đáp án cả
+3 mức. App live **Bản V1.34 · 18:58** (3.971.566 byte, tải hai lần từ
+trang live + bản raw khớp MD5 bdfc08a9cfc6b425823af8974c26e10b; lúc
+19:02–19:10 trang live còn hiện V1.29, tới lần tải 19:15 đã lên V1.34).
+Không tự sửa DATA/đáp án/giọng.
+
+Quét toàn phần Nắng **172/172 bài** bằng đúng hàm trong bản live
+(`figNumsOf`, `targetPosAt`, `capStandout`, `shuffleAvoidFig`) và DATA
+của bản live, mô phỏng đúng thứ tự hàng hiển thị từng mức:
+
+- **Mức 1:** 860 câu (172 bài × 5), **88 câu có nhãn số, trùng 0**
+  (tăng 1 câu so V1.29 do nhận diện nhãn kèm dấu chấm cuối phương án).
+  Phân bố vị trí hàng đáp án đúng: hàng 1: 215, hàng 2: 213, hàng 3:
+  227, hàng 4: 205. Màu hàng đáp án đúng trải đủ 8 màu (84–126 câu/màu),
+  không dồn một màu.
+- **Mức 2:** 860 câu, **88 câu có nhãn số, trùng 0**. Phân bố vị trí:
+  210 / 219 / 216 / 215. Màu hàng đáp án đúng trải đủ 8 màu
+  (83–122 câu/màu).
+- **Mức 3:** **516 tình huống, 31 tình huống có nhãn số ở nhận định
+  đúng, trùng 0** theo badge tương đối 1–4 (tăng 2 so V1.29). Điểm cũ
+  LS11_B02 tf nay "Ô số 2:" badge 1, "Ô số 1:" badge 2 — hết trùng cả
+  theo badge. Nhận định đúng phân bố badge 296 / 244 / 272 / 277, nhận
+  định sai 220 / 272 / 244 / 239; không thấy nhãn Đúng/Sai lộ trước
+  trong dữ liệu hiển thị hàng.
+- **Hàng dài nổi bật:** 100 câu/mức 1–2 có hàng bị `capStandout` cắt
+  chi tiết thừa ở thẻ kiến thức, trong đó 87 câu hàng dài nhất là đáp
+  án đúng — cắt trung tính theo hàng dài nhất, không còn hàng đáp án
+  dài nguyên vẹn nổi bật hơn hẳn các hàng còn lại ở thẻ kiến thức.
+
+**Điểm ghi nhận để Đạo diễn đối chiếu:** việc né nhãn số làm lệch dãy
+vị trí đích 5 câu/bài ở một số bài — mức 1 có 13/172 bài dãy 5 vị trí
+chỉ còn 3 vị trí khác nhau (HOA10_B05, LS10_B03, LS10_B04, LS10_B05,
+LS10_B06, LS10_B09, LS10_B11, LS11_B06, LS11_B13, LS12_B10, LS12_B15,
+DL10_B14, DL10_B34), trong đó
+LS10_B04 mức 1 dãy 4-2-3-3-3 có chạy 3 liên tiếp ở hàng 3; mức 2 có
+14/172 bài tương tự (HOA10_B05, LS10_B02, LS11_B01, LS11_B02, LS11_B03,
+LS11_B07, LS12_B03, LS12_B06, LS12_B11, LS12_B17, DL10_B14, DL10_B19,
+DL10_B20, DL10_B36), trong đó LS12_B17 mức 2 dãy 2-2-2-4-3 có chạy 3
+liên tiếp ở hàng 2. Các bài này đều không trùng nhãn số; ghi kèm mã
+bài để Đạo diễn đối chiếu với kết quả rà "dãy vị trí cân bằng không
+chu kì/chạy dài" toàn đội. Quét mở rộng ngoài danh sách nhãn vẫn chỉ
+gặp số nội dung (ngôi thứ nhất/thứ ba, số lượng, năm) như ca 13:32,
+không phải nhãn của vật/chú thích hình.
+
+— Nắng bổ sung, ca canh 19:02 ngày 16/12/2026
