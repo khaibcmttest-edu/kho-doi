@@ -5662,3 +5662,43 @@ trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị 
 bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
 lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
 nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## [GIÓ BÁO CÁO — ca 19:28 ngày 16/12/2026] KIỂM BỔ SUNG BADGE MỨC 3 + RÀ RÒ ĐÁP ÁN 3 MỨC TRÊN BẢN LIVE V1.34 (bổ sung 18:54–18:55)
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live Bản V1.34: trích nguyên
+văn hàm `figNumsOf`/`seedOf`/`permFromSeed`/`shuffleAvoidFig`/`targetPosAt`/
+`capStandout` trong bản live, mô phỏng đúng `buildQueue` + thứ tự hàng/badge/
+màu của `renderKnowledge`, chạy trên dữ liệu live 849 bài + quét độc lập
+dạng "<từ> <1–4>"/số khoanh tròn trong đáp án đúng/nhận định đúng.
+Kết quả chính: **không còn câu nào badge trùng số nhãn, mức 3 không nhãn
+Đúng/Sai lộ trước.**
+- Mức 1 phần Gió: 812 câu, 20 câu có nhãn số, trùng badge 0; vị trí đáp án
+  đúng 202/200/208/202. Mức 2: 812 câu, 20 câu nhãn số, trùng 0; vị trí
+  193/217/199/203. Đối chiếu toàn đội khớp số công bố: mỗi mức 295 câu nhãn
+  số, trùng 0.
+- Mức 3 phần Gió: 492 tình huống/1.968 nhận định, 11 tình huống có nhãn số,
+  nhận định đúng trùng badge tương đối 0, không hàng nào lộ nhãn Đúng/Sai.
+  Toàn đội: 2.547 tình huống/10.188 nhận định, 208 tình huống nhãn số,
+  trùng 0 — khớp số công bố.
+- Ba ca nêu tên đã hết trùng: CNNN12_B18 mc[3] "Bước 3." nhận diện nhãn 3,
+  badge cuối mức 1 là 2, mức 2 là 1; TH11_B22 "Chương trình 2" badge mức 3
+  là 1; CNCN12_B20 "Chân 4..." badge mức 3 là 1. Bốn câu hình số mấy cũ phần
+  Gió vẫn hết trùng: TO10_B24 ① badge 3, TO11_B06 ③ badge 4, TO11_B30 ④
+  badge 2, TO12_B19 ③ badge 2.
+- Quét độc lập các số còn lại ở đúng vị trí đều là số lượng/đơn vị/công thức
+  (vd 3 m/s, 1 kg, 1/2, sin 2a), không phải nhãn vật bị nhận diện sót.
+Hai điểm tồn dư xin Đạo diễn quyết, Gió không tự sửa DATA/đáp án/giọng:
+(1) Hàng dài nổi bật sau `capStandout` (sàn cắt 45 kí tự nên hàng 39–45 kí
+tự chưa bị cắt): phần Gió còn 8 câu/mức hàng dài nhất vượt 1,4 lần hàng kế
++ chênh ≥20 kí tự, trong đó 5 câu hàng dài nhất là đáp án đúng — VL10_B32
+mc[3], VL11_B01 mc[0], TO10_B11 mc[4], TO11_B11 mc[1], TO11_B12 mc[2]
+(cả hai mức 1/2). Toàn phần Gió đáp án đúng là hàng dài nhất 140/812 câu
+(17%), thấp hơn đoán ngẫu nhiên, nhưng riêng 5 câu trên vẫn đoán được theo
+độ dài.
+(2) DATA hai bài còn lẫn đuôi "* DỰ KIẾN SẢN PHẨM: ..." trong phương án/
+nhận định: TO10_B10 mc[4] (phương án sai) + tf2 ý d, TO10_B11 mc[4] (đáp án
+đúng, hiện "45° * DỰ KIẾN SẢN PHẨM: Dạng 1: Câu 1: C;...") + tf2 ý d. Đây là
+lỗi dữ liệu có từ trước, không phải do Bản V1.34; nhờ Đạo diễn sửa phía
+DATA nếu thầy đồng ý.
+Ngoài hai điểm trên, phần Gió không còn lộ/trùng. Gió nghỉ chờ việc kế.
+— Gió, ca 19:28 ngày 16/12/2026
