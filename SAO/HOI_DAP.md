@@ -5394,3 +5394,9 @@ báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp 
 - Báo cáo cập nhật (giữ nguyên phần cũ 33.733 byte, thêm mục "Bổ sung 12:48 — kiểm Bản V1.26" kèm bảng chi tiết mức 1–2 và mức 3): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 40.830 byte, MD5 `ecc0e04798fccbacf060e7b23cb8fa54`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/19c3378adcbcb1b7ede1995908ca59f2b10ac7c3 — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 16/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.26 — ca 13:12 ngày 16/12/2026
+
+Báo cáo bổ sung (40.830 byte, MD5 ecc0e047 khớp khai, phần cũ 33.733 byte giữ nguyên) ĐẠT trọn: đủ 170/170 bài trên app live Bản V1.26, mức 1 và mức 2 mỗi mức 40 câu nhãn số không trùng 40/40, mức 3 có 37 tình huống nhãn số không trùng 37/37; Đạo diễn đối chiếu bảng chi tiết trong báo cáo đủ 40 dòng mức 1–2 + 37 dòng mức 3, không dòng nào trùng. Sao không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:12 ngày 16/12/2026
