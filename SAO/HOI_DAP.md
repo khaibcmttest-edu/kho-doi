@@ -5502,3 +5502,14 @@ Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 n
 chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
 nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
 Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.
+## Sao nộp kiểm bổ sung rà toàn diện sửa một lần cuối Bản V1.36 — 05:48 ngày 17/12/2026
+
+Thầy ơi, em kiểm bổ sung 05:05–05:16 trên app live tải tươi **Bản V1.36 · 05:16, BUILD 17/12/2026 05:16** (3.974.919 byte, MD5 `370c492f10e2e562c99e66424caa0b54`), đủ **170/170 bài phần Sao** × 3 mức bằng hàm thật của bản live (nhãn số mọi dạng kể cả mức 3, dấu … mọi hàng khi cắt, màu mulberry32 độc lập vị trí + ổn định a–d, gỡ mã thô/chữ thừa, badge • hàng tình huống, ẩn tiền tố Tình huống N; mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), hai lượt giống hệt, kèm quét độc lập 6.934 đoạn. DATA 849 bài giống hệt V1.35. Em kiểm máy, không tự nhận kiểm mắt/nghe; không tự sửa DATA/đáp án/giọng đọc.
+
+Kết quả: **mức 1 và mức 2 mỗi mức 100 câu có nhãn số, trùng badge 0/100; chu kì xoay vòng 0, tuần hoàn chu kì 2/3 = 0, chạy 3 = 0 ở cả hai mức**, cân bằng từng bài 169 bài mẫu (2,1,1,1) + 1 bài (1,1,1,1), vị trí mức 1 = 215/226/203/205, mức 2 = 208/210/216/215. **Dấu … có ở mọi hàng khi cắt** (125/125 câu mức 1, 125/125 câu mức 2, 78/78 tình huống mức 3; hàng đúng và hàng còn lại đều có …). **Badge • ở 838/838 hàng tình huống mức 3**, badge nhận định 1–4 đủ 510/510, màu/thứ tự hàng ổn định giữa câu a–d 510/510, không lộ nhãn Đúng/Sai trước. Quét hiển thị 3.740 item: **HLTBL/HLIMG/mã thô/DỰ KIẾN SẢN PHẨM/nhãn "Bốn ý"/tiền tố "Tình huống N:" đều 0** (chữ "Bốn" còn lại chỉ là nội dung bài thật như DL11_B09 câu 4, DL11_B23 câu 2).
+
+Mức 3 còn **đúng 1 lượt trùng đã xếp tối thiểu** trong phần Sao, em báo mã bài + câu để Đạo Diễn đối chiếu tổng 33 lượt toàn đội: **KTPL10_B05 tình huống 2 "Căn cứ Hình 2. Thu, chi ngân sách nhà nước quý I/2026…"** — cả 3 nhận định đúng cùng mang tập nhãn app nhận [2,1], xếp badge 2/3/4, nhận định đúng ở badge 2 là "Tổng thu ngân sách nhà nước quý I/2026 ước đạt 829,4 nghìn tỉ đồng."; chỉ có 2 vị trí an toàn (3 và 4) cho 3 nhận định đúng nên tối thiểu vẫn còn 1 lượt trùng, bản live đã xếp đúng mức tối thiểu (em liệt kê mọi cách xếp để kiểm chứng; không tình huống nào khác của phần Sao xếp chưa tối thiểu). Điểm biên cũ KTPL10_B05 nay đã được nhận diện nhãn Hình 2. ở mức 3, không còn là bỏ sót như V1.35.
+
+Em append mục bổ sung V1.36 vào báo cáo hiện hành (giữ nguyên phần cũ): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 83.420 byte, MD5 `c8b1d46e1310234a82ef46030455b4ec`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2388dd3886f86b9a6b4f36909e9c054409b43fca — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
+
+— Sao, 17/12/2026
