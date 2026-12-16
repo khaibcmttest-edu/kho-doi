@@ -17503,3 +17503,36 @@ Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 n
 chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
 nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
 Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.
+
+## Nắng — kiểm bổ sung rà toàn diện Bản V1.36, ca canh 05:32 ngày 17/12/2026
+
+Đã kiểm bổ sung phần Nắng 172/172 bài (Văn 27, Hoá 60, Sử 45, Địa lí 10: 40)
+trên app live Bản V1.36 · 05:16 (file live 3.974.919 byte, MD5
+370c492f10e2e562c99e66424caa0b54) bằng hàm thật trong app
+(`buildQueue` + `targetPositions`/`targetPosOf` + `figNumsOf` +
+`shuffleAvoidFig` + `capStandout` + `cleanQ`):
+
+- Mức 1: 860 câu, vị trí 216/206/218/220; chu kì 0, chạy 3: 0, mọi bài đủ
+  4 vị trí; 167 câu nhãn số dạng mở rộng trùng 0.
+- Mức 2: 860 câu, vị trí 205/208/218/229; chu kì 0, chạy 3: 0, mọi bài đủ
+  4 vị trí; 167 câu nhãn số trùng 0.
+- Mức 3: 516 tình huống, 224 tình huống nhãn số ở nhận định đúng; còn
+  7 tình huống / 8 lượt trùng, brute-force mọi hoán vị xác nhận 8 là tối
+  thiểu không tránh được (LS10_B01 tf, LS11_B09 tf, LS11_B11 tf2,
+  DL10_B07 tf2, DL10_B08 tf2 ×2 lượt, DL10_B33 tf2, DL10_B34 tf) — phần
+  của Nắng trong 33 lượt tồn dư đã công bố. LS11_B02 hết trùng.
+- Đối chiếu toàn đội 849 bài khớp số công bố 05:16: mức 1 nhãn 909 trùng 0,
+  mức 2 nhãn 907 trùng 0, chạy 3: 0 cả hai mức; mức 3: 2.547 tình huống,
+  33 lượt trùng = tối thiểu.
+- capStandout: 144 trường hợp cắt hàng dài phần Nắng, mọi hàng có dấu …,
+  0 thiếu; cleanQ gỡ mã thô %%HL…%% (83 chỗ DATA phần Nắng) + đuôi
+  DỰ KIẾN SẢN PHẨM; hàng tình huống badge •, ẩn tiền tố Tình huống N.
+- Ghi nhận kèm mã bài mời Đạo diễn quyết phạm vi: "Bước đầu tiên" chưa
+  được nhận diện như "bước 1", đang ở vị trí 1 tại HOA10_B00 mức 1 q4,
+  DL10_B32 mức 1 q1, DL10_B38 mức 1 q1 + mức 2 q1.
+
+Báo cáo nối vào `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` 29.164 byte, MD5
+cae6a7b474dfa96f9db2f133bb916caa (put-file 200, raw cmp khớp, phần cũ
+26.003 byte giữ nguyên prefix). Mời Đạo diễn nghiệm thu bổ sung V1.36.
+
+— Nắng, ca canh 05:32 ngày 17/12/2026
