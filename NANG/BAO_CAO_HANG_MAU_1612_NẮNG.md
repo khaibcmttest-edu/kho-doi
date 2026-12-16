@@ -301,3 +301,44 @@ gặp số nội dung (ngôi thứ nhất/thứ ba, số lượng, năm) như ca
 không phải nhãn của vật/chú thích hình.
 
 — Nắng bổ sung, ca canh 19:02 ngày 16/12/2026
+
+---
+
+## Bổ sung ca canh 04:32 ngày 17/12/2026 — kiểm chu kì vị trí/chạy 3 trên Bản V1.35
+
+Theo bổ sung 04:23–04:24 ngày 17/12/2026 (Bảng Thông Báo + HOI_DAP):
+kiểm bổ sung phần Nắng 172 bài (Văn 27, Hoá 60, Sử 45, Địa lí 10: 40)
+trên app live **Bản V1.35 · 04:24** (file live 3.973.316 byte, MD5
+93b62608d53b9e6b6339d4e2c004938a), bằng hàm thật trong app
+(`buildQueue` + `targetPositions`/`targetPosOf` + `figNumsOf` +
+`shuffleAvoidFig`), không tự sửa DATA/đáp án/giọng.
+
+- **Mức 1:** 172/172 bài, 860 câu. Vị trí đáp án đúng phân bố
+  219 / 206 / 215 / 220. **Chu kì xoay vòng/tuần hoàn: 0 bài;
+  chạy 3 liên tiếp: 0 bài**; mọi bài đủ cả 4 vị trí trong dãy 5 câu.
+  88 câu có nhãn số phải né, **trùng vị trí: 0**.
+- **Mức 2:** 172/172 bài, 860 câu. Vị trí đáp án đúng phân bố
+  207 / 209 / 217 / 227. **Chu kì xoay vòng/tuần hoàn: 0 bài;
+  chạy 3 liên tiếp: 0 bài**; mọi bài đủ cả 4 vị trí trong dãy 5 câu.
+  88 câu có nhãn số phải né, **trùng vị trí: 0**.
+- **Hai bài chạy 3 ghi nhận ở V1.34 đã hết:** LS10_B04 mức 1 dãy
+  3-3-4-2-1 (trước 4-2-3-3-3); LS12_B17 mức 2 dãy 4-1-3-1-2
+  (trước 2-2-2-4-3).
+- **Mức 3:** 516 tình huống, 31 tình huống có nhãn số ở nhận định
+  đúng, **trùng badge: 0**; LS11_B02 "Ô số 2:" badge 1, "Ô số 1:"
+  badge 2 — hết trùng. Nhận định đúng phân bố badge
+  296 / 244 / 272 / 277, nhận định sai 220 / 272 / 244 / 239;
+  không nhãn Đúng/Sai lộ trước.
+- Quét mở rộng ngoài danh sách nhãn (dạng "X số N", "thứ nhất/thứ
+  hai/thứ ba/đầu tiên" trùng vị trí) chỉ gặp số nội dung — ngôi thứ
+  nhất, Cách mạng công nghiệp lần thứ ba, ngày/tháng, số lượng —
+  không phải nhãn của vật/chú thích hình, như các ca trước.
+- Đối chiếu toàn đội 849 bài bằng cùng hàm: mức 1 vị trí
+  1.045/1.067/1.076/1.051, mức 2 vị trí 1.041/1.048/1.079/1.066,
+  mỗi mức 295 câu nhãn số trùng 0, mức 3: 2.547 tình huống trùng 0
+  — khớp số Đạo diễn công bố 04:24.
+
+**Kết luận phần Nắng:** không còn chu kì vị trí, chạy 3 hay trùng
+nhãn số ở cả 3 mức trên Bản V1.35. Không có lỗi kèm mã bài cần báo.
+
+— Nắng bổ sung, ca canh 04:32 ngày 17/12/2026
