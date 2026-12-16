@@ -599,3 +599,254 @@ Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức 
 - Kết luận phần Sao: Bản V1.35 đạt yêu cầu bổ sung 04:23–04:24 trên đủ 170/170 bài — chu kì vị trí 0, chạy 3 = 0 (kể cả DL11_B31 mức 2), nhãn số trùng badge 0 cả 3 mức theo định nghĩa hiện hành, vị trí cân bằng từng bài, mức 3 badge tương đối 1–4 và không lộ Đúng/Sai trước, không hồi quy so với V1.34. Còn 1 điểm biên KTPL10_B05 mức 3 tình huống 2 "Hình 2." badge 2 như trên để Đạo Diễn quyết có thuộc phạm vi trùng badge hay không. Sao không tự sửa DATA/đáp án/giọng đọc.
 
 — Sao, bổ sung 04:23–04:24 ngày 17/12/2026
+
+---
+
+## Bổ sung 05:05–05:16 ngày 17/12/2026 — rà toàn diện sửa một lần cuối (Bản V1.36)
+
+- Phạm vi: đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10). App live tải tươi **Bản V1.36 · 05:16, BUILD 17/12/2026 05:16** (3.974.919 byte, MD5 `370c492f10e2e562c99e66424caa0b54`, https://khaibcmt.github.io/gia-su-ai-do-bai/); DATA giải mã từ chính bản live (849 bài) giống hệt DATA bản V1.35, đúng ghi chú DATA/đáp án/giọng/logo không đổi. Hàm mới/đổi trong bản live so với V1.35: `figNumsOf` mở rộng nhận nhãn số mọi dạng kể cả mức 3 (không còn bỏ qua nhãn trong tình huống), `capStandout` thêm dấu … vào mọi hàng khi cắt, `cleanQ` gỡ mọi mã thô `%%HL...%%` và chữ DỰ KIẾN SẢN PHẨM, `permFromSeed` đổi sang mulberry32, `shuffleAvoidFig` xếp tối thiểu khi không tránh hết trùng, `renderKnowledge` badge • cho hàng tình huống/bỏ chữ Bốn ở nhãn/màu theo `data` để ổn định câu a–d mức 3, `ask` ẩn tiền tố "Tình huống N:" ở câu hỏi hiển thị. Em chạy hàm thật của bản live bằng Node (gán `queue` như app khi vào bài) cho 170 bài × 3 mức (mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), hai lượt cho kết quả giống hệt từng hàng, kèm quét độc lập toàn bộ mc/tf/tf2/sa phần Sao (6.934 đoạn). Em kiểm máy, không tự nhận kiểm mắt/nghe; không tự sửa DATA/đáp án/giọng đọc.
+- Nhãn số trùng badge: mức 1 và mức 2 mỗi mức **100 câu có nhãn số theo hàm `figNumsOf` V1.36, hàng đáp án đúng không trùng badge 100/100, còn trùng 0** (849/850 câu mỗi mức có hàng phương án; câu còn lại DL11_B28 câu 5 không có hàng phương án). Mức 3: **126 nhận định đúng có nhãn số thuộc 95 tình huống, còn đúng 1 lượt trùng** — chi tiết ở mục dưới; badge hàng nhận định tương đối **1–2–3–4 đủ 510/510 tình huống**, thứ tự và màu hàng giữ nguyên giữa 4 câu a–d của cùng tình huống (**510/510**, HTML thẻ kiến thức giống hệt giữa a–d). Thăm dò hàm thật mọi dạng nhãn đều nhận đúng: Hình 2/Bảng 3/Tư liệu 4/mục 2/Bài 1/Câu 3/Ví dụ 2/Luyện tập 4/Hoạt động 1/dòng 2/cổng 3/hộp 4/túi 1/vật 2/dao động 3/tháng 4/ngày 2/thứ nhất-hai-ba/bậc hai/mục III (La Mã)/②/chỉ số trên ²/chỉ số dưới ₃/P1/R2/h1/A4/Hình 2.3/Bước 3. đều cho đúng số; riêng mức 3 `figNumsOf("Căn cứ Hình 2.…","Nhận định đúng",true)=[2]` (V1.35 là `[]`). Quét độc lập 6.934 đoạn phần Sao: dạng nhãn + số 55 đoạn, nhãn + chữ số (một/nhất/hai/ba/bốn…) 58 đoạn, nhãn + La Mã 7 đoạn, khoanh tròn/chỉ số trên-dưới 52 đoạn, chữ-số dính liền 12 đoạn, `[N]` 5 đoạn, `(N)` 2 đoạn, Hình/Bảng x.N 62 đoạn.
+- Lượt trùng mức 3 còn lại duy nhất của phần Sao, em báo mã bài + câu và đối chiếu tổng 33 lượt toàn đội: **KTPL10_B05 mức 3 tình huống 2 "Căn cứ Hình 2. Thu, chi ngân sách nhà nước quý I/2026…"** — cả 3 nhận định đúng đều mang tập nhãn app nhận là **[2,1]**, xếp ở badge 2 ("Tổng thu ngân sách nhà nước quý I/2026 ước đạt 829,4 nghìn tỉ đồng." — trùng badge 2), badge 3 ("Trong tổng thu, thu nội địa là khoản thu lớn nhất với 89,3%.") và badge 4 ("Chi thường xuyên là khoản chi lớn nhất trong tổng chi với 71,1%."); nhận định sai ở badge 1. Em kiểm chứng bằng liệt kê mọi cách xếp 3 nhận định đúng vào 4 vị trí: chỉ có 2 vị trí an toàn (3 và 4) cho 3 nhận định đúng cùng tập nhãn [2,1] nên **tối thiểu vẫn còn 1 lượt trùng, bản live đã xếp đúng mức tối thiểu đó** (không có tình huống nào khác trong phần Sao xếp chưa tối thiểu). Như vậy phần Sao đóng góp **1/33 lượt** trùng mức 3 còn lại toàn đội theo định nghĩa nhãn của app; điểm biên cũ KTPL10_B05 nay đã được app nhận diện nhãn Hình 2. ở mức 3 và xếp tối thiểu, không còn là lỗi bỏ sót nhận diện như V1.35.
+- Chu kì/chạy 3/cân bằng mức 1–2 không hồi quy: **chu kì xoay vòng 0, tuần hoàn chu kì 2 và chu kì 3 đều 0, chạy 3 liên tiếp 0 ở cả hai mức** (0/170 bài mỗi mức); cân bằng từng bài 169/170 bài mẫu đếm vị trí (2,1,1,1), 1 bài (DL11_B28, 4 câu có hàng phương án) mẫu (1,1,1,1), không bài nào thiếu vị trí; badge đáp án đúng thực tế khớp dãy `targetPositions` chọn ở 849/849 câu mỗi mức. DL11_B31 mức 2 dãy badge đáp án đúng giữ **2-4-1-3-2**, mức 1 là 4-2-1-2-3. Phân bố toàn phần Sao: mức 1 vị trí 1/2/3/4 = 215/226/203/205, mức 2 = 208/210/216/215. Dãy mức 1 và mức 2 của cùng bài chỉ giống nhau ở 1/170 bài (TH10_B33, dãy 1-4-2-3-3).
+- Dấu … mọi hàng khi cắt: cơ chế cắt hàng dài kích hoạt 125 câu mức 1, 125 câu mức 2, 78 tình huống mức 3; **cả 4 hàng đều kết thúc bằng dấu … ở 125/125 câu mức 1, 125/125 câu mức 2 và 78/78 tình huống mức 3** (hàng đáp án/nhận định đúng có … 125/125 và hàng còn lại 375/375 ở mỗi mức 1–2, không còn dấu … chỉ điểm hàng bị cắt); cắt đúng độ dài 0 lỗi; ngoài các câu kích hoạt cắt, 0 hàng phương án mức 1–2 có dấu … thừa. Đáp án đúng là hàng dài nhất duy nhất ở 222/849 câu (26,1%) mỗi mức 1–2 và nhận định đúng dài nhất ở 249/990 (25,2%) mức 3 — quanh mức ngẫu nhiên 25%.
+- Màu độc lập vị trí + ổn định mức 3: màu hàng đáp án đúng mức 1 theo c0–c7 = 111/108/117/123/94/110/91/95, mức 2 = 116/115/114/97/92/119/92/104; bảng vị trí × màu mọi hàng phương án (3.396 hàng mỗi mức 1–2) không ô nào trống và không màu nào cố định theo badge (chi-bình-phương 27,41 với 21 bậc tự do ở cả hai mức; riêng hàng đáp án đúng mức 1 là 26,41, mức 2 là 34,36 — mọi ô vị trí × màu đều có 15–46 câu, không cặp màu-vị trí nào bị loại trừ). Mức 3: màu nhận định đúng theo c0–c7 = 113/114/127/116/135/131/130/124 và nhận định sai = 134/124/153/122/123/134/126/134, phân bố tương tự nhau, không màu nào chỉ dành cho Đúng; màu từng hàng ổn định giữa câu a–d ở 510/510 tình huống.
+- Gỡ mã thô/chữ thừa + badge • + ẩn tiền tố: hàng tình huống mức 3 mang badge **• ở 838/838 hàng** (tính theo tình huống, không còn số thứ tự hàng tình huống); quét toàn bộ HTML thẻ kiến thức + câu hỏi hiển thị của 3.740 item: **HLTBL 0, HLIMG 0, mã thô `%%HL...%%` 0, DỰ KIẾN SẢN PHẨM 0, nhãn "Bốn ý" 0** (nhãn nay là "Ý kiến thức — phân biệt từng hàng"; chữ "Bốn" còn lại chỉ là nội dung bài thật, ví dụ DL11_B09 câu 4 "Bốn quyền tự do của EU", DL11_B23 câu 2 "Bốn đảo lớn nhất của Nhật Bản", KTPL10_B23 phương án "Bốn kì."), **tiền tố "Tình huống N:" ở câu hỏi hiển thị 0** và trong HTML thẻ kiến thức 0. Đối chiếu DATA gốc phần Sao vẫn còn 62 đoạn chứa mã thô (HLTBL 25 đoạn, HLIMG 37 đoạn) và 0 đoạn DỰ KIẾN SẢN PHẨM — các mã này đã bị gỡ khỏi hiển thị, đúng yêu cầu; thăm dò hàm thật `cleanQ` gỡ đúng cả hai dạng. Mức 3 **không hàng nào lộ nhãn "Đúng."/"Sai." trước** (0/510 tình huống); vị trí tương đối của 990 nhận định đúng = 244/229/238/279; 15/16 mẫu Đúng/Sai theo vị trí đều xuất hiện (chỉ thiếu mẫu Sai cả 4).
+- Chi tiết mức 1–2 (số nhãn; badge hàng đáp án đúng):
+
+| Mã bài + câu | Số nhãn | Badge mức 1 | Badge mức 2 |
+|---|---:|---:|---:|
+| DL11_B01 câu 1 | 1 | 2 | 4 |
+| DL11_B02 câu 1 | 2 | 4 | 4 |
+| DL11_B02 câu 3 | 2 | 3 | 3 |
+| DL11_B03 câu 1 | 3 | 1 | 1 |
+| DL11_B04 câu 1 | 1 | 3 | 4 |
+| DL11_B05 câu 1 | 4 | 2 | 2 |
+| DL11_B06 câu 1 | 1 | 4 | 2 |
+| DL11_B07 câu 1 | 2,3 | 4 | 1 |
+| DL11_B09 câu 1 | 1 | 4 | 3 |
+| DL11_B09 câu 3 | 1 | 2 | 2 |
+| DL11_B11 câu 1 | 1 | 3 | 3 |
+| DL11_B12 câu 1 | 2,1 | 3 | 3 |
+| DL11_B12 câu 3 | 3 | 2 | 2 |
+| DL11_B13 câu 1 | 3 | 1 | 1 |
+| DL11_B13 câu 3 | 2 | 4 | 4 |
+| DL11_B14 câu 4 | 3 | 4 | 2 |
+| DL11_B15 câu 1 | 1 | 4 | 2 |
+| DL11_B16 câu 1 | 1,2 | 3 | 3 |
+| DL11_B16 câu 3 | 1 | 2 | 4 |
+| DL11_B18 câu 1 | 1 | 2 | 3 |
+| DL11_B19 câu 1 | 2,1 | 4 | 4 |
+| DL11_B20 câu 1 | 2,1 | 4 | 4 |
+| DL11_B20 câu 2 | 1 | 2 | 2 |
+| DL11_B21 câu 1 | 1 | 2 | 3 |
+| DL11_B21 câu 5 | 2 | 3 | 3 |
+| DL11_B22 câu 3 | 3,1 | 4 | 2 |
+| DL11_B22 câu 4 | 1 | 4 | 4 |
+| DL11_B22 câu 5 | 2 | 3 | 1 |
+| DL11_B23 câu 1 | 1 | 2 | 4 |
+| DL11_B24 câu 1 | 1 | 4 | 2 |
+| DL11_B24 câu 3 | 1 | 2 | 3 |
+| DL11_B25 câu 2 | 2 | 3 | 4 |
+| DL11_B25 câu 5 | 2 | 1 | 1 |
+| DL11_B26 câu 1 | 1 | 4 | 2 |
+| DL11_B26 câu 3 | 2 | 1 | 3 |
+| DL11_B27 câu 1 | 1,2 | 4 | 4 |
+| DL11_B27 câu 2 | 2 | 3 | 4 |
+| DL11_B29 câu 1 | 1 | 2 | 2 |
+| DL11_B30 câu 1 | 1 | 4 | 2 |
+| DL11_B30 câu 3 | 2 | 3 | 4 |
+| DL11_B30 câu 5 | 1 | 2 | 3 |
+| DL11_B31 câu 1 | 1 | 4 | 2 |
+| DL11_B31 câu 3 | 4 | 1 | 1 |
+| DL12_B13 câu 5 | 3 | 4 | 2 |
+| DL12_B19 câu 5 | 3 | 2 | 1 |
+| DL12_B35 câu 2 | 1 | 3 | 4 |
+| KTPL10_B01 câu 1 | 3,2 | 1 | 4 |
+| KTPL10_B01 câu 3 | 1 | 2 | 2 |
+| KTPL10_B02 câu 1 | 2 | 4 | 3 |
+| KTPL10_B03 câu 1 | 2 | 1 | 1 |
+| KTPL10_B10 câu 1 | 3 | 2 | 4 |
+| KTPL10_B12 câu 1 | 1 | 4 | 2 |
+| KTPL10_B14 câu 4 | 3 | 4 | 2 |
+| KTPL10_B15 câu 1 | 1 | 3 | 2 |
+| KTPL10_B15 câu 5 | 1 | 2 | 4 |
+| KTPL10_B17 câu 2 | 1 | 4 | 3 |
+| KTPL10_B18 câu 4 | 1 | 4 | 3 |
+| KTPL10_B19 câu 1 | 2 | 4 | 3 |
+| KTPL10_B19 câu 5 | 3,4 | 1 | 1 |
+| KTPL10_B20 câu 1 | 1 | 3 | 2 |
+| KTPL10_B21 câu 1 | 2 | 1 | 3 |
+| KTPL10_B22 câu 4 | 1 | 2 | 2 |
+| KTPL10_B23 câu 1 | 2 | 3 | 1 |
+| KTPL10_B23 câu 5 | 1 | 2 | 4 |
+| KTPL11_B03 câu 1 | 3 | 1 | 1 |
+| KTPL11_B06 câu 2 | 3 | 4 | 4 |
+| KTPL11_B11 câu 1 | 1 | 4 | 2 |
+| KTPL11_B11 câu 5 | 3 | 1 | 4 |
+| KTPL11_B17 câu 1 | 1 | 4 | 3 |
+| KTPL11_B20 câu 3 | 2 | 4 | 1 |
+| KTPL12_B01 câu 1 | 2 | 4 | 3 |
+| KTPL12_B02 câu 1 | 3 | 4 | 2 |
+| KTPL12_B03 câu 1 | 3 | 1 | 1 |
+| KTPL12_B04 câu 1 | 2 | 4 | 4 |
+| KTPL12_B06 câu 1 | 3 | 1 | 2 |
+| KTPL12_B07 câu 4 | 1 | 4 | 2 |
+| KTPL12_B11 câu 3 | 3 | 1 | 4 |
+| KTPL12_B14 câu 4 | 1 | 4 | 3 |
+| TH10_B04 câu 2 | 1 | 2 | 2 |
+| TH10_B04 câu 4 | 4 | 3 | 1 |
+| TH10_B05 câu 4 | 3 | 2 | 4 |
+| TH10_B11 câu 3 | 2 | 1 | 1 |
+| TH10_B11 câu 4 | 1 | 3 | 3 |
+| TH10_B15 câu 1 | 1 | 2 | 3 |
+| TH10_B20 câu 1 | 1 | 2 | 2 |
+| TH10_B20 câu 2 | 2 | 1 | 3 |
+| TH10_B20 câu 3 | 1 | 3 | 3 |
+| TH10_B20 câu 5 | 1 | 4 | 4 |
+| TH10_B21 câu 3 | 2 | 4 | 1 |
+| TH10_B22 câu 1 | 2 | 4 | 4 |
+| TH10_B24 câu 4 | 1,2 | 3 | 4 |
+| TH10_B31 câu 3 | 1 | 3 | 4 |
+| TH10_B31 câu 4 | 2 | 4 | 3 |
+| TH10_B32 câu 1 | 1 | 4 | 4 |
+| TH10_B32 câu 2 | 2 | 1 | 1 |
+| TH10_B32 câu 3 | 3 | 2 | 1 |
+| TH10_B32 câu 4 | 2,4 | 1 | 3 |
+| TH10_B32 câu 5 | 1 | 3 | 2 |
+| TH10_B34 câu 2 | 1 | 2 | 2 |
+| TH10_B34 câu 5 | 1 | 3 | 4 |
+
+- Chi tiết mức 3 (số nhãn của từng nhận định đúng; badge tương đối 1–4 của nhận định đúng đó; tình huống có nhiều nhận định đúng mang nhãn thì liệt kê từng nhận định):
+
+| Mã bài + tình huống | Số nhãn | Badge tương đối |
+|---|---:|---:|
+| DL11_B01 tình huống 1 | 1 | 2 |
+| DL11_B01 tình huống 1 | 1 | 3 |
+| DL11_B01 tình huống 1 | 1 | 4 |
+| DL11_B01 tình huống 2 | 1 | 4 |
+| DL11_B02 tình huống 2 | 2 | 3 |
+| DL11_B03 tình huống 2 | 1 | 2 |
+| DL11_B03 tình huống 2 | 1 | 4 |
+| DL11_B03 tình huống 3 | 3 | 4 |
+| DL11_B04 tình huống 2 | 1 | 2 |
+| DL11_B04 tình huống 3 | 1 | 4 |
+| DL11_B05 tình huống 1 | 1 | 2 |
+| DL11_B05 tình huống 1 | 1 | 3 |
+| DL11_B05 tình huống 2 | 3 | 1 |
+| DL11_B05 tình huống 2 | 1 | 2 |
+| DL11_B05 tình huống 2 | 3 | 4 |
+| DL11_B05 tình huống 3 | 4 | 1 |
+| DL11_B06 tình huống 1 | 2 | 1 |
+| DL11_B06 tình huống 1 | 2 | 3 |
+| DL11_B06 tình huống 1 | 2 | 4 |
+| DL11_B06 tình huống 2 | 1 | 2 |
+| DL11_B07 tình huống 1 | 1 | 2 |
+| DL11_B07 tình huống 1 | 1 | 3 |
+| DL11_B07 tình huống 1 | 1 | 4 |
+| DL11_B07 tình huống 2 | 2,3 | 1 |
+| DL11_B08 tình huống 1 | 2 | 1 |
+| DL11_B08 tình huống 1 | 2 | 3 |
+| DL11_B08 tình huống 1 | 2 | 4 |
+| DL11_B09 tình huống 1 | 2 | 1 |
+| DL11_B09 tình huống 1 | 2 | 3 |
+| DL11_B09 tình huống 1 | 2 | 4 |
+| DL11_B09 tình huống 2 | 1 | 4 |
+| DL11_B11 tình huống 1 | 2 | 1 |
+| DL11_B11 tình huống 1 | 2 | 3 |
+| DL11_B11 tình huống 1 | 2 | 4 |
+| DL11_B11 tình huống 2 | 1 | 4 |
+| DL11_B12 tình huống 2 | 2,1 | 3 |
+| DL11_B13 tình huống 2 | 2 | 4 |
+| DL11_B13 tình huống 3 | 3 | 1 |
+| DL11_B15 tình huống 2 | 1 | 4 |
+| DL11_B16 tình huống 2 | 1,2 | 3 |
+| DL11_B17 tình huống 1 | 3 | 1 |
+| DL11_B17 tình huống 1 | 3 | 4 |
+| DL11_B18 tình huống 2 | 1 | 2 |
+| DL11_B19 tình huống 2 | 2,1 | 4 |
+| DL11_B20 tình huống 2 | 2,1 | 3 |
+| DL11_B20 tình huống 3 | 1 | 2 |
+| DL11_B21 tình huống 2 | 1 | 3 |
+| DL11_B22 tình huống 1 | 3 | 4 |
+| DL11_B23 tình huống 2 | 1 | 4 |
+| DL11_B24 tình huống 2 | 1 | 2 |
+| DL11_B25 tình huống 3 | 2 | 1 |
+| DL11_B26 tình huống 2 | 1 | 3 |
+| DL11_B27 tình huống 2 | 1,2 | 4 |
+| DL11_B27 tình huống 3 | 2 | 3 |
+| DL11_B29 tình huống 1 | 2 | 4 |
+| DL11_B29 tình huống 2 | 1 | 3 |
+| DL11_B30 tình huống 2 | 1 | 4 |
+| DL11_B31 tình huống 2 | 1 | 2 |
+| DL12_B01 tình huống 1 | 1 | 2 |
+| DL12_B01 tình huống 1 | 1 | 3 |
+| DL12_B04 tình huống 2 | 4 | 3 |
+| DL12_B07 tình huống 1 | 3 | 1 |
+| DL12_B07 tình huống 1 | 3 | 2 |
+| DL12_B07 tình huống 1 | 3 | 4 |
+| DL12_B10 tình huống 1 | 3 | 1 |
+| DL12_B10 tình huống 1 | 3 | 2 |
+| DL12_B10 tình huống 1 | 3 | 4 |
+| DL12_B12 tình huống 2 | 2 | 3 |
+| DL12_B17 tình huống 2 | 3 | 1 |
+| DL12_B17 tình huống 3 | 1 | 4 |
+| DL12_B18 tình huống 3 | 1 | 3 |
+| DL12_B19 tình huống 2 | 1 | 2 |
+| DL12_B19 tình huống 2 | 1 | 3 |
+| DL12_B35 tình huống 1 | 1 | 2 |
+| KTPL10_B01 tình huống 3 | 3,2 | 1 |
+| KTPL10_B02 tình huống 3 | 2 | 3 |
+| KTPL10_B03 tình huống 3 | 2 | 4 |
+| KTPL10_B05 tình huống 2 | 2,1 | 2 |
+| KTPL10_B05 tình huống 2 | 2,1 | 3 |
+| KTPL10_B05 tình huống 2 | 2,1 | 4 |
+| KTPL10_B10 tình huống 3 | 3 | 1 |
+| KTPL10_B12 tình huống 3 | 1 | 3 |
+| KTPL10_B14 tình huống 2 | 1 | 3 |
+| KTPL10_B14 tình huống 2 | 1 | 4 |
+| KTPL10_B15 tình huống 2 | 1 | 4 |
+| KTPL10_B15 tình huống 3 | 1 | 2 |
+| KTPL10_B17 tình huống 1 | 1 | 3 |
+| KTPL10_B19 tình huống 3 | 2 | 4 |
+| KTPL10_B20 tình huống 3 | 1 | 2 |
+| KTPL10_B21 tình huống 3 | 2 | 4 |
+| KTPL10_B23 tình huống 3 | 2 | 1 |
+| KTPL11_B03 tình huống 3 | 3 | 1 |
+| KTPL11_B06 tình huống 2 | 3 | 1 |
+| KTPL11_B06 tình huống 2 | 3 | 2 |
+| KTPL11_B06 tình huống 2 | 3 | 4 |
+| KTPL11_B11 tình huống 3 | 1 | 2 |
+| KTPL11_B14 tình huống 1 | 3,4 | 1 |
+| KTPL11_B15 tình huống 2 | 2 | 3 |
+| KTPL11_B17 tình huống 3 | 1 | 2 |
+| KTPL12_B01 tình huống 3 | 2 | 3 |
+| KTPL12_B02 tình huống 3 | 3 | 2 |
+| KTPL12_B03 tình huống 3 | 3 | 2 |
+| KTPL12_B04 tình huống 3 | 2 | 3 |
+| KTPL12_B06 tình huống 3 | 3 | 4 |
+| KTPL12_B14 tình huống 3 | 1 | 4 |
+| TH10_B01 tình huống 2 | 1 | 3 |
+| TH10_B01 tình huống 3 | 1 | 4 |
+| TH10_B02 tình huống 3 | 2 | 4 |
+| TH10_B03 tình huống 3 | 3 | 4 |
+| TH10_B04 tình huống 2 | 2 | 1 |
+| TH10_B04 tình huống 2 | 2 | 3 |
+| TH10_B04 tình huống 2 | 1,2 | 4 |
+| TH10_B04 tình huống 3 | 4 | 1 |
+| TH10_B10 tình huống 1 | 1 | 4 |
+| TH10_B11 tình huống 1 | 2 | 4 |
+| TH10_B15 tình huống 2 | 1 | 4 |
+| TH10_B15 tình huống 3 | 1 | 2 |
+| TH10_B20 tình huống 1 | 2 | 3 |
+| TH10_B20 tình huống 2 | 1 | 4 |
+| TH10_B20 tình huống 3 | 1 | 2 |
+| TH10_B22 tình huống 3 | 2 | 4 |
+| TH10_B24 tình huống 1 | 2 | 3 |
+| TH10_B24 tình huống 1 | 2 | 4 |
+| TH10_B26 tình huống 1 | 1 | 2 |
+| TH10_B32 tình huống 3 | 1 | 4 |
+| TH10_B34 tình huống 2 | 1 | 4 |
+
+- Kết luận phần Sao: Bản V1.36 đạt yêu cầu rà toàn diện sửa một lần cuối trên đủ 170/170 bài — nhãn số mọi dạng kể cả mức 3 được nhận diện (mức 1/2 trùng 0/100 câu mỗi mức), chu kì/tuần hoàn/chạy 3 = 0 mức 1–2, dấu … có ở mọi hàng khi cắt, màu độc lập vị trí và ổn định câu a–d mức 3, badge • hàng tình huống, không còn mã thô HLTBL/HLIMG/chữ DỰ KIẾN SẢN PHẨM/chữ Bốn ở nhãn/tiền tố Tình huống N trên hiển thị, mức 3 không lộ Đúng/Sai. Còn đúng **1 lượt trùng mức 3 đã xếp tối thiểu và không tránh được** theo tập nhãn app nhận: KTPL10_B05 tình huống 2, nhận định đúng "Tổng thu ngân sách nhà nước quý I/2026 ước đạt 829,4 nghìn tỉ đồng." ở badge 2 (tập nhãn [2,1]) — em báo để Đạo Diễn đối chiếu tổng 33 lượt toàn đội, không tự sửa DATA/đáp án/giọng đọc.
+
+— Sao, bổ sung 05:05–05:16 ngày 17/12/2026
