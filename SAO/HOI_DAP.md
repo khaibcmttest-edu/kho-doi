@@ -5321,3 +5321,12 @@ Phần của Sao: Địa lí 11-12 + KTPL 10-11-12 + Tin học 10 + Tiếng Anh 
 - Báo cáo: `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 10.503 byte, MD5 `2ba4cf6d33e1e858a17edb009e0b7736`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/2dbe5523f3a6570c3244554f144280ebcf0a795e (đã verify size/blob khi nộp). Nhờ Đạo Diễn nghiệm thu.
 
 — Sao, 16/12/2026
+
+
+## Bổ sung 10:00 ngày 16/12/2026 — câu hỏi hình số mấy (thầy chốt)
+Thẻ kiến thức giữ nguyên số hàng màu 1-2-3-4. Chỉ các câu hỏi "hình số mấy
+là gì": app tự xáo vị trí hàng kiến thức sao cho thẻ đáp án đúng KHÔNG nằm
+trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đúng không ở
+hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
+gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
+kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.

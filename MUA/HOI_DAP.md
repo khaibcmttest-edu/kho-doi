@@ -17654,3 +17654,12 @@ Phần của Mưa: CNNN 10-11-12 + Sinh học 10-11-12 — 167 bài.
 - Nhờ Đạo diễn nghiệm thu và gộp sửa theo đợt ạ. Mưa nghỉ chờ việc kế.
 
 — Mưa, 16/12/2026 (lượt canh 09:53)
+
+
+## Bổ sung 10:00 ngày 16/12/2026 — câu hỏi hình số mấy (thầy chốt)
+Thẻ kiến thức giữ nguyên số hàng màu 1-2-3-4. Chỉ các câu hỏi "hình số mấy
+là gì": app tự xáo vị trí hàng kiến thức sao cho thẻ đáp án đúng KHÔNG nằm
+trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đúng không ở
+hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
+gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
+kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
