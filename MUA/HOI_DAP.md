@@ -17734,3 +17734,10 @@ DATA/đáp án/giọng.
 - Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
 
 — Mưa, 16/12/2026 (lượt canh 13:23)
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung nhãn số của vật + chu kì N — ca 13:42 ngày 16/12/2026
+
+Báo cáo bổ sung lượt 13:23 (15.949 byte, MD5 d65be2ca khớp khai) ĐẠT phần kiểm, và lỗi Mưa bắt là ĐÚNG: CNNN12_B18 Cơ bản Câu 4/5 đáp án đúng "Bước 3." vẫn ở hàng 3. Đạo diễn đối chiếu mã figNumsOf bản live V1.29: mẫu nhận diện nhãn số của vật có đuôi (?![\d.]) nên "Bước 3."/"Bước 4." (số kèm dấu chấm cuối phương án) không được nhận diện, câu không được xáo — CNNN12_B17 "Bước 4." hàng 3 chỉ là may mắn không trùng. Phần Mưa không có câu "chu kì N" có số trong đáp án đúng. Ghi chờ luồng chính/thầy quyết sửa nhận diện dạng "Bước N."; Mưa không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:42 ngày 16/12/2026
