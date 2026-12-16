@@ -77,3 +77,77 @@ Cơ chế màu hàng không lộ đáp án, nhưng `richHTML` tô cam số liệ
 - Hàng màu + hướng dẫn sử dụng phần Sao: **170/170 bài đã kiểm, cơ chế đạt chuẩn 1612, 0 lỗi cứng**. Còn 23 chỗ nhắc Hình/Bảng thiếu hình kèm + 6 câu tô lệch nguy cơ lộ đáp án nhẹ + lưu ý cache, đã liệt kê mã bài + câu ở trên để Đạo Diễn nghiệm thu gộp sửa theo đợt. Sao không tự sửa DATA/đáp án/giọng đọc.
 
 — Sao, 16/12/2026
+
+
+## Bổ sung 10:00 ngày 16/12/2026 — câu hỏi hình số mấy (Sao kiểm thêm)
+
+- Giao bổ sung: thầy chốt 10:00 ngày 16/12/2026 (ghi trong HOI_DAP) — thẻ kiến thức giữ số hàng màu 1–2–3–4, riêng câu hỏi "hình số mấy là gì" app phải xáo vị trí hàng sao cho thẻ đáp án đúng không nằm trùng vị trí số chú thích trong hình. Sao kiểm lại điểm này trên đúng 170 bài phần Sao, không tự sửa DATA/đáp án/giọng đọc.
+- App kiểm: tải tươi https://khaibcmt.github.io/gia-su-ai-do-bai/?v=hangmau1612 — **Bản V1.24, BUILD 16/12/2026 10:03**, 3.883.404 byte. Cơ chế xáo đã có trong `renderKnowledge` của BUILD này (chú thích code ghi rõ chốt 10:00). DATA LESSONS trích từ bản live này giống hệt DATA bản V1.19 BUILD 09:35 đã rà ở phần trên (849 bài), nên phạm vi 170 bài không đổi.
+- Cách kiểm (kiểm máy bằng hàm thật, không tự nhận kiểm mắt/mic): trích nguyên văn `buildQueue`/`renderKnowledge`/`dataMc`/`imgOf`/`cleanQ`/`richHTML` từ app live V1.24 chạy bằng Node cho **170/170 bài × 3 mức dò bài** (3.740 câu trong hàng đợi), đọc số tròn `knum` của từng hàng màu trong HTML render ra và đối chiếu hàng chứa đáp án đúng với số chú thích câu hỏi gọi. Song song quét toàn bộ mc/tf/tf2/sa của 170 bài theo các dạng "đánh số ①②③", "đánh số N", "tranh số N", "cột số N", "chú thích/nhãn/chi tiết số", "hình/ảnh/bước/vị trí số" để không sót câu hình đánh số.
+
+### Phạm vi câu hình đánh số trong 170 bài: 34 câu
+
+- **34 câu mc[0]** là câu hình đánh số thật: Địa lí 11 có 19 câu (dạng "được đánh số ①/②/③"), KTPL có 15 câu (KTPL10: B01, B02, B03, B10, B12, B19, B21, B23; KTPL11: B03, B17; KTPL12: B01, B02, B03, B04, B06). Địa lí 12, Tin học 10, Tiếng Anh 10 không có câu hình đánh số nào. Trong 34 câu, 33 câu hỏi một số chú thích duy nhất; riêng KTPL11_B03 thân câu không gọi một số mà 3 phương án gọi cột số 3, cột số 6, cột số 1.
+- Dương tính giả đã loại, ghi rõ lí do: DL12_B24 mc[2] "quan trọng số 1" (số 1 = quan trọng nhất, không gọi số trên hình), DL12_B35 tf "các số liệu" (dữ kiện cho sẵn), các câu "Nghị quyết số 36/39/120/202/1687…" (số hiệu văn bản), DL11_B05 mc[5] "trong số 133 nền kinh tế", DL11_B09 mc[2] "đánh dấu sự thành lập" (động từ, không có số chú thích), TH10 các câu "Số 19/25/60…" (số trong bài toán hệ nhị phân/phân tích thừa số, không phải chú thích hình), KTPL11_B17 phương án "số điện thoại 113" (thân câu tranh số 1 là câu thật, đã tính ở trên). Các câu nhắc "Hình 6.1/Bảng 12.3…" là số hiệu hình/bảng trong SGK, không phải số chú thích đánh dấu trong hình nên không thuộc điểm kiểm này.
+
+### Kết quả: cơ chế xáo mới chỉ kích hoạt 5/34 câu; còn 18 câu trùng hàng ở mức 1 và mức 2
+
+Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức chỉ khớp các dạng "chú thích/chi tiết/nhãn/đánh dấu số N", "ảnh/bước/hình/vị trí số N" và "số N là/trên/trong/ở". Phần lớn câu của Sao viết dạng khác nên **không kích hoạt xáo**: "được đánh số ①/②/③" (số khoanh tròn không phải chữ số thường, và "đánh số" không nằm trong danh sách từ khoá), "được đánh số 2 (…)" / "đánh số 3 (…)" / "đánh số 2 thể hiện…" / "đánh số 3 cho biết…" (sau số không phải là/trên/trong/ở), "tranh số 1/2". Chỉ 5 câu khớp biểu thức và được xáo đạt yêu cầu ở cả mức 1 lẫn mức 2. 10 câu không kích hoạt nhưng hàng đáp án đúng gốc vốn đã khác số chú thích nên tạm không trùng (may mắn vị trí gốc, không phải do cơ chế). **18 câu còn trùng**: hàng đáp án đúng nằm đúng vị trí số chú thích ở cả mức 1 và mức 2 — học sinh vẫn đoán được theo số, đúng điều thầy chốt phải tránh.
+
+#### Lỗi còn trùng — 18 câu (mức 1 và mức 2 trùng như nhau)
+
+- DL11_B06 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 6.1 dưới đây (SGK tr. 23). Dãy núi được đánh số ① là dãy núi nào? Đáp án đúng: An-đét
+- DL11_B09 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 9.1 dưới đây (SGK tr. 38). Quốc gia được đánh số ① gia nhập EU năm nào? Đáp án đúng: 1957
+- DL11_B11 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 11.1 dưới đây (SGK tr. 47). Dãy núi được đánh số ① là dãy núi nào? Đáp án đúng: Dãy Trường Sơn
+- DL11_B13 mc[0]: chú thích số 3, hàng đáp án đúng mức 1 = 3, mức 2 = 3, mức 3 hàng nhận định đúng = 7. Câu: Quan sát lá cờ ASEAN dưới đây (SGK tr. 61). Màu được đánh số ③ trên lá cờ tượng trưng cho điều gì? Đáp án đúng: Sự thịnh vượng.
+- DL11_B15 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 15.1 dưới đây (SGK tr. 68). Địa danh được đánh số ① là gì? Đáp án đúng: Dãy Cáp-ca.
+- DL11_B16 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 16.2 dưới đây (SGK tr. 76). Kí hiệu được đánh số ① thể hiện loại cây trồng nào? Đáp án đúng: Lúa mì.
+- DL11_B18 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 18.1 dưới đây (SGK tr. 82). Địa hình được đánh số ① là gì? Đáp án đúng: Dãy Rốc-ki.
+- DL11_B19 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát Hình 19.1 dưới đây (SGK tr. 88). Nền kinh tế được đánh số ② là nền kinh tế nào? Đáp án đúng: Trung Quốc.
+- DL11_B20 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát Hình 20.1 dưới đây (SGK tr. 98). Dạng địa hình được đánh số ② là gì? Đáp án đúng: Cao nguyên Trung Xi-bia.
+- DL11_B21 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 21.1 dưới đây (SGK tr. 106). Kí hiệu được đánh số ① nằm ở khu vực nào? Đáp án đúng: Vùng trồng trọt ở đồng bằng Đông Âu.
+- DL11_B23 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 23.1 dưới đây (SGK tr. 115). Kí hiệu được đánh số ① là địa điểm nào? Đáp án đúng: Núi Phú Sĩ (3 776 m).
+- DL11_B24 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 24.1 dưới đây (SGK tr. 122). Kí hiệu được đánh số ① là gì? Đáp án đúng: Chăn nuôi bò ở đảo Hô-cai-đô.
+- DL11_B27 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 27.2 dưới đây (SGK tr. 142). Kí hiệu được đánh số ① là khu vực nào? Đáp án đúng: Vùng trồng trọt ở đồng bằng Đông Bắc.
+- KTPL10_B01 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát tranh ở mục 3 trong sách giáo khoa. Nhân vật trong tranh số 2 mua gạo ngon để nấu cơm phục vụ khách hàng. Việc sử dụng sản phẩm gạo trong trường hợp này thuộc hoạt động kinh tế nào? Đáp án đúng: Hoạt động tiêu dùng.
+- KTPL10_B03 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 5. Câu: Quan sát hình dưới đây. Bảng điện tử giao dịch trong hình được đánh số 2 là hình ảnh của loại thị trường nào? Đáp án đúng: Thị trường chứng khoán.
+- KTPL11_B17 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 4. Câu: Quan sát các bức tranh sau. Học sinh trong tranh số 1 đã thực hiện việc làm nào để bảo vệ quyền bất khả xâm phạm về thân thể của người khác? Đáp án đúng: Gọi số điện thoại 113 báo tin có kẻ đánh người.
+- KTPL12_B01 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 5. Câu: Quan sát biểu đồ cơ cấu GDP phân theo ngành kinh tế dưới đây. Cụm cột được đánh số 2 thể hiện ngành nào và tỉ trọng của ngành đó trong GDP năm 2022 là bao nhiêu? Đáp án đúng: Công nghiệp – 38,26%
+- KTPL12_B02 mc[0]: chú thích số 3, hàng đáp án đúng mức 1 = 3, mức 2 = 3, mức 3 hàng nhận định đúng = 6. Câu: Quan sát biểu đồ đóng góp của khu vực FDI vào GDP của Việt Nam dưới đây. Cột được đánh số 3 cho biết mức độ đóng góp của khu vực FDI vào GDP của Việt Nam năm nào và là bao nhiêu? Đáp án đúng: Năm 2021 – 20,13%
+
+#### Đã đạt nhờ cơ chế xáo kích hoạt — 5 câu
+
+- KTPL10_B12 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 4, mức 2 = 4, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Sơ đồ Hệ thống pháp luật Việt Nam (bản đánh số). Bộ phận được đánh số 1 trong sơ đồ là: Đáp án đúng: Quy phạm pháp luật.
+- KTPL10_B19 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 1, mức 2 = 4, mức 3 hàng nhận định đúng = 5. Câu: Quan sát sơ đồ cấu trúc hệ thống chính trị Việt Nam (bản đánh số). Bộ phận được đánh số 2 trong sơ đồ là: Đáp án đúng: Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam.
+- KTPL10_B21 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 1, mức 2 = 4, mức 3 hàng nhận định đúng = 5. Câu: Quan sát bảng chức năng, nhiệm vụ của Quốc hội (bản đánh số). Nội dung được đánh số 2 trong bảng là: Đáp án đúng: Quyết định các vấn đề quan trọng của đất nước.
+- KTPL10_B23 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 4, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát bảng chức năng của Hội đồng nhân dân (bản đánh số). Nội dung được đánh số 2 trong bảng là: Đáp án đúng: Chức năng quyết định các vấn đề quan trọng của địa phương.
+- KTPL12_B06 mc[0]: chú thích số 3, hàng đáp án đúng mức 1 = 2, mức 2 = 1, mức 3 hàng nhận định đúng = 6. Câu: Quan sát sơ đồ các hình thức trách nhiệm xã hội của doanh nghiệp dưới đây. Hình thức được đánh số 3 trong sơ đồ là trách nhiệm nào? Đáp án đúng: Đạo đức
+
+#### Không trùng nhưng cơ chế chưa kích hoạt (vị trí gốc vốn đã lệch) — 10 câu
+
+- DL11_B07 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 7.3 dưới đây (SGK tr. 33). Trung tâm công nghiệp được đánh số ② là trung tâm nào? Đáp án đúng: Xao Pao-lô
+- DL11_B12 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 5. Câu: Quan sát Hình 12.1 dưới đây (SGK tr. 54). Giá trị được đánh số ② là tỉ trọng của khu vực kinh tế nào, ở nước nào, năm nào? Đáp án đúng: Nông nghiệp, lâm nghiệp và thuỷ sản của Việt Nam năm 2020.
+- DL11_B26 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát Hình 26.1 dưới đây (SGK tr. 132). Kí hiệu được đánh số ① là địa danh nào? Đáp án đúng: Sơn nguyên Tây Tạng.
+- DL11_B29 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát Hình 29.1 dưới đây (SGK tr. 151). Kí hiệu được đánh số ① là thành phố nào? Đáp án đúng: Xít-ni.
+- DL11_B30 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 3, mức 2 = 3, mức 3 hàng nhận định đúng = 7. Câu: Quan sát Hình 30.1 dưới đây (SGK tr. 153). Kí hiệu được đánh số ① là địa điểm nào? Đáp án đúng: Dãy Đrê-ken-béc.
+- DL11_B31 mc[0]: chú thích số 1, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 6. Câu: Quan sát Hình 31.1 dưới đây (SGK tr. 160). Kí hiệu được đánh số ① là khu vực nào? Đáp án đúng: Vùng trồng trọt thâm canh ở vùng ven biển đông nam.
+- KTPL10_B02 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 3, mức 2 = 3, mức 3 hàng nhận định đúng = 6. Câu: Quan sát tranh dưới đây. Chủ thể trong tranh được đánh số 2 (Trung tâm giới thiệu việc làm) thuộc chủ thể nào của nền kinh tế? Đáp án đúng: Chủ thể trung gian.
+- KTPL10_B10 mc[0]: chú thích số 3, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 4. Câu: Quan sát bản ghi chép các khoản thu chi trong một tháng của bạn M dưới đây. Khoản được đánh số 3 (chi phát sinh) có tổng số tiền là Đáp án đúng: 390 000 đồng.
+- KTPL12_B03 mc[0]: chú thích số 3, hàng đáp án đúng mức 1 = 2, mức 2 = 2, mức 3 hàng nhận định đúng = 5. Câu: Quan sát bảng số liệu của ngành Bảo hiểm Việt Nam giai đoạn 2018 – 2021 dưới đây. Chỉ tiêu ở hàng được đánh số 3 là gì và giá trị năm 2021 là bao nhiêu? Đáp án đúng: Số người tham gia bảo hiểm thất nghiệp – 13.394,9 nghìn người
+- KTPL12_B04 mc[0]: chú thích số 2, hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 4. Câu: Quan sát hai hình ảnh dưới đây. Hình được đánh số 2 thể hiện cơ sở nào và thuộc hình thức trợ giúp xã hội nào? Đáp án đúng: Trung tâm Bảo trợ xã hội – trợ giúp xã hội thường xuyên
+
+#### Trường hợp đặc biệt KTPL11_B03
+
+- KTPL11_B03 mc[0]: thân câu hỏi nhận định đúng về biểu đồ CPI, phương án đúng nhắc "cột số 3", hai phương án sai nhắc "cột số 6" và "cột số 1". Hàng đáp án đúng mức 1 = 1, mức 2 = 1, mức 3 hàng nhận định đúng = 4; cơ chế xáo không kích hoạt (thân câu không có số chú thích duy nhất). Hàng đúng số 1 khác cột số 3 của phương án đúng nên không trùng theo tiêu chí một số, nhưng lại trùng số cột nhắc trong một phương án sai — Sao ghi riêng để Đạo Diễn quyết có cần quy tắc cho dạng nhiều số trong phương án hay không, không tự kết luận lỗi.
+
+### Mức 3 dò bài
+
+- Ở mức 3, 34 câu trên xuất hiện dạng tình huống suy ra từ mc[0] (4 nhận định là 4 phương án). Hàng nhận định đúng có số tròn tuyệt đối 4–8 (hàng tình huống đẩy lệch phía trên) nên không trùng số chú thích 1–3 theo số hàng hiển thị. Tuy vậy cơ chế xáo **không chạy ở mức 3** kể cả 5 câu khớp biểu thức, vì đáp án mức 3 có tiền tố "Đúng./Sai." nên bước tìm hàng đáp án đúng trong `renderKnowledge` không khớp phương án nào; thứ tự tương đối của 4 nhận định giữ nguyên gốc. Nếu thầy muốn tránh cả đoán theo vị trí tương đối trong 4 nhận định thì đề xuất sửa cơ chế phủ thêm mức 3.
+
+### Đề xuất sửa (Đạo Diễn gộp sửa, Sao không tự sửa)
+
+1. Mở rộng nhận diện số chú thích trong `renderKnowledge`: thêm dạng "đánh số N" và số khoanh tròn ①②③④⑤⑥ (quy về 1–6), "tranh số N", "cột/hàng số N", và bỏ điều kiện từ theo sau số (là/trên/trong/ở) khi đã có cụm "đánh số/tranh số". Chỉ riêng thay đổi này phủ đủ 33 câu một số của phần Sao.
+2. Sau khi sửa, kiểm lại đúng tiêu chí: hàng đáp án đúng khác số chú thích ở mức 1 và mức 2 cho mọi câu hình đánh số; cân nhắc phủ mức 3 (tìm hàng đúng bỏ tiền tố Đúng./Sai.) và dạng nhiều số trong phương án như KTPL11_B03.
+3. Không đổi DATA/đáp án/giọng đọc; chỉ đổi vị trí trình bày hàng như chốt 10:00 đã ghi.
+
+— Sao, bổ sung 16/12/2026
