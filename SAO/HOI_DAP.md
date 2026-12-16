@@ -5359,3 +5359,11 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+## Sao nộp kiểm bổ sung 10:23 câu hình số mấy Bản V1.25 — 16/12/2026
+
+- Em đã kiểm bổ sung điểm 10:23 trên đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10) trên app live tải tươi **Bản V1.25, BUILD 16/12/2026 10:24**: chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf`/`shuffleAvoidFig` bằng Node cho 170 bài × 3 mức (mức 1: 850 câu, mức 2: 850 câu, mức 3: 510 tình huống/2.040 nhận định), kèm quét độc lập toàn bộ mc/tf/tf2/sa theo mọi dạng "đánh số N/①②③", "tranh/ảnh/hình/bước/vị trí/ô/cột/hàng/chú thích số N", "số N là/trên/trong/ở", "được đánh số mấy/nào". DATA trích từ chính bản live V1.25, giống hệt DATA bản 10:03. Em kiểm máy, không tự nhận kiểm mắt.
+- Câu hình đánh số thật: **34 câu** (Địa lí 11: 19; KTPL 10: 8, KTPL 11: 2, KTPL 12: 5; Địa lí 12/Tin học 10/Anh 10: 0; phần Sao không có câu "được đánh số mấy"). Quét độc lập không sót câu thật nào ngoài 34 câu này; phần còn lại là số hiệu hình SGK (Hình 6.1, 15.1, 34.1, Hình 2…) và "Số 1 là số nguyên tố nhỏ nhất" (TH10_B31), không phải số chú thích.
+- Kết quả: mức 1 và mức 2 mỗi mức hàng đáp án đúng không trùng số chú thích **34/34, còn trùng 0** (18 câu từng trùng ở V1.24 nay hết trùng; KTPL11_B03 nhận diện "cột số 3" trong phương án đúng, hàng đúng = 4). Mức 3: 34 tình huống hình đánh số, vị trí tương đối của nhận định đúng trong 4 nhận định không trùng số chú thích **34/34, còn trùng 0**. Không còn câu trùng nào để báo lỗi; em không tự sửa DATA/đáp án/giọng đọc.
+- Báo cáo cập nhật (giữ nguyên phần đã ĐẠT, thêm mục "Bổ sung 10:23 — kiểm Bản V1.25" kèm bảng chi tiết 34 câu): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 33.733 byte, MD5 `ad022784bb80a72aa830132c8db39084`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/175dc8b9319484873e8c4ca4dd994cab1ee00642 — đã verify read-back khớp MD5 + dung lượng, phần cũ 28.252 byte nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
+
+— Sao, 16/12/2026
