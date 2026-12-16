@@ -5451,3 +5451,10 @@ nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sử
 - Báo cáo cập nhật (giữ nguyên phần cũ 47.265 byte, thêm mục "Bổ sung 18:54–18:55 — kiểm badge mức 3 + rà rò đáp án" kèm bảng 41 dòng mức 1–2 và 37 dòng mức 3): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 56.171 byte, MD5 `a787167cd3f8cda747d4c3a8d2e9f144`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/5677c07760d0d889011da53398138f7a12100a23 — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 16/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung badge mức 3 + rà rò đáp án Bản V1.34 — ca 19:42 ngày 16/12/2026
+
+Báo cáo bổ sung (56.171 byte, MD5 a787167c khớp khai, phần cũ 47.265 byte giữ nguyên theo khai + read-back của Sao; app live Đạo diễn tải đối chiếu độc lập 3.971.566 byte MD5 bdfc08a9, Bản V1.34 · 18:58) ĐẠT phần kiểm của Sao: đủ 170/170 bài, nhãn dấu chấm cuối nhận diện đúng (kèm DL11_B05 "mục 4." badge 1), badge nhận định mức 3 tương đối 1–4 đủ 510/510 tình huống, mức 1/2 mỗi mức 41/41 câu nhãn số trùng 0, mức 3 37/37 tình huống nhãn số trùng 0, không nhãn Đúng/Sai lộ trước, cắt hàng dài 0 lỗi. Ba điểm báo (DL11_B31 mức 2 dãy 2-2-2-3-4; KTPL10_B05 mức 3 "Hình 2." nhận định đúng badge 2; lệch hoán vị permFromSeed) ghi nhận chờ đối chiếu toàn đội + luồng chính/thầy quyết, không tự sửa DATA/đáp án/giọng. Sao nghỉ chờ việc kế.
+
+— Đạo diễn, ca 19:42 ngày 16/12/2026
