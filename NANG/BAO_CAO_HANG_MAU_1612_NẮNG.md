@@ -1,0 +1,132 @@
+# BÁO CÁO RÀ SOÁT KIẾN THỨC TỪNG HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG — NẮNG (16/12/2026)
+
+Giao việc Đạo diễn 09:40 ngày 16/12/2026, chuẩn `TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md`.
+Phần Nắng: Ngữ văn + Hoá học + Lịch sử 10–11–12 + Địa lí 10 — **172 bài**.
+Không tự sửa DATA/đáp án/giọng đọc; mọi lỗi dưới đây ghi chờ Đạo diễn nghiệm thu gộp sửa theo đợt.
+
+## Cách kiểm
+
+1. **Kiểm live như học sinh thật** trên app https://khaibcmt.github.io/gia-su-ai-do-bai/?v=hangmau1612
+   (lúc kiểm app đã là **Bản V1.22 · 09:58**, mới hơn V1.19 trong chuẩn; desktop 1920×959,
+   đăng ký thử “Học sinh kiểm tra”, lớp 11A1). Bài đại diện đã vào đủ 3 mức:
+   Ngữ văn 10 Bài 1 (mức 1 đủ 5 câu, mức 2 câu 1–2, mức 3 câu 1),
+   Ngữ văn 12 Bài 1, Hoá 10 Bài 1, Lịch sử 10 Bài 1, Địa lí 10 Bài 2 (mức 1/2/3 câu 1).
+2. **Quét máy toàn phần 172/172 bài** trên dữ liệu dò bài (bản local 11/12/2026):
+   1.031 câu trắc nghiệm (mc), 344 chùm Đúng/Sai (tf + tf2), 252 câu trả lời ngắn (sa),
+   80 mốc ảnh `%%HLIMG%%`, 87 ảnh trong danh sách bài.
+   Lưu ý: dữ liệu live có thể đã cập nhật sau 11/12 (vd tên bài Lịch sử 10 Bài 1 live là
+   “Sử học và cuộc sống”), nên các mã câu quét máy cần đối chiếu lại trên bản live khi gộp sửa.
+
+## Kết quả đạt
+
+- Tên app đúng “Gia sư dò bài – Học cùng gia sư”, hai màu xanh dương/xanh lá đúng chuẩn.
+- Mục Hướng dẫn sử dụng đủ **10 thẻ màu** khác nhau (1. Đăng ký tên và lớp;
+  2. Chọn môn — khối — bài — mức dò; 3. Nghe câu hỏi — đọc thẻ kiến thức;
+  4. Nói câu trả lời — chấm ngay; 5. Mức 3 — Đúng/Sai: nói Đúng hoặc Sai kèm lí do;
+  6. Câu có hình: xem hình trước khi trả lời; 7. Lưu bài — nộp bài — xem kết quả;
+  8. Đổi mức, đổi bài, làm lại; 9. Micro không hoạt động thì làm sao?;
+  10. Gia sư AI hỗ trợ).
+- Mức 1/2 ở 5 bài mẫu: bốn ý thành bốn hàng thẻ màu khác nhau, màu xoay theo câu,
+  không hàng nào nổi bật riêng, không tràn/cắt chữ kể cả hàng dài 3 dòng;
+  từ khoá/số liệu/tên tác phẩm/“Hình 2.1” tô màu ở nhiều hàng, không thấy tô riêng đáp án đúng.
+- Mức 3 ở 5 bài mẫu: tình huống + bốn nhận định bốn hàng màu, **không ghi Đúng/Sai**
+  cạnh nhận định, không lộ đáp án qua màu/số.
+- Hình kèm ở mức 1/2: Lịch sử 10 Bài 1 có 3 ảnh đánh số đỏ 1/2/3 khớp phương án,
+  bấm phóng to được, có nút đóng; Địa lí 10 Bài 2 bản đồ Hình 2.1 đúng chủ đề, phóng to được.
+- Chấm điểm bằng ô gõ hoạt động (mức 1 và mức 3 đều chấm “Đạt” đúng, trống thì báo
+  “Chưa có câu trả lời”). Nút micro hiện ở mọi câu, bấm được; trình duyệt chặn quyền thì
+  app báo rõ “Nút nói bị chặn quyền… (mã lỗi: not-allowed)” kèm hướng dẫn mở quyền/gõ thay thế.
+- Quét máy: không câu nào thiếu/thừa phương án hay nhận định (mọi mc đủ 4 phương án,
+  mọi chùm đủ 4 nhận định + 4 đáp án), không trùng phương án trong một câu,
+  không phương án rỗng, đáp án không ngoài phạm vi, 80/80 mốc ảnh trỏ đúng danh sách ảnh.
+  Phân bố đáp án mc: A 285 / B 297 / C 244 / D 205; chùm Đúng/Sai: 229 chùm có 3 ý đúng,
+  115 chùm có 2 ý đúng — không lộ đáp án qua vị trí/số lượng.
+
+## Lỗi cần sửa — ưu tiên cao
+
+1. **Mức 3 nhắc hình/tư liệu nhưng không hiện hình/tư liệu (lỗi nặng).**
+   Live: Lịch sử 10 Bài 1 mức 3 câu 1 bốn nhận định nhắc “Hình 2, Hình 3, Hình 4”
+   nhưng không hiển thị hình nào (số hình còn lệch mức 1 là 1–2–3);
+   Địa lí 10 Bài 2 mức 3 nhận định hàng cuối nhắc “(Hình 2.1)” nhưng không hiện bản đồ.
+   Quét máy: **45 chùm Đúng/Sai Lịch sử 10–11** có câu dẫn “về các hình/dữ liệu/Tư liệu …
+   trên” mà dữ liệu không kèm mốc ảnh/bảng/tư liệu nào (LS10_B01 tf, LS10_B02 tf+tf2,
+   LS10_B03 tf+tf2, LS10_B04 tf+tf2, LS10_B05 tf+tf2, LS10_B06 tf2, LS10_B07 tf2,
+   LS10_B08 tf2, LS10_B10 tf+tf2, LS10_B11 tf+tf2, LS10_B12 tf+tf2, LS10_B13 tf+tf2,
+   LS11_B01 tf+tf2, LS11_B02 tf2, LS11_B03 tf+tf2, LS11_B04 tf, LS11_B05 tf+tf2,
+   LS11_B06 tf+tf2, LS11_B07 tf, LS11_B08 tf+tf2, LS11_B09 tf2, LS11_B10 tf+tf2,
+   LS11_B11 tf+tf2, LS11_B12 tf+tf2, LS11_B13 tf+tf2, LS11_B14 tf+tf2, LS11_B15 tf+tf2).
+   Học sinh không có tư liệu để trả lời. Đề xuất: hàng tình huống mức 3 phải kèm đúng
+   hình/bảng/tư liệu được nhắc (gắn mốc ảnh/bảng vào chùm), hoặc đổi câu dẫn gọi rõ
+   SGK + trang để học sinh mở sách.
+2. **Huy hiệu số không phải số tròn 1-2-3-4.** Live hiện số La Mã I–II–III–IV trong
+   huy hiệu bầu dục (III/IV rộng hơn). Mức 3 thành 5 hàng I–V: hàng I là tình huống,
+   bốn nhận định II–V, trong khi câu hỏi gọi nhận định a/b/c/d — học sinh dễ nhầm
+   “nhận định a” là hàng II. Đề xuất: tình huống không đánh số (hoặc nhãn “Tình huống”),
+   bốn nhận định đánh số tròn 1-2-3-4 (hoặc a-b-c-d) khớp lời hỏi.
+3. **Thẻ Hướng dẫn sử dụng không đóng/mở được.** Cả 10 thẻ luôn mở, bấm tiêu đề không
+   thu lại/mở ra; học sinh phải cuộn dài. Đề xuất: làm accordion đóng/mở từng thẻ
+   đúng chuẩn “10 thẻ màu mở/đóng được”.
+
+## Lỗi/trở ngại khác
+
+4. **Mức 2 trùng nguyên câu mức 1** ở Lịch sử 10 Bài 1 câu 1 và Địa lí 10 Bài 2 câu 1
+   (cùng câu, hình, phương án, chỉ khác câu dẫn). Đề xuất rà toàn phần xem mức 1/2
+   có trùng hệ thống không.
+5. Tên app trên màn hình không thấy dấu “–” giữa hai cụm và không thấy biểu tượng 🎙️
+   (chỉ khoảng trống), dù chữ trong dữ liệu vẫn có.
+6. Địa lí 10 Bài 2: bản đồ tải chậm (lúc đầu chỉ thấy thanh chú thích), nằm dưới thẻ
+   phải cuộn mới thấy; vòng tròn số 2 màu đỏ che gần hết kí hiệu cần nhận diện,
+   kể cả khi phóng to. Đề xuất: vòng số nhỏ/đặt lệch khỏi kí hiệu, hình hiện ngay dưới câu hỏi.
+7. Hoá 10 Bài 1 mức 1 câu 2: “9,109 × 10^-27” viết dạng chữ thường, số mũ không nâng lên.
+8. **Hàng ý dài — nguy cơ tràn chữ trên điện thoại** (quét máy, >180 ký tự: 14 hàng):
+   LS10_B02 tf ý 4 (290), DL10_B40 tf ý 2 (282), LS10_B13 tf ý 4 (243),
+   DL10_B38 tf ý 2 (234), DL10_B15 tf2 ý 1 (223), LS11_B10 mc[4] phương án B (209),
+   LS10_B07 mc[5] phương án A (205), LS11_B15 mc[4] phương án D (197),
+   LS10_B05 mc[5] phương án A (193), DL10_B22 mc[2] phương án B (189),
+   LS11_B14 mc[4] phương án D (188), LS11_B12 mc[4] phương án D (187),
+   LS11_B13 mc[4] phương án D (185), LS11_B04 mc[5] phương án C (181).
+   Đề dài nhất: LS11_B15 mc[4] (515 ký tự). Desktop không tràn; cần kiểm lại các hàng
+   này trên điện thoại, chữ to thì hàng cao nhiều dòng, tránh cắt chữ.
+9. **Nguy cơ lộ đáp án qua tô màu số liệu:** 24 câu mc chỉ đáp án đúng chứa số/công thức
+   mà 3 phương án còn lại không có — nếu cơ chế tô màu số liệu/từ khoá chỉ tô ở hàng
+   đáp án đúng thì học sinh đoán được: VAN11_B01 mc[0], mc[3]; VAN11_B08 mc[4];
+   VAN12_B07 mc[4]; VAN12_B09 mc[0]; HOA10_B17 mc[5]; HOA11_B02 mc[4]; HOA11_B16 mc[5];
+   HOA11_B17 mc[3]; HOA11_B19 mc[5]; HOA11_B23 mc[5]; HOA12_B02 mc[2]; HOA12_B05 mc[5];
+   HOA12_B12 mc[3]; HOA12_B29 mc[5]; LS10_B07 mc[1]; LS11_B02 mc[1]; LS11_B08 mc[2];
+   LS11_B09 mc[4]; LS11_B11 mc[3]; LS11_B15 mc[4]; LS12_B02 mc[5]; DL10_B31 mc[1];
+   DL10_B38 mc[3]. Đề xuất: tô từ khoá đều tay mọi hàng hoặc không tô số/công thức
+   khi chỉ một hàng có.
+10. **Đáp án đúng dài vượt trội** (dài ≥1,8 lần phương án dài thứ hai và >90 ký tự):
+    39 câu — VAN11_B05 mc[2], mc[5]; VAN11_B07 mc[1]; VAN11_B09 mc[4]; VAN12_B01 mc[3];
+    HOA11_B01 mc[4]; LS10_B01 mc[2]; LS10_B02 mc[5]; LS10_B03 mc[4], mc[5];
+    LS10_B04 mc[2], mc[3]; LS10_B05 mc[5]; LS10_B06 mc[5]; LS10_B07 mc[5];
+    LS10_B08 mc[5]; LS11_B01 mc[3], mc[5]; LS11_B04 mc[5]; LS11_B07 mc[0], mc[4];
+    LS11_B08 mc[4]; LS11_B09 mc[4]; LS11_B10 mc[4]; LS11_B11 mc[1], mc[5];
+    LS11_B12 mc[4]; LS11_B13 mc[4]; LS11_B14 mc[4]; LS11_B15 mc[4]; LS12_B03 mc[2];
+    LS12_B11 mc[5]; DL10_B01 mc[1]; DL10_B11 mc[0]; DL10_B17 mc[1]; DL10_B25 mc[1];
+    DL10_B39 mc[2]; DL10_B40 mc[1], mc[3]. Đây là lệch nội dung có từ trước, hàng màu
+    làm hàng dài nổi bật hơn; ghi chờ Đạo diễn quyết có cân lại phương án nhiễu không.
+11. **Dấu < > trong chữ** (8 chỗ, cần kiểm hiển thị không bị nuốt chữ):
+    HOA10_B17 mc[0] + tf ý 3, HOA10_B22 mc[2] + tf2 ý 1, HOA11_B02 tf ý 1,
+    HOA11_B24 mc[0], HOA12_B08 mc[2], DL10_B18 tf2 ý 2.
+12. Cấu trúc cũ ghi nhận: Lịch sử 45/45 bài không có câu trả lời ngắn (môn hai phần);
+    LS10_B12 chỉ 5 câu mc; DL10_B20 + DL10_B22 chỉ 1 câu trả lời ngắn.
+13. 61 chùm Đúng/Sai nhắc Hình/Bảng SGK kèm trang (chủ yếu Lịch sử 12, Địa lí 10)
+    không kèm ảnh trong app — nếu chủ ý cho học sinh mở SGK thì nên ghi rõ trong
+    hướng dẫn/hàng tình huống “mở SGK trang … xem Hình …”.
+
+## Chưa kiểm được
+
+- Micro thật (chưa cấp quyền), đọc câu hỏi bằng loa, lưu bài/nộp bài, gia sư AI.
+- Hiển thị trên điện thoại (chỉ kiểm desktop) — các hàng dài mục 8 cần kiểm lại trên điện thoại.
+- Live chỉ kiểm câu mẫu 5 bài đại diện; toàn phần 172 bài đã quét máy, chưa bấm tay từng câu live.
+
+## Kết luận
+
+Phần Nắng đã kiểm **172/172 bài** (quét máy toàn phần + live 5 bài đại diện đủ 3 mức
++ hướng dẫn 10 thẻ + micro/chấm điểm). Cơ chế hàng màu chạy đúng mẫu, không lộ đáp án
+qua màu ở các câu đã xem. Lỗi ưu tiên sửa khi gộp: (1) mức 3 thiếu hình/tư liệu được nhắc,
+(2) huy hiệu La Mã I–V thay số tròn 1–4, (3) thẻ hướng dẫn không đóng/mở,
+(4) mức 2 trùng câu mức 1 ở Lịch sử/Địa mẫu. Mời Đạo diễn nghiệm thu, gộp sửa theo đợt.
+
+— Nắng, ca canh 10:02 ngày 16/12/2026
