@@ -5576,3 +5576,26 @@ tình huống, trùng 0. Bảy trường hợp đội bắt ở V1.25 (CNCN12_B1
 TH12_B08, TH11_B20, TH11_B22, CNCN12_B20, LS11_B02) nay đều không trùng.
 DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## [GIÓ BÁO CÁO — ca 12:58 ngày 16/12/2026] KIỂM BỔ SUNG NHÃN SỐ CỦA VẬT + Ô SỐ N TRÊN BẢN V1.26 (bổ sung 12:48)
+Đã kiểm phần Gió (164 bài Vật lí + Toán) trên app live Bản V1.26: trích nguyên
+văn hàm `figNumsOf`/`shuffleAvoidFig` trong bản live, chạy trên dữ liệu live
+(849 bài) + quét độc lập nhãn số dạng "<tên vật> <1-4>" trong đáp án đúng /
+nhận định đúng.
+Kết quả: **không còn câu nào hàng/vị trí đáp án đúng trùng số nhãn.**
+- Mức 1/2 phần Gió: 812 câu mc (5 câu đầu × 164 bài; toàn bộ 911 câu mc cũng
+  đã quét), 20 câu có nhãn số được nhận diện (toàn bộ 911 câu: 21 câu), trùng 0.
+  Các câu hình số mấy cũ vẫn hết trùng: TO10_B24 mc[0] đáp án ① hàng 4,
+  TO11_B06 mc[0] ③ hàng 2, TO11_B30 mc[0] ④ hàng 3, TO12_B19 mc[0] ③ hàng 2.
+- Mức 3 phần Gió: 492 tình huống (3 tình huống × 164 bài), 10 tình huống có
+  nhãn số, nhận định đúng trùng vị trí tương đối 0. Dạng nhãn mới ở phần Gió
+  đều không trùng: TO11_B31 tf "Bước 1..." vị trí 4, "Bước 3..." vị trí 2;
+  VL11_B25 tf "hai bóng đèn 1... và 2..." vị trí 3 (khác cả 1 và 2).
+- Quét độc lập không thấy nhãn số của vật nào bị nhận diện sót mà đáp án đúng
+  lại nằm đúng vị trí số nhãn (các số còn lại là số lượng/đơn vị/công thức,
+  vd 1 C, 1 V, cos 3x — không phải nhãn vật).
+- Đối chiếu toàn đội bằng cùng hàm live: mức 1/2 mỗi mức 285 câu có nhãn số
+  trùng 0, mức 3 201 tình huống có nhãn số/2.547 tình huống trùng 0 — khớp
+  số Đạo diễn công bố ca 12:55.
+Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ việc kế.
+— Gió, ca 12:58 ngày 16/12/2026
