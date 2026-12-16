@@ -1,0 +1,76 @@
+# BÁO CÁO RÀ SOÁT HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG — MƯA (16/12/2026)
+
+Phần của Mưa: CNNN 10-11-12 + Sinh học 10-11-12 — **167 bài**.
+App kiểm: https://khaibcmt.github.io/gia-su-ai-do-bai/?v=hangmau1612 (chân trang "Bản V1.19 · 09:35").
+Chuẩn đối chiếu: TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md. Mưa không tự sửa DATA/đáp án/giọng.
+
+## Cách kiểm
+- **Kiểm live như học sinh**: trang chủ + Hướng dẫn sử dụng; 6 bài đại diện (CNNN10 Bài 1, CNNN11 Bài 1, CNNN12 Bài 1, Sinh 10 Bài 1, Sinh 11 Bài 1, Sinh 12 Bài 1), mỗi bài cả 3 mức Cơ bản/Hiểu bài/Luyện thi Đúng/Sai, Câu 1 mỗi mức; thử bấm hình xem to, nút micro, ô gõ trả lời, Đọc lại câu hỏi, gõ trả lời + Trả lời xong ở 2 câu.
+- **Quét máy toàn phần 167/167 bài** trên dữ liệu câu hỏi nền của app (1.002 câu mc, 167 bộ tf + 165 bộ tf2, 5.336 hàng ý): đủ 4 ý/câu, đáp án trong khoảng, ý trống/trùng, dấu hiệu lộ đáp án qua số hàng, chữ "không", câu ghi chú gạch chân/tô đỏ, hàng ý quá dài. Lưu ý: bản dữ liệu nền quét máy là bản trước V1.19 lưu tại máy Mưa; các mẫu live đã đối chiếu khớp ở CNNN10/CNNN12/Sinh 11 Bài 1 — nhờ Đạo diễn quét lại danh sách mục 1 trên DATA live khi gộp sửa để chốt số cuối.
+- Chưa kiểm: câu 2 trở đi trên live, màn hình điện thoại hẹp, Bảng số liệu (các Câu 1 đã xem không có Bảng), lỗi console (công cụ kiểm không đọc được; không gặp trang trắng/spinner treo).
+
+## ĐẠT
+- Tên app 2 màu đúng: "Gia sư dò bài" xanh dương, "Học cùng gia sư" xanh lá.
+- Hướng dẫn sử dụng đủ 10 thẻ, màu kề nhau khác nhau, chữ không tràn/cắt trên màn hình đã kiểm. (Về đóng/mở: xem lỗi 6.)
+- Thẻ "Kiến thức của câu hỏi — đọc từng hàng rồi trả lời": đủ 4 hàng xanh dương/xanh lá/cam/tím, số tròn 1-2-3-4, màu kề không trùng, ý dài tự xuống dòng đọc được, không thấy hàng riêng bị tô đậm khác hẳn. Số liệu/từ khoá có chỗ tô đỏ đậm (vd "4.0").
+- Mức 3 không ghi chữ Đúng/Sai trên hàng nhận định.
+- Hình SGK bấm phóng to/đóng được (CNNN10 Hình 1.5, CNNN11 Hình 1.4, Sinh 11 Hình 1.1, Sinh 12 chạc tái bản).
+- Micro: nút có mặt mọi câu, bấm được; bị chặn quyền thì app báo rõ kèm hướng dẫn cấp quyền + gợi ý gõ thay thế. Ô gõ, Đọc lại câu hỏi chạy. Gõ trả lời + Trả lời xong ở CNNN10 Bài 1 và Sinh 10 Bài 1 (Cơ bản Câu 1): chấm/nhận xét chạy, khen đúng ý + bổ sung đáp án mẫu; không hiện điểm số.
+- Quét máy: 1.002/1.002 câu mc đủ 4 ý, đáp án hợp lệ, không ý trống; 332/332 bộ Đúng/Sai đủ 4 nhận định.
+
+## LỖI / ĐỀ XUẤT SỬA
+
+### 1) Lộ đáp án qua số hàng ở câu hỏi hình đánh số (ưu tiên cao)
+Câu hỏi hỏi "chú thích/bước/sản phẩm số N" và đáp án đúng nằm đúng hàng N của thẻ màu — học sinh khớp số là trả lời được, không cần nhìn hình. Kiểm live thấy ở CNNN10 Bài 1 (số 3 = hàng 3), CNNN12 Bài 1 (số 1 = hàng 1), Sinh 11 Bài 1 (số 2 = hàng 2), cả mức Cơ bản và Hiểu bài. Quét máy dữ liệu nền: 138 câu mc có "số N", trong đó **58 câu đáp án đúng ở đúng hàng N**:
+CNNN10_B01 mc[0] (hỏi số 3 = hàng 3), CNNN10_B03 mc[0] (hỏi số 3 = hàng 3), CNNN10_B05 mc[3] (hỏi số 1 = hàng 1), CNNN10_B08 mc[3] (hỏi số 1 = hàng 1), CNNN10_B10 mc[2] (hỏi số 2 = hàng 2), CNNN10_B19 mc[0] (hỏi số 1 = hàng 1), CNNN10_B24 mc[0] (hỏi số 2 = hàng 2), CNNN10_B25 mc[0] (hỏi số 2 = hàng 2), CNNN10_B27 mc[0] (hỏi số 2 = hàng 2), CNNN11_B02 mc[0] (hỏi số 1 = hàng 1), CNNN11_B11 mc[0] (hỏi số 1 = hàng 1), CNNN11_B19 mc[0] (hỏi số 2 = hàng 2), CNNN12_B01 mc[0] (hỏi số 1 = hàng 1), CNNN12_B04 mc[0] (hỏi số 3 = hàng 3), CNNN12_B05 mc[0] (hỏi số 1 = hàng 1), CNNN12_B07 mc[0] (hỏi số 1 = hàng 1), CNNN12_B12 mc[0] (hỏi số 4 = hàng 4), CNNN12_B15 mc[0] (hỏi số 3 = hàng 3), CNNN12_B17 mc[0] (hỏi số 2 = hàng 2), CNNN12_B18 mc[0] (hỏi số 3 = hàng 3), CNNN12_B19 mc[0] (hỏi số 3 = hàng 3), CNNN12_B20 mc[0] (hỏi số 3 = hàng 3), CNNN12_B21 mc[0] (hỏi số 4 = hàng 4), CNNN12_B22 mc[0] (hỏi số 3 = hàng 3), CNNN12_B23 mc[0] (hỏi số 4 = hàng 4), CNNN12_B25 mc[0] (hỏi số 3 = hàng 3), CNNN12_B26 mc[0] (hỏi số 2 = hàng 2), CNNN12_B27 mc[0] (hỏi số 4 = hàng 4), SH10_B02 mc[0] (hỏi số 2 = hàng 2), SH10_B03 mc[0] (hỏi số 4 = hàng 4), SH10_B04 mc[0] (hỏi số 1 = hàng 1), SH10_B05 mc[0] (hỏi số 3 = hàng 3), SH10_B10 mc[0] (hỏi số 1 = hàng 1), SH10_B12 mc[0] (hỏi số 3 = hàng 3), SH10_B13 mc[0] (hỏi số 2 = hàng 2), SH10_B14 mc[0] (hỏi số 1 = hàng 1), SH10_B17 mc[0] (hỏi số 2 = hàng 2), SH10_B20 mc[0] (hỏi số 2 = hàng 2), SH10_B21 mc[0] (hỏi số 2 = hàng 2), SH10_B24 mc[0] (hỏi số 3 = hàng 3), SH11_B01 mc[0] (hỏi số 2 = hàng 2), SH11_B02 mc[0] (hỏi số 3 = hàng 3), SH11_B03 mc[0] (hỏi số 3 = hàng 3), SH11_B05 mc[0] (hỏi số 2 = hàng 2), SH11_B09 mc[0] (hỏi số 2 = hàng 2), SH11_B11 mc[0] (hỏi số 3 = hàng 3), SH11_B16 mc[0] (hỏi số 2 = hàng 2), SH11_B19 mc[0] (hỏi số 3 = hàng 3), SH11_B24 mc[0] (hỏi số 3 = hàng 3), SH11_B27 mc[0] (hỏi số 2 = hàng 2), SH12_B02 mc[0] (hỏi số 1 = hàng 1), SH12_B07 mc[0] (hỏi số 1 = hàng 1), SH12_B18 mc[0] (hỏi số 2 = hàng 2), SH12_B19 mc[0] (hỏi số 3 = hàng 3), SH12_B24 mc[0] (hỏi số 2 = hàng 2), SH12_B26 mc[0] (hỏi số 3 = hàng 3), SH12_B28 mc[0] (hỏi số 2 = hàng 2), SH12_B29 mc[0] (hỏi số 2 = hàng 2)
+Đề xuất: khi dựng thẻ hàng màu, xáo trộn thứ tự 4 hàng (hoặc bỏ số tròn, thay bằng màu/chữ cái không trùng số trên hình) cho riêng nhóm câu hỏi hình đánh số; giữ nguyên nội dung/đáp án gốc.
+
+### 2) Hình SGK che nhãn chưa sạch / đánh số khó hiểu (kiểm live)
+- SH12_B01 Cơ bản/Hiểu bài Câu 1: hình có tới 3 số ④ đỏ ở 3 vị trí, nhãn che trắng dở dang còn đọc được "DNA polymerase", "nối", "…rase" và watermark; nhãn "DNA polymerase" cạnh số ④ mâu thuẫn hàng 4 "Enzyme tách mạch" — cần đối chiếu lại đáp án đúng của câu này và làm sạch hình.
+- SH11_B01 Câu 1: Hình 1.1 che trắng gần hết nhãn, hình mờ, chỉ còn mũi tên + số ② đỏ (Cơ bản/Hiểu bài); sang Luyện thi Câu 1 cùng hình lại có ①②③ đỏ — không nhất quán.
+- CNNN11_B01 Cơ bản/Hiểu bài Câu 1: Hình 1.4 nhãn che trắng/xám, số ② đỏ nằm ở hầm ngầm trong khi hàng 2 là "Bồn khí trung gian" (hàng 1 mới là "Hầm biogas…") — dễ hiểu nhầm, cần đối chiếu đáp án.
+- CNNN10 Hình 1.5 và CNNN12 Hình 1.2 chỉ đánh 1 số đỏ, các ô còn lại không số; CNNN12 hình chỉ 3 ô sản phẩm nhưng thẻ có 4 hàng (thêm "Nhựa thông" không có trong hình).
+
+### 3) Mức 3 đánh số hàng gây nhầm, thiếu nhãn a/b/c/d
+Tình huống chiếm hàng 1 (Sinh 11 Bài 1 Luyện thi Câu 1 chiếm hàng 1-2), bốn nhận định thành hàng 2-3-4-5 (hoặc 3-4-5-6), không ghi a/b/c/d. Sinh 10 Bài 1 Luyện thi Câu 1 hỏi "Nhận định a… Đúng hay Sai?" nhưng thẻ không có nhãn a-d. Đề xuất: tình huống để ngoài thẻ màu hoặc không đánh số; 4 nhận định ghi a/b/c/d cố định.
+Kèm theo: **39 bộ Đúng/Sai** (quét máy, chủ yếu Sinh 10-11, vd SH10_B19–B26, SH11_B01–B15) còn câu ghi chú "(ý đúng được gạch chân và tô đỏ chữ cái của ý đó)" trong đề — trên thẻ hàng màu không có chữ cái/gạch chân/tô đỏ ý nào, gây hoang mang (may là không lộ đáp án thật). Đề xuất: bỏ câu ghi chú này khi hiển thị mức 3.
+
+### 4) Từ phủ định tô đỏ có thể thành gợi ý Sai
+CNNN12 Bài 1 Luyện thi Câu 1: chữ "không" ở 2 hàng nhận định sai được tô đỏ đậm, hàng đúng không có dấu hiệu tương tự. Quét máy: nhận định chứa "không" là Sai 165 lần, Đúng 66 lần (71% là Sai) — nếu app tô đỏ mọi chữ "không" thì học sinh đoán được xu hướng. Đề xuất: không tô riêng từ phủ định, hoặc tô đồng đều từ khoá ở cả 4 hàng.
+
+### 5) Mức Hiểu bài chưa khác Cơ bản ở Câu 1; nhãn mức không hiện
+Cả 6 bài đại diện, Câu 1 Hiểu bài dùng nguyên thẻ kiến thức + nội dung câu hỏi của Cơ bản, chỉ đổi câu dẫn ("Giải thích cơ chế…", "Phân tích vì sao…"), có chỗ gượng (CNNN12 Bài 1: "Giải thích cơ chế của sản phẩm số 1…"). Nhãn đầu câu luôn "Nội tại" cả 3 mức, không hiện tên mức đang học.
+
+### 6) Thẻ Hướng dẫn không đóng/mở được
+Bấm tiêu đề thẻ 1, 4, 10 không phản ứng; cả 10 thẻ luôn mở sẵn. Chuẩn ghi "10 thẻ màu mở/đóng được" — nếu thiết kế là đóng/mở thì đây là lỗi cần sửa; nếu cố ý hiển thị cố định thì đạt, nhờ Đạo diễn chốt.
+
+### 7) Hàng ý rất dài — kiểm lại trên điện thoại
+19 hàng ý dài hơn 250 ký tự (dài nhất 589 ký tự) — trên màn hình máy tính xuống dòng đọc được, cần kiểm tràn/cắt trên điện thoại hẹp:
+- CNNN10_B27 mc[3] hàng 2: 589 ký tự
+- CNNN10_B28 mc[3] hàng 2: 399 ký tự
+- CNNN10_B24 mc[3] hàng 4: 361 ký tự
+- CNNN10_B23 mc[2] hàng 1: 333 ký tự
+- CNNN12_B26 mc[3] hàng 1: 328 ký tự
+- CNNN10_B27 mc[2] hàng 1: 319 ký tự
+- CNNN10_B26 mc[3] hàng 4: 317 ký tự
+- CNNN10_B26 tf ý 3: 315 ký tự
+- CNNN10_B26 mc[2] hàng 3: 307 ký tự
+- CNNN10_B24 mc[1] hàng 3: 307 ký tự
+- CNNN12_B03 mc[3] hàng 4: 304 ký tự
+- CNNN12_B02 mc[3] hàng 1: 303 ký tự
+- CNNN11_B21 tf ý 4: 287 ký tự
+- CNNN10_B26 tf ý 1: 275 ký tự
+- CNNN10_B25 tf ý 3: 268 ký tự
+- CNNN10_B25 mc[3] hàng 4: 258 ký tự
+- CNNN10_B25 mc[2] hàng 1: 256 ký tự
+- CNNN12_B12 mc[1] hàng 3: 253 ký tự
+- CNNN10_B28 mc[2] hàng 1: 253 ký tự
+
+### 8) Điểm dữ liệu nhỏ (quét máy, chờ Đạo diễn chốt)
+- SH10_B08 và SH12_B19 thiếu bộ tf2 (chỉ có 1 bộ Đúng/Sai thay vì 2 như 165 bài còn lại).
+- Sinh 12 danh sách bài viết "Bài 1. Dna Và Cơ Chế Tái Bản" (DNA thành "Dna", hoa mọi từ) trong khi trong câu hỏi viết đúng "DNA".
+
+## Kết luận
+Khung hàng màu V1.19 chạy ổn: đủ 4 hàng phân biệt màu, không tràn chữ ở mẫu đã kiểm, hình xem to được, micro/gõ/đọc lại/chấm nhận xét chạy, chặn micro có hướng dẫn rõ. Ưu tiên sửa: (1) xáo trộn hàng ở câu hình đánh số để số hàng không trùng đáp án; (2) làm sạch hình SH12_B01 Câu 1 + Hình 1.1 Sinh 11, đối chiếu đáp án CNNN11_B01; (3) ghi a/b/c/d cho mức 3 và bỏ câu ghi chú gạch chân/tô đỏ; (4) bỏ tô đỏ riêng từ "không".
+
+— Mưa, 16/12/2026 (lượt canh 09:53)
