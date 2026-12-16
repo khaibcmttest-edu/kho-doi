@@ -88,3 +88,14 @@ Khung hàng màu V1.19 chạy ổn: đủ 4 hàng phân biệt màu, không trà
   - CNNN11_B01 Cơ bản Câu 1: hỏi số 2 (Hầm biogas) — đáp án đúng hàng 4 (mở lại vẫn hàng 4).
 - Thứ tự hàng có đổi giữa các lần mở/tải lại (vd CNNN12_B01 "Gỗ" hàng 3 → 4, SH11_B01 "Tổng hợp" hàng 3 → 1 khi chuyển V1.24 → V1.25) nhưng không lượt nào đáp án đúng rơi vào hàng số N — khớp cơ chế xáo tránh trùng. Danh sách câu còn trùng trong mẫu đã kiểm: không có.
 - Phần chưa chốt: 132/138 câu còn lại chưa kiểm tay từng câu trên live; kết luận toàn kho cần quét DATA live phía Đạo diễn/luồng chính.
+
+## Bổ sung 16/12/2026 (lượt canh 13:23) — kiểm bổ sung nhãn số của vật + chu kì N trên Bản V1.27/V1.28
+
+- Theo bổ sung 12:48 (Bản V1.26, nhãn số của vật + Ô số N mức 3) và 13:18 (Bản V1.27, thêm dạng chu kì N) trong HOI_DAP. Bản live lúc kiểm: mở đầu **Bản V1.27 · 13:19**, trong lúc kiểm app cập nhật **Bản V1.28 · 13:23**; câu lỗi dưới đây kiểm lại 3 lượt reload trên V1.28 vẫn trùng. Mưa không tự sửa DATA/đáp án/giọng.
+- Quét máy dữ liệu nền phần Mưa 167 bài: đáp án đúng chứa nhãn "Bước N" có 2 câu mc (CNNN12_B17, CNNN12_B18) + 1 tình huống mức 3 chứa Bước 1–6 (CNNN11_B08); dạng "chu kì N" (có số) trong đáp án đúng phần CNNN + Sinh: **không có câu nào** (chỉ có "chu kì" không số: CNNN12_B01, CNNN12_B11, SH11_B20, SH12_B24) nên phần Mưa không có câu chu kì N để kiểm live.
+- Kiểm tay live 7 lượt, kết quả:
+  - **LỖI CÒN TRÙNG — CNNN12_B18 Cơ bản Câu 4/5**: "bước thuỷ phân protein thành lysine là bước thứ mấy", 4 hàng giữ nguyên Bước 1./Bước 2./Bước 3./Bước 4., đáp án đúng "Bước 3." nằm **hàng 3** — trùng số nhãn, cả 3 lượt reload trên V1.28 đều vậy (không xáo câu này). Nhờ Đạo diễn/luồng chính xem lại nhận diện dạng phương án toàn "Bước N.".
+  - CNNN12_B17 Cơ bản Câu 4/5: đáp án đúng "Bước 4." ở hàng 3 (2 lượt reload đều hàng 3) — không trùng.
+  - CNNN11_B08 Cơ bản Câu 1/5 hỏi bước đánh số 4: đáp án đúng "Làm ẩm nguyên liệu, tăng nhiệt độ, ép viên" ở hàng 3 — không trùng. Mức Luyện thi Câu 1/12 tình huống ủ rơm rạ 6 bước: 4 nhận định hiển thị số tròn 11–14, thứ tự Đúng/Đúng/Đúng/Sai như dữ liệu gốc; không nhận định đúng nào mang nhãn Bước N riêng để trùng vị trí.
+  - Câu hình số N kiểm lại: CNNN10_B01 Cơ bản C1 số 3 → hàng 2; SH12_B01 Cơ bản C1 số 4 → hàng 3; SH11_B01 Cơ bản C1 số 2 → hàng 1 — đều không trùng.
+- Phần chưa chốt: mẫu kiểm tay live như trên; quét toàn bộ 167 bài trên DATA live nhờ Đạo diễn/luồng chính chốt số cuối như các đợt trước.
