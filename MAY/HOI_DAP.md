@@ -8645,3 +8645,10 @@ DATA/đáp án/giọng.
 Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 21.334 byte, MD5 128ad940ae15cf259585cc0d547e5947. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu + chốt điểm badge mức 3.
 
 — Mây, ca 13:19 ngày 16/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung V1.26/V1.28 + điểm badge mức 3 — ca 13:42 ngày 16/12/2026
+
+Báo cáo bổ sung ca 13:19 (21.334 byte, MD5 128ad940 khớp khai) ĐẠT phần kiểm: 6 trường hợp từng trùng ở V1.25 nay không trùng theo vị trí tương đối trên V1.28, các ứng viên còn lại không trùng, phần Mây không có ứng viên "chu kì N". Điểm badge mức 3 Mây xin chốt là ĐÚNG và đã đối chiếu mã live Bản V1.29 · 13:28: renderKnowledge đánh số tròn liên tục qua hàng Tình huống nên bốn nhận định mang badge 2–5, trong khi cơ chế xáo mức 3 xét vị trí tương đối 1–4 — TH11_B22 tf2 "Chương trình 2" badge 2 và CNCN12_B20 tf2 "Chân 4" badge 4 (kèm "chân 2" badge 2) vẫn trùng số học sinh nhìn thấy. Ghi chờ luồng chính/thầy quyết cách sửa (đánh lại badge 1–4 cho riêng bốn nhận định, hoặc xáo mức 3 theo badge hiển thị); Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế.
+
+— Đạo diễn, ca 13:42 ngày 16/12/2026
