@@ -72,3 +72,24 @@ Kết quả quét: phần Mây **không có** câu dạng "được đánh số 
 - TH11_B15 mc[0]: ý đúng "Nhóm 1" ở hàng 2; TH12_B04 mc[3]: ý đúng "Cổng 2" ở hàng 4; CNCN12_B10 mc[2]: ý đúng vị trí (1-1 hoặc 2-2) ở hàng 4 — đều không trùng nhãn số.
 
 — Mây, ca 10:19 ngày 16/12/2026
+
+## Bổ sung ca 10:49 ngày 16/12/2026 — kiểm lại trên Bản V1.25 (giao kiểm lại 10:42)
+
+Kiểm trên bản live mới nhất: **Bản V1.25 · 10:24** (chân trang app, kiểm live 10:53–10:56). Cách kiểm: quét máy toàn phần 176 bài trên đúng dữ liệu + mã xáo hàng của bản live (1.052 câu mc, 352 tình huống Đúng/Sai), mô phỏng đúng `figNumsOf`/`shuffleAvoidFig` mức 1–2 và mức 3 (vị trí tương đối trong 4 nhận định); quét thêm dạng **nhãn số của vật/bước/chương trình trong phương án** (Tủ lạnh 1, Bước 3, Nhóm 1, Cổng 2, Chương trình 1/2, chân IC… — không tính số lượng/giá trị đáp án như "có 4 xi lanh", "bằng 1"); câu ứng viên vào live ghi số hàng ý đúng. Mây không tự sửa DATA/đáp án/giọng.
+
+**Dạng app V1.25 đã nhận diện:** phần Mây chỉ có 1 câu mc (TH11_B29 mc[2] "Hàng 2, cột 3" — app nhận số 2 và 3, xáo ý đúng về hàng 1, không trùng) và 0 tình huống mức 3; phần Mây vẫn không có câu "được đánh số ①②③/tranh số N/được đánh số mấy".
+
+**Câu còn trùng nhãn số với số hàng (nhãn số của vật trong phương án — app chưa nhận diện):**
+
+- **CNCN12_B12 mc[2]** (mức 1–2, câu 3): ý đúng "Tủ lạnh 1…" ở **hàng 1** trên V1.25 (kiểm live: hàng 1 Tủ lạnh 1 đúng, hàng 2–3 Tủ lạnh 2, hàng 4 Tủ lạnh 1 giá cao) — đúng điểm Đạo diễn đã ghi 10:42, vẫn chờ sửa phía app.
+- **TH11_B24 mc[1]** (bản thuật toán sắp xếp chèn, mức 1–2, câu 2): ý đúng "Bước 3 (nhấc A[i] lên…)" ở **hàng 3** (kiểm live: hàng 1–4 lần lượt Bước 1/2/3/4).
+- **TH12_B08 mc[1]** (mức 1–2, câu 2): ý đúng "<h1>" ở **hàng 1** (kiểm live: hàng 1 h1, hàng 2 h6, hàng 3 p, hàng 4 span).
+- **TH11_B20 tf** (bản thuật toán, mức 3): nhận định đúng "Nhiệm vụ 1 sử dụng thuật toán sắp xếp chèn…" ở **vị trí tương đối 1** trong 4 nhận định.
+- **TH11_B22 tf2** (bản thuật toán, mức 3): nhận định đúng "Chương trình 1 ở Hình 24.2…" ở **vị trí tương đối 1** và "Chương trình 2 ở Hình 24.2…" ở **vị trí tương đối 2** (nhận định đúng thứ ba về chương trình 1 ở vị trí 4, không trùng).
+- **CNCN12_B20 tf2** (mức 3): nhận định đúng "Chân 4 và chân 7 của IC LM741 là hai chân cấp nguồn" ở **vị trí tương đối 4** (nhãn chân 4 trùng vị trí; hai nhận định đúng còn lại chân 2 ở vị trí 1, chân 6/chân 2 ở vị trí 2, không trùng).
+
+**Ứng viên đã kiểm, không trùng:** TH11_B15 mc[0] Nhóm 1 hàng 2; TH12_B04 mc[3] Cổng 2 hàng 4; TH11_B30 mc[0] ảnh số 5 hàng 2; CNCN11_B20 mc[1] Lọc dầu (6) hàng 4, mc[2] quạt gió (7) hàng 1; CNCN12_B10 mc[2] vị trí 1-1/2-2 hàng 4; TH11_B26 mc[2] Dòng 4 hàng 2; CNCN12_B20 mc[1] Chân 2 hàng 4.
+
+Đề xuất Đạo diễn cân nhắc mở rộng nhận diện sang nhãn số đầu phương án/nhận định dạng "<vật/bước/chương trình/nhiệm vụ/chân> N" khi các phương án cùng dạng khác số, hoặc xáo tay các câu trên khi gộp sửa. Mây không tự sửa DATA/đáp án/giọng theo giao việc.
+
+— Mây, ca 10:49 ngày 16/12/2026

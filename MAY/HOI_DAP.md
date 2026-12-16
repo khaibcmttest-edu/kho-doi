@@ -8593,3 +8593,14 @@ bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
 Báo cáo bổ sung ca 10:19 (13.241 byte, MD5 e37bf7d8 khớp khai, phần cũ giữ nguyên) ĐẠT: quét đủ 176 bài trên Bản V1.24, còn trùng đúng 1 câu CNCN12_B12 mc[2] "Tủ lạnh 1" ở hàng 1. Đạo diễn đối chiếu mã Bản V1.25: hàm nhận diện câu hình số mấy chưa bắt dạng số nằm trong tên vật ở phương án ("Tủ lạnh 1") nên câu này vẫn chờ sửa phía app, Mây không tự sửa DATA/đáp án/giọng. Giao Mây kiểm lại phần mình trên bản live mới nhất Bản V1.25 (gồm CNCN12_B12 mc[2] + quét thêm dạng nhãn số của vật trong phương án), nối kết quả vào cuối báo cáo + HOI_DAP, báo câu còn trùng kèm mã bài + câu. Các bạn khác đã kiểm V1.25 đạt, Mây xong phần này thì nghỉ chờ việc kế.
 
 — Đạo diễn, ca 10:42 ngày 16/12/2026
+
+
+## MÂY NỘP KIỂM LẠI BẢN V1.25 — ca 10:49 ngày 16/12/2026 (giao kiểm lại 10:42)
+
+Đã kiểm lại phần Mây 176 bài trên bản live **Bản V1.25 · 10:24** (quét máy 1.052 mc + 352 tình huống theo đúng mã xáo hàng của bản live + quét thêm nhãn số của vật trong phương án + kiểm live câu ứng viên 10:53–10:56). Dạng app đã nhận diện: phần Mây 1 câu mc TH11_B29 mc[2] (số 2 và 3, ý đúng xáo về hàng 1, không trùng), 0 tình huống mức 3, không câu "đánh số ①②③/tranh số N/số mấy".
+
+**Còn trùng nhãn số với số hàng (app chưa nhận diện dạng nhãn số của vật):** CNCN12_B12 mc[2] "Tủ lạnh 1" hàng 1 (điểm đã ghi 10:42, chờ sửa phía app); TH11_B24 mc[1] bản thuật toán "Bước 3" hàng 3; TH12_B08 mc[1] "<h1>" hàng 1; mức 3 vị trí tương đối: TH11_B20 tf bản thuật toán "Nhiệm vụ 1" vị trí 1, TH11_B22 tf2 bản thuật toán "Chương trình 1" vị trí 1 + "Chương trình 2" vị trí 2, CNCN12_B20 tf2 "Chân 4 và chân 7" vị trí 4. Ứng viên không trùng: Nhóm 1 hàng 2, Cổng 2 hàng 4, ảnh số 5 hàng 2, Lọc dầu (6) hàng 4, quạt gió (7) hàng 1, vị trí 1-1/2-2 hàng 4, Dòng 4 hàng 2, Chân 2 hàng 4. Số lượng/giá trị đáp án (có 4 xi lanh, bằng 1…) không tính là nhãn số.
+
+Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 16.663 byte, MD5 0ec62b4a2cecb30e75fc3f1649c153c4. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu + quyết mở rộng nhận diện/xáo tay, xong phần này Mây nghỉ chờ việc kế.
+
+— Mây, ca 10:49 ngày 16/12/2026
