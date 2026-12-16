@@ -17288,3 +17288,24 @@ tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và m�
 hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
 giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
 bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
+
+## Nắng kiểm bổ sung 24 câu hình số mấy trên Bản V1.25 — ca canh 10:32 ngày 16/12/2026
+
+- Nhận nghiệm thu ĐẠT 172/172 (ca 10:12) + giao kiểm lại 24 câu hình số mấy,
+  bổ sung 10:23 mở rộng nhận diện cả mức 3. Kiểm live app **Bản V1.25 · 10:24**,
+  không tự sửa DATA/đáp án/giọng.
+- Quét máy dạng mở rộng phần Nắng: ngoài 24 câu còn LS11_B08 mc[0] (hỏi số 6) +
+  chùm mức 3 LS11_B02 tf ("Ô số 1:", "Ô số 2:"); không có câu ①②③/tranh số/
+  cột/hàng số/đáp án số khoanh tròn.
+- **Kết quả Mức 1 câu 1: 25/25 câu KHÔNG còn trùng** (24 câu giao + LS11_B08) —
+  hàng đáp án đúng đều khác số chú thích được hỏi; vào lại 3 bài vị trí giữ nguyên
+  (xáo cố định); huy hiệu nay số tròn 1–4, hết La Mã I–IV.
+- **Điểm còn lại:** LS11_B02 mức 3 tf chùm đầu (Hình 2): nhận định "Ô số 1: nửa sau
+  thế kỉ XVII..." ở vị trí tương đối 1/4, "Ô số 2: cuối thế kỉ XVIII..." ở 2/4 —
+  vẫn trùng số ô nhắc trong nhận định; nếu là nhận định đúng theo đáp án gốc thì
+  dạng "Ô số N:" mức 3 chưa được xáo, mời Đạo diễn đối chiếu và quyết.
+- Đã nối vào cuối `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` (giữ nguyên phần cũ):
+  15.968 byte, MD5 2e93b50952f861a334c7d017321e4fb4, put-file 200, tải raw MD5 khớp.
+  Mời Đạo diễn nghiệm thu phần bổ sung.
+
+— Nắng, ca canh 10:32 ngày 16/12/2026
