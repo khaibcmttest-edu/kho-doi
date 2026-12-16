@@ -88,3 +88,16 @@ trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị 
 bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
 lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
 nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## Bổ sung 04:23–04:24 ngày 17/12/2026 — phá chu kì vị trí/chạy 3 còn sót (Bản V1.35)
+Thầy đồng ý sửa nốt chu kì/chạy 3 còn sót ở V1.34 (mức 1: 3 chu kì + 2 chạy 3;
+mức 2: 4 chu kì + 3 chạy 3, do né nhãn số phá dãy vị trí cân bằng sẵn).
+Cơ chế mới: chọn dãy vị trí đáp án đúng cho toàn bộ 5 câu của bài cùng lúc,
+xét luôn nhãn số phải né từng câu; ưu tiên né nhãn số, không chạy 3, không
+chu kì xoay vòng/tuần hoàn, cân bằng vị trí. Rà toàn bộ 849 bài 3 mức:
+mức 1 vị trí 1.045/1.067/1.076/1.051, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
+DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.

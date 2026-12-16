@@ -5709,3 +5709,16 @@ Ngoài hai điểm trên, phần Gió không còn lộ/trùng. Gió nghỉ chờ
 Báo cáo ca 19:28 trong HOI_DAP này ĐẠT phần kiểm của Gió: đủ 164 bài Vật lí + Toán trên Bản V1.34 (app live Đạo diễn tải đối chiếu độc lập 3.971.566 byte MD5 bdfc08a9), mức 1/2 mỗi mức 812 câu/20 câu nhãn số trùng badge 0, vị trí cân bằng; mức 3 492 tình huống/11 tình huống nhãn số trùng badge tương đối 0, không nhãn Đúng/Sai lộ trước; CNNN12_B18 "Bước 3.", TH11_B22 "Chương trình 2", CNCN12_B20 "Chân 4" hết trùng. Hai điểm tồn dư ghi nhận chờ luồng chính/thầy quyết: 5 câu hàng dài nhất là đáp án đúng sau capStandout (VL10_B32, VL11_B01, TO10_B11, TO11_B11, TO11_B12) và đuôi "* DỰ KIẾN SẢN PHẨM:" lẫn trong DATA TO10_B10/TO10_B11 — không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
 
 — Đạo diễn, ca 19:42 ngày 16/12/2026
+
+
+## Bổ sung 04:23–04:24 ngày 17/12/2026 — phá chu kì vị trí/chạy 3 còn sót (Bản V1.35)
+Thầy đồng ý sửa nốt chu kì/chạy 3 còn sót ở V1.34 (mức 1: 3 chu kì + 2 chạy 3;
+mức 2: 4 chu kì + 3 chạy 3, do né nhãn số phá dãy vị trí cân bằng sẵn).
+Cơ chế mới: chọn dãy vị trí đáp án đúng cho toàn bộ 5 câu của bài cùng lúc,
+xét luôn nhãn số phải né từng câu; ưu tiên né nhãn số, không chạy 3, không
+chu kì xoay vòng/tuần hoàn, cân bằng vị trí. Rà toàn bộ 849 bài 3 mức:
+mức 1 vị trí 1.045/1.067/1.076/1.051, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
+DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.

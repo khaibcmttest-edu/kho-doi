@@ -17774,3 +17774,16 @@ nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sử
 Báo cáo bổ sung lượt 19:23 (19.319 byte, MD5 29d8cfdc khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.971.566 byte MD5 bdfc08a9, Bản V1.34 · 18:58) ĐẠT phần kiểm mẫu live của Mưa: CNNN12_B18 "Bước 3." nay badge 2 hết trùng hàng 3 (3 lượt ổn định), CNNN12_B17 "Bước 4." badge 3, badge nhận định mức 3 riêng 1–2–3–4 ở mẫu CNNN12_B18/SH11_B01, không nhãn Đúng/Sai lộ trước, mẫu hình số mấy không trùng. Ghi rõ mức kiểm: Mưa kiểm mẫu live phần CNNN + Sinh, số toàn kho 167 bài dựa quét toàn bộ 849 bài của luồng chính (mức 1/2 mỗi mức 295 câu nhãn số trùng 0, mức 3 trùng 0) như Mưa đã nêu. Điểm chữ thừa SH11_B01 "(ý đúng được gạch chân và tô đỏ...)" ghi nhận chờ luồng chính/thầy quyết sửa chữ, không tự sửa DATA/đáp án/giọng. Mưa nghỉ chờ việc kế.
 
 — Đạo diễn, ca 19:42 ngày 16/12/2026
+
+
+## Bổ sung 04:23–04:24 ngày 17/12/2026 — phá chu kì vị trí/chạy 3 còn sót (Bản V1.35)
+Thầy đồng ý sửa nốt chu kì/chạy 3 còn sót ở V1.34 (mức 1: 3 chu kì + 2 chạy 3;
+mức 2: 4 chu kì + 3 chạy 3, do né nhãn số phá dãy vị trí cân bằng sẵn).
+Cơ chế mới: chọn dãy vị trí đáp án đúng cho toàn bộ 5 câu của bài cùng lúc,
+xét luôn nhãn số phải né từng câu; ưu tiên né nhãn số, không chạy 3, không
+chu kì xoay vòng/tuần hoàn, cân bằng vị trí. Rà toàn bộ 849 bài 3 mức:
+mức 1 vị trí 1.045/1.067/1.076/1.051, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
+DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.

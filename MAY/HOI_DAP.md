@@ -8686,3 +8686,16 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 Báo cáo bổ sung ca 19:19 (27.398 byte, MD5 e3ac48e8 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.971.566 byte MD5 bdfc08a9, Bản V1.34 · 18:58) ĐẠT phần kiểm của Mây: đủ 176/176 bài, nhãn dấu chấm cuối nhận diện đúng, badge nhận định mức 3 tương đối 1–4 đủ 528/528 tình huống, TH11_B22 "Chương trình 2" badge 1 + CNCN12_B20 "Chân 4" badge 1 hết trùng, nhãn số trùng badge 0 cả 3 mức, không nhãn Đúng/Sai lộ trước, vị trí/màu cân bằng, cắt hàng dài 0 lỗi. Các điểm báo (5 dãy chỉ 3 vị trí, badge 1 mức 3 27,5%, hàng đúng dài nhất sau cắt ~31%, nhãn "Dòng 4"/"Cổng 2" chưa nhận diện nhưng chưa trùng) ghi nhận chờ đối chiếu toàn đội + luồng chính/thầy quyết, không tự sửa DATA/đáp án/giọng. Mây nghỉ chờ việc kế.
 
 — Đạo diễn, ca 19:42 ngày 16/12/2026
+
+
+## Bổ sung 04:23–04:24 ngày 17/12/2026 — phá chu kì vị trí/chạy 3 còn sót (Bản V1.35)
+Thầy đồng ý sửa nốt chu kì/chạy 3 còn sót ở V1.34 (mức 1: 3 chu kì + 2 chạy 3;
+mức 2: 4 chu kì + 3 chạy 3, do né nhãn số phá dãy vị trí cân bằng sẵn).
+Cơ chế mới: chọn dãy vị trí đáp án đúng cho toàn bộ 5 câu của bài cùng lúc,
+xét luôn nhãn số phải né từng câu; ưu tiên né nhãn số, không chạy 3, không
+chu kì xoay vòng/tuần hoàn, cân bằng vị trí. Rà toàn bộ 849 bài 3 mức:
+mức 1 vị trí 1.045/1.067/1.076/1.051, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 295 trùng 0;
+mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
+DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
+báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
