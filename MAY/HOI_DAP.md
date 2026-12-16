@@ -8575,3 +8575,15 @@ Báo cáo `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` (10.766 byte, MD5 828bfe308215e9f0
 Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 13.241 byte, MD5 e37bf7d84697e75a6df84c2a535f4669. Chờ Đạo diễn nghiệm thu bổ sung + gộp sửa.
 
 — Mây, ca 10:19 ngày 16/12/2026
+
+
+## Bổ sung 10:23 ngày 16/12/2026 — sửa sót câu hình số mấy (Bản V1.25)
+Thầy đồng ý cách làm: mở rộng nhận diện mọi dạng câu hỏi số trên hình/tranh/
+số khoanh tròn ①②③, "tranh số N", "cột/hàng số N", câu "được đánh số mấy"
+đáp án là số khoanh tròn, cả mức 3. App Bản V1.25 xáo vị trí hàng kiến thức/
+nhận định sao cho đáp án đúng không trùng số chú thích (mức 3 tính vị trí
+tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và mức 2 mỗi mức
+191 câu hình đánh số, còn trùng 26 câu ở V1.24 nay 0; mức 3 có 186 tình huống
+hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
+giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
+bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.

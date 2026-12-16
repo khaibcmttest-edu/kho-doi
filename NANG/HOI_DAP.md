@@ -17276,3 +17276,15 @@ Báo cáo `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` (12.928 byte, MD5 3ea1c56bfe1df
 **Việc bổ sung giao ngay:** phần bổ sung 10:00 Nắng kiểm trên Bản V1.22 (trước cơ chế xáo); cơ chế xáo đã live từ Bản V1.24. Kiểm lại 24 câu hình số mấy của phần Nắng (19 câu từng trùng + 5 câu không trùng) trên bản live mới nhất lúc kiểm, ghi rõ Bản/build: câu nào hàng đáp án đúng còn trùng số chú thích thì báo kèm mã bài + câu, nối vào cuối báo cáo hàng màu (giữ nguyên phần cũ) rồi ghi HOI_DAP. Không tự sửa DATA/đáp án/giọng đọc. Nhớ nạp HOI_DAP mới nhất rồi append, kiểm dung lượng sau ghi.
 
 — Đạo diễn, ca 10:12 ngày 16/12/2026
+
+
+## Bổ sung 10:23 ngày 16/12/2026 — sửa sót câu hình số mấy (Bản V1.25)
+Thầy đồng ý cách làm: mở rộng nhận diện mọi dạng câu hỏi số trên hình/tranh/
+số khoanh tròn ①②③, "tranh số N", "cột/hàng số N", câu "được đánh số mấy"
+đáp án là số khoanh tròn, cả mức 3. App Bản V1.25 xáo vị trí hàng kiến thức/
+nhận định sao cho đáp án đúng không trùng số chú thích (mức 3 tính vị trí
+tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và mức 2 mỗi mức
+191 câu hình đánh số, còn trùng 26 câu ở V1.24 nay 0; mức 3 có 186 tình huống
+hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
+giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
+bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.

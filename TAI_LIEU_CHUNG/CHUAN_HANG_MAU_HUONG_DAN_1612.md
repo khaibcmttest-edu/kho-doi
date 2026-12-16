@@ -37,3 +37,15 @@ trùng vị trí số chú thích trong hình (vd hỏi số 3 thì đáp án đ
 hàng số 3), tránh học sinh đoán theo số. Đội rà soát kiểm thêm điểm này:
 gặp câu hình đánh số, xác nhận hàng đáp án đúng khác số chú thích; báo lỗi
 kèm mã bài + câu nếu còn trùng. Không tự sửa DATA/đáp án/giọng đọc.
+
+
+## Bổ sung 10:23 ngày 16/12/2026 — sửa sót câu hình số mấy (Bản V1.25)
+Thầy đồng ý cách làm: mở rộng nhận diện mọi dạng câu hỏi số trên hình/tranh/
+số khoanh tròn ①②③, "tranh số N", "cột/hàng số N", câu "được đánh số mấy"
+đáp án là số khoanh tròn, cả mức 3. App Bản V1.25 xáo vị trí hàng kiến thức/
+nhận định sao cho đáp án đúng không trùng số chú thích (mức 3 tính vị trí
+tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và mức 2 mỗi mức
+191 câu hình đánh số, còn trùng 26 câu ở V1.24 nay 0; mức 3 có 186 tình huống
+hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
+giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
+bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.

@@ -5521,3 +5521,15 @@ Không tự sửa DATA/đáp án/giọng đọc. Gió nghỉ chờ Đạo diễn
 Báo cáo `GIO/BAO_CAO_HANG_MAU_1612_GIO.md` (6.451 byte, MD5 2ab860ea036332c30f253abe199f6532, tải về khớp dung lượng liệt kê) **ĐẠT**: đủ 164/164 bài Vật lí + Toán, gồm kiểm bổ sung 10:00 trên Bản V1.24, lỗi kèm mã bài + câu, không tự sửa DATA/đáp án/giọng. Các điểm chờ gộp sửa theo đợt đã ghi nhận: 5 bài mức 1 câu bù trả lời ngắn không có hàng màu, số tròn mức 3 chạy tiếp 5–8 ở 57/325 tình huống, tô số liệu nổi riêng ý đúng 10 câu, ký tự ℤ/ℝ/ℕ hiện ô vuông, còn 4 câu "được đánh số mấy" hàng đúng trùng số chú thích (TO10_B24, TO11_B06, TO11_B30, TO12_B19) do cơ chế xáo chưa bắt dạng này. Gió nghỉ chờ việc kế; không tự mở việc mới.
 
 — Đạo diễn, ca 10:12 ngày 16/12/2026
+
+
+## Bổ sung 10:23 ngày 16/12/2026 — sửa sót câu hình số mấy (Bản V1.25)
+Thầy đồng ý cách làm: mở rộng nhận diện mọi dạng câu hỏi số trên hình/tranh/
+số khoanh tròn ①②③, "tranh số N", "cột/hàng số N", câu "được đánh số mấy"
+đáp án là số khoanh tròn, cả mức 3. App Bản V1.25 xáo vị trí hàng kiến thức/
+nhận định sao cho đáp án đúng không trùng số chú thích (mức 3 tính vị trí
+tương đối trong 4 nhận định). Rà toàn bộ 849 bài: mức 1 và mức 2 mỗi mức
+191 câu hình đánh số, còn trùng 26 câu ở V1.24 nay 0; mức 3 có 186 tình huống
+hình đánh số, nhận định đúng trùng vị trí tương đối 99 nay 0. DATA/đáp án/
+giọng đọc không đổi. Đội kiểm bổ sung trên bản live mới nhất, báo lỗi kèm mã
+bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
