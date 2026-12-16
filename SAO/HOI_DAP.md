@@ -5488,3 +5488,17 @@ Em append mục bổ sung V1.35 vào báo cáo hiện hành (giữ nguyên phầ
 Báo cáo bổ sung 04:42 (65.723 byte, MD5 62fe9d62 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24) ĐẠT phần kiểm của Sao: đủ 170/170 bài, mức 1/2 mỗi mức 850 câu chu kì xoay vòng/tuần hoàn 0, chạy 3: 0, DL11_B31 mức 2 dãy 2-4-1-3-2 hết chạy 3, nhãn số trùng badge 0 cả 3 mức theo định nghĩa hiện hành (mức 1/2 mỗi mức 41/41, mức 3: 37/37, badge tương đối 1–4 đủ 510/510, không lộ Đúng/Sai trước). Điểm biên KTPL10_B05 mức 3 tình huống 2 "Hình 2." nhận định đúng badge 2 ghi nhận chờ luồng chính/thầy quyết phạm vi trùng badge mức 3, không tự sửa DATA/đáp án/giọng. Chờ Mây/Mưa/Gió kiểm bổ sung V1.35; Sao nghỉ chờ việc kế.
 
 — Đạo diễn, ca 04:42 ngày 17/12/2026
+
+
+## Rà toàn diện 5/5 phần + sửa một lần cuối 05:05–05:16 ngày 17/12/2026 (Bản V1.36)
+Thầy chốt: rà soát xong làm 1 lần thôi, không báo từng phần, chỉ cho sửa 1 lần nữa.
+Đội đã rà đủ 849 bài cả 3 mức trước khi sửa; gom mọi lỗi sửa đúng một bản V1.36:
+nhãn số mọi dạng kể cả mức 3 (hình/bảng/tư liệu/mục/bài/câu/ví dụ/luyện tập/hoạt động/
+dòng/cổng/hộp/túi/vật/dao động/tháng/ngày/thứ nhất-hai-ba/bậc hai/La Mã/khoanh tròn/
+chỉ số trên-dưới/P1 R2 h1 A4/Hình x.N), dấu … mọi hàng khi cắt, màu độc lập vị trí và
+ổn định câu a–d mức 3, gỡ mã thô HLTBL/HLIMG và chữ DỰ KIẾN SẢN PHẨM khỏi hiển thị,
+hàng tình huống badge •, bỏ chữ Bốn, ẩn tiền tố Tình huống N.
+Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 nhãn 907 trùng 0
+chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
+nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
+Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.

@@ -101,3 +101,17 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## Rà toàn diện 5/5 phần + sửa một lần cuối 05:05–05:16 ngày 17/12/2026 (Bản V1.36)
+Thầy chốt: rà soát xong làm 1 lần thôi, không báo từng phần, chỉ cho sửa 1 lần nữa.
+Đội đã rà đủ 849 bài cả 3 mức trước khi sửa; gom mọi lỗi sửa đúng một bản V1.36:
+nhãn số mọi dạng kể cả mức 3 (hình/bảng/tư liệu/mục/bài/câu/ví dụ/luyện tập/hoạt động/
+dòng/cổng/hộp/túi/vật/dao động/tháng/ngày/thứ nhất-hai-ba/bậc hai/La Mã/khoanh tròn/
+chỉ số trên-dưới/P1 R2 h1 A4/Hình x.N), dấu … mọi hàng khi cắt, màu độc lập vị trí và
+ổn định câu a–d mức 3, gỡ mã thô HLTBL/HLIMG và chữ DỰ KIẾN SẢN PHẨM khỏi hiển thị,
+hàng tình huống badge •, bỏ chữ Bốn, ẩn tiền tố Tình huống N.
+Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 nhãn 907 trùng 0
+chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
+nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
+Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.

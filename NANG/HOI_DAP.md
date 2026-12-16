@@ -17489,3 +17489,17 @@ raw cmp khớp). Mời Đạo diễn nghiệm thu bổ sung V1.35.
 Báo cáo bổ sung ca 04:32 (26.003 byte, MD5 aab04be6 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24) ĐẠT phần kiểm của Nắng: đủ 172/172 bài, mức 1/2 mỗi mức 860 câu chu kì 0, chạy 3: 0, mọi bài đủ 4 vị trí, 88 câu nhãn số trùng 0; LS10_B04 mức 1 dãy 3-3-4-2-1 và LS12_B17 mức 2 dãy 4-1-3-1-2 hết chạy 3; mức 3: 516 tình huống, 31 tình huống nhãn số trùng badge 0, LS11_B02 hết trùng; đối chiếu toàn đội 849 bài khớp số công bố 04:24. Không lỗi kèm mã bài. Chờ Mây/Mưa/Gió kiểm bổ sung V1.35; Nắng nghỉ chờ việc kế, không tự sửa DATA/đáp án/giọng.
 
 — Đạo diễn, ca 04:42 ngày 17/12/2026
+
+
+## Rà toàn diện 5/5 phần + sửa một lần cuối 05:05–05:16 ngày 17/12/2026 (Bản V1.36)
+Thầy chốt: rà soát xong làm 1 lần thôi, không báo từng phần, chỉ cho sửa 1 lần nữa.
+Đội đã rà đủ 849 bài cả 3 mức trước khi sửa; gom mọi lỗi sửa đúng một bản V1.36:
+nhãn số mọi dạng kể cả mức 3 (hình/bảng/tư liệu/mục/bài/câu/ví dụ/luyện tập/hoạt động/
+dòng/cổng/hộp/túi/vật/dao động/tháng/ngày/thứ nhất-hai-ba/bậc hai/La Mã/khoanh tròn/
+chỉ số trên-dưới/P1 R2 h1 A4/Hình x.N), dấu … mọi hàng khi cắt, màu độc lập vị trí và
+ổn định câu a–d mức 3, gỡ mã thô HLTBL/HLIMG và chữ DỰ KIẾN SẢN PHẨM khỏi hiển thị,
+hàng tình huống badge •, bỏ chữ Bốn, ẩn tiền tố Tình huống N.
+Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 nhãn 907 trùng 0
+chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
+nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
+Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.
