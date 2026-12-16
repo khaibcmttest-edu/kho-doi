@@ -299,3 +299,99 @@ Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức 
 - Kết luận phần Sao: Bản V1.26 đạt tiêu chí bổ sung 12:48 trên đủ 170 bài, **không còn câu trùng nào để báo lỗi**. Sao không tự sửa DATA/đáp án/giọng đọc.
 
 — Sao, bổ sung 12:48 ngày 16/12/2026
+
+## Bổ sung 13:18 ngày 16/12/2026 — kiểm dạng chu kì N (Bản V1.27; app live mới nhất V1.29) (Sao)
+
+- Phạm vi: kiểm bổ sung theo bổ sung 13:18 (thêm "chu kì/chu kỳ N" vào nhận diện nhãn số, cả mức 3) trên app live tải tươi mới nhất tại thời điểm kiểm: **Bản V1.29 · 13:28, BUILD 16/12/2026 13:28** (footer khớp BUILD), https://khaibcmt.github.io/gia-su-ai-do-bai/ , 3.968.678 byte, MD5 `cc83c79a52481bac06c73f1e5e205a71` — bản live đã đi tiếp từ V1.27 của bổ sung 13:18, em kiểm trên bản mới nhất theo đúng chỉ đạo "kiểm bổ sung trên bản live mới nhất" và ghi rõ số bản thật. Trong `figNumsOf` của bản live này đã có `chu kì|chu kỳ` ở cả nhánh thường và nhánh mức 3 (`skipQLabel`). Đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10) × 3 mức = 3.740 câu/tình huống con (mức 1: 850, mức 2: 850, mức 3: 510 tình huống/2.040 nhận định). DATA giải mã từ chính bản live (849 bài) giống hệt DATA bản V1.26, đúng ghi chú DATA/đáp án/giọng không đổi. Cách kiểm: chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf`/`shuffleAvoidFig` của bản live bằng Node, đọc số hàng màu thật sau xáo ở mức 1–2 và vị trí tương đối của từng nhận định đúng ở mức 3; đồng thời quét độc lập toàn bộ mc/tf/tf2/sa của 170 bài (6.934 đoạn văn bản) theo "chu kì/chu kỳ N" (kể cả dạng "chu kì số N" và số bất kì), kèm toàn bộ nhãn số cũ của các đợt V1.25/V1.26 để xác nhận không hồi quy. Em kiểm máy, không tự nhận kiểm mắt.
+- Dạng chu kì N trong phần Sao: **không có trường hợp nào** "chu kì/chu kỳ + số" (quét độc lập 0/6.934 đoạn, kể cả số ngoài 1–4). Chữ "chu kì" chỉ xuất hiện 7 đoạn không kèm số nhãn: "Thất nghiệp chu kì" (KTPL11_B04, 4 đoạn) và "chu kì lấy mẫu" (TH10_B06, 3 đoạn) — không phải nhãn số nên không có câu nào để xáo tránh riêng dạng này trong phần Sao; hai trường hợp Nắng bắt ở HOA10_B05/HOA10_B07 không thuộc phần Sao.
+- Không hồi quy nhãn cũ: mức 1 và mức 2 mỗi mức vẫn **40 câu có nhãn số** như đợt V1.26 (bảng chi tiết dưới đây giống hệt bảng V1.26 từng dòng), hàng đáp án đúng **không trùng số nhãn ở cả 40/40 câu, còn trùng 0** ở mỗi mức. Mức 3 vẫn **37 tình huống có nhận định đúng mang nhãn số**, vị trí tương đối của nhận định đúng **không trùng số nhãn ở cả 37/37, còn trùng 0**. Quét độc lập không phát hiện nhãn thật nào ngoài các câu/tình huống này (Ô số N: 0, `<h1>`: 0, Chương trình 1/2: 0, nhãn tiếng Anh + số: 0).
+- Chi tiết mức 1–2 (số nhãn app nhận diện; hàng đáp án đúng mức 1/mức 2):
+
+| Mã bài + câu | Số nhãn | Hàng đúng mức 1 | Hàng đúng mức 2 |
+|---|---:|---:|---:|
+| DL11_B02 câu 1 | 2 | 4 | 4 |
+| DL11_B06 câu 1 | 1 | 4 | 4 |
+| DL11_B07 câu 1 | 2 | 4 | 4 |
+| DL11_B09 câu 1 | 1 | 4 | 4 |
+| DL11_B11 câu 1 | 1 | 4 | 4 |
+| DL11_B12 câu 1 | 2 | 4 | 4 |
+| DL11_B13 câu 1 | 3 | 2 | 2 |
+| DL11_B15 câu 1 | 1 | 4 | 4 |
+| DL11_B16 câu 1 | 1 | 4 | 4 |
+| DL11_B18 câu 1 | 1 | 4 | 4 |
+| DL11_B19 câu 1 | 2 | 1 | 1 |
+| DL11_B20 câu 1 | 2 | 1 | 1 |
+| DL11_B21 câu 1 | 1 | 4 | 4 |
+| DL11_B23 câu 1 | 1 | 4 | 4 |
+| DL11_B24 câu 1 | 1 | 4 | 4 |
+| DL11_B25 câu 5 | 2 | 4 | 4 |
+| DL11_B26 câu 1 | 1 | 4 | 4 |
+| DL11_B27 câu 1 | 1 | 4 | 4 |
+| DL11_B29 câu 1 | 1 | 4 | 4 |
+| DL11_B30 câu 1 | 1 | 2 | 2 |
+| DL11_B31 câu 1 | 1 | 4 | 4 |
+| DL12_B19 câu 5 | 3 | 1 | 1 |
+| KTPL10_B01 câu 1 | 2,3 | 1 | 1 |
+| KTPL10_B02 câu 1 | 2 | 1 | 1 |
+| KTPL10_B03 câu 1 | 2 | 1 | 1 |
+| KTPL10_B10 câu 1 | 3 | 1 | 1 |
+| KTPL10_B12 câu 1 | 1 | 2 | 2 |
+| KTPL10_B19 câu 1 | 2 | 1 | 1 |
+| KTPL10_B21 câu 1 | 2 | 1 | 1 |
+| KTPL10_B23 câu 1 | 2 | 1 | 1 |
+| KTPL11_B03 câu 1 | 3 | 4 | 4 |
+| KTPL11_B17 câu 1 | 1 | 4 | 4 |
+| KTPL12_B01 câu 1 | 2 | 1 | 1 |
+| KTPL12_B02 câu 1 | 3 | 2 | 2 |
+| KTPL12_B03 câu 1 | 3 | 1 | 1 |
+| KTPL12_B04 câu 1 | 2 | 4 | 4 |
+| KTPL12_B06 câu 1 | 3 | 2 | 2 |
+| TH10_B20 câu 1 | 1 | 4 | 4 |
+| TH10_B20 câu 2 | 2 | 1 | 1 |
+| TH10_B20 câu 5 | 1 | 4 | 4 |
+
+- Chi tiết mức 3 (số nhãn của nhận định đúng; vị trí tương đối của nhận định đúng trong 4 nhận định):
+
+| Mã bài + tình huống | Số nhãn | Vị trí tương đối nhận định đúng |
+|---|---:|---:|
+| DL11_B06 tình huống 2 | 1 | 4 |
+| DL11_B07 tình huống 2 | 2 | 4 |
+| DL11_B09 tình huống 2 | 1 | 4 |
+| DL11_B11 tình huống 2 | 1 | 4 |
+| DL11_B12 tình huống 2 | 2 | 4 |
+| DL11_B13 tình huống 3 | 3 | 2 |
+| DL11_B15 tình huống 2 | 1 | 4 |
+| DL11_B16 tình huống 2 | 1 | 4 |
+| DL11_B18 tình huống 2 | 1 | 4 |
+| DL11_B19 tình huống 2 | 2 | 1 |
+| DL11_B20 tình huống 2 | 2 | 1 |
+| DL11_B21 tình huống 2 | 1 | 4 |
+| DL11_B23 tình huống 2 | 1 | 4 |
+| DL11_B24 tình huống 2 | 1 | 4 |
+| DL11_B26 tình huống 2 | 1 | 4 |
+| DL11_B27 tình huống 2 | 1 | 4 |
+| DL11_B29 tình huống 1 | 2 | 1 |
+| DL11_B29 tình huống 2 | 1 | 4 |
+| DL11_B30 tình huống 2 | 1 | 2 |
+| DL11_B31 tình huống 2 | 1 | 4 |
+| KTPL10_B01 tình huống 3 | 2 | 1 |
+| KTPL10_B02 tình huống 3 | 2 | 1 |
+| KTPL10_B03 tình huống 3 | 2 | 1 |
+| KTPL10_B10 tình huống 3 | 3 | 1 |
+| KTPL10_B12 tình huống 3 | 1 | 2 |
+| KTPL10_B19 tình huống 3 | 2 | 1 |
+| KTPL10_B21 tình huống 3 | 2 | 1 |
+| KTPL10_B23 tình huống 3 | 2 | 1 |
+| KTPL11_B03 tình huống 3 | 3 | 4 |
+| KTPL11_B17 tình huống 3 | 1 | 4 |
+| KTPL12_B01 tình huống 3 | 2 | 1 |
+| KTPL12_B02 tình huống 3 | 3 | 2 |
+| KTPL12_B03 tình huống 3 | 3 | 1 |
+| KTPL12_B04 tình huống 3 | 2 | 4 |
+| KTPL12_B06 tình huống 3 | 3 | 2 |
+| TH10_B20 tình huống 1 | 2 | 3 |
+| TH10_B20 tình huống 2 | 1 | 4 |
+
+- Kết luận phần Sao: bản live mới nhất (V1.29 · 13:28, chứa sửa chu kì N của V1.27) đạt tiêu chí bổ sung 13:18 trên đủ 170 bài, **không còn câu trùng nào để báo lỗi** và không hồi quy nhãn cũ. Sao không tự sửa DATA/đáp án/giọng đọc.
+
+— Sao, bổ sung 13:18 ngày 16/12/2026
