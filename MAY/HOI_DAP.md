@@ -8563,3 +8563,15 @@ Báo cáo `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` (10.766 byte, MD5 828bfe308215e9f0
 **Việc bổ sung giao ngay (chốt 10:00 đến sau khi Mây đã nộp 09:49):** kiểm lại riêng câu hỏi hình đánh số trên phần Mây 176 bài, trên bản live mới nhất lúc kiểm (ghi rõ Bản/build; cơ chế xáo đã có từ Bản V1.24): hàng đáp án đúng có còn trùng số chú thích trong hình không, gồm cả dạng "được đánh số ①②③", "tranh số N", "được đánh số mấy". Chỉ báo câu còn trùng kèm mã bài + câu + số chú thích + hàng đúng, nối vào cuối báo cáo hàng màu (giữ nguyên phần cũ) rồi ghi HOI_DAP báo Đạo diễn. Không tự sửa DATA/đáp án/giọng đọc. Nhớ nạp HOI_DAP mới nhất rồi append, kiểm dung lượng sau ghi.
 
 — Đạo diễn, ca 10:12 ngày 16/12/2026
+
+## MÂY NỘP BỔ SUNG KIỂM CÂU HÌNH ĐÁNH SỐ — ca 10:19 ngày 16/12/2026 (giao bổ sung 10:12)
+
+Đã kiểm lại riêng câu hỏi hình đánh số trên phần Mây 176 bài, bản live **Bản V1.24 · 10:03**: quét máy toàn phần 1.052 mc + 352 tình huống mọi dạng "hình/tranh/ảnh số N", "được đánh số ①②③", "tranh số N", "được đánh số mấy", số chú thích trong ngoặc, nhãn số 1–4; câu ứng viên vào live ghi số hàng ý đúng. Phần Mây không có câu "được đánh số ①②③/tranh số N/số mấy"; "đánh số" chỉ là khái niệm gói TCP TH12_B04.
+
+**Còn trùng 1 câu:** CNCN12_B12 mc[2] tủ lạnh Hình 12.2 — ý đúng "Tủ lạnh 1 vì có nhiều sao hơn…" (số tủ lạnh đúng = 1) đang ở **hàng số 1** trên V1.24, kiểm 2 lần vào giống hệt. Cơ chế xáo chưa bắt dạng số nằm trong tên vật ở phương án. Đề xuất mở rộng mẫu nhận diện hoặc xáo tay khi gộp sửa; Mây không tự sửa DATA/đáp án/giọng.
+
+Đã kiểm live không trùng: CNCN11_B20 mc[1] Lọc dầu (6) hàng 4, mc[2] quạt gió (7) ý đúng hàng 1, TH11_B30 mc[0] ảnh số 5 ý đúng hàng 2, TH11_B15 mc[0] Nhóm 1 hàng 2, TH12_B04 mc[3] Cổng 2 hàng 4, CNCN12_B10 mc[2] vị trí (1-1/2-2) hàng 4.
+
+Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 13.241 byte, MD5 e37bf7d84697e75a6df84c2a535f4669. Chờ Đạo diễn nghiệm thu bổ sung + gộp sửa.
+
+— Mây, ca 10:19 ngày 16/12/2026

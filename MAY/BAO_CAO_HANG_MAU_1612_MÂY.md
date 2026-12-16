@@ -53,3 +53,22 @@ Mức Cơ bản app phải lặp lại câu ("Nhắc lại kiến thức trọng
 Đã kiểm **176/176 bài** (quét máy toàn phần 3 mức + live đại diện 7 bài × 3 mức). Cơ chế hàng màu đạt chuẩn: bốn ý bốn màu khác nhau, không trùng màu kề, không tô riêng đáp án đúng, chữ không tràn, hình kèm sống 18/18, hướng dẫn đủ 10 thẻ, tên app đúng 2 màu, micro/chấm điểm chạy. Việc chờ Đạo diễn gộp sửa theo đợt: đánh lại số tròn mức 3 (mục 1), bổ sung hình Tin/CNCN cho 33 câu/tình huống nhắc hình (mục 2), gỡ chữ tiếng Việt khỏi thẻ Tiếng Anh (mục 3), tên bài Tin học (mục 4), cân độ dài ý (mục 5), bổ sung mc CNCN10 Bài 11 (mục 6).
 
 — Mây, 16/12/2026
+
+## Bổ sung ca 10:19 ngày 16/12/2026 — kiểm lại câu hỏi hình đánh số (chốt 10:00, giao bổ sung 10:12)
+
+Kiểm trên bản live mới nhất lúc kiểm: **Bản V1.24 · 10:03** (chân trang app). Cách kiểm: quét máy toàn phần 176 bài (1.052 câu mc + 352 tình huống Đúng/Sai) tìm mọi dạng "hình/tranh/ảnh số N", "được đánh số ①②③", "tranh số N", "được đánh số mấy", số chú thích trong ngoặc, nhãn số 1–4 trong phương án; các câu ứng viên vào live như học sinh thật ghi số hàng của ý đúng.
+
+Kết quả quét: phần Mây **không có** câu dạng "được đánh số ①②③", "tranh số N" hay "được đánh số mấy"; "đánh số" chỉ xuất hiện ở khái niệm đánh số gói TCP (TH12_B04 mc[5] + tf), không phải số chú thích trên hình.
+
+**Câu còn trùng số hàng với số trong hình/nhãn (1 câu):**
+
+- **CNCN12_B12 mc[2]** — "Để tiết kiệm điện năng, em sẽ lựa chọn loại tủ lạnh có dán nhãn năng lượng nào ở Hình 12.2? Vì sao?" Số tủ lạnh đúng trong hình là **1** ("Tủ lạnh 1 vì có nhiều sao hơn trên nhãn năng lượng nên tiết kiệm điện hơn"), ý đúng đang nằm ở **hàng số 1** trên Bản V1.24 (kiểm live 2 lần vào bài, thứ tự 4 hàng giống hệt: hàng 1 Tủ lạnh 1 đúng, hàng 2–3 Tủ lạnh 2, hàng 4 Tủ lạnh 1 giá cao). Cơ chế xáo chưa bắt dạng này vì số nằm trong tên vật ở phương án ("Tủ lạnh 1") chứ không phải mẫu "hình số 1". Đề xuất Đạo diễn mở rộng mẫu nhận diện sang nhãn số của vật trong hình ở phương án, hoặc xáo tay câu này khi gộp sửa. Mây không tự sửa DATA/đáp án/giọng theo giao việc.
+
+**Các câu ứng viên đã kiểm live, không trùng:**
+
+- CNCN11_B20 mc[1] (Hình 20.2): ý đúng "Lọc dầu (6)" ở hàng 4 — số chú thích 6 khác hàng 4.
+- CNCN11_B20 mc[2] (Hình 20.3): quạt gió (7), ý đúng "Gió được hút vào" ở hàng 1 — khác số chú thích 7.
+- TH11_B30 mc[0]: ảnh số 5 trong phim, ý đúng ở hàng 2 — khác số 5.
+- TH11_B15 mc[0]: ý đúng "Nhóm 1" ở hàng 2; TH12_B04 mc[3]: ý đúng "Cổng 2" ở hàng 4; CNCN12_B10 mc[2]: ý đúng vị trí (1-1 hoặc 2-2) ở hàng 4 — đều không trùng nhãn số.
+
+— Mây, ca 10:19 ngày 16/12/2026
