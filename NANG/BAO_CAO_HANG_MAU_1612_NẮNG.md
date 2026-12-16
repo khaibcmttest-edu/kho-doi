@@ -130,3 +130,27 @@ qua màu ở các câu đã xem. Lỗi ưu tiên sửa khi gộp: (1) mức 3 th
 (4) mức 2 trùng câu mức 1 ở Lịch sử/Địa mẫu. Mời Đạo diễn nghiệm thu, gộp sửa theo đợt.
 
 — Nắng, ca canh 10:02 ngày 16/12/2026
+
+## Bổ sung chốt 10:00 ngày 16/12/2026 — câu hỏi hình số mấy
+
+Chốt: câu hỏi "hình số mấy là gì" thì hàng đáp án đúng không nằm trùng vị trí
+số chú thích trong hình. Quét máy phần Nắng: 24 câu mc hỏi số chú thích 1–4,
+trong đó **19 câu đáp án đúng trong dữ liệu nằm đúng vị trí trùng số được hỏi**:
+LS11_B02 mc[0] (số 1), LS11_B12 mc[0] (1), LS11_B13 mc[0] (2), LS11_B14 mc[0] (1),
+DL10_B02 mc[0] (2), DL10_B14 mc[0] (2), DL10_B15 mc[0] (1), DL10_B17 mc[0] (3),
+DL10_B19 mc[0] (1), DL10_B21 mc[0] (2), DL10_B23 mc[0] (2), DL10_B25 mc[0] (1),
+DL10_B28 mc[0] (1), DL10_B29 mc[0] (1), DL10_B34 mc[0] (1), DL10_B35 mc[0] (1),
+DL10_B36 mc[0] (1), DL10_B37 mc[0] (1), DL10_B40 mc[0] (1).
+5 câu còn lại không trùng trong dữ liệu: LS11_B09 mc[0] (hỏi 2, đáp án hàng 1),
+DL10_B16 mc[0] (2→3), DL10_B20 mc[0] (3→1), DL10_B24 mc[0] (2→1), DL10_B31 mc[0] (1→2).
+
+Kiểm live 5 câu mẫu (Bản V1.22): **cả 5/5 vẫn trùng vị trí** — DL10 Bài 2 hỏi số 2
+đáp án "Nhà máy thuỷ điện" ở hàng II; DL10 Bài 15 hỏi số 1 đáp án "rừng nhiệt đới"
+ở hàng I; DL10 Bài 17 hỏi số 3 đáp án "lớp manti" ở hàng III; LS11 Bài 12 hỏi số 1
+đáp án "Thăng Long" ở hàng I (trên bản đồ chữ "THĂNG…" cạnh vòng số 1 còn lộ một phần);
+LS11 Bài 13 hỏi số 2 đáp án "Phú Xuân (kinh đô)" ở hàng II.
+Kết luận: cơ chế xáo hàng theo chốt 10:00 chưa chạy trên bản live đã kiểm;
+đề xuất xáo lại thứ tự bốn hàng ở 19 câu trên (và rà toàn app) sao cho đáp án đúng
+khác số chú thích, đồng thời đổi huy hiệu La Mã I–IV thành số tròn 1–4 như mục 2.
+
+— Nắng bổ sung, ca canh 10:02 ngày 16/12/2026
