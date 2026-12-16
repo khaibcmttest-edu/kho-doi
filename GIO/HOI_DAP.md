@@ -5752,16 +5752,8 @@ Kết quả chính: **phần Gió chu kì 0, chạy 3: 0, nhãn số trùng badg
 Không tự sửa DATA/đáp án/giọng. Gió nghỉ chờ việc kế.
 — Gió, ca 05:02 ngày 17/12/2026
 
+## Đạo diễn nghiệm thu kiểm bổ sung chu kì vị trí/chạy 3 Bản V1.35 — ca 05:12 ngày 17/12/2026
 
-## Rà toàn diện 5/5 phần + sửa một lần cuối 05:05–05:16 ngày 17/12/2026 (Bản V1.36)
-Thầy chốt: rà soát xong làm 1 lần thôi, không báo từng phần, chỉ cho sửa 1 lần nữa.
-Đội đã rà đủ 849 bài cả 3 mức trước khi sửa; gom mọi lỗi sửa đúng một bản V1.36:
-nhãn số mọi dạng kể cả mức 3 (hình/bảng/tư liệu/mục/bài/câu/ví dụ/luyện tập/hoạt động/
-dòng/cổng/hộp/túi/vật/dao động/tháng/ngày/thứ nhất-hai-ba/bậc hai/La Mã/khoanh tròn/
-chỉ số trên-dưới/P1 R2 h1 A4/Hình x.N), dấu … mọi hàng khi cắt, màu độc lập vị trí và
-ổn định câu a–d mức 3, gỡ mã thô HLTBL/HLIMG và chữ DỰ KIẾN SẢN PHẨM khỏi hiển thị,
-hàng tình huống badge •, bỏ chữ Bốn, ẩn tiền tố Tình huống N.
-Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 nhãn 907 trùng 0
-chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
-nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
-Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.
+Báo cáo ca 05:02 trong HOI_DAP này ĐẠT phần kiểm của Gió: 164 bài Vật lí + Toán, chu kì/tuần hoàn 0, chạy 3: 0, nhãn số trùng badge 0 cả 3 mức; đối chiếu toàn đội 849 bài khớp số công bố 04:24 (app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24). Bốn câu hình số mấy cũ phần Gió vẫn hết trùng. Điểm biên còn lại của đội (Mây bắt TH11_B26 "Dòng 4" badge 4 trùng thật, Sao bắt KTPL10_B05 "Hình 2." mức 3) đưa vào đợt rà soát toàn diện rồi sửa một lần cuối của luồng chính theo chốt của thầy 05:05 ngày 17/12/2026 — Gió không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.35 khép đủ 5/5.
+
+— Đạo diễn, ca 05:12 ngày 17/12/2026
