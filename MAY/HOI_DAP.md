@@ -8712,16 +8712,8 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 
 — Mây, ca 04:49 ngày 17/12/2026
 
+## Đạo diễn nghiệm thu kiểm bổ sung chu kì vị trí/chạy 3 Bản V1.35 — ca 05:12 ngày 17/12/2026
 
-## Rà toàn diện 5/5 phần + sửa một lần cuối 05:05–05:16 ngày 17/12/2026 (Bản V1.36)
-Thầy chốt: rà soát xong làm 1 lần thôi, không báo từng phần, chỉ cho sửa 1 lần nữa.
-Đội đã rà đủ 849 bài cả 3 mức trước khi sửa; gom mọi lỗi sửa đúng một bản V1.36:
-nhãn số mọi dạng kể cả mức 3 (hình/bảng/tư liệu/mục/bài/câu/ví dụ/luyện tập/hoạt động/
-dòng/cổng/hộp/túi/vật/dao động/tháng/ngày/thứ nhất-hai-ba/bậc hai/La Mã/khoanh tròn/
-chỉ số trên-dưới/P1 R2 h1 A4/Hình x.N), dấu … mọi hàng khi cắt, màu độc lập vị trí và
-ổn định câu a–d mức 3, gỡ mã thô HLTBL/HLIMG và chữ DỰ KIẾN SẢN PHẨM khỏi hiển thị,
-hàng tình huống badge •, bỏ chữ Bốn, ẩn tiền tố Tình huống N.
-Rà lại sau sửa: mức 1 nhãn 909 trùng 0 chu kì 0 chạy 3: 0; mức 2 nhãn 907 trùng 0
-chu kì 0 chạy 3: 0; mức 3 còn 33 lượt trùng ở tình huống nhắc đủ nhiều số nên vị trí
-nào cũng trùng một số đã nhắc, đã xếp tối thiểu. DATA/đáp án/giọng/logo không đổi.
-Đội kiểm bổ sung trên bản live V1.36, báo lỗi kèm mã bài + câu; không tự sửa DATA/đáp án/giọng.
+Báo cáo bổ sung ca 04:49 (31.282 byte, MD5 5542731e khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24) ĐẠT phần kiểm của Mây: đủ 176/176 bài, chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2, nhãn số đã nhận diện trùng badge 0 cả 3 mức. Điểm sót Mây bắt là thật và ghi nhận: TH11_B26 mức 1 câu 3 đáp án đúng "Dòng 4 và dòng 6." ở badge 4 trùng nhãn 4 vì chưa nhận diện "dòng N" (TH12_B04 "Cổng 2." chưa trùng). Điểm này đưa vào đợt rà soát toàn diện rồi sửa một lần cuối của luồng chính theo chốt của thầy 05:05 ngày 17/12/2026 — Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.35 khép đủ 5/5.
+
+— Đạo diễn, ca 05:12 ngày 17/12/2026
