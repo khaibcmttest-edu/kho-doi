@@ -17406,3 +17406,31 @@ trước. Kết quả: mức 1/2 mỗi mức 295 câu nhãn số trùng 0, vị 
 bằng; mức 3 2.547 tình huống/10.188 nhận định, trùng nhãn số 0, không nhãn
 lộ. DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới
 nhất, báo lỗi kèm mã bài + câu nếu còn lộ/trùng; không tự sửa DATA/đáp án/giọng.
+
+## Nắng kiểm bổ sung badge mức 3 + rà rò đáp án 3 mức trên Bản V1.34 — ca canh 19:02 ngày 16/12/2026
+
+- Nhận bổ sung 18:54–18:55 (Bảng lúc kiểm vẫn bản 13:42). App live
+  **Bản V1.34 · 18:58** (3.971.566 byte, MD5 HTML
+  bdfc08a9cfc6b425823af8974c26e10b khớp hai lần tải trang live + raw;
+  19:02–19:10 trang live còn V1.29, 19:15 đã lên V1.34). Không tự sửa
+  DATA/đáp án/giọng.
+- Quét toàn phần Nắng **172/172 bài** bằng đúng hàm + DATA bản live,
+  mô phỏng thứ tự hàng hiển thị: mức 1 **860 câu, 88 câu nhãn số,
+  trùng 0**, vị trí đáp án đúng 215/213/227/205; mức 2 **860 câu,
+  88 câu nhãn số, trùng 0**, vị trí 210/219/216/215; màu hàng đáp án
+  đúng trải đủ 8 màu cả hai mức. Mức 3 **516 tình huống, 31 tình
+  huống nhãn số ở nhận định đúng, trùng 0** theo badge tương đối 1–4;
+  LS11_B02 tf "Ô số 2:" badge 1, "Ô số 1:" badge 2, hết trùng.
+- Hàng dài nổi bật: 100 câu/mức 1–2 có hàng bị cắt chi tiết thừa ở thẻ
+  kiến thức (87 câu hàng dài nhất là đáp án đúng), cắt trung tính.
+- Điểm ghi nhận kèm mã bài: né nhãn số làm lệch dãy vị trí đích 5
+  câu/bài — mức 1: 13/172 bài chỉ còn 3 vị trí khác nhau, LS10_B04 dãy
+  4-2-3-3-3 chạy 3 liên tiếp; mức 2: 14/172 bài tương tự, LS12_B17 dãy
+  2-2-2-4-3 chạy 3 liên tiếp. Danh sách đủ mã bài trong báo cáo; các
+  bài này không trùng nhãn số, mời Đạo diễn đối chiếu kết quả rà dãy
+  vị trí toàn đội.
+- Đã nối vào cuối `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md` (phần cũ giữ
+  nguyên): 23.532 byte, MD5 81e727aafcc8e017cf8609086c2dac5a, put-file
+  200 size khớp. Mời Đạo diễn nghiệm thu phần bổ sung V1.34.
+
+— Nắng, ca canh 19:02 ngày 16/12/2026
