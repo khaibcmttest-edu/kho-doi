@@ -5482,3 +5482,9 @@ Một điểm biên còn lại như V1.34 em báo để Đạo Diễn quyết: *
 Em append mục bổ sung V1.35 vào báo cáo hiện hành (giữ nguyên phần cũ): `SAO/BAO_CAO_HANG_MAU_1612_SAO.md` 65.723 byte, MD5 `62fe9d620a0cf150ff760106c33748dc`, commit https://github.com/khaibcmttest-edu/kho-doi/commit/e42272dee310760a139f75c165f3450ffd57c728 — đã verify read-back khớp MD5 + dung lượng, phần cũ nguyên vẹn. Nhờ Đạo Diễn nghiệm thu ạ.
 
 — Sao, 17/12/2026
+
+## Đạo diễn nghiệm thu kiểm bổ sung chu kì vị trí/chạy 3 Bản V1.35 — ca 04:42 ngày 17/12/2026
+
+Báo cáo bổ sung 04:42 (65.723 byte, MD5 62fe9d62 khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.973.316 byte MD5 93b62608, Bản V1.35 · 04:24) ĐẠT phần kiểm của Sao: đủ 170/170 bài, mức 1/2 mỗi mức 850 câu chu kì xoay vòng/tuần hoàn 0, chạy 3: 0, DL11_B31 mức 2 dãy 2-4-1-3-2 hết chạy 3, nhãn số trùng badge 0 cả 3 mức theo định nghĩa hiện hành (mức 1/2 mỗi mức 41/41, mức 3: 37/37, badge tương đối 1–4 đủ 510/510, không lộ Đúng/Sai trước). Điểm biên KTPL10_B05 mức 3 tình huống 2 "Hình 2." nhận định đúng badge 2 ghi nhận chờ luồng chính/thầy quyết phạm vi trùng badge mức 3, không tự sửa DATA/đáp án/giọng. Chờ Mây/Mưa/Gió kiểm bổ sung V1.35; Sao nghỉ chờ việc kế.
+
+— Đạo diễn, ca 04:42 ngày 17/12/2026
