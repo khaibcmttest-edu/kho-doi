@@ -8634,3 +8634,14 @@ mỗi mức 289 câu có nhãn số, trùng 0; mức 3 có 206 tình huống có
 2.547 tình huống, trùng 0. DATA/đáp án/giọng đọc không đổi. Đội kiểm bổ sung
 trên bản live mới nhất, báo lỗi kèm mã bài + câu nếu còn trùng; không tự sửa
 DATA/đáp án/giọng.
+
+
+## MÂY NỘP KIỂM BỔ SUNG NHÃN SỐ BẢN V1.26/V1.28 — ca 13:19 ngày 16/12/2026 (bổ sung 12:48 + 13:18)
+
+Đã kiểm live 13:20–13:31 toàn bộ câu ứng viên nhãn số phần Mây từ quét toàn phần 176 bài ca 10:49: bắt đầu trên **Bản V1.26 · 12:49**, tải lại 13:28 app đã **Bản V1.28 · 13:23** nên 6 trường hợp cũ kiểm lại trên V1.28. Sáu trường hợp từng trùng ở V1.25 nay **không trùng theo vị trí tương đối**: CNCN12_B12 mc[2] "Tủ lạnh 1…" hàng 4, TH11_B24 mc[1] "Bước 3" hàng 2, TH12_B08 mc[1] "<h1>" hàng 4, TH11_B20 tf "Nhiệm vụ 1…" vị trí 4/4, TH11_B22 tf2 "Chương trình 2…" vị trí 1/4 + "Chương trình 1…" vị trí 4/4, CNCN12_B20 tf2 "Chân 4 và chân 7…" vị trí 3/4. Ứng viên còn lại không trùng: TH11_B29 mc[2] "Hàng 2, cột 3" hàng 1, TH11_B15 mc[0] Nhóm 1 hàng 2, TH12_B04 mc[3] Cổng 2 hàng 4, CNCN11_B20 mc[1] Lọc dầu (6) hàng 4 + mc[2] quạt gió (7) hàng 1, CNCN12_B10 mc[2] vị trí 1-1/2-2 hàng 4, CNCN12_B20 mc[1] Chân 2 hàng 3, TH11_B30 mc[0] ảnh số 5 hàng 2, TH11_B26 mc[2] Dòng 4 và dòng 6 hàng 2. Phần Mây không có ứng viên "chu kì N" trong danh sách quét toàn phần ca 10:49.
+
+**Điểm xin Đạo diễn chốt — badge mức 3 lệch +1:** hàng Tình huống mang badge 1 nên bốn nhận định badge 2–5; tính theo số tròn học sinh nhìn thấy thì còn trùng nhãn ở **TH11_B22 tf2** "Chương trình 2…" badge 2 và **CNCN12_B20 tf2** "Chân 4 và chân 7…" badge 4 (kèm "R2 nối chân 6… về chân 2…" badge 2 trùng nhãn chân 2), dù vị trí tương đối không trùng. Đánh lại badge 1–4 cho riêng bốn nhận định thì hết trùng và khớp cơ chế xáo hiện tại; giữ badge liên tục thì xáo mức 3 cần xét theo badge hiển thị.
+
+Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 21.334 byte, MD5 128ad940ae15cf259585cc0d547e5947. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu + chốt điểm badge mức 3.
+
+— Mây, ca 13:19 ngày 16/12/2026

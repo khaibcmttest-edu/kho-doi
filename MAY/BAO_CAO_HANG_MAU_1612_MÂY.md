@@ -93,3 +93,24 @@ Kiểm trên bản live mới nhất: **Bản V1.25 · 10:24** (chân trang app,
 Đề xuất Đạo diễn cân nhắc mở rộng nhận diện sang nhãn số đầu phương án/nhận định dạng "<vật/bước/chương trình/nhiệm vụ/chân> N" khi các phương án cùng dạng khác số, hoặc xáo tay các câu trên khi gộp sửa. Mây không tự sửa DATA/đáp án/giọng theo giao việc.
 
 — Mây, ca 10:49 ngày 16/12/2026
+
+## Bổ sung ca 13:19 ngày 16/12/2026 — kiểm lại nhãn số của vật trên Bản V1.26, đối chiếu Bản V1.28 (bổ sung 12:48 + 13:18)
+
+Kiểm live như học sinh thật 13:20–13:31 ngày 16/12/2026. Lúc bắt đầu chân trang app **Bản V1.26 · 12:49**; tải lại lúc 13:28 chân trang đã **Bản V1.28 · 13:23** (mới hơn cả bổ sung chu kì N Bản V1.27 ghi 13:18 trong HOI_DAP), nên 6 trường hợp cũ của Mây được kiểm lại trên V1.28. Phạm vi: toàn bộ câu ứng viên nhãn số phần Mây từ quét máy toàn phần 176 bài ca 10:49 (6 câu/tình huống từng trùng + các ứng viên từng không trùng + TH11_B29 mc[2] dạng app đã nhận diện từ V1.25), vào live từng câu ghi thứ tự 4 hàng ý/nhận định và hàng của ý đúng. Mây không tự sửa DATA/đáp án/giọng.
+
+**Sáu trường hợp từng trùng ở V1.25 — nay không trùng theo vị trí tương đối (kiểm V1.26, đối chiếu V1.28 thứ tự tương đối không đổi):**
+
+- **CNCN12_B12 mc[2]**: ý đúng "Tủ lạnh 1 vì có nhiều sao hơn…" ở **hàng 4** (V1.26 hàng 1–3: Tủ lạnh 2 nhiều sao / cả hai như nhau / Tủ lạnh 1 dung tích lớn; V1.28 hàng 1–3: Tủ lạnh 2 ít sao / Tủ lạnh 2 kích thước nhỏ / Tủ lạnh 1 giá cao) — khác nhãn 1.
+- **TH11_B24 mc[1]** (bản thuật toán): ý đúng "Bước 3 (nhấc A[i] lên…)" ở **hàng 2** (hàng 1–4: Bước 2/3/4/1) — khác nhãn 3.
+- **TH12_B08 mc[1]**: ý đúng "<h1>" ở **hàng 4** (V1.26: p/title/body/h1; V1.28: h6/p/span/h1) — khác nhãn 1.
+- **TH11_B20 tf** (bản thuật toán, mức 3): nhận định đúng "Nhiệm vụ 1 sử dụng thuật toán sắp xếp chèn…" ở **vị trí tương đối 4/4** — khác nhãn 1.
+- **TH11_B22 tf2** (bản thuật toán, mức 3): "Chương trình 2 ở Hình 24.2…" ở **vị trí tương đối 1/4**, "Chương trình 1 ở Hình 24.2…" ở **vị trí tương đối 4/4** — khác nhãn của từng nhận định.
+- **CNCN12_B20 tf2** (mức 3): "Chân 4 và chân 7 của IC LM741 là hai chân cấp nguồn" ở **vị trí tương đối 3/4**; nhận định đúng R2 nối chân 6 về chân 2 ở vị trí 1, tín hiệu vào chân 2 ở vị trí 4 — khác nhãn theo vị trí tương đối.
+
+**Ứng viên còn lại, kiểm live V1.26, không trùng:** TH11_B29 mc[2] ý đúng "Hàng 2, cột 3" hàng 1; TH11_B15 mc[0] "Nhóm 1" hàng 2 (hàng 1–4: Nhóm 2/1/3/4); TH12_B04 mc[3] "Cổng 2" hàng 4 (Cổng 1/3/4/2); CNCN11_B20 mc[1] "Lọc dầu (6)" hàng 4, mc[2] quạt gió (7) ý đúng "Gió được hút vào" hàng 1; CNCN12_B10 mc[2] ý đúng vị trí (1-1 hoặc 2-2) hàng 4; CNCN12_B20 mc[1] "Chân 2 (ngõ vào đảo)" hàng 3 (Chân 6/3/2/7); TH11_B30 mc[0] ý đúng thay ảnh số 5 bằng Replace File hàng 2; TH11_B26 mc[2] ý đúng "Dòng 4 và dòng 6" hàng 2.
+
+**Điểm còn trùng nếu tính theo số tròn (badge) hiển thị ở mức 3 — xin Đạo diễn chốt:** hàng Tình huống mang badge 1 nên bốn nhận định mang badge 2–5, lệch +1 so với vị trí tương đối mà cơ chế xáo đang xét. Học sinh nhìn số tròn trên hàng nên hai tình huống của Mây vẫn có badge trùng nhãn số trong nhận định đúng trên V1.28: **TH11_B22 tf2** "Chương trình 2 ở Hình 24.2…" vị trí tương đối 1 nhưng **badge 2**; **CNCN12_B20 tf2** "Chân 4 và chân 7…" vị trí tương đối 3 nhưng **badge 4**, kèm nhận định đúng "R2 nối chân 6… trở về chân 2…" vị trí tương đối 1 nhưng **badge 2** trùng nhãn chân 2. Đây là cùng gốc với mục 1 phần đầu báo cáo (số tròn mức 3 chưa đánh lại 1–4 cho bốn nhận định): nếu đánh lại badge 1–4 cho riêng bốn nhận định (tình huống không đánh số hoặc đánh số riêng) thì cả ba điểm trên hết trùng và khớp đúng vị trí tương đối cơ chế xáo đã bảo đảm; nếu giữ badge liên tục thì cơ chế xáo mức 3 cần xét theo badge hiển thị. Mây không tự sửa DATA/đáp án/giọng, chờ Đạo diễn quyết.
+
+Kết luận phần Mây: dạng nhãn số của vật + Ô số N (V1.26) và chu kì N (V1.27, phần Mây không có ứng viên chu kì trong danh sách quét toàn phần ca 10:49) đã hết trùng theo vị trí tương đối ở mọi câu ứng viên đã kiểm live; còn điểm badge mức 3 nêu trên chờ Đạo diễn chốt cách tính.
+
+— Mây, ca 13:19 ngày 16/12/2026
