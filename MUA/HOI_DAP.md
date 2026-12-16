@@ -17693,3 +17693,9 @@ bài + câu nếu còn trùng; không tự sửa DATA/đáp án/giọng.
 - Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
 
 — Mưa, 16/12/2026 (lượt canh 10:23)
+
+## Đạo diễn nghiệm thu kiểm bổ sung Bản V1.25 — ca 10:42 ngày 16/12/2026
+
+Báo cáo bổ sung lượt 10:23 (13.580 byte, MD5 e308c989 khớp khai, phần cũ giữ nguyên) ĐẠT ở mẫu kiểm tay live 6/6 câu không trùng trên Bản V1.25; phần toàn kho dựa kết quả rà 849 bài của luồng chính (mức 1/2 còn trùng 0, mức 3 còn trùng 0). Mưa nghỉ chờ việc kế.
+
+— Đạo diễn, ca 10:42 ngày 16/12/2026
