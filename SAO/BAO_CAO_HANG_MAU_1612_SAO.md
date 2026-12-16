@@ -201,3 +201,101 @@ Cơ chế trong BUILD 10:03 nhận diện số chú thích bằng biểu thức 
 - Kết luận phần Sao: Bản V1.25 đạt tiêu chí bổ sung 10:23 trên đủ 170 bài, **không còn câu trùng nào để báo lỗi**. Sao không tự sửa DATA/đáp án/giọng đọc.
 
 — Sao, bổ sung 10:23 ngày 16/12/2026
+
+
+## Bổ sung 12:48 ngày 16/12/2026 — kiểm Bản V1.26 nhãn số của vật + Ô số N mức 3 (Sao)
+
+- Phạm vi: kiểm bổ sung trên app live tải tươi **Bản V1.26** (footer bản 12:49 ngày 16/12/2026; hằng `BUILD` trong app vẫn ghi 16/12/2026 10:24), https://khaibcmt.github.io/gia-su-ai-do-bai/ , đủ **170/170 bài phần Sao** (Địa lí 11–12, KTPL 10–11–12, Tin học 10, Anh 10) × 3 mức = 3.740 câu/tình huống con (mức 1: 850, mức 2: 850, mức 3: 510 tình huống/2.040 nhận định). DATA trích từ chính bản live V1.26 (849 bài) giống hệt DATA bản V1.25, đúng ghi chú DATA/đáp án/giọng không đổi. Cách kiểm: chạy hàm thật `buildQueue`/`renderKnowledge`/`figNumsOf` (có `skipQLabel`)/`shuffleAvoidFig` của bản live bằng Node, đọc số hàng màu thật sau xáo ở mức 1–2 và vị trí tương đối của từng nhận định đúng ở mức 3 (nhãn xét riêng từng nhận định đúng như bổ sung 12:48); đồng thời quét độc lập toàn bộ mc/tf/tf2/sa của 170 bài (6.934 đoạn văn bản) theo nhãn vật (Tủ lạnh/Bước/`<h1>`/Nhiệm vụ/Chương trình/Chân/Ống/Bình/Khổ/Đèn/Ô số N:…), dạng "X số N", nhãn tiếng Anh (Unit/Task/Step…) để chống sót. Em kiểm máy, không tự nhận kiểm mắt.
+- Trong phần Sao không có trường hợp "Tủ lạnh 1", "Bước 3", `<h1>`, "Chương trình 1/2", "Chân 4", "Ống/Bình/Khổ/Đèn + số", "Ô số N:" hay nhãn tiếng Anh Unit/Task/Step + số; nhãn vật thật mới được V1.26 phủ trong phần Sao là **"Nhiệm vụ 1/2" ở TH10_B20** (3 câu mức 1–2; mức 3 có nhận định đúng "Trong Nhiệm vụ 2…" và "chương trình ở Nhiệm vụ 1…"). Ngoài ra V1.26 nhận thêm "Hình 2" (DL11_B02 câu 1), "mục 2" (DL11_B25 câu 5), "mục 3" kèm "tranh số 2" (KTPL10_B01 câu 1). Hai dương tính giả vô hại do khớp chuỗi con "ống" trong "xuống": DL12_B19 câu 5 đáp án đúng "Giảm từ 10,2% xuống 3,2%" bị nhận nhãn 3 và DL11_B29 tình huống 1 mức 3 nhận định đúng "…xuống 2,0%…" bị nhận nhãn 2 — app vẫn xáo tránh các số đó nên không trùng, chỉ ghi để Đạo Diễn biết, không phải lỗi trùng.
+- Kết quả mức 1 và mức 2: mỗi mức **40 câu có nhãn số** (34 câu hình đánh số của đợt V1.25 + 6 câu mới nêu trên), hàng đáp án đúng **không trùng số nhãn ở cả 40/40 câu, còn trùng 0**. Quét độc lập không phát hiện nhãn vật thật nào ngoài các câu này; các chỗ còn lại là số hiệu hình SGK (Hình 6.1, 15.1…), "quan trọng số 1" (DL12_B24 câu 3, hàng đúng 3), "Câu 1–4" đầu câu TH10_B32 (hàng đúng lần lượt 3, 1, 4, 2 — không trùng số câu) và số liệu thường, không phải nhãn số của vật.
+- Kết quả mức 3: **37 tình huống có nhận định đúng mang nhãn số** (34 tình huống suy từ câu hình đánh số đợt V1.25 + TH10_B20 tình huống 1–2 nhãn Nhiệm vụ 2/1 + DL11_B29 tình huống 1 dương tính giả "xuống 2"), xét nhãn riêng từng nhận định đúng: vị trí tương đối của nhận định đúng **không trùng số nhãn ở cả 37/37, còn trùng 0**. Phần Sao không có "Ô số N:" ở mức 3 để kiểm riêng dạng đó. Tham chiếu "Hình 2" trong tình huống KTPL10_B05 mức 3 là số hiệu hình nguồn, thuộc nhóm tham chiếu Hình/Bảng/Tư liệu/Mục mà code V1.26 chủ đích không xét ở mức 3, không tính là nhãn vật.
+- Chi tiết mức 1–2 (số nhãn app nhận diện; hàng đáp án đúng mức 1/mức 2):
+
+| Mã bài + câu | Số nhãn | Hàng đúng mức 1 | Hàng đúng mức 2 |
+|---|---:|---:|---:|
+| DL11_B02 câu 1 | 2 | 4 | 4 |
+| DL11_B06 câu 1 | 1 | 4 | 4 |
+| DL11_B07 câu 1 | 2 | 4 | 4 |
+| DL11_B09 câu 1 | 1 | 4 | 4 |
+| DL11_B11 câu 1 | 1 | 4 | 4 |
+| DL11_B12 câu 1 | 2 | 4 | 4 |
+| DL11_B13 câu 1 | 3 | 2 | 2 |
+| DL11_B15 câu 1 | 1 | 4 | 4 |
+| DL11_B16 câu 1 | 1 | 4 | 4 |
+| DL11_B18 câu 1 | 1 | 4 | 4 |
+| DL11_B19 câu 1 | 2 | 1 | 1 |
+| DL11_B20 câu 1 | 2 | 1 | 1 |
+| DL11_B21 câu 1 | 1 | 4 | 4 |
+| DL11_B23 câu 1 | 1 | 4 | 4 |
+| DL11_B24 câu 1 | 1 | 4 | 4 |
+| DL11_B25 câu 5 | 2 | 4 | 4 |
+| DL11_B26 câu 1 | 1 | 4 | 4 |
+| DL11_B27 câu 1 | 1 | 4 | 4 |
+| DL11_B29 câu 1 | 1 | 4 | 4 |
+| DL11_B30 câu 1 | 1 | 2 | 2 |
+| DL11_B31 câu 1 | 1 | 4 | 4 |
+| DL12_B19 câu 5 | 3 | 1 | 1 |
+| KTPL10_B01 câu 1 | 2,3 | 1 | 1 |
+| KTPL10_B02 câu 1 | 2 | 1 | 1 |
+| KTPL10_B03 câu 1 | 2 | 1 | 1 |
+| KTPL10_B10 câu 1 | 3 | 1 | 1 |
+| KTPL10_B12 câu 1 | 1 | 2 | 2 |
+| KTPL10_B19 câu 1 | 2 | 1 | 1 |
+| KTPL10_B21 câu 1 | 2 | 1 | 1 |
+| KTPL10_B23 câu 1 | 2 | 1 | 1 |
+| KTPL11_B03 câu 1 | 3 | 4 | 4 |
+| KTPL11_B17 câu 1 | 1 | 4 | 4 |
+| KTPL12_B01 câu 1 | 2 | 1 | 1 |
+| KTPL12_B02 câu 1 | 3 | 2 | 2 |
+| KTPL12_B03 câu 1 | 3 | 1 | 1 |
+| KTPL12_B04 câu 1 | 2 | 4 | 4 |
+| KTPL12_B06 câu 1 | 3 | 2 | 2 |
+| TH10_B20 câu 1 | 1 | 4 | 4 |
+| TH10_B20 câu 2 | 2 | 1 | 1 |
+| TH10_B20 câu 5 | 1 | 4 | 4 |
+
+- Chi tiết mức 3 (số nhãn của nhận định đúng; vị trí tương đối của nhận định đúng trong 4 nhận định):
+
+| Mã bài + tình huống | Số nhãn | Vị trí tương đối nhận định đúng |
+|---|---:|---:|
+| DL11_B06 tình huống 2 | 1 | 4 |
+| DL11_B07 tình huống 2 | 2 | 4 |
+| DL11_B09 tình huống 2 | 1 | 4 |
+| DL11_B11 tình huống 2 | 1 | 4 |
+| DL11_B12 tình huống 2 | 2 | 4 |
+| DL11_B13 tình huống 3 | 3 | 2 |
+| DL11_B15 tình huống 2 | 1 | 4 |
+| DL11_B16 tình huống 2 | 1 | 4 |
+| DL11_B18 tình huống 2 | 1 | 4 |
+| DL11_B19 tình huống 2 | 2 | 1 |
+| DL11_B20 tình huống 2 | 2 | 1 |
+| DL11_B21 tình huống 2 | 1 | 4 |
+| DL11_B23 tình huống 2 | 1 | 4 |
+| DL11_B24 tình huống 2 | 1 | 4 |
+| DL11_B26 tình huống 2 | 1 | 4 |
+| DL11_B27 tình huống 2 | 1 | 4 |
+| DL11_B29 tình huống 1 | 2 | 1 |
+| DL11_B29 tình huống 2 | 1 | 4 |
+| DL11_B30 tình huống 2 | 1 | 2 |
+| DL11_B31 tình huống 2 | 1 | 4 |
+| KTPL10_B01 tình huống 3 | 2 | 1 |
+| KTPL10_B02 tình huống 3 | 2 | 1 |
+| KTPL10_B03 tình huống 3 | 2 | 1 |
+| KTPL10_B10 tình huống 3 | 3 | 1 |
+| KTPL10_B12 tình huống 3 | 1 | 2 |
+| KTPL10_B19 tình huống 3 | 2 | 1 |
+| KTPL10_B21 tình huống 3 | 2 | 1 |
+| KTPL10_B23 tình huống 3 | 2 | 1 |
+| KTPL11_B03 tình huống 3 | 3 | 4 |
+| KTPL11_B17 tình huống 3 | 1 | 4 |
+| KTPL12_B01 tình huống 3 | 2 | 1 |
+| KTPL12_B02 tình huống 3 | 3 | 2 |
+| KTPL12_B03 tình huống 3 | 3 | 1 |
+| KTPL12_B04 tình huống 3 | 2 | 4 |
+| KTPL12_B06 tình huống 3 | 3 | 2 |
+| TH10_B20 tình huống 1 | 2 | 3 |
+| TH10_B20 tình huống 2 | 1 | 4 |
+
+- Kết luận phần Sao: Bản V1.26 đạt tiêu chí bổ sung 12:48 trên đủ 170 bài, **không còn câu trùng nào để báo lỗi**. Sao không tự sửa DATA/đáp án/giọng đọc.
+
+— Sao, bổ sung 12:48 ngày 16/12/2026
