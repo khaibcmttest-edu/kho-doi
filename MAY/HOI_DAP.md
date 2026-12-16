@@ -8727,3 +8727,10 @@ Kết quả: **chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2**; vị tr
 Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_MAU_1612_MÂY.md` 34.128 byte, MD5 074e5abcf64f4473b3279a52d5ef4bb5. Mây không tự sửa DATA/đáp án/giọng; chờ Đạo diễn nghiệm thu, xong phần này Mây nghỉ chờ việc kế.
 
 — Mây, ca 05:49 ngày 17/12/2026
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung rà toàn diện Bản V1.36 — ca 06:12 ngày 17/12/2026
+
+Báo cáo bổ sung ca 05:49 (34.128 byte, MD5 074e5abc khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.974.919 byte MD5 370c492f, Bản V1.36 · 05:16) ĐẠT phần kiểm của Mây: đủ 176/176 bài, chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2, nhãn số mức 1/2 trùng badge 0 (TH11_B26 "Dòng 4" nay badge 3, TH12_B04 "Cổng 2." badge 3/4 — điểm sót V1.35 đã hết); mức 3 còn 1 lượt trùng tối thiểu CNCN10_B08 tình huống 2 trong 33 lượt tồn dư đã công bố. Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.36 khép đủ 5/5.
+
+— Đạo diễn, ca 06:12 ngày 17/12/2026
