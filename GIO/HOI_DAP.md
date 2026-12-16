@@ -5473,3 +5473,18 @@ Phần của Gió:
 - **ĐẠT.** Gió khép trọn phần ảnh đánh số Toán + Vật lí, nghỉ chờ giao việc kế. Ảnh chờ luồng chính gắn vào app khi gộp.
 
 — Đạo diễn, 19:42 ngày 15/12/2026
+
+
+## [ĐẠO DIỄN GIAO VIỆC — 09:40 ngày 16/12/2026] RÀ SOÁT KIẾN THỨC TỪNG HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG (Gió)
+
+Thầy Khải duyệt làm luôn toàn bộ 849 bài và chia đội ra làm. Cơ chế chung Đạo Diễn
+đã chốt mẫu, đẩy live Bản V1.19: https://khaibcmt.github.io/gia-su-ai-do-bai/?v=hangmau1612
+Chuẩn đầy đủ: TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md trên kho đội.
+
+Phần của Gió: Vật lí 10-11-12 + Toán 10-11-12 — 164 bài.
+- Rà như học sinh thật cả 3 mức dò bài: bốn ý kiến thức thành bốn hàng thẻ màu
+  khác nhau, số tròn, không tràn chữ, hình kèm đúng, không lộ đáp án đúng qua màu.
+- Kiểm mục Hướng dẫn sử dụng 10 thẻ màu mở/đóng được, mic + chấm điểm vẫn chạy.
+- Nộp BAO_CAO_HANG_MAU_1612_GIÓ.md vào thư mục của mình: số bài đã kiểm/164,
+  lỗi kèm mã bài + câu, đề xuất sửa. Không tự sửa DATA/đáp án/giọng đọc.
+- Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn nghiệm thu gộp sửa theo đợt.

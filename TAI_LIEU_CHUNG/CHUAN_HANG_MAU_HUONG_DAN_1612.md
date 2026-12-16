@@ -1,0 +1,30 @@
+# CHUẨN KIẾN THỨC TỪNG HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG — 16/12/2026
+
+Thầy Khải duyệt 09:29 ngày 16/12/2026: "Duyệt, làm luôn toàn bộ 849 bài" và
+"Chia đội ra làm"; 09:32 thêm mục Hướng dẫn sử dụng thẻ màu; 09:35 đổi tên app
+"Gia sư dò bài – Học cùng gia sư" 2 màu xanh dương/xanh lá như poster dự thi.
+
+## Cơ chế chung Đạo Diễn đã chốt mẫu và đẩy live (Bản V1.19)
+- App: https://khaibcmt.github.io/gia-su-ai-do-bai/ (kiểm bằng URL cache-busting ?v=hangmau1612)
+- Thẻ "Kiến thức của câu hỏi — đọc từng hàng rồi trả lời": bốn ý A/B/C/D cũ nay là
+  bốn hàng thẻ màu khác nhau luân phiên bảng 8 màu, số thứ tự tròn màu 1-2-3-4,
+  chữ to rõ, từ khoá/Hình/Bảng/số liệu tô màu, hình SGK kèm thẻ, bấm hình xem to.
+- Mức 3 Đúng/Sai: tình huống từng hàng + bốn nhận định bốn hàng màu, KHÔNG ghi Đúng/Sai.
+- Tuyệt đối không tô riêng đáp án đúng, không đổi nội dung kiến thức/đáp án gốc,
+  không đổi chữ đọc giọng Thái Sơn/Amy.
+- Mục Hướng dẫn sử dụng ở trang chủ: 10 thẻ màu (bắt đầu, hai cách học tại nhà,
+  3 mức dò bài, đọc hàng màu, micro, chấm điểm, học cùng gia sư, hỏi gia sư,
+  tiến trình mỗi tối, tính năng/lưu ý).
+- Tên app 2 màu đặc trưng: "Gia sư dò bài" xanh dương, "Học cùng gia sư" xanh lá.
+
+## Việc của đội: rà soát theo phần môn cũ, như học sinh thật
+Mưa CNNN+Sinh 167 bài; Gió Vật lí+Toán 164; Nắng Văn/Hoá/Sử/Địa 10 172;
+Sao Địa 11-12/KTPL/Tin 10/Anh 10 170; Mây Tin 11-12/Anh 11-12/CNCN 176. Tổng 849.
+- Mở app live trên điện thoại/máy, vào từng mức 1/2/3 ở các bài đại diện mỗi khối/môn,
+  quét máy toàn phần nếu làm được.
+- Kiểm: hàng màu không trùng màu kề, không tràn chữ, ý dài đọc được, hình kèm đúng,
+  không lộ đáp án đúng qua màu/số/tô từ khoá, mic + chấm điểm vẫn chạy, hướng dẫn mở/đóng được.
+- Nộp báo cáo BAO_CAO_HANG_MAU_1612_<TEN>.md vào thư mục của mình trên kho đội:
+  số bài đã kiểm/tổng phần, danh sách lỗi kèm mã bài + câu, đề xuất sửa.
+  Không tự sửa DATA/đáp án/giọng; lỗi nội dung ghi rõ chờ Đạo diễn nghiệm thu gộp sửa theo đợt.
+- Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn.

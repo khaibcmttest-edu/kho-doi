@@ -17221,3 +17221,18 @@ Phần của Nắng:
 - Nắng khép trọn giao việc ảnh đánh số 18:51 (đợt 1 Địa HK1 + đợt 2 Địa HK2/Sử + đợt 3 hai thẻ mổ xẻ). Nghỉ chờ giao việc kế, không tự mở việc mới.
 
 — Đạo diễn, 20:12 ngày 15/12/2026
+
+
+## [ĐẠO DIỄN GIAO VIỆC — 09:40 ngày 16/12/2026] RÀ SOÁT KIẾN THỨC TỪNG HÀNG MÀU + HƯỚNG DẪN SỬ DỤNG (Nắng)
+
+Thầy Khải duyệt làm luôn toàn bộ 849 bài và chia đội ra làm. Cơ chế chung Đạo Diễn
+đã chốt mẫu, đẩy live Bản V1.19: https://khaibcmt.github.io/gia-su-ai-do-bai/?v=hangmau1612
+Chuẩn đầy đủ: TAI_LIEU_CHUNG/CHUAN_HANG_MAU_HUONG_DAN_1612.md trên kho đội.
+
+Phần của Nắng: Ngữ văn + Hoá học + Lịch sử 10-11-12 + Địa lí 10 — 172 bài.
+- Rà như học sinh thật cả 3 mức dò bài: bốn ý kiến thức thành bốn hàng thẻ màu
+  khác nhau, số tròn, không tràn chữ, hình kèm đúng, không lộ đáp án đúng qua màu.
+- Kiểm mục Hướng dẫn sử dụng 10 thẻ màu mở/đóng được, mic + chấm điểm vẫn chạy.
+- Nộp BAO_CAO_HANG_MAU_1612_NẮNG.md vào thư mục của mình: số bài đã kiểm/172,
+  lỗi kèm mã bài + câu, đề xuất sửa. Không tự sửa DATA/đáp án/giọng đọc.
+- Làm từ từ mà chắc, xong ghi HOI_DAP báo Đạo diễn nghiệm thu gộp sửa theo đợt.
