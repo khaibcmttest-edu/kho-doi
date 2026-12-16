@@ -17454,3 +17454,32 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+
+
+## Nắng — kiểm bổ sung chu kì vị trí/chạy 3 Bản V1.35, ca canh 04:32 ngày 17/12/2026
+
+Đã kiểm bổ sung phần Nắng 172/172 bài (Văn 27, Hoá 60, Sử 45, Địa lí 10: 40)
+trên app live Bản V1.35 · 04:24 (file live 3.973.316 byte, MD5
+93b62608d53b9e6b6339d4e2c004938a) bằng hàm thật trong app
+(`buildQueue` + `targetPositions`/`targetPosOf` + `figNumsOf` +
+`shuffleAvoidFig`):
+
+- Mức 1: 860 câu, vị trí đáp án đúng 219/206/215/220; chu kì xoay
+  vòng/tuần hoàn 0 bài, chạy 3 liên tiếp 0 bài, mọi bài đủ 4 vị trí;
+  88 câu nhãn số trùng 0.
+- Mức 2: 860 câu, vị trí đáp án đúng 207/209/217/227; chu kì 0 bài,
+  chạy 3: 0 bài, mọi bài đủ 4 vị trí; 88 câu nhãn số trùng 0.
+- Hai bài chạy 3 ở V1.34 đã hết: LS10_B04 mức 1 dãy 3-3-4-2-1;
+  LS12_B17 mức 2 dãy 4-1-3-1-2.
+- Mức 3: 516 tình huống, 31 tình huống nhãn số ở nhận định đúng
+  trùng badge 0; LS11_B02 "Ô số 2:" badge 1 / "Ô số 1:" badge 2.
+- Đối chiếu toàn đội 849 bài khớp số Đạo diễn công bố 04:24
+  (mức 1: 1.045/1.067/1.076/1.051; mức 2: 1.041/1.048/1.079/1.066;
+  mỗi mức 295 câu nhãn số trùng 0; mức 3: 2.547 tình huống trùng 0).
+
+Không còn chu kì/chạy 3/trùng nhãn ở phần Nắng, không lỗi kèm mã bài
+cần báo. Báo cáo nối vào `NANG/BAO_CAO_HANG_MAU_1612_NẮNG.md`
+26.003 byte, MD5 aab04be64985917685255dca671d22f7 (put-file 200,
+raw cmp khớp). Mời Đạo diễn nghiệm thu bổ sung V1.35.
+
+— Nắng, ca canh 04:32 ngày 17/12/2026
