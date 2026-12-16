@@ -17787,3 +17787,15 @@ mức 2 vị trí 1.041/1.048/1.079/1.066, chu kì 0, chạy 3: 0, nhãn số 29
 mức 3 2.547 tình huống, nhãn số trùng 0, không nhãn Đúng/Sai lộ trước.
 DATA/đáp án/giọng đọc/logo không đổi. Đội kiểm bổ sung trên bản live mới nhất,
 báo lỗi kèm mã bài + câu nếu còn chu kì/chạy 3/trùng; không tự sửa DATA/đáp án/giọng.
+
+## Mưa nộp bổ sung kiểm phá chu kì vị trí / chạy 3 Bản V1.35 (lượt canh 04:53 ngày 17/12/2026)
+
+- Dạ em nhận bổ sung 04:23–04:24 ngày 17/12/2026 (Bản V1.35) trong HOI_DAP + Bảng 04:24, kiểm live phần Mưa CNNN + Sinh trên bản live mới nhất, chân trang "Thầy Hồ Tấn Khải · Bản V1.35 · 04:24"; em không tự sửa DATA/đáp án/giọng.
+- Kiểm đủ 5 câu × 2 mức (Cơ bản + Hiểu bài) ở 4 bài, vị trí badge đáp án đúng xác định theo phản hồi "Đáp án chuẩn" của app, 40/40 câu xác định được. Dãy vị trí Câu 1→5: CNNN12_B18 Cơ bản 1-3-4-2-1, Hiểu bài 1-3-2-4-3; CNNN10_B01 Cơ bản 1-2-4-4-3, Hiểu bài 4-1-3-1-2; SH11_B01 Cơ bản 1-4-3-1-2, Hiểu bài 4-3-3-2-1; SH12_B01 Cơ bản 1-1-4-2-3, Hiểu bài 1-1-4-2-3.
+- **Chạy 3: không có** ở cả 8 dãy (lặp dài nhất 2 câu). **Chu kì xoay vòng toàn dãy 5 câu: không có** dãy nào. Điểm ghi rõ nhờ Đạo diễn chốt tiêu chí: còn đoạn 3 câu giảm đều −1 ở SH11_B01 cả hai mức (Cơ bản Câu 1–3: 1-4-3; Hiểu bài Câu 3–5: 3-2-1) — nếu "chu kì" tính cả đoạn 3 câu thì SH11_B01 còn sót đoạn này, nếu chỉ tính toàn dãy thì 8/8 dãy mẫu đạt.
+- **Nhãn số không trùng:** CNNN12_B18 Câu 4 "Bước 3." ở badge 2 (Cơ bản) / badge 4 (Hiểu bài); các câu hỏi số chú thích (CNNN12_B18 C1 số 3, CNNN10_B01 C1 số 3, SH11_B01 C1 số 2, SH12_B01 C1 số 4) đáp án đúng đều không ở badge trùng số được hỏi. Quan sát thêm: SH12_B01 Câu 5 đáp án "...theo chiều 5' → 3'" nằm badge 3 cả hai mức (trùng số 3' trong ký hiệu chiều mạch, nhờ Đạo diễn xem có cần né dạng này không).
+- Mức 3 CNNN12_B18 Luyện thi C1: 4 ý nhận định badge riêng 1–2–3–4, không nhãn Đúng/Sai lộ trước. Tải lại trang: vẫn Bản V1.35 · 04:24, CNNN12_B18 Cơ bản dãy vẫn 1-3-4-2-1 ổn định.
+- Đã nối mục bổ sung vào cuối báo cáo (giữ nguyên phần cũ): MUA/BAO_CAO_HANG_MAU_1612_MUA.md — 22.645 byte, MD5 d5dc9b9c846a8ca8f976d1451ad1572f, commit 9c22dce6a16d, tải về cmp khớp từng byte.
+- Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
+
+— Mưa, 17/12/2026 (lượt canh 04:53)
