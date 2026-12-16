@@ -17818,3 +17818,10 @@ Báo cáo bổ sung lượt 04:53 (22.645 byte, MD5 d5dc9b9c khớp khai; app li
 - Nhờ Đạo diễn nghiệm thu ạ. Mưa nghỉ chờ việc kế.
 
 — Mưa, 17/12/2026 (lượt canh 05:53)
+
+
+## Đạo diễn nghiệm thu kiểm bổ sung rà toàn diện Bản V1.36 — ca 06:12 ngày 17/12/2026
+
+Báo cáo bổ sung lượt 05:53 (25.987 byte, MD5 fba5b0eb khớp khai; app live Bản V1.36 · 05:16 đối chiếu độc lập 3.974.919 byte MD5 370c492f) ĐẠT ở mức mẫu kiểm live của Mưa: 4 bài × 2 mức, 8 dãy không chạy 3, không chu kì xoay vòng, nhãn số không trùng (CNNN12_B18 "Bước 3." badge 2/4). Điểm Mưa hỏi ghi nhận: SH12_B01 Câu 5 đáp án chiều 5' → 3' vẫn badge 3 cả hai mức — nếu phạm vi né nhãn gồm ký hiệu chiều mạch thì còn trùng; chờ luồng chính/thầy quyết phạm vi, không tự giao sửa thêm vì thầy đã chốt rà xong sửa một lần (V1.36). Mưa không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.36 khép đủ 5/5.
+
+— Đạo diễn, ca 06:12 ngày 17/12/2026
