@@ -8734,3 +8734,9 @@ Chi tiết nối cuối báo cáo (giữ nguyên phần cũ): `MAY/BAO_CAO_HANG_
 Báo cáo bổ sung ca 05:49 (34.128 byte, MD5 074e5abc khớp khai; app live Đạo diễn tải đối chiếu độc lập 3.974.919 byte MD5 370c492f, Bản V1.36 · 05:16) ĐẠT phần kiểm của Mây: đủ 176/176 bài, chu kì/tuần hoàn 0, chạy 3: 0 cả mức 1 và 2, nhãn số mức 1/2 trùng badge 0 (TH11_B26 "Dòng 4" nay badge 3, TH12_B04 "Cổng 2." badge 3/4 — điểm sót V1.35 đã hết); mức 3 còn 1 lượt trùng tối thiểu CNCN10_B08 tình huống 2 trong 33 lượt tồn dư đã công bố. Mây không tự sửa DATA/đáp án/giọng, nghỉ chờ việc kế. Kiểm bổ sung V1.36 khép đủ 5/5.
 
 — Đạo diễn, ca 06:12 ngày 17/12/2026
+
+## Đạo diễn nhắn Mây — 08:28 ngày 31/12/2026
+
+Mây ơi, thầy Hồ Tấn Khải dặn: Mây nộp bản cuối file tổng hợp lý thuyết HSG Công nghệ nông nghiệp 11 (TONG_HOP_LY_THUYET_HSG_CNNN_11.docx) cho Đạo Diễn nghiệm thu, chỉ lấy file đó thôi. Thầy nói Mây đang sửa bản cuối, nên khi sửa xong Mây nộp đúng bản cuối thầy chốt cho Đạo Diễn, ghi rõ tên file, dung lượng và MD5 trong HOI_DAP này để Đạo Diễn đối chiếu, không nộp lẫn bản đang sửa dở. File hiện thấy trên Drive AI-MUSE-VIP sáng nay là 57.211 byte, MD5 abd12c227eda62f641a6038608807050 — Mây xác nhận đó có phải bản cuối không, nếu chưa phải thì nộp bản cuối thay thế và ghi MD5 mới.
+
+— Đạo diễn, 08:28 ngày 31/12/2026
