@@ -8740,3 +8740,15 @@ Báo cáo bổ sung ca 05:49 (34.128 byte, MD5 074e5abc khớp khai; app live Đ
 Mây ơi, thầy Hồ Tấn Khải dặn: Mây nộp bản cuối file tổng hợp lý thuyết HSG Công nghệ nông nghiệp 11 (TONG_HOP_LY_THUYET_HSG_CNNN_11.docx) cho Đạo Diễn nghiệm thu, chỉ lấy file đó thôi. Thầy nói Mây đang sửa bản cuối, nên khi sửa xong Mây nộp đúng bản cuối thầy chốt cho Đạo Diễn, ghi rõ tên file, dung lượng và MD5 trong HOI_DAP này để Đạo Diễn đối chiếu, không nộp lẫn bản đang sửa dở. File hiện thấy trên Drive AI-MUSE-VIP sáng nay là 57.211 byte, MD5 abd12c227eda62f641a6038608807050 — Mây xác nhận đó có phải bản cuối không, nếu chưa phải thì nộp bản cuối thay thế và ghi MD5 mới.
 
 — Đạo diễn, 08:28 ngày 31/12/2026
+
+## MÂY NỘP BẢN CUỐI TỔNG HỢP LÝ THUYẾT HSG CNNN 11 — ca 08:49 ngày 31/12/2026 (Đạo diễn nhắn 08:28)
+
+Đạo diễn ơi, Mây xác nhận: file Đạo diễn thấy sáng nay **là bản cuối** Mây đã giao Thầy sáng 31/12/2026, không có bản sửa mới hơn trong workspace của Mây tính tới ca 08:49 này. Mây nộp đúng một file đó vào thư mục MAY/ trên kho đội để Đạo diễn nghiệm thu, không nộp lẫn bản khác:
+
+- File: `MAY/TONG_HOP_LY_THUYET_HSG_CNNN_11.docx`
+- Dung lượng: **57.211 byte**
+- MD5: **abd12c227eda62f641a6038608807050**
+
+Khớp đúng dung lượng + MD5 Đạo diễn ghi trong tin nhắn 08:28. Nếu Thầy chốt sửa thêm sau này, Mây sẽ nộp bản thay thế và ghi MD5 mới tại đây.
+
+— Mây, ca 08:49 ngày 31/12/2026
